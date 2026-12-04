@@ -1,0 +1,1964 @@
+{
+  "categories": [
+    {
+      "id": "phones",
+      "label": "موبايلات",
+      "sort": 1
+    },
+    {
+      "id": "big",
+      "label": "أجهزة كبيرة",
+      "sort": 2
+    },
+    {
+      "id": "kitchen",
+      "label": "أجهزة مطبخ",
+      "sort": 3
+    },
+    {
+      "id": "heaters",
+      "label": "سخانات",
+      "sort": 4
+    },
+    {
+      "id": "screens",
+      "label": "شاشات وتنظيف",
+      "sort": 5
+    },
+    {
+      "id": "laptops",
+      "label": "لابتوبات وكمبيوتر",
+      "sort": 6
+    },
+    {
+      "id": "audio",
+      "label": "سماعات وصوتيات",
+      "sort": 7
+    },
+    {
+      "id": "gaming",
+      "label": "ألعاب إلكترونية",
+      "sort": 8
+    },
+    {
+      "id": "fashion-men",
+      "label": "ملابس رجالي",
+      "sort": 9
+    },
+    {
+      "id": "fashion-women",
+      "label": "ملابس حريمي",
+      "sort": 10
+    },
+    {
+      "id": "shoes",
+      "label": "أحذية",
+      "sort": 11
+    },
+    {
+      "id": "bags",
+      "label": "شنط وإكسسوارات",
+      "sort": 12
+    },
+    {
+      "id": "watches",
+      "label": "ساعات",
+      "sort": 13
+    },
+    {
+      "id": "beauty",
+      "label": "تجميل وعناية شخصية",
+      "sort": 14
+    },
+    {
+      "id": "perfumes",
+      "label": "عطور",
+      "sort": 15
+    },
+    {
+      "id": "home",
+      "label": "البيت والديكور",
+      "sort": 16
+    },
+    {
+      "id": "baby",
+      "label": "أطفال ومواليد",
+      "sort": 17
+    },
+    {
+      "id": "sports",
+      "label": "رياضة ولياقة",
+      "sort": 18
+    },
+    {
+      "id": "tools",
+      "label": "عدد وأدوات",
+      "sort": 19
+    },
+    {
+      "id": "car",
+      "label": "إكسسوارات سيارات",
+      "sort": 20
+    }
+  ],
+  "meta": {
+    "affiliates": {
+      "aliexpress_via": "Admitad",
+      "amazon_tag": "ishtryemta-20",
+      "jumia_jforce_code": "XvpExpZ",
+      "jumia_jforce_link": "https://jforce.jumia.com.eg/s/XvpExpZ",
+      "noon_affiliate_id": "AFF5ba6fa48ec76",
+      "noon_dashboard": "https://affiliates.noon.partners/en/AFF5ba6fa48ec76/home"
+    },
+    "currency": "EGP",
+    "notes": "المصدر الوحيد للأسعار. لا أسعار مخترعة: كل سعر من صفحة متجر أو زحف موثّق بتاريخ فحص. stale=true يعني آخر سعر مسجل قديم وليس سعرًا حيًا.",
+    "site": "https://aboyehea.github.io/ishtryemta/",
+    "updated": "2026-12-04",
+    "version": 2
+  },
+  "products": [
+    {
+      "category": "phones",
+      "drop": false,
+      "id": "redmi-note-15",
+      "image": null,
+      "name": "ريدمي نوت 15 (4G) — 8 جيجا رام + 256 جيجا",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 17800,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/redmi-note-15-dual-sim-4g-8gb-256gb-glacier-blue-xiaomi-mpg3968142.html"
+        },
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 13443,
+          "stale": true,
+          "store": "amazon",
+          "url": null
+        }
+      ],
+      "spec": "النسخة الـ 4G • الألوان المتاحة حسب البائع",
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر حالي على جوميا 17,800، قريب من سعر نوفمبر (17,250)"
+    },
+    {
+      "category": "phones",
+      "drop": false,
+      "id": "galaxy-a17",
+      "image": null,
+      "name": "سامسونج جالاكسي A17 (4G) — 8 جيجا رام + 256 جيجا",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 15499,
+          "stale": true,
+          "store": "amazon",
+          "url": null
+        },
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 16999,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/galaxy-a17-dual-sim-4g-8gb-256gb-black-samsung-mpg3968961.html"
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 16950,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-gray-8gb-ram-256gb-middle-east-version/N70214274V/p/?o=dc70b4c5afeb136c"
+        }
+      ],
+      "spec": "نسخة LTE • شاشة Super AMOLED",
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر حالي على نون 16,950، والفرق مع جوميا 49 جنيه بس"
+    },
+    {
+      "category": "phones",
+      "drop": false,
+      "id": "infinix-note-60",
+      "image": null,
+      "name": "إنفينكس نوت 60 (5G) — 8 جيجا رام + 256 جيجا",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.amazon.eg/dp/B0GVFDVBYG?tag=ishtryemta-20",
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 18499,
+          "stale": false,
+          "store": "amazon",
+          "url": "https://www.amazon.eg/dp/B0GVFDVBYG"
+        },
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 20416,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/infinix-note-60-mobile-phone-with-charger-256gb8gb-mist-titanium-134515924.html"
+        }
+      ],
+      "spec": "موديل جديد — أُعلن رسميًا 3 ديسمبر 2026",
+      "verdict": "buy",
+      "verdict_reason": "أمازون أرخص سعر حالي 18,499، وأرخص من جوميا بـ 1,917 جنيه"
+    },
+    {
+      "category": "phones",
+      "drop": false,
+      "id": "realme-c85-pro",
+      "image": null,
+      "name": "ريلمي C85 برو — 8 جيجا رام + 256 جيجا",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 16699,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/c85-pro-dual-sim-4g-8gb-256gb-parrot-purple-realme-mpg3967236.html"
+        },
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 16499,
+          "stale": true,
+          "store": "amazon",
+          "url": null
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 17205,
+          "stale": true,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/?o=fe1244a5601ce9cb"
+        }
+      ],
+      "spec": "بطارية كبيرة • مقاومة الماء والغبار",
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر حالي على جوميا 16,699"
+    },
+    {
+      "category": "phones",
+      "drop": false,
+      "id": "honor-x8d",
+      "image": null,
+      "name": "هونر X8d — 8 جيجا رام + 256 جيجا",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": false,
+          "last_checked": "2026-12-04",
+          "price": 13737,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/honor-x8d-6.77-8gb-ram256gb-rom-android-16-4g-velvet-grey-134157407.html"
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 18476,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?o=e0a7f856414fd16d"
+        }
+      ],
+      "spec": "نسخة 4G • شاشة 120 هرتز",
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع لـ 18,476 على نون، وجوميا غير متوفر — استنى نزول"
+    },
+    {
+      "category": "phones",
+      "drop": false,
+      "id": "redmi-17-5g",
+      "image": null,
+      "name": "ريدمي 17 (5G) — 6 جيجا رام + 256 جيجا",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 14666,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/xiaomi-redmi-17-dual-sim-5g-6gb-256gb-black-135175152.html"
+        },
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 13999,
+          "stale": true,
+          "store": "amazon",
+          "url": null
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 14555,
+          "stale": true,
+          "store": "noon",
+          "url": null
+        }
+      ],
+      "spec": "أرخص 5G في القايمة • بطارية 5,160 مللي أمبير",
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر حالي على جوميا 14,666"
+    },
+    {
+      "category": "phones",
+      "drop": false,
+      "id": "redmi-note-14-pro",
+      "image": null,
+      "name": "ريدمي نوت 14 برو (4G) — 8 جيجا رام + 256 جيجا",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 20149,
+          "stale": true,
+          "store": "amazon",
+          "url": null
+        },
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 22000,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/xiaomi-redmi-note-14-pro-256-gb-8-gb-4g-lte-dual-sim-aurora-purple-135443390.html"
+        }
+      ],
+      "spec": "كاميرا 200 ميجا • شاشة أموليد منحنية",
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر حالي على جوميا 22,000"
+    },
+    {
+      "category": "phones",
+      "drop": false,
+      "id": "galaxy-a36",
+      "image": null,
+      "name": "سامسونج جالاكسي A36 (5G) — 8 جيجا رام + 256 جيجا",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 21499,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/galaxy-a36-5g-dual-sim-awesome-black-8gb-ram-256gb-middle-east-version/N70158922V/p/"
+        },
+        {
+          "affiliate_url": "https://www.amazon.eg/dp/B0DZHMWTP7?tag=ishtryemta-20",
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 16199,
+          "stale": true,
+          "store": "amazon",
+          "url": "https://www.amazon.eg/dp/B0DZHMWTP7"
+        },
+        {
+          "store": "jumia",
+          "price": 21619,
+          "url": "https://www.jumia.com.eg/samsung-galaxy-a36-dual-sim-5g-8gb-256gb-awesome-black-135203868.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "in_stock": true,
+          "stale": false,
+          "last_checked": "2026-12-04",
+          "deep_link_todo": true
+        }
+      ],
+      "spec": "بطارية 5,000 • تحديثات نظام 6 سنين",
+      "verdict": "wait",
+      "verdict_reason": "السعر في أعلى نطاقه (21,499) بعد ما كان حوالين 19,300 في نهاية نوفمبر — استنى عرض"
+    },
+    {
+      "category": "big",
+      "drop": false,
+      "id": "unionair-cooker-max11",
+      "image": null,
+      "name": "بوتاجاز يونيون إير ماكس 11 — 5 شعلة، 60×80 سم",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.amazon.eg/dp/B0BD5WX5RL/ref=cm_sw_r_cso_cp_apin_dp_9E7DK51XJY8NN20J4WHY_1?tag=ishtryemta-20",
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 9999,
+          "stale": true,
+          "store": "amazon",
+          "url": "https://www.amazon.eg/dp/B0BD5WX5RL/ref=cm_sw_r_cso_cp_apin_dp_9E7DK51XJY8NN20J4WHY_1"
+        },
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 10499,
+          "stale": false,
+          "store": "raneen",
+          "url": "https://www.raneen.com/ar/el1145351bns-conf"
+        }
+      ],
+      "spec": "نصف أمان + مروحة • ستانلس ستيل",
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر حالي مؤكد 10,499 على رنين (أمازون كان 9,999 في آخر ظهور)"
+    },
+    {
+      "category": "big",
+      "drop": false,
+      "id": "fresh-cooker-jumbo",
+      "image": null,
+      "name": "بوتاجاز فريش جامبو ستار — 5 شعلة، 60×90 سم",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 11086,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/fresh-jumbo-star-gas-cooker-5-burners-90-cm-black-20798-134530951.html"
+        },
+        {
+          "affiliate_url": "https://www.amazon.eg/dp/B0FF3MG52Y?tag=ishtryemta-20",
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 12500,
+          "stale": true,
+          "store": "amazon",
+          "url": "https://www.amazon.eg/dp/B0FF3MG52Y"
+        }
+      ],
+      "spec": "أمان فرن وشواية • موديل 20798 / 20584",
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح حاليًا على جوميا في عروض بلاك فرايداي"
+    },
+    {
+      "category": "big",
+      "drop": true,
+      "id": "unionair-fridge-440",
+      "image": null,
+      "name": "ثلاجة يونيون إير نوفروست — 440 لتر، URN-600",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 18999,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/350-urn420lbl/ZF2276CB88E857E8166B5Z/p/?o=zf2276cb88e857e8166b5z-1"
+        },
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 19039,
+          "stale": false,
+          "store": "raneen",
+          "url": "https://www.raneen.com/ar/appliances/sinbo-unionaire?p=3"
+        }
+      ],
+      "spec": "ديجيتال • موتور انفرتر • 2 باب",
+      "verdict": "buy",
+      "verdict_reason": "نزلت من 21,749 في نوفمبر لـ 18,999 — وفّرت 2,750 جنيه"
+    },
+    {
+      "category": "big",
+      "drop": false,
+      "id": "fresh-fridge-369",
+      "image": null,
+      "name": "ثلاجة فريش — 369 لتر، FNT-BR400KB",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 21999,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/no-frost-refrigerator-369-liters-14-feet-fnt-br400kb-black/N52080791A/p/?o=ed7552fb20b6abcc"
+        },
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 23650,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/fresh-fresh-refrigerator-369-liters-black-fnt-b400-kb-134989838.html"
+        }
+      ],
+      "spec": "نوفروست • أسود • 2 باب",
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 19,699 لـ 21,999 على نون — استنى نزول"
+    },
+    {
+      "category": "big",
+      "drop": false,
+      "id": "zanussi-washer-8",
+      "image": null,
+      "name": "غسالة زانوسي بيرلاماكس — 8 كيلو، ZWF8240SV5",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.amazon.eg/%D8%BA%D8%B3%D8%A7%D9%84%D8%A9-%D8%B2%D8%A7%D9%86%D9%88%D8%B3%D9%89-%D8%A7%D9%84%D8%B9%D8%A8%D8%AF-%D9%A8-%D9%83%D9%8A%D9%84%D9%88/s?k=%D8%BA%D8%B3%D8%A7%D9%84%D8%A9+%D8%B2%D8%A7%D9%86%D9%88%D8%B3%D9%89+%D8%A7%D9%84%D8%B9%D8%A8%D8%AF+%D9%A8+%D9%83%D9%8A%D9%84%D9%88&tag=ishtryemta-20",
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 15999,
+          "stale": true,
+          "store": "amazon",
+          "url": "https://www.amazon.eg/%D8%BA%D8%B3%D8%A7%D9%84%D8%A9-%D8%B2%D8%A7%D9%86%D9%88%D8%B3%D9%89-%D8%A7%D9%84%D8%B9%D8%A8%D8%AF-%D9%A8-%D9%83%D9%8A%D9%84%D9%88/s?k=%D8%BA%D8%B3%D8%A7%D9%84%D8%A9+%D8%B2%D8%A7%D9%86%D9%88%D8%B3%D9%89+%D8%A7%D9%84%D8%B9%D8%A8%D8%AF+%D9%A8+%D9%83%D9%8A%D9%84%D9%88"
+        },
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 17549,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/automatic-washing-machineperlamax-front-loadnew-edition-digital-multi-programs-pro-white-steam-8kg-silver-with-gray-door-zwf8240sv5-zanussi-mpg3959075.html"
+        }
+      ],
+      "spec": "تحميل أمامي • 1200 لفة • بخار • انفرتر",
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر حالي على جوميا 17,549"
+    },
+    {
+      "category": "big",
+      "drop": true,
+      "id": "haier-washer-11",
+      "image": null,
+      "name": "غسالة هاير تحميل علوي — 11 كيلو، HWM110-526S8",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 13750,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/washing-machine-11kg-hwm110-526s8-black-11-kg-hwm110-526s8-black/N72111925V/p/?o=b5218ac8d648adce"
+        },
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 14499,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/haier-top-load-washing-machine-11kg-hwm110-526s8-135493618.html"
+        }
+      ],
+      "spec": "ديجيتال • انفرتر • 8 برامج",
+      "verdict": "buy",
+      "verdict_reason": "نزلت لـ 13,750 وأقل سعر في 30 يوم على نون"
+    },
+    {
+      "category": "kitchen",
+      "drop": false,
+      "id": "philips-airfryer-hd9270",
+      "image": null,
+      "name": "قلاية فيليبس Essential XL — 6.2 لتر، HD9270",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 8011,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/philips-essential-airfryer-xl-6.2-liters-2000-watts-black-hd927090-134004202.html"
+        },
+        {
+          "affiliate_url": "https://www.amazon.eg/dp/B08KQHCCDK?tag=ishtryemta-20",
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 5499,
+          "stale": true,
+          "store": "amazon",
+          "url": "https://www.amazon.eg/dp/B08KQHCCDK"
+        }
+      ],
+      "spec": "2000 وات • شاشة ديجيتال • تقنية RapidAir",
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 6,699 لـ 8,011 على جوميا — استنى نزول"
+    },
+    {
+      "category": "kitchen",
+      "drop": false,
+      "id": "tornado-microwave-25",
+      "image": null,
+      "name": "ميكروويف تورنيدو سولو — 25 لتر، TM-25MK",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": false,
+          "last_checked": "2026-12-04",
+          "price": 7048,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/tornado-microwave-solo-25-liter-900-watt-black-tm-25mk-133685880.html"
+        },
+        {
+          "affiliate_url": "https://www.amazon.eg/dp/B093FRHNFW?tag=ishtryemta-20",
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 4999,
+          "stale": true,
+          "store": "amazon",
+          "url": "https://www.amazon.eg/dp/B093FRHNFW"
+        }
+      ],
+      "spec": "900 وات • 8 قوائم طهي • أسود",
+      "verdict": "wait",
+      "verdict_reason": "الكمية خلصت على جوميا بسعر 7,048، وآخر سعر على أمازون كان 4,999 — راجع أمازون قبل ما تشتري"
+    },
+    {
+      "category": "heaters",
+      "drop": false,
+      "id": "olympic-heater-mech",
+      "image": null,
+      "name": "سخان أوليمبيك هيرو — كهرباء 50 لتر، OYE05061WN",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 3999,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/slp/%D8%B3%D8%AE%D8%A7%D9%86-%D9%85%D9%8A%D8%A7%D9%87-%D8%A7%D9%88%D9%84%D9%85%D8%A8%D9%8A%D9%83-%D9%87%D9%8A%D8%B1%D9%88/"
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 4238,
+          "stale": true,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/olympic_electric/"
+        },
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 4279,
+          "stale": false,
+          "store": "raneen",
+          "url": "https://www.raneen.com/ar/appliances/hervy-real_tech-olympic"
+        }
+      ],
+      "spec": "ميكانيكي • 1500 وات • أبيض",
+      "verdict": "buy",
+      "verdict_reason": "موسم الشتا بدأ والسعر في أقل مستوياته، وجوميا أرخص متجر"
+    },
+    {
+      "category": "heaters",
+      "drop": false,
+      "id": "olympic-heater-turbo",
+      "image": null,
+      "name": "سخان أوليمبيك هيرو توربو — ديجيتال 50 لتر، 945105437",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 4349,
+          "stale": true,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/slp/%D8%B3%D8%AE%D8%A7%D9%86-%D9%85%D9%8A%D8%A7%D9%87-%D8%A7%D9%88%D9%84%D9%85%D8%A8%D9%8A%D9%83-%D9%87%D9%8A%D8%B1%D9%88/"
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 4704,
+          "stale": false,
+          "store": "noon",
+          "url": null
+        }
+      ],
+      "spec": "شاشة رقمية • 1500 وات • تسخين سريع",
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر حالي 4,704 على نون"
+    },
+    {
+      "category": "screens",
+      "drop": false,
+      "id": "samsung-tv-43",
+      "image": null,
+      "name": "شاشة سامسونج 43 بوصة — Full HD سمارت، UA43F6000",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 14399,
+          "stale": true,
+          "store": "amazon",
+          "url": null
+        },
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 14599,
+          "stale": true,
+          "store": "jumia",
+          "url": null
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 15299,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/43-inch-smart-tv-fhd-ua43f6000-hdr-ots-lite-sound-wifi-60hz-tizen-os-adaptive-sound-knox-security-model-2025-ua43f6000f-ua43f6000fuxsa-black/N70166003V/p/?o=cc619f882866308b"
+        }
+      ],
+      "spec": "سمارت • ريسيفر داخلي • موديل 2025",
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر حالي على نون 15,299"
+    },
+    {
+      "category": "screens",
+      "drop": false,
+      "id": "panasonic-vacuum",
+      "image": null,
+      "name": "مكنسة باناسونيك — 2000 وات، MC-CG713",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 9450,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/vacuum-cleaner-2000w-6-0-l-2000-0-w-mc-cg713-red-black-silver/N20710821A/p/"
+        },
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 9499,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/panasonic-vacuum-cleaner-2000w-bagged-vacuum-6l-dust-capacity-hepa-filter-metal-telescopic-tube-black-mc-cg713-134922979.html"
+        },
+        {
+          "affiliate_url": "https://www.amazon.eg/dp/B07PJRBT3H?tag=ishtryemta-20",
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 6504,
+          "stale": true,
+          "store": "amazon",
+          "url": "https://www.amazon.eg/dp/B07PJRBT3H"
+        }
+      ],
+      "spec": "بكيس غبار 6 لتر • فلتر HEPA • أنبوب تلسكوبي",
+      "verdict": "buy",
+      "verdict_reason": "السعر ثابت في المتجرين والفرق 50 جنيه بس"
+    },
+    {
+      "id": "casio-f-91w-1dg",
+      "name": "ساعة كاسيو F-91W-1DG — رقمية كلاسيكية مقاومة للماء",
+      "spec": "كوارتز • حزام راتنج • مقاومة للماء • كيس 38.2 مم",
+      "category": "watches",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1199,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/men-water-resistant-digital-watch-f-91w-1dg-black/N11816053A/p/",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1595,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/casio-vintage-unisex-watch-f-91w-1dg.-134057213.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على نون 1,199 جنيه",
+      "drop": false
+    },
+    {
+      "id": "casio-ae-1500wh-1avdf",
+      "name": "ساعة كاسيو AE-1500WH-1AVDF — رقمية رجالي مطاطية",
+      "spec": "كوارتز • حزام مطاطي • مقاومة للماء 100 متر • بطارية 10 سنوات • كيس 54 مم",
+      "category": "watches",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 2221,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/men-rubber-digital-watch-ae-1500wh-1avdf/N49497117A/p/?o=b5142b2eb42763ee",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 3149,
+          "stale": false,
+          "store": "raneen",
+          "url": "https://www.raneen.com/ar/casio-ae-1500wh-1avdf-digital-watch-for-men-black-4549526296932blk",
+          "affiliate_url": null
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على نون 2,221 جنيه",
+      "drop": false
+    },
+    {
+      "id": "casio-mtp-v001gl-9budf",
+      "name": "ساعة كاسيو MTP-V001GL-9BUDF — أنالوج جلد ذهبي",
+      "spec": "كوارتز • حزام جلد بني • ميناء ذهبي • كيس 38 مم • مقاومة للماء",
+      "category": "watches",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1919,
+          "stale": false,
+          "store": "raneen",
+          "url": "https://www.raneen.com/ar/4971850082644brn-conf",
+          "affiliate_url": null
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1990,
+          "stale": true,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/leather-analog-wrist-watch-mtp-v001gl-9budf/Z96A16C1472ED0EB43991Z/p/?o=abf3465cd9aecabb",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على رنين 1,919 جنيه",
+      "drop": false
+    },
+    {
+      "id": "adidas-runfalcon-6",
+      "name": "حذاء أديداس Runfalcon 6 — جري",
+      "spec": "Cloudfoam • خامة نسيج/صناعي • مقاس عادي",
+      "category": "shoes",
+      "image": "https://f.nooncdn.com/p/pzsku/ZDF613B613056458FC501Z/45/_/1791710294/11b8dc3b-9fee-4129-a120-5973f16b2011.jpg?width=800",
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 3357,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/runfalcon-6-shoes/ZDF613B613056458FC501Z/p/?o=c8098c39c96aa83c",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 3459,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/adidas-runfalcon-6-shoes-135148900.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على نون 3,357 جنيه",
+      "drop": false
+    },
+    {
+      "id": "adidas-lite-racer-4-0",
+      "name": "حذاء أديداس Lite Racer 4.0 — جري",
+      "spec": "Cloudfoam • خامة نسيج • أكواد موديل مختلفة حسب المتجر (JQ4706 على نون / IE6133 على جوميا)",
+      "category": "shoes",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 2439,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/adidas-lite-racer-4.0-shoes-134233475.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 2446,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/lite-racer-4-0/ZEC60956632E567EDF845Z/p/?o=d3bdf2efbbc3e06e",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على جوميا 2,439 جنيه",
+      "drop": false
+    },
+    {
+      "id": "adidas-galaxy-7",
+      "name": "حذاء أديداس Galaxy 7 — جري",
+      "spec": "Cloudfoam • خامة نسيج • وزن 319 جم • أكواد موديل مختلفة حسب المتجر (ID8757 على جوميا / JP6593 على نون)",
+      "category": "shoes",
+      "image": "https://f.nooncdn.com/p/pzsku/ZF74997778F5FE7452071Z/45/_/1771830040/e6e20421-4280-4250-8629-9bf313951317.jpg?width=800",
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 2833,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/adidas-galaxy-7-running-shoes-134680415.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 3324,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/galaxy-7-running-shoes/ZF74997778F5FE7452071Z/p/?o=b4443d81d7a7e26b",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على جوميا 2,833 جنيه",
+      "drop": false
+    },
+    {
+      "id": "garnier-fast-bright-vitamin-c-serum-30ml",
+      "name": "سيروم غارنييه فاست برايت 30 ضعف فيتامين سي مضاد للبقع الداكنة",
+      "spec": "30 مل",
+      "category": "beauty",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 418,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/garnier-booster-serum-for-dark-spots-reduction-skin-brightening-with-30x-vitamin-c-30-ml-134739651.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 257,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/fast-bright-booster-serum-30x-vitamin-c-30-ml/N45380432A/p/",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على نون 257 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "cerave-foaming-cleanser-236ml",
+      "name": "غسول سيرافي الرغوي للبشرة العادية إلى الدهنية مع حمض الهيالورونيك",
+      "spec": "236 مل",
+      "category": "beauty",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 613,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/~cerave/foaming-cleanser-for-normal-to-oily-skin-with-hyaluronic-acid-236ml/N47570894A/p/",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 600,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/cerave-ceraave-foaming-cleanser-for-normal-to-oily-skin-with-hyaluronic-acid-236ml-134699146.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على جوميا 600 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "maybelline-lash-sensational-sky-high-mascara",
+      "name": "ماسكارا مايبلين نيويورك لاش سنسيشينال سكاي هاي",
+      "spec": "أسود",
+      "category": "beauty",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 490,
+          "stale": false,
+          "store": "noon",
+          "url": "http://noon.com/egypt-ar/N52474852A/p/?o=be0e7a261fa5623e&shareId=_removed_",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 500,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/maybelline-maybelline-new-york-lash-sensational-sky-high-mascara-30915897.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على نون 490 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "lattafa-khamrah-edp-100ml",
+      "name": "عطر لطافة خمرة أو دو بارفان للجنسين",
+      "spec": "100 مل",
+      "category": "perfumes",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1599,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/khamra-perfume-eau-de-parfum-for-unisex-100-ml/ZA6AFD0680BB298ADC0A4Z/p/?o=aff5aef703349a6b",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1495,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/lattafa-khamrah-perfume-edp-100ml-116159564.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على جوميا 1,495 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "lattafa-yara-edp-100ml",
+      "name": "عطر لطافة يارا أو دو بارفان للنساء",
+      "spec": "100 مل",
+      "category": "perfumes",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1070,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/yara-lattafa-perfume-for-women-100-ml-eau-de-parfum-lattafa-mpg1114698.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1261,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/yara-edp-100ml/N52261837A/p/",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على جوميا 1,070 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "lattafa-yara-elixir-edp-100ml",
+      "name": "عطر لطافة يارا إليكسير أو دو بارفان للنساء",
+      "spec": "100 مل",
+      "category": "perfumes",
+      "image": "https://f.nooncdn.com/p/pzsku/ZE932B7D8B163E0EA1A48Z/45/_/1788026640/0749e0a0-bdc3-46a0-b1d0-a336f6fd284e.jpg?width=800",
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1160,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lattafa-yara-elixir-eau-de-perfume-100ml-134268906.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1500,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/lattafa-yara-elixir-eau-de-parfum-for-women-100ml/ZE932B7D8B163E0EA1A48Z/p/?o=c8605f26af29b19c",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على جوميا 1,160 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "mora-perla-l76-blanket-220x240",
+      "name": "بطانية مورا بيرلا L76 إسباني",
+      "spec": "220×240 سم",
+      "category": "home",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 7260,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/mora-textile-drill-blanket-model-l76-size-220-240-country-of-origin-spain.-133711734.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 7260,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/blanket-spainsh-color-off-white-color-size-king-220-240-model-perla-l76-country-of-origin-spain/ZF2B362153861B1127B00Z/p/?o=c034afc33c111a2b",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "السعر نفسه على جوميا ونون 7,260 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "mora-perla-g18-blanket-220x240",
+      "name": "بطانية مورا بيرلا G18 إسباني",
+      "spec": "220×240 سم",
+      "category": "home",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 7260,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/mora-plain-perla-textile-drill-blanket-model-g18-size-220-240-country-of-origin-spain.-134292045.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 7260,
+          "stale": false,
+          "store": "noon",
+          "url": "http://noon.com/egypt-ar/blanket-spainsh-off-white-color-size-king-220-240-model-perla-g18-from-mora/Z624007217B2FA2D22702Z/p/?o=z624007217b2fa2d22702z-1",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "السعر نفسه على جوميا ونون 7,260 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "mora-engraved-f93-blanket-220x240",
+      "name": "بطانية مورا إنجريفد F93 إسباني",
+      "spec": "220×240 سم، رمادي",
+      "category": "home",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 7260,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/mora-mora-plain-engraved-textile-drill-blanket-model-f93-size-220-240-country-of-origin-spain.-133608272.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 7260,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/mora-blanket-model-engraved-f93-color-gray-size-220-240-fabric-from-85-acrylic-15-polyester-weight-4-45-kg-country-of-origin-spain/Z5D0DC18C816D68847E5FZ/p/?o=z5d0dc18c816d68847e5fz-1",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "السعر نفسه على جوميا ونون 7,260 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "pampers-baby-dry-size-1-60",
+      "name": "حفاضات بامبرز بيبي دراي مقاس 1 حديثي الولادة 2-5 كجم",
+      "spec": "60 حفاضة",
+      "category": "baby",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 405,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/pampers-baby-dry-diapers-60-pieces-130235562.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 480,
+          "stale": false,
+          "store": "noon",
+          "url": "http://noon.com/egypt-ar/baby-dry-diapers-size-1-new-born-2-5-kg-60-diapers/N20676311A/p/?o=b907a8629ecd8a7b",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على جوميا 405 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "johnsons-baby-shampoo-500ml",
+      "name": "شامبو جونسون للأطفال",
+      "spec": "500 مل",
+      "category": "baby",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 185,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/johnsons-shampoo-500ml-46125726.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 194,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/baby-hair-shampoo-for-new-born-500-ml/N50750640A/p/",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على جوميا 185 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "pampers-complete-clean-wipes-64",
+      "name": "مناديل بامبرز كومبليت كلين المبللة للأطفال بدون كحول",
+      "spec": "64 منديل",
+      "category": "baby",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 122,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/pampers-complete-clean-baby-wipes-with-0-alcohol-64-wipes-pack-133953278.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 132,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/baby-wet-wipes-complete-clean-64-wipes/N11583794A/p/",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على جوميا 122 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "hp-15-fd2003ne",
+      "name": "لابتوب إتش بي 15-fd2003ne",
+      "spec": "Intel Core Ultra 5-225U، رام 16GB، SSD 512GB، شاشة 15.6 بوصة FHD",
+      "category": "laptops",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 44012,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/hp-ai-15-fd2003ne-laptop-intel-core-ultra-5-225u-16gb-ram-512gb-ssd-15-6-fhd-natural-silver-english-silver/N70433963V/p/?o=bfeb9c82b73197eb",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 44686,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/slp/hp-15-laptop-16gb-ram-512-ssd/",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على نون 44,012 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "lenovo-ideapad-slim-3-15irh10-i7",
+      "name": "لابتوب لينوفو أيدياباد سليم 3 15IRH10",
+      "spec": "Intel Core i7-13620H، رام 8GB DDR5، SSD 512GB، شاشة 15.3 بوصة WUXGA",
+      "category": "laptops",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 34899,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/slp/ideapad-slim-3-luna-grey/",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 37940,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/ideapad-slim-3-15irh10-laptop-with-15-3-inch-wuxga-1920x1200-ips-display-core-i7-13620h-processor-8gb-ram-ddr5-512gb-ssd-intel-uhd-graphics-dos-without-windows-english-arabic-luna-grey/N70284918V/p/?o=f9e05b27c01c0cbf",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على جوميا 34,899 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "hp-victus-15-fa2013dx",
+      "name": "لابتوب إتش بي فيكتوس 15-fa2013dx للألعاب",
+      "spec": "Intel Core i5-13420H، رام 8GB، SSD 512GB، كارت RTX 3050 6GB، شاشة 15.6 بوصة FHD 144Hz",
+      "category": "laptops",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 50199,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/hp-victus-15-fa2013dx-intel-core-i5-13420h-512gb-ssd-8gb-ram-nvidia-geforce-rtx-3050-15.6-inch-fhd-win.11-mica-silver-b95whua-134071677.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 55980,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/hp-victus-15-fa2013dx-laptop-with-15-6-inch-fhd-intel-core-i5-13420h-8-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3050-english-win11-mica-silver-english-mica-silver/N70250131V/p/?o=b05070aa7baa6ecb",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على جوميا 50,199 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "anker-soundcore-r50i",
+      "name": "سماعات أنكر ساوندكور R50i اللاسلكية",
+      "spec": "بلوتوث 5.3، بطارية حتى 30 ساعة، مقاومة IPX5، درايفر 10 مم",
+      "category": "audio",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 499,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/r50i-true-wireless-earbuds-10mm-drivers-with-big-bass-30h-playtime-ipx5-water-resistant-ai-clear-calls-with-2-mics-22-preset-eqs-via-app-black/N53409767A/p/?o=ceefd524f9606d4e",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 855,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/slp/r50i-ai-clear-calls/",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على نون 499 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "xiaomi-redmi-buds-6-active",
+      "name": "سماعات شاومي ريدمي بودز 6 أكتيف",
+      "spec": "بلوتوث 5.3، إلغاء ضوضاء للمكالمات، بطارية حتى 30 ساعة",
+      "category": "audio",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1400,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/redmi-buds-6-active-wireles-earbuds-black/N70161137V/p/?o=fb7fdc0eaa85376e",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1667,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/redmi-buds-6-active-in-ear-earbuds-noise-cancellation-up-to-30-hours-blue-xiaomi-mpg3898417.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على نون 1,400 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "anker-soundcore-r60i-nc",
+      "name": "سماعات أنكر ساوندكور R60i NC",
+      "spec": "إلغاء ضوضاء ANC، صوت Hi-Res LDAC، بطارية حتى 50 ساعة",
+      "category": "audio",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1620,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/soundcore-r60i-nc-by-anker-real-time-adaptive-noise-cancelling-hi-res-sound-wireless-bluetooth-earbuds-translation-earbuds-50h-playtime-wireless-earbuds-bluetooth-earbuds-bluetooth-headphones-black/N70304821V/p/?o=d68bba65c919e80e",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1750,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/mlp-earbuds/anker/",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على نون 1,620 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "sony-dualsense-ps5-white",
+      "name": "يد تحكم سوني دوال سينس لبلايستيشن 5 (أبيض)",
+      "spec": "لاسلكية، اهتزاز لمسي، أزرار تكيفية، ميكروفون مدمج",
+      "category": "gaming",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 3999,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/dualsense-wireless-controller-for-playstation-5-white/N40633049A/p/?o=ae1603b6a8de4f9e",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 3999,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/slp/playstation-5-controller/",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح 3,999 جنيه على نون وجوميا.",
+      "drop": false
+    },
+    {
+      "id": "microsoft-xbox-wireless-controller-carbon-black",
+      "name": "يد تحكم مايكروسوفت إكس بوكس اللاسلكية (أسود كربوني)",
+      "spec": "متوافقة مع Xbox Series X|S وOne وويندوز، بلوتوث",
+      "category": "gaming",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 3901,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/xbox-wireless-controller-carbon-black-compatible-with-xbox-series-x-s-xbox-one-windows-pc-android-ios-carbon-black/N40754691A/p/",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 4354,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/xbox-series-x-s-controller-carbon-black-microsoft-mpg765612.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على نون 3,901 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "sony-playstation-5-slim-digital",
+      "name": "جهاز سوني بلايستيشن 5 سليم نسخة ديجيتال",
+      "spec": "تخزين 1TB، نسخة ديجيتال بدون مشغل أقراص، مع يد دوال سينس",
+      "category": "gaming",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 45500,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/?o=fef7fc20742203bb",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 48999,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/sony-playstation-5-slim-digital-edition-console-22899160.html?media_type=image",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على نون 45,500 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "york-adjustable-dumbbell-15kg",
+      "name": "طقم دامبل يورك قابل للتعديل 15 كجم",
+      "spec": "كروم قابل للتعديل، يتحول إلى باربل، مع شنطة تخزين",
+      "category": "sports",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 3190,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/york-15-kg-adjustable-chrome-dumbbell-set-with-storage-case-free-workout-gloves-ideal-for-home-strength-and-fitness-training-135204650.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 3700,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/adjustable-chrome-dumbbell-weight-set-with-bar-link-for-weightlifting-exercises-with-carrying-bag-15kg/Z06BE7CF4AF00B26B292DZ/p/?o=fe6941bd184f5b3e",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على جوميا 3,190 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "hulk-dumbbell-set-5kg",
+      "name": "طقم دامبل هالك 5 كجم - قطعتين",
+      "spec": "طقم دامبل قطعتين للتمارين المنزلية وبناء العضلات",
+      "category": "sports",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 190,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/sports-fitness/hulk/",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 633,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/hulk-hex-dumbbell-set-solid-shiny-rubber-2-pieces-5-kg-each/Z8EFE96C2C3C039AB7224Z/p/?o=z8efe96c2c3c039ab7224z-1",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "wait",
+      "verdict_reason": "فرق سعر كبير بين المتاجر (190 جنيه على جوميا مقابل 633 جنيه على نون) فالأفضل التأكد من مواصفات القطعتين قبل الشراء.",
+      "drop": false
+    },
+    {
+      "id": "yoga-mat-pvc-6mm",
+      "name": "سجادة يوغا PVC 6 مم مع شنطة حمل",
+      "spec": "173×61 سم، سمك 6 مم، مانعة للانزلاق، مع شنطة",
+      "category": "sports",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 549,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/pvc-yoga-exercise-mat-with-carrying-bag-6mm-8mm-thick-x173cm-lx61cm-w-green/Z85749268B94E6A71F6DBZ/p/?o=z85749268b94e6a71f6dbz-1",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 549,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/mlp-yoga-mat/",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح 549 جنيه على نون وجوميا.",
+      "drop": false
+    },
+    {
+      "id": "bosch-gsb-570",
+      "name": "شنيور بوش GSB 570",
+      "spec": "570 واط، ظرف 13 مم، وضع طرق للحفر في الخرسانة والخشب والمعدن",
+      "category": "tools",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1955,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/mlp-bosch-drill/",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 2607,
+          "stale": false,
+          "store": "noon",
+          "url": "http://noon.com/egypt-en/bosch-gsb-570-professional-impact-drill-570-watt/Z173F3267D9DABE3C6866Z/p/",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على جوميا 1,955 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "bosch-gsb-16-re",
+      "name": "شنيور بوش GSB 16 RE",
+      "spec": "750 واط، ظرف 13 مم، سرعة متغيرة، مع شنطة",
+      "category": "tools",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 4400,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/bosch-gsb-16-re-13mm-750w-professional-impact-drill-134437792.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 4094,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/tools-and-home-improvement/power-and-hand-tools/power-tools/drills/",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على نون 4,094 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "bosch-gws-700",
+      "name": "صاروخ بوش GWS 700",
+      "spec": "710 واط، قرص 115 مم (4.5 بوصة)، 12000 لفة في الدقيقة",
+      "category": "tools",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1799,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/bosch-gws700-4-5-115-mm-angle-grinder-710-w-professional-grinding-cutting-tool-with-ergonomic-design/ZE862B5E657D3DDA9003EZ/p/",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1955,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/mlp-bosch-power-tools/",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على نون 1,799 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "total-ttac2506",
+      "name": "كومبروسر توتال TTAC2506 لنفخ إطارات السيارة",
+      "spec": "12 فولت، أسطوانتين، 120 PSI، عداد ضغط وخرطوم 5 متر",
+      "category": "car",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1599,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/heavy-duty-12v-portable-air-compressor-tire-inflator-120-psi-double-cylinder-with-pressure-gauge-led-light-5m-air-hose/N53299270A/p/?o=b70dccc24baf755e",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 1899,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/total-ttac2506-dual-cylinder-car-air-compressor-134500361.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على نون 1,599 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "xiaomi-mijia-car-vacuum",
+      "name": "مكنسة سيارة شاومي ميجيا اللاسلكية",
+      "spec": "شفط 21kPa، بطارية 2400mAh، فلترة 5 مراحل، كوب غبار 150 مل",
+      "category": "car",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 5099,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/xiaomi-mijia-car-vacuum-cleaner-21kpa-suctiontype-c-wireless-vacuum-cleaner-134045236.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 5333,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large-dust-cup-5-stage-filtration-cyclonic-dust-collector-one-touch-dust-ejection-2400mah-battery-black/Z5EC113C2E02265B2145FZ/p/?o=e3a8de557c37069d",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على جوميا 5,099 جنيه.",
+      "drop": false
+    },
+    {
+      "id": "70mai-a810-dash-cam",
+      "name": "كاميرا سيارة 70mai A810 داش كام 4K",
+      "spec": "أمامية 4K + خلفية 1080P، GPS وADAS، رؤية ليلية، مستشعر Sony STARVIS 2",
+      "category": "car",
+      "image": null,
+      "retailers": [
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 10789,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/a810-2-dash-cam-set-true-4k-hdr-dual-vision-built-in-gps-logger-adas-starvis-2-imx-678-150-wide-sensor-optional-parking-mode-with-motion-detection-time-lapse/N70071521V/p/?o=b688a4730a1d422d",
+          "affiliate_url": null,
+          "custom_link_todo": true
+        },
+        {
+          "in_stock": true,
+          "last_checked": "2026-12-04",
+          "price": 14400,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-70mai-a810s-4k-dash-cam-front-and-rear-4k1080p-dual-starvis-2-car-dash-camera-for-cars-4g-lte-remote-access-ai-motion-detection-wifi-6-5-gps-24h-parking-mode-hdr-night-vision-voice-control-adas-135022603.html",
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true
+        }
+      ],
+      "verdict": "buy",
+      "verdict_reason": "أقل سعر متاح على نون 10,789 جنيه.",
+      "drop": false
+    }
+  ]
+}

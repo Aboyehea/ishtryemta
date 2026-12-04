@@ -1,0 +1,765 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+build.py — يولّد index.html (و sitemap.xml) من products.json.
+الاستخدام:  python3 build.py
+المصدر الوحيد للبيانات هو products.json — لا أسعار ولا روابط هنا.
+التصميم: نفس تصميم v1 (كحلي #0a2540 + ذهبي #e8a90c، RTL، خطا Cairo + IBM Plex Sans Arabic).
+"""
+import json, html, os, re, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(HERE, "products.json")
+CONFIG = os.path.join(HERE, "config.json")
+OUT_HTML = os.path.join(HERE, "index.html")
+OUT_SITEMAP = os.path.join(HERE, "sitemap.xml")
+OUT_ROBOTS = os.path.join(HERE, "robots.txt")
+PRODUCTS_DIR = os.path.join(HERE, "products")
+SITE = "https://aboyehea.github.io/ishtryemta/"
+
+# Google Analytics 4: measurement ID comes ONLY from config.json (ga4_measurement_id).
+# Empty/missing = no-op (no tag injected). Never hardcode or invent an ID here.
+def load_ga4_id():
+    try:
+        with open(CONFIG, encoding="utf-8") as f:
+            cfg = json.load(f)
+        return (cfg.get("ga4_measurement_id") or "").strip()
+    except (FileNotFoundError, json.JSONDecodeError):
+        return ""
+
+def ga4_snippet(ga4_id):
+    if not ga4_id:
+        return ""
+    if not re.fullmatch(r"G-[A-Z0-9]{6,}", ga4_id):
+        print(f"WARNING: config ga4_measurement_id {ga4_id!r} is not a valid GA4 ID — tag skipped")
+        return ""
+    return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={ga4_id}"></script>\n'
+            f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}'
+            f'gtag("js",new Date());gtag("config","{ga4_id}");</script>')
+
+# Brand detection for JSON-LD: keyword in the Arabic product name -> schema.org brand.
+# First match wins. No match = brand omitted (never invented).
+BRANDS = [
+    ("سامسونج", "Samsung"), ("ريدمي", "Xiaomi"), ("شاومي", "Xiaomi"),
+    ("إنفينكس", "Infinix"), ("ريلمي", "Realme"), ("هونر", "Honor"),
+    ("يونيون إير", "Unionaire"), ("فريش", "Fresh"), ("زانوسي", "Zanussi"),
+    ("هاير", "Haier"), ("فيليبس", "Philips"), ("تورنيدو", "Tornado"),
+    ("أوليمبيك", "Olympic Electric"), ("باناسونيك", "Panasonic"),
+    ("كاسيو", "Casio"), ("أديداس", "Adidas"), ("لاتافا", "Lattafa"),
+    ("مورا", "Mora"), ("بامبرز", "Pampers"), ("جونسون", "Johnson's"),
+    ("سيرافي", "CeraVe"), ("غارنييه", "Garnier"), ("مايبيلين", "Maybelline"),
+    ("نايك", "Nike"), ("إتش بي", "HP"), ("لينوفو", "Lenovo"),
+    ("سوني", "Sony"), ("جي بي إل", "JBL"), ("بوش", "Bosch"),
+    ("توتال", "Total"), ("يورك", "York"), ("زد تي إي", "ZTE"),
+]
+
+def brand_of(name):
+    for kw, brand in BRANDS:
+        if kw in name:
+            return brand
+    return None
+
+def product_seo_title(p, low):
+    if low is not None:
+        return f"{p['name']} | أقل سعر {low:,} جنيه — اشتري إمتى"
+    return f"{p['name']} — اشتري إمتى"
+
+def product_seo_desc(p, low, low_store_label):
+    if low is not None:
+        desc = (f"{p['name']} — {p.get('spec', '')}. أقل سعر {low:,} جنيه على {low_store_label}. "
+                f"قارن الأسعار قبل ما تدفع واعرف تشتري دلوقتي ولا تستنى.")
+    else:
+        desc = (f"{p['name']} — {p.get('spec', '')}. "
+                f"قارن الأسعار قبل ما تدفع واعرف تشتري دلوقتي ولا تستنى.")
+    if len(desc) > 160:
+        desc = desc[:157].rsplit(" ", 1)[0] + "…"
+    return desc
+
+def validate(data):
+    """AUTO-SEO guard: a product without title/description/price/URL must never ship.
+    Returns (errors, warnings). Errors abort the build; warnings are printed."""
+    errors, warnings = [], []
+    cat_ids = {c["id"] for c in data["categories"]}
+    ids = set()
+    for p in data["products"]:
+        pid = p.get("id") or "(no id)"
+        if pid in ids:
+            errors.append(f"{pid}: duplicate id")
+        ids.add(pid)
+        if not p.get("name"):
+            errors.append(f"{pid}: missing name (title)")
+        if not p.get("spec"):
+            errors.append(f"{pid}: missing spec (description)")
+        if p.get("category") not in cat_ids:
+            errors.append(f"{pid}: unknown category {p.get('category')!r}")
+        if not p.get("retailers"):
+            errors.append(f"{pid}: no retailers at all")
+            continue
+        prices = [r["price"] for r in p["retailers"]
+                  if isinstance(r.get("price"), (int, float)) and r["price"] > 0]
+        if not prices:
+            errors.append(f"{pid}: no price at all")
+        if not any(r.get("url") for r in p["retailers"]):
+            errors.append(f"{pid}: no retailer URL at all")
+        if not p.get("verdict_reason"):
+            errors.append(f"{pid}: missing verdict_reason")
+        if lowest_fresh(p) is None:
+            warnings.append(f"{pid}: no fresh in-stock price (page ships without price offers in JSON-LD)")
+        if not p.get("image"):
+            warnings.append(f"{pid}: no product image")
+    return errors, warnings
+
+STORE_LABELS = {
+    "jumia": "جوميا",
+    "amazon": "أمازون",
+    "noon": "نون",
+    "raneen": "رنين",
+    "aliexpress": "علي إكسبريس",
+}
+
+AR_MONTHS = {
+    "01": "يناير", "02": "فبراير", "03": "مارس", "04": "أبريل",
+    "05": "مايو", "06": "يونيو", "07": "يوليو", "08": "أغسطس",
+    "09": "سبتمبر", "10": "أكتوبر", "11": "نوفمبر", "12": "ديسمبر",
+}
+
+def ar_date(iso):
+    y, m, d = iso.split("-")
+    return f"{int(d)} {AR_MONTHS[m]} {y}"
+
+def lowest_fresh(p):
+    fresh = [r["price"] for r in p["retailers"]
+             if not r.get("stale") and r.get("in_stock", True)]
+    return min(fresh) if fresh else None
+
+def js_products(products):
+    out = []
+    for p in products:
+        prices = []
+        for r in p["retailers"]:
+            prices.append({
+                "store": STORE_LABELS.get(r["store"], r["store"]),
+                "price": r["price"],
+                "url": r.get("url"),
+                "buy": r.get("affiliate_url") or r.get("url"),
+                "stale": bool(r.get("stale")),
+                "inStock": bool(r.get("in_stock", True)),
+            })
+        out.append({
+            "id": p["id"], "cat": p["category"], "name": p["name"],
+            "spec": p.get("spec", ""), "image": p.get("image"),
+            "prices": prices, "verdict": p["verdict"],
+            "reason": p["verdict_reason"], "drop": bool(p.get("drop")),
+        })
+    return out
+
+def js_cats(data):
+    counts = {}
+    for p in data["products"]:
+        counts[p["category"]] = counts.get(p["category"], 0) + 1
+    cats = [{"id": "all", "label": "الكل"}]
+    for c in sorted(data["categories"], key=lambda x: x["sort"]):
+        if counts.get(c["id"]):
+            cats.append({"id": c["id"], "label": c["label"]})
+    return cats, counts
+
+def json_ld(products):
+    items = []
+    pos = 0
+    for p in products:
+        low = lowest_fresh(p)
+        if low is None:
+            continue
+        pos += 1
+        items.append({
+            "@type": "ListItem", "position": pos,
+            "item": {
+                "@type": "Product", "name": p["name"],
+                "description": p.get("spec", ""),
+                "offers": {
+                    "@type": "Offer", "priceCurrency": "EGP",
+                    "price": str(low),
+                    "availability": "https://schema.org/InStock",
+                },
+            },
+        })
+    return {"@context": "https://schema.org", "@type": "ItemList",
+            "name": "اشتري إمتى — منتجات بأسعار متفحصة في مصر",
+            "itemListElement": items}
+
+CSS = """<style>
+:root{
+  --bg:#f4f6f9; --surface:#ffffff; --surface-2:#e9edf3; --ink:#0a2540; --muted:#54687c;
+  --line:#d7dee8; --navy:#0a2540; --navy-strong:#071c31; --gold:#e8a90c; --gold-strong:#a8740a;
+  --gold-soft:#fdf3d7; --green:#0d7a4a; --green-soft:#e0f1e6; --amber:#a86f06; --amber-soft:#fbf0d3;
+  --hero-bg:#0a2540; --hero-ink:#ffffff; --hero-muted:#b9c7d8; --shadow:0 10px 30px rgba(10,37,64,.10);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#081826; --surface:#0e2a44; --surface-2:#14334f; --ink:#eef3f8; --muted:#9db2c6;
+    --line:#1f425f; --navy:#0a2540; --navy-strong:#06182c; --gold:#e8a90c; --gold-strong:#f0bc2e;
+    --gold-soft:#3a2f08; --green:#3ecf8e; --green-soft:#143527; --amber:#e5b34a; --amber-soft:#38300f;
+    --hero-bg:#06182c; --hero-ink:#ffffff; --hero-muted:#93a9bf; --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+button,input{font:inherit}
+a{color:var(--gold-strong)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.topbar{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand-mark{width:42px;height:42px;border-radius:12px;flex:none;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-family:"Cairo",sans-serif;font-weight:900;font-size:1.4rem}
+.brand-name{font-family:"Cairo",sans-serif;font-weight:800;font-size:1.3rem;line-height:1.15}
+.brand-name small{display:block;font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:500;font-size:.72rem;color:var(--muted)}
+.bell-wrap{position:relative;margin-inline-start:auto}
+.bell-top{position:relative;width:42px;height:42px;border-radius:12px;padding:0;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer;font-size:1.15rem}
+.bell-top:hover{border-color:var(--gold);color:var(--gold-strong)}
+.app-btn{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;background:var(--gold);color:#1a1206;font-weight:800;font-size:.9rem;padding:9px 14px;border-radius:12px;text-decoration:none;white-space:nowrap}
+.app-btn:hover{filter:brightness(1.07)}
+.bell-count{position:absolute;top:-6px;inset-inline-end:-6px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--gold);color:var(--navy);font-size:.72rem;font-weight:800;line-height:20px;text-align:center;border:2px solid var(--bg)}
+.bell-count.hide{display:none}
+.alerts-panel{position:absolute;top:calc(100% + 10px);inset-inline-end:0;width:340px;max-width:calc(100vw - 32px);z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:14px;display:none}
+.alerts-panel.open{display:block}
+.alerts-panel h3{margin:0 0 6px;font-family:"Cairo",sans-serif;font-size:1rem}
+.alerts-panel p{margin:0 0 8px;color:var(--muted);font-size:.85rem}
+.alert-item{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-top:1px solid var(--line);font-size:.9rem}
+.alert-item b{font-weight:700}
+.alert-item .rm{background:none;border:0;color:var(--muted);cursor:pointer;font-size:1rem;line-height:1}
+.hero{background:var(--hero-bg);color:var(--hero-ink);padding:38px 0 30px}
+.hero h1{font-family:"Cairo",sans-serif;font-weight:900;font-size:2.1rem;line-height:1.25;margin:0 0 8px}
+.hero h1 .gold{color:var(--gold)}
+.hero p.tagline{font-size:1.15rem;font-weight:700;color:var(--gold);margin:0 0 6px}
+.hero p.sub{color:var(--hero-muted);margin:0 0 18px;max-width:640px}
+.search-box{display:flex;gap:8px;max-width:640px}
+.search-box input{flex:1;border-radius:12px;border:1.5px solid transparent;padding:10px 14px;background:var(--surface);color:var(--ink);min-height:2.75rem}
+.search-box input:focus{outline:2px solid var(--gold)}
+.search-box button{border:0;border-radius:12px;background:var(--gold);color:var(--navy);font-weight:800;padding:10px 20px;cursor:pointer;min-height:2.75rem}
+.search-box button:hover{background:#cf9207}
+.hero-meta{margin-top:14px;font-size:.85rem;color:var(--hero-muted)}
+.hero-meta b{color:var(--gold)}
+.filters{padding:18px 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 16px;cursor:pointer;font-weight:700;font-size:.92rem}
+.chip:hover{border-color:var(--gold)}
+.chip.active{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip.active.gold{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.filters .sep{flex-basis:100%;height:0}
+.filters-label{font-weight:700;font-size:.9rem;color:var(--muted);margin-inline-end:2px}
+.results-count{margin:10px 0 0;color:var(--muted);font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;padding:14px 0 30px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:18px;display:flex;flex-direction:column;gap:10px}
+.card-img{width:100%;height:180px;object-fit:contain;background:var(--surface-2);border-radius:12px}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.cat{font-size:.75rem;font-weight:700;color:var(--muted);background:var(--surface-2);border-radius:999px;padding:3px 10px}
+.watch-btn{border:1.5px solid var(--line);background:var(--surface);border-radius:10px;width:36px;height:36px;cursor:pointer;font-size:1.05rem;line-height:1;flex:none}
+.watch-btn.on{border-color:var(--gold);background:var(--gold-soft)}
+.card h2{font-family:"Cairo",sans-serif;font-size:1.12rem;line-height:1.45;margin:0}
+.card .spec{color:var(--muted);font-size:.88rem;margin:0}
+.prices{display:flex;flex-direction:column;gap:6px;border-top:1px dashed var(--line);padding-top:10px}
+.price-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.95rem}
+.price-row .store{font-weight:600}
+.price-row .store a{color:inherit;text-decoration:none;border-bottom:1px dotted var(--gold-strong)}
+.price-row .store a:hover{color:var(--gold-strong)}
+.price-row .val{font-weight:800;white-space:nowrap}
+.price-row .val small{font-weight:500;color:var(--muted);font-size:.78rem}
+.badge-lowest{background:var(--gold);color:var(--navy);font-size:.7rem;font-weight:800;border-radius:999px;padding:2px 8px;margin-inline-start:6px;white-space:nowrap}
+.tag-stale{font-size:.72rem;color:var(--muted);font-weight:600}
+.buy-btn{display:inline-block;background:var(--gold);color:var(--navy);font-size:.78rem;font-weight:800;border-radius:999px;padding:3px 12px;margin-inline-start:6px;text-decoration:none;white-space:nowrap}
+.buy-btn:hover{filter:brightness(1.07)}
+.verdict{border-radius:12px;padding:10px 12px;font-size:.95rem}
+.verdict.buy{background:var(--green-soft);color:var(--green)}
+.verdict.wait{background:var(--amber-soft);color:var(--amber)}
+.verdict b{font-family:"Cairo",sans-serif}
+.verdict .why{display:block;font-size:.88rem;font-weight:500;margin-top:2px}
+.checked{font-size:.78rem;color:var(--muted);margin-top:auto}
+.details{margin:0;font-size:.88rem}
+.details a{text-decoration:none;font-weight:700}
+.details a:hover{text-decoration:underline}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0}
+.crumb{font-size:.88rem;color:var(--muted);margin:0 0 6px}
+.crumb a{color:var(--gold-strong);text-decoration:none}
+.related{margin:0 0 30px}
+.related h2{font-family:"Cairo",sans-serif;font-size:1.25rem;margin:0 0 10px}
+.related ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.related li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.related li a{text-decoration:none;color:var(--ink);font-weight:700}
+.related li a:hover{color:var(--gold-strong)}
+.related li span{display:block;color:var(--muted);font-size:.85rem}
+.prod-page{padding:22px 0 10px}
+.prod-page h1{font-family:"Cairo",sans-serif;font-size:1.6rem;line-height:1.4;margin:0 0 6px}
+.how{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:30px}
+.how h2{font-family:"Cairo",sans-serif;margin:0 0 12px;font-size:1.25rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.step b{display:block;font-family:"Cairo",sans-serif;margin-bottom:2px}
+.step b span{color:var(--gold-strong)}
+.step p{margin:0;color:var(--muted);font-size:.92rem}
+footer{background:var(--navy-strong);color:#c8d6e5;padding:26px 0 34px;font-size:.88rem}
+footer .wrap{display:flex;flex-direction:column;gap:8px}
+footer b{color:#fff;font-family:"Cairo",sans-serif}
+footer p{margin:0}
+@media (max-width:640px){.hero h1{font-size:1.6rem}.search-box{flex-direction:column}.search-box button{width:100%}}
+</style>"""
+
+JS = """<script>
+/* مولّد آليًا من products.json بواسطة build.py — لا تعدل الأسعار هنا، عدّل products.json ثم شغّل build.py.
+   stale:true = آخر سعر مسجل للمتجر (زحف قديم) وليس سعرًا حيًا مؤكدًا اليوم. */
+const CHECKED_ON = "__CHECKED_ON__";
+const PRODUCTS = __PRODUCTS_JSON__;
+const CATS = __CATS_JSON__;
+const VERDICTS = [
+  {id:"all", label:"كل الأحكام"},
+  {id:"buy", label:"اشتري دلوقتي"},
+  {id:"wait", label:"استنى"},
+  {id:"drop", label:"أكبر نزول في السعر"}
+];
+
+const fmt = n => n.toLocaleString("en-US");
+const lowestFresh = p => Math.min(...p.prices.filter(x => !x.stale && x.inStock !== false).map(x => x.price));
+
+let activeCat = "all", activeVerdict = "all", query = "";
+const ALERT_KEY = "ishtryemta_alerts_v1";
+const getAlerts = () => { try { return JSON.parse(localStorage.getItem(ALERT_KEY) || "[]"); } catch(e){ return []; } };
+const saveAlerts = a => localStorage.setItem(ALERT_KEY, JSON.stringify(a));
+
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+
+function buildFilters(){
+  const catBox = document.getElementById("catFilters");
+  catBox.querySelectorAll(".chip").forEach(el => el.remove());
+  CATS.forEach(c => {
+    const b = document.createElement("button");
+    b.className = "chip" + (c.id === activeCat ? " active" : "");
+    b.textContent = c.label + (c.id !== "all" ? " (" + PRODUCTS.filter(p => p.cat === c.id).length + ")" : " (" + PRODUCTS.length + ")");
+    b.onclick = () => { activeCat = c.id; buildFilters(); render(); };
+    catBox.appendChild(b);
+  });
+  const vBox = document.getElementById("verdictFilters");
+  vBox.querySelectorAll(".chip").forEach(el => el.remove());
+  VERDICTS.forEach(v => {
+    const b = document.createElement("button");
+    b.className = "chip gold" + (v.id === activeVerdict ? " active" : "");
+    b.textContent = v.label;
+    b.onclick = () => { activeVerdict = v.id; buildFilters(); render(); };
+    vBox.appendChild(b);
+  });
+}
+
+function render(){
+  const grid = document.getElementById("grid");
+  const alerts = getAlerts();
+  const q = query.trim();
+  const list = PRODUCTS.filter(p => {
+    if (activeCat !== "all" && p.cat !== activeCat) return false;
+    if (activeVerdict === "buy" && p.verdict !== "buy") return false;
+    if (activeVerdict === "wait" && p.verdict !== "wait") return false;
+    if (activeVerdict === "drop" && !p.drop) return false;
+    if (q && !(p.name + " " + p.spec + " " + p.prices.map(x => x.store).join(" ")).includes(q)) return false;
+    return true;
+  });
+  document.getElementById("resultsCount").textContent = list.length === PRODUCTS.length
+    ? "عرض " + list.length + " منتج — كل الأسعار بالجنيه المصري"
+    : "لقيت " + list.length + " منتج من أصل " + PRODUCTS.length;
+  if (!list.length){ grid.innerHTML = '<div class="empty">مفيش نتيجة مطابقة — جرّب كلمة تانية أو غيّر الفلتر.</div>'; return; }
+  grid.innerHTML = "";
+  list.forEach(p => {
+    const low = lowestFresh(p);
+    const card = document.createElement("article");
+    card.className = "card";
+    const catLabel = (CATS.find(c => c.id === p.cat) || {label:""}).label;
+    const watched = alerts.includes(p.id);
+    const imgHtml = p.image ? '<img class="card-img" src="' + esc(p.image) + '" alt="" loading="lazy" />' : "";
+    const priceRows = p.prices.map(x => {
+      const storeHtml = x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener nofollow">' + esc(x.store) + '</a>' : esc(x.store);
+      const isLow = (!x.stale && x.inStock !== false && x.price === low);
+      const badge = isLow ? '<span class="badge-lowest">أقل سعر</span>' : "";
+      const buyBtn = (isLow && x.buy) ? '<a class="buy-btn" href="' + esc(x.buy) + '" target="_blank" rel="noopener nofollow sponsored">اشتري 🛒</a>' : "";
+      const stale = x.stale ? ' <span class="tag-stale">(آخر ظهور)</span>' : "";
+      const oos = (x.inStock === false) ? ' <span class="tag-stale">(غير متوفر)</span>' : "";
+      return '<div class="price-row"><span class="store">' + storeHtml + stale + oos + '</span><span class="val">' + fmt(x.price) + ' <small>جنيه</small>' + badge + buyBtn + '</span></div>';
+    }).join("");
+    const v = p.verdict === "buy"
+      ? '<div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">' + esc(p.reason) + '</span></div>'
+      : '<div class="verdict wait"><b>⏳ استنى شوية</b><span class="why">' + esc(p.reason) + '</span></div>';
+    card.innerHTML =
+      imgHtml +
+      '<div class="card-top"><span class="cat">' + esc(catLabel) + '</span>' +
+      '<button class="watch-btn' + (watched ? " on" : "") + '" data-id="' + esc(p.id) + '" title="نبّهني لو السعر نزل" aria-label="تنبيه سعر">🔔</button></div>' +
+      '<h2>' + esc(p.name) + '</h2><p class="spec">' + esc(p.spec) + '</p>' +
+      '<div class="prices">' + priceRows + '</div>' + v +
+      '<p class="details"><a href="products/' + esc(p.id) + '.html">شوف التفاصيل والأسعار الكاملة ←</a></p>' +
+      '<p class="checked">اتفحص يوم ' + CHECKED_ON + ' • الأسعار بتتغير بسرعة</p>';
+    grid.appendChild(card);
+  });
+  grid.querySelectorAll(".watch-btn").forEach(btn => {
+    btn.onclick = () => {
+      const id = btn.dataset.id;
+      let a = getAlerts();
+      if (a.includes(id)) a = a.filter(x => x !== id); else a.push(id);
+      saveAlerts(a);
+      render(); updateBell();
+    };
+  });
+}
+
+function updateBell(){
+  const a = getAlerts();
+  const count = document.getElementById("bellCount");
+  count.textContent = a.length;
+  count.classList.toggle("hide", a.length === 0);
+  const list = document.getElementById("alertsList");
+  if (!a.length){ list.innerHTML = "<p>لسه مفيش منتجات متتابعة — دوس على الجرس 🔔 في أي منتج عشان نتابع سعره.</p>"; return; }
+  list.innerHTML = a.map(id => {
+    const p = PRODUCTS.find(x => x.id === id);
+    if (!p) return "";
+    const low = lowestFresh(p);
+    const lowTxt = isFinite(low) ? fmt(low) + " جنيه" : "لا يوجد سعر حي حالي";
+    return '<div class="alert-item"><span><b>' + esc(p.name) + '</b><br>أقل سعر حالي: ' + lowTxt + '</span><button class="rm" data-id="' + esc(id) + '" aria-label="إزالة">✕</button></div>';
+  }).join("");
+  list.querySelectorAll(".rm").forEach(b => {
+    b.onclick = () => { saveAlerts(getAlerts().filter(x => x !== b.dataset.id)); render(); updateBell(); };
+  });
+}
+
+document.getElementById("bellBtn").onclick = () => {
+  document.getElementById("alertsPanel").classList.toggle("open");
+};
+document.addEventListener("click", e => {
+  if (!e.target.closest(".bell-wrap")) document.getElementById("alertsPanel").classList.remove("open");
+});
+const doSearch = () => { query = document.getElementById("searchInput").value; render(); };
+document.getElementById("searchBtn").onclick = doSearch;
+document.getElementById("searchInput").addEventListener("input", doSearch);
+
+document.getElementById("totalCount").textContent = PRODUCTS.length;
+// Deep link: ?cat=<category id> preselects the category filter (used by product pages).
+const _params = new URLSearchParams(location.search);
+const _catParam = _params.get("cat");
+if (_catParam && CATS.some(c => c.id === _catParam)) { activeCat = _catParam; }
+buildFilters();
+render();
+updateBell();
+</script>"""
+
+HTML_TEMPLATE = """<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="__DESC__" />
+<meta name="keywords" content="__KEYWORDS__" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="__SITE__" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ar_EG" />
+<meta property="og:site_name" content="اشتري إمتى" />
+<meta property="og:title" content="اشتري إمتى | مقارنة أسعار كل حاجة في مصر — أرخص سعر" />
+<meta property="og:description" content="__DESC__" />
+<meta property="og:url" content="__SITE__" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="اشتري إمتى | مقارنة أسعار كل حاجة في مصر — أرخص سعر" />
+<meta name="twitter:description" content="__DESC__" />
+<meta name="mitgo-verification" content="84295fd1-ceb0-4038-a4b8-a4fc69963697" />
+<title>اشتري إمتى | مقارنة أسعار كل حاجة في مصر — أرخص سعر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+__JSONLD__
+</script>
+__GA4__
+__CSS__
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#">
+      <span class="brand-mark">؟</span>
+      <span class="brand-name">اشتري إمتى<small>دليلك لأسعار مصر — قارن قبل ما تدفع</small></span>
+    </a>
+    <a class="app-btn" href="https://github.com/Aboyehea/ishtryemta/raw/main/Ishtryemta_App_v7.apk" download>⬇ نزل التطبيق</a>
+    <div class="bell-wrap">
+      <button class="bell-top" id="bellBtn" title="تنبيهات الأسعار" aria-label="تنبيهات الأسعار">🔔<span class="bell-count hide" id="bellCount">0</span></button>
+      <div class="alerts-panel" id="alertsPanel">
+        <h3>تنبيهات الأسعار بتاعتك</h3>
+        <p>هننبهك هنا لما سعر منتج من اللي بتتابعهم ينزل. التنبيهات بتتحفظ على جهازك.</p>
+        <div id="alertsList"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>اشتري <span class="gold">إمتى؟</span> — أرخص سعر في مصر قبل ما تدفع</h1>
+    <p class="tagline">إحنا مش هنبيع لك المنتج — إحنا هنقولك تشتري إمتى</p>
+    <p class="sub">بندور لك على أرخص سعر لأي حاجة في مصر — موبايلات، أجهزة كهربائية، ملابس، أحذية، ساعات، تجميل، عطور، لابتوبات، وكل اللي تحتاجه — بين أمازون وجوميا ونون ورنين، ونقارن سعر نفس المنتج في كل متجر، وبعدين نديك حكم صريح مبني على اتجاه السعر: اشتري دلوقتي ولا استنى شوية.</p>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="دوّر على أي حاجة… مثال: ريدمي، كاسيو، عطر، لابتوب" aria-label="بحث" />
+      <button id="searchBtn" type="button">دوّر</button>
+    </div>
+    <p class="hero-meta">📦 <b id="totalCount">__TOTAL__</b> منتج حقيقي بأسعار متفحصة • آخر تحديث للأسعار: <b>__UPDATED_AR__</b></p>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="filters" id="catFilters" role="group" aria-label="التصنيفات"></div>
+  <div class="filters" id="verdictFilters" role="group" aria-label="الحكم">
+    <span class="filters-label">الحكم:</span>
+  </div>
+  <p class="results-count" id="resultsCount"></p>
+  <div class="grid" id="grid"></div>
+
+  <section class="how">
+    <h2>إزاي بيطلع الحكم؟</h2>
+    <div class="steps">
+      <div class="step"><b><span>1.</span> بنقارن الأسعار</b><p>بنجيب سعر نفس المنتج من أكتر من متجر في مصر ونحط أقل سعر قدامك.</p></div>
+      <div class="step"><b><span>2.</span> بنشوف اتجاه السعر</b><p>لو السعر نازل عن الشهر اللي فات أو في عرض حقيقي، الحكم بيكون «اشتري دلوقتي».</p></div>
+      <div class="step"><b><span>3.</span> بنقولك استنى لما يستاهل</b><p>لو السعر طالع أو في فرق كبير بين المتاجر، بنقولك استنى أو راجع المتجر الأرخص قبل ما تدفع.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>اشتري إمتى</b> — دليل أسعار مستقل لمساعدتك تاخد قرار الشراء الصح.</p>
+    <p>الأسعار اتفحصت يوم __UPDATED_AR__ من المتاجر المذكورة، وبتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء، وتأكد من الموديل والبائع والضمان قبل ما تدفع. الأسعار المعلمة «آخر ظهور» هي آخر سعر مسجل للمتجر ده وممكن يكون اتغير.</p>
+    <p>روابط تسوق — قد نربح عمولة بدون زيادة عليك.</p>
+  </div>
+</footer>
+
+__JS__
+</body>
+</html>
+"""
+
+PRODUCT_TEMPLATE = """<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="__DESC__" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="__CANONICAL__" />
+<meta property="og:type" content="product" />
+<meta property="og:locale" content="ar_EG" />
+<meta property="og:site_name" content="اشتري إمتى" />
+<meta property="og:title" content="__TITLE__" />
+<meta property="og:description" content="__DESC__" />
+<meta property="og:url" content="__CANONICAL__" />
+__OG_IMAGE__
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="__TITLE__" />
+<meta name="twitter:description" content="__DESC__" />
+<title>__TITLE__</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+__JSONLD__
+</script>
+__GA4__
+__CSS__
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">؟</span>
+      <span class="brand-name">اشتري إمتى<small>دليلك لأسعار مصر — قارن قبل ما تدفع</small></span>
+    </a>
+  </div>
+</header>
+<main class="wrap prod-page">
+  <p class="crumb"><a href="../index.html">الرئيسية</a> / <a href="../index.html?cat=__CAT__">__CAT_LABEL__</a> / __NAME__</p>
+  <h1>__NAME__</h1>
+  <p class="spec">__SPEC__</p>
+  __IMG__
+  <div class="prices" style="max-width:640px">__PRICE_ROWS__</div>
+  __VERDICT__
+  <p class="checked">اتفحص يوم __UPDATED_AR__ • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>
+  <section class="related">
+    <h2>منتجات مشابهة</h2>
+    __RELATED__
+  </section>
+  <p><a href="../index.html?cat=__CAT__">← شوف كل __CAT_LABEL__</a> | <a href="../index.html">← رجوع للمتجر</a></p>
+</main>
+<footer>
+  <div class="wrap">
+    <p><b>اشتري إمتى</b> — دليل أسعار مستقل لمساعدتك تاخد قرار الشراء الصح.</p>
+    <p>روابط تسوق — قد نربح عمولة بدون زيادة عليك.</p>
+  </div>
+</footer>
+</body>
+</html>
+"""
+
+def main():
+    with open(DATA, encoding="utf-8") as f:
+        data = json.load(f)
+    products = data["products"]
+    cats, counts = js_cats(data)
+    updated = data["meta"]["updated"]
+    updated_ar = ar_date(updated)
+    ga4_id = load_ga4_id()
+    ga4 = ga4_snippet(ga4_id)
+
+    # AUTO-SEO GUARD: fail loudly on missing title/description/price/URL.
+    errors, warnings = validate(data)
+    for w in warnings:
+        print(f"WARNING: {w}")
+    if errors:
+        print("SEO VALIDATION FAILED — build aborted, no files written:")
+        for e in errors:
+            print(f"  ERROR: {e}")
+        sys.exit(1)
+
+    desc = ("قارن أسعار كل حاجة في مصر بين أمازون وجوميا ونون ورنين — موبايلات، أجهزة كهربائية، "
+            "ملابس، أحذية، ساعات، تجميل، عطور، لابتوبات — واعرف أرخص سعر قبل ما تدفع، "
+            "وحكم صريح: اشتري دلوقتي ولا استنى.")
+    kw_parts = ["اشتري إمتى", "مقارنة أسعار", "أرخص سعر في مصر"]
+    for c in sorted(data["categories"], key=lambda x: x["sort"]):
+        if counts.get(c["id"]):
+            kw_parts.append("أسعار " + c["label"] + " في مصر")
+    for p in products[:8]:
+        kw_parts.append("سعر " + p["name"].split("—")[0].strip())
+    keywords = ", ".join(kw_parts)
+
+    js = (JS.replace("__CHECKED_ON__", updated)
+            .replace("__PRODUCTS_JSON__", json.dumps(js_products(products), ensure_ascii=False))
+            .replace("__CATS_JSON__", json.dumps(cats, ensure_ascii=False)))
+
+    html_out = (HTML_TEMPLATE
+                .replace("__DESC__", html.escape(desc, quote=True))
+                .replace("__KEYWORDS__", html.escape(keywords, quote=True))
+                .replace("__SITE__", SITE)
+                .replace("__JSONLD__", json.dumps(json_ld(products), ensure_ascii=False, indent=2))
+                .replace("__GA4__", ga4)
+                .replace("__CSS__", CSS)
+                .replace("__TOTAL__", str(len(products)))
+                .replace("__UPDATED_AR__", updated_ar)
+                .replace("__JS__", js))
+    with open(OUT_HTML, "w", encoding="utf-8") as f:
+        f.write(html_out)
+
+    # ---- Per-product pages: unique SEO title/description + Product JSON-LD each.
+    # Internal linking: card -> product page; product page -> category (?cat=) + related.
+    cat_label = {c["id"]: c["label"] for c in data["categories"]}
+    by_cat = {}
+    for p in products:
+        by_cat.setdefault(p["category"], []).append(p)
+    os.makedirs(PRODUCTS_DIR, exist_ok=True)
+    # Remove stale generated pages (only files build.py owns in products/).
+    for fn in os.listdir(PRODUCTS_DIR):
+        if fn.endswith(".html") and fn[:-5] not in {p["id"] for p in products}:
+            os.remove(os.path.join(PRODUCTS_DIR, fn))
+    for p in products:
+        low = lowest_fresh(p)
+        low_store_label = ""
+        low_buy = None
+        if low is not None:
+            lr = next((r for r in p["retailers"]
+                       if not r.get("stale") and r.get("in_stock", True)
+                       and r["price"] == low), None)
+            if lr is not None:
+                low_store_label = STORE_LABELS.get(lr["store"], lr["store"])
+                low_buy = lr.get("affiliate_url") or lr.get("url")
+        title = product_seo_title(p, low)
+        pdesc = product_seo_desc(p, low, low_store_label)
+        canonical = SITE + f"products/{p['id']}.html"
+        # Product JSON-LD: offers only when a fresh in-stock price exists.
+        ld_product = {"@context": "https://schema.org", "@type": "Product",
+                      "name": p["name"], "description": p.get("spec", "")}
+        brand = brand_of(p["name"])
+        if brand:
+            ld_product["brand"] = {"@type": "Brand", "name": brand}
+        if p.get("image"):
+            ld_product["image"] = p["image"]
+        if low is not None:
+            ld_product["offers"] = {"@type": "Offer", "priceCurrency": "EGP",
+                                    "price": str(low),
+                                    "availability": "https://schema.org/InStock",
+                                    "url": low_buy or canonical}
+        price_rows = []
+        for r in p["retailers"]:
+            label = STORE_LABELS.get(r["store"], r["store"])
+            store_html = (f'<a href="{html.escape(r["url"], quote=True)}" target="_blank" rel="noopener nofollow">{html.escape(label)}</a>'
+                          if r.get("url") else html.escape(label))
+            is_low = (low is not None and not r.get("stale") and r.get("in_stock", True)
+                      and r["price"] == low)
+            badge = '<span class="badge-lowest">أقل سعر</span>' if is_low else ""
+            buy = r.get("affiliate_url") or r.get("url")
+            buy_btn = (f'<a class="buy-btn" href="{html.escape(buy, quote=True)}" target="_blank" rel="noopener nofollow sponsored">اشتري 🛒</a>'
+                       if is_low and buy else "")
+            stale = ' <span class="tag-stale">(آخر ظهور)</span>' if r.get("stale") else ""
+            oos = ' <span class="tag-stale">(غير متوفر)</span>' if r.get("in_stock") is False else ""
+            price_rows.append(
+                f'<div class="price-row"><span class="store">{store_html}{stale}{oos}</span>'
+                f'<span class="val">{r["price"]:,} <small>جنيه</small>{badge}{buy_btn}</span></div>')
+        verdict = (f'<div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>'
+                   if p["verdict"] == "buy" else
+                   f'<div class="verdict wait"><b>⏳ استنى شوية</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>')
+        related = [q for q in by_cat.get(p["category"], []) if q["id"] != p["id"]][:4]
+        if related:
+            rel_html = "<ul>" + "".join(
+                f'<li><a href="{q["id"]}.html">{html.escape(q["name"])}</a>'
+                f'<span>{html.escape(q.get("spec", ""))}</span></li>' for q in related) + "</ul>"
+        else:
+            rel_html = f'<p>شوف كل <a href="../index.html?cat={p["category"]}">{html.escape(cat_label.get(p["category"], ""))}</a>.</p>'
+        img_html = (f'<img class="card-img" style="max-width:480px" src="{html.escape(p["image"], quote=True)}" alt="" loading="lazy" />'
+                    if p.get("image") else "")
+        og_image = (f'<meta property="og:image" content="{html.escape(p["image"], quote=True)}" />'
+                    if p.get("image") else "")
+        page = (PRODUCT_TEMPLATE
+                .replace("__TITLE__", html.escape(title, quote=True))
+                .replace("__DESC__", html.escape(pdesc, quote=True))
+                .replace("__CANONICAL__", canonical)
+                .replace("__OG_IMAGE__", og_image)
+                .replace("__JSONLD__", json.dumps(ld_product, ensure_ascii=False, indent=2))
+                .replace("__GA4__", ga4)
+                .replace("__CSS__", CSS)
+                .replace("__CAT__", p["category"])
+                .replace("__CAT_LABEL__", html.escape(cat_label.get(p["category"], "")))
+                .replace("__NAME__", html.escape(p["name"]))
+                .replace("__SPEC__", html.escape(p.get("spec", "")))
+                .replace("__IMG__", img_html)
+                .replace("__PRICE_ROWS__", "".join(price_rows))
+                .replace("__VERDICT__", verdict)
+                .replace("__RELATED__", rel_html)
+                .replace("__UPDATED_AR__", updated_ar))
+        with open(os.path.join(PRODUCTS_DIR, p["id"] + ".html"), "w", encoding="utf-8") as f:
+            f.write(page)
+
+    # ---- Sitemap: homepage + every product page (regenerated every build).
+    sitemap_urls = [(SITE, updated, "daily", "1.0")]
+    for p in products:
+        sitemap_urls.append((SITE + f"products/{p['id']}.html", updated, "weekly", "0.8"))
+    sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+               + "".join(
+                   f'  <url>\n    <loc>{loc}</loc>\n    <lastmod>{lm}</lastmod>\n'
+                   f'    <changefreq>{cf}</changefreq>\n    <priority>{pr}</priority>\n  </url>\n'
+                   for loc, lm, cf, pr in sitemap_urls)
+               + '</urlset>\n')
+    with open(OUT_SITEMAP, "w", encoding="utf-8") as f:
+        f.write(sitemap)
+
+    # ---- robots.txt (build.py only ever writes these files; it never deletes
+    # unknown root files such as google*.html Search Console verification files).
+    robots = ("User-agent: *\nAllow: /\n\n"
+              f"Sitemap: {SITE}sitemap.xml\n")
+    with open(OUT_ROBOTS, "w", encoding="utf-8") as f:
+        f.write(robots)
+
+    print(f"OK: {len(products)} products, {len(cats)-1} categories with products, "
+          f"{len(products)} product pages -> {OUT_HTML} ({len(html_out)} bytes)"
+          + (f" [GA4 {ga4_id}]" if ga4_id else " [no GA4]"))
+
+if __name__ == "__main__":
+    main()
