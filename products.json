@@ -150,9 +150,9 @@
     },
     {
       "category": "phones",
-      "drop": false,
+      "drop": true,
       "id": "galaxy-a17",
-      "image": null,
+      "image": "https://f.nooncdn.com/p/pzsku/ZDCCD849DD0EE53D33027Z/45/_/1774535657/e99b181e-6424-412c-9119-7a835125c506.jpg?width=800",
       "name": "سامسونج جالاكسي A17 (4G) — 8 جيجا رام + 256 جيجا",
       "retailers": [
         {
@@ -169,7 +169,7 @@
           "deep_link_todo": true,
           "in_stock": true,
           "last_checked": "2026-12-04",
-          "price": 16999,
+          "price": 16750,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/galaxy-a17-dual-sim-4g-8gb-256gb-black-samsung-mpg3968961.html"
@@ -179,7 +179,7 @@
           "custom_link_todo": true,
           "in_stock": true,
           "last_checked": "2026-12-04",
-          "price": 16950,
+          "price": 16699,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-gray-8gb-ram-256gb-middle-east-version/N70214274V/p/?o=dc70b4c5afeb136c"
@@ -187,7 +187,7 @@
       ],
       "spec": "نسخة LTE • شاشة Super AMOLED",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر حالي على نون 16,950، والفرق مع جوميا 49 جنيه بس"
+      "verdict_reason": "نزل من 16,950 لـ 16,699 — وفّرت 251 جنيه"
     },
     {
       "category": "phones",
@@ -222,20 +222,21 @@
     },
     {
       "category": "phones",
-      "drop": false,
+      "drop": true,
       "id": "realme-c85-pro",
-      "image": null,
+      "image": "https://f.nooncdn.com/p/pzsku/ZC74C24C6576B689F03CCZ/45/_/1779345616/b7f162ef-8e79-4b0b-9e1e-baead8212206.jpg?width=800",
       "name": "ريلمي C85 برو — 8 جيجا رام + 256 جيجا",
       "retailers": [
         {
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
-          "in_stock": true,
+          "in_stock": false,
           "last_checked": "2026-12-04",
           "price": 16699,
           "stale": false,
           "store": "jumia",
-          "url": "https://www.jumia.com.eg/c85-pro-dual-sim-4g-8gb-256gb-parrot-purple-realme-mpg3967236.html"
+          "url": "https://www.jumia.com.eg/c85-pro-dual-sim-4g-8gb-256gb-parrot-purple-realme-mpg3967236.html",
+          "broken": true
         },
         {
           "affiliate_url": null,
@@ -251,15 +252,15 @@
           "custom_link_todo": true,
           "in_stock": true,
           "last_checked": "2026-12-04",
-          "price": 17205,
-          "stale": true,
+          "price": 16900,
+          "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/?o=fe1244a5601ce9cb"
         }
       ],
       "spec": "بطارية كبيرة • مقاومة الماء والغبار",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر حالي على جوميا 16,699"
+      "verdict_reason": "أقل سعر حالي على نون 16,900 بعد ما نزل من 17,205 — رابط جوميا اتكسر والمنتج مش موجود على جوميا"
     },
     {
       "category": "phones",
@@ -369,7 +370,7 @@
       "category": "phones",
       "drop": false,
       "id": "galaxy-a36",
-      "image": null,
+      "image": "https://f.nooncdn.com/p/pzsku/ZF8497F284E09C47F72EEZ/45/_/1772091241/70e46c9f-e3d1-45c4-a722-6fe7a29d8da2.jpg?width=800",
       "name": "سامسونج جالاكسي A36 (5G) — 8 جيجا رام + 256 جيجا",
       "retailers": [
         {
@@ -377,7 +378,7 @@
           "custom_link_todo": true,
           "in_stock": true,
           "last_checked": "2026-12-04",
-          "price": 21499,
+          "price": 20999,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/galaxy-a36-5g-dual-sim-awesome-black-8gb-ram-256gb-middle-east-version/N70158922V/p/"
@@ -396,15 +397,16 @@
           "price": 21619,
           "url": "https://www.jumia.com.eg/samsung-galaxy-a36-dual-sim-5g-8gb-256gb-awesome-black-135203868.html",
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-          "in_stock": true,
+          "in_stock": false,
           "stale": false,
           "last_checked": "2026-12-04",
-          "deep_link_todo": true
+          "deep_link_todo": true,
+          "broken": true
         }
       ],
       "spec": "بطارية 5,000 • تحديثات نظام 6 سنين",
       "verdict": "wait",
-      "verdict_reason": "السعر في أعلى نطاقه (21,499) بعد ما كان حوالين 19,300 في نهاية نوفمبر — استنى عرض"
+      "verdict_reason": "نزل على نون لـ 20,999 من 21,499، بس لسه أعلى من ~19,300 في نهاية نوفمبر — استنى عرض؛ رابط جوميا اتكسر"
     },
     {
       "category": "big",
@@ -438,7 +440,7 @@
     },
     {
       "category": "big",
-      "drop": false,
+      "drop": true,
       "id": "fresh-cooker-jumbo",
       "image": null,
       "name": "بوتاجاز فريش جامبو ستار — 5 شعلة، 60×90 سم",
@@ -448,7 +450,7 @@
           "deep_link_todo": true,
           "in_stock": true,
           "last_checked": "2026-12-04",
-          "price": 11086,
+          "price": 10877,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/fresh-jumbo-star-gas-cooker-5-burners-90-cm-black-20798-134530951.html"
@@ -465,7 +467,7 @@
       ],
       "spec": "أمان فرن وشواية • موديل 20798 / 20584",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح حاليًا على جوميا في عروض بلاك فرايداي"
+      "verdict_reason": "نزل من 11,086 لـ 10,877 — وفّرت 209 جنيه"
     },
     {
       "category": "big",
@@ -477,7 +479,7 @@
         {
           "affiliate_url": null,
           "custom_link_todo": true,
-          "in_stock": true,
+          "in_stock": false,
           "last_checked": "2026-12-04",
           "price": 18999,
           "stale": false,
@@ -496,7 +498,7 @@
       ],
       "spec": "ديجيتال • موتور انفرتر • 2 باب",
       "verdict": "buy",
-      "verdict_reason": "نزلت من 21,749 في نوفمبر لـ 18,999 — وفّرت 2,750 جنيه"
+      "verdict_reason": "نون خلصت من المخزون — أقل سعر متاح حاليًا على رنين 19,039"
     },
     {
       "category": "big",
@@ -510,7 +512,7 @@
           "custom_link_todo": true,
           "in_stock": true,
           "last_checked": "2026-12-04",
-          "price": 21999,
+          "price": 21970,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/no-frost-refrigerator-369-liters-14-feet-fnt-br400kb-black/N52080791A/p/?o=ed7552fb20b6abcc"
@@ -520,7 +522,7 @@
           "deep_link_todo": true,
           "in_stock": true,
           "last_checked": "2026-12-04",
-          "price": 23650,
+          "price": 24999,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/fresh-fresh-refrigerator-369-liters-black-fnt-b400-kb-134989838.html"
@@ -528,7 +530,7 @@
       ],
       "spec": "نوفروست • أسود • 2 باب",
       "verdict": "wait",
-      "verdict_reason": "السعر طلع من 19,699 لـ 21,999 على نون — استنى نزول"
+      "verdict_reason": "نون 21,970 (نزل 29 جنيه بس) ولسه أعلى بكتير من 19,699 — استنى نزول؛ جوميا طلع لـ 24,999"
     },
     {
       "category": "big",
