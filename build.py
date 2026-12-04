@@ -132,7 +132,31 @@ def lowest_fresh(p):
              if not r.get("stale") and r.get("in_stock", True)]
     return min(fresh) if fresh else None
 
-def js_products(products):
+def load_history():
+    """price_history.json: {product_id: [{date, lowest}, ...]}. Missing file = no baselines."""
+    try:
+        with open(os.path.join(HERE, "price_history.json"), encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+def drop_pct_for(pid, current_low, history):
+    """% drop of the current fresh lowest vs the OLDEST November baseline.
+    No November baseline, no fresh price, or no drop -> 0. Never invented:
+    the baseline is the earliest November point only (a later stale crawl
+    point must never be used as the baseline)."""
+    entries = history.get(pid) or []
+    nov = sorted((e for e in entries
+                  if isinstance(e.get("date"), str) and e["date"].startswith("2026-11")),
+                 key=lambda e: e["date"])
+    if not nov or current_low is None:
+        return 0
+    base = nov[0].get("lowest")
+    if not isinstance(base, (int, float)) or base <= 0 or current_low >= base:
+        return 0
+    return round((base - current_low) / base * 100, 1)
+
+def js_products(products, history):
     out = []
     for p in products:
         prices = []
@@ -150,6 +174,8 @@ def js_products(products):
             "spec": p.get("spec", ""), "image": p.get("image"),
             "prices": prices, "verdict": p["verdict"],
             "reason": p["verdict_reason"], "drop": bool(p.get("drop")),
+            "dropPct": drop_pct_for(p["id"], lowest_fresh(p), history),
+            "brand": brand_of(p["name"]),
         })
     return out
 
@@ -240,16 +266,20 @@ a{color:var(--gold-strong)}
 .search-box input:focus{outline:2px solid var(--gold)}
 .search-box button{border:0;border-radius:12px;background:var(--gold);color:var(--navy);font-weight:800;padding:10px 20px;cursor:pointer;min-height:2.75rem}
 .search-box button:hover{background:#cf9207}
-.hero-meta{margin-top:14px;font-size:.85rem;color:var(--hero-muted)}
-.hero-meta b{color:var(--gold)}
 .filters{padding:18px 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .chip{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 16px;cursor:pointer;font-weight:700;font-size:.92rem}
 .chip:hover{border-color:var(--gold)}
-.chip.active{background:var(--navy);border-color:var(--navy);color:#fff}
-.chip.active.gold{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+/* Active selection: unmistakable in light AND dark mode — strong gold fill, dark navy text, ✓ prefix, shadow. Explicit hex colors so both themes render identically. */
+.chip.active,.chip.active.gold{background:#e8a90c;border-color:#c98f05;color:#0a2540;font-weight:800;box-shadow:0 2px 12px rgba(232,169,12,.45)}
+.chip.active::before{content:"✓ "}
 .filters .sep{flex-basis:100%;height:0}
 .filters-label{font-weight:700;font-size:.9rem;color:var(--muted);margin-inline-end:2px}
 .results-count{margin:10px 0 0;color:var(--muted);font-size:.9rem}
+/* Sort control: a native dropdown, visually distinct from the filter chips — always gold-filled, navy bold text, so it reads as a sort control, not a filter. Explicit colors = identical in light and dark mode. */
+.sort-row{align-items:center}
+.sort-label{font-size:1rem;color:var(--ink)}
+#sortSelect{background:#e8a90c;color:#0a2540;border:2px solid #c98f05;border-radius:12px;padding:8px 12px;font-weight:800;cursor:pointer;box-shadow:0 2px 10px rgba(232,169,12,.35);max-width:100%}
+#sortSelect:focus{outline:2px solid var(--gold-strong);outline-offset:1px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;padding:14px 0 30px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:18px;display:flex;flex-direction:column;gap:10px}
 .card-img{width:100%;height:180px;object-fit:contain;background:var(--surface-2);border-radius:12px}
@@ -280,6 +310,10 @@ a{color:var(--gold-strong)}
 .details a{text-decoration:none;font-weight:700}
 .details a:hover{text-decoration:underline}
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0}
+/* Live results (Worker) + retailer fallback buttons — shown only while searching. */
+.live-title{font-family:"Cairo",sans-serif;font-size:1.25rem;margin:6px 0 4px}
+.fallback-btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:6px 0 18px}
+.fallback-btns .chip{text-decoration:none}
 .crumb{font-size:.88rem;color:var(--muted);margin:0 0 6px}
 .crumb a{color:var(--gold-strong);text-decoration:none}
 .related{margin:0 0 30px}
@@ -313,12 +347,36 @@ const CATS = __CATS_JSON__;
 const VERDICTS = [
   {id:"all", label:"كل الأحكام"},
   {id:"buy", label:"اشتري دلوقتي"},
-  {id:"wait", label:"استنى"},
-  {id:"drop", label:"أكبر نزول في السعر"}
+  {id:"wait", label:"استنى"}
 ];
+/* Sort is a SORT, not a filter: it only reorders, never hides products. */
+let sortMode = "default"; // default | drop | low | high
+const SORT_LABELS = {default:"الافتراضي", drop:"أكبر نزول في السعر", low:"أقل سعر أولاً", high:"أعلى سعر أولاً"};
+
+/* Live search (Cloudflare Worker ishtryemta-live): called only when the local
+   catalog has few/no hits, so no visitor search ever ends empty. */
+const WORKER_URL = "https://ishtryemta-live.ishtryemta.workers.dev";
+/* Noon affiliate tracking — VERIFIED live 2026-12-05 01:24: identical params on
+   every generated Noon affiliate link (custom product link + UAE/KSA homepages). */
+const NOON_UTM = "utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L";
+const AMAZON_TAG = "ishtryemta-20";
+/* Noon search URL pattern is the one the Worker itself uses (worker/ishtryemta-live.js). */
+function noonSearchUrl(q){ return "https://www.noon.com/egypt-en/search/?q=" + encodeURIComponent(q) + "&" + NOON_UTM; }
+function amazonSearchUrl(q){ return "https://www.amazon.eg/s?k=" + encodeURIComponent(q) + "&tag=" + AMAZON_TAG; }
 
 const fmt = n => n.toLocaleString("en-US");
 const lowestFresh = p => Math.min(...p.prices.filter(x => !x.stale && x.inStock !== false).map(x => x.price));
+
+/* Arabic-normalized search: أ/إ/آ/ٱ→ا، ة→ه، ى→ي، strip diacritics + tatweel, collapse spaces. */
+function normAr(s){
+  return String(s).toLowerCase().replace(/[أإآٱ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي")
+    .replace(/[\\u064B-\\u0655\\u0640]/g,"").replace(/\\s+/g," ").trim();
+}
+function searchHay(p){
+  const catLabel = (CATS.find(c => c.id === p.cat) || {label:""}).label;
+  return normAr([p.name, p.spec, catLabel, p.brand || "", p.prices.map(x => x.store).join(" ")].join(" "));
+}
+PRODUCTS.forEach(p => { p._hay = searchHay(p); p._tokens = p._hay.split(/[\\s\\-–—\\/().,،:؛]+/).filter(Boolean); });
 
 let activeCat = "all", activeVerdict = "all", query = "";
 const ALERT_KEY = "ishtryemta_alerts_v1";
@@ -333,6 +391,7 @@ function buildFilters(){
   CATS.forEach(c => {
     const b = document.createElement("button");
     b.className = "chip" + (c.id === activeCat ? " active" : "");
+    b.setAttribute("aria-pressed", c.id === activeCat ? "true" : "false");
     b.textContent = c.label + (c.id !== "all" ? " (" + PRODUCTS.filter(p => p.cat === c.id).length + ")" : " (" + PRODUCTS.length + ")");
     b.onclick = () => { activeCat = c.id; buildFilters(); render(); };
     catBox.appendChild(b);
@@ -342,6 +401,7 @@ function buildFilters(){
   VERDICTS.forEach(v => {
     const b = document.createElement("button");
     b.className = "chip gold" + (v.id === activeVerdict ? " active" : "");
+    b.setAttribute("aria-pressed", v.id === activeVerdict ? "true" : "false");
     b.textContent = v.label;
     b.onclick = () => { activeVerdict = v.id; buildFilters(); render(); };
     vBox.appendChild(b);
@@ -351,19 +411,31 @@ function buildFilters(){
 function render(){
   const grid = document.getElementById("grid");
   const alerts = getAlerts();
-  const q = query.trim();
+  const qWords = normAr(query).split(" ").filter(Boolean);
   const list = PRODUCTS.filter(p => {
     if (activeCat !== "all" && p.cat !== activeCat) return false;
     if (activeVerdict === "buy" && p.verdict !== "buy") return false;
     if (activeVerdict === "wait" && p.verdict !== "wait") return false;
-    if (activeVerdict === "drop" && !p.drop) return false;
-    if (q && !(p.name + " " + p.spec + " " + p.prices.map(x => x.store).join(" ")).includes(q)) return false;
+    /* Flexible search: EVERY query word must be a PREFIX of some token in the
+       normalized searchable text (name + spec + Arabic category + brand + stores).
+       Prefix-of-token (not substring) so "1500 وات" finds the heaters but not a
+       watch whose model merely contains "1500" and "سنوات". */
+    if (qWords.length && !qWords.every(w => p._tokens.some(t => t.startsWith(w)))) return false;
     return true;
   });
+  /* Sort NEVER hides products — it only reorders the filtered list. */
+  const lowVal = p => { const v = lowestFresh(p); return isFinite(v) ? v : null; };
+  const nullsLast = (x, y, cmp) => {
+    if (x === null && y === null) return 0; if (x === null) return 1; if (y === null) return -1; return cmp(x, y);
+  };
+  if (sortMode === "drop") list.sort((a, b) => (b.dropPct || 0) - (a.dropPct || 0));
+  else if (sortMode === "low") list.sort((a, b) => nullsLast(lowVal(a), lowVal(b), (x, y) => x - y));
+  else if (sortMode === "high") list.sort((a, b) => nullsLast(lowVal(a), lowVal(b), (x, y) => y - x));
   document.getElementById("resultsCount").textContent = list.length === PRODUCTS.length
     ? "عرض " + list.length + " منتج — كل الأسعار بالجنيه المصري"
     : "لقيت " + list.length + " منتج من أصل " + PRODUCTS.length;
-  if (!list.length){ grid.innerHTML = '<div class="empty">مفيش نتيجة مطابقة — جرّب كلمة تانية أو غيّر الفلتر.</div>'; return; }
+  updateLive(list.length);
+  if (!list.length){ grid.innerHTML = '<div class="empty">لا توجد نتائج مطابقة حاليًا — جرّب كلمة مختلفة أو غيّر الفلتر.</div>'; return; }
   grid.innerHTML = "";
   list.forEach(p => {
     const low = lowestFresh(p);
@@ -372,7 +444,8 @@ function render(){
     const catLabel = (CATS.find(c => c.id === p.cat) || {label:""}).label;
     const watched = alerts.includes(p.id);
     const imgHtml = p.image ? '<img class="card-img" src="' + esc(p.image) + '" alt="" loading="lazy" />' : "";
-    const priceRows = p.prices.map(x => {
+    // الأسعار القديمة (آخر ظهور) لا تظهر في الكارت أبدًا — تظهر فقط في صفحة التفاصيل.
+    const priceRows = p.prices.filter(x => !x.stale).map(x => {
       const storeHtml = x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener nofollow">' + esc(x.store) + '</a>' : esc(x.store);
       const isLow = (!x.stale && x.inStock !== false && x.price === low);
       const badge = isLow ? '<span class="badge-lowest">أقل سعر</span>' : "";
@@ -405,6 +478,52 @@ function render(){
   });
 }
 
+/* Live search + retailer fallbacks. Shown only while a search is typed:
+   - fallback buttons: always, for every typed search.
+   - live Noon results: only when the local catalog returned fewer than 4 hits.
+   A worker failure or 5s timeout hides the live section silently — the page
+   keeps working with local results only and never breaks. */
+let liveSeq = 0; // guards against stale responses while the user keeps typing
+function updateLive(localCount){
+  const wrap = document.getElementById("liveWrap");
+  const liveGrid = document.getElementById("liveGrid");
+  const fb = document.getElementById("fallbackBtns");
+  const q = query.trim();
+  if (!q){ wrap.hidden = true; fb.hidden = true; liveGrid.innerHTML = ""; fb.innerHTML = ""; return; }
+  fb.hidden = false;
+  fb.innerHTML = '<span class="filters-label">مش لاقي اللي بتدور عليه؟ دوّر في المتاجر:</span>' +
+    '<a class="chip" target="_blank" rel="noopener nofollow" href="' + esc(noonSearchUrl(q)) + '">دوّر على نون</a>' +
+    '<a class="chip" target="_blank" rel="noopener nofollow" href="' + esc(amazonSearchUrl(q)) + '">دوّر على أمازون</a>';
+  if (localCount >= 4){ wrap.hidden = true; liveGrid.innerHTML = ""; return; }
+  const seq = ++liveSeq;
+  wrap.hidden = false;
+  liveGrid.innerHTML = '<div class="empty">… جاري جلب نتائج مباشرة من نون</div>';
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 5000);
+  fetch(WORKER_URL + "/search?q=" + encodeURIComponent(q), { signal: ctrl.signal })
+    .then(r => { if (!r.ok) throw new Error("worker " + r.status); return r.json(); })
+    .then(data => {
+      if (seq !== liveSeq) return; // a newer search superseded this one
+      const res = (data.results || []).filter(x => x.store === "noon" && x.buyUrl);
+      if (!res.length){ liveGrid.innerHTML = '<div class="empty">مفيش نتائج مباشرة دلوقتي — جرّب زرار المتجر اللي تحت.</div>'; return; }
+      liveGrid.innerHTML = "";
+      res.forEach(x => {
+        const card = document.createElement("article");
+        card.className = "card";
+        const img = x.image ? '<img class="card-img" src="' + esc(x.image) + '" alt="" loading="lazy" />' : "";
+        card.innerHTML = img +
+          '<div class="card-top"><span class="cat">نون • مباشر</span></div>' +
+          '<h2>' + esc(x.name) + '</h2>' +
+          '<div class="prices"><div class="price-row"><span class="store">نون</span><span class="val">' + fmt(x.price) + ' <small>جنيه</small>' +
+          '<a class="buy-btn" href="' + esc(x.buyUrl) + '" target="_blank" rel="noopener nofollow sponsored">اشتري 🛒</a></span></div></div>' +
+          '<p class="checked">سعر مباشر من نون وقت البحث — تأكد من الموديل والبائع قبل ما تدفع</p>';
+        liveGrid.appendChild(card);
+      });
+    })
+    .catch(() => { if (seq !== liveSeq) return; liveGrid.innerHTML = ""; wrap.hidden = true; })
+    .finally(() => clearTimeout(timer));
+}
+
 function updateBell(){
   const a = getAlerts();
   const count = document.getElementById("bellCount");
@@ -434,7 +553,14 @@ const doSearch = () => { query = document.getElementById("searchInput").value; r
 document.getElementById("searchBtn").onclick = doSearch;
 document.getElementById("searchInput").addEventListener("input", doSearch);
 
-document.getElementById("totalCount").textContent = PRODUCTS.length;
+/* Sort select: one choice at a time by nature; the chosen option carries a ✓ prefix so the active sort is unmistakable. */
+const sortSelect = document.getElementById("sortSelect");
+function syncSortOptions(){
+  sortSelect.querySelectorAll("option").forEach(o => {
+    o.textContent = (o.value === sortMode ? "✓ " : "") + (SORT_LABELS[o.value] || o.value);
+  });
+}
+sortSelect.onchange = () => { sortMode = sortSelect.value; syncSortOptions(); render(); };
 // Deep link: ?cat=<category id> preselects the category filter (used by product pages).
 const _params = new URLSearchParams(location.search);
 const _catParam = _params.get("cat");
@@ -503,7 +629,6 @@ __CSS__
       <input type="search" id="searchInput" placeholder="دوّر على أي حاجة… مثال: ريدمي، كاسيو، عطر، لابتوب" aria-label="بحث" />
       <button id="searchBtn" type="button">دوّر</button>
     </div>
-    <p class="hero-meta">📦 <b id="totalCount">__TOTAL__</b> منتج حقيقي بأسعار متفحصة • آخر تحديث للأسعار: <b>__UPDATED_AR__</b></p>
   </div>
 </section>
 
@@ -512,8 +637,22 @@ __CSS__
   <div class="filters" id="verdictFilters" role="group" aria-label="الحكم">
     <span class="filters-label">الحكم:</span>
   </div>
+  <div class="filters sort-row" role="group" aria-label="الترتيب">
+    <span class="filters-label sort-label">↕ ترتيب:</span>
+    <select id="sortSelect" aria-label="ترتيب المنتجات">
+      <option value="default" selected>✓ الافتراضي</option>
+      <option value="drop">أكبر نزول في السعر</option>
+      <option value="low">أقل سعر أولاً</option>
+      <option value="high">أعلى سعر أولاً</option>
+    </select>
+  </div>
   <p class="results-count" id="resultsCount"></p>
   <div class="grid" id="grid"></div>
+  <div id="liveWrap" hidden>
+    <h2 class="live-title">نتائج مباشرة من نون</h2>
+    <div class="grid" id="liveGrid"></div>
+  </div>
+  <div id="fallbackBtns" class="fallback-btns" hidden></div>
 
   <section class="how">
     <h2>إزاي بيطلع الحكم؟</h2>
@@ -605,6 +744,7 @@ def main():
         data = json.load(f)
     products = data["products"]
     cats, counts = js_cats(data)
+    history = load_history()
     updated = data["meta"]["updated"]
     updated_ar = ar_date(updated)
     ga4_id = load_ga4_id()
@@ -632,7 +772,7 @@ def main():
     keywords = ", ".join(kw_parts)
 
     js = (JS.replace("__CHECKED_ON__", updated)
-            .replace("__PRODUCTS_JSON__", json.dumps(js_products(products), ensure_ascii=False))
+            .replace("__PRODUCTS_JSON__", json.dumps(js_products(products, history), ensure_ascii=False))
             .replace("__CATS_JSON__", json.dumps(cats, ensure_ascii=False)))
 
     html_out = (HTML_TEMPLATE
@@ -642,7 +782,6 @@ def main():
                 .replace("__JSONLD__", json.dumps(json_ld(products), ensure_ascii=False, indent=2))
                 .replace("__GA4__", ga4)
                 .replace("__CSS__", CSS)
-                .replace("__TOTAL__", str(len(products)))
                 .replace("__UPDATED_AR__", updated_ar)
                 .replace("__JS__", js))
     with open(OUT_HTML, "w", encoding="utf-8") as f:
