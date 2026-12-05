@@ -7637,7 +7637,7 @@
     },
     {
       "category": "phones",
-      "drop": false,
+      "drop": true,
       "id": "honor-600-5g-12gb-256gb-white",
       "image": "https://f.nooncdn.com/p/pzsku/Z1E4C28CD479D9C25E8C0Z/45/_/1780572885/d5484da1-f109-41aa-962e-f696b5592e98.jpg",
       "name": "هونر 600 (5G) — 12 جيجا رام + 256 جيجا — أبيض ذهبي",
@@ -7647,7 +7647,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 34269.0,
+          "price": 34225.0,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-12gb-ram-256gb-golden-white-middle-east-version/N70350066V/p/"
@@ -7655,7 +7655,7 @@
       ],
       "spec": "شريحتين • 5G • أبيض ذهبي",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 34,269 جنيه."
+      "verdict_reason": "نزل من 34,269 لـ 34,225 — وفّرت 44 جنيه"
     },
     {
       "category": "laptops",
