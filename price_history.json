@@ -1235,12 +1235,20 @@
     {
       "date": "2026-12-04",
       "lowest": 104
+    },
+    {
+      "date": "2026-12-05",
+      "lowest": 87.95
     }
   ],
   "bosch-gst-650-jigsaw": [
     {
       "date": "2026-12-04",
       "lowest": 1750
+    },
+    {
+      "date": "2026-12-05",
+      "lowest": 1937
     }
   ],
   "total-tacsd30326-precision-screwdriver-set": [
