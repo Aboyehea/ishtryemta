@@ -4,7 +4,7 @@
 build.py — يولّد index.html (و sitemap.xml) من products.json.
 الاستخدام:  python3 build.py
 المصدر الوحيد للبيانات هو products.json — لا أسعار ولا روابط هنا.
-التصميم: نفس تصميم v1 (كحلي #0a2540 + ذهبي #e8a90c، RTL، خطا Cairo + IBM Plex Sans Arabic).
+التصميم: هوية كحلي #0a2540 + ذهبي #e8a90c، RTL، خطا Cairo + IBM Plex Sans Arabic — شريط تصنيفات أفقي، كروت مبسطة (سعر واحد + زر شراء + شارة حكم)، المقارنة الكاملة في صفحة المنتج.
 """
 import json, html, os, re, sys
 
@@ -267,7 +267,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans A
 button,input{font:inherit}
 a{color:var(--gold-strong)}
 .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
-.topbar{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line)}
+.topbar{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 2px 16px rgba(10,37,64,.06)}
 .topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
 .brand-mark{width:42px;height:42px;border-radius:12px;flex:none;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-family:"Cairo",sans-serif;font-weight:900;font-size:1.4rem}
@@ -275,6 +275,7 @@ a{color:var(--gold-strong)}
 .brand-name small{display:block;font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:500;font-size:.72rem;color:var(--muted)}
 .bell-wrap{position:relative;margin-inline-start:auto}
 .bell-top{position:relative;width:42px;height:42px;border-radius:12px;padding:0;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer;font-size:1.15rem}
+.bell-top svg{width:20px;height:20px}
 .bell-top:hover{border-color:var(--gold);color:var(--gold-strong)}
 .app-btn{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;background:var(--gold);color:#1a1206;font-weight:800;font-size:.9rem;padding:9px 14px;border-radius:12px;text-decoration:none;white-space:nowrap}
 .app-btn:hover{filter:brightness(1.07)}
@@ -290,18 +291,23 @@ a{color:var(--gold-strong)}
 .alert-item{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-top:1px solid var(--line);font-size:.9rem}
 .alert-item b{font-weight:700}
 .alert-item .rm{background:none;border:0;color:var(--muted);cursor:pointer;font-size:1rem;line-height:1}
-.hero{background:var(--hero-bg);color:var(--hero-ink);padding:38px 0 30px}
-.hero h1{font-family:"Cairo",sans-serif;font-weight:900;font-size:2.1rem;line-height:1.25;margin:0 0 8px}
+.hero{background:var(--hero-bg);color:var(--hero-ink);padding:30px 0 26px}
+.hero h1{font-family:"Cairo",sans-serif;font-weight:900;font-size:2rem;line-height:1.25;margin:0 0 6px}
 .hero h1 .gold{color:var(--gold)}
-.hero p.tagline{font-size:1.15rem;font-weight:700;color:var(--gold);margin:0 0 6px}
-.hero p.sub{color:var(--hero-muted);margin:0 0 18px;max-width:640px}
+.hero p.tagline{font-size:1.05rem;font-weight:700;color:var(--gold);margin:0 0 16px}
 .search-box{display:flex;gap:8px;max-width:640px}
 .search-box input{flex:1;border-radius:12px;border:1.5px solid transparent;padding:10px 14px;background:var(--surface);color:var(--ink);min-height:2.75rem}
 .search-box input:focus{outline:2px solid var(--gold)}
 .search-box button{border:0;border-radius:12px;background:var(--gold);color:var(--navy);font-weight:800;padding:10px 20px;cursor:pointer;min-height:2.75rem}
 .search-box button:hover{background:#cf9207}
 .search-box button.searched{background:#c98f05;box-shadow:0 2px 12px rgba(232,169,12,.55)}
-.filters{padding:18px 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filters{padding:14px 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* Category strip (Noon/Jumia style): ONE horizontal scrollable row — no wrapping, no counts. */
+.cat-strip{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity;padding:14px 0 10px;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(to left,#000 92%,transparent)}
+.cat-strip::-webkit-scrollbar{display:none}
+.cat-strip .chip{flex:0 0 auto;scroll-snap-align:start;white-space:nowrap}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding:2px 0 10px}
+.toolbar .filters{padding:0}
 .chip{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 16px;cursor:pointer;font-weight:700;font-size:.92rem}
 .chip:hover{border-color:var(--gold)}
 /* Active selection: unmistakable in light AND dark mode — strong gold fill, dark navy text, ✓ prefix, shadow. Explicit hex colors so both themes render identically. */
@@ -315,15 +321,26 @@ a{color:var(--gold-strong)}
 .sort-label{font-size:1rem;color:var(--ink)}
 #sortSelect{background:#e8a90c;color:#0a2540;border:2px solid #c98f05;border-radius:12px;padding:8px 12px;font-weight:800;cursor:pointer;box-shadow:0 2px 10px rgba(232,169,12,.35);max-width:100%}
 #sortSelect:focus{outline:2px solid var(--gold-strong);outline-offset:1px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;padding:14px 0 30px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:18px;display:flex;flex-direction:column;gap:10px}
-.card-img{width:100%;height:180px;object-fit:contain;background:var(--surface-2);border-radius:12px}
-.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
-.cat{font-size:.75rem;font-weight:700;color:var(--muted);background:var(--surface-2);border-radius:999px;padding:3px 10px}
-.watch-btn{border:1.5px solid var(--line);background:var(--surface);border-radius:10px;width:36px;height:36px;cursor:pointer;font-size:1.05rem;line-height:1;flex:none}
-.watch-btn.on{border-color:var(--gold);background:var(--gold-soft)}
-.card h2{font-family:"Cairo",sans-serif;font-size:1.12rem;line-height:1.45;margin:0}
-.card .spec{color:var(--muted);font-size:.88rem;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;padding:12px 0 28px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:14px;display:flex;flex-direction:column;gap:10px;overflow:hidden}
+.card-img{width:100%;height:170px;object-fit:contain;background:var(--surface-2);border-radius:12px}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.cat{font-size:.72rem;font-weight:700;color:var(--muted);background:var(--surface-2);border-radius:999px;padding:3px 10px}
+.watch-btn{border:1.5px solid var(--line);background:var(--surface);border-radius:10px;width:34px;height:34px;cursor:pointer;flex:none;display:grid;place-items:center;color:var(--muted);padding:0}
+.watch-btn svg{width:19px;height:19px}
+.watch-btn.on{border-color:var(--gold);background:var(--gold-soft);color:var(--gold-strong)}
+.card h2{font-family:"Cairo",sans-serif;font-size:1.05rem;line-height:1.45;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card-name{color:var(--ink);text-decoration:none}
+.card-name:hover{color:var(--gold-strong)}
+.price-line{display:flex;align-items:baseline;gap:6px;margin-top:auto}
+.price-line b{font-family:"Cairo",sans-serif;font-size:1.35rem;font-weight:800;line-height:1.2}
+.price-line b small{font-size:.8rem;font-weight:700;color:var(--muted)}
+.price-line .store{color:var(--muted);font-size:.88rem;font-weight:600}
+.card-actions{display:flex;gap:8px;align-items:center}
+.buy-btn.big{flex:1;text-align:center;font-size:.92rem;border-radius:12px;padding:9px 12px}
+.verdict-badge{flex:none;font-size:.75rem;font-weight:800;border-radius:999px;padding:5px 10px;white-space:nowrap}
+.verdict-badge.buy{background:var(--green-soft);color:var(--green)}
+.verdict-badge.wait{background:var(--amber-soft);color:var(--amber)}
 .prices{display:flex;flex-direction:column;gap:6px;border-top:1px dashed var(--line);padding-top:10px}
 .price-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.95rem}
 .price-row .store{font-weight:600}
@@ -341,9 +358,6 @@ a{color:var(--gold-strong)}
 .verdict b{font-family:"Cairo",sans-serif}
 .verdict .why{display:block;font-size:.88rem;font-weight:500;margin-top:2px}
 .checked{font-size:.78rem;color:var(--muted);margin-top:auto}
-.details{margin:0;font-size:.88rem}
-.details a{text-decoration:none;font-weight:700}
-.details a:hover{text-decoration:underline}
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0}
 /* Live results (Worker) + retailer fallback buttons — shown only while searching. */
 .live-title{font-family:"Cairo",sans-serif;font-size:1.25rem;margin:6px 0 4px}
@@ -360,23 +374,21 @@ a{color:var(--gold-strong)}
 .related li span{display:block;color:var(--muted);font-size:.85rem}
 .prod-page{padding:22px 0 10px}
 .prod-page h1{font-family:"Cairo",sans-serif;font-size:1.6rem;line-height:1.4;margin:0 0 6px}
-.how{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:30px}
+.how{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:28px}
 .how h2{font-family:"Cairo",sans-serif;margin:0 0 12px;font-size:1.25rem}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
 .step b{display:block;font-family:"Cairo",sans-serif;margin-bottom:2px}
 .step b span{color:var(--gold-strong)}
 .step p{margin:0;color:var(--muted);font-size:.92rem}
-footer{background:var(--navy-strong);color:#c8d6e5;padding:26px 0 34px;font-size:.88rem}
-footer .wrap{display:flex;flex-direction:column;gap:8px}
+footer{background:var(--navy-strong);color:#c8d6e5;padding:18px 0 22px;font-size:.88rem}
 footer b{color:#fff;font-family:"Cairo",sans-serif}
 footer p{margin:0}
-@media (max-width:640px){.hero h1{font-size:1.6rem}.search-box{flex-direction:column}.search-box button{width:100%}}
+@media (max-width:640px){.hero h1{font-size:1.6rem}.search-box{flex-direction:column}.search-box button{width:100%}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}.card{padding:10px}.card-img{height:140px}.price-line b{font-size:1.15rem}.app-btn{font-size:.8rem;padding:8px 10px}.brand-name small{display:none}}
 </style>"""
 
 JS = """<script>
 /* مولّد آليًا من products.json بواسطة build.py — لا تعدل الأسعار هنا، عدّل products.json ثم شغّل build.py.
    stale:true = آخر سعر مسجل للمتجر (زحف قديم) وليس سعرًا حيًا مؤكدًا اليوم. */
-const CHECKED_ON = "__CHECKED_ON__";
 const PRODUCTS = __PRODUCTS_JSON__;
 const CATS = __CATS_JSON__;
 const VERDICTS = [
@@ -400,6 +412,8 @@ function noonSearchUrl(q){ return "https://www.noon.com/egypt-en/search/?q=" + e
 function amazonSearchUrl(q){ return "https://www.amazon.eg/s?k=" + encodeURIComponent(q) + "&tag=" + AMAZON_TAG; }
 
 const fmt = n => n.toLocaleString("en-US");
+/* Bell icon (inline SVG — no emoji as UI icons). */
+const BELL_SVG = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z"/></svg>';
 const lowestFresh = p => Math.min(...p.prices.filter(x => !x.stale && x.inStock !== false).map(x => x.price));
 
 /* Arabic-normalized search: أ/إ/آ/ٱ→ا، ة→ه، ى→ي، strip diacritics + tatweel, collapse spaces. */
@@ -473,7 +487,7 @@ function buildFilters(){
     const b = document.createElement("button");
     b.className = "chip" + (c.id === activeCat ? " active" : "");
     b.setAttribute("aria-pressed", c.id === activeCat ? "true" : "false");
-    b.textContent = c.label + (c.id !== "all" ? " (" + PRODUCTS.filter(p => p.cat === c.id).length + ")" : " (" + PRODUCTS.length + ")");
+    b.textContent = c.label;
     b.onclick = () => { activeCat = c.id; buildFilters(); render(); };
     catBox.appendChild(b);
   });
@@ -524,28 +538,23 @@ function render(){
     card.className = "card";
     const catLabel = (CATS.find(c => c.id === p.cat) || {label:""}).label;
     const watched = alerts.includes(p.id);
-    const imgHtml = p.image ? '<img class="card-img" src="' + esc(p.image) + '" alt="" loading="lazy" />' : "";
-    // الأسعار القديمة (آخر ظهور) لا تظهر في الكارت أبدًا — تظهر فقط في صفحة التفاصيل.
-    const priceRows = p.prices.filter(x => !x.stale).map(x => {
-      const storeHtml = x.buy ? '<a href="' + esc(x.buy) + '" target="_blank" rel="noopener nofollow sponsored">' + esc(x.store) + '</a>' : esc(x.store);
-      const isLow = (!x.stale && x.inStock !== false && x.price === low);
-      const badge = isLow ? '<span class="badge-lowest">أقل سعر</span>' : "";
-      const buyBtn = (isLow && x.buy) ? '<a class="buy-btn" href="' + esc(x.buy) + '" target="_blank" rel="noopener nofollow sponsored">اشتري 🛒</a>' : "";
-      const stale = x.stale ? ' <span class="tag-stale">(آخر ظهور)</span>' : "";
-      const oos = (x.inStock === false) ? ' <span class="tag-stale">(غير متوفر)</span>' : "";
-      return '<div class="price-row"><span class="store">' + storeHtml + stale + oos + '</span><span class="val">' + fmt(x.price) + ' <small>جنيه</small>' + badge + buyBtn + '</span></div>';
-    }).join("");
-    const v = p.verdict === "buy"
-      ? '<div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">' + esc(p.reason) + '</span></div>'
-      : '<div class="verdict wait"><b>⏳ استنى شوية</b><span class="why">' + esc(p.reason) + '</span></div>';
+    const imgHtml = p.image ? '<a href="products/' + esc(p.id) + '.html"><img class="card-img" src="' + esc(p.image) + '" alt="" loading="lazy" /></a>' : "";
+    // Card shows ONE price only: the lowest fresh tracked price.
+    // Full comparison lives on the details page; stale prices never appear on cards.
+    const freshRows = p.prices.filter(x => !x.stale && x.inStock !== false);
+    const lowRow = freshRows.length ? freshRows.reduce((a, b) => (b.price < a.price ? b : a)) : null;
+    const lowTxt = isFinite(low) ? fmt(low) : "—";
+    const buyBtn = (lowRow && lowRow.buy) ? '<a class="buy-btn big" href="' + esc(lowRow.buy) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a>' : "";
+    const badge = p.verdict === "buy"
+      ? '<span class="verdict-badge buy">✓ اشتري دلوقتي</span>'
+      : '<span class="verdict-badge wait">استنى</span>';
     card.innerHTML =
       imgHtml +
       '<div class="card-top"><span class="cat">' + esc(catLabel) + '</span>' +
-      '<button class="watch-btn' + (watched ? " on" : "") + '" data-id="' + esc(p.id) + '" title="نبّهني لو السعر نزل" aria-label="تنبيه سعر">🔔</button></div>' +
-      '<h2>' + esc(p.name) + '</h2><p class="spec">' + esc(p.spec) + '</p>' +
-      '<div class="prices">' + priceRows + '</div>' + v +
-      '<p class="details"><a href="products/' + esc(p.id) + '.html">شوف التفاصيل والأسعار الكاملة ←</a></p>' +
-      '<p class="checked">اتفحص يوم ' + CHECKED_ON + ' • الأسعار بتتغير بسرعة</p>';
+      '<button class="watch-btn' + (watched ? " on" : "") + '" data-id="' + esc(p.id) + '" title="نبّهني لو السعر نزل" aria-label="تنبيه سعر">' + BELL_SVG + '</button></div>' +
+      '<h2><a class="card-name" href="products/' + esc(p.id) + '.html">' + esc(p.name) + '</a></h2>' +
+      '<div class="price-line"><b>' + lowTxt + ' <small>جنيه</small></b><span class="store">' + (lowRow ? esc(lowRow.store) : "") + '</span></div>' +
+      '<div class="card-actions">' + buyBtn + badge + '</div>';
     grid.appendChild(card);
   });
   grid.querySelectorAll(".watch-btn").forEach(btn => {
@@ -596,9 +605,8 @@ function updateLive(localCount){
         card.innerHTML = img +
           '<div class="card-top"><span class="cat">نون • مباشر</span></div>' +
           '<h2>' + esc(x.name) + '</h2>' +
-          '<div class="prices"><div class="price-row"><span class="store">نون</span><span class="val">' + fmt(x.price) + ' <small>جنيه</small>' +
-          '<a class="buy-btn" href="' + esc(x.buyUrl) + '" target="_blank" rel="noopener nofollow sponsored">اشتري 🛒</a></span></div></div>' +
-          '<p class="checked">سعر مباشر من نون وقت البحث — تأكد من الموديل والبائع قبل ما تدفع</p>';
+          '<div class="price-line"><b>' + fmt(x.price) + ' <small>جنيه</small></b><span class="store">نون</span></div>' +
+          '<div class="card-actions"><a class="buy-btn big" href="' + esc(x.buyUrl) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a></div>';
         liveGrid.appendChild(card);
       });
     })
@@ -612,7 +620,7 @@ function updateBell(){
   count.textContent = a.length;
   count.classList.toggle("hide", a.length === 0);
   const list = document.getElementById("alertsList");
-  if (!a.length){ list.innerHTML = "<p>لسه مفيش منتجات متتابعة — دوس على الجرس 🔔 في أي منتج عشان نتابع سعره.</p>"; return; }
+  if (!a.length){ list.innerHTML = "<p>لسه مفيش منتجات متتابعة — دوس على زر الجرس في أي منتج عشان نتابع سعره.</p>"; return; }
   list.innerHTML = a.map(id => {
     const p = PRODUCTS.find(x => x.id === id);
     if (!p) return "";
@@ -637,7 +645,7 @@ async function refreshPushUI(){
   if (!pushBtn) return;
   if (!("serviceWorker" in navigator) || !("PushManager" in window) || !("Notification" in window)) {
     pushBtn.disabled = true;
-    pushBtn.textContent = "🔔 فعّل الإشعارات";
+    pushBtn.textContent = "فعّل الإشعارات";
     pushMsg.textContent = "متصفحك مش بيدعم الإشعارات — جرّب كروم على أندرويد.";
     return;
   }
@@ -649,7 +657,7 @@ async function refreshPushUI(){
       pushBtn.disabled = true;
       pushMsg.textContent = "هتوصلك إشعارات لما سعر منتج من اللي بتتابعهم ينزل، حتى لو قفلت الموقع.";
     } else {
-      pushBtn.textContent = "🔔 فعّل الإشعارات";
+      pushBtn.textContent = "فعّل الإشعارات";
       pushBtn.disabled = false;
       pushMsg.textContent = "";
     }
@@ -754,6 +762,9 @@ HTML_TEMPLATE = """<!doctype html>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
+<link rel="manifest" href="/ishtryemta/manifest.json" />
+<meta name="theme-color" content="#0a2540" />
+<link rel="apple-touch-icon" href="/ishtryemta/apple-touch-icon.png" />
 <meta name="description" content="__DESC__" />
 <meta name="keywords" content="__KEYWORDS__" />
 <meta name="robots" content="index, follow" />
@@ -783,16 +794,16 @@ __CSS__
 <header class="topbar">
   <div class="wrap topbar-in">
     <a class="brand" href="#">
-      <span class="brand-mark">؟</span>
+      <span class="brand-mark">٪</span>
       <span class="brand-name">اشتري إمتى<small>دليلك لأسعار مصر — قارن قبل ما تدفع</small></span>
     </a>
-    <a class="app-btn" href="https://github.com/Aboyehea/ishtryemta/raw/main/Ishtryemta_App_v7.apk" download>⬇ نزل التطبيق</a>
+    <a class="app-btn" href="https://github.com/Aboyehea/ishtryemta/raw/main/Ishtryemta_App_v7.apk" download>نزّل التطبيق</a>
     <div class="bell-wrap">
-      <button class="bell-top" id="bellBtn" title="تنبيهات الأسعار" aria-label="تنبيهات الأسعار">🔔<span class="bell-count hide" id="bellCount">0</span></button>
+      <button class="bell-top" id="bellBtn" title="تنبيهات الأسعار" aria-label="تنبيهات الأسعار"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z"/></svg><span class="bell-count hide" id="bellCount">0</span></button>
       <div class="alerts-panel" id="alertsPanel">
         <h3>تنبيهات الأسعار بتاعتك</h3>
         <p>هننبهك هنا لما سعر منتج من اللي بتتابعهم ينزل. التنبيهات بتتحفظ على جهازك.</p>
-        <button class="push-btn" id="pushBtn" type="button">🔔 فعّل الإشعارات</button>
+        <button class="push-btn" id="pushBtn" type="button">فعّل الإشعارات</button>
         <p class="push-msg" id="pushMsg"></p>
         <div id="alertsList"></div>
       </div>
@@ -802,9 +813,8 @@ __CSS__
 
 <section class="hero">
   <div class="wrap">
-    <h1>اشتري <span class="gold">إمتى؟</span> — أرخص سعر في مصر قبل ما تدفع</h1>
+    <h1>اشتري <span class="gold">إمتى؟</span></h1>
     <p class="tagline">إحنا مش هنبيع لك المنتج — إحنا هنقولك تشتري إمتى</p>
-    <p class="sub">بندور لك على أرخص سعر لأي حاجة في مصر — موبايلات، أجهزة كهربائية، ملابس، أحذية، ساعات، تجميل، عطور، لابتوبات، وكل اللي تحتاجه — بين أمازون وجوميا ونون ورنين، ونقارن سعر نفس المنتج في كل متجر، وبعدين نديك حكم صريح مبني على اتجاه السعر: اشتري دلوقتي ولا استنى شوية.</p>
     <div class="search-box">
       <input type="search" id="searchInput" placeholder="ابحث عن أي حاجة… مثال: ريدمي، كاسيو، عطر، لابتوب" aria-label="بحث" />
       <button id="searchBtn" type="button">ابحث</button>
@@ -813,18 +823,20 @@ __CSS__
 </section>
 
 <main class="wrap">
-  <div class="filters" id="catFilters" role="group" aria-label="التصنيفات"></div>
-  <div class="filters" id="verdictFilters" role="group" aria-label="الحكم">
-    <span class="filters-label">الحكم:</span>
-  </div>
-  <div class="filters sort-row" role="group" aria-label="الترتيب">
-    <span class="filters-label sort-label">↕ ترتيب:</span>
+  <div class="filters cat-strip" id="catFilters" role="group" aria-label="التصنيفات"></div>
+  <div class="filters toolbar" role="group" aria-label="تصفية وترتيب">
+    <div class="filters" id="verdictFilters" role="group" aria-label="الحكم">
+      <span class="filters-label">الحكم:</span>
+    </div>
+    <div class="filters sort-row" role="group" aria-label="الترتيب">
+      <span class="filters-label sort-label">ترتيب:</span>
     <select id="sortSelect" aria-label="ترتيب المنتجات">
       <option value="default" selected>✓ الافتراضي</option>
       <option value="drop">أكبر نزول في السعر</option>
       <option value="low">أقل سعر أولاً</option>
       <option value="high">أعلى سعر أولاً</option>
     </select>
+    </div>
   </div>
   <p class="results-count" id="resultsCount"></p>
   <div class="grid" id="grid"></div>
@@ -837,18 +849,16 @@ __CSS__
   <section class="how">
     <h2>إزاي بيطلع الحكم؟</h2>
     <div class="steps">
-      <div class="step"><b><span>1.</span> بنقارن الأسعار</b><p>بنجيب سعر نفس المنتج من أكتر من متجر في مصر ونحط أقل سعر قدامك.</p></div>
-      <div class="step"><b><span>2.</span> بنشوف اتجاه السعر</b><p>لو السعر نازل عن الشهر اللي فات أو في عرض حقيقي، الحكم بيكون «اشتري دلوقتي».</p></div>
-      <div class="step"><b><span>3.</span> بنقولك استنى لما يستاهل</b><p>لو السعر طالع أو في فرق كبير بين المتاجر، بنقولك استنى أو راجع المتجر الأرخص قبل ما تدفع.</p></div>
+      <div class="step"><b><span>1.</span> بنقارن الأسعار</b><p>سعر نفس المنتج من أكتر من متجر.</p></div>
+      <div class="step"><b><span>2.</span> بنشوف اتجاه السعر</b><p>نازل أو في عرض حقيقي؟ اشتري دلوقتي.</p></div>
+      <div class="step"><b><span>3.</span> بنقولك استنى لما يستاهل</b><p>السعر طالع أو الفرق كبير؟ استنى.</p></div>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p><b>اشتري إمتى</b> — دليل أسعار مستقل لمساعدتك تاخد قرار الشراء الصح.</p>
-    <p>الأسعار اتفحصت يوم __UPDATED_AR__ من المتاجر المذكورة، وبتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء، وتأكد من الموديل والبائع والضمان قبل ما تدفع. الأسعار المعلمة «آخر ظهور» هي آخر سعر مسجل للمتجر ده وممكن يكون اتغير.</p>
-    <p>روابط تسوق — قد نربح عمولة بدون زيادة عليك.</p>
+    <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
   </div>
 </footer>
 
@@ -863,6 +873,9 @@ PRODUCT_TEMPLATE = """<!doctype html>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
+<link rel="manifest" href="/ishtryemta/manifest.json" />
+<meta name="theme-color" content="#0a2540" />
+<link rel="apple-touch-icon" href="/ishtryemta/apple-touch-icon.png" />
 <meta name="description" content="__DESC__" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="__CANONICAL__" />
@@ -890,7 +903,7 @@ __CSS__
 <header class="topbar">
   <div class="wrap topbar-in">
     <a class="brand" href="../index.html">
-      <span class="brand-mark">؟</span>
+      <span class="brand-mark">٪</span>
       <span class="brand-name">اشتري إمتى<small>دليلك لأسعار مصر — قارن قبل ما تدفع</small></span>
     </a>
   </div>
@@ -911,8 +924,7 @@ __CSS__
 </main>
 <footer>
   <div class="wrap">
-    <p><b>اشتري إمتى</b> — دليل أسعار مستقل لمساعدتك تاخد قرار الشراء الصح.</p>
-    <p>روابط تسوق — قد نربح عمولة بدون زيادة عليك.</p>
+    <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
   </div>
 </footer>
 <script>
@@ -970,8 +982,7 @@ def main():
         kw_parts.append("سعر " + p["name"].split("—")[0].strip())
     keywords = ", ".join(kw_parts)
 
-    js = (JS.replace("__CHECKED_ON__", updated)
-            .replace("__PRODUCTS_JSON__", json.dumps(js_products(products, history), ensure_ascii=False))
+    js = (JS.replace("__PRODUCTS_JSON__", json.dumps(js_products(products, history), ensure_ascii=False))
             .replace("__CATS_JSON__", json.dumps(cats, ensure_ascii=False))
             .replace("__VAPID_PUBLIC_KEY__", VAPID_PUBLIC_KEY))
 
@@ -1042,7 +1053,7 @@ def main():
                       and r["price"] == low)
             badge = '<span class="badge-lowest">أقل سعر</span>' if is_low else ""
             buy = r.get("affiliate_url") or r.get("url")
-            buy_btn = (f'<a class="buy-btn" href="{html.escape(buy, quote=True)}" target="_blank" rel="noopener nofollow sponsored">اشتري 🛒</a>'
+            buy_btn = (f'<a class="buy-btn" href="{html.escape(buy, quote=True)}" target="_blank" rel="noopener nofollow sponsored">اشتري</a>'
                        if is_low and buy else "")
             stale = ' <span class="tag-stale">(آخر ظهور)</span>' if r.get("stale") else ""
             oos = ' <span class="tag-stale">(غير متوفر)</span>' if r.get("in_stock") is False else ""
@@ -1051,7 +1062,7 @@ def main():
                 f'<span class="val">{r["price"]:,} <small>جنيه</small>{badge}{buy_btn}</span></div>')
         verdict = (f'<div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>'
                    if p["verdict"] == "buy" else
-                   f'<div class="verdict wait"><b>⏳ استنى شوية</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>')
+                   f'<div class="verdict wait"><b>استنى شوية</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>')
         related = [q for q in by_cat.get(p["category"], []) if q["id"] != p["id"]][:4]
         if related:
             rel_html = "<ul>" + "".join(
