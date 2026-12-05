@@ -931,6 +931,15 @@ __CSS__
   </div>
 </section>
 
+<!-- «نظام الشراكة» — ADD-ON (2026-12-05): ref chip, homepage only. Hidden
+     unless a valid ?ref= partner link is active; logic in ref-partner.js. -->
+<div id="ref-chip" class="refchip" hidden>وصلت من عند <span id="ref-name"></span> — الأسعار هنا بتوفّر لك فلوس</div>
+<style>
+.refchip{background:#0a2540;color:#fff;border-bottom:3px solid #e8a90c;text-align:center;padding:10px 16px;font-weight:700;font-size:.95rem}
+.refchip #ref-name{color:#e8a90c}
+.refchip[hidden]{display:none}
+</style>
+
 <!-- «ابحث بالرابط» — ADD-ON (2026-12-05): its own box, homepage only. Nothing
      else on the page was changed for it. Scoped .linksearch-* classes + a
      <style> block inside the box; the logic lives in link-search.js. -->
@@ -1006,6 +1015,7 @@ __CSS__
 </footer>
 
 <script src="link-search.js" defer></script>
+<script src="ref-partner.js" defer></script>
 __JS__
 </body>
 </html>
