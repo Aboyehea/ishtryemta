@@ -209,20 +209,38 @@ def drop_pct_for(pid, current_low, history):
         return 0
     return round((base - current_low) / base * 100, 1)
 
+def noon_code(url):
+    """Noon product code (Z...Z) from a Noon product URL — the stable key
+    that matches a live-search result to its catalog product."""
+    if not url:
+        return None
+    m = re.search(r"/([A-Z0-9]{10,})/p/", url)
+    return m.group(1) if m else None
+
 def js_products(products, history):
     out = []
     for p in products:
         prices = []
         for r in p["retailers"]:
-            if not is_tracked(r):
-                continue  # untracked row: never reaches the customer
+            if r.get("store") in UNVERIFIED_STORES:
+                continue  # USER DECISION 2026-12-05 03:13 (still standing):
+                # Amazon prices are UNVERIFIED (bot wall) — hidden entirely
+                # until a live verification succeeds, info-only or not.
+            # USER ORDER 2026-12-05 16:21: an untracked price is still SHOWN
+            # to customers — as display-only info ("للعلم فقط"), never as a
+            # buy link and never as the lowest price. The buy path, the
+            # "أقل سعر" badge and the verdict stay tracked-only.
+            tracked = is_tracked(r)
             prices.append({
                 "store": STORE_LABELS.get(r["store"], r["store"]),
                 "price": r["price"],
                 "url": r.get("url"),
-                "buy": r.get("affiliate_url") or r.get("url"),
+                "buy": (r.get("affiliate_url") or r.get("url")) if tracked else None,
                 "stale": bool(r.get("stale")),
                 "inStock": bool(r.get("in_stock", True)),
+                "infoOnly": not tracked,
+                "noonCode": noon_code(r.get("affiliate_url") or r.get("url"))
+                            if r.get("store") == "noon" else None,
             })
         out.append({
             "id": p["id"], "cat": p["category"], "name": p["name"],
@@ -375,6 +393,7 @@ a{color:var(--gold-strong)}
 .price-row .val small{font-weight:500;color:var(--muted);font-size:.78rem}
 .badge-lowest{background:var(--gold);color:var(--navy);font-size:.7rem;font-weight:800;border-radius:999px;padding:2px 8px;margin-inline-start:6px;white-space:nowrap}
 .tag-stale{font-size:.72rem;color:var(--muted);font-weight:600}
+.tag-info{font-size:.72rem;color:var(--gold-strong);font-weight:700}
 .buy-btn{display:inline-block;background:var(--gold);color:var(--navy);font-size:.78rem;font-weight:800;border-radius:999px;padding:3px 12px;margin-inline-start:6px;text-decoration:none;white-space:nowrap}
 .buy-btn:hover{filter:brightness(1.07)}
 .verdict{border-radius:12px;padding:10px 12px;font-size:.95rem}
@@ -439,7 +458,37 @@ function amazonSearchUrl(q){ return "https://www.amazon.eg/s?k=" + encodeURIComp
 const fmt = n => n.toLocaleString("en-US");
 /* Bell icon (inline SVG — no emoji as UI icons). */
 const BELL_SVG = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z"/></svg>';
-const lowestFresh = p => Math.min(...p.prices.filter(x => !x.stale && x.inStock !== false).map(x => x.price));
+/* Lowest price the customer can actually BUY at — tracked rows only.
+   An info-only ("للعلم فقط") price is display-only and never counts here. */
+const lowestFresh = p => Math.min(...p.prices.filter(x => !x.stale && x.inStock !== false && !x.infoOnly).map(x => x.price));
+
+/* Noon product code (Z...Z) from a live result's buyUrl — matches the
+   catalog product whose Noon URL carries the same code. */
+function noonCode(url){ const m = String(url || "").match(new RegExp("/([A-Z0-9]{10,})/p/")); return m ? m[1] : null; }
+function catalogMatchFor(liveUrl){
+  const code = noonCode(liveUrl);
+  if (!code) return null;
+  return PRODUCTS.find(p => p.prices.some(r => r.noonCode === code)) || null;
+}
+/* Comparison rows for a catalog product, minus its Noon row (the live card
+   already shows the Noon price): tracked rows link to the store, info-only
+   rows show the price as plain text with a "للعلم فقط" tag — no link. */
+function cmpRowsHtml(p){
+  const fresh = p.prices.filter(x => !x.stale && x.inStock !== false && x.store !== "نون");
+  const tracked = fresh.filter(x => !x.infoOnly).sort((a, b) => a.price - b.price);
+  const info = fresh.filter(x => x.infoOnly).sort((a, b) => a.price - b.price);
+  const trackedHtml = tracked.map((r, i) => {
+    const storeHtml = r.buy
+      ? '<a href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">' + esc(r.store) + '</a>'
+      : esc(r.store);
+    const lowBadge = i === 0 ? '<span class="badge-lowest">أقل سعر</span>' : "";
+    return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>';
+  }).join("");
+  const infoHtml = info.map(r =>
+    '<div class="price-row"><span class="store">' + esc(r.store) + ' <span class="tag-info">للعلم فقط</span></span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
+  ).join("");
+  return trackedHtml + infoHtml;
+}
 
 /* Arabic-normalized search: أ/إ/آ/ٱ→ا، ة→ه، ى→ي، strip diacritics + tatweel, collapse spaces. */
 function normAr(s){
@@ -566,9 +615,13 @@ function render(){
     const imgHtml = p.image ? '<a href="products/' + esc(p.id) + '.html"><img class="card-img" src="' + esc(p.image) + '" alt="" loading="lazy" /></a>' : "";
     // Card shows the price COMPARISON — the whole point of the store: every fresh
     // tracked retailer price, cheapest first, lowest row badged, plus the saving
-    // vs the most expensive. Stale prices never appear on cards.
+    // vs the most expensive. Stale prices never appear on cards. Untracked
+    // prices appear BELOW as display-only ("للعلم فقط") rows — no link, no
+    // badge, never counted in the lowest price or the saving.
     const freshRows = p.prices.filter(x => !x.stale && x.inStock !== false);
-    const sortedRows = [...freshRows].sort((a, b) => a.price - b.price);
+    const trackedRows = freshRows.filter(x => !x.infoOnly).sort((a, b) => a.price - b.price);
+    const infoRows = freshRows.filter(x => x.infoOnly).sort((a, b) => a.price - b.price);
+    const sortedRows = trackedRows;
     const lowRow = sortedRows.length ? sortedRows[0] : null;
     const lowTxt = isFinite(low) ? fmt(low) : "—";
     const buyBtn = (lowRow && lowRow.buy) ? '<a class="buy-btn big" href="' + esc(lowRow.buy) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a>' : "";
@@ -581,7 +634,9 @@ function render(){
         : esc(r.store);
       const lowBadge = i === 0 ? '<span class="badge-lowest">أقل سعر</span>' : "";
       return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>';
-    }).join("");
+    }).join("") + infoRows.map(r =>
+      '<div class="price-row"><span class="store">' + esc(r.store) + ' <span class="tag-info">للعلم فقط</span></span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
+    ).join("");
     const saveLine = sortedRows.length > 1
       ? '<div class="save-line">وفّر ' + fmt(sortedRows[sortedRows.length - 1].price - sortedRows[0].price) + ' جنيه عن أغلى سعر (' + esc(sortedRows[sortedRows.length - 1].store) + ')</div>'
       : "";
@@ -648,10 +703,18 @@ function updateLive(localCount){
         card.className = "card";
         const img = x.image ? '<img class="card-img" src="' + esc(x.image) + '" alt="" loading="lazy" />' : "";
         const lowBadge = (x === res[0]) ? '<span class="badge-lowest">أقل سعر</span>' : "";
+        /* Live-search comparison (user order 2026-12-05 16:21): if this live
+           result is a product the catalog already carries, show the SAME
+           product's prices on the other platforms underneath — tracked rows
+           link to the store, untracked rows are display-only ("للعلم فقط"). */
+        const match = catalogMatchFor(x.buyUrl);
+        const cmp = match ? cmpRowsHtml(match) : "";
+        const cmpBlock = cmp ? '<div class="prices">' + cmp + '</div>' : "";
         card.innerHTML = img +
           '<div class="card-top"><span class="cat">نون • مباشر</span></div>' +
           '<h2>' + esc(x.name) + '</h2>' +
           '<div class="price-line"><b>' + fmt(x.price) + ' <small>جنيه</small></b><span class="store">نون</span>' + lowBadge + '</div>' +
+          cmpBlock +
           '<div class="card-actions"><a class="buy-btn big" href="' + esc(x.buyUrl) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a></div>';
         liveGrid.appendChild(card);
       });
@@ -868,6 +931,40 @@ __CSS__
   </div>
 </section>
 
+<!-- «ابحث بالرابط» — ADD-ON (2026-12-05): its own box, homepage only. Nothing
+     else on the page was changed for it. Scoped .linksearch-* classes + a
+     <style> block inside the box; the logic lives in link-search.js. -->
+<section class="linksearch-wrap" id="linksearch-box">
+  <div class="wrap">
+    <div class="linksearch-box">
+      <h2 class="linksearch-title">مش عارف اسم المنتج؟ الزق رابطه</h2>
+      <p class="linksearch-sub">الزق لينك أي منتج من نون أو جوميا أو أمازون، وهنقولك أرخص سعر ليه في ثواني — حتى لو المنتج مش موجود عندنا في المتجر.</p>
+      <div class="linksearch-row">
+        <input type="url" id="linksearch-input" class="linksearch-input" placeholder="الزق رابط المنتج هنا…" dir="ltr" aria-label="رابط المنتج" />
+        <button id="linksearch-btn" class="linksearch-btn" type="button">اعرف أرخص سعر</button>
+      </div>
+      <div id="linksearch-result" class="linksearch-result" aria-live="polite"></div>
+    </div>
+  </div>
+  <style>
+  .linksearch-wrap{background:var(--bg);padding:18px 0 4px}
+  .linksearch-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:var(--shadow)}
+  .linksearch-title{font-family:"Cairo",sans-serif;font-size:1.25rem;margin:0 0 4px}
+  .linksearch-sub{margin:0 0 12px;color:var(--muted);font-size:.92rem}
+  .linksearch-row{display:flex;gap:8px}
+  .linksearch-input{flex:1;border-radius:12px;border:1.5px solid var(--line);padding:10px 14px;background:var(--surface);color:var(--ink);min-height:2.75rem;text-align:left}
+  .linksearch-input:focus{outline:2px solid var(--gold)}
+  .linksearch-btn{border:0;border-radius:12px;background:var(--gold);color:#1a1206;font-weight:800;padding:10px 20px;cursor:pointer;min-height:2.75rem;white-space:nowrap}
+  .linksearch-btn:hover{background:#cf9207}
+  .linksearch-btn:disabled{opacity:.6;cursor:default}
+  .linksearch-result{margin-top:14px}
+  .linksearch-result:empty{display:none}
+  .linksearch-err{color:var(--amber);background:var(--amber-soft);border-radius:12px;padding:10px 14px;font-weight:600}
+  .linksearch-note{color:var(--muted);font-size:.88rem;margin:0 0 8px}
+  @media (max-width:640px){.linksearch-row{flex-direction:column}.linksearch-btn{width:100%}}
+  </style>
+</section>
+
 <main class="wrap">
   <div class="filters cat-strip" id="catFilters" role="group" aria-label="التصنيفات"></div>
   <div class="filters toolbar" role="group" aria-label="تصفية وترتيب">
@@ -908,6 +1005,7 @@ __CSS__
   </div>
 </footer>
 
+<script src="link-search.js" defer></script>
 __JS__
 </body>
 </html>
@@ -1089,9 +1187,24 @@ def main():
                                     "url": low_buy or canonical}
         price_rows = []
         for r in p["retailers"]:
-            if not is_tracked(r):
-                continue  # untracked row: never reaches the customer
             label = STORE_LABELS.get(r["store"], r["store"])
+            stale = ' <span class="tag-stale">(آخر ظهور)</span>' if r.get("stale") else ""
+            oos = ' <span class="tag-stale">(غير متوفر)</span>' if r.get("in_stock") is False else ""
+            if not is_tracked(r):
+                # USER DECISION 2026-12-05 03:13 (still standing): Amazon
+                # prices are UNVERIFIED — hidden entirely, info-only or not.
+                if r.get("store") in UNVERIFIED_STORES:
+                    continue
+                # USER ORDER 2026-12-05 16:21: an untracked price is still
+                # SHOWN — display-only ("للعلم فقط"), no link, no "أقل سعر"
+                # badge, no buy button. The buy path stays tracked-only.
+                if r.get("broken"):
+                    continue
+                price_rows.append(
+                    f'<div class="price-row"><span class="store">{html.escape(label)}'
+                    f' <span class="tag-info">للعلم فقط</span>{stale}{oos}</span>'
+                    f'<span class="val">{fmt_price(r["price"])} <small>جنيه</small></span></div>')
+                continue
             buy_url = r.get("affiliate_url") or r.get("url")
             store_html = (f'<a href="{html.escape(buy_url, quote=True)}" target="_blank" rel="noopener nofollow sponsored">{html.escape(label)}</a>'
                           if buy_url else html.escape(label))
@@ -1101,8 +1214,6 @@ def main():
             buy = r.get("affiliate_url") or r.get("url")
             buy_btn = (f'<a class="buy-btn" href="{html.escape(buy, quote=True)}" target="_blank" rel="noopener nofollow sponsored">اشتري</a>'
                        if is_low and buy else "")
-            stale = ' <span class="tag-stale">(آخر ظهور)</span>' if r.get("stale") else ""
-            oos = ' <span class="tag-stale">(غير متوفر)</span>' if r.get("in_stock") is False else ""
             price_rows.append(
                 f'<div class="price-row"><span class="store">{store_html}{stale}{oos}</span>'
                 f'<span class="val">{fmt_price(r["price"])} <small>جنيه</small>{badge}{buy_btn}</span></div>')
