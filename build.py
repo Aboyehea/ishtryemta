@@ -940,6 +940,15 @@ __CSS__
 .refchip[hidden]{display:none}
 </style>
 
+<!-- «كوبون نون» — ADD-ON (2026-12-05): code HITER, 10% (max 75 EGP), valid
+     to Dec 31, 2026 — verified live in the Noon affiliates portal 21:49 EET.
+     Homepage only, visible to all visitors. -->
+<div class="coupon-line">اشتري من نون واستخدم كود <b>HITER</b> عند الدفع — خصم 10% (بحد أقصى 75 جنيه)</div>
+<style>
+.coupon-line{background:var(--gold);color:var(--navy);text-align:center;padding:10px 16px;font-weight:800;font-size:.95rem}
+.coupon-line b{letter-spacing:1px}
+</style>
+
 <!-- «ابحث بالرابط» — ADD-ON (2026-12-05): its own box, homepage only. Nothing
      else on the page was changed for it. Scoped .linksearch-* classes + a
      <style> block inside the box; the logic lives in link-search.js. -->
