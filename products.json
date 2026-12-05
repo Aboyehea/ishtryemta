@@ -325,14 +325,13 @@
           "url": null
         },
         {
-          "affiliate_url": null,
-          "custom_link_todo": true,
+          "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-black-middle-east-version/N70437687V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
-          "last_checked": "2026-12-04",
-          "price": 14555,
-          "stale": true,
+          "last_checked": "2026-12-05",
+          "price": 14758,
+          "stale": false,
           "store": "noon",
-          "url": null
+          "url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-black-middle-east-version/N70437687V/p/"
         }
       ],
       "spec": "أرخص 5G في القايمة • بطارية 5,160 مللي أمبير",
@@ -1527,7 +1526,7 @@
       "retailers": [
         {
           "in_stock": true,
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-05",
           "price": 1400,
           "stale": false,
           "store": "noon",
@@ -1537,7 +1536,7 @@
         },
         {
           "in_stock": true,
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-05",
           "price": 1667,
           "stale": false,
           "store": "jumia",
@@ -1559,8 +1558,8 @@
       "retailers": [
         {
           "in_stock": true,
-          "last_checked": "2026-12-04",
-          "price": 1620,
+          "last_checked": "2026-12-05",
+          "price": 1750,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/soundcore-r60i-nc-by-anker-real-time-adaptive-noise-cancelling-hi-res-sound-wireless-bluetooth-earbuds-translation-earbuds-50h-playtime-wireless-earbuds-bluetooth-earbuds-bluetooth-headphones-black/N70304821V/p/?o=d68bba65c919e80e",
@@ -1569,8 +1568,8 @@
         },
         {
           "in_stock": true,
-          "last_checked": "2026-12-04",
-          "price": 1750,
+          "last_checked": "2026-12-05",
+          "price": 1640,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/mlp-earbuds/anker/",
@@ -1579,7 +1578,7 @@
         }
       ],
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 1,620 جنيه.",
+      "verdict_reason": "جوميا أرخص سعر حالي 1,640 جنيه",
       "drop": false
     },
     {
@@ -1591,8 +1590,8 @@
       "retailers": [
         {
           "in_stock": true,
-          "last_checked": "2026-12-04",
-          "price": 3999,
+          "last_checked": "2026-12-05",
+          "price": 3700,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/dualsense-wireless-controller-for-playstation-5-white/N40633049A/p/?o=ae1603b6a8de4f9e",
@@ -1601,8 +1600,8 @@
         },
         {
           "in_stock": true,
-          "last_checked": "2026-12-04",
-          "price": 3999,
+          "last_checked": "2026-12-05",
+          "price": 4499,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/slp/playstation-5-controller/",
@@ -1611,8 +1610,8 @@
         }
       ],
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح 3,999 جنيه على نون وجوميا.",
-      "drop": false
+      "verdict_reason": "نزل من 3,999 لـ 3,700 — وفّرت 299 جنيه",
+      "drop": true
     },
     {
       "id": "microsoft-xbox-wireless-controller-carbon-black",
@@ -1623,7 +1622,7 @@
       "retailers": [
         {
           "in_stock": true,
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-05",
           "price": 3901,
           "stale": false,
           "store": "noon",
@@ -1633,7 +1632,7 @@
         },
         {
           "in_stock": true,
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-05",
           "price": 4354,
           "stale": false,
           "store": "jumia",
@@ -1655,8 +1654,8 @@
       "retailers": [
         {
           "in_stock": true,
-          "last_checked": "2026-12-04",
-          "price": 45500,
+          "last_checked": "2026-12-05",
+          "price": 46990,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/?o=fef7fc20742203bb",
@@ -1665,7 +1664,7 @@
         },
         {
           "in_stock": false,
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-05",
           "price": 48999,
           "stale": false,
           "store": "jumia",
@@ -1676,7 +1675,7 @@
         }
       ],
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 45,500 جنيه.",
+      "verdict_reason": "نون أرخص سعر حالي 46,990 جنيه",
       "drop": false
     },
     {
@@ -1688,8 +1687,8 @@
       "retailers": [
         {
           "in_stock": true,
-          "last_checked": "2026-12-04",
-          "price": 3190,
+          "last_checked": "2026-12-05",
+          "price": 2945,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/york-15-kg-adjustable-chrome-dumbbell-set-with-storage-case-free-workout-gloves-ideal-for-home-strength-and-fitness-training-135204650.html",
@@ -1698,7 +1697,7 @@
         },
         {
           "in_stock": true,
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-05",
           "price": 3700,
           "stale": false,
           "store": "noon",
@@ -1708,7 +1707,7 @@
         }
       ],
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 3,700 جنيه.",
+      "verdict_reason": "أقل سعر متاح على نون 3,700 جنيه",
       "drop": false
     },
     {
@@ -5217,7 +5216,7 @@
       ],
       "spec": "16 بوصة • 75 وات • 3 سرعات • 6 ريش • تدفق 100 م³/دقيقة • تذبذب تلقائي • أسود",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على جوميا 2,085 جنيه"
+      "verdict_reason": "سعر جوميا الحالي 2,085 جنيه — لينك الشراء المباشر لسه بيتجهز"
     },
     {
       "category": "home",
