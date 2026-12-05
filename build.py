@@ -14,8 +14,14 @@ CONFIG = os.path.join(HERE, "config.json")
 OUT_HTML = os.path.join(HERE, "index.html")
 OUT_SITEMAP = os.path.join(HERE, "sitemap.xml")
 OUT_ROBOTS = os.path.join(HERE, "robots.txt")
+OUT_SW = os.path.join(HERE, "sw.js")
 PRODUCTS_DIR = os.path.join(HERE, "products")
 SITE = "https://aboyehea.github.io/ishtryemta/"
+
+# Web Push (VAPID) public key — PUBLIC by design, safe to embed in the site JS
+# and in the Worker source. The matching private key lives ONLY as a Cloudflare
+# Worker secret (VAPID_PRIVATE_KEY) — never in this file or the repo.
+VAPID_PUBLIC_KEY = "BMnbDJLpxGorD4jcATEuzUU92Ijes1KIDuwKvs7KHdfVg2jlh4R5LPnBut7MfGmGhIU1YsS9XNXuIF3Xd2rw_QM"
 
 # Google Analytics 4: measurement ID comes ONLY from config.json (ga4_measurement_id).
 # Empty/missing = no-op (no tag injected). Never hardcode or invent an ID here.
@@ -278,6 +284,9 @@ a{color:var(--gold-strong)}
 .alerts-panel.open{display:block}
 .alerts-panel h3{margin:0 0 6px;font-family:"Cairo",sans-serif;font-size:1rem}
 .alerts-panel p{margin:0 0 8px;color:var(--muted);font-size:.85rem}
+.push-btn{width:100%;border:0;border-radius:12px;background:var(--gold);color:var(--navy);font-weight:800;padding:10px 14px;cursor:pointer;margin:2px 0 6px}
+.push-btn:disabled{background:var(--green-soft);color:var(--green);cursor:default}
+.push-msg{font-size:.82rem;color:var(--muted)}
 .alert-item{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-top:1px solid var(--line);font-size:.9rem}
 .alert-item b{font-weight:700}
 .alert-item .rm{background:none;border:0;color:var(--muted);cursor:pointer;font-size:1rem;line-height:1}
@@ -409,6 +418,52 @@ const ALERT_KEY = "ishtryemta_alerts_v1";
 const getAlerts = () => { try { return JSON.parse(localStorage.getItem(ALERT_KEY) || "[]"); } catch(e){ return []; } };
 const saveAlerts = a => localStorage.setItem(ALERT_KEY, JSON.stringify(a));
 
+/* Web Push — price alerts even when the site is closed. The VAPID public key
+   is public by design; the subscription + followed/viewed ids are POSTed to
+   the Worker (/subscribe), which sends the push when a followed price drops. */
+const VAPID_PUBLIC_KEY = "__VAPID_PUBLIC_KEY__";
+const VIEWED_KEY = "ishtryemta_viewed_v1";
+const getViewed = () => { try { return JSON.parse(localStorage.getItem(VIEWED_KEY) || "[]"); } catch(e){ return []; } };
+function recordViewed(id){
+  try {
+    const v = getViewed().filter(x => x !== id);
+    v.unshift(id);
+    localStorage.setItem(VIEWED_KEY, JSON.stringify(v.slice(0, 20)));
+  } catch(e){ /* storage unavailable: viewed interests just stay empty */ }
+}
+function urlBase64ToUint8Array(b64){
+  const pad = "=".repeat((4 - b64.length % 4) % 4);
+  const raw = atob((b64 + pad).replace(/-/g, "+").replace(/_/g, "/"));
+  const out = new Uint8Array(raw.length);
+  for (let i = 0; i < raw.length; i++) out[i] = raw.charCodeAt(i);
+  return out;
+}
+let pushReg = null;
+async function getPushReg(){
+  if (!("serviceWorker" in navigator) || !("PushManager" in window)) return null;
+  try {
+    pushReg = pushReg || await navigator.serviceWorker.register("sw.js");
+    return pushReg;
+  } catch(e){ return null; }
+}
+/* Re-POST the current subscription + followed/viewed lists so the server
+   always knows the user's current interests. Silent no-op when push is
+   unsupported or not enabled — the local bell alerts still work. */
+async function syncPushSubscription(){
+  try {
+    const reg = await getPushReg();
+    if (!reg) return false;
+    const sub = await reg.pushManager.getSubscription();
+    if (!sub) return false;
+    const res = await fetch(WORKER_URL + "/subscribe", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ subscription: sub.toJSON(), productIds: getAlerts(), interests: getViewed() }),
+    });
+    return res.ok;
+  } catch(e){ return false; }
+}
+
 function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 
 function buildFilters(){
@@ -499,6 +554,7 @@ function render(){
       let a = getAlerts();
       if (a.includes(id)) a = a.filter(x => x !== id); else a.push(id);
       saveAlerts(a);
+      syncPushSubscription();
       render(); updateBell();
     };
   });
@@ -565,13 +621,60 @@ function updateBell(){
     return '<div class="alert-item"><span><b>' + esc(p.name) + '</b><br>أقل سعر حالي: ' + lowTxt + '</span><button class="rm" data-id="' + esc(id) + '" aria-label="إزالة">✕</button></div>';
   }).join("");
   list.querySelectorAll(".rm").forEach(b => {
-    b.onclick = () => { saveAlerts(getAlerts().filter(x => x !== b.dataset.id)); render(); updateBell(); };
+    b.onclick = () => { saveAlerts(getAlerts().filter(x => x !== b.dataset.id)); syncPushSubscription(); render(); updateBell(); };
   });
 }
 
 document.getElementById("bellBtn").onclick = () => {
   document.getElementById("alertsPanel").classList.toggle("open");
 };
+
+/* "فعّل الإشعارات" — request permission, create the push subscription, POST
+   it to the Worker. Plain Arabic message on every failure — never silent. */
+const pushBtn = document.getElementById("pushBtn");
+const pushMsg = document.getElementById("pushMsg");
+async function refreshPushUI(){
+  if (!pushBtn) return;
+  if (!("serviceWorker" in navigator) || !("PushManager" in window) || !("Notification" in window)) {
+    pushBtn.disabled = true;
+    pushBtn.textContent = "🔔 فعّل الإشعارات";
+    pushMsg.textContent = "متصفحك مش بيدعم الإشعارات — جرّب كروم على أندرويد.";
+    return;
+  }
+  try {
+    const reg = await getPushReg();
+    const sub = reg ? await reg.pushManager.getSubscription() : null;
+    if (sub) {
+      pushBtn.textContent = "✓ الإشعارات شغالة";
+      pushBtn.disabled = true;
+      pushMsg.textContent = "هتوصلك إشعارات لما سعر منتج من اللي بتتابعهم ينزل، حتى لو قفلت الموقع.";
+    } else {
+      pushBtn.textContent = "🔔 فعّل الإشعارات";
+      pushBtn.disabled = false;
+      pushMsg.textContent = "";
+    }
+  } catch(e){ pushMsg.textContent = "حصلت مشكلة في تفعيل الإشعارات — جرّب تاني."; }
+}
+if (pushBtn) pushBtn.onclick = async () => {
+  pushMsg.textContent = "… مستني إذنك";
+  try {
+    const perm = await Notification.requestPermission();
+    if (perm !== "granted") { pushMsg.textContent = "الإشعارات مقفولة — فعّلها من إعدادات المتصفح لو حابب."; return; }
+    const reg = await getPushReg();
+    if (!reg) { pushMsg.textContent = "متصفحك مش بيدعم الإشعارات."; return; }
+    let sub = await reg.pushManager.getSubscription();
+    if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: urlBase64ToUint8Array(VAPID_PUBLIC_KEY) });
+    const ok = await syncPushSubscription();
+    if (ok) {
+      pushBtn.textContent = "✓ الإشعارات شغالة";
+      pushBtn.disabled = true;
+      pushMsg.textContent = "تمام — هتوصلك إشعارات لما سعر منتج من اللي بتتابعهم ينزل.";
+    } else {
+      pushMsg.textContent = "اتسجلت على جهازك بس مقدرناش نحفظها على السيرفر — جرّب تاني.";
+    }
+  } catch(e){ pushMsg.textContent = "حصلت مشكلة — تأكد إنك موافق على الإشعارات وجرّب تاني."; }
+};
+refreshPushUI();
 document.addEventListener("click", e => {
   if (!e.target.closest(".bell-wrap")) document.getElementById("alertsPanel").classList.remove("open");
 });
@@ -610,6 +713,40 @@ buildFilters();
 render();
 updateBell();
 </script>"""
+
+# Service worker — served from the site root (sw.js). Handles push
+# notifications (title = product name, body = new price) and opens the product
+# page on tap. No icon: the store repo has no logo asset (add one later if
+# wanted — the notification works without it).
+SW_TEMPLATE = """// ishtryemta service worker — price-alert push notifications.
+self.addEventListener("push", (event) => {
+  let data = {};
+  try { data = event.data ? event.data.json() : {}; } catch (e) { data = {}; }
+  const title = data.title || "اشتري إمتى";
+  const body = data.body || "في تحديث سعر على منتج بتتابعه";
+  const url = data.url || "https://aboyehea.github.io/ishtryemta/";
+  event.waitUntil(
+    self.registration.showNotification(title, {
+      body: body,
+      tag: "ishtryemta-" + (data.productId || "price"),
+      data: { url: url },
+    })
+  );
+});
+
+self.addEventListener("notificationclick", (event) => {
+  event.notification.close();
+  const url = (event.notification.data && event.notification.data.url) || "https://aboyehea.github.io/ishtryemta/";
+  event.waitUntil(
+    clients.matchAll({ type: "window", includeUncontrolled: true }).then((list) => {
+      for (const client of list) {
+        if (client.url === url && "focus" in client) return client.focus();
+      }
+      if (clients.openWindow) return clients.openWindow(url);
+    })
+  );
+});
+"""
 
 HTML_TEMPLATE = """<!doctype html>
 <html lang="ar" dir="rtl">
@@ -655,6 +792,8 @@ __CSS__
       <div class="alerts-panel" id="alertsPanel">
         <h3>تنبيهات الأسعار بتاعتك</h3>
         <p>هننبهك هنا لما سعر منتج من اللي بتتابعهم ينزل. التنبيهات بتتحفظ على جهازك.</p>
+        <button class="push-btn" id="pushBtn" type="button">🔔 فعّل الإشعارات</button>
+        <p class="push-msg" id="pushMsg"></p>
         <div id="alertsList"></div>
       </div>
     </div>
@@ -776,6 +915,19 @@ __CSS__
     <p>روابط تسوق — قد نربح عمولة بدون زيادة عليك.</p>
   </div>
 </footer>
+<script>
+// Track this product as recently viewed (push "interests") + register the
+// service worker so price alerts keep working after the site is closed.
+(function(){
+  try {
+    var KEY = "ishtryemta_viewed_v1";
+    var v = JSON.parse(localStorage.getItem(KEY) || "[]").filter(function(x){ return x !== "__PID__"; });
+    v.unshift("__PID__");
+    localStorage.setItem(KEY, JSON.stringify(v.slice(0, 20)));
+  } catch(e){}
+  if ("serviceWorker" in navigator) { navigator.serviceWorker.register("../sw.js").catch(function(){}); }
+})();
+</script>
 </body>
 </html>
 """
@@ -820,7 +972,8 @@ def main():
 
     js = (JS.replace("__CHECKED_ON__", updated)
             .replace("__PRODUCTS_JSON__", json.dumps(js_products(products, history), ensure_ascii=False))
-            .replace("__CATS_JSON__", json.dumps(cats, ensure_ascii=False)))
+            .replace("__CATS_JSON__", json.dumps(cats, ensure_ascii=False))
+            .replace("__VAPID_PUBLIC_KEY__", VAPID_PUBLIC_KEY))
 
     html_out = (HTML_TEMPLATE
                 .replace("__DESC__", html.escape(desc, quote=True))
@@ -833,6 +986,10 @@ def main():
                 .replace("__JS__", js))
     with open(OUT_HTML, "w", encoding="utf-8") as f:
         f.write(html_out)
+
+    # ---- Service worker (sw.js) at the site root — push notifications.
+    with open(OUT_SW, "w", encoding="utf-8") as f:
+        f.write(SW_TEMPLATE)
 
     # ---- Per-product pages: unique SEO title/description + Product JSON-LD each.
     # Internal linking: card -> product page; product page -> category (?cat=) + related.
@@ -922,6 +1079,7 @@ def main():
                 .replace("__PRICE_ROWS__", "".join(price_rows))
                 .replace("__VERDICT__", verdict)
                 .replace("__RELATED__", rel_html)
+                .replace("__PID__", p["id"])
                 .replace("__UPDATED_AR__", updated_ar))
         with open(os.path.join(PRODUCTS_DIR, p["id"] + ".html"), "w", encoding="utf-8") as f:
             f.write(page)
