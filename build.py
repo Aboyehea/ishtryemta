@@ -342,6 +342,7 @@ a{color:var(--gold-strong)}
 .verdict-badge.buy{background:var(--green-soft);color:var(--green)}
 .verdict-badge.wait{background:var(--amber-soft);color:var(--amber)}
 .prices{display:flex;flex-direction:column;gap:6px;border-top:1px dashed var(--line);padding-top:10px}
+.save-line{font-size:.8rem;color:var(--green);font-weight:700;margin-top:6px}
 .price-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.95rem}
 .price-row .store{font-weight:600}
 .price-row .store a{color:inherit;text-decoration:none;border-bottom:1px dotted var(--gold-strong)}
@@ -539,21 +540,34 @@ function render(){
     const catLabel = (CATS.find(c => c.id === p.cat) || {label:""}).label;
     const watched = alerts.includes(p.id);
     const imgHtml = p.image ? '<a href="products/' + esc(p.id) + '.html"><img class="card-img" src="' + esc(p.image) + '" alt="" loading="lazy" /></a>' : "";
-    // Card shows ONE price only: the lowest fresh tracked price.
-    // Full comparison lives on the details page; stale prices never appear on cards.
+    // Card shows the price COMPARISON — the whole point of the store: every fresh
+    // tracked retailer price, cheapest first, lowest row badged, plus the saving
+    // vs the most expensive. Stale prices never appear on cards.
     const freshRows = p.prices.filter(x => !x.stale && x.inStock !== false);
-    const lowRow = freshRows.length ? freshRows.reduce((a, b) => (b.price < a.price ? b : a)) : null;
+    const sortedRows = [...freshRows].sort((a, b) => a.price - b.price);
+    const lowRow = sortedRows.length ? sortedRows[0] : null;
     const lowTxt = isFinite(low) ? fmt(low) : "—";
     const buyBtn = (lowRow && lowRow.buy) ? '<a class="buy-btn big" href="' + esc(lowRow.buy) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a>' : "";
     const badge = p.verdict === "buy"
       ? '<span class="verdict-badge buy">✓ اشتري دلوقتي</span>'
       : '<span class="verdict-badge wait">استنى</span>';
+    const cmpRows = sortedRows.map((r, i) => {
+      const storeHtml = r.buy
+        ? '<a href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">' + esc(r.store) + '</a>'
+        : esc(r.store);
+      const lowBadge = i === 0 ? '<span class="badge-lowest">أقل سعر</span>' : "";
+      return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>';
+    }).join("");
+    const saveLine = sortedRows.length > 1
+      ? '<div class="save-line">وفّر ' + fmt(sortedRows[sortedRows.length - 1].price - sortedRows[0].price) + ' جنيه عن أغلى سعر (' + esc(sortedRows[sortedRows.length - 1].store) + ')</div>'
+      : "";
     card.innerHTML =
       imgHtml +
       '<div class="card-top"><span class="cat">' + esc(catLabel) + '</span>' +
       '<button class="watch-btn' + (watched ? " on" : "") + '" data-id="' + esc(p.id) + '" title="نبّهني لو السعر نزل" aria-label="تنبيه سعر">' + BELL_SVG + '</button></div>' +
       '<h2><a class="card-name" href="products/' + esc(p.id) + '.html">' + esc(p.name) + '</a></h2>' +
       '<div class="price-line"><b>' + lowTxt + ' <small>جنيه</small></b><span class="store">' + (lowRow ? esc(lowRow.store) : "") + '</span></div>' +
+      '<div class="prices">' + cmpRows + '</div>' + saveLine +
       '<div class="card-actions">' + buyBtn + badge + '</div>';
     grid.appendChild(card);
   });
