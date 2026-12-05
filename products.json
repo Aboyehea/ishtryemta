@@ -8725,7 +8725,7 @@
     },
     {
       "category": "screens",
-      "drop": false,
+      "drop": true,
       "id": "samsung-55inch-ua55m70hauxeg-4k",
       "image": "https://f.nooncdn.com/p/pzsku/ZEEBF45FEAC87B196DBF5Z/45/_/1780570280/33acaef0-f8d2-43d5-bfa8-a6889dee9b06.jpg",
       "name": "سامسونج 55 بوصة Mini LED 4K — UA55M70HAUXEG (2026)",
@@ -8735,7 +8735,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 24599.0,
+          "price": 24385.8,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/55-inch-mini-led-4k-smart-tv-advanced-ai-picture-engine-hdr10-smart-tizen-os-2026-black-ua55m70hauxeg-ua55m70hauxeg-black/N70373636V/p/"
@@ -8743,7 +8743,8 @@
       ],
       "spec": "سمارت • نظام Tizen • دقة 4K • HDR",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 24,599 جنيه."
+      "verdict_reason": "نزل من 24,599 لـ 24,385.8 — وفّرت 213.2 جنيه",
+      "last_checked": "2026-12-05"
     },
     {
       "category": "screens",
@@ -8765,7 +8766,8 @@
       ],
       "spec": "سمارت • دقة 4K",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 28,999 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 28,999 جنيه.",
+      "last_checked": "2026-12-05"
     },
     {
       "category": "screens",
@@ -8787,7 +8789,8 @@
       ],
       "spec": "سمارت • نظام Tizen • دقة 4K",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 30,055 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 30,055 جنيه.",
+      "last_checked": "2026-12-05"
     },
     {
       "category": "screens",
@@ -8801,7 +8804,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 37990.0,
+          "price": 38012.75,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/75-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua75u8000huxeg-black/N70370365V/p/"
@@ -8809,11 +8812,12 @@
       ],
       "spec": "سمارت • دقة 4K",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 37,990 جنيه."
+      "verdict_reason": "نون أرخص سعر حالي 38,012.75 جنيه",
+      "last_checked": "2026-12-05"
     },
     {
       "category": "screens",
-      "drop": false,
+      "drop": true,
       "id": "samsung-85inch-ua85u8000huxeg-4k",
       "image": "https://f.nooncdn.com/p/pzsku/Z2AB956B480250119E509Z/45/_/1778505397/b1008fde-eb3a-4d1c-a581-2a896fc0561d.jpg",
       "name": "سامسونج 85 بوصة كريستال UHD 4K — UA85U8000HUXEG (2026)",
@@ -8823,7 +8827,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 61499.0,
+          "price": 61248.75,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/85-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua85u8000huxeg-black/N70370366V/p/"
@@ -8831,7 +8835,8 @@
       ],
       "spec": "سمارت • دقة 4K",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 61,499 جنيه."
+      "verdict_reason": "نزل من 61,499 لـ 61,248.75 — وفّرت 250.25 جنيه",
+      "last_checked": "2026-12-05"
     },
     {
       "category": "screens",
@@ -8853,7 +8858,8 @@
       ],
       "spec": "سمارت • نظام Tizen • دقة 4K",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 61,499 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 61,499 جنيه.",
+      "last_checked": "2026-12-05"
     },
     {
       "category": "screens",
