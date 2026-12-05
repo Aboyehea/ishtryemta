@@ -6625,7 +6625,7 @@
     },
     {
       "category": "phones",
-      "drop": false,
+      "drop": true,
       "id": "oppo-a6x-4g-4gb-64gb-purple",
       "image": "https://f.nooncdn.com/p/pzsku/ZF2D882BA41E4CCE575CDZ/45/_/1780306570/9fd5cf97-5966-4157-99e8-41818503591d.jpg",
       "name": "أوبو A6X (4G) — 4 جيجا رام + 64 جيجا — بنفسجي غامق",
@@ -6635,7 +6635,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 9999.0,
+          "price": 9911,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/a6x-dual-sim-plum-purple-4gb-ram-64gb-4g-middle-east-version/N70275701V/p/"
@@ -6643,7 +6643,7 @@
       ],
       "spec": "شريحتين • 4G • بنفسجي غامق",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 9,999 جنيه."
+      "verdict_reason": "نزل من 9,999 لـ 9,911 — وفّرت 88 جنيه"
     },
     {
       "category": "phones",
