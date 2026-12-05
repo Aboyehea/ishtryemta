@@ -1273,6 +1273,10 @@
     {
       "date": "2026-12-04",
       "lowest": 58
+    },
+    {
+      "date": "2026-12-05",
+      "lowest": 73
     }
   ],
   "xiaomi-air-compressor-2-pro": [
@@ -1291,6 +1295,10 @@
     {
       "date": "2026-12-05",
       "lowest": 880.95
+    },
+    {
+      "date": "2026-12-05",
+      "lowest": 868.95
     }
   ],
   "bipow-2-power-bank-20000mah-20w": [

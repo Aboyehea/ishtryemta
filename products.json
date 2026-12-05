@@ -5772,8 +5772,8 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-04",
-          "price": 78,
+          "last_checked": "2026-12-05",
+          "price": 77.5,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/areon-dry-smile-car-hanging-fragrance-new-car-133621740.html"
@@ -5782,16 +5782,16 @@
           "affiliate_url": "https://www.noon.com/egypt-en/areon-dry-smile-car-hanging-fragrance-new-car/Z61F4E75FD03A84B17BA1Z/p/?o=a19d974688c70c5f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-04",
-          "price": 58,
+          "last_checked": "2026-12-05",
+          "price": 73,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/areon-dry-smile-car-hanging-fragrance-new-car/Z61F4E75FD03A84B17BA1Z/p/?o=a19d974688c70c5f"
         }
       ],
       "spec": "معطر سيارة أريون دراي سمايل • رائحة سيارة جديدة • ورقي معلّق بشكل وجه مبتسم • موديل CC1377",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر على نون 58 جنيه — أقل سعر في السنة — بدل 78 على جوميا"
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 58 لـ 73 — استنى نزول"
     },
     {
       "category": "car",
@@ -5849,7 +5849,7 @@
     },
     {
       "category": "power-banks",
-      "drop": false,
+      "drop": true,
       "id": "joyroom-qp192-star-power-bank-20000mah",
       "image": "https://f.nooncdn.com/p/pzsku/Z0B97738D0C54F51842ACZ/45/_/1779704287/769d4016-133c-489b-b7b1-d81b7b1b4fc3.jpg",
       "name": "باور بانك جوي روم JR-QP192 ستار سيريس 20000 مللي أمبير — 22.5 وات بشاشة رقمية (أسود)",
@@ -5859,7 +5859,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 880.95,
+          "price": 868.95,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/jr-qp192-star-series-mini-power-bank-20000mah-22-5w-max-super-fast-charging-digital-display-compact-lightweight-dual-usb-c-in-out-usb-a-black/N70357331V/p/"
@@ -5867,7 +5867,7 @@
       ],
       "spec": "سعة 20000 مللي أمبير • شحن فائق السرعة 22.5 وات • شاشة رقمية • USB-C مزدوج + USB-A",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر حالي على نون 881 جنيه — متوفر"
+      "verdict_reason": "نزل من 880.95 لـ 868.95 — وفّرت 12 جنيه"
     },
     {
       "category": "power-banks",
