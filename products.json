@@ -13011,7 +13011,7 @@
     },
     {
       "category": "beauty",
-      "drop": false,
+      "drop": true,
       "id": "loreal-paris-elvive-glycolic-gloss-shampoo-for-2",
       "image": "https://f.nooncdn.com/p/pzsku/Z146480436FBF8467A3EAZ/45/_/1790495950/af4d4a02-63e1-43ac-a8c4-b301c8295632.jpg",
       "name": "شامبو لوريال باريس إلفيف جليكوليك جلوس للشعر الباهت — 400 مل",
@@ -13020,8 +13020,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/loreal-paris-elvive-glycolic-gloss-shampoo-for-dull-porous-hair-400ml/Z146480436FBF8467A3EAZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 327,
+          "last_checked": "2026-12-06",
+          "price": 294,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/loreal-paris-elvive-glycolic-gloss-shampoo-for-dull-porous-hair-400ml/Z146480436FBF8467A3EAZ/p/"
@@ -13029,7 +13029,7 @@
       ],
       "spec": "شامبو • للشعر الباهت والمسامي • 400 مل",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 327 جنيه."
+      "verdict_reason": "نزل من 327 لـ 294 — وفّرت 33 جنيه."
     },
     {
       "category": "beauty",
