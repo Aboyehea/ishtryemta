@@ -144,6 +144,7 @@ a{color:var(--gold-strong)}
 .verdict-badge.buy{background:var(--green-soft);color:var(--green)}
 .verdict-badge.wait{background:var(--amber-soft);color:var(--amber)}
 .prices{display:flex;flex-direction:column;gap:6px;border-top:1px dashed var(--line);padding-top:10px}
+.save-line{font-size:.8rem;color:var(--green);font-weight:700;margin-top:6px}
 .price-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.95rem}
 .price-row .store{font-weight:600}
 .price-row .store a{color:inherit;text-decoration:none;border-bottom:1px dotted var(--gold-strong)}
@@ -152,6 +153,7 @@ a{color:var(--gold-strong)}
 .price-row .val small{font-weight:500;color:var(--muted);font-size:.78rem}
 .badge-lowest{background:var(--gold);color:var(--navy);font-size:.7rem;font-weight:800;border-radius:999px;padding:2px 8px;margin-inline-start:6px;white-space:nowrap}
 .tag-stale{font-size:.72rem;color:var(--muted);font-weight:600}
+.tag-info{font-size:.72rem;color:var(--gold-strong);font-weight:700}
 .buy-btn{display:inline-block;background:var(--gold);color:var(--navy);font-size:.78rem;font-weight:800;border-radius:999px;padding:3px 12px;margin-inline-start:6px;text-decoration:none;white-space:nowrap}
 .buy-btn:hover{filter:brightness(1.07)}
 .verdict{border-radius:12px;padding:10px 12px;font-size:.95rem}
@@ -185,7 +187,7 @@ a{color:var(--gold-strong)}
 footer{background:var(--navy-strong);color:#c8d6e5;padding:18px 0 22px;font-size:.88rem}
 footer b{color:#fff;font-family:"Cairo",sans-serif}
 footer p{margin:0}
-@media (max-width:640px){.hero h1{font-size:1.6rem}.search-box{flex-direction:column}.search-box button{width:100%}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}.card{padding:10px}.card-img{height:140px}.price-line b{font-size:1.15rem}.app-btn{font-size:.8rem;padding:8px 10px}.brand-name small{display:none}}
+@media (max-width:640px){.hero h1{font-size:1.6rem}.search-box{flex-direction:column}.search-box button{width:100%}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}.card{padding:10px}.card-img{height:140px}.price-line b{font-size:1.15rem}.card-actions{flex-direction:column;align-items:stretch}.verdict-badge{text-align:center}.app-btn{font-size:.8rem;padding:8px 10px}.brand-name small{display:none}}
 </style>
 </head>
 <body>
@@ -202,9 +204,9 @@ footer p{margin:0}
   <h1>حذاء أديداس Duramo SL 2 حريمي — جري</h1>
   <p class="spec">جري • Cloudfoam • خامة نسيج • كود IH8228 على نون وIH8227 على جوميا (لون مختلف لنفس الموديل)</p>
   <img class="card-img" style="max-width:480px" src="https://f.nooncdn.com/p/pzsku/Z429BA0B884BB9DE82015Z/45/_/1771830204/8ba28271-e62c-4fd3-8037-e32fa380afaa.jpg?width=800" alt="" loading="lazy" />
-  <div class="prices" style="max-width:640px"><div class="price-row"><span class="store"><a href="https://www.noon.com/egypt-en/duramo-sl-2-running-shoes/Z429BA0B884BB9DE82015Z/p/?o=ba9f0d96563c332f&amp;utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">نون</a></span><span class="val">2,457 <small>جنيه</small><span class="badge-lowest">أقل سعر</span><a class="buy-btn" href="https://www.noon.com/egypt-en/duramo-sl-2-running-shoes/Z429BA0B884BB9DE82015Z/p/?o=ba9f0d96563c332f&amp;utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">اشتري</a></span></div></div>
+  <div class="prices" style="max-width:640px"><div class="price-row"><span class="store"><a href="https://www.noon.com/egypt-en/duramo-sl-2-running-shoes/Z429BA0B884BB9DE82015Z/p/?o=ba9f0d96563c332f&amp;utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">نون</a></span><span class="val">2,457 <small>جنيه</small><span class="badge-lowest">أقل سعر</span><a class="buy-btn" href="https://www.noon.com/egypt-en/duramo-sl-2-running-shoes/Z429BA0B884BB9DE82015Z/p/?o=ba9f0d96563c332f&amp;utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">اشتري</a></span></div><div class="price-row"><span class="store">جوميا <span class="tag-info">للعلم فقط</span></span><span class="val">2,729 <small>جنيه</small></span></div></div>
   <div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">أقل سعر على نون 2,457 جنيه</span></div>
-  <p class="checked">اتفحص يوم 4 ديسمبر 2026 • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>
+  <p class="checked">اتفحص يوم 5 ديسمبر 2026 • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>
   <section class="related">
     <h2>منتجات مشابهة</h2>
     <ul><li><a href="nike-court-vision-low-next-nature-women.html">حذاء نايك Court Vision Low Next Nature حريمي — سنيكرز</a><span>سنيكرز • جلد صناعي • مواد معاد تدويرها 20% • كود DH3158-003 أسود/أبيض متطابق على المتجرين</span></li><li><a href="nike-downshifter-13-women.html">حذاء نايك Downshifter 13 حريمي — جري</a><span>جري • 80% نسيج • كود FD6476 (001 أسود على نون / 110 أبيض على جوميا)</span></li></ul>
