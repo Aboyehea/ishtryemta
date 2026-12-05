@@ -4,6 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
+<link rel="manifest" href="/ishtryemta/manifest.json" />
+<meta name="theme-color" content="#0a2540" />
+<link rel="apple-touch-icon" href="/ishtryemta/apple-touch-icon.png" />
 <meta name="description" content="سخان فريش Relax — 50 لتر كهرباء — 50 لتر • 1500 وات • عزل بولي يوريثان • ترمومتر تناظري • أمان مزدوج • أبيض. أقل سعر 3,389 جنيه على رنين. قارن الأسعار قبل…" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://aboyehea.github.io/ishtryemta/products/fresh-heater-relax-50.html" />
@@ -66,7 +69,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans A
 button,input{font:inherit}
 a{color:var(--gold-strong)}
 .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
-.topbar{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line)}
+.topbar{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 2px 16px rgba(10,37,64,.06)}
 .topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
 .brand-mark{width:42px;height:42px;border-radius:12px;flex:none;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-family:"Cairo",sans-serif;font-weight:900;font-size:1.4rem}
@@ -74,6 +77,7 @@ a{color:var(--gold-strong)}
 .brand-name small{display:block;font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:500;font-size:.72rem;color:var(--muted)}
 .bell-wrap{position:relative;margin-inline-start:auto}
 .bell-top{position:relative;width:42px;height:42px;border-radius:12px;padding:0;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer;font-size:1.15rem}
+.bell-top svg{width:20px;height:20px}
 .bell-top:hover{border-color:var(--gold);color:var(--gold-strong)}
 .app-btn{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;background:var(--gold);color:#1a1206;font-weight:800;font-size:.9rem;padding:9px 14px;border-radius:12px;text-decoration:none;white-space:nowrap}
 .app-btn:hover{filter:brightness(1.07)}
@@ -83,21 +87,29 @@ a{color:var(--gold-strong)}
 .alerts-panel.open{display:block}
 .alerts-panel h3{margin:0 0 6px;font-family:"Cairo",sans-serif;font-size:1rem}
 .alerts-panel p{margin:0 0 8px;color:var(--muted);font-size:.85rem}
+.push-btn{width:100%;border:0;border-radius:12px;background:var(--gold);color:var(--navy);font-weight:800;padding:10px 14px;cursor:pointer;margin:2px 0 6px}
+.push-btn:disabled{background:var(--green-soft);color:var(--green);cursor:default}
+.push-msg{font-size:.82rem;color:var(--muted)}
 .alert-item{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-top:1px solid var(--line);font-size:.9rem}
 .alert-item b{font-weight:700}
 .alert-item .rm{background:none;border:0;color:var(--muted);cursor:pointer;font-size:1rem;line-height:1}
-.hero{background:var(--hero-bg);color:var(--hero-ink);padding:38px 0 30px}
-.hero h1{font-family:"Cairo",sans-serif;font-weight:900;font-size:2.1rem;line-height:1.25;margin:0 0 8px}
+.hero{background:var(--hero-bg);color:var(--hero-ink);padding:30px 0 26px}
+.hero h1{font-family:"Cairo",sans-serif;font-weight:900;font-size:2rem;line-height:1.25;margin:0 0 6px}
 .hero h1 .gold{color:var(--gold)}
-.hero p.tagline{font-size:1.15rem;font-weight:700;color:var(--gold);margin:0 0 6px}
-.hero p.sub{color:var(--hero-muted);margin:0 0 18px;max-width:640px}
+.hero p.tagline{font-size:1.05rem;font-weight:700;color:var(--gold);margin:0 0 16px}
 .search-box{display:flex;gap:8px;max-width:640px}
 .search-box input{flex:1;border-radius:12px;border:1.5px solid transparent;padding:10px 14px;background:var(--surface);color:var(--ink);min-height:2.75rem}
 .search-box input:focus{outline:2px solid var(--gold)}
 .search-box button{border:0;border-radius:12px;background:var(--gold);color:var(--navy);font-weight:800;padding:10px 20px;cursor:pointer;min-height:2.75rem}
 .search-box button:hover{background:#cf9207}
 .search-box button.searched{background:#c98f05;box-shadow:0 2px 12px rgba(232,169,12,.55)}
-.filters{padding:18px 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filters{padding:14px 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* Category strip (Noon/Jumia style): ONE horizontal scrollable row — no wrapping, no counts. */
+.cat-strip{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity;padding:14px 0 10px;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(to left,#000 92%,transparent)}
+.cat-strip::-webkit-scrollbar{display:none}
+.cat-strip .chip{flex:0 0 auto;scroll-snap-align:start;white-space:nowrap}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding:2px 0 10px}
+.toolbar .filters{padding:0}
 .chip{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 16px;cursor:pointer;font-weight:700;font-size:.92rem}
 .chip:hover{border-color:var(--gold)}
 /* Active selection: unmistakable in light AND dark mode — strong gold fill, dark navy text, ✓ prefix, shadow. Explicit hex colors so both themes render identically. */
@@ -111,16 +123,28 @@ a{color:var(--gold-strong)}
 .sort-label{font-size:1rem;color:var(--ink)}
 #sortSelect{background:#e8a90c;color:#0a2540;border:2px solid #c98f05;border-radius:12px;padding:8px 12px;font-weight:800;cursor:pointer;box-shadow:0 2px 10px rgba(232,169,12,.35);max-width:100%}
 #sortSelect:focus{outline:2px solid var(--gold-strong);outline-offset:1px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;padding:14px 0 30px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:18px;display:flex;flex-direction:column;gap:10px}
-.card-img{width:100%;height:180px;object-fit:contain;background:var(--surface-2);border-radius:12px}
-.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
-.cat{font-size:.75rem;font-weight:700;color:var(--muted);background:var(--surface-2);border-radius:999px;padding:3px 10px}
-.watch-btn{border:1.5px solid var(--line);background:var(--surface);border-radius:10px;width:36px;height:36px;cursor:pointer;font-size:1.05rem;line-height:1;flex:none}
-.watch-btn.on{border-color:var(--gold);background:var(--gold-soft)}
-.card h2{font-family:"Cairo",sans-serif;font-size:1.12rem;line-height:1.45;margin:0}
-.card .spec{color:var(--muted);font-size:.88rem;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;padding:12px 0 28px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:14px;display:flex;flex-direction:column;gap:10px;overflow:hidden}
+.card-img{width:100%;height:170px;object-fit:contain;background:var(--surface-2);border-radius:12px}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.cat{font-size:.72rem;font-weight:700;color:var(--muted);background:var(--surface-2);border-radius:999px;padding:3px 10px}
+.watch-btn{border:1.5px solid var(--line);background:var(--surface);border-radius:10px;width:34px;height:34px;cursor:pointer;flex:none;display:grid;place-items:center;color:var(--muted);padding:0}
+.watch-btn svg{width:19px;height:19px}
+.watch-btn.on{border-color:var(--gold);background:var(--gold-soft);color:var(--gold-strong)}
+.card h2{font-family:"Cairo",sans-serif;font-size:1.05rem;line-height:1.45;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card-name{color:var(--ink);text-decoration:none}
+.card-name:hover{color:var(--gold-strong)}
+.price-line{display:flex;align-items:baseline;gap:6px;margin-top:auto}
+.price-line b{font-family:"Cairo",sans-serif;font-size:1.35rem;font-weight:800;line-height:1.2}
+.price-line b small{font-size:.8rem;font-weight:700;color:var(--muted)}
+.price-line .store{color:var(--muted);font-size:.88rem;font-weight:600}
+.card-actions{display:flex;gap:8px;align-items:center}
+.buy-btn.big{flex:1;text-align:center;font-size:.92rem;border-radius:12px;padding:9px 12px}
+.verdict-badge{flex:none;font-size:.75rem;font-weight:800;border-radius:999px;padding:5px 10px;white-space:nowrap}
+.verdict-badge.buy{background:var(--green-soft);color:var(--green)}
+.verdict-badge.wait{background:var(--amber-soft);color:var(--amber)}
 .prices{display:flex;flex-direction:column;gap:6px;border-top:1px dashed var(--line);padding-top:10px}
+.save-line{font-size:.8rem;color:var(--green);font-weight:700;margin-top:6px}
 .price-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.95rem}
 .price-row .store{font-weight:600}
 .price-row .store a{color:inherit;text-decoration:none;border-bottom:1px dotted var(--gold-strong)}
@@ -137,9 +161,6 @@ a{color:var(--gold-strong)}
 .verdict b{font-family:"Cairo",sans-serif}
 .verdict .why{display:block;font-size:.88rem;font-weight:500;margin-top:2px}
 .checked{font-size:.78rem;color:var(--muted);margin-top:auto}
-.details{margin:0;font-size:.88rem}
-.details a{text-decoration:none;font-weight:700}
-.details a:hover{text-decoration:underline}
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0}
 /* Live results (Worker) + retailer fallback buttons — shown only while searching. */
 .live-title{font-family:"Cairo",sans-serif;font-size:1.25rem;margin:6px 0 4px}
@@ -156,24 +177,23 @@ a{color:var(--gold-strong)}
 .related li span{display:block;color:var(--muted);font-size:.85rem}
 .prod-page{padding:22px 0 10px}
 .prod-page h1{font-family:"Cairo",sans-serif;font-size:1.6rem;line-height:1.4;margin:0 0 6px}
-.how{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:30px}
+.how{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:28px}
 .how h2{font-family:"Cairo",sans-serif;margin:0 0 12px;font-size:1.25rem}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
 .step b{display:block;font-family:"Cairo",sans-serif;margin-bottom:2px}
 .step b span{color:var(--gold-strong)}
 .step p{margin:0;color:var(--muted);font-size:.92rem}
-footer{background:var(--navy-strong);color:#c8d6e5;padding:26px 0 34px;font-size:.88rem}
-footer .wrap{display:flex;flex-direction:column;gap:8px}
+footer{background:var(--navy-strong);color:#c8d6e5;padding:18px 0 22px;font-size:.88rem}
 footer b{color:#fff;font-family:"Cairo",sans-serif}
 footer p{margin:0}
-@media (max-width:640px){.hero h1{font-size:1.6rem}.search-box{flex-direction:column}.search-box button{width:100%}}
+@media (max-width:640px){.hero h1{font-size:1.6rem}.search-box{flex-direction:column}.search-box button{width:100%}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}.card{padding:10px}.card-img{height:140px}.price-line b{font-size:1.15rem}.card-actions{flex-direction:column;align-items:stretch}.verdict-badge{text-align:center}.app-btn{font-size:.8rem;padding:8px 10px}.brand-name small{display:none}}
 </style>
 </head>
 <body>
 <header class="topbar">
   <div class="wrap topbar-in">
     <a class="brand" href="../index.html">
-      <span class="brand-mark">؟</span>
+      <span class="brand-mark">٪</span>
       <span class="brand-name">اشتري إمتى<small>دليلك لأسعار مصر — قارن قبل ما تدفع</small></span>
     </a>
   </div>
@@ -183,7 +203,7 @@ footer p{margin:0}
   <h1>سخان فريش Relax — 50 لتر كهرباء</h1>
   <p class="spec">50 لتر • 1500 وات • عزل بولي يوريثان • ترمومتر تناظري • أمان مزدوج • أبيض</p>
   <img class="card-img" style="max-width:480px" src="https://dwecxxryy5p59.cloudfront.net/catalogs/b/c/7/2/bc72025b60bb772f5a6fe9570cc18eac6858be22_fresh_electric_water_heater_relax_50_liters.jpg" alt="" loading="lazy" />
-  <div class="prices" style="max-width:640px"><div class="price-row"><span class="store"><a href="https://www.raneen.com/en/fresh-relax-electric-water-heater-50-liters-white-2" target="_blank" rel="noopener nofollow sponsored">رنين</a></span><span class="val">3,389 <small>جنيه</small><span class="badge-lowest">أقل سعر</span><a class="buy-btn" href="https://www.raneen.com/en/fresh-relax-electric-water-heater-50-liters-white-2" target="_blank" rel="noopener nofollow sponsored">اشتري 🛒</a></span></div></div>
+  <div class="prices" style="max-width:640px"><div class="price-row"><span class="store"><a href="https://www.raneen.com/en/fresh-relax-electric-water-heater-50-liters-white-2" target="_blank" rel="noopener nofollow sponsored">رنين</a></span><span class="val">3,389 <small>جنيه</small><span class="badge-lowest">أقل سعر</span><a class="buy-btn" href="https://www.raneen.com/en/fresh-relax-electric-water-heater-50-liters-white-2" target="_blank" rel="noopener nofollow sponsored">اشتري</a></span></div></div>
   <div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">أقل سعر متاح على رنين 3,389 جنيه</span></div>
   <p class="checked">اتفحص يوم 4 ديسمبر 2026 • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>
   <section class="related">
@@ -194,9 +214,21 @@ footer p{margin:0}
 </main>
 <footer>
   <div class="wrap">
-    <p><b>اشتري إمتى</b> — دليل أسعار مستقل لمساعدتك تاخد قرار الشراء الصح.</p>
-    <p>روابط تسوق — قد نربح عمولة بدون زيادة عليك.</p>
+    <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
   </div>
 </footer>
+<script>
+// Track this product as recently viewed (push "interests") + register the
+// service worker so price alerts keep working after the site is closed.
+(function(){
+  try {
+    var KEY = "ishtryemta_viewed_v1";
+    var v = JSON.parse(localStorage.getItem(KEY) || "[]").filter(function(x){ return x !== "fresh-heater-relax-50"; });
+    v.unshift("fresh-heater-relax-50");
+    localStorage.setItem(KEY, JSON.stringify(v.slice(0, 20)));
+  } catch(e){}
+  if ("serviceWorker" in navigator) { navigator.serviceWorker.register("../sw.js").catch(function(){}); }
+})();
+</script>
 </body>
 </html>
