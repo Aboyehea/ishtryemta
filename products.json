@@ -12748,8 +12748,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/pure-sensual-edp/N26056594A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 695,
+          "last_checked": "2026-12-06",
+          "price": 699,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/pure-sensual-edp/N26056594A/p/"
@@ -12757,7 +12757,7 @@
       ],
       "spec": "عطر",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 695 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 699 جنيه."
     },
     {
       "category": "perfumes",
@@ -12857,7 +12857,7 @@
     },
     {
       "category": "beauty",
-      "drop": false,
+      "drop": true,
       "id": "l-oreal-paris-elvive-fall-resist-with-aminexil",
       "image": "https://f.nooncdn.com/p/pzsku/Z442D631AFB4AEABB53FBZ/45/_/1790152226/d25a039d-4c9f-4883-b0e2-3103d5640bb1.jpg",
       "name": "شامبو لوريال باريس إلفيف فول ريزيست بالأمينيكسيل — 200 مل",
@@ -12866,8 +12866,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/l-oreal-paris-elvive-fall-resist-with-aminexil-reinforcing-shampoo-200-ml/Z442D631AFB4AEABB53FBZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 189,
+          "last_checked": "2026-12-06",
+          "price": 170,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/l-oreal-paris-elvive-fall-resist-with-aminexil-reinforcing-shampoo-200-ml/Z442D631AFB4AEABB53FBZ/p/"
@@ -12875,7 +12875,7 @@
       ],
       "spec": "شامبو مقوٍّ ضد التساقط • 200 مل",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 189 جنيه."
+      "verdict_reason": "نزل من 189 لـ 170 — وفّرت 19 جنيه."
     },
     {
       "category": "beauty",
