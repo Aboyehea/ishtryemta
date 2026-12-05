@@ -83,6 +83,9 @@ a{color:var(--gold-strong)}
 .alerts-panel.open{display:block}
 .alerts-panel h3{margin:0 0 6px;font-family:"Cairo",sans-serif;font-size:1rem}
 .alerts-panel p{margin:0 0 8px;color:var(--muted);font-size:.85rem}
+.push-btn{width:100%;border:0;border-radius:12px;background:var(--gold);color:var(--navy);font-weight:800;padding:10px 14px;cursor:pointer;margin:2px 0 6px}
+.push-btn:disabled{background:var(--green-soft);color:var(--green);cursor:default}
+.push-msg{font-size:.82rem;color:var(--muted)}
 .alert-item{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-top:1px solid var(--line);font-size:.9rem}
 .alert-item b{font-weight:700}
 .alert-item .rm{background:none;border:0;color:var(--muted);cursor:pointer;font-size:1rem;line-height:1}
@@ -96,6 +99,7 @@ a{color:var(--gold-strong)}
 .search-box input:focus{outline:2px solid var(--gold)}
 .search-box button{border:0;border-radius:12px;background:var(--gold);color:var(--navy);font-weight:800;padding:10px 20px;cursor:pointer;min-height:2.75rem}
 .search-box button:hover{background:#cf9207}
+.search-box button.searched{background:#c98f05;box-shadow:0 2px 12px rgba(232,169,12,.55)}
 .filters{padding:18px 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .chip{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 16px;cursor:pointer;font-weight:700;font-size:.92rem}
 .chip:hover{border-color:var(--gold)}
@@ -182,7 +186,7 @@ footer p{margin:0}
   <h1>إنفينكس هوت 60 برو — 8 جيجا رام + 256 جيجا</h1>
   <p class="spec">شاشة AMOLED 6.78 بوصة 144Hz • بطارية 5160 • كاميرا 50MP • شحن 45W</p>
   <img class="card-img" style="max-width:480px" src="https://f.nooncdn.com/p/pzsku/ZE288AA7BACCFE6A34667Z/45/_/1779709339/6241683d-8ee6-43d2-ac73-d127b8cc8311.jpg?width=800" alt="" loading="lazy" />
-  <div class="prices" style="max-width:640px"><div class="price-row"><span class="store"><a href="https://www.jumia.com.eg/infinix-hot-60-pro-dual-sim-4g-8gb-256gb-titanium-silver-135124357.html" target="_blank" rel="noopener nofollow">جوميا</a></span><span class="val">15,033 <small>جنيه</small></span></div><div class="price-row"><span class="store"><a href="https://www.noon.com/egypt-en/hot-60-pro-dual-sim-titanium-silver-8-8gb-ram-256gb-4g-middle-east-version/N70204531V/p/?o=a69712d8757dde3c&amp;shareId=d5e6a3e2-ec4f-4494-96c9-c885664af662" target="_blank" rel="noopener nofollow">نون</a></span><span class="val">14,299 <small>جنيه</small><span class="badge-lowest">أقل سعر</span><a class="buy-btn" href="https://www.noon.com/egypt-en/hot-60-pro-dual-sim-titanium-silver-8-8gb-ram-256gb-4g-middle-east-version/N70204531V/p/?o=a69712d8757dde3c&amp;shareId=d5e6a3e2-ec4f-4494-96c9-c885664af662&amp;utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">اشتري 🛒</a></span></div></div>
+  <div class="prices" style="max-width:640px"><div class="price-row"><span class="store"><a href="https://www.noon.com/egypt-en/hot-60-pro-dual-sim-titanium-silver-8-8gb-ram-256gb-4g-middle-east-version/N70204531V/p/?o=a69712d8757dde3c&amp;shareId=d5e6a3e2-ec4f-4494-96c9-c885664af662&amp;utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">نون</a></span><span class="val">14,299 <small>جنيه</small><span class="badge-lowest">أقل سعر</span><a class="buy-btn" href="https://www.noon.com/egypt-en/hot-60-pro-dual-sim-titanium-silver-8-8gb-ram-256gb-4g-middle-east-version/N70204531V/p/?o=a69712d8757dde3c&amp;shareId=d5e6a3e2-ec4f-4494-96c9-c885664af662&amp;utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">اشتري 🛒</a></span></div></div>
   <div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">أقل سعر متاح على نون 14,299 جنيه</span></div>
   <p class="checked">اتفحص يوم 4 ديسمبر 2026 • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>
   <section class="related">
@@ -197,5 +201,18 @@ footer p{margin:0}
     <p>روابط تسوق — قد نربح عمولة بدون زيادة عليك.</p>
   </div>
 </footer>
+<script>
+// Track this product as recently viewed (push "interests") + register the
+// service worker so price alerts keep working after the site is closed.
+(function(){
+  try {
+    var KEY = "ishtryemta_viewed_v1";
+    var v = JSON.parse(localStorage.getItem(KEY) || "[]").filter(function(x){ return x !== "infinix-hot-60-pro"; });
+    v.unshift("infinix-hot-60-pro");
+    localStorage.setItem(KEY, JSON.stringify(v.slice(0, 20)));
+  } catch(e){}
+  if ("serviceWorker" in navigator) { navigator.serviceWorker.register("../sw.js").catch(function(){}); }
+})();
+</script>
 </body>
 </html>
