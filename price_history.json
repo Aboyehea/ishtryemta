@@ -2949,6 +2949,10 @@
     {
       "date": "2026-12-05",
       "lowest": 3799
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 3850
     }
   ],
   "portable-bluetooth-speaker-waterproof-with-rgb": [
@@ -2961,18 +2965,30 @@
     {
       "date": "2026-12-05",
       "lowest": 1387
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 1345.05
     }
   ],
   "soundcore-select-4-go-bluetooth-speaker-by-anker-2": [
     {
       "date": "2026-12-05",
       "lowest": 1392
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 1350
     }
   ],
   "soundcore-select-4-go-bluetooth-speaker-by-anker-3": [
     {
       "date": "2026-12-05",
       "lowest": 1402
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 1355.11
     }
   ],
   "go4-portable-waterproof-speaker-multicolor": [
