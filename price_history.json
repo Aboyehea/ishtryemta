@@ -1389,6 +1389,10 @@
     {
       "date": "2026-12-05",
       "lowest": 12326.0
+    },
+    {
+      "date": "2026-12-05",
+      "lowest": 12325
     }
   ],
   "redmi-17-4g-6gb-256gb-black": [
@@ -1419,12 +1423,20 @@
     {
       "date": "2026-12-05",
       "lowest": 18176.0
+    },
+    {
+      "date": "2026-12-05",
+      "lowest": 18200
     }
   ],
   "redmi-note-15-5g-8gb-256gb-black": [
     {
       "date": "2026-12-05",
       "lowest": 19475.0
+    },
+    {
+      "date": "2026-12-05",
+      "lowest": 19501
     }
   ],
   "iphone-17-5g-256gb-black-nano-esim": [
@@ -1443,6 +1455,10 @@
     {
       "date": "2026-12-05",
       "lowest": 72771.0
+    },
+    {
+      "date": "2026-12-05",
+      "lowest": 72770
     }
   ],
   "iphone-17-5g-256gb-lavender-esim-only": [
@@ -1497,6 +1513,10 @@
     {
       "date": "2026-12-05",
       "lowest": 9999.0
+    },
+    {
+      "date": "2026-12-05",
+      "lowest": 9911
     }
   ],
   "oppo-a6x-4g-4gb-128gb-blue": [
@@ -1526,7 +1546,11 @@
   "oppo-reno-15f-5g-8gb-256gb-blue": [
     {
       "date": "2026-12-05",
-      "lowest": 27410.0 }, { "date": "2026-12-05", "lowest": 27411
+      "lowest": 27410.0
+    },
+    {
+      "date": "2026-12-05",
+      "lowest": 27411
     }
   ],
   "oppo-reno-16f-5g-8gb-256gb-purple": [
@@ -1641,6 +1665,10 @@
     {
       "date": "2026-12-05",
       "lowest": 7499.0
+    },
+    {
+      "date": "2026-12-05",
+      "lowest": 6799
     }
   ],
   "infinix-smart-20-4g-8gb-64gb-blue": [

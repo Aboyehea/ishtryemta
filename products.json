@@ -6745,7 +6745,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 27411.0,
+          "price": 27411,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/reno-15f-dual-sim-aurora-blue-8gb-ram-256gb-5g-middle-east-version/N70338772V/p/"
@@ -7153,7 +7153,7 @@
     },
     {
       "category": "phones",
-      "drop": false,
+      "drop": true,
       "id": "infinix-smart-20-4g-8gb-64gb-titanium",
       "image": "https://f.nooncdn.com/p/pzsku/ZB383F318BE4E0A9BF5D8Z/45/_/1779705310/af563366-8a55-45bb-91f4-b53d00c1b1df.jpg",
       "name": "إنفينكس سمارت 20 (4G) — 8 جيجا رام + 64 جيجا — تيتانيوم",
@@ -7163,7 +7163,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 7499.0,
+          "price": 6799,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/smart-20-dual-sim-polaris-titanium-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70357049V/p/"
@@ -7171,7 +7171,7 @@
       ],
       "spec": "شريحتين • 4G • تيتانيوم",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 7,499 جنيه."
+      "verdict_reason": "نزل من 7,499 لـ 6,799 — وفّرت 700 جنيه"
     },
     {
       "category": "phones",
