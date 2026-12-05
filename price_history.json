@@ -2845,12 +2845,20 @@
     {
       "date": "2026-12-05",
       "lowest": 14999
+    },
+    {
+      "date": "2026-12-05",
+      "lowest": 13499
     }
   ],
   "soundcore-k20i-by-anker-semi-in-ear-earbuds": [
     {
       "date": "2026-12-05",
       "lowest": 745
+    },
+    {
+      "date": "2026-12-05",
+      "lowest": 812.25
     }
   ],
   "soundcore-k20i-by-anker-semi-in-ear-earbuds-2": [
@@ -2863,12 +2871,20 @@
     {
       "date": "2026-12-05",
       "lowest": 836.35
+    },
+    {
+      "date": "2026-12-05",
+      "lowest": 826.3
     }
   ],
   "soundcore-by-anker-r50i-true-wireless-earbuds": [
     {
       "date": "2026-12-05",
       "lowest": 916
+    },
+    {
+      "date": "2026-12-05",
+      "lowest": 499
     }
   ],
   "anker-r50i-true-wireless-earbuds-10mm-drivers": [

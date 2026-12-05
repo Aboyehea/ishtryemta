@@ -11277,7 +11277,7 @@
     },
     {
       "category": "kitchen",
-      "drop": false,
+      "drop": true,
       "id": "grill-microwave-oven-with-smart-inverter-and",
       "image": "https://f.nooncdn.com/p/pzsku/Z37CC4D347E4B690A91F1Z/45/_/1780306525/7b57b235-25cc-470b-8316-70e61cf50726.jpg",
       "name": "ميكروويف بالشواية انفرتر ذكي 42 لتر 1200 وات MH8265DIS — أسود",
@@ -11287,7 +11287,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 14999,
+          "price": 13499,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/grill-microwave-oven-with-smart-inverter-and-antibacterial-easy-clean-coating-42-l-1200-w-mh8265dis-black/N52484432A/p/"
@@ -11295,7 +11295,7 @@
       ],
       "spec": "ميكروويف مع شواية • 42 لتر • 1200 وات • انفرتر ذكي • أسود",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 14,999 جنيه."
+      "verdict_reason": "نزل من 14,999 لـ 13,499 — وفّرت 1,500 جنيه"
     },
     {
       "category": "audio",
@@ -11309,15 +11309,15 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 745,
+          "price": 812.25,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/soundcore-k20i-by-anker-semi-in-ear-earbuds-bluetooth-wireless-36h-playtime-fast-charge-clear-sound-comfortable-fit-enc-2-mic-clear-calls-custom-eq-ipx5-bluetooth-5-3-app-control-white/N70106567V/p/"
         }
       ],
       "spec": "سماعات أذن لاسلكية • بلوتوث • 36 ساعة تشغيل • شحن سريع • أبيض",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 745 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 745 لـ 812.25 — استنى نزول"
     },
     {
       "category": "audio",
@@ -11343,7 +11343,7 @@
     },
     {
       "category": "audio",
-      "drop": false,
+      "drop": true,
       "id": "soundcore-by-anker-r50i-true-wireless-black",
       "image": "https://f.nooncdn.com/p/pzsku/ZE8D1AAA80A94B28DA83FZ/45/_/1780467455/8b5e5839-10fd-47f6-ba92-ebb1ec712843.jpg",
       "name": "سماعات ساوندكور R50i من أنكر لاسلكية — أسود",
@@ -11353,7 +11353,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 836.35,
+          "price": 826.3,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/soundcore-by-anker-r50i-true-wireless-black/N53409767A/p/"
@@ -11361,11 +11361,11 @@
       ],
       "spec": "سماعات أذن لاسلكية • بلوتوث 5.3 • أسود",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 836.35 جنيه."
+      "verdict_reason": "نزل من 836.35 لـ 826.3 — وفّرت 10.05 جنيه"
     },
     {
       "category": "audio",
-      "drop": false,
+      "drop": true,
       "id": "soundcore-by-anker-r50i-true-wireless-earbuds",
       "image": "https://f.nooncdn.com/p/pzsku/Z5B381488882D2F6A1086Z/45/_/1780466770/001c81ce-911e-4677-b479-b791b571b6da.jpg",
       "name": "سماعات ساوندكور R50i من أنكر لاسلكية — أزرق",
@@ -11375,7 +11375,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 916,
+          "price": 499,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/soundcore-by-anker-r50i-true-wireless-earbuds-10mm-drivers-with-big-bass-bluetooth-5-3-30h-playtime-ipx5-water-resistant-ai-clear-calls-with-2-mics-22-preset-eqs-via-app-blue/N51713473A/p/"
@@ -11383,7 +11383,7 @@
       ],
       "spec": "سماعات أذن لاسلكية • بلوتوث 5.3 • 30 ساعة تشغيل • مقاومة للماء IPX5 • أزرق",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 916 جنيه."
+      "verdict_reason": "نزل من 916 لـ 499 — وفّرت 417 جنيه"
     },
     {
       "category": "audio",
