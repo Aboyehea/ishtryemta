@@ -13173,8 +13173,8 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-barrier-repair-cica-cream-60ml/ZBC7DF3DC326E2A642BA6Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
-          "in_stock": true,
-          "last_checked": "2026-12-05",
+          "in_stock": false,
+          "last_checked": "2026-12-06",
           "price": 214,
           "stale": false,
           "store": "noon",
@@ -13182,8 +13182,8 @@
         }
       ],
       "spec": "كريم سيكا • 60 مل",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 214 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
     },
     {
       "category": "beauty",
@@ -13209,7 +13209,7 @@
     },
     {
       "category": "beauty",
-      "drop": false,
+      "drop": true,
       "id": "dermaelle-hyaluronic-acid-cleansing-gel-200ml",
       "image": "https://f.nooncdn.com/p/pzsku/Z7959883FE3B5C58871CFZ/45/_/1787476245/adfc3492-57b0-4ac1-9b81-aa5a68e575bd.jpg",
       "name": "غسول ديرمايل بالهيالورونيك أسيد — 200 مل",
@@ -13218,8 +13218,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-hyaluronic-acid-cleansing-gel-200ml-packaging-may-vary/Z7959883FE3B5C58871CFZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 222,
+          "last_checked": "2026-12-06",
+          "price": 199,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/dermaelle-hyaluronic-acid-cleansing-gel-200ml-packaging-may-vary/Z7959883FE3B5C58871CFZ/p/"
@@ -13227,7 +13227,7 @@
       ],
       "spec": "غسول وجه جل • هيالورونيك أسيد • 200 مل",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 222 جنيه."
+      "verdict_reason": "نزل من 222 لـ 199 — وفّرت 23 جنيه."
     },
     {
       "category": "beauty",
@@ -13253,7 +13253,7 @@
     },
     {
       "category": "beauty",
-      "drop": false,
+      "drop": true,
       "id": "dermaelle-hyalu-balance-hydra-gel-cream-hydra-oil",
       "image": "https://f.nooncdn.com/p/pzsku/Z74673C17D2E8BE0441DCZ/45/_/1787400202/cb50b260-fda4-435c-9088-c5adcdf38a1f.jpg",
       "name": "جل كريم ديرمايل هيالو بالانس المرطب خالٍ من الزيوت — 60 مل",
@@ -13262,8 +13262,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-hyalu-balance-hydra-gel-cream-hydra-oil-free-60-ml-packaging-may-vary/Z74673C17D2E8BE0441DCZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 282,
+          "last_checked": "2026-12-06",
+          "price": 253,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/dermaelle-hyalu-balance-hydra-gel-cream-hydra-oil-free-60-ml-packaging-may-vary/Z74673C17D2E8BE0441DCZ/p/"
@@ -13271,7 +13271,7 @@
       ],
       "spec": "جل كريم مرطب • خالٍ من الزيوت • 60 مل",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 282 جنيه."
+      "verdict_reason": "نزل من 282 لـ 253 — وفّرت 29 جنيه."
     },
     {
       "category": "beauty",
