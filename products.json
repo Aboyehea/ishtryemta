@@ -151,7 +151,7 @@
       ],
       "spec": "النسخة الـ 4G • الألوان المتاحة حسب البائع",
       "verdict": "wait",
-      "verdict_reason": "فرق كبير بين آخر سعر على أمازون (13,443) وسعر جوميا الحالي (17,800) — راجع أمازون قبل ما تشتري"
+      "verdict_reason": "جوميا أرخص سعر حالي 17,800 جنيه"
     },
     {
       "category": "phones",
@@ -409,7 +409,7 @@
       ],
       "spec": "بطارية 5,000 • تحديثات نظام 6 سنين",
       "verdict": "wait",
-      "verdict_reason": "فرق كبير بين آخر سعر على أمازون (16,199) وسعر نون الحالي (20,999) — راجع أمازون قبل ما تشتري"
+      "verdict_reason": "نون أرخص سعر حالي 20,999 جنيه"
     },
     {
       "category": "big",
@@ -627,7 +627,7 @@
       ],
       "spec": "2000 وات • شاشة ديجيتال • تقنية RapidAir",
       "verdict": "wait",
-      "verdict_reason": "فرق كبير بين آخر سعر على أمازون (5,499) وسعر جوميا الحالي (8,011) — راجع أمازون قبل ما تشتري"
+      "verdict_reason": "جوميا أرخص سعر حالي 8,011 جنيه"
     },
     {
       "category": "kitchen",
@@ -813,7 +813,7 @@
       ],
       "spec": "بكيس غبار 6 لتر • فلتر HEPA • أنبوب تلسكوبي",
       "verdict": "wait",
-      "verdict_reason": "فرق كبير بين آخر سعر على أمازون (6,504) وسعر نون الحالي (9,417.25) — راجع أمازون قبل ما تشتري"
+      "verdict_reason": "نون أرخص سعر حالي 9,417.25 جنيه"
     },
     {
       "category": "watches",
@@ -5494,16 +5494,16 @@
           "affiliate_url": "https://www.noon.com/egypt-en/58-piece-baby-dry-diapers-size-4-maxi-9-18-kg/N46218997A/p/?o=bc297b02c426c9ec&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-04",
-          "price": 495,
+          "last_checked": "2026-12-05",
+          "price": 599,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/58-piece-baby-dry-diapers-size-4-maxi-9-18-kg/N46218997A/p/?o=bc297b02c426c9ec"
         }
       ],
       "spec": "حفاضات بيبي دراي • مقاس 4 كبير 9-18 كجم • 58 حفاضة",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر على نون 495 جنيه — أرخص بـ136 جنيه من جوميا"
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 495 لـ 599 — استنى نزول"
     },
     {
       "category": "baby",
