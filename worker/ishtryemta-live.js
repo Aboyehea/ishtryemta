@@ -1,0 +1,786 @@
+// ishtryemta live-search worker — Cloudflare Workers (free tier, 100k req/day)
+// GET /search?q=...  -> live product results from Jumia (+ Noon when reachable)
+// GET /go?store=jumia&url=<product-url> -> 302 to the harvested JForce deep link when we have one, else the product page itself
+// GET / -> status JSON
+// The store (aboyehea.github.io/ishtryemta) calls /search when the local catalog has few/no hits,
+// so no visitor search ever ends empty. Affiliate links for catalog products stay pre-generated;
+// live results use the deep-link map below (grows as more links are harvested).
+
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
+const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type, Authorization' };
+
+// Noon affiliate tracking — VERIFIED live 2026-12-05 01:24: identical on every
+// generated Noon affiliate link (custom product link + UAE/KSA homepage links).
+// Appended to every Noon buyUrl the worker returns.
+const NOON_UTM = 'utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L';
+function withNoonUtm(url) {
+  return url + (url.includes('?') ? '&' : '?') + NOON_UTM;
+}
+
+// --- WEB PUSH BEGIN ---
+// Web Push (RFC 8291 aes128gcm + VAPID RFC 8292) for price-alert notifications.
+// Subscriptions live in the KV namespace bound as PUSH_SUBS (created with
+// cf_admin.py: namespace "ishtryemta-push-subs"). VAPID_PRIVATE_KEY is a Worker
+// secret (never in this file); the public key is public by design and is
+// embedded in the site JS too.
+const VAPID_PUBLIC_KEY = 'BMnbDJLpxGorD4jcATEuzUU92Ijes1KIDuwKvs7KHdfVg2jlh4R5LPnBut7MfGmGhIU1YsS9XNXuIF3Xd2rw_QM';
+const VAPID_SUBJECT = 'mailto:pubgtrawry123@gmail.com';
+
+function b64urlEncode(buf) {
+  const bytes = buf instanceof Uint8Array ? buf : new Uint8Array(buf);
+  let s = '';
+  for (let i = 0; i < bytes.length; i += 0x8000) {
+    s += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+  }
+  return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+
+function b64urlDecode(str) {
+  const b64 = str.replace(/-/g, '+').replace(/_/g, '/') + '=='.slice(0, (4 - (str.length % 4)) % 4);
+  const bin = atob(b64);
+  const out = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+  return out;
+}
+
+function concatBytes(...arrs) {
+  const total = arrs.reduce((n, a) => n + a.length, 0);
+  const out = new Uint8Array(total);
+  let off = 0;
+  for (const a of arrs) { out.set(a, off); off += a.length; }
+  return out;
+}
+
+function u16be(n) {
+  return new Uint8Array([(n >> 8) & 0xff, n & 0xff]);
+}
+
+async function hmacSha256(keyBytes, dataBytes) {
+  const key = await crypto.subtle.importKey('raw', keyBytes, { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  return new Uint8Array(await crypto.subtle.sign('HMAC', key, dataBytes));
+}
+
+// WebCrypto ECDSA returns raw r||s (64 bytes) on modern runtimes (Workers,
+// current browsers, Node 24). Older runtimes returned DER — handle both.
+function ecdsaSigToRaw(sig) {
+  const b = new Uint8Array(sig);
+  if (b.length === 64) return b;
+  return derToRaw(b);
+}
+
+// Legacy DER -> raw r||s (64 bytes).
+function derToRaw(der) {
+  const b = new Uint8Array(der);
+  let off = 2; // skip 0x30 + short-form length (P-256 DER is always < 128 bytes)
+  if (b[1] & 0x80) off = 2 + (b[1] & 0x7f); // long-form length (defensive)
+  if (b[off] !== 0x02) throw new Error('bad DER');
+  const lenR = b[off + 1];
+  let r = b.slice(off + 2, off + 2 + lenR);
+  off = off + 2 + lenR;
+  if (b[off] !== 0x02) throw new Error('bad DER');
+  const lenS = b[off + 1];
+  let s = b.slice(off + 2, off + 2 + lenS);
+  const strip = (x) => { while (x.length > 32 && x[0] === 0) x = x.slice(1); return x; };
+  r = strip(r); s = strip(s);
+  const out = new Uint8Array(64);
+  out.set(r, 32 - r.length);
+  out.set(s, 64 - s.length);
+  return out;
+}
+
+async function vapidJwt(audience, privateKeyB64) {
+  const pub = b64urlDecode(VAPID_PUBLIC_KEY);
+  const jwk = {
+    kty: 'EC', crv: 'P-256',
+    x: b64urlEncode(pub.slice(1, 33)), y: b64urlEncode(pub.slice(33, 65)),
+    d: b64urlEncode(b64urlDecode(privateKeyB64)),
+  };
+  const key = await crypto.subtle.importKey('jwk', jwk, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign']);
+  const header = b64urlEncode(new TextEncoder().encode(JSON.stringify({ typ: 'JWT', alg: 'ES256' })));
+  const payload = b64urlEncode(new TextEncoder().encode(JSON.stringify({
+    aud: audience,
+    exp: Math.floor(Date.now() / 1000) + 12 * 3600,
+    sub: VAPID_SUBJECT,
+  })));
+  const input = header + '.' + payload;
+  const sig = await crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, key, new TextEncoder().encode(input));
+  return input + '.' + b64urlEncode(ecdsaSigToRaw(sig));
+}
+
+// Encrypt one payload for one subscription (RFC 8291 aes128gcm).
+// Returns {body, salt, serverPub} ready for POST to subscription.endpoint.
+async function encryptPush(sub, payloadObj) {
+  const clientPub = b64urlDecode(sub.keys.p256dh);
+  const auth = b64urlDecode(sub.keys.auth);
+  const salt = crypto.getRandomValues(new Uint8Array(16));
+  const serverKeys = await crypto.subtle.generateKey({ name: 'ECDH', namedCurve: 'P-256' }, true, ['deriveBits']);
+  const serverPub = new Uint8Array(await crypto.subtle.exportKey('raw', serverKeys.publicKey));
+  const clientKey = await crypto.subtle.importKey('raw', clientPub, { name: 'ECDH', namedCurve: 'P-256' }, false, []);
+  const sharedSecret = new Uint8Array(await crypto.subtle.deriveBits({ name: 'ECDH', public: clientKey }, serverKeys.privateKey, 256));
+  // HKDF-Extract + Expand, done explicitly with HMAC (WebCrypto HKDF cannot
+  // expand from an already-extracted PRK).
+  const prk = await hmacSha256(auth, sharedSecret);
+  const info = (label) => concatBytes(
+    new TextEncoder().encode('Content-Encoding: ' + label), new Uint8Array([0]),
+    new TextEncoder().encode('P-256'), new Uint8Array([0]),
+    u16be(clientPub.length), clientPub, u16be(serverPub.length), serverPub,
+  );
+  const cek = (await hmacSha256(prk, concatBytes(info('aes128gcm'), new Uint8Array([1])))).slice(0, 16);
+  const nonce = (await hmacSha256(prk, concatBytes(info('nonce'), new Uint8Array([1])))).slice(0, 12);
+  const record = concatBytes(new TextEncoder().encode(JSON.stringify(payloadObj)), new Uint8Array([2]));
+  const aesKey = await crypto.subtle.importKey('raw', cek, { name: 'AES-GCM' }, false, ['encrypt']);
+  const ciphertext = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv: nonce }, aesKey, record));
+  return { body: ciphertext, salt: b64urlEncode(salt), serverPub: b64urlEncode(serverPub) };
+}
+
+async function sendWebPush(sub, payloadObj, env) {
+  const audience = new URL(sub.endpoint).origin;
+  const jwt = await vapidJwt(audience, env.VAPID_PRIVATE_KEY);
+  const enc = await encryptPush(sub, payloadObj);
+  const res = await fetch(sub.endpoint, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/octet-stream',
+      'Content-Encoding': 'aes128gcm',
+      'Encryption': 'salt=' + enc.salt,
+      'Crypto-Key': 'dh=' + enc.serverPub + '; p256ecdsa=' + VAPID_PUBLIC_KEY,
+      'Authorization': 'vapid t=' + jwt + ', k=' + VAPID_PUBLIC_KEY,
+      'Urgency': 'high',
+      'TTL': '86400',
+    },
+    body: enc.body,
+  });
+  return res.status;
+}
+// --- WEB PUSH END ---
+
+// Jumia product-URL tail -> harvested JForce deep link (jmia.io). Update when new links are harvested.
+// Tails are the unique id at the end of the Jumia product URL (mpg... or the numeric id).
+const JUMIA_DEEP = {
+  '116159564': 'https://jmia.io/AaTa1ls', // lattafa-khamrah-edp-100ml
+  '130235562': 'https://jmia.io/KD456Lw', // pampers-baby-dry-size-1-60
+  '133608272': 'https://jmia.io/chrhlbX', // mora-engraved-f93-blanket-220x240
+  '133711734': 'https://jmia.io/k1nQPjg', // mora-perla-l76-blanket-220x240
+  '133915272': 'https://jmia.io/GGbYAes', // olympic-heater-turbo
+  '133953278': 'https://jmia.io/jIFp6MT', // pampers-complete-clean-wipes-64
+  '134004202': 'https://jmia.io/O0aUhEm', // philips-airfryer-hd9270
+  '134057213': 'https://jmia.io/RN58Hnx', // casio-f-91w-1dg
+  '134233475': 'https://jmia.io/Z3B8PUR', // adidas-lite-racer-4-0
+  '134268906': 'https://jmia.io/Fo9mfyI', // lattafa-yara-elixir-edp-100ml
+  '134292045': 'https://jmia.io/zsx6Qky', // mora-perla-g18-blanket-220x240
+  '134515924': 'https://jmia.io/rqXbuYA', // infinix-note-60
+  '134530951': 'https://jmia.io/5GjKqCf', // fresh-cooker-jumbo
+  '134680415': 'https://jmia.io/8SUbIUW', // adidas-galaxy-7
+  '134699146': 'https://jmia.io/SQwhgdv', // cerave-foaming-cleanser-236ml
+  '134739651': 'https://jmia.io/qUfgeyP', // garnier-fast-bright-vitamin-c-serum-30ml
+  '134922979': 'https://jmia.io/v9lq9fH', // panasonic-vacuum
+  '134989838': 'https://jmia.io/ptx2kOG', // fresh-fridge-369
+  '135148900': 'https://jmia.io/U882uO2', // adidas-runfalcon-6
+  '135175152': 'https://jmia.io/nEtIgGC', // redmi-17-5g
+  '135443390': 'https://jmia.io/ggnaPN3', // redmi-note-14-pro
+  '135493618': 'https://jmia.io/BHqDSwn', // haier-washer-11
+  '30915897': 'https://jmia.io/Qa3R5cD', // maybelline-lash-sensational-sky-high-mascara
+  '39067424': 'https://jmia.io/2EjZ0dn', // olympic-heater-mech
+  '46125726': 'https://jmia.io/6FRhx5T', // johnsons-baby-shampoo-500ml
+  'mpg1114698': 'https://jmia.io/liDcRua', // lattafa-yara-edp-100ml
+  'mpg3959075': 'https://jmia.io/PqCns6s', // zanussi-washer-8
+  'mpg3968142': 'https://jmia.io/1hUzHuf', // redmi-note-15
+  'mpg3968961': 'https://jmia.io/8qjyMLC', // galaxy-a17
+};
+
+function deepLinkFor(url) {
+  for (const [tail, link] of Object.entries(JUMIA_DEEP)) {
+    if (url.includes(tail)) return link;
+  }
+  return null;
+}
+
+function json(data, status = 200) {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: { 'Content-Type': 'application/json; charset=utf-8', ...CORS, 'Cache-Control': 'public, max-age=300' },
+  });
+}
+
+// Extract every <script type="application/ld+json"> block and return parsed objects.
+function jsonLdBlocks(html) {
+  const out = [];
+  const re = /<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi;
+  let m;
+  while ((m = re.exec(html)) !== null) {
+    try { out.push(JSON.parse(m[1].trim())); } catch (e) { /* skip bad block */ }
+  }
+  return out;
+}
+
+function itemsFromJsonLd(blocks) {
+  for (const b of blocks) {
+    const arr = Array.isArray(b) ? b : [b];
+    for (const node of arr) {
+      if (node && node['@type'] === 'ItemList' && Array.isArray(node.itemListElement)) {
+        return node.itemListElement.map((el) => el.item || el).filter(Boolean);
+      }
+    }
+  }
+  return [];
+}
+
+function toResult(store, it) {
+  const offers = it.offers || {};
+  const price = Number(offers.price);
+  if (!price || !it.url) return null;
+  return {
+    store,
+    name: (it.name || '').trim(),
+    price,
+    oldPrice: null,
+    currency: offers.priceCurrency || 'EGP',
+    url: it.url.startsWith('http') ? it.url : 'https://www.' + store + '.com' + it.url,
+    image: (it.image && (Array.isArray(it.image) ? it.image[0] : it.image)) || null,
+    inStock: /InStock/i.test(offers.availability || ''),
+    buyUrl: null, // filled by caller (deep link for Jumia, direct URL otherwise)
+  };
+}
+
+async function fetchHtml(url, ms = 8000) {
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), ms);
+  try {
+    const r = await fetch(url, {
+      signal: ctrl.signal,
+      headers: { 'User-Agent': UA, 'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': 'ar-EG,ar;q=0.9,en;q=0.8' },
+      redirect: 'follow',
+    });
+    if (!r.ok) return { ok: false, status: r.status };
+    let html = await r.text();
+    let finalUrl = r.url || url;
+    // Amazon bot-check: a meta refresh to a bm-verify URL. Follow it once
+    // with the stub's cookies; if the follow-up is another challenge, give up.
+    const refresh = html.match(/<meta[^>]*http-equiv=["']refresh["'][^>]*content=["']\d+;\s*URL='([^']+)'["']/i);
+    if (refresh) {
+      const target = new URL(refresh[1], url).href;
+      const setCookies = (typeof r.headers.getSetCookie === 'function' ? r.headers.getSetCookie() : [r.headers.get('set-cookie') || '']).filter(Boolean);
+      const cookie = setCookies.map((c) => c.split(';')[0]).join('; ');
+      const r2 = await fetch(target, {
+        signal: ctrl.signal,
+        headers: { 'User-Agent': UA, 'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': 'ar-EG,ar;q=0.9,en;q=0.8', ...(cookie ? { Cookie: cookie } : {}) },
+        redirect: 'follow',
+      });
+      if (!r2.ok) return { ok: false, status: r2.status };
+      html = await r2.text();
+      finalUrl = r2.url || target;
+    }
+    return { ok: true, html, url: finalUrl };
+  } catch (e) {
+    return { ok: false, status: 0, error: String(e && e.name || e) };
+  } finally {
+    clearTimeout(t);
+  }
+}
+
+async function searchJumia(q, debug) {
+  const url = 'https://www.jumia.com.eg/ar/catalog/?q=' + encodeURIComponent(q);
+  const res = await fetchHtml(url);
+  if (!res.ok) return { store: 'jumia', ok: false, status: res.status, searchUrl: url, results: [] };
+  const blocks = jsonLdBlocks(res.html);
+  const items = itemsFromJsonLd(blocks).map((it) => toResult('jumia', it)).filter(Boolean);
+  for (const r of items) r.buyUrl = deepLinkFor(r.url) || r.url;
+  const out = { store: 'jumia', ok: true, searchUrl: url, results: items.slice(0, 12) };
+  if (debug) out.diag = { html_len: res.html.length, ld_blocks: blocks.length, has_next_data: res.html.includes('__NEXT_DATA__') };
+  return out;
+}
+
+// The product card for a code: from its first href occurrence outside <script>
+// up to the next card's link class. Prices and images live inside that slice.
+function cardWindow(html, code) {
+  let from = 0;
+  while (true) {
+    const idx = html.indexOf(code, from);
+    if (idx < 0) return null;
+    from = idx + code.length;
+    const openScript = html.lastIndexOf('<script', idx);
+    const closeScript = html.lastIndexOf('</script>', idx);
+    if (openScript > closeScript) continue;
+    const nextCard = html.indexOf('_productBoxLink_', idx + 300);
+    return html.slice(idx, nextCard > 0 ? nextCard : idx + 80000);
+  }
+}
+
+function priceNear(html, code) {
+  const win = cardWindow(html, code);
+  if (!win) return null;
+  const m = win.match(/"salePrice"\s*:\s*"?([\d.]+)"?|"price"\s*:\s*"?([\d.]+)"?|EGP(?:<[^>]*>|\s)*([\d,]+(?:\.\d{1,2})?)|([\d,]+(?:\.\d{1,2})?)\s*EGP/);
+  if (!m) return null;
+  const v = Number((m[1] || m[2] || m[3] || m[4] || '').replace(/,/g, ''));
+  return v > 0 ? v : null;
+}
+
+function imageNear(html, code) {
+  const win = cardWindow(html, code);
+  if (!win) return null;
+  const m = win.match(/https:\/\/f\.nooncdn\.com\/[^"'\s)]+?\.(?:jpg|jpeg|png|webp)/);
+  return m ? m[0] : null;
+}
+
+async function searchNoon(q, debug) {
+  const url = 'https://www.noon.com/egypt-en/search/?q=' + encodeURIComponent(q);
+  const res = await fetchHtml(url);
+  if (!res.ok) return { store: 'noon', ok: false, status: res.status, searchUrl: url, results: [] };
+  const blocks = jsonLdBlocks(res.html);
+  const items = itemsFromJsonLd(blocks);
+  const results = [];
+  for (const it of items) {
+    if (!it.url || !it.name) continue;
+    const code = ((it.url.match(/\/([A-Za-z0-9]{8,})\/p\//) || [])[1]) || null;
+    const price = code ? priceNear(res.html, code) : null;
+    if (!price) continue;
+    results.push({
+      store: 'noon',
+      name: it.name.trim(),
+      price,
+      oldPrice: null,
+      currency: 'EGP',
+      url: it.url,
+      image: code ? imageNear(res.html, code) : null,
+      inStock: it.isBuyable !== false,
+      buyUrl: withNoonUtm(it.url), // affiliate-tagged: product URL + partner UTM (verified constant 2026-12-05)
+    });
+    if (results.length >= 12) break;
+  }
+  const out = { store: 'noon', ok: true, searchUrl: url, results };
+  if (debug) {
+    const il = blocks.find((b) => b && b['@type'] === 'ItemList');
+    const sample = il && Array.isArray(il.itemListElement) ? JSON.stringify(il.itemListElement.slice(0, 2)).slice(0, 600) : null;
+    let cardSample = null;
+    let cardCtx = null;
+    let occTotal = 0;
+    let occOutside = 0;
+    const first = il && Array.isArray(il.itemListElement) && il.itemListElement[0] ? il.itemListElement[0] : null;
+    const code0 = first && first.url ? ((first.url.match(/\/([A-Za-z0-9]{8,})\/p\//) || [])[1]) : null;
+    if (code0) {
+      let from = 0;
+      while (true) {
+        const idx = res.html.indexOf(code0, from);
+        if (idx < 0) break;
+        occTotal++;
+        from = idx + code0.length;
+        const openScript = res.html.lastIndexOf('<script', idx);
+        const closeScript = res.html.lastIndexOf('</script>', idx);
+        if (!(openScript > closeScript)) {
+          occOutside++;
+          if (!cardSample) cardSample = res.html.slice(idx, idx + 900);
+          if (!cardCtx) {
+            const egpIdx = res.html.indexOf('EGP', idx);
+            const spIdx = res.html.search(/"salePrice"\s*:/);
+            const prIdx = res.html.indexOf('"price":', idx);
+            const nextCard = res.html.indexOf('_productBoxLink_', idx + 10);
+            cardCtx = {
+              egp_ctx: egpIdx >= 0 ? res.html.slice(Math.max(idx, egpIdx - 60), egpIdx + 120) : null,
+              saleprice_ctx: spIdx >= 0 ? res.html.slice(Math.max(idx, spIdx - 40), spIdx + 120) : null,
+              price_ctx: prIdx >= 0 ? res.html.slice(Math.max(idx, prIdx - 40), prIdx + 120) : null,
+              next_card_at: nextCard >= 0 ? nextCard - idx : null,
+            };
+          }
+        }
+      }
+    }
+    out.diag = { html_len: res.html.length, ld_blocks: blocks.length, ld_types: blocks.map((b) => Array.isArray(b) ? b.map((x) => x && x['@type']) : (b && b['@type'])), itemlist_len: il && Array.isArray(il.itemListElement) ? il.itemListElement.length : 0, itemlist_sample: sample, code0, occ_total: occTotal, occ_outside_script: occOutside, card_sample: cardSample, card_ctx: cardCtx, has_next_data: res.html.includes('__NEXT_DATA__'), has_preloaded: res.html.includes('__PRELOADED_STATE__') };
+  }
+  return out;
+}
+
+// Amazon: results are <div data-asin="B0..."> blocks; the price lives in the
+// .a-offscreen span (EGP ...), the title in the product image alt, the image
+// in img.s-image. Buy URL carries our Associates tag.
+async function searchAmazon(q, debug) {
+  const url = 'https://www.amazon.eg/s?k=' + encodeURIComponent(q);
+  const res = await fetchHtml(url, 4000); // short timeout: Amazon throttles the edge (503) and must not slow the whole search
+  if (!res.ok) return { store: 'amazon', ok: false, status: res.status, searchUrl: url, results: [] };
+  const html = res.html;
+  const chunks = html.split('data-asin="').slice(1);
+  const results = [];
+  for (const ch of chunks) {
+    const asinM = ch.match(/^(B[A-Z0-9]{9})/);
+    if (!asinM) continue;
+    const asin = asinM[1];
+    const seg = ch;
+    const imgTag = seg.match(/<img[^>]*class="s-image"[^>]*>/);
+    const altM = imgTag ? imgTag[0].match(/alt="([^"]+)"/) : null;
+    const titleM = altM || seg.match(/<span class="a-size-base-plus[^"]*"[^>]*>([^<]+)</) || seg.match(/<span class="a-size-medium[^"]*"[^>]*>([^<]+)</);
+    const priceM = seg.match(/<span class="a-offscreen">([^<]*EGP[^<]*)<\/span>/);
+    if (!titleM || !priceM) continue;
+    const price = Number(priceM[1].replace(/[^0-9.]/g, ''));
+    if (!price) continue;
+    const srcM = imgTag ? (imgTag[0].match(/src="(https:[^"]+)"/) || imgTag[0].match(/data-src="(https:[^"]+)"/)) : null;
+    results.push({
+      store: 'amazon',
+      name: titleM[1].trim(),
+      price,
+      oldPrice: null,
+      currency: 'EGP',
+      url: 'https://www.amazon.eg/dp/' + asin,
+      image: srcM ? srcM[1] : null,
+      inStock: true,
+      buyUrl: 'https://www.amazon.eg/dp/' + asin + '?tag=ishtryemta-20',
+    });
+    if (results.length >= 12) break;
+  }
+  const out = { store: 'amazon', ok: true, searchUrl: url, results };
+  if (debug) {
+    let first = null;
+    for (const ch of chunks) {
+      const asinM = ch.match(/^(B[A-Z0-9]{9})/);
+      if (!asinM) continue;
+      const seg = ch.slice(0, 20000);
+      const imgTag = seg.match(/<img[^>]*class="s-image"[^>]*>/);
+      const egpIdx = seg.indexOf('EGP');
+      first = {
+        asin: asinM[1],
+        has_img_tag: !!imgTag,
+        img_tag_sample: imgTag ? imgTag[0].slice(0, 300) : null,
+        alt_found: imgTag ? !!imgTag[0].match(/alt="([^"]+)"/) : false,
+        egp_at: egpIdx,
+        egp_ctx: egpIdx >= 0 ? seg.slice(Math.max(0, egpIdx - 120), egpIdx + 120) : null,
+        offscreen_ctx: (() => { const m = seg.match(/<span class="a-offscreen">/); return m ? seg.slice(m.index, m.index + 120) : null; })(),
+      };
+      break;
+    }
+    out.diag = { html_len: html.length, asin_chunks: chunks.length, has_captcha: /captcha/i.test(html), head: chunks.length === 0 ? html.slice(0, 800) : null, first };
+  }
+  return out;
+}
+
+// --- RESOLVE-LINK BEGIN ---
+// GET /resolve-link?url=<product URL> — "ابحث بالرابط" (2026-12-05): a customer
+// pastes a product link (Noon/Jumia/Amazon), we fetch the page server-side
+// and return the product's store, name, price and image. Only known store
+// hosts are allowed — this is NOT an open proxy. The homepage matches the
+// result against the catalog and attaches the right affiliate link.
+const RESOLVE_HOSTS = {
+  'noon.com': 'noon',
+  'jumia.com.eg': 'jumia',
+  'jumia.com': 'jumia',
+  'jmia.io': 'jumia',
+  'amazon.eg': 'amazon',
+  'amazon.com': 'amazon',
+  'amzn.to': 'amazon',
+};
+function resolveStore(host) {
+  host = (host || '').toLowerCase().replace(/^www\./, '');
+  for (const [h, s] of Object.entries(RESOLVE_HOSTS)) {
+    if (host === h || host.endsWith('.' + h)) return s;
+  }
+  return null;
+}
+function metaContent(html, prop) {
+  const re1 = new RegExp('<meta[^>]*(?:property|name)=["\']' + prop + '["\'][^>]*content=["\']([^"\']+)["\']', 'i');
+  const m1 = html.match(re1);
+  if (m1) return m1[1];
+  const re2 = new RegExp('<meta[^>]*content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\']' + prop + '["\']', 'i');
+  const m2 = html.match(re2);
+  return m2 ? m2[1] : null;
+}
+function cleanTitle(t) {
+  if (!t) return null;
+  const out = t.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'")
+    .replace(/\s*[|\-–—:]\s*(Noon|Jumia|Amazon|جوميا|أمازون|نون|Buy\s+Online)[^|\-–—]*$/i, '')
+    .replace(/\s+/g, ' ').trim();
+  return out || null;
+}
+function priceFromText(s) {
+  if (s == null) return null;
+  const m = String(s).match(/([\d,]+(?:\.\d{1,2})?)/);
+  if (!m) return null;
+  const v = Number(m[1].replace(/,/g, ''));
+  return v > 0 ? v : null;
+}
+
+// Noon product code from a Noon product/search URL (worker-side copy of the
+// code extraction searchNoon uses inline).
+function noonCodeFromUrl(url) {
+  const m = String(url || '').match(/\/([A-Za-z0-9]{8,})\/p\//);
+  return m ? m[1] : null;
+}
+// Amazon sometimes serves a stub/bot-check page whose title is just the
+// store name ("Amazon.eg") — that is not a product. Treat it as a failed
+// fetch so the client shows the honest "couldn't read the link" message.
+function isStubName(name) {
+  const n = String(name || '').trim().toLowerCase();
+  return !n || n.length < 8 || /^(amazon(\.eg|\.com)?|noon(\.com)?|jumia(\.com(\.eg)?)?)$/.test(n);
+}
+function titleCaseSlug(s) {
+  return String(s || '').split(/\s+/).map((w) => (/[0-9]/.test(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
+}
+// Product name from the URL slug (Noon/Jumia slugs carry the full name).
+// Noon: the segment before /<CODE>/p/. Jumia: the .html segment minus the tail.
+function slugToName(u, store) {
+  const parts = u.pathname.split('/').filter(Boolean);
+  if (store === 'noon') {
+    const ci = parts.findIndex((p) => /^[A-Z0-9]{10,}$/.test(p));
+    if (ci > 0) return titleCaseSlug(parts[ci - 1].replace(/[-_]+/g, ' '));
+    return null;
+  }
+  if (store === 'jumia') {
+    const last = parts[parts.length - 1] || '';
+    const m = last.match(/^(.+?)(?:-(mpg\d+|\d{6,}))?\.html$/);
+    if (!m) return null;
+    return titleCaseSlug(m[1].replace(/[-_]+/g, ' '));
+  }
+  return null; // Amazon /dp/ASIN URLs carry no name in the slug.
+}
+function slugQuery(name) {
+  return String(name || '').split(/\s+/).slice(0, 8).join(' ');
+}
+// Pick the Noon search result for a pasted link: same product code first,
+// else the best name-token overlap (>= 0.5).
+function pickNoonResult(results, code, slugName) {
+  if (code) {
+    const same = results.find((r) => noonCodeFromUrl(r.buyUrl) === code);
+    if (same) return same;
+  }
+  if (!slugName) return null;
+  const toks = slugName.toLowerCase().split(/[\s\-–—\/().,]+/).filter((t) => t.length > 1);
+  if (toks.length < 2) return null;
+  let best = null, bestScore = 0;
+  for (const r of results) {
+    const hay = String(r.name || '').toLowerCase().split(/[\s\-–—\/().,]+/).filter(Boolean);
+    let hit = 0;
+    for (const t of toks) if (hay.some((h) => h.indexOf(t) === 0 || t.indexOf(h) === 0)) hit++;
+    const score = hit / toks.length;
+    if (score > bestScore) { bestScore = score; best = r; }
+  }
+  return bestScore >= 0.5 ? best : null;
+}
+// Parse a fetched product page (JSON-LD Product -> Open Graph -> <title>,
+// with Noon card-price and Amazon offscreen-price fallbacks).
+function parseProductPage(html, finalUrl, pastedUrl, store) {
+  let name = null, price = null, image = null;
+  for (const b of jsonLdBlocks(html)) {
+    const arr = Array.isArray(b) ? b : [b];
+    for (const node of arr) {
+      if (!node || typeof node !== 'object') continue;
+      const type = node['@type'];
+      if (type !== 'Product' && !(Array.isArray(type) && type.includes('Product'))) continue;
+      if (!name && node.name) name = String(node.name).trim();
+      const off = node.offers;
+      const off0 = Array.isArray(off) ? off[0] : off;
+      if (!price && off0 && off0.price != null) price = Number(off0.price) || null;
+      if (!image && node.image) image = Array.isArray(node.image) ? node.image[0] : node.image;
+    }
+  }
+  if (!name) name = cleanTitle(metaContent(html, 'og:title'));
+  if (!image) image = metaContent(html, 'og:image');
+  if (!price) price = priceFromText(metaContent(html, 'og:price:amount') || metaContent(html, 'product:price:amount'));
+  if (!name) {
+    const tm = html.match(/<title[^>]*>([^<]+)<\/title>/i);
+    if (tm) name = cleanTitle(tm[1]);
+  }
+  let code = null;
+  if (store === 'noon') {
+    const cm = finalUrl.match(/\/([A-Z0-9]{10,})\/p\//) || pastedUrl.match(/\/([A-Z0-9]{10,})\/p\//);
+    code = cm ? cm[1] : null;
+    if (!price && code) price = priceNear(html, code);
+  }
+  if (store === 'amazon' && !price) {
+    // Arabic Amazon pages show the price with جنيه, not EGP.
+    const am = html.match(/<span class="a-offscreen">([^<]*(?:EGP|جنيه)[^<]*)<\/span>/);
+    if (am) price = priceFromText(am[1]);
+  }
+  let tail = null;
+  if (store === 'jumia') {
+    const tm2 = finalUrl.match(/\/([^\/]+)\.html(?:[?#]|$)/) || pastedUrl.match(/\/([^\/]+)\.html(?:[?#]|$)/);
+    if (tm2) {
+      const mm = tm2[1].match(/(mpg\d+|\d{6,})$/);
+      tail = mm ? mm[1] : null;
+    }
+  }
+  return { name, price: price || null, image: image || null, code, tail };
+}
+
+async function resolveLink(rawUrl) {
+  let u;
+  try { u = new URL(rawUrl); } catch (e) { return { ok: false, error: 'bad_url' }; }
+  if (u.protocol !== 'http:' && u.protocol !== 'https:') return { ok: false, error: 'bad_url' };
+  let store = resolveStore(u.hostname);
+  if (!store) return { ok: false, error: 'unsupported_store' };
+  // Product-URL shape guard: a category/search/homepage link is not a
+  // product, no matter the store — fail fast without fetching anything.
+  let code = null, tail = null;
+  if (store === 'noon') {
+    const cm = u.href.match(/\/([A-Z0-9]{10,})\/p\//);
+    if (!cm) return { ok: false, error: 'not_a_product' };
+    code = cm[1];
+  } else if (store === 'jumia') {
+    const tm = u.pathname.match(/\/([^\/]+)\.html(?:[?#]|$)/);
+    const mm = tm ? tm[1].match(/(mpg\d+|\d{6,})$/) : null;
+    if (!tm || !mm) return { ok: false, error: 'not_a_product' };
+    tail = mm[1];
+  } else if (store === 'amazon') {
+    const am = u.href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})(?:[\/?#]|$)/);
+    if (!am) return { ok: false, error: 'not_a_product' };
+  }
+  const slugName = slugToName(u, store);
+  // Noon product pages hang from datacenter IPs (verified: a plain fetch
+  // never returns, while the Noon SEARCH page answers in <2s) — so for Noon
+  // go straight to the slug + live-search path and pick by product code.
+  if (store === 'noon' && slugName) {
+    const n = await searchNoon(slugQuery(slugName), false);
+    if (n.ok && n.results.length) {
+      const best = pickNoonResult(n.results, code, slugName);
+      if (best && noonCodeFromUrl(best.buyUrl) === code) {
+        return { ok: true, store, name: best.name, price: best.price, currency: 'EGP', image: best.image, url: best.url, code, tail: null };
+      }
+      if (best) {
+        return { ok: true, store, name: slugName, price: null, currency: 'EGP', image: null, url: u.href, code, tail: null, noonMatch: best };
+      }
+    }
+    // Search found nothing usable: the slug still identifies the product.
+    return { ok: true, store, name: slugName, price: null, currency: 'EGP', image: null, url: u.href, code, tail: null };
+  }
+  // Jumia / Amazon: try the product page first (fails fast on 403/503).
+  const res = await fetchHtml(u.href, 8000);
+  if (res.ok) {
+    const finalUrl = res.url || u.href;
+    let finalHost = null;
+    try { finalHost = new URL(finalUrl).hostname; } catch (e) { /* keep original */ }
+    store = resolveStore(finalHost) || store;
+    const parsed = parseProductPage(res.html, finalUrl, u.href, store);
+    if (parsed.name && !isStubName(parsed.name)) {
+      return { ok: true, store, name: parsed.name, price: parsed.price, currency: 'EGP', image: parsed.image, url: finalUrl, code: parsed.code || code, tail: parsed.tail || tail };
+    }
+  }
+  // Page fetch failed (Jumia 403s datacenter IPs) or had no name: fall back
+  // to the slug name + a live Noon search for a buyable alternative.
+  if (slugName) {
+    const n = await searchNoon(slugQuery(slugName), false);
+    let noonMatch = null;
+    if (n.ok && n.results.length) noonMatch = pickNoonResult(n.results, null, slugName);
+    const out = { ok: true, store, name: slugName, price: null, currency: 'EGP', image: null, url: u.href, code, tail };
+    if (noonMatch) out.noonMatch = noonMatch;
+    return out;
+  }
+  return { ok: false, error: 'fetch_failed', status: res.status };
+}
+// --- RESOLVE-LINK END ---
+
+export default {
+  async fetch(request, env) {
+    const u = new URL(request.url);
+    if (request.method === 'OPTIONS') return new Response(null, { headers: CORS });
+
+    // POST /subscribe — save/replace a push subscription.
+    // Body: {subscription: {endpoint, keys: {p256dh, auth}}, productIds: [...], interests: [...]}
+    if (u.pathname === '/subscribe' && request.method === 'POST') {
+      if (!env.PUSH_SUBS) return json({ error: 'PUSH_SUBS KV not bound' }, 500);
+      let body;
+      try { body = await request.json(); } catch (e) { return json({ error: 'bad json' }, 400); }
+      const sub = body && body.subscription;
+      if (!sub || !sub.endpoint || !sub.keys || !sub.keys.p256dh || !sub.keys.auth) {
+        return json({ error: 'missing subscription' }, 400);
+      }
+      const productIds = Array.isArray(body.productIds) ? body.productIds.filter((x) => typeof x === 'string').slice(0, 200) : [];
+      const interests = Array.isArray(body.interests) ? body.interests.filter((x) => typeof x === 'string').slice(0, 50) : [];
+      const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(sub.endpoint));
+      const id = [...new Uint8Array(hash)].map((b) => b.toString(16).padStart(2, '0')).join('');
+      const rec = {
+        endpoint: sub.endpoint,
+        keys: { p256dh: sub.keys.p256dh, auth: sub.keys.auth },
+        productIds, interests, updatedAt: new Date().toISOString(),
+      };
+      await env.PUSH_SUBS.put('sub:' + id, JSON.stringify(rec));
+      return json({ ok: true, stored: productIds.length + interests.length });
+    }
+
+    // GET /subs — debug listing: counts + hosts only, never endpoints/keys.
+    if (u.pathname === '/subs' && request.method === 'GET') {
+      if (!env.PUSH_SUBS) return json({ error: 'PUSH_SUBS KV not bound' }, 500);
+      const listed = await env.PUSH_SUBS.list({ prefix: 'sub:', limit: 1000 });
+      const subs = [];
+      for (const k of listed.keys) {
+        const v = await env.PUSH_SUBS.get(k.name, 'json');
+        if (!v) continue;
+        let host = '';
+        try { host = new URL(v.endpoint).host; } catch (e) { /* ignore */ }
+        subs.push({ host, productIds: v.productIds || [], interests: v.interests || [], updatedAt: v.updatedAt || null });
+      }
+      return json({ ok: true, count: subs.length, subs });
+    }
+
+    // POST /notify — {productId, title, body, url} + Authorization: Bearer <NOTIFY_TOKEN>.
+    // Sends a Web Push to every stored subscription following that product.
+    if (u.pathname === '/notify' && request.method === 'POST') {
+      const auth = (request.headers.get('Authorization') || '').replace(/^Bearer\s+/i, '');
+      let body = null;
+      try { body = await request.json(); } catch (e) { /* fall through to 400 */ }
+      const token = auth || (body && body.token) || '';
+      if (!env.NOTIFY_TOKEN || token !== env.NOTIFY_TOKEN) return json({ error: 'unauthorized' }, 401);
+      if (!body || !body.productId || !body.title) return json({ error: 'missing productId/title' }, 400);
+      if (!env.VAPID_PRIVATE_KEY) return json({ error: 'VAPID_PRIVATE_KEY secret not set' }, 500);
+      if (!env.PUSH_SUBS) return json({ error: 'PUSH_SUBS KV not bound' }, 500);
+      const listed = await env.PUSH_SUBS.list({ prefix: 'sub:', limit: 1000 });
+      const payload = {
+        title: body.title,
+        body: body.body || '',
+        url: body.url || ('https://aboyehea.github.io/ishtryemta/products/' + body.productId + '.html'),
+        productId: body.productId,
+      };
+      let sent = 0, failed = 0, gone = 0, matched = 0;
+      const jobs = [];
+      for (const k of listed.keys) {
+        const v = await env.PUSH_SUBS.get(k.name, 'json');
+        if (!v) continue;
+        const follows = [...(v.productIds || []), ...(v.interests || [])];
+        if (!follows.includes(body.productId)) continue;
+        matched++;
+        jobs.push((async () => {
+          try {
+            const status = await sendWebPush(v, payload, env);
+            if (status === 201 || status === 200) { sent++; }
+            else if (status === 404 || status === 410) { gone++; await env.PUSH_SUBS.delete(k.name); }
+            else { failed++; }
+          } catch (e) { failed++; }
+        })());
+      }
+      await Promise.all(jobs);
+      return json({ ok: true, matched, sent, failed, gone });
+    }
+
+    if (u.pathname === '/go') {
+      const store = (u.searchParams.get('store') || '').toLowerCase();
+      const target = u.searchParams.get('url') || '';
+      if (!target) return json({ error: 'missing url' }, 400);
+      let dest = target;
+      if (store === 'jumia') dest = deepLinkFor(target) || target;
+      return Response.redirect(dest, 302);
+    }
+
+    // GET /resolve-link?url=<product URL> — "ابحث بالرابط": identify a
+    // pasted product link (store, name, price, image). ok:false + error
+    // (bad_url | unsupported_store | fetch_failed | not_a_product) on failure.
+    if (u.pathname === '/resolve-link') {
+      const target = (u.searchParams.get('url') || '').trim();
+      if (!target) return json({ error: 'missing url' }, 400);
+      return json(await resolveLink(target));
+    }
+
+    if (u.pathname === '/search') {
+      const q = (u.searchParams.get('q') || '').trim();
+      if (!q) return json({ error: 'missing q' }, 400);
+      const dbg = u.searchParams.get('debug') === '1';
+      const [j, n, a] = await Promise.all([searchJumia(q, dbg), searchNoon(q, dbg), searchAmazon(q, dbg)]);
+      const results = [...j.results, ...n.results, ...a.results].sort((a, b) => a.price - b.price);
+      return json({
+        query: q,
+        at: new Date().toISOString(),
+        results,
+        sources: {
+          jumia: { ok: j.ok, count: j.results.length, status: j.status, error: j.error, searchUrl: j.searchUrl, diag: j.diag },
+          noon: { ok: n.ok, count: n.results.length, status: n.status, error: n.error, searchUrl: n.searchUrl, diag: n.diag },
+          amazon: { ok: a.ok, count: a.results.length, status: a.status, error: a.error, searchUrl: a.searchUrl, diag: a.diag },
+        },
+      });
+    }
+
+    return json({ service: 'ishtryemta-live', ok: true, endpoints: ['/search?q=...', '/resolve-link?url=...', '/go?store=jumia&url=...', 'POST /subscribe', 'POST /notify', 'GET /subs'] });
+  },
+};
