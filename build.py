@@ -123,12 +123,24 @@ STORE_LABELS = {
     "aliexpress": "علي إكسبريس",
 }
 
+# Stores whose prices are not live-verified yet — their rows are hidden from
+# customers until verification succeeds (see is_tracked). Data is kept.
+UNVERIFIED_STORES = {"amazon"}
+
 def is_tracked(r):
     """USER RULE 2026-12-05: a retailer row may only be shown to customers
     when its buy link is tracked. Jumia: jmia.io deep link. Noon: UTM
     affiliate params. Amazon: ?tag=. Raneen / Sharaf DG / Carrefour have no
-    affiliate programme — the plain URL is the link."""
+    affiliate programme — the plain URL is the link.
+    USER DECISION 2026-12-05 03:13: Amazon prices are UNVERIFIED — Amazon
+    blocks every live check (bot wall / generic error page on all 13 entries,
+    verified 03:11) — so Amazon rows are hidden from customers until a price
+    is verified live. The data stays in products.json; remove "amazon" from
+    UNVERIFIED_STORES the moment a live verification succeeds and it
+    reappears automatically everywhere."""
     s = r.get("store")
+    if s in UNVERIFIED_STORES:
+        return False
     aff = r.get("affiliate_url") or ""
     if s == "jumia":
         return aff.startswith("https://jmia.io/")
