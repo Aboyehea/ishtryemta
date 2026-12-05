@@ -736,7 +736,7 @@
     },
     {
       "category": "screens",
-      "drop": false,
+      "drop": true,
       "id": "samsung-tv-43",
       "image": "https://checkpriceof.co.ke/storage/products/R5WCuSdrBIGAOhM4tRm7wCsNTETjy1th.jpg",
       "name": "شاشة سامسونج 43 بوصة — Full HD سمارت، UA43F6000",
@@ -754,9 +754,9 @@
           "affiliate_url": "https://jmia.io/HQUt4ju",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-04",
-          "price": 14599,
-          "stale": true,
+          "last_checked": "2026-12-05",
+          "price": 14799,
+          "stale": false,
           "store": "jumia",
           "url": null
         },
@@ -773,7 +773,7 @@
       ],
       "spec": "سمارت • ريسيفر داخلي • موديل 2025",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر حالي على نون 15,299"
+      "verdict_reason": "نزل من 15,299 لـ 14,799 — وفّرت 500 جنيه"
     },
     {
       "category": "screens",
@@ -786,8 +786,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/vacuum-cleaner-2000w-6-0-l-2000-0-w-mc-cg713-red-black-silver/N20710821A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-04",
-          "price": 9450,
+          "last_checked": "2026-12-05",
+          "price": 9417.25,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/vacuum-cleaner-2000w-6-0-l-2000-0-w-mc-cg713-red-black-silver/N20710821A/p/"
@@ -814,7 +814,7 @@
       ],
       "spec": "بكيس غبار 6 لتر • فلتر HEPA • أنبوب تلسكوبي",
       "verdict": "wait",
-      "verdict_reason": "فرق كبير بين آخر سعر على أمازون (6,504) وسعر نون الحالي (9,450) — راجع أمازون قبل ما تشتري"
+      "verdict_reason": "فرق كبير بين آخر سعر على أمازون (6,504) وسعر نون الحالي (9,417.25) — راجع أمازون قبل ما تشتري"
     },
     {
       "id": "casio-f-91w-1dg",
@@ -896,8 +896,8 @@
           "affiliate_url": null
         },
         {
-          "in_stock": true,
-          "last_checked": "2026-12-04",
+          "in_stock": false,
+          "last_checked": "2026-12-05",
           "price": 1990,
           "stale": true,
           "store": "noon",
