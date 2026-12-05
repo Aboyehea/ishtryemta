@@ -11409,7 +11409,7 @@
     },
     {
       "category": "audio",
-      "drop": false,
+      "drop": true,
       "id": "r50i-nc-by-anker-noise-cancelling-earbuds-strong",
       "image": "https://f.nooncdn.com/p/pzsku/ZD0498A49AAEF6A7FBF0CZ/45/_/1780467399/87335ceb-3522-438e-b34e-9acb7e36417a.jpg",
       "name": "سماعات أنكر R50i NC لاسلكية بعزل ضوضاء — أسود",
@@ -11419,7 +11419,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 1214,
+          "price": 1189.1,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-black/N70082559V/p/"
@@ -11427,11 +11427,11 @@
       ],
       "spec": "سماعات أذن لاسلكية • إلغاء ضوضاء • 45 ساعة تشغيل • بلوتوث 5.4 • أسود",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 1,214 جنيه."
+      "verdict_reason": "نزل من 1,214 لـ 1,189.1 — وفّرت 24.9 جنيه"
     },
     {
       "category": "audio",
-      "drop": false,
+      "drop": true,
       "id": "r50i-nc-by-anker-noise-cancelling-earbuds-strong-2",
       "image": "https://f.nooncdn.com/p/pzsku/Z603DEB56F4BC455B4336Z/45/_/1780466757/8dc45965-c955-4afa-894d-acb4acf38d84.jpg",
       "name": "سماعات أنكر R50i NC لاسلكية بعزل ضوضاء — أبيض",
@@ -11441,7 +11441,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 1350,
+          "price": 1310,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-white/N70083252V/p/"
@@ -11449,7 +11449,7 @@
       ],
       "spec": "سماعات أذن لاسلكية • إلغاء ضوضاء • 45 ساعة تشغيل • بلوتوث 5.4 • أبيض",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 1,350 جنيه."
+      "verdict_reason": "نزل من 1,350 لـ 1,310 — وفّرت 40 جنيه"
     },
     {
       "category": "audio",
@@ -11475,7 +11475,7 @@
     },
     {
       "category": "audio",
-      "drop": false,
+      "drop": true,
       "id": "soundcore-r50i-nc-by-anker-noise-cancelling",
       "image": "https://f.nooncdn.com/p/pzsku/ZC42CB9152557D6BCADD2Z/45/_/1780466562/9c97bc25-e829-438c-b931-9038ab27ae3e.jpg",
       "name": "سماعات ساوندكور R50i NC من أنكر لاسلكية بعزل ضوضاء — أزرق",
@@ -11485,7 +11485,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 1487,
+          "price": 1486.5,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/soundcore-r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-blue/N70093623V/p/"
@@ -11493,11 +11493,11 @@
       ],
       "spec": "سماعات أذن لاسلكية • إلغاء ضوضاء • 45 ساعة تشغيل • بلوتوث 5.4 • أزرق",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 1,487 جنيه."
+      "verdict_reason": "نزل من 1,487 لـ 1,486.5 — وفّرت 0.5 جنيه"
     },
     {
       "category": "audio",
-      "drop": false,
+      "drop": true,
       "id": "r50i-nc-by-anker-noise-cancelling-earbuds-strong-4",
       "image": "https://f.nooncdn.com/p/pzsku/Z2BEE78BE8739BCAF5722Z/45/_/1780467128/2fb49700-d3bd-4d32-99c6-789cf86589bb.jpg",
       "name": "سماعات أنكر R50i NC لاسلكية بعزل ضوضاء — أزرق",
@@ -11507,7 +11507,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 1487,
+          "price": 1486.5,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-blue-blue/N70092324V/p/"
@@ -11515,7 +11515,7 @@
       ],
       "spec": "سماعات أذن لاسلكية • إلغاء ضوضاء • 45 ساعة تشغيل • بلوتوث 5.4 • أزرق",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 1,487 جنيه."
+      "verdict_reason": "نزل من 1,487 لـ 1,486.5 — وفّرت 0.5 جنيه"
     },
     {
       "category": "audio",
