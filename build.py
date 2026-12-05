@@ -383,7 +383,7 @@ a{color:var(--gold-strong)}
 footer{background:var(--navy-strong);color:#c8d6e5;padding:18px 0 22px;font-size:.88rem}
 footer b{color:#fff;font-family:"Cairo",sans-serif}
 footer p{margin:0}
-@media (max-width:640px){.hero h1{font-size:1.6rem}.search-box{flex-direction:column}.search-box button{width:100%}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}.card{padding:10px}.card-img{height:140px}.price-line b{font-size:1.15rem}.app-btn{font-size:.8rem;padding:8px 10px}.brand-name small{display:none}}
+@media (max-width:640px){.hero h1{font-size:1.6rem}.search-box{flex-direction:column}.search-box button{width:100%}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}.card{padding:10px}.card-img{height:140px}.price-line b{font-size:1.15rem}.card-actions{flex-direction:column;align-items:stretch}.verdict-badge{text-align:center}.app-btn{font-size:.8rem;padding:8px 10px}.brand-name small{display:none}}
 </style>"""
 
 JS = """<script>
@@ -580,14 +580,15 @@ function updateLive(localCount){
   const liveGrid = document.getElementById("liveGrid");
   const fb = document.getElementById("fallbackBtns");
   const q = query.trim();
-  if (!q){ wrap.hidden = true; fb.hidden = true; liveGrid.innerHTML = ""; fb.innerHTML = ""; return; }
+  if (!q){ document.getElementById("liveTitle").textContent = "نتائج مباشرة من نون"; wrap.hidden = true; fb.hidden = true; liveGrid.innerHTML = ""; fb.innerHTML = ""; return; }
   fb.hidden = false;
   fb.innerHTML = '<span class="filters-label">مش لاقي اللي بتدور عليه؟ ابحث في المتاجر:</span>' +
     '<a class="chip" target="_blank" rel="noopener nofollow" href="' + esc(noonSearchUrl(q)) + '">ابحث في نون</a>' +
     '<a class="chip" target="_blank" rel="noopener nofollow" href="' + esc(amazonSearchUrl(q)) + '">ابحث في أمازون</a>';
-  if (localCount >= 4){ wrap.hidden = true; liveGrid.innerHTML = ""; return; }
+  if (localCount >= 4){ document.getElementById("liveTitle").textContent = "نتائج مباشرة من نون"; wrap.hidden = true; liveGrid.innerHTML = ""; return; }
   const seq = ++liveSeq;
   wrap.hidden = false;
+  document.getElementById("liveTitle").textContent = "نتائج مباشرة من نون";
   liveGrid.innerHTML = '<div class="empty">… جاري جلب نتائج مباشرة من نون</div>';
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), 5000);
@@ -596,21 +597,28 @@ function updateLive(localCount){
     .then(data => {
       if (seq !== liveSeq) return; // a newer search superseded this one
       const res = (data.results || []).filter(x => x.store === "noon" && x.buyUrl);
-      if (!res.length){ liveGrid.innerHTML = '<div class="empty">مفيش نتائج مباشرة دلوقتي — جرّب زرار المتجر اللي تحت.</div>'; return; }
+      if (!res.length){
+        document.getElementById("liveTitle").textContent = "نتائج مباشرة من نون";
+        liveGrid.innerHTML = '<div class="empty">مفيش نتائج مباشرة دلوقتي — جرّب زرار المتجر اللي تحت.</div>'; return;
+      }
+      /* Live results: cheapest first, cheapest marked, lowest shown in the header. */
+      res.sort((a, b) => a.price - b.price);
+      document.getElementById("liveTitle").textContent = "نتائج مباشرة من نون • أقل سعر لايف: " + fmt(res[0].price) + " جنيه";
       liveGrid.innerHTML = "";
       res.forEach(x => {
         const card = document.createElement("article");
         card.className = "card";
         const img = x.image ? '<img class="card-img" src="' + esc(x.image) + '" alt="" loading="lazy" />' : "";
+        const lowBadge = (x === res[0]) ? '<span class="badge-lowest">أقل سعر</span>' : "";
         card.innerHTML = img +
           '<div class="card-top"><span class="cat">نون • مباشر</span></div>' +
           '<h2>' + esc(x.name) + '</h2>' +
-          '<div class="price-line"><b>' + fmt(x.price) + ' <small>جنيه</small></b><span class="store">نون</span></div>' +
+          '<div class="price-line"><b>' + fmt(x.price) + ' <small>جنيه</small></b><span class="store">نون</span>' + lowBadge + '</div>' +
           '<div class="card-actions"><a class="buy-btn big" href="' + esc(x.buyUrl) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a></div>';
         liveGrid.appendChild(card);
       });
     })
-    .catch(() => { if (seq !== liveSeq) return; liveGrid.innerHTML = ""; wrap.hidden = true; })
+    .catch(() => { if (seq !== liveSeq) return; document.getElementById("liveTitle").textContent = "نتائج مباشرة من نون"; liveGrid.innerHTML = ""; wrap.hidden = true; })
     .finally(() => clearTimeout(timer));
 }
 
@@ -841,7 +849,7 @@ __CSS__
   <p class="results-count" id="resultsCount"></p>
   <div class="grid" id="grid"></div>
   <div id="liveWrap" hidden>
-    <h2 class="live-title">نتائج مباشرة من نون</h2>
+    <h2 class="live-title" id="liveTitle">نتائج مباشرة من نون</h2>
     <div class="grid" id="liveGrid"></div>
   </div>
   <div id="fallbackBtns" class="fallback-btns" hidden></div>
