@@ -157,6 +157,18 @@ def tracked_fresh(p):
             if not r.get("stale") and r.get("in_stock", True)
             and not r.get("broken") and is_tracked(r)]
 
+def norm_price(v):
+    """Integral floats (45000.0 from JSON) become 45000 — a price must
+    never display as '45,000.0'. Non-integral prices (1993.6) keep decimals."""
+    if isinstance(v, float) and v == int(v):
+        return int(v)
+    return v
+
+
+def fmt_price(v):
+    return f"{norm_price(v):,}"
+
+
 AR_MONTHS = {
     "01": "يناير", "02": "فبراير", "03": "مارس", "04": "أبريل",
     "05": "مايو", "06": "يونيو", "07": "يوليو", "08": "أغسطس",
@@ -171,7 +183,7 @@ def lowest_fresh(p):
     """Lowest price the customer can actually buy at — tracked link only.
     An untracked lower price never counts (it must not be shown)."""
     fresh = [r["price"] for r in tracked_fresh(p)]
-    return min(fresh) if fresh else None
+    return norm_price(min(fresh)) if fresh else None
 
 def load_history():
     """price_history.json: {product_id: [{date, lowest}, ...]}. Missing file = no baselines."""
@@ -1093,7 +1105,7 @@ def main():
             oos = ' <span class="tag-stale">(غير متوفر)</span>' if r.get("in_stock") is False else ""
             price_rows.append(
                 f'<div class="price-row"><span class="store">{store_html}{stale}{oos}</span>'
-                f'<span class="val">{r["price"]:,} <small>جنيه</small>{badge}{buy_btn}</span></div>')
+                f'<span class="val">{fmt_price(r["price"])} <small>جنيه</small>{badge}{buy_btn}</span></div>')
         verdict = (f'<div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>'
                    if p["verdict"] == "buy" else
                    f'<div class="verdict wait"><b>استنى شوية</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>')
