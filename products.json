@@ -7669,15 +7669,15 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 41999.0,
+          "price": 45000.0,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/hp-15-fd1062ne-laptop-intel-core-ultra-7-155h-processor-15-6-inch-fhd-display-512-gb-ssd-8-gb-ram-ddr5-intel-arc-graphics-dos-natural-silver-d41p1ea-silver/N70431673V/p/"
         }
       ],
       "spec": "شاشة 15.6 بوصة • كارت Intel Arc • 8GB رام • 512GB تخزين",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 41,999 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 41,999 لـ 45,000 — استنى نزول"
     },
     {
       "category": "laptops",
