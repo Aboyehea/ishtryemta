@@ -815,6 +815,10 @@
     {
       "date": "2026-12-04",
       "lowest": 1925
+    },
+    {
+      "date": "2026-12-05",
+      "lowest": 1960
     }
   ],
   "samsung-galaxy-buds-core": [
@@ -827,6 +831,10 @@
     {
       "date": "2026-12-04",
       "lowest": 1990
+    },
+    {
+      "date": "2026-12-05",
+      "lowest": 1754
     }
   ],
   "nintendo-switch-oled": [
