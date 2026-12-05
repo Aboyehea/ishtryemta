@@ -6209,7 +6209,7 @@
     },
     {
       "category": "phones",
-      "drop": false,
+      "drop": true,
       "id": "redmi-15c-4g-8gb-256gb-blue",
       "image": "https://f.nooncdn.com/p/pzsku/ZE1D06D5FB91632F9180FZ/45/_/1780466852/1695d33c-9ad1-4bdb-bf11-936a828010b8.jpg",
       "name": "ريدمي 15C (4G) — 8 جيجا رام + 256 جيجا — أزرق فاتح",
@@ -6219,7 +6219,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 12326.0,
+          "price": 12325,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/redmi-15c-dual-sim-moonlight-blue-8gb-ram-256gb-4g-middle-east-version/N70210287V/p/"
@@ -6227,7 +6227,7 @@
       ],
       "spec": "شريحتين • 4G • أزرق فاتح",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 12,326 جنيه."
+      "verdict_reason": "نزل من 12,326 لـ 12,325 — وفّرت 1 جنيه"
     },
     {
       "category": "phones",
