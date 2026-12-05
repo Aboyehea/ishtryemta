@@ -12198,7 +12198,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/redmi-watch-5-lite-stylish-smartwatch-with-fitness-tracking-health-monitoring-black-lite-black/N70103817V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 2749,
           "stale": false,
           "store": "noon",
@@ -12211,7 +12211,7 @@
     },
     {
       "category": "watches",
-      "drop": false,
+      "drop": true,
       "id": "redmi-watch-5-lite-1-96-inch-bhr8791gl-stylish",
       "image": "https://f.nooncdn.com/p/pzsku/Z10068568F57B26C229C3Z/45/_/1792413842/6ee3f999-ad6e-421f-8693-0cd3de182d3e.jpg",
       "name": "ساعة شاومي ريدمي ووتش 5 لايت الذكية — ذهبي فاتح",
@@ -12220,8 +12220,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/redmi-watch-5-lite-1-96-inch-bhr8791gl-stylish-smartwatch-with-fitness-tracking-health-monitoring-light-gold-light-gold/N70103818V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 3499,
+          "last_checked": "2026-12-06",
+          "price": 2799,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/redmi-watch-5-lite-1-96-inch-bhr8791gl-stylish-smartwatch-with-fitness-tracking-health-monitoring-light-gold-light-gold/N70103818V/p/"
@@ -12229,7 +12229,7 @@
       ],
       "spec": "ساعة ذكية • شاشة 1.96 بوصة • تتبع لياقة وصحة • ذهبي فاتح",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 3,499 جنيه."
+      "verdict_reason": "نزل من 3,499 لـ 2,799 — وفّرت 700 جنيه"
     },
     {
       "category": "watches",
@@ -12242,8 +12242,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/watch-fit4-smart-watch-1-82-display-100-sports-modes-fitness-and-sleep-tracker-heart-rate-monitor-emotional-wellbeing-assistant-up-to-10-day-battery-life-ios-android-black/N70172420V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 5700,
+          "last_checked": "2026-12-06",
+          "price": 5900,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/watch-fit4-smart-watch-1-82-display-100-sports-modes-fitness-and-sleep-tracker-heart-rate-monitor-emotional-wellbeing-assistant-up-to-10-day-battery-life-ios-android-black/N70172420V/p/"
@@ -12251,11 +12251,11 @@
       ],
       "spec": "ساعة ذكية • شاشة 1.82 بوصة • أكثر من 100 وضع رياضي • قياس نبض • بطارية حتى 10 أيام • أسود",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 5,700 جنيه."
+      "verdict_reason": "نون أرخص سعر حالي 5,900 جنيه"
     },
     {
       "category": "watches",
-      "drop": false,
+      "drop": true,
       "id": "watch-fit4-smart-watch-1-82-display-100-sports-2",
       "image": "https://f.nooncdn.com/p/pzsku/ZE419DD41EF851F6D71EDZ/45/_/1785747139/9c8804f7-ca46-44bc-b814-b8fe0df38a6d.jpg",
       "name": "ساعة ذكية هواوي ووتش FIT 4 — أبيض",
@@ -12264,8 +12264,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/watch-fit4-smart-watch-1-82-display-100-sports-modes-fitness-and-sleep-tracker-heart-rate-monitor-emotional-wellbeing-assistant-up-to-10-day-battery-life-ios-android-white/N70172421V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 6499,
+          "last_checked": "2026-12-06",
+          "price": 5799,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/watch-fit4-smart-watch-1-82-display-100-sports-modes-fitness-and-sleep-tracker-heart-rate-monitor-emotional-wellbeing-assistant-up-to-10-day-battery-life-ios-android-white/N70172421V/p/"
@@ -12273,7 +12273,7 @@
       ],
       "spec": "ساعة ذكية • شاشة 1.82 بوصة • أكثر من 100 وضع رياضي • قياس نبض • بطارية حتى 10 أيام • أبيض",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 6,499 جنيه."
+      "verdict_reason": "نزل من 6,499 لـ 5,799 — وفّرت 700 جنيه"
     },
     {
       "category": "watches",
@@ -12286,7 +12286,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/stainless-steel-analog-watch-mtp-v005d-7b4udf/Z16B97DBDC9B0153AFF3AZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 1564,
           "stale": false,
           "store": "noon",
@@ -12308,7 +12308,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/men-stainless-steel-analog-watch-mtp-v004d-1budf/N52424664A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 1797,
           "stale": false,
           "store": "noon",
