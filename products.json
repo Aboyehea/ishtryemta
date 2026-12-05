@@ -4592,7 +4592,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-04",
+     "last_checked": "2026-12-05",
      "price": 590,
      "stale": false,
      "store": "jumia",
@@ -4602,8 +4602,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pm-facial-moisturizing-lotion-night-cream-with-hyaluronic-acid-and-niacinamide-52ml/N51065452A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-04",
-     "price": 584,
+     "last_checked": "2026-12-05",
+     "price": 583.75,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/pm-facial-moisturizing-lotion-night-cream-with-hyaluronic-acid-and-niacinamide-52ml/N51065452A/p/"
@@ -4611,11 +4611,11 @@
    ],
    "spec": "كريم ليلي خفيف • نياسيناميد + حمض الهيالورونيك • 3 سيراميدات أساسية • 52 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 584 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 583.75 جنيه"
   },
   {
    "category": "beauty",
-   "drop": false,
+   "drop": true,
    "id": "cerave-hydrating-cleanser-236ml",
    "image": "https://f.nooncdn.com/p/pnsku/N51065045A/45/_/1776342617/cf818379-6734-4523-ae64-19f8fe1c450e.jpg?width=800",
    "name": "غسول سيرافي المرطب للبشرة العادية إلى الجافة — 236 مل",
@@ -4624,7 +4624,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-04",
+     "last_checked": "2026-12-05",
      "price": 618,
      "stale": false,
      "store": "jumia",
@@ -4634,8 +4634,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/~cerave/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-236ml/N51065045A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-04",
-     "price": 620,
+     "last_checked": "2026-12-05",
+     "price": 613.35,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/~cerave/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-236ml/N51065045A/p/"
@@ -4643,7 +4643,7 @@
    ],
    "spec": "غسول مرطب • سيراميدات + حمض الهيالورونيك • للبشرة العادية إلى الجافة • 236 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 620 جنيه"
+   "verdict_reason": "نزل من 618 لـ 613.35 — وفّرت 4.65 جنيه"
   },
   {
    "category": "beauty",
@@ -4656,7 +4656,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-04",
+     "last_checked": "2026-12-05",
      "price": 994,
      "stale": false,
      "store": "jumia",
@@ -4666,8 +4666,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-clear-473ml/N47570895A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-04",
-     "price": 960,
+     "last_checked": "2026-12-05",
+     "price": 965.25,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-clear-473ml/N47570895A/p/"
@@ -4675,11 +4675,11 @@
    ],
    "spec": "غسول كريمي مرطب • 3 سيراميدات + حمض الهيالورونيك • للوجه والجسم • 473 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 960 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 965.25 جنيه"
   },
   {
    "category": "beauty",
-   "drop": false,
+   "drop": true,
    "id": "cerave-moisturizing-cream-340g",
    "image": "https://cfn-catalog-prod.tradeling.com/up/6203eb1023da84001b32626e/b8d4088b79b41f332ebe98773c929917.jpg",
    "name": "كريم سيرافي المرطب للبشرة الجافة — 340 جم",
@@ -4688,7 +4688,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-04",
+     "last_checked": "2026-12-05",
      "price": 867,
      "stale": false,
      "store": "jumia",
@@ -4698,8 +4698,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/product/N51090534A/p/?o=df31fb8dccdb3e8c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-04",
-     "price": 850,
+     "last_checked": "2026-12-05",
+     "price": 840.75,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/product/N51090534A/p/?o=df31fb8dccdb3e8c"
@@ -4707,7 +4707,7 @@
    ],
    "spec": "كريم مرطب • للبشرة الجافة وشديدة الجفاف • 340 جم",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 850 جنيه"
+   "verdict_reason": "نزل من 850 لـ 840.75 — وفّرت 9.25 جنيه"
   },
   {
    "category": "beauty",
@@ -4720,7 +4720,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-04",
+     "last_checked": "2026-12-05",
      "price": 1210,
      "stale": false,
      "store": "jumia",
@@ -4730,7 +4730,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/moisturising-lotion-473ml/N51083231A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-04",
+     "last_checked": "2026-12-05",
      "price": 1035,
      "stale": false,
      "store": "noon",
@@ -4752,7 +4752,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-04",
+     "last_checked": "2026-12-05",
      "price": 320,
      "stale": false,
      "store": "jumia",
@@ -4762,16 +4762,16 @@
      "affiliate_url": "https://www.noon.com/egypt-en/micellar-water-face-cleanser-and-daily-makeup-remover-clear/N11294362A/p/?o=a400fb5154b457ed&shareId=53c6455c-0b5e-4c0e-a949-53690c7be5a9&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-04",
-     "price": 255,
+     "last_checked": "2026-12-05",
+     "price": 315,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/micellar-water-face-cleanser-and-daily-makeup-remover-clear/N11294362A/p/?o=a400fb5154b457ed&shareId=53c6455c-0b5e-4c0e-a949-53690c7be5a9"
     }
    ],
    "spec": "مزيل مكياج ومنظف • للبشرة الحساسة • 400 مل",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 255 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 255 لـ 315 — استنى نزول"
   },
   {
    "category": "beauty",
@@ -18394,6 +18394,70 @@
    "spec": "لوح شمسي • بطارية • واي فاي • CB3",
    "verdict": "buy",
    "verdict_reason": "أقل سعر متاح على نون 4,150 جنيه."
+  },
+  {
+   "category": "phones",
+   "drop": false,
+   "id": "samsung-galaxy-a18-4g-4gb-128gb-silver",
+   "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/39/9134531/1.jpg?0949",
+   "name": "سامسونج جالاكسي A18 (4G) — 4 جيجا رام + 128 جيجا — فضي",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-05",
+     "price": 14140,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/samsung-galaxy-a18-dual-sim-128gb-4gb-ram-4g-lte-silver-135431993.html"
+    },
+    {
+     "affiliate_url": null,
+     "custom_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-05",
+     "price": 12999,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/galaxy-a18-dual-sim-4g-silver-4gb-ram-128gb-middle-east-version/N72566353V/p/?o=ea0878a5120bcebc"
+    }
+   ],
+   "spec": "شاشة Super AMOLED 6.7 بوصة 90Hz • كاميرا خلفية 50 ميجابكسل • بطارية 5000 مللي أمبير • 4G • مقاومة IP64",
+   "verdict": "buy",
+   "verdict_reason": "أقل سعر متاح على نون 12,999 جنيه — أقل من السعر الرسمي 14,240 جنيه."
+  },
+  {
+   "category": "beauty",
+   "drop": false,
+   "id": "maybelline-lifter-gloss-008-stone",
+   "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/90/5691531/1.jpg?6814",
+   "name": "ملمع شفاه مايبلين ليفتير جلوس — درجة 008 ستون",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-05",
+     "price": 715,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/maybelline-new-york-lifter-lip-gloss-008-stone-135196509.html"
+    },
+    {
+     "affiliate_url": null,
+     "custom_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-05",
+     "price": 562,
+     "stale": false,
+     "store": "noon",
+     "url": null
+    }
+   ],
+   "spec": "ملمع شفاه مرطب بحمض الهيالورونيك — 5.4 مل — درجة 008 ستون",
+   "verdict": "buy",
+   "verdict_reason": "أقل سعر متاح على نون 562 جنيه بدل 715 جنيه على جوميا."
   }
  ]
 }
