@@ -18429,7 +18429,7 @@
     },
     {
       "category": "beauty",
-      "drop": false,
+      "drop": true,
       "id": "maybelline-lifter-gloss-008-stone",
       "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/90/5691531/1.jpg?6814",
       "name": "ملمع شفاه مايبلين ليفتير جلوس — درجة 008 ستون",
@@ -18445,19 +18445,18 @@
           "url": "https://www.jumia.com.eg/ar/maybelline-new-york-lifter-lip-gloss-008-stone-135196509.html"
         },
         {
-          "affiliate_url": null,
-          "custom_link_todo": true,
+          "affiliate_url": "https://www.noon.com/egypt-en/maybelline-new-york-lifter-lip-gloss-008-stone/ZDAEBFB2D7DA4EBFE7B05Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 562,
+          "price": 499,
           "stale": false,
           "store": "noon",
-          "url": null
+          "url": "https://www.noon.com/egypt-en/maybelline-new-york-lifter-lip-gloss-008-stone/ZDAEBFB2D7DA4EBFE7B05Z/p/"
         }
       ],
       "spec": "ملمع شفاه مرطب بحمض الهيالورونيك — 5.4 مل — درجة 008 ستون",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 562 جنيه بدل 715 جنيه على جوميا."
+      "verdict_reason": "نزل من 562 لـ 499 — وفّرت 63 جنيه"
     }
   ]
 }
