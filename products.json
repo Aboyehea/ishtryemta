@@ -8493,15 +8493,15 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 78980.0,
+          "price": 83888,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/asus-tuf-fx608jhi-tu657w-gaming-f16-gaming-laptop-intel-core-i7-14650hx-512gb-ssd-16gb-ddr5-ram-nvidia-geforce-rtx-5050-gddr7-8gb-16-inch-fhd-1920-x-1200-wuxga-ips-level-anti-glare-display-144hz-windows-11-jaeger-gray-jaeger-gray/N72920714V/p/"
         }
       ],
       "spec": "شاشة 16 بوصة • كارت RTX 5050 • 16GB رام • 512GB تخزين",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 78,980 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 78,980 لـ 83,888 — استنى نزول"
     },
     {
       "category": "laptops",
