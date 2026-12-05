@@ -8625,7 +8625,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 234499.0,
+          "price": 234999,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/rog-strix-scar-gaming-laptop-with-18-inch-wqxga-2560-x-1600-display-core-ultra-9-275hx-processor-2tb-ssd-64gb-ram-ddr5-16gb-nvidia-geforce-rtx-5080-graphics-windows-11-free-mouse-headset-bag-english-arabic-black/N70172376V/p/"
@@ -8633,7 +8633,7 @@
       ],
       "spec": "شاشة 18 بوصة • كارت RTX 5080 • 64GB رام • 2TB تخزين",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 234,499 جنيه."
+      "verdict_reason": "نون أرخص سعر حالي 234,999 جنيه"
     },
     {
       "category": "screens",
@@ -8689,7 +8689,7 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/50-inch-u8000f-crystal-uhd-4k-smart-tv-2025-model-with-tizen-os-crystal-processor-4k-hdr-knox-security-metalstream-design-50u8000f-black/N72128632V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
-          "in_stock": true,
+          "in_stock": false,
           "last_checked": "2026-12-05",
           "price": 20768.0,
           "stale": false,
@@ -8698,12 +8698,12 @@
         }
       ],
       "spec": "سمارت • نظام Tizen • دقة 4K • HDR",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 20,768 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
     },
     {
       "category": "screens",
-      "drop": false,
+      "drop": true,
       "id": "samsung-55inch-ua55u8000huxeg-4k",
       "image": "https://f.nooncdn.com/p/pzsku/Z7D004585381733EC9233Z/45/_/1778671249/3d909750-edf6-423b-9a3e-fc956e9d8ca2.jpg",
       "name": "سامسونج 55 بوصة كريستال UHD 4K — UA55U8000HUXEG (2026)",
@@ -8713,7 +8713,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 21610.0,
+          "price": 20999,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/55-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua55u8000huxeg-black/N70370908V/p/"
@@ -8721,7 +8721,7 @@
       ],
       "spec": "سمارت • دقة 4K",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 21,610 جنيه."
+      "verdict_reason": "نزل من 21,610 لـ 20,999 — وفّرت 611 جنيه"
     },
     {
       "category": "screens",
