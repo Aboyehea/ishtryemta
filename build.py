@@ -117,6 +117,28 @@ STORE_LABELS = {
     "aliexpress": "علي إكسبريس",
 }
 
+def is_tracked(r):
+    """USER RULE 2026-12-05: a retailer row may only be shown to customers
+    when its buy link is tracked. Jumia: jmia.io deep link. Noon: UTM
+    affiliate params. Amazon: ?tag=. Raneen / Sharaf DG / Carrefour have no
+    affiliate programme — the plain URL is the link."""
+    s = r.get("store")
+    aff = r.get("affiliate_url") or ""
+    if s == "jumia":
+        return aff.startswith("https://jmia.io/")
+    if s == "noon":
+        return "utm_medium=AFF5ba6fa48ec76" in aff
+    if s == "amazon":
+        return "tag=ishtryemta-20" in aff
+    return bool(r.get("url"))
+
+def tracked_fresh(p):
+    """Fresh in-stock rows with a tracked buy link — the only rows a
+    customer may ever see or buy through."""
+    return [r for r in p.get("retailers", [])
+            if not r.get("stale") and r.get("in_stock", True)
+            and not r.get("broken") and is_tracked(r)]
+
 AR_MONTHS = {
     "01": "يناير", "02": "فبراير", "03": "مارس", "04": "أبريل",
     "05": "مايو", "06": "يونيو", "07": "يوليو", "08": "أغسطس",
@@ -128,8 +150,9 @@ def ar_date(iso):
     return f"{int(d)} {AR_MONTHS[m]} {y}"
 
 def lowest_fresh(p):
-    fresh = [r["price"] for r in p["retailers"]
-             if not r.get("stale") and r.get("in_stock", True)]
+    """Lowest price the customer can actually buy at — tracked link only.
+    An untracked lower price never counts (it must not be shown)."""
+    fresh = [r["price"] for r in tracked_fresh(p)]
     return min(fresh) if fresh else None
 
 def load_history():
@@ -161,6 +184,8 @@ def js_products(products, history):
     for p in products:
         prices = []
         for r in p["retailers"]:
+            if not is_tracked(r):
+                continue  # untracked row: never reaches the customer
             prices.append({
                 "store": STORE_LABELS.get(r["store"], r["store"]),
                 "price": r["price"],
@@ -266,6 +291,7 @@ a{color:var(--gold-strong)}
 .search-box input:focus{outline:2px solid var(--gold)}
 .search-box button{border:0;border-radius:12px;background:var(--gold);color:var(--navy);font-weight:800;padding:10px 20px;cursor:pointer;min-height:2.75rem}
 .search-box button:hover{background:#cf9207}
+.search-box button.searched{background:#c98f05;box-shadow:0 2px 12px rgba(232,169,12,.55)}
 .filters{padding:18px 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .chip{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 16px;cursor:pointer;font-weight:700;font-size:.92rem}
 .chip:hover{border-color:var(--gold)}
@@ -446,7 +472,7 @@ function render(){
     const imgHtml = p.image ? '<img class="card-img" src="' + esc(p.image) + '" alt="" loading="lazy" />' : "";
     // الأسعار القديمة (آخر ظهور) لا تظهر في الكارت أبدًا — تظهر فقط في صفحة التفاصيل.
     const priceRows = p.prices.filter(x => !x.stale).map(x => {
-      const storeHtml = x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener nofollow">' + esc(x.store) + '</a>' : esc(x.store);
+      const storeHtml = x.buy ? '<a href="' + esc(x.buy) + '" target="_blank" rel="noopener nofollow sponsored">' + esc(x.store) + '</a>' : esc(x.store);
       const isLow = (!x.stale && x.inStock !== false && x.price === low);
       const badge = isLow ? '<span class="badge-lowest">أقل سعر</span>' : "";
       const buyBtn = (isLow && x.buy) ? '<a class="buy-btn" href="' + esc(x.buy) + '" target="_blank" rel="noopener nofollow sponsored">اشتري 🛒</a>' : "";
@@ -491,9 +517,9 @@ function updateLive(localCount){
   const q = query.trim();
   if (!q){ wrap.hidden = true; fb.hidden = true; liveGrid.innerHTML = ""; fb.innerHTML = ""; return; }
   fb.hidden = false;
-  fb.innerHTML = '<span class="filters-label">مش لاقي اللي بتدور عليه؟ دوّر في المتاجر:</span>' +
-    '<a class="chip" target="_blank" rel="noopener nofollow" href="' + esc(noonSearchUrl(q)) + '">دوّر على نون</a>' +
-    '<a class="chip" target="_blank" rel="noopener nofollow" href="' + esc(amazonSearchUrl(q)) + '">دوّر على أمازون</a>';
+  fb.innerHTML = '<span class="filters-label">مش لاقي اللي بتدور عليه؟ ابحث في المتاجر:</span>' +
+    '<a class="chip" target="_blank" rel="noopener nofollow" href="' + esc(noonSearchUrl(q)) + '">ابحث في نون</a>' +
+    '<a class="chip" target="_blank" rel="noopener nofollow" href="' + esc(amazonSearchUrl(q)) + '">ابحث في أمازون</a>';
   if (localCount >= 4){ wrap.hidden = true; liveGrid.innerHTML = ""; return; }
   const seq = ++liveSeq;
   wrap.hidden = false;
@@ -549,9 +575,24 @@ document.getElementById("bellBtn").onclick = () => {
 document.addEventListener("click", e => {
   if (!e.target.closest(".bell-wrap")) document.getElementById("alertsPanel").classList.remove("open");
 });
-const doSearch = () => { query = document.getElementById("searchInput").value; render(); };
-document.getElementById("searchBtn").onclick = doSearch;
-document.getElementById("searchInput").addEventListener("input", doSearch);
+const searchBtn = document.getElementById("searchBtn");
+const searchInput = document.getElementById("searchInput");
+const doSearch = () => {
+  query = searchInput.value; render();
+  if (!query.trim()) { searchBtn.classList.remove("searched"); searchBtn.textContent = "ابحث"; }
+};
+/* Pressing "ابحث" must FEEL like something happened (the old "دوّر" button
+   re-rendered the same live results, so users thought it was broken):
+   the button turns deep gold + "✓ تم البحث", and the page smooth-scrolls
+   down to the results (live Noon results when shown, else the grid). */
+searchBtn.onclick = () => {
+  doSearch();
+  if (query.trim()) { searchBtn.classList.add("searched"); searchBtn.textContent = "✓ تم البحث"; }
+  const target = (!document.getElementById("liveWrap").hidden)
+    ? document.getElementById("liveWrap") : document.getElementById("grid");
+  target.scrollIntoView({behavior: "smooth", block: "start"});
+};
+searchInput.addEventListener("input", doSearch);
 
 /* Sort select: one choice at a time by nature; the chosen option carries a ✓ prefix so the active sort is unmistakable. */
 const sortSelect = document.getElementById("sortSelect");
@@ -626,8 +667,8 @@ __CSS__
     <p class="tagline">إحنا مش هنبيع لك المنتج — إحنا هنقولك تشتري إمتى</p>
     <p class="sub">بندور لك على أرخص سعر لأي حاجة في مصر — موبايلات، أجهزة كهربائية، ملابس، أحذية، ساعات، تجميل، عطور، لابتوبات، وكل اللي تحتاجه — بين أمازون وجوميا ونون ورنين، ونقارن سعر نفس المنتج في كل متجر، وبعدين نديك حكم صريح مبني على اتجاه السعر: اشتري دلوقتي ولا استنى شوية.</p>
     <div class="search-box">
-      <input type="search" id="searchInput" placeholder="دوّر على أي حاجة… مثال: ريدمي، كاسيو، عطر، لابتوب" aria-label="بحث" />
-      <button id="searchBtn" type="button">دوّر</button>
+      <input type="search" id="searchInput" placeholder="ابحث عن أي حاجة… مثال: ريدمي، كاسيو، عطر، لابتوب" aria-label="بحث" />
+      <button id="searchBtn" type="button">ابحث</button>
     </div>
   </div>
 </section>
@@ -743,7 +784,13 @@ def main():
     with open(DATA, encoding="utf-8") as f:
         data = json.load(f)
     products = data["products"]
-    cats, counts = js_cats(data)
+    # USER RULE 2026-12-05: a product with no tracked buy link never shows
+    # to customers. It stays in products.json (pending) and appears
+    # automatically once its link is ready and the site rebuilds.
+    visible = [p for p in products if tracked_fresh(p)]
+    hidden_ids = sorted(p["id"] for p in products if p not in visible)
+    products = visible
+    cats, counts = js_cats({"products": products, "categories": data["categories"]})
     history = load_history()
     updated = data["meta"]["updated"]
     updated_ar = ar_date(updated)
@@ -805,6 +852,7 @@ def main():
         if low is not None:
             lr = next((r for r in p["retailers"]
                        if not r.get("stale") and r.get("in_stock", True)
+                       and not r.get("broken") and is_tracked(r)
                        and r["price"] == low), None)
             if lr is not None:
                 low_store_label = STORE_LABELS.get(lr["store"], lr["store"])
@@ -827,9 +875,12 @@ def main():
                                     "url": low_buy or canonical}
         price_rows = []
         for r in p["retailers"]:
+            if not is_tracked(r):
+                continue  # untracked row: never reaches the customer
             label = STORE_LABELS.get(r["store"], r["store"])
-            store_html = (f'<a href="{html.escape(r["url"], quote=True)}" target="_blank" rel="noopener nofollow">{html.escape(label)}</a>'
-                          if r.get("url") else html.escape(label))
+            buy_url = r.get("affiliate_url") or r.get("url")
+            store_html = (f'<a href="{html.escape(buy_url, quote=True)}" target="_blank" rel="noopener nofollow sponsored">{html.escape(label)}</a>'
+                          if buy_url else html.escape(label))
             is_low = (low is not None and not r.get("stale") and r.get("in_stock", True)
                       and r["price"] == low)
             badge = '<span class="badge-lowest">أقل سعر</span>' if is_low else ""
@@ -898,7 +949,9 @@ def main():
 
     print(f"OK: {len(products)} products, {len(cats)-1} categories with products, "
           f"{len(products)} product pages -> {OUT_HTML} ({len(html_out)} bytes)"
-          + (f" [GA4 {ga4_id}]" if ga4_id else " [no GA4]"))
+          + (f" [GA4 {ga4_id}]" if ga4_id else " [no GA4]")
+          + (f" [HIDDEN (not ready, no tracked buy link): {len(hidden_ids)}: "
+             f"{', '.join(hidden_ids)}]" if hidden_ids else ""))
 
 if __name__ == "__main__":
     main()

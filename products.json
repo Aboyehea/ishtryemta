@@ -99,6 +99,11 @@
    "id": "car",
    "label": "إكسسوارات سيارات",
    "sort": 20
+  },
+  {
+   "id": "power-banks",
+   "label": "باور بانك",
+   "sort": 21
   }
  ],
  "meta": {
@@ -1703,7 +1708,7 @@
     }
    ],
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 3,190 جنيه.",
+   "verdict_reason": "أقل سعر متاح على نون 3,700 جنيه.",
    "drop": false
   },
   {
@@ -1927,7 +1932,7 @@
     }
    ],
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 5,099 جنيه.",
+   "verdict_reason": "أقل سعر متاح على نون 5,333 جنيه.",
    "drop": false
   },
   {
@@ -1992,7 +1997,7 @@
    ],
    "spec": "شاشة Super AMOLED 6.7 بوصة 90Hz • بطارية 5000 • كاميرا 50MP",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 10,899 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 11,499 جنيه"
   },
   {
    "category": "phones",
@@ -2056,7 +2061,7 @@
    ],
    "spec": "شاشة Super AMOLED 6.6 بوصة • بطارية 5000 • كاميرا 50MP • معالج Exynos 1380",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 21,850 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 22,250 جنيه"
   },
   {
    "category": "phones",
@@ -2184,7 +2189,7 @@
    ],
    "spec": "شاشة IPS 6.7 بوصة 120Hz • بطارية 5160 • كاميرا 50MP • شحن 45W",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح 9,999 جنيه على جوميا ونون"
+   "verdict_reason": "أقل سعر متاح على نون 9,999 جنيه."
   },
   {
    "category": "phones",
@@ -2216,7 +2221,7 @@
    ],
    "spec": "شاشة IPS 6.78 بوصة 120Hz • بطارية 6000 • كاميرا 50MP • شحن 45W",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 13,762 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 13,999 جنيه"
   },
   {
    "category": "phones",
@@ -2248,7 +2253,7 @@
    ],
    "spec": "شاشة AMOLED 6.78 بوصة 144Hz • بطارية 5200 • كاميرا 64MP • شحن 45W",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 19,150 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 19,777 جنيه"
   },
   {
    "category": "phones",
@@ -2280,7 +2285,7 @@
    ],
    "spec": "شاشة AMOLED 6.57 بوصة 120Hz • بطارية 7000 • كاميرا 50MP ثلاثية • شحن 80W",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 29,050 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 32,999 جنيه"
   },
   {
    "category": "phones",
@@ -2312,7 +2317,7 @@
    ],
    "spec": "شاشة 6.67 بوصة 120Hz • بطارية 6000 • كاميرا 50MP • شحن 45W",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 11,770 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 12,570 جنيه"
   },
   {
    "category": "phones",
@@ -2344,7 +2349,7 @@
    ],
    "spec": "شاشة IPS 6.72 بوصة 90Hz • بطارية 5828 • كاميرا 50MP • مقاومة IP68/IP69",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 13,990 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 15,757 جنيه"
   },
   {
    "category": "phones",
@@ -2376,7 +2381,7 @@
    ],
    "spec": "شاشة IPS 6.67 بوصة 120Hz • بطارية 5310 • كاميرا 50MP • مقاومة IP68/IP69",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 12,080 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 13,259 جنيه"
   },
   {
    "category": "big",
@@ -2535,7 +2540,7 @@
    ],
    "spec": "نوفروست • 411 لتر • فلتر PureBio • تحكم إلكتروني • فضي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 28,160 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 28,895 جنيه"
   },
   {
    "category": "big",
@@ -2567,7 +2572,7 @@
    ],
    "spec": "90 سم • 5 شعلة • كول ماكس • أمان كامل • إشعال ذاتي • ستانلس",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 19,598 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 19,809 جنيه"
   },
   {
    "category": "kitchen",
@@ -2599,7 +2604,7 @@
    ],
    "spec": "1500 وات • 4.5 لتر / سلة 1.3 كجم • تحكم ميكانيكي • حرارة 80-200° • تايمر 30 دقيقة • تقنية Rapid Air • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 3,950 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 4,700 جنيه"
   },
   {
    "category": "kitchen",
@@ -2630,7 +2635,7 @@
    ],
    "spec": "600 وات • دورق زجاج 1.2 لتر • سرعتان + نبض • مفرمة + مطحنة • تقنية TriAction • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 3,499 جنيه"
+   "verdict_reason": "أقل سعر متاح على كارفور 3,750 جنيه"
   },
   {
    "category": "kitchen",
@@ -2914,7 +2919,7 @@
    ],
    "spec": "50 لتر • 1500 وات • عزل بولي يوريثان • ترمومتر تناظري • أمان مزدوج • أبيض",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 3,295 جنيه"
+   "verdict_reason": "أقل سعر متاح على رنين 3,389 جنيه"
   },
   {
    "category": "heaters",
@@ -2946,7 +2951,7 @@
    ],
    "spec": "80 لتر • 1500 وات • عزل بولي يوريثان • ترمومتر تناظري • أمان مزدوج • أبيض",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 3,899 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 4,138 جنيه"
   },
   {
    "category": "heaters",
@@ -2978,7 +2983,7 @@
    ],
    "spec": "50 لتر • ديجيتال LED • 1500 وات • موفر للطاقة • مضاد للبكتيريا • أبيض",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 3,899 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 5,089 جنيه"
   },
   {
    "category": "screens",
@@ -3042,7 +3047,7 @@
    ],
    "spec": "شاشة 43 بوصة FHD • نظام webOS • ريسيفر داخلي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 17,148 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 17,299 جنيه"
   },
   {
    "category": "screens",
@@ -3106,7 +3111,7 @@
    ],
    "spec": "شاشة 50 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 18,650 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 18,799 جنيه"
   },
   {
    "category": "screens",
@@ -3138,7 +3143,7 @@
    ],
    "spec": "شاشة 55 بوصة Mini LED 4K • محرك AI للصورة • نظام Tizen • HDR10+ • ريسيفر داخلي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 24,199 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 24,595 جنيه"
   },
   {
    "category": "screens",
@@ -3170,7 +3175,7 @@
    ],
    "spec": "شاشة 55 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 20,899 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 21,799 جنيه"
   },
   {
    "category": "screens",
@@ -3202,7 +3207,7 @@
    ],
    "spec": "شاشة 58 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 21,499 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 22,999 جنيه"
   },
   {
    "category": "screens",
@@ -3234,7 +3239,7 @@
    ],
    "spec": "شاشة 65 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 25,999 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 28,999 جنيه"
   },
   {
    "category": "screens",
@@ -3426,7 +3431,7 @@
    ],
    "spec": "معالج Core Ultra 5-225U • رام 8GB • SSD 512GB • شاشة 15.6 بوصة FHD",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 38,999 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 39,388 جنيه"
   },
   {
    "category": "laptops",
@@ -3458,7 +3463,7 @@
    ],
    "spec": "معالج Core i3-1315U • رام 8GB • SSD 256GB • شاشة 15.6 بوصة FHD",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 28,999 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 29,288 جنيه"
   },
   {
    "category": "audio",
@@ -3522,7 +3527,7 @@
    ],
    "spec": "إلغاء ضوضاء ANC • بلوتوث 5.3 • بطارية حتى 35 ساعة • مقاومة IP54 • درايفر 13.4 مم",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 1,049 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 1,099 جنيه"
   },
   {
    "category": "audio",
@@ -3618,7 +3623,7 @@
    ],
    "spec": "صوت JBL Pro مع AI Sound Boost • بطارية 16 ساعة • مقاومة IP68 • بلوتوث 5.4 • Auracast",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 6,299 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 6,736 جنيه"
   },
   {
    "category": "audio",
@@ -3682,7 +3687,7 @@
    ],
    "spec": "إلغاء ضوضاء ANC • بطارية حتى 35 ساعة • بلوتوث • ترجمة فورية Galaxy AI",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 2,650 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 6,499 جنيه"
   },
   {
    "category": "gaming",
@@ -3906,7 +3911,7 @@
    ],
    "spec": "جري • 80% نسيج • كود FD6476 (001 أسود على نون / 110 أبيض على جوميا)",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر على جوميا 2,141 جنيه"
+   "verdict_reason": "أقل سعر على نون 3,151 جنيه"
   },
   {
    "category": "shoes",
@@ -4290,7 +4295,7 @@
    ],
    "spec": "ديجيتال • سوار ستانلس ستيل ذهبي • إضاءة LED • ستوب ووتش • 33.2 مم",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 6,840 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 7,190 جنيه"
   },
   {
    "category": "watches",
@@ -4321,7 +4326,7 @@
    ],
    "spec": "ديجيتال • وقت العالم 31 منطقة زمنية • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.2 مم",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 2,549 جنيه"
+   "verdict_reason": "أقل سعر متاح على رنين 2,779 جنيه"
   },
   {
    "category": "watches",
@@ -4352,7 +4357,7 @@
    ],
    "spec": "ديجيتال • وقت العالم 31 منطقة زمنية • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.1 مم",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 2,750 جنيه"
+   "verdict_reason": "أقل سعر متاح على رنين 2,789 جنيه"
   },
   {
    "category": "watches",
@@ -4416,7 +4421,7 @@
    ],
    "spec": "جي شوك G-LIDE • بلوتوث • رسم بياني للمد والجزر وبيانات القمر • مقاومة للماء 200 متر • 46 مم",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 12,409 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 13,910 جنيه"
   },
   {
    "category": "watches",
@@ -4447,7 +4452,7 @@
    ],
    "spec": "أنالوج-ديجيتال • تيليميمو 30 • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.8 مم",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 4,300 جنيه"
+   "verdict_reason": "أقل سعر متاح على رنين 4,359 جنيه"
   },
   {
    "category": "watches",
@@ -4479,7 +4484,7 @@
    ],
    "spec": "ديجيتال • بطارية 7 سنوات • مقاومة للماء 50 متر • 41.2 مم",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 1,975 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 2,070 جنيه"
   },
   {
    "category": "watches",
@@ -4542,7 +4547,7 @@
    ],
    "spec": "ديجيتال • بطارية 7 سنوات • مقاومة للماء 50 متر • 48 مم",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح 2,175 جنيه على جوميا ونون"
+   "verdict_reason": "أقل سعر متاح على نون 2,175 جنيه."
   },
   {
    "category": "beauty",
@@ -4638,7 +4643,7 @@
    ],
    "spec": "غسول مرطب • سيراميدات + حمض الهيالورونيك • للبشرة العادية إلى الجافة • 236 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 618 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 620 جنيه"
   },
   {
    "category": "beauty",
@@ -4798,7 +4803,7 @@
    ],
    "spec": "بلسم مرمم متعدد الاستخدامات • بانثينول + زبدة الشيا • للبشرة الحساسة والمتهيجة • 40 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 870 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 905 جنيه"
   },
   {
    "category": "beauty",
@@ -4830,7 +4835,7 @@
    ],
    "spec": "سيروم مرطب وممتلئ للبشرة • 1.5% هيالورونيك أسيد • 30 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 649 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 699 جنيه"
   },
   {
    "category": "beauty",
@@ -4894,7 +4899,7 @@
    ],
    "spec": "أو دو بارفان • يونيسكس • 100 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 1,295 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 1,349 جنيه"
   },
   {
    "category": "perfumes",
@@ -4926,7 +4931,7 @@
    ],
    "spec": "أو دو بارفان • رجالي • 100 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 1,200 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 1,299 جنيه"
   },
   {
    "category": "perfumes",
@@ -4958,7 +4963,7 @@
    ],
    "spec": "أو دو بارفان • يونيسكس • 100 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 1,340 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 1,617 جنيه"
   },
   {
    "category": "perfumes",
@@ -4990,7 +4995,7 @@
    ],
    "spec": "أو دو بارفان • رجالي • 100 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 1,290 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 1,361 جنيه"
   },
   {
    "category": "perfumes",
@@ -5022,7 +5027,7 @@
    ],
    "spec": "أو دو بارفان • رجالي • 100 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 999 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 1,059 جنيه"
   },
   {
    "category": "perfumes",
@@ -5054,7 +5059,7 @@
    ],
    "spec": "أو دو بارفان • حريمي • 100 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 1,140 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 1,300 جنيه"
   },
   {
    "category": "perfumes",
@@ -5118,7 +5123,7 @@
    ],
    "spec": "أو دو بارفان • رجالي • 100 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 1,750 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 1,850 جنيه"
   },
   {
    "category": "perfumes",
@@ -5276,7 +5281,7 @@
    ],
    "spec": "15 بوصة • 53 وات • 3 سرعات • 5 ريش • ارتفاع قابل للتعديل • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 2,199 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 2,300 جنيه"
   },
   {
    "category": "home",
@@ -5308,7 +5313,7 @@
    ],
    "spec": "2500 وات • بخار مستمر 45 جم/دقيقة • دفعة بخار 195 جم/دقيقة • قاعدة Durilium Airglide • خزان 270 مل • مضاد للتنقيط • أزرق/أبيض",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 2,554 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 2,700 جنيه"
   },
   {
    "category": "home",
@@ -5530,7 +5535,7 @@
    ],
    "spec": "مناديل بامبرز سينسيتيف بروتكت • 56 منديل • لطيفة على بشرة الطفل الحساسة • بدون كحول",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر على جوميا 188 جنيه بدل 299 على نون"
+   "verdict_reason": "أقل سعر متاح على نون 299 جنيه."
   },
   {
    "category": "sports",
@@ -5562,7 +5567,7 @@
    ],
    "spec": "قفازات جيم نصف أصبع • مانعة للانزلاق • قابلة للتعديل • لرفع الأثقال والتمارين وركوب الدراجات",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر على جوميا 229 جنيه بدل 249 على نون"
+   "verdict_reason": "أقل سعر متاح على نون 249 جنيه."
   },
   {
    "category": "sports",
@@ -5594,7 +5599,7 @@
    ],
    "spec": "مقوّي قبضة يد • قابل للتعديل 5–60 كجم • عدّاد رقمي • لتقوية الأصابع والمعصم والساعد",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر على جوميا 149 جنيه بدل 168 على نون"
+   "verdict_reason": "أقل سعر متاح على نون 168 جنيه."
   },
   {
    "category": "sports",
@@ -5754,7 +5759,7 @@
    ],
    "spec": "شنيور توتال TDLI205062 • 20 فولت • 50 نيوتن • ظرف 13 مم • سرعتين • بطاريتين 2.0 أمبير + شاحن",
    "verdict": "buy",
-   "verdict_reason": "السعر واحد على جوميا ونون 3,432 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 3,432 جنيه."
   },
   {
    "category": "car",
@@ -5819,6 +5824,72 @@
    "spec": "منفاخ شاومي 2 برو • 150 PSI • بطارية تكفي حتى 16 إطار • شاشة رقمية • موديل MJCQB07PQW",
    "verdict": "buy",
    "verdict_reason": "أقل سعر على نون 3,599 جنيه — أرخص بـ1,813 جنيه من جوميا"
+  },
+  {
+   "id": "cellularline-power-bank-20000mah-20w",
+   "name": "باور بانك سيلولار لاين 20000 مللي أمبير — شحن سريع 20 وات (أسود)",
+   "spec": "سعة 20000 مللي أمبير • شحن سريع 20 وات • أسود",
+   "image": "https://f.nooncdn.com/p/pzsku/Z56D65C1557E4A6121C0FZ/45/_/1773139266/259e46b7-0475-43a8-a97e-7a4dfde8338e.jpg",
+   "category": "power-banks",
+   "verdict": "buy",
+   "verdict_reason": "أقل سعر حالي على نون 499 جنيه — متوفر",
+   "drop": false,
+   "retailers": [
+    {
+     "store": "noon",
+     "price": 499,
+     "url": "https://www.noon.com/egypt-en/cellularline-20000mah-power-bank-20w-fast-charging-portable-battery-pack-black/Z56D65C1557E4A6121C0FZ/p/",
+     "affiliate_url": "https://www.noon.com/egypt-en/cellularline-20000mah-power-bank-20w-fast-charging-portable-battery-pack-black/Z56D65C1557E4A6121C0FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "in_stock": true,
+     "stale": false,
+     "deep_link_todo": false,
+     "last_checked": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "joyroom-qp192-star-power-bank-20000mah",
+   "name": "باور بانك جوي روم JR-QP192 ستار سيريس 20000 مللي أمبير — 22.5 وات بشاشة رقمية (أسود)",
+   "spec": "سعة 20000 مللي أمبير • شحن فائق السرعة 22.5 وات • شاشة رقمية • USB-C مزدوج + USB-A",
+   "image": "https://f.nooncdn.com/p/pzsku/Z0B97738D0C54F51842ACZ/45/_/1779704287/769d4016-133c-489b-b7b1-d81b7b1b4fc3.jpg",
+   "category": "power-banks",
+   "verdict": "buy",
+   "verdict_reason": "أقل سعر حالي على نون 881 جنيه — متوفر",
+   "drop": false,
+   "retailers": [
+    {
+     "store": "noon",
+     "price": 880.95,
+     "url": "https://www.noon.com/egypt-en/jr-qp192-star-series-mini-power-bank-20000mah-22-5w-max-super-fast-charging-digital-display-compact-lightweight-dual-usb-c-in-out-usb-a-black/N70357331V/p/",
+     "affiliate_url": "https://www.noon.com/egypt-en/jr-qp192-star-series-mini-power-bank-20000mah-22-5w-max-super-fast-charging-digital-display-compact-lightweight-dual-usb-c-in-out-usb-a-black/N70357331V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "in_stock": true,
+     "stale": false,
+     "deep_link_todo": false,
+     "last_checked": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "bipow-2-power-bank-20000mah-20w",
+   "name": "باور بانك بايبو 2 — 20000 مللي أمبير 20 وات بشاشة LED وكابل USB-C مدمج (أسود)",
+   "spec": "سعة 20000 مللي أمبير • 20 وات • شاشة LED رقمية • كابل USB-C مدمج • QC + PD",
+   "image": "https://f.nooncdn.com/p/pzsku/Z855E5C21171AE0AF6B2CZ/45/_/1792433077/b74a2fe7-d9dd-4318-b7d9-8e194a38c89e.jpg",
+   "category": "power-banks",
+   "verdict": "buy",
+   "verdict_reason": "أقل سعر حالي على نون 999 جنيه — متوفر",
+   "drop": false,
+   "retailers": [
+    {
+     "store": "noon",
+     "price": 999,
+     "url": "https://www.noon.com/egypt-en/bipow-2-power-bank-20000mah-20w-with-digital-led-display-qc-pd-1-x-usb-a-1-x-usb-c-built-in-usb-c-cable-p10077101113-01-black/N70340413V/p/",
+     "affiliate_url": "https://www.noon.com/egypt-en/bipow-2-power-bank-20000mah-20w-with-digital-led-display-qc-pd-1-x-usb-a-1-x-usb-c-built-in-usb-c-cable-p10077101113-01-black/N70340413V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "in_stock": true,
+     "stale": false,
+     "deep_link_todo": false,
+     "last_checked": "2026-12-05"
+    }
+   ]
   }
  ]
 }
