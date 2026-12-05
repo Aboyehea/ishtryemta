@@ -6097,7 +6097,7 @@
       ],
       "spec": "شريحتين • 5G • جرافيت",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 24,777.0 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 24,777 جنيه."
     },
     {
       "category": "phones",
@@ -6173,7 +6173,7 @@
       ],
       "spec": "شريحتين • 4G • أسود",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 9,045.0 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 9,045 جنيه."
     },
     {
       "category": "phones",
@@ -6205,7 +6205,7 @@
       ],
       "spec": "شريحتين • 4G • أسود",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 11,100.0 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 11,100 جنيه."
     },
     {
       "category": "phones",
@@ -6501,7 +6501,7 @@
       ],
       "spec": "شريحة نانو + eSIM • 5G • أزرق داكن",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 94,799.0 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 94,799 جنيه."
     },
     {
       "category": "phones",
@@ -6599,7 +6599,7 @@
       ],
       "spec": "eSIM فقط • 5G • فضي",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 101,868.0 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 101,868 جنيه."
     },
     {
       "category": "phones",
@@ -7819,11 +7819,11 @@
       ],
       "spec": "شاشة 16 بوصة • 16GB رام • 512GB تخزين",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 77,999.0 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 77,999 جنيه."
     },
     {
       "category": "laptops",
-      "drop": false,
+      "drop": true,
       "id": "hp-probook-460-g11-core-ultra-5-125u-16gb-1tb",
       "image": "https://f.nooncdn.com/p/pzsku/ZA3C9AAD70BDCCB985E6DZ/45/_/1780306840/8ac0ecb5-ee84-47a9-bf1c-4664cc502058.jpg",
       "name": "إتش بي لابتوب برو بوك 460 G11 — Core Ultra 5-125U • 16GB • 1TB SSD",
@@ -7833,7 +7833,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 88999.0,
+          "price": 74800.0,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/2024-newest-probook-460-g11-upgraded-version-laptop-with-16-inch-ips-display-intel-core-ultra-5-125u-processor-16gb-ram-1tb-ssd-integrated-graphics-windows-11-english-pike-silver/N70122103V/p/"
@@ -7841,7 +7841,7 @@
       ],
       "spec": "16GB رام • 1TB تخزين",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 88,999 جنيه."
+      "verdict_reason": "نزل من 88,999 لـ 74,800 — وفّرت 14,199 جنيه"
     },
     {
       "category": "laptops",
@@ -9117,7 +9117,7 @@
       ],
       "spec": "سمارت • دقة 4K • HDR • 120 هرتز",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 50,799.0 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 50,799 جنيه."
     },
     {
       "category": "screens",
@@ -9567,7 +9567,7 @@
       ],
       "spec": "نو فروست • إنفرتر • فلتر بيو • كمبروسر استوائي",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 20,313.0 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 20,313 جنيه."
     },
     {
       "category": "big",
