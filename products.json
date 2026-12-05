@@ -673,7 +673,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-04",
-          "price": 3999,
+          "price": 4799,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/ar/olympic-electric-mechanical-water-heater-hero-50l-oye05061wn-39067424.html"
@@ -699,8 +699,8 @@
         }
       ],
       "spec": "ميكانيكي • 1500 وات • أبيض",
-      "verdict": "buy",
-      "verdict_reason": "موسم الشتا بدأ والسعر في أقل مستوياته، وجوميا أرخص متجر"
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 3,999 لـ 4,279 — استنى نزول"
     },
     {
       "category": "heaters",
