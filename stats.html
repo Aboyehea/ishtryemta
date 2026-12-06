@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>إحصائيات الطلب والأفلييت — اشتري إمتى</title>
+<style>
+  :root { --navy:#0a2540; --gold:#e8a90c; --ink:#12233a; --muted:#5b6b7f; --line:#e5e8ec; --ok:#0a7d4f; --warn:#b45309; --bg:#f4f6f8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:'Segoe UI',Tahoma,Arial,sans-serif; background:var(--bg); color:var(--ink); }
+  header { background:var(--navy); color:#fff; padding:16px 20px; }
+  header h1 { margin:0; font-size:20px; }
+  header h1 span { color:var(--gold); }
+  header p { margin:4px 0 0; font-size:13px; opacity:.85; }
+  main { max-width:980px; margin:0 auto; padding:16px; }
+  .range { display:flex; gap:8px; margin:4px 0 16px; flex-wrap:wrap; }
+  .range button { border:1px solid var(--line); background:#fff; color:var(--ink); padding:8px 14px; border-radius:20px; cursor:pointer; font-size:14px; }
+  .range button.active { background:var(--navy); color:#fff; border-color:var(--navy); }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin-bottom:16px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px; }
+  .card .num { font-size:26px; font-weight:800; color:var(--navy); }
+  .card .lbl { font-size:13px; color:var(--muted); margin-top:2px; }
+  section { background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:16px; }
+  section h2 { margin:0 0 10px; font-size:16px; color:var(--navy); }
+  section p.hint { margin:0 0 10px; font-size:13px; color:var(--muted); }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:right; padding:8px 6px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-size:12px; }
+  td.num, th.num { text-align:left; font-variant-numeric:tabular-nums; }
+  .badge { display:inline-block; padding:2px 8px; border-radius:12px; font-size:12px; }
+  .badge.ok { background:#e3f4ec; color:var(--ok); }
+  .badge.warn { background:#fdf0dc; color:var(--warn); }
+  .badge.gray { background:#eef1f4; color:var(--muted); }
+  .empty { text-align:center; padding:40px 16px; color:var(--muted); }
+  .empty .big { font-size:22px; font-weight:700; color:var(--navy); margin-bottom:8px; }
+  .error { background:#fdecec; border:1px solid #f5c6c6; color:#8f1d1d; border-radius:12px; padding:14px 16px; margin-bottom:16px; font-size:14px; }
+  .store-row { display:flex; gap:10px; flex-wrap:wrap; }
+  .store-box { flex:1; min-width:140px; background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px; }
+  .store-box .num { font-size:24px; font-weight:800; color:var(--navy); }
+  .store-box .lbl { font-size:13px; color:var(--muted); }
+  footer { text-align:center; color:var(--muted); font-size:12px; padding:8px 0 24px; }
+  a { color:var(--navy); }
+</style>
+</head>
+<body>
+<header>
+  <h1>إحصائيات الطلب والأفلييت <span>— اشتري إمتى</span></h1>
+  <p>عدّادات مجمّعة فقط — بلا بيانات شخصية، بلا كوكيز، بلا تتبع أفراد.</p>
+</header>
+<main>
+  <div class="range" id="rangeBtns">
+    <button data-days="1">اليوم</button>
+    <button data-days="7" class="active">آخر 7 أيام</button>
+    <button data-days="14">آخر 14 يومًا</button>
+    <button data-days="30">آخر 30 يومًا</button>
+  </div>
+  <div id="errorBox"></div>
+  <div id="content">
+    <div class="empty"><div class="big">جارٍ تحميل الإحصائيات…</div></div>
+  </div>
+</main>
+<footer>معادلة الطلب: النقاط = مرات الظهور في البحث + 2 × فتحات صفحة المنتج + 3 × ضغطات الشراء — نفس المعادلة في top20.py.</footer>
+
+<script>
+(function () {
+  "use strict";
+  var WORKER_URL = "https://ishtryemta-live.ishtryemta.workers.dev";
+  var DAYS = 7;
+
+  /* نفس قاعدة is_tracked() في build.py — جوميا: jmia.io، نون: UTM، أمازون: مستبعد. */
+  function isTracked(r) {
+    if (!r || !r.affiliate_url) return false;
+    if (r.store === "jumia") return r.affiliate_url.indexOf("https://jmia.io/") === 0;
+    if (r.store === "noon") return r.affiliate_url.indexOf("utm_medium=AFF5ba6fa48ec76") !== -1;
+    if (r.store === "amazon") return r.affiliate_url.indexOf("tag=ishtryemta-20") !== -1;
+    return true;
+  }
+  function hasTrackedLink(p) {
+    return (p.retailers || []).some(function (r) {
+      return r.store !== "amazon" && isTracked(r);
+    });
+  }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function demandScore(shown, views, clicks) { return shown + 2 * views + 3 * clicks; }
+
+  function showError(msg) {
+    document.getElementById("errorBox").innerHTML =
+      '<div class="error">' + esc(msg) + '</div>';
+  }
+
+  function emptyState() {
+    return '<div class="empty">' +
+      '<div class="big">لا توجد بيانات بعد</div>' +
+      '<div>النظام يبدأ التسجيل من أول زيارة بعد تفعيله.<br>' +
+      'ابحث في المتجر أو اضغط زر شراء أو افتح صفحة منتج، ثم أعد تحميل هذه الصفحة.</div>' +
+      '</div>';
+  }
+
+  function render(stats, products) {
+    var byId = {};
+    (products || []).forEach(function (p) { byId[p.id] = p; });
+
+    var t = stats.totals || {};
+    var totalSearches = t.searchEvents || 0;
+    var totalClicks = (t.clicksStore && (t.clicksStore.noon + t.clicksStore.jumia + t.clicksStore.amazon)) || 0;
+    var totalViews = t.views || 0;
+    var totalLinkSearch = (t.linkSearch && (t.linkSearch.noon + t.linkSearch.jumia + t.linkSearch.amazon)) || 0;
+
+    var hasAny = totalSearches + totalClicks + totalViews + totalLinkSearch > 0;
+    if (!hasAny) { document.getElementById("content").innerHTML = emptyState(); return; }
+
+    /* ترتيب المنتجات حسب الطلب. */
+    var demand = {};
+    Object.keys(stats.topShown || {}).forEach(function (id) {
+      var s = stats.topShown[id];
+      demand[id] = demand[id] || { id: id, shown: 0, views: 0, clicks: 0 };
+      demand[id].shown += s.n || 0;
+    });
+    Object.keys(stats.topViews || {}).forEach(function (id) {
+      demand[id] = demand[id] || { id: id, shown: 0, views: 0, clicks: 0 };
+      demand[id].views += stats.topViews[id] || 0;
+    });
+    Object.keys(stats.topClicksProduct || {}).forEach(function (key) {
+      var parts = key.split(":");
+      var id = parts.slice(1).join(":");
+      if (!id) return;
+      demand[id] = demand[id] || { id: id, shown: 0, views: 0, clicks: 0 };
+      demand[id].clicks += stats.topClicksProduct[key] || 0;
+    });
+    var ranked = Object.keys(demand).map(function (id) {
+      var d = demand[id];
+      d.score = demandScore(d.shown, d.views, d.clicks);
+      d.product = byId[id] || null;
+      return d;
+    }).sort(function (a, b) { return b.score - a.score; });
+
+    var noLink = ranked.filter(function (d) { return !d.product || !hasTrackedLink(d.product); });
+
+    /* ضغطات حسب المتجر. */
+    var cs = t.clicksStore || { noon: 0, jumia: 0, amazon: 0 };
+
+    var html = "";
+    html += '<div class="cards">' +
+      '<div class="card"><div class="num">' + totalSearches + '</div><div class="lbl">عملية بحث</div></div>' +
+      '<div class="card"><div class="num">' + totalClicks + '</div><div class="lbl">ضغطة شراء</div></div>' +
+      '<div class="card"><div class="num">' + totalViews + '</div><div class="lbl">فتحة صفحة منتج</div></div>' +
+      '<div class="card"><div class="num">' + totalLinkSearch + '</div><div class="lbl">بحث بالرابط</div></div>' +
+      '</div>';
+
+    html += '<section><h2>الضغطات على روابط الشراء حسب المتجر</h2><div class="store-row">' +
+      '<div class="store-box"><div class="num">' + (cs.noon || 0) + '</div><div class="lbl">نون</div></div>' +
+      '<div class="store-box"><div class="num">' + (cs.jumia || 0) + '</div><div class="lbl">جوميا</div></div>' +
+      '<div class="store-box"><div class="num">' + (cs.amazon || 0) + '</div><div class="lbl">أمازون (عرض فقط — بلا رابط شراء)</div></div>' +
+      '</div></section>';
+
+    /* أكثر عمليات البحث. */
+    var searches = stats.topSearches || [];
+    html += '<section><h2>أكثر عمليات البحث</h2>';
+    if (!searches.length) { html += '<p class="hint">لا توجد عمليات بحث في هذه الفترة.</p>'; }
+    else {
+      html += '<table><tr><th>نص البحث</th><th class="num">مرات</th></tr>';
+      searches.slice(0, 20).forEach(function (s) {
+        html += '<tr><td>' + esc(s.q) + '</td><td class="num">' + s.n + '</td></tr>';
+      });
+      html += '</table>';
+    }
+    html += '</section>';
+
+    /* ترتيب المنتجات حسب الطلب. */
+    html += '<section><h2>المنتجات حسب الطلب (أعلى 20)</h2>' +
+      '<p class="hint">النقاط = الظهور في البحث + 2 × فتحات الصفحة + 3 × ضغطات الشراء.</p>';
+    if (!ranked.length) { html += '<p class="hint">لا توجد منتجات في هذه الفترة.</p>'; }
+    else {
+      html += '<table><tr><th>#</th><th>المنتج</th><th class="num">النقاط</th><th class="num">ظهور</th><th class="num">فتحات</th><th class="num">ضغطات</th><th>رابط أفلييت</th></tr>';
+      ranked.slice(0, 20).forEach(function (d, i) {
+        var name = d.product ? d.product.name : d.id;
+        var linkBadge = !d.product
+          ? '<span class="badge gray">غير موجود في الكتالوج</span>'
+          : hasTrackedLink(d.product)
+            ? '<span class="badge ok">رابط جاهز</span>'
+            : '<span class="badge warn">بلا رابط</span>';
+        html += '<tr><td>' + (i + 1) + '</td><td>' + esc(name) + '</td><td class="num"><b>' + d.score + '</b></td>' +
+          '<td class="num">' + d.shown + '</td><td class="num">' + d.views + '</td><td class="num">' + d.clicks + '</td>' +
+          '<td>' + linkBadge + '</td></tr>';
+      });
+      html += '</table>';
+    }
+    html += '</section>';
+
+    /* طلب مرتفع بلا رابط أفلييت. */
+    html += '<section><h2>طلب مرتفع بلا رابط أفلييت — أولوية توليد الروابط</h2>' +
+      '<p class="hint">منتجات يبحث عنها العملاء ويفتحون صفحاتها، لكن لا يوجد لها رابط شراء متتبَّع — هذه أول ما يستحق جلب رابط jmia.io أو رابط نون له.</p>';
+    if (!noLink.length) { html += '<p class="hint">لا يوجد — كل المنتجات المطلوبة لها روابط جاهزة.</p>'; }
+    else {
+      html += '<table><tr><th>#</th><th>المنتج</th><th class="num">النقاط</th><th class="num">ظهور</th><th class="num">فتحات</th><th class="num">ضغطات</th></tr>';
+      noLink.slice(0, 20).forEach(function (d, i) {
+        var name = d.product ? d.product.name : d.id + ' (غير موجود في الكتالوج)';
+        html += '<tr><td>' + (i + 1) + '</td><td>' + esc(name) + '</td><td class="num"><b>' + d.score + '</b></td>' +
+          '<td class="num">' + d.shown + '</td><td class="num">' + d.views + '</td><td class="num">' + d.clicks + '</td></tr>';
+      });
+      html += '</table>';
+    }
+    html += '</section>';
+
+    /* يوميًا. */
+    var perDay = stats.perDay || [];
+    html += '<section><h2>حسب اليوم</h2>';
+    if (!perDay.length) { html += '<p class="hint">لا توجد بيانات يومية في هذه الفترة.</p>'; }
+    else {
+      html += '<table><tr><th>اليوم (UTC)</th><th class="num">بحث</th><th class="num">ضغطات</th><th class="num">فتحات</th></tr>';
+      perDay.forEach(function (d) {
+        html += '<tr><td>' + esc(d.date) + '</td><td class="num">' + d.searches + '</td><td class="num">' + d.clicks + '</td><td class="num">' + d.views + '</td></tr>';
+      });
+      html += '</table>';
+    }
+    html += '</section>';
+
+    document.getElementById("content").innerHTML = html;
+  }
+
+  function load() {
+    document.getElementById("errorBox").innerHTML = "";
+    document.getElementById("content").innerHTML =
+      '<div class="empty"><div class="big">جارٍ تحميل الإحصائيات…</div></div>';
+    var statsP = fetch(WORKER_URL + "/stats?days=" + DAYS)
+      .then(function (r) { if (!r.ok) throw new Error("stats HTTP " + r.status); return r.json(); });
+    var productsP = fetch("products.json")
+      .then(function (r) { if (!r.ok) throw new Error("products.json HTTP " + r.status); return r.json(); })
+      .then(function (j) { return j.products || []; })
+      .catch(function () {
+        return fetch("/ishtryemta/products.json")
+          .then(function (r) { if (!r.ok) throw new Error("products.json HTTP " + r.status); return r.json(); })
+          .then(function (j) { return j.products || []; });
+      });
+    Promise.all([statsP, productsP]).then(function (res) {
+      render(res[0], res[1]);
+    }).catch(function (e) {
+      document.getElementById("content").innerHTML = emptyState();
+      showError("تعذّر تحميل الإحصائيات: " + e.message + " — تأكد أن العامل منشور وأن الاتصال يعمل، ثم أعد تحميل الصفحة.");
+    });
+  }
+
+  document.getElementById("rangeBtns").addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("button[data-days]") : null;
+    if (!b) return;
+    DAYS = parseInt(b.getAttribute("data-days"), 10) || 7;
+    Array.prototype.forEach.call(document.querySelectorAll("#rangeBtns button"), function (x) { x.classList.remove("active"); });
+    b.classList.add("active");
+    load();
+  });
+
+  load();
+})();
+</script>
+</body>
+</html>
