@@ -206,7 +206,7 @@
      "in_stock": true,
      "last_checked": "2026-12-04",
      "price": 18499,
-     "stale": false,
+     "stale": true,
      "store": "amazon",
      "url": "https://www.amazon.eg/dp/B0GVFDVBYG"
     },
@@ -3560,7 +3560,7 @@
    ],
    "spec": "إلغاء ضوضاء ANC • بطارية حتى 38 ساعة • بلوتوث 5.4 • مقاومة IP54",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 974 لـ 1,350 — استنى نزول"
+   "verdict_reason": "السعر طلع من 974 لـ 1,699 — استنى نزول"
   },
   {
    "category": "audio",
