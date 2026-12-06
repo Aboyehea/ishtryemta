@@ -13265,7 +13265,7 @@
   },
   {
    "category": "beauty",
-   "drop": false,
+   "drop": true,
    "id": "dermaelle-gentle-exfoliating-and-radiance",
    "image": "https://f.nooncdn.com/p/pzsku/ZCF90116585B514D7D897Z/45/_/1794910076/1cc9fa33-ee58-4746-9f1b-a07fa8fd4e05.jpg",
    "name": "تونر ديرمايل بالجليكوليك أسيد للتقشير اللطيف والإشراق — 350 مل",
@@ -13274,8 +13274,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-gentle-exfoliating-radiance-glycolic-acid-toner-350ml/ZCF90116585B514D7D897Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
-     "price": 440,
+     "last_checked": "2026-12-07",
+     "price": 250,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/dermaelle-gentle-exfoliating-radiance-glycolic-acid-toner-350ml/ZCF90116585B514D7D897Z/p/"
@@ -13283,7 +13283,7 @@
    ],
    "spec": "تونر • جليكوليك أسيد • 350 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 440 جنيه."
+   "verdict_reason": "نزل من 440 لـ 250 — وفّرت 190 جنيه"
   },
   {
    "category": "baby",
