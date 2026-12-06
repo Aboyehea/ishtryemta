@@ -13163,7 +13163,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-barrier-repair-cica-cream-60ml/ZBC7DF3DC326E2A642BA6Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": false,
+     "in_stock": true,
      "last_checked": "2026-12-06",
      "price": 214,
      "stale": false,
@@ -13172,8 +13172,8 @@
     }
    ],
    "spec": "كريم سيكا • 60 مل",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "أقل سعر متاح على نون 214 جنيه."
   },
   {
    "category": "beauty",
