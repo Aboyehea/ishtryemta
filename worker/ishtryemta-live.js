@@ -1,8 +1,8 @@
 // ishtryemta live-search worker — Cloudflare Workers (free tier, 100k req/day)
 // GET /search?q=...  -> live product results from Jumia (+ Noon when reachable)
 // GET /go?store=jumia&url=<product-url> -> 302 to the harvested JForce deep link; 404 when none was harvested (never a plain Jumia URL — zero commission).
-// POST /event -> record one anonymous demand-intel event (analytics.js)
-// GET /stats?days=N -> aggregated demand stats for stats.html / top20.py
+// POST /event -> record one anonymous demand-intel event (analytics.js) — R2: sharded ANALYTICS_KV, rate-limited, kill-switch
+// GET /stats?days=N -> aggregated demand stats for stats.html / top20.py — R2: Bearer STATS_TOKEN, Cairo days
 // GET / -> status JSON
 // The store (aboyehea.github.io/ishtryemta) calls /search when the local catalog has few/no hits,
 // so no visitor search ever ends empty. Affiliate links for catalog products stay pre-generated;
@@ -19,19 +19,35 @@ const BOT_UA = 'IshtryemtaBot/1.0 (+https://aboyehea.github.io/ishtryemta/)';
 const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type, Authorization' };
 
 // --- DEMAND INTEL BEGIN ---
-// «ذكاء الطلب والأفلييت» (2026-12-06): تسجيل أحداث مجهولة المصدر من
-// المتصفح (analytics.js) وتجميعها في KV ثم عرضها عبر GET /stats.
-// عدّادات فقط: نص بحث + slug منتج + متجر + نوع حدث + يوم/ساعة.
-// لا IP ولا User-Agent ولا كوكيز ولا أي معرّف — ولا تُقرأ أي ترويسة
-// تعريف في هذا القسم إطلاقًا. يستخدم نفس namespace الـ KV المربوط أصلًا
-// (PUSH_SUBS) بمفاتيح مسبوقة بالبادئة di: — لا namespace جديد ولا binding
-// جديد. مفاتيح الدفع تبدأ بـ sub: فلا تداخل معها.
+// «ذكاء الطلب والأفلييت» (2026-12-06؛ الجولة الثانية R2 2026-12-06):
+// تسجيل أحداث مجهولة المصدر من المتصفح (analytics.js) وتجميعها في KV
+// ثم عرضها عبر GET /stats. عدّادات فقط: نص بحث + slug منتج + متجر +
+// نوع حدث + يوم/ساعة. لا IP ولا User-Agent ولا كوكيز ولا أي معرّف —
+// ولا تُقرأ أي ترويسة تعريف في هذا القسم إطلاقًا.
+//
+// R2 — التغييرات الجوهرية عن R1:
+//  1) عدّادات مُجزّأة: كل ساعة لها DI_SHARDS أجزاء (s0..s7) يختار
+//     الحدث أحدها عشوائيًا؛ /stats يجمعها. يقلل فقدان التزامن ولا يلغيه.
+//  2) namespace مستقل ANALYTICS_KV بدل مشاركة PUSH_SUBS (عزل عن Web Push).
+//     غياب الـ binding لا يكسر شيئًا: /event يتخطى بصمت، /stats يرد 503.
+//  3) /stats محمي بـ Bearer STATS_TOKEN (سر Worker يضبطه المالك).
+//  4) حد معدل عام بلا IP (60 حدثًا/دقيقة لكل isolate) + مفتاح إيقاف
+//     di:kill + عدّادات مراقبة تُحفظ في di:ops:<date>.
+//  5) العرض اليومي بتوقيت القاهرة (Africa/Cairo)؛ التخزين يبقى UTC.
+// حدود مجانية موثقة (TESTS_R2.md): KV ‏100K قراءة/يوم، 1K كتابة/يوم،
+// كتابة واحدة/ثانية لنفس المفتاح — القيد الحقيقي هو الـ 1K كتابة/يوم.
 const DI_PREFIX = 'di:day:';
 const DI_TTL_SECONDS = 90 * 24 * 3600; // 90 يومًا — حذف تلقائي للمستندات القديمة
 const DI_MAX_DAYS = 30;
 const DI_MAX_BODY_BYTES = 8192;
 const DI_SLUG_RE = /^[a-z0-9][a-z0-9\-]{0,80}$/;
 const DI_STORES = { jumia: 1, noon: 1, amazon: 1 };
+const DI_SHARDS = 8; // أجزاء العدّاد لكل ساعة (R2 — تزامن KV)
+const DI_KILL_KEY = 'di:kill'; // مفتاح إيقاف: وجوده يوقف التسجيل
+const DI_OPS_PREFIX = 'di:ops:';
+const DI_TOP_SEARCHES_MIN = 3; // عتبة عرض نص بحث في التقارير (R2 — خصوصية)
+const DI_RATE_LIMIT_PER_MINUTE = 60; // حد عام لكل isolate، بلا أي أثر IP
+const DI_OPS_FLUSH_MS = 10 * 60 * 1000; // حفظ عدّادات المراقبة كل 10 دقائق كحد أقصى
 // --- DEMAND INTEL END ---
 
 // Noon affiliate tracking — VERIFIED live 2026-12-05 01:24: identical on every
@@ -243,13 +259,37 @@ function json(data, status = 200) {
 // دوال «ذكاء الطلب والأفلييت» — تحقق صارم من الأحداث، تجميع في KV، إحصائيات.
 // الأحداث المقبولة (قائمة سماح — أي حقل خارجها يُحذف، وأي قيمة خارج
 // النطاق ترفض الحدث كله):
-//   {type:'search', q, shown:[{id, tracked, verdict}], liveShown:[{store, tracked, id?}]}
+//   {type:'search', q, shown:[{id, tracked, verdict, stores:{noon:0|1, jumia:0|1}}], liveShown:[{store, tracked, id?}]}
 //   {type:'click', store, kind:'buy'|'store'|'fallback', id?, tracked, live}
 //   {type:'view', id}
 //   {type:'link_search', store, matched?}
 // لا يُقرأ أي ترويسة تعريف (IP / User-Agent / CF-Connecting-IP) هنا أبدًا.
+// R2: التخزين UTC مُجزّأ (8 أجزاء/ساعة) في ANALYTICS_KV؛ العرض اليومي
+// بتوقيت القاهرة؛ نص بحث شخصي يُسقط ولا يُحفظ إطلاقًا.
 
 function diValidSlug(s) { return typeof s === 'string' && DI_SLUG_RE.test(s); }
+
+/* تحويل الأرقام العربية المشرقية (٠-٩) والفارسية (۰-۹) إلى أرقام غربية. */
+function diNormalizeDigits(s) {
+  return String(s || '').replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)))
+    .replace(/[۰-۹]/g, (d) => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d)));
+}
+
+/* هل نص البحث يبدو بيانات شخصية؟ (دفاع ثانٍ بعد تنقية analytics.js —
+   المتصفح قد يكون نسخة قديمة أو الحدث مرسلًا يدويًا). القواعد:
+   بريد (@)، رابط، رقم هاتف، سلسلة أرقام ≥7 متتالية، مجموع أرقام ≥11
+   (هاتف/رقم قومي بفواصل)، أو رموز فقط بلا حروف ولا أرقام. */
+function diLooksPersonal(q) {
+  const s = diNormalizeDigits(q);
+  if (/@/.test(s)) return true;
+  if (/https?:\/\/|www\./i.test(s)) return true;
+  if (/^\+?[\d\s\-().]{8,}$/.test(s)) return true;
+  if (/\d{7,}/.test(s)) return true;
+  const digits = s.replace(/\D/g, '');
+  if (digits.length >= 11) return true;
+  if (!/[A-Za-z\u0600-\u06FF0-9]/.test(s)) return true;
+  return false;
+}
 
 function diValidateEvent(body) {
   if (!body || typeof body !== 'object' || Array.isArray(body)) return null;
@@ -258,19 +298,32 @@ function diValidateEvent(body) {
     if (typeof body.q !== 'string') return null;
     const q = body.q.trim().replace(/\s+/g, ' ');
     if (!q || q.length > 60) return null;
+    // نص شخصي: يُسقط من عدّاد البحث ولا يُحفظ (يُحتسب في المراقبة فقط).
+    const personal = diLooksPersonal(q);
     const shown = Array.isArray(body.shown) ? body.shown.slice(0, 20) : [];
     const liveShown = Array.isArray(body.liveShown) ? body.liveShown.slice(0, 12) : [];
     const cleanShown = [];
     for (const s of shown) {
       if (!s || !diValidSlug(s.id)) continue;
-      cleanShown.push({ id: s.id, tracked: s.tracked === true, verdict: s.verdict === 'buy' ? 'buy' : 'wait' });
+      // لقطة حالة كل متجر داخل الكرت (R2): 1 = رابط متتبَّع ظاهر،
+      // 0 = صف معروض «للعلم فقط»، غياب المفتاح = لا صف لهذا المتجر.
+      const stores = {};
+      if (s.stores && typeof s.stores === 'object') {
+        for (const st of ['noon', 'jumia']) {
+          const v = s.stores[st];
+          if (v === 1 || v === 0) stores[st] = v;
+          else if (v === true) stores[st] = 1;
+          else if (v === false) stores[st] = 0;
+        }
+      }
+      cleanShown.push({ id: s.id, tracked: s.tracked === true, verdict: s.verdict === 'buy' ? 'buy' : 'wait', stores });
     }
     const cleanLive = [];
     for (const s of liveShown) {
       if (!s || !DI_STORES[s.store]) continue;
       cleanLive.push({ store: s.store, tracked: s.tracked === true, id: diValidSlug(s.id) ? s.id : null });
     }
-    return { type: 'search', q, shown: cleanShown, liveShown: cleanLive };
+    return { type: 'search', q: personal ? null : q, personal, shown: cleanShown, liveShown: cleanLive };
   }
   if (t === 'click') {
     if (!DI_STORES[body.store]) return null;
@@ -290,17 +343,29 @@ function diValidateEvent(body) {
   return null;
 }
 
-// مفتاح مستند الساعة — التاريخ UTC (انظر DESIGN.md §5).
-function diShardKey(d) {
+// مفتاح مستند الساعة (UTC) — R2: كل ساعة لها 8 أجزاء
+// (di:day:YYYY-MM-DD:HH:s0..s7) يختار الحدث أحدها عشوائيًا. هذا يقسّم
+// احتمال فقدان التزامن (قراءة-تعديل-كتابة) على 8، ويرفع حد الكتابة
+// لنفس المفتاح (1/ثانية) إلى 8/ثانية فعليًا للساعة الواحدة.
+// الفقد لا يُلغى تمامًا — انظر ROUND2.md §1.
+function diHourKey(d) {
   const y = d.getUTCFullYear();
   const m = String(d.getUTCMonth() + 1).padStart(2, '0');
   const day = String(d.getUTCDate()).padStart(2, '0');
   const hh = String(d.getUTCHours()).padStart(2, '0');
   return DI_PREFIX + y + '-' + m + '-' + day + ':' + hh;
 }
+function diShardKey(d) {
+  return diHourKey(d) + ':s' + Math.floor(Math.random() * DI_SHARDS);
+}
+
+/* تاريخ القاهرة (Africa/Cairo) للحظة UTC — Intl يتولى التوقيت الصيفي
+   تلقائيًا (مصر +2 شتاءً / +3 صيفًا). الصيغة en-CA تعطي YYYY-MM-DD. */
+const diCairoFmt = new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit' });
+function diCairoDate(d) { return diCairoFmt.format(d); }
 
 function diEmptyDoc() {
-  return { v: 1, searches: {}, shown: {}, liveShown: {}, clicksStore: {}, clicksProduct: {}, views: {}, linkSearch: {} };
+  return { v: 2, searches: {}, shown: {}, liveShown: {}, liveStore: {}, clicksStore: {}, clicksProduct: {}, views: {}, linkSearch: {} };
 }
 
 function diBump(obj, key, n) {
@@ -308,19 +373,51 @@ function diBump(obj, key, n) {
 }
 
 async function diRecord(env, evt) {
+  const kv = env.ANALYTICS_KV;
   const key = diShardKey(new Date());
-  let doc = await env.PUSH_SUBS.get(key, 'json');
+  let doc = await kv.get(key, 'json');
   if (!doc || typeof doc !== 'object') doc = diEmptyDoc();
   if (evt.type === 'search') {
-    diBump(doc.searches, evt.q);
+    // نص البحث الشخصي لا يُحفظ إطلاقًا (يُحتسب في عدّاد المراقبة فقط).
+    if (!evt.personal && evt.q) diBump(doc.searches, evt.q);
+    // منع تكرار احتساب نفس المنتج في نفس البحث (R2): المنتج الظاهر
+    // محليًا ومباشرًا في نفس الحدث يُحتسب مرة واحدة في مكوّن الظهور
+    // (n — وهو ما تدخله المعادلة)، مع حفظ التفكيك (local/live) وحالة
+    // كل متجر. عدّادات tracked والمتاجر هي عدّادات ظهور (قد تتجاوز n
+    // إن ظهر المنتج محليًا ومباشرًا معًا) — وليست عدّادات منتجات.
+    const seen = new Set();
+    const newShown = (id) => {
+      const e = doc.shown[id] || (doc.shown[id] = { n: 0, local: 0, live: 0, tracked: 0, buy: 0, noonShown: 0, noonTracked: 0, jumiaShown: 0, jumiaTracked: 0 });
+      if (!seen.has(id)) { seen.add(id); e.n++; }
+      return e;
+    };
     for (const s of evt.shown) {
-      const e = doc.shown[s.id] || (doc.shown[s.id] = { n: 0, tracked: 0, buy: 0 });
-      e.n++; if (s.tracked) e.tracked++; if (s.verdict === 'buy') e.buy++;
+      const e = newShown(s.id);
+      e.local++;
+      if (s.tracked) e.tracked++;
+      if (s.verdict === 'buy') e.buy++;
+      if (s.stores) {
+        if (s.stores.noon === 1) { e.noonShown++; e.noonTracked++; }
+        else if (s.stores.noon === 0) { e.noonShown++; }
+        if (s.stores.jumia === 1) { e.jumiaShown++; e.jumiaTracked++; }
+        else if (s.stores.jumia === 0) { e.jumiaShown++; }
+      }
     }
     for (const s of evt.liveShown) {
-      const k = s.store + ':' + (s.id || '-');
-      const e = doc.liveShown[k] || (doc.liveShown[k] = { n: 0, tracked: 0 });
-      e.n++; if (s.tracked) e.tracked++;
+      if (!s.id) {
+        // نتيجة مباشرة بلا مطابقة كتالوج: اهتمام على مستوى المتجر فقط.
+        diBump(doc.liveStore, s.store);
+        continue;
+      }
+      const e = newShown(s.id);
+      e.live++;
+      if (s.tracked) e.tracked++;
+      // لقطة المتجر للظهور المباشر: الكرت المباشر متجر واحد.
+      if (s.store === 'noon') { e.noonShown++; if (s.tracked) e.noonTracked++; }
+      else if (s.store === 'jumia') { e.jumiaShown++; if (s.tracked) e.jumiaTracked++; }
+      const k = s.store + ':' + s.id;
+      const le = doc.liveShown[k] || (doc.liveShown[k] = { n: 0, tracked: 0 });
+      le.n++; if (s.tracked) le.tracked++;
     }
   } else if (evt.type === 'click') {
     diBump(doc.clicksStore, evt.store);
@@ -331,68 +428,188 @@ async function diRecord(env, evt) {
     diBump(doc.linkSearch, evt.store);
     if (evt.matched) diBump(doc.linkSearch, 'matched');
   }
-  await env.PUSH_SUBS.put(key, JSON.stringify(doc), { expirationTtl: DI_TTL_SECONDS });
+  await kv.put(key, JSON.stringify(doc), { expirationTtl: DI_TTL_SECONDS });
 }
 
 async function diStats(env, days) {
+  // النافذة = آخر N أيام بتوقيت القاهرة. يوم القاهرة يبدأ 22:00 UTC
+  // (شتاءً، +2) أو 21:00 UTC (صيفًا، +3)، فيوم قاهرة واحد يمتد على
+  // يومي UTC — لذلك نجمع كل مستند ساعة حسب تاريخ القاهرة الخاص به،
+  // لا حسب تاريخ UTC. السرد يتم ببادئة كل يوم UTC على حدة (كل يوم
+  // ≤ 24×8 = 192 مفتاحًا، أي استدعاء list واحد) بدل سرد كل البادئة
+  // (90 يومًا × 24 × 8 ≈ 17 ألف مفتاح). كل list يُحتسب ضمن حد
+  // الـ 1000 سرد/يوم في الخطة المجانية — انظر TESTS_R2.md.
   const now = new Date();
-  const wanted = new Set();
+  const wantedCairo = new Set();
   for (let i = 0; i < days; i++) {
-    const d = new Date(now.getTime() - i * 86400000);
-    wanted.add(d.toISOString().slice(0, 10));
+    wantedCairo.add(diCairoDate(new Date(now.getTime() - i * 86400000)));
   }
-  const listed = await env.PUSH_SUBS.list({ prefix: DI_PREFIX, limit: 1000 });
+  const utcDates = new Set();
+  for (let i = 0; i <= days; i++) {
+    utcDates.add(new Date(now.getTime() - i * 86400000).toISOString().slice(0, 10));
+  }
+  const kv = env.ANALYTICS_KV;
   const totals = { searchEvents: 0, views: 0, clicksStore: { noon: 0, jumia: 0, amazon: 0 }, linkSearch: { noon: 0, jumia: 0, amazon: 0, matched: 0 } };
-  const searches = {}, shown = {}, liveShown = {}, clicksProduct = {}, views = {};
+  const searches = {}, shown = {}, liveShown = {}, liveStore = {}, clicksProduct = {}, views = {};
   const perDay = {};
-  for (const k of listed.keys) {
-    const m = k.name.match(/^di:day:(\d{4}-\d{2}-\d{2}):(\d{2})$/);
-    if (!m || !wanted.has(m[1])) continue;
-    const doc = await env.PUSH_SUBS.get(k.name, 'json');
-    if (!doc || typeof doc !== 'object') continue;
-    const day = perDay[m[1]] || (perDay[m[1]] = { date: m[1], searches: 0, clicks: 0, views: 0 });
-    let daySearches = 0, dayClicks = 0, dayViews = 0;
-    for (const [q, n] of Object.entries(doc.searches || {})) { searches[q] = (searches[q] || 0) + n; daySearches += n; }
-    for (const [id, e] of Object.entries(doc.shown || {})) {
-      const t = shown[id] || (shown[id] = { n: 0, tracked: 0, buy: 0 });
-      t.n += e.n || 0; t.tracked += e.tracked || 0; t.buy += e.buy || 0;
-    }
-    for (const [kk, e] of Object.entries(doc.liveShown || {})) {
-      const t = liveShown[kk] || (liveShown[kk] = { n: 0, tracked: 0 });
-      t.n += e.n || 0; t.tracked += e.tracked || 0;
-    }
-    for (const [s, n] of Object.entries(doc.clicksStore || {})) {
-      if (totals.clicksStore[s] != null) totals.clicksStore[s] += n;
-      dayClicks += n;
-    }
-    for (const [kk, n] of Object.entries(doc.clicksProduct || {})) { clicksProduct[kk] = (clicksProduct[kk] || 0) + n; }
-    for (const [id, n] of Object.entries(doc.views || {})) { views[id] = (views[id] || 0) + n; dayViews += n; }
-    for (const [s, n] of Object.entries(doc.linkSearch || {})) {
-      if (totals.linkSearch[s] != null) totals.linkSearch[s] += n;
-    }
-    totals.searchEvents += daySearches; totals.views += dayViews;
-    day.searches += daySearches; day.clicks += dayClicks; day.views += dayViews;
+  let listCalls = 0;
+  const keyRe = /^di:day:(\d{4}-\d{2}-\d{2}):(\d{2})(?::s\d+)?$/;
+  for (const d of [...utcDates].sort()) {
+    let cursor = undefined;
+    let pages = 0;
+    do {
+      const listed = await kv.list({ prefix: DI_PREFIX + d, limit: 1000, cursor });
+      listCalls++;
+      for (const k of listed.keys) {
+        const m = k.name.match(keyRe);
+        if (!m) continue;
+        const hourStart = new Date(m[1] + 'T' + m[2] + ':00:00.000Z');
+        const cairoDay = diCairoDate(hourStart);
+        if (!wantedCairo.has(cairoDay)) continue;
+        const doc = await kv.get(k.name, 'json');
+        if (!doc || typeof doc !== 'object') continue;
+        const day = perDay[cairoDay] || (perDay[cairoDay] = { date: cairoDay, searches: 0, clicks: 0, views: 0 });
+        let daySearches = 0, dayClicks = 0, dayViews = 0;
+        for (const [q, n] of Object.entries(doc.searches || {})) { searches[q] = (searches[q] || 0) + n; daySearches += n; }
+        for (const [id, e] of Object.entries(doc.shown || {})) {
+          const t = shown[id] || (shown[id] = { n: 0, local: 0, live: 0, tracked: 0, buy: 0, noonShown: 0, noonTracked: 0, jumiaShown: 0, jumiaTracked: 0 });
+          t.n += e.n || 0; t.local += e.local || 0; t.live += e.live || 0; t.tracked += e.tracked || 0; t.buy += e.buy || 0;
+          t.noonShown += e.noonShown || 0; t.noonTracked += e.noonTracked || 0;
+          t.jumiaShown += e.jumiaShown || 0; t.jumiaTracked += e.jumiaTracked || 0;
+        }
+        for (const [kk, e] of Object.entries(doc.liveShown || {})) {
+          const t = liveShown[kk] || (liveShown[kk] = { n: 0, tracked: 0 });
+          t.n += e.n || 0; t.tracked += e.tracked || 0;
+        }
+        for (const [s, n] of Object.entries(doc.liveStore || {})) {
+          if (liveStore[s] == null) liveStore[s] = 0;
+          liveStore[s] += n;
+        }
+        for (const [s, n] of Object.entries(doc.clicksStore || {})) {
+          if (totals.clicksStore[s] != null) totals.clicksStore[s] += n;
+          dayClicks += n;
+        }
+        for (const [kk, n] of Object.entries(doc.clicksProduct || {})) { clicksProduct[kk] = (clicksProduct[kk] || 0) + n; }
+        for (const [id, n] of Object.entries(doc.views || {})) { views[id] = (views[id] || 0) + n; dayViews += n; }
+        for (const [s, n] of Object.entries(doc.linkSearch || {})) {
+          if (totals.linkSearch[s] != null) totals.linkSearch[s] += n;
+        }
+        totals.searchEvents += daySearches; totals.views += dayViews;
+        day.searches += daySearches; day.clicks += dayClicks; day.views += dayViews;
+      }
+      cursor = listed.list_complete ? undefined : listed.cursor;
+      pages++;
+    } while (cursor && pages < 2);
   }
-  // الخصوصية: نص بحث ظهر مرة واحدة فقط في النافذة لا يُعرض — قد يكون
-  // نصًا شخصيًا كُتب خطأً في مربع البحث.
+  // الخصوصية (R2): نص بحث لا يُعرض إلا إن تكرر 3 مرات فأكثر في النافذة.
   const topSearches = Object.entries(searches)
-    .filter(([, n]) => n >= 2)
+    .filter(([, n]) => n >= DI_TOP_SEARCHES_MIN)
     .sort((a, b) => b[1] - a[1]).slice(0, 100)
     .map(([q, n]) => ({ q, n }));
-  const sortedDays = [...wanted].sort();
+  const sortedDays = [...wantedCairo].sort();
   return {
     ok: true,
     days,
+    timezone: 'Africa/Cairo',
     from: sortedDays[0] || null,
     to: sortedDays[sortedDays.length - 1] || null,
     totals,
     topSearches,
     topShown: shown,
     topLiveShown: liveShown,
+    topLiveStore: liveStore,
     topClicksProduct: clicksProduct,
     topViews: views,
     perDay: Object.values(perDay).sort((a, b) => (a.date < b.date ? -1 : 1)),
+    listCalls,
   };
+}
+
+// --- مراقبة بلا IP (R2) ---
+// عدّادات في ذاكرة الـ isolate فقط (تُفقد إن أُزيل الـ isolate من الذاكرة
+// قبل الحفظ — أرقام تقريبية للمراقبة، لا محاسبة دقيقة). تُحفظ في
+// di:ops:<UTC date> كل 10 دقائق كحد أقصى، وفقط عند وجود تغيير.
+// لا يُخزَّن IP خام ولا أي تجزئة له: الحد عام (60 حدثًا/دقيقة لكل
+// isolate) — المقايضة: فيض موزع على isolates كثيرة قد يمر، لكن العدّادات
+// تكشفه، ومفتاح الإيقاف di:kill يوقفه فورًا.
+const diOps = { recorded: 0, rejected: 0, invalidJson: 0, tooLarge: 0, rateLimited: 0, kvErrors: 0, personalDropped: 0 };
+let diOpsLastFlush = 0;
+let diOpsDirty = false;
+let diRateWindowStart = 0;
+let diRateCount = 0;
+let diKillCheckedAt = 0;
+let diKillOn = false;
+
+function diOpsBump(field) { diOps[field] = (diOps[field] || 0) + 1; diOpsDirty = true; }
+
+function diCheckRate() {
+  const now = Date.now();
+  if (now - diRateWindowStart >= 60000) { diRateWindowStart = now; diRateCount = 0; }
+  if (diRateCount >= DI_RATE_LIMIT_PER_MINUTE) return false;
+  diRateCount++;
+  return true;
+}
+
+/* مفتاح الإيقاف: يُفحص مرة كل 60 ثانية كحد أقصى لكل isolate (قراءة KV
+   واحدة/دقيقة بدل قراءة مع كل حدث). يضبطه المالك بوضع المفتاح di:kill
+   في ANALYTICS_KV (أي قيمة)، ويزيله للاستئناف. */
+async function diKillSwitchOn(env) {
+  const now = Date.now();
+  if (now - diKillCheckedAt < 60000) return diKillOn;
+  diKillCheckedAt = now;
+  try { diKillOn = (await env.ANALYTICS_KV.get(DI_KILL_KEY)) !== null; } catch (e) { diKillOn = false; }
+  return diKillOn;
+}
+
+async function diFlushOps(env) {
+  if (!diOpsDirty) return;
+  const now = Date.now();
+  if (now - diOpsLastFlush < DI_OPS_FLUSH_MS) return;
+  diOpsLastFlush = now;
+  const kv = env.ANALYTICS_KV;
+  if (!kv) return;
+  const snap = { ...diOps };
+  for (const f of Object.keys(diOps)) diOps[f] = 0;
+  diOpsDirty = false;
+  try {
+    const key = DI_OPS_PREFIX + new Date().toISOString().slice(0, 10);
+    const doc = (await kv.get(key, 'json')) || {};
+    for (const f of Object.keys(snap)) doc[f] = (doc[f] || 0) + snap[f];
+    doc.updatedAt = new Date().toISOString();
+    await kv.put(key, JSON.stringify(doc), { expirationTtl: DI_TTL_SECONDS });
+  } catch (e) {
+    // فشل الحفظ: أعد العدّادات للذاكرة لتُحاوَل مرة أخرى — المراقبة
+    // لا تكسر التسجيل أبدًا.
+    for (const f of Object.keys(snap)) diOps[f] += snap[f];
+    diOpsDirty = true;
+  }
+}
+
+/* قراءة عدّادات المراقبة لنافذة الأيام (للعرض في /stats — قسم الإدارة). */
+async function diReadOps(env, days) {
+  const kv = env.ANALYTICS_KV;
+  const out = { recorded: 0, rejected: 0, invalidJson: 0, tooLarge: 0, rateLimited: 0, kvErrors: 0, personalDropped: 0 };
+  if (!kv) return out;
+  const now = new Date();
+  for (let i = 0; i < days; i++) {
+    const d = new Date(now.getTime() - i * 86400000).toISOString().slice(0, 10);
+    try {
+      const doc = await kv.get(DI_OPS_PREFIX + d, 'json');
+      if (!doc) continue;
+      for (const f of Object.keys(out)) out[f] += doc[f] || 0;
+    } catch (e) { /* تجاهل */ }
+  }
+  return out;
+}
+
+/* مصادقة /stats (R2): Bearer STATS_TOKEN. المقارنة بـ !== ليست
+   ثابتة الزمن — مقبول هنا (رمز عالي الإنتروبيا، والهجوم الزمني عبر
+   الشبكة ضد Workers غير عملي)؛ يُذكر كقيد في ROUND2.md. */
+function diStatsAuthorized(request, env) {
+  if (!env.STATS_TOKEN) return 'not_configured';
+  const auth = (request.headers.get('Authorization') || '').replace(/^Bearer\s+/i, '');
+  if (!auth || auth !== env.STATS_TOKEN) return 'unauthorized';
+  return 'ok';
 }
 // --- DEMAND INTEL END ---
 
@@ -1063,30 +1280,46 @@ export default {
 
     // --- DEMAND INTEL ROUTES BEGIN ---
     // POST /event — استقبال حدث مجهول من المتصفح (analytics.js).
-    // تحقق صارم من الشكل ثم عدّاد في KV. بلا مصادقة عمدًا (الحدث عام
-    // ومجهول) وبلا أي بيانات شخصية — أي إساءة هنا تلوث الإحصائيات فقط
-    // ولا تمس المتجر أو الأفلييت أو الأسعار.
+    // تحقق صارم من الشكل ثم عدّاد في KV (ANALYTICS_KV المُجزّأ).
+    // بلا مصادقة عمدًا (الحدث عام ومجهول) وبلا أي بيانات شخصية —
+    // أي إساءة هنا تلوث الإحصائيات فقط ولا تمس المتجر أو الأفلييت
+    // أو الأسعار. R2: حد معدل عام (بلا IP) + مفتاح إيقاف + عدّادات
+    // مراقبة. فشل هذا المسار مستحيل أن يؤثر على /subscribe أو /subs
+    // أو /notify: مسارات وKV منفصلة تمامًا (PUSH_SUBS لم تُلمس هنا).
     if (u.pathname === '/event' && request.method === 'POST') {
-      if (!env.PUSH_SUBS) return json({ error: 'PUSH_SUBS KV not bound' }, 500);
+      // غياب binding التحليلات = تخطٍّ صامت بنجاح (لا يكسر المتجر).
+      if (!env.ANALYTICS_KV) return json({ ok: true, recorded: false });
+      if (await diKillSwitchOn(env)) return json({ error: 'analytics_paused' }, 503);
+      if (!diCheckRate()) { diOpsBump('rateLimited'); return json({ error: 'rate_limited' }, 429); }
       let text;
-      try { text = await request.text(); } catch (e) { return json({ error: 'bad body' }, 400); }
-      if (text.length > DI_MAX_BODY_BYTES) return json({ error: 'body too large' }, 413);
+      try { text = await request.text(); } catch (e) { diOpsBump('rejected'); return json({ error: 'bad body' }, 400); }
+      if (text.length > DI_MAX_BODY_BYTES) { diOpsBump('tooLarge'); return json({ error: 'body too large' }, 413); }
       let body;
-      try { body = JSON.parse(text); } catch (e) { return json({ error: 'bad json' }, 400); }
+      try { body = JSON.parse(text); } catch (e) { diOpsBump('invalidJson'); return json({ error: 'bad json' }, 400); }
       const evt = diValidateEvent(body);
-      if (!evt) return json({ error: 'invalid event' }, 400);
-      try { await diRecord(env, evt); } catch (e) { return json({ error: 'kv error' }, 500); }
+      if (!evt) { diOpsBump('rejected'); return json({ error: 'invalid event' }, 400); }
+      if (evt.personal) diOpsBump('personalDropped');
+      try { await diRecord(env, evt); } catch (e) { diOpsBump('kvErrors'); return json({ error: 'kv error' }, 500); }
+      diOpsBump('recorded');
+      // حفظ عدّادات المراقبة عند استحقاقها (مرة كل 10 دقائق لكل isolate).
+      try { await diFlushOps(env); } catch (e) { /* لا تكسر الرد */ }
       return json({ ok: true });
     }
 
     // GET /stats?days=N — إحصائيات مجمّعة للوحة stats.html وtop20.py.
-    // عدّادات فقط؛ نصوص البحث النادرة (مرة واحدة) تُحذف. بلا cache.
+    // R2: يتطلب Authorization: Bearer <STATS_TOKEN> (سر Worker يضبطه
+    // المالك). عدّادات فقط؛ نصوص البحث النادرة (أقل من 3 مرات) تُحذف.
+    // الأيام بتوقيت القاهرة. بلا cache. يشمل قسم ops للمراقبة.
     if (u.pathname === '/stats' && request.method === 'GET') {
-      if (!env.PUSH_SUBS) return json({ error: 'PUSH_SUBS KV not bound' }, 500);
+      if (!env.ANALYTICS_KV) return json({ error: 'analytics_not_configured' }, 503);
+      const auth = diStatsAuthorized(request, env);
+      if (auth === 'not_configured') return json({ error: 'stats_not_configured' }, 503);
+      if (auth !== 'ok') return json({ error: 'unauthorized' }, 401);
       let days = parseInt(u.searchParams.get('days') || '7', 10);
       if (!days || days < 1) days = 7;
       if (days > DI_MAX_DAYS) days = DI_MAX_DAYS;
       const data = await diStats(env, days);
+      data.ops = await diReadOps(env, days);
       return new Response(JSON.stringify(data), {
         status: 200,
         headers: { 'Content-Type': 'application/json; charset=utf-8', ...CORS, 'Cache-Control': 'no-store' },
