@@ -6024,7 +6024,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a36-5g-dual-sim-awesome-white-8gb-ram-256gb-middle-east-version/N70158921V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-06",
      "price": 20999.0,
      "stale": false,
      "store": "noon",
@@ -6045,8 +6045,8 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ram-128gb-middle-east-version/N70158926V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-05",
+     "in_stock": false,
+     "last_checked": "2026-12-06",
      "price": 24000.0,
      "stale": false,
      "store": "noon",
@@ -6054,8 +6054,8 @@
     }
    ],
    "spec": "شريحتين • 5G • جرافيت",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 24,000 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "phones",
@@ -6068,7 +6068,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ram-256gb-middle-east-version/N70158930V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-06",
      "price": 24777.0,
      "stale": false,
      "store": "noon",
@@ -6078,8 +6078,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ram-256gb-middle-east-version-original-free-samsung-adapter-25w/N72207442V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
-     "price": 25350.0,
+     "last_checked": "2026-12-06",
+     "price": 25275,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ram-256gb-middle-east-version-original-free-samsung-adapter-25w/N72207442V/p/"
@@ -6091,7 +6091,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "samsung-galaxy-a56-5g-8gb-256gb-gray",
    "image": "https://f.nooncdn.com/p/pzsku/ZEFCCF2CA7E03A500BC47Z/45/_/1772091265/bf057696-f7d0-4b75-9362-2a9dad781f74.jpg",
    "name": "سامسونج جالاكسي A56 (5G) — 8 جيجا رام + 256 جيجا — رمادي فاتح",
@@ -6100,8 +6100,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-light-gray-8gb-ram-256gb-middle-east-version/N70158928V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
-     "price": 27900.0,
+     "last_checked": "2026-12-06",
+     "price": 24999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-light-gray-8gb-ram-256gb-middle-east-version/N70158928V/p/"
@@ -6109,7 +6109,7 @@
    ],
    "spec": "شريحتين • 5G • رمادي فاتح",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 27,900 جنيه."
+   "verdict_reason": "نزل من 27,900 لـ 24,999 — وفّرت 2,901 جنيه"
   },
   {
    "category": "phones",
@@ -6122,7 +6122,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-a7-dual-sim-black-3gb-ram-64gb-4g-middle-east-version/N70399962V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-06",
      "price": 7649.0,
      "stale": false,
      "store": "noon",
@@ -6144,8 +6144,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-a7-pro-dual-sim-black-4gb-ram-128gb-4g-middle-east-version/N70371745V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
-     "price": 9045.0,
+     "last_checked": "2026-12-06",
+     "price": 9095,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-a7-pro-dual-sim-black-4gb-ram-128gb-4g-middle-east-version/N70371745V/p/"
@@ -6154,7 +6154,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-a7-pro-black-4gb-ram-128gb-rom-4g-global-version/N70312066V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-06",
      "price": 9690.0,
      "stale": false,
      "store": "noon",
@@ -6163,7 +6163,7 @@
    ],
    "spec": "شريحتين • 4G • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 9,045 جنيه."
+   "verdict_reason": "نون أرخص سعر حالي 9,095 جنيه"
   },
   {
    "category": "phones",
