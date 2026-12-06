@@ -891,12 +891,20 @@
     {
       "date": "2026-12-04",
       "lowest": 28999
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 29288
     }
   ],
   "anker-soundcore-liberty-5": [
     {
       "date": "2026-12-04",
       "lowest": 3999
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 3750
     }
   ],
   "honor-choice-earbuds-x5-anc": [
@@ -909,12 +917,20 @@
     {
       "date": "2026-12-04",
       "lowest": 974
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 1350
     }
   ],
   "jbl-flip-6": [
     {
       "date": "2026-12-04",
       "lowest": 4473
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 4222
     }
   ],
   "jbl-flip-7": [

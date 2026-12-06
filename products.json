@@ -3443,18 +3443,19 @@
         {
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
-          "in_stock": true,
-          "last_checked": "2026-12-05",
+          "in_stock": false,
+          "last_checked": "2026-12-06",
           "price": 28999,
           "stale": false,
           "store": "jumia",
-          "url": "https://www.jumia.com.eg/lenovo-laptop-ideapad-slim-3-15iru8-core-i3-1315u-8gb-256gb-ssd-intel-uhd-15.6-fhd-300nits-arabicenglish-keyboard-arctic-grey-135348830.html"
+          "url": "https://www.jumia.com.eg/lenovo-laptop-ideapad-slim-3-15iru8-core-i3-1315u-8gb-256gb-ssd-intel-uhd-15.6-fhd-300nits-arabicenglish-keyboard-arctic-grey-135348830.html",
+          "broken": true
         },
         {
           "affiliate_url": "https://www.noon.com/egypt-en/lenovo-ideapad-slim-3-15iru8-laptop-core-i3-1315u-8gb-ram-256gb-ssd-15-6-fhd-300nits-arabic-english-keyboard-arctic-grey-english-arabic-grey/N72921792V/p/?o=be4fb54bd1cc133a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 29288,
           "stale": false,
           "store": "noon",
@@ -3467,7 +3468,7 @@
     },
     {
       "category": "audio",
-      "drop": false,
+      "drop": true,
       "id": "anker-soundcore-liberty-5",
       "image": "https://media.icdn.hu/product/2025-05/684742/1899089_anker-soundcore-liberty-5-anc-fekete.webp",
       "name": "أنكر ساوندكور ليبرتي 5 — ANC",
@@ -3476,26 +3477,26 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 5139,
+          "last_checked": "2026-12-06",
+          "price": 4180,
           "stale": false,
           "store": "jumia",
-          "url": "https://www.jumia.com.eg/anker-earbuds-liberty-5-tws-a3957h11-black-134036899.html"
+          "url": "https://www.jumia.com.eg/anker-soundcore-liberty-5-a3957h11-black-133604855.html"
         },
         {
-          "affiliate_url": "https://www.noon.com/egypt-en/liberty-5-by-anker-noise-cancelling-wireless-earbuds-2x-stronger-voice-reduction-real-time-adaptive-noise-cancellation-fast-charging-dolby-audio-6-mic-ai-clear-calls-long-battery-life-black/N70199248V/p/?o=ab0c7baa5e2e26af&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "affiliate_url": "https://www.noon.com/egypt-en/liberty-5-by-anker-noise-cancelling-wireless-earbuds-2x-stronger-voice-reduction-real-time-adaptive-noise-cancellation-fast-charging-dolby-audio-6-mic-ai-clear-calls-long-battery-life-black/N70185075V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 3999,
+          "last_checked": "2026-12-06",
+          "price": 3750,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/liberty-5-by-anker-noise-cancelling-wireless-earbuds-2x-stronger-voice-reduction-real-time-adaptive-noise-cancellation-fast-charging-dolby-audio-6-mic-ai-clear-calls-long-battery-life-black/N70199248V/p/?o=ab0c7baa5e2e26af"
+          "url": "https://www.noon.com/egypt-en/liberty-5-by-anker-noise-cancelling-wireless-earbuds-2x-stronger-voice-reduction-real-time-adaptive-noise-cancellation-fast-charging-dolby-audio-6-mic-ai-clear-calls-long-battery-life-black/N70185075V/p/"
         }
       ],
       "spec": "إلغاء ضوضاء ANC تكيفي • صوت Dolby • 6 ميكروفونات • بطارية حتى 48 ساعة • بلوتوث 5.4",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 3,999 جنيه"
+      "verdict_reason": "نزل من 3,999 لـ 3,750 — وفّرت 249 جنيه"
     },
     {
       "category": "audio",
@@ -3508,7 +3509,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 1049,
           "stale": false,
           "store": "jumia",
@@ -3518,7 +3519,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/choice-earbuds-x5-anc-active-noise-cancellation-white/N53433696A/p/?o=ab02b19e844f27ae&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 1099,
           "stale": false,
           "store": "noon",
@@ -3540,7 +3541,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 1350,
           "stale": false,
           "store": "jumia",
@@ -3550,20 +3551,20 @@
           "affiliate_url": "https://www.noon.com/egypt-en/choice-earbuds-x7-lite-38-hour-long-battery-life-noise-cancelling-tws-earphones-white/N70152338V/p/?o=a86d3349113e86dc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 974,
+          "last_checked": "2026-12-06",
+          "price": 1699,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/choice-earbuds-x7-lite-38-hour-long-battery-life-noise-cancelling-tws-earphones-white/N70152338V/p/?o=a86d3349113e86dc"
         }
       ],
       "spec": "إلغاء ضوضاء ANC • بطارية حتى 38 ساعة • بلوتوث 5.4 • مقاومة IP54",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 974 جنيه"
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 974 لـ 1,350 — استنى نزول"
     },
     {
       "category": "audio",
-      "drop": false,
+      "drop": true,
       "id": "jbl-flip-6",
       "image": "https://www.hites.com/dw/image/v2/BDPN_PRD/on/demandware.static/-/Sites-mastercatalog_HITES/default/dw1e1dcd5f/images/original/mkp/1040000139600/10400001396001_4.jpg?sw=1000&sh=1000",
       "name": "جي بي إل فليب 6 — سماعة بلوتوث محمولة",
@@ -3572,7 +3573,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 4799,
           "stale": false,
           "store": "jumia",
@@ -3582,8 +3583,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/flip-6-portable-waterproof-speaker-black/N52103168A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 4473,
+          "last_checked": "2026-12-06",
+          "price": 4222,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/flip-6-portable-waterproof-speaker-black/N52103168A/p/"
@@ -3591,7 +3592,7 @@
       ],
       "spec": "قدرة 30 واط • مقاومة IP67 • بطارية 12 ساعة • بلوتوث 5.1",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 4,473 جنيه"
+      "verdict_reason": "نزل من 4,473 لـ 4,222 — وفّرت 251 جنيه"
     },
     {
       "category": "audio",
@@ -3604,7 +3605,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 6299,
           "stale": false,
           "store": "jumia",
@@ -3614,8 +3615,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/N70158704V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 6736,
+          "last_checked": "2026-12-06",
+          "price": 6679,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/N70158704V/p/"
@@ -3623,7 +3624,7 @@
       ],
       "spec": "صوت JBL Pro مع AI Sound Boost • بطارية 16 ساعة • مقاومة IP68 • بلوتوث 5.4 • Auracast",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 6,736 جنيه"
+      "verdict_reason": "نون أرخص سعر حالي 6,679 جنيه"
     },
     {
       "category": "audio",
