@@ -2520,7 +2520,7 @@
         {
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
-          "in_stock": true,
+          "in_stock": false,
           "last_checked": "2026-12-05",
           "price": 28160,
           "stale": false,
@@ -2530,7 +2530,7 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/559-liters-no-frost-refrigerator-gr-rt559we-dmn-49-silver/N70257657V/p/?o=b6edbc05883e202b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
-          "in_stock": true,
+          "in_stock": false,
           "last_checked": "2026-12-05",
           "price": 28895,
           "stale": false,
@@ -2539,8 +2539,8 @@
         }
       ],
       "spec": "نوفروست • 411 لتر • فلتر PureBio • تحكم إلكتروني • فضي",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 28,895 جنيه"
+      "verdict": "wait",
+      "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
     },
     {
       "category": "big",
@@ -2576,7 +2576,7 @@
     },
     {
       "category": "kitchen",
-      "drop": false,
+      "drop": true,
       "id": "black-decker-airfryer-af350-b5",
       "image": "https://f.nooncdn.com/p/pzsku/ZEAE29B98FFF45B97827EZ/45/_/1779705846/d2260c0a-e05a-4ecc-bd75-839c8d49b23c.jpg?width=800",
       "name": "قلاية بلاك أند ديكر AF350-B5 — 4.5 لتر",
@@ -2596,7 +2596,7 @@
           "custom_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 4700,
+          "price": 3999,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/xl-air-fryer-with-1-3kg-anti-stick-with-rapid-air-convection-technology-suitable-for-3-5-people-4-5-l-1500-w-af350-b5-black/N41216984A/p/"
@@ -2604,7 +2604,7 @@
       ],
       "spec": "1500 وات • 4.5 لتر / سلة 1.3 كجم • تحكم ميكانيكي • حرارة 80-200° • تايمر 30 دقيقة • تقنية Rapid Air • أسود",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 4,700 جنيه"
+      "verdict_reason": "نزل من 4,700 لـ 3,999 — وفّرت 701 جنيه"
     },
     {
       "category": "kitchen",
@@ -2649,7 +2649,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 2150,
+          "price": 2190,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/braun-hand-blender-600-ml-600-watts-white-and-blue-mq20001mwh-134272592.html"
@@ -2666,7 +2666,7 @@
       ],
       "spec": "600 وات • سرعتان • كوب 600 مل • شفرات ستانلس • نظام EasyTwist • أبيض وأزرق",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على جوميا 2,150 جنيه"
+      "verdict_reason": "جوميا أرخص سعر حالي 2,190 جنيه"
     },
     {
       "category": "kitchen",
