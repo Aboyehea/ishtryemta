@@ -12773,7 +12773,7 @@
   },
   {
    "category": "perfumes",
-   "drop": false,
+   "drop": true,
    "id": "wisal-edp-50ml",
    "image": "https://f.nooncdn.com/p/pnsku/N20676987A/45/_/1767607866/91903e0d-cd5d-48d7-8ada-bccea768eaf9.jpg",
    "name": "عطر وصال EDP — 50 مل",
@@ -12782,8 +12782,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/wisal-edp-50ml/N20676987A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
-     "price": 1849,
+     "last_checked": "2026-12-06",
+     "price": 1787,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/wisal-edp-50ml/N20676987A/p/"
@@ -12791,7 +12791,7 @@
    ],
    "spec": "عطر • 50 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 1,849 جنيه."
+   "verdict_reason": "نزل من 1,849 لـ 1,787 — وفّرت 62 جنيه."
   },
   {
    "category": "beauty",
@@ -12813,8 +12813,8 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/aloe-eva-shampoo-aloe-vera-moroccan-argan-oil-230-ml-packaging-may-vary/ZF3327C559C8FCD4EB6A1Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-05",
+     "in_stock": false,
+     "last_checked": "2026-12-06",
      "price": 112,
      "stale": false,
      "store": "noon",
@@ -12834,8 +12834,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/aloe-eva-shampoo-aloe-vera-moroccan-argan-oil-230-ml-packaging-may-vary/ZB773B831D542A90FFA52Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
-     "price": 162,
+     "last_checked": "2026-12-06",
+     "price": 145,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/aloe-eva-shampoo-aloe-vera-moroccan-argan-oil-230-ml-packaging-may-vary/ZB773B831D542A90FFA52Z/p/"
