@@ -952,7 +952,7 @@
           "affiliate_url": "https://jmia.io/Z3B8PUR",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-06",
           "price": 2439,
           "stale": false,
           "store": "jumia",
@@ -962,7 +962,7 @@
           "affiliate_url": "https://www.noon.com/egypt-ar/lite-racer-4-0/ZEC60956632E567EDF845Z/p/?o=d3bdf2efbbc3e06e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-06",
           "price": 2446,
           "stale": false,
           "store": "noon",
@@ -983,9 +983,9 @@
         {
           "affiliate_url": "https://jmia.io/8SUbIUW",
           "deep_link_todo": false,
-          "in_stock": true,
-          "last_checked": "2026-12-04",
-          "price": 2833,
+          "in_stock": false,
+          "last_checked": "2026-12-06",
+          "price": 2533,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/ar/adidas-galaxy-7-running-shoes-134680415.html"
@@ -994,7 +994,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/galaxy-7-running-shoes/ZF74997778F5FE7452071Z/p/?o=b4443d81d7a7e26b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-06",
           "price": 3324,
           "stale": false,
           "store": "noon",
@@ -1002,8 +1002,8 @@
         }
       ],
       "spec": "Cloudfoam • خامة نسيج • وزن 319 جم • أكواد موديل مختلفة حسب المتجر (ID8757 على جوميا / JP6593 على نون)",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على جوميا 2,833 جنيه"
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 2,833 لـ 3,324 — استنى نزول"
     },
     {
       "category": "beauty",
@@ -1016,7 +1016,7 @@
           "affiliate_url": "https://jmia.io/qUfgeyP",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-06",
           "price": 418,
           "stale": false,
           "store": "jumia",
@@ -1026,16 +1026,16 @@
           "affiliate_url": "https://www.noon.com/egypt-ar/fast-bright-booster-serum-30x-vitamin-c-30-ml/N45380432A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-04",
-          "price": 257,
+          "last_checked": "2026-12-06",
+          "price": 331,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/fast-bright-booster-serum-30x-vitamin-c-30-ml/N45380432A/p/"
         }
       ],
       "spec": "30 مل",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 257 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 257 لـ 331 — استنى نزول"
     },
     {
       "category": "beauty",
@@ -1048,7 +1048,7 @@
           "affiliate_url": "https://www.noon.com/egypt-ar/~cerave/foaming-cleanser-for-normal-to-oily-skin-with-hyaluronic-acid-236ml/N47570894A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-06",
           "price": 613,
           "stale": false,
           "store": "noon",
@@ -1058,7 +1058,7 @@
           "affiliate_url": "https://jmia.io/SQwhgdv",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-06",
           "price": 600,
           "stale": false,
           "store": "jumia",
@@ -1080,8 +1080,8 @@
           "affiliate_url": "http://noon.com/egypt-ar/N52474852A/p/?o=be0e7a261fa5623e&shareId=_removed_&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-04",
-          "price": 490,
+          "last_checked": "2026-12-06",
+          "price": 560,
           "stale": false,
           "store": "noon",
           "url": "http://noon.com/egypt-ar/N52474852A/p/?o=be0e7a261fa5623e&shareId=_removed_"
@@ -1090,7 +1090,7 @@
           "affiliate_url": "https://jmia.io/Qa3R5cD",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-06",
           "price": 500,
           "stale": false,
           "store": "jumia",
@@ -1099,7 +1099,7 @@
       ],
       "spec": "أسود",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 490 جنيه."
+      "verdict_reason": "جوميا أرخص سعر حالي 500 جنيه"
     },
     {
       "category": "perfumes",
@@ -1112,7 +1112,7 @@
           "affiliate_url": "https://www.noon.com/egypt-ar/khamra-perfume-eau-de-parfum-for-unisex-100-ml/ZA6AFD0680BB298ADC0A4Z/p/?o=aff5aef703349a6b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-06",
           "price": 1599,
           "stale": false,
           "store": "noon",
@@ -1122,7 +1122,7 @@
           "affiliate_url": "https://jmia.io/AaTa1ls",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-04",
+          "last_checked": "2026-12-06",
           "price": 1495,
           "stale": false,
           "store": "jumia",
