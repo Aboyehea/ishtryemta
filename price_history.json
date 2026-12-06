@@ -1001,18 +1001,30 @@
     {
       "date": "2026-12-04",
       "lowest": 4675
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 4420
     }
   ],
   "nike-downshifter-13-women": [
     {
       "date": "2026-12-04",
       "lowest": 2141
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 3151
     }
   ],
   "adidas-breaknet-3-0-jq4647": [
     {
       "date": "2026-12-04",
       "lowest": 2495
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 2484
     }
   ],
   "adidas-cloudfoam-flex-laces-hq4960": [
@@ -1029,6 +1041,10 @@
     {
       "date": "2026-12-04",
       "lowest": 2529
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 2898
     }
   ],
   "adidas-questar-3-ji4623": [
