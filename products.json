@@ -11603,7 +11603,7 @@
    ],
    "spec": "سماعة بلوتوث محمولة • 20 ساعة تشغيل • مقاومة للماء والغبار IP67 • أسود",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,387 لـ 1,345.05 — وفّرت 41.95 جنيه"
+   "verdict_reason": "نزل من 1,387 لـ 1,345 — وفّرت 42 جنيه"
   },
   {
    "category": "audio",
@@ -12211,7 +12211,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-06",
-     "price": 2799,
+     "price": 2749,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-watch-5-lite-1-96-inch-bhr8791gl-stylish-smartwatch-with-fitness-tracking-health-monitoring-light-gold-light-gold/N70103818V/p/"
@@ -12219,7 +12219,7 @@
    ],
    "spec": "ساعة ذكية • شاشة 1.96 بوصة • تتبع لياقة وصحة • ذهبي فاتح",
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,499 لـ 2,799 — وفّرت 700 جنيه"
+   "verdict_reason": "نزل من 2,799 لـ 2,749 — وفّرت 50 جنيه"
   },
   {
    "category": "watches",
@@ -12245,7 +12245,7 @@
   },
   {
    "category": "watches",
-   "drop": true,
+   "drop": false,
    "id": "watch-fit4-smart-watch-1-82-display-100-sports-2",
    "image": "https://f.nooncdn.com/p/pzsku/ZE419DD41EF851F6D71EDZ/45/_/1785747139/9c8804f7-ca46-44bc-b814-b8fe0df38a6d.jpg",
    "name": "ساعة ذكية هواوي ووتش FIT 4 — أبيض",
@@ -12255,15 +12255,15 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-06",
-     "price": 5799,
+     "price": 7999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/watch-fit4-smart-watch-1-82-display-100-sports-modes-fitness-and-sleep-tracker-heart-rate-monitor-emotional-wellbeing-assistant-up-to-10-day-battery-life-ios-android-white/N70172421V/p/"
     }
    ],
    "spec": "ساعة ذكية • شاشة 1.82 بوصة • أكثر من 100 وضع رياضي • قياس نبض • بطارية حتى 10 أيام • أبيض",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 6,499 لـ 5,799 — وفّرت 700 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 5,799 لـ 7,999 — استنى نزول"
   },
   {
    "category": "watches",
