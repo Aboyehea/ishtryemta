@@ -373,12 +373,20 @@
     {
       "date": "2026-12-04",
       "lowest": 122
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 105
     }
   ],
   "hp-15-fd2003ne": [
     {
       "date": "2026-12-04",
       "lowest": 44012
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 44999
     }
   ],
   "lenovo-ideapad-slim-3-15irh10-i7": [
@@ -395,12 +403,20 @@
     {
       "date": "2026-12-04",
       "lowest": 50199
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 48990
     }
   ],
   "anker-soundcore-r50i": [
     {
       "date": "2026-12-04",
       "lowest": 499
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 826.3
     }
   ],
   "xiaomi-redmi-buds-6-active": [
@@ -421,6 +437,10 @@
     {
       "date": "2026-12-06",
       "lowest": 1750
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 1650
     }
   ],
   "sony-dualsense-ps5-white": [
@@ -431,12 +451,20 @@
     {
       "date": "2026-12-05",
       "lowest": 3700
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 4099
     }
   ],
   "microsoft-xbox-wireless-controller-carbon-black": [
     {
       "date": "2026-12-04",
       "lowest": 3901
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 3921
     }
   ],
   "sony-playstation-5-slim-digital": [
@@ -447,6 +475,10 @@
     {
       "date": "2026-12-05",
       "lowest": 46990
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 50000
     }
   ],
   "york-adjustable-dumbbell-15kg": [
