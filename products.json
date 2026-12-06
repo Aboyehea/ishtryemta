@@ -14896,7 +14896,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/yoga-and-gymnastics-exercise-mat/ZFA75466780E176AFA3B7Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 599,
           "stale": false,
           "store": "noon",
@@ -14917,8 +14917,8 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/anti-slip-carrying-strap-yoga-mat/N43218010A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
-          "in_stock": true,
-          "last_checked": "2026-12-05",
+          "in_stock": false,
+          "last_checked": "2026-12-06",
           "price": 638,
           "stale": false,
           "store": "noon",
@@ -14926,8 +14926,8 @@
         }
       ],
       "spec": "رياضة ولياقة منزلية",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 638 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
     },
     {
       "category": "sports",
@@ -14940,16 +14940,16 @@
           "affiliate_url": "https://www.noon.com/egypt-en/yoga-mat-with-carry-strap/N16718809A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 659,
+          "last_checked": "2026-12-06",
+          "price": 700,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/yoga-mat-with-carry-strap/N16718809A/p/"
         }
       ],
       "spec": "رياضة ولياقة منزلية",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 659 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 659 لـ 700 — استنى نزول"
     },
     {
       "category": "sports",
@@ -14962,7 +14962,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/sportq-10mm-non-slip-yoga-mat-ideal-for-high-intensity-workouts-pilates-yoga-and-many-other-home-exercises/Z285763EA988F694A5ECAZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 699,
           "stale": false,
           "store": "noon",
@@ -14983,8 +14983,8 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/total-12-detachable-and-connected-drill-without-volt-charger-tdli12428-type-c/ZCB050014FB5A2792FD30Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
-          "in_stock": true,
-          "last_checked": "2026-12-05",
+          "in_stock": false,
+          "last_checked": "2026-12-06",
           "price": 649.5,
           "stale": false,
           "store": "noon",
@@ -14992,8 +14992,8 @@
         }
       ],
       "spec": "TDLI12428",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 649.5 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
     },
     {
       "category": "tools",
@@ -15006,7 +15006,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/total-cordless-drill-12v-20n-tdli12206/ZB12F0A2B143671635C7FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 1132,
           "stale": false,
           "store": "noon",
