@@ -3715,18 +3715,30 @@
     {
       "date": "2026-12-05",
       "lowest": 51500
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 59999
     }
   ],
   "playstation-5-slim-console-disc-version-with-2": [
     {
       "date": "2026-12-05",
       "lowest": 51500
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 64999
     }
   ],
   "playstation-5-slim-international-version-disc": [
     {
       "date": "2026-12-05",
       "lowest": 51990
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 63999
     }
   ],
   "playstation-5-slim-console-international-version-2": [
