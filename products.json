@@ -14571,8 +14571,8 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/treadmill-3810-2-hp-support-up-to-110-kg/Z605DAEF99BF8528E4FBBZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
-          "in_stock": true,
-          "last_checked": "2026-12-05",
+          "in_stock": false,
+          "last_checked": "2026-12-06",
           "price": 14325,
           "stale": false,
           "store": "noon",
@@ -14580,8 +14580,8 @@
         }
       ],
       "spec": "3810",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 14,325 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
     },
     {
       "category": "sports",
@@ -14594,7 +14594,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/treadmill-x501d-1-5-hp-dc-1425-x-657-x-240-mm-max-supported-weight-up-to-120kg-3-incline-levels/ZFEC5D0DCAFD2FC4BAA5AZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 14650,
           "stale": false,
           "store": "noon",
@@ -14616,7 +14616,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/treadmill-multi-func-city-star-track-folding-fitness-5-years-warranty-dc-motor-max-user-weight-150kg-2hp-59cm-110-cm-with-semi-automatic-lubrication-lcd-display-home-use/ZEBBEC2534351F4A3E611Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 14900,
           "stale": false,
           "store": "noon",
@@ -14629,7 +14629,7 @@
     },
     {
       "category": "sports",
-      "drop": false,
+      "drop": true,
       "id": "icon-2-in-1-foldable-treadmill-with-crazy-fit-vibration-plat",
       "image": "https://f.nooncdn.com/p/pzsku/Z1EF1E175E0618BE46DEEZ/45/_/1795093475/3c599cb2-680f-4ad4-86fe-323beb990b4d.jpg",
       "name": "مشاية كهربائية أيكون — 110 كجم",
@@ -14638,8 +14638,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/icon-2-in-1-foldable-treadmill-with-crazy-fit-vibration-plate-side-massage-running-walking-machine-adjustable-incline-8-shock-absorbers-110kg-capacity/Z1EF1E175E0618BE46DEEZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 14950,
+          "last_checked": "2026-12-06",
+          "price": 14338.35,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/icon-2-in-1-foldable-treadmill-with-crazy-fit-vibration-plate-side-massage-running-walking-machine-adjustable-incline-8-shock-absorbers-110kg-capacity/Z1EF1E175E0618BE46DEEZ/p/"
@@ -14647,7 +14647,7 @@
       ],
       "spec": "قابل للطي • قابل للتعديل",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 14,950 جنيه."
+      "verdict_reason": "نزل من 14,950 لـ 14,338.35 — وفّرت 611.65 جنيه"
     },
     {
       "category": "sports",
@@ -14660,7 +14660,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/con-f02d-multi-function-motorized-treadmill-2-0-hp-120kg-capacity-with-massage-belt-twister-dumbbells/ZA9DED8D222E182C6356BZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 15809,
           "stale": false,
           "store": "noon",
@@ -14682,7 +14682,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/icon-3220-electric-treadmill-2-5hp-motor-14-speeds-15-level-auto-incline-shock-absorption-up-to-120kg/Z8981AB42FFB9FE2858C3Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 16399,
           "stale": false,
           "store": "noon",
