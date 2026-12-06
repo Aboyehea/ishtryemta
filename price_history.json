@@ -4819,12 +4819,20 @@
     {
       "date": "2026-12-05",
       "lowest": 1001
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 998.95
     }
   ],
   "10000-mah-jr-pbf20-25w-digital-fast-charge-mobile-powerbank": [
     {
       "date": "2026-12-05",
       "lowest": 1199
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 998.95
     }
   ],
   "25000-mah-power-bank-165w-ultra-fast-portable-charger-for-du": [
@@ -4843,6 +4851,10 @@
     {
       "date": "2026-12-05",
       "lowest": 13280
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 13100
     }
   ],
   "matepad-se-11-inch-tablet-nebula-gray-4gb-ram-128gb-wifi-mid": [
