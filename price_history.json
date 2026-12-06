@@ -2363,6 +2363,10 @@
   {
    "date": "2026-12-05",
    "lowest": 122999.0
+  },
+  {
+   "date": "2026-12-06",
+   "lowest": 113999
   }
  ],
  "asus-rog-strix-scar-core-ultra-9-275hx-64gb-2tb": [
@@ -2375,6 +2379,10 @@
   {
    "date": "2026-12-05",
    "lowest": 14990.0
+  },
+  {
+   "date": "2026-12-06",
+   "lowest": 14743
   }
  ],
  "samsung-43inch-4k": [
@@ -2393,6 +2401,10 @@
   {
    "date": "2026-12-05",
    "lowest": 20999
+  },
+  {
+   "date": "2026-12-06",
+   "lowest": 21650
   }
  ],
  "samsung-55inch-ua55m70hauxeg-4k": [
