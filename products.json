@@ -13905,7 +13905,7 @@
     },
     {
       "category": "gaming",
-      "drop": false,
+      "drop": true,
       "id": "playstation-portal-remote-player-playstation-5",
       "image": "https://f.nooncdn.com/p/pzsku/Z381955D66A549CCEA1FDZ/45/_/1780466894/94e3dd0c-de21-4c04-855e-b66367a0a5c3.jpg",
       "name": "جهاز بلايستيشن بورتال ريموت بلاير — بلايستيشن 5",
@@ -13914,8 +13914,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/playstation-portal-remote-player-playstation-5/N70027754V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 20770,
+          "last_checked": "2026-12-06",
+          "price": 20754.5,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/playstation-portal-remote-player-playstation-5/N70027754V/p/"
@@ -13923,7 +13923,7 @@
       ],
       "spec": "جهاز لعب عن بُعد لبلايستيشن 5",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 20,770 جنيه."
+      "verdict_reason": "نزل من 20,770 لـ 20,754.5 — وفّرت 15.5 جنيه"
     },
     {
       "category": "gaming",
@@ -13936,16 +13936,16 @@
           "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-digital-version-with-controller-new-model-2023/N70023443V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 45490,
+          "last_checked": "2026-12-06",
+          "price": 50933.05,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-digital-version-with-controller-new-model-2023/N70023443V/p/"
         }
       ],
       "spec": "جهاز بلايستيشن 5 • نسخة رقمية • مع ذراع تحكم • موديل 2023",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 45,490 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 45,490 لـ 50,933.05 — استنى نزول"
     },
     {
       "category": "gaming",
@@ -13958,16 +13958,16 @@
           "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 46990,
+          "last_checked": "2026-12-06",
+          "price": 50000,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/"
         }
       ],
       "spec": "جهاز بلايستيشن 5 سليم • إصدار ديجيتال • مع ذراع تحكم",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 46,990 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 46,990 لـ 50,000 — استنى نزول"
     },
     {
       "category": "gaming",
@@ -13980,16 +13980,16 @@
           "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-disc-version-with-controller-new-model-2023/N70023437V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 47490,
+          "last_checked": "2026-12-06",
+          "price": 53905.4,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-disc-version-with-controller-new-model-2023/N70023437V/p/"
         }
       ],
       "spec": "جهاز بلايستيشن 5 • مع مشغل أقراص • مع ذراع تحكم • موديل 2023",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 47,490 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 47,490 لـ 53,905.4 — استنى نزول"
     },
     {
       "category": "gaming",
@@ -14002,16 +14002,16 @@
           "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-disc-version-slim-console-with-controller-uae-version/N70022611V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 50826,
+          "last_checked": "2026-12-06",
+          "price": 53905.4,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/playstation-5-disc-version-slim-console-with-controller-uae-version/N70022611V/p/"
         }
       ],
       "spec": "جهاز بلايستيشن 5 سليم • مع مشغل أقراص • مع ذراع تحكم",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 50,826 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 50,826 لـ 53,905.4 — استنى نزول"
     },
     {
       "category": "gaming",

@@ -3665,30 +3665,50 @@
     {
       "date": "2026-12-05",
       "lowest": 20770
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 20754.5
     }
   ],
   "playstation-5-uae-version-console-digital-version": [
     {
       "date": "2026-12-05",
       "lowest": 45490
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 50933.05
     }
   ],
   "playstation-5-slim-console-international-version": [
     {
       "date": "2026-12-05",
       "lowest": 46990
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 50000
     }
   ],
   "playstation-5-uae-version-console-disc-version": [
     {
       "date": "2026-12-05",
       "lowest": 47490
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 53905.4
     }
   ],
   "playstation-5-disc-version-slim-console-with": [
     {
       "date": "2026-12-05",
       "lowest": 50826
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 53905.4
     }
   ],
   "playstation-5-slim-console-disc-version-with": [
