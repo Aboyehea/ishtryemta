@@ -308,6 +308,12 @@
         '<tr><td>نصوص بحث شخصية أُسقطت</td><td class="num">' + (ops.personalDropped || 0) + '</td></tr>' +
         '</table>';
     }
+    /* R3 — تكلفة استدعاء /stats نفسه: عمليات KV وسرد وقراءات جماعية ومفاتيح. */
+    if (typeof stats.kvOps === 'number') {
+      html += '<p class="hint">تكلفة هذا الاستدعاء من عمليات KV: <b>' + stats.kvOps + '</b> من حد 1,000/استدعاء' +
+        ' (سرد ' + (stats.listCalls || 0) + ' + قراءات جماعية ' + (stats.bulkCalls || 0) + ' + قراءة ops 1 — ' +
+        (stats.keysRead || 0) + ' مفتاحًا قُرئت).</p>';
+    }
     html += '</section>';
 
     /* اهتمام بالنتائج المباشرة بلا مطابقة كتالوج (مستوى المتجر فقط). */

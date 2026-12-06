@@ -41,16 +41,19 @@ import os
 import sys
 import urllib.request
 from collections import defaultdict
-from datetime import datetime, timedelta, timezone
+from datetime import datetime
 
 try:
     from zoneinfo import ZoneInfo
     CAIRO_TZ = ZoneInfo("Africa/Cairo")
-    CAIRO_TZ_NOTE = ""
-except Exception:
-    # بلا قاعدة tzdata: تقريب ثابت UTC+2 (شتاء القاهرة) + تنبيه في التقرير.
-    CAIRO_TZ = timezone(timedelta(hours=2))
-    CAIRO_TZ_NOTE = "تنبيه: قاعدة tzdata غير متوفرة — التوقيت تقريبي UTC+2 ثابت (بلا توقيت صيفي)."
+    CAIRO_TZ_ERROR = None
+except Exception as e:
+    # R3 — لا تقريب صامت: إزاحة UTC+2 الثابتة تعطي تواريخ خاطئة في
+    # الصيف (مصر على UTC+3 في التوقيت الصيفي — آخر جمعة من أبريل حتى
+    # آخر خميس من أكتوبر). بلا tzdata يفشل التقرير بصوت عالٍ في
+    # main() (رمز خروج 2) بدل إنتاج تقرير بتواريخ خاطئة.
+    CAIRO_TZ = None
+    CAIRO_TZ_ERROR = str(e)
 
 # --- ثوابت معادلة الطلب (طابقها مع stats.html) ---
 W_SHOWN = 1
@@ -208,8 +211,6 @@ def write_report(path, date_str, days, ranked, needs_link, totals):
     lines = []
     lines.append("تقرير الطلب والأفلييت اليومي — اشتري إمتى")
     lines.append("التاريخ: " + date_str + " (القاهرة)  |  النافذة: آخر " + str(days) + " يوم")
-    if CAIRO_TZ_NOTE:
-        lines.append(CAIRO_TZ_NOTE)
     lines.append("=" * 60)
     lines.append("")
     lines.append("الإجماليات في النافذة:")
@@ -277,6 +278,14 @@ def main():
                     help="مجلد المخرجات (الافتراضي: المجلد الحالي)")
     args = ap.parse_args()
 
+    # R3 — فشل صريح بلا tzdata: تواريخ القاهرة أساس التقرير كله،
+    # وتقريب UTC+2 الثابت خطأ في الصيف. لا تقرير بتواريخ خاطئة أبدًا.
+    if CAIRO_TZ is None:
+        print("ERROR: tzdata missing — cannot compute Cairo dates, report halted. "
+              "Install tzdata (python3 -m pip install tzdata, or the OS tzdata package) "
+              "and retry. Detail: " + str(CAIRO_TZ_ERROR), file=sys.stderr)
+        return 2
+
     try:
         stats = fetch_stats(args)
     except Exception as e:
@@ -304,6 +313,7 @@ def main():
         "timezone": "Africa/Cairo",
         "scoreNote": "درجة الطلب مؤشر اهتمام وطلب فقط — ليست مبيعات فعلية",
         "days": args.days,
+        "kvOps": stats.get("kvOps"),  # R3: عمليات KV التي كلفها استدعاء /stats (يجب أن تبقى < 1,000)
         "note": "لا توجد بيانات بعد" if not ranked else "",
         "top20": ranked[:TOP_N],
         "needsLink": needs_link[:TOP_N],
