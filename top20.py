@@ -9,9 +9,12 @@ top20.py — «ذكاء الطلب والأفلييت» — اشتري إمتى
 
 معادلة الطلب (نفس المعادلة في stats.html — غيّر الثوابت هنا وهناك معًا):
     score = shown + 2 * views + 3 * clicks
-    shown  = مرات ظهور المنتج في نتائج بحث
+    shown  = مرات ظهور المنتج في نتائج بحث (محلي + مباشر معًا، بلا تكرار
+             لنفس المنتج داخل نفس البحث — R2)
     views  = فتحات صفحة المنتج
     clicks = ضغطات الشراء على المنتج (أي متجر)
+«اليوم» في التقرير = يوم القاهرة (Africa/Cairo). درجة الطلب مؤشر اهتمام
+وطلب فقط — ليست مبيعات فعلية.
 
 قاعدة «له رابط أفلييت» هي نفس is_tracked() في build.py:
     جوميا : affiliate_url يبدأ بـ https://jmia.io/
@@ -19,9 +22,12 @@ top20.py — «ذكاء الطلب والأفلييت» — اشتري إمتى
     أمازون: مستبعد تمامًا (غير موثّق — UNVERIFIED_STORES في build.py)
 
 الاستخدام:
-    python3 top20.py --stats-url "https://ishtryemta-live.ishtryemta.workers.dev/stats?days=1"
+    python3 top20.py --stats-url "https://ishtryemta-live.ishtryemta.workers.dev/stats?days=1" --token "$ISHTRYEMTA_STATS_TOKEN"
     python3 top20.py --stats-file stats.json
     python3 top20.py --stats-file stats.json --products ../store/products.json --out-dir out
+
+الرمز: يُمرَّر بـ --token أو متغير البيئة ISHTRYEMTA_STATS_TOKEN —
+لا يُكتب في الكود أبدًا. بدونه يرد /stats بـ 401 (R2).
 
 لا يُجدوَل ولا يُفعَّل الآن — مصمم ليعمل لاحقًا كمهمة مجدولة يدويًا أو
 من كرون بعد موافقة المالك. لا يكتب شيئًا في مجلد المتجر الحي أبدًا؛
@@ -31,10 +37,20 @@ top20.py — «ذكاء الطلب والأفلييت» — اشتري إمتى
 
 import argparse
 import json
+import os
 import sys
 import urllib.request
 from collections import defaultdict
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+
+try:
+    from zoneinfo import ZoneInfo
+    CAIRO_TZ = ZoneInfo("Africa/Cairo")
+    CAIRO_TZ_NOTE = ""
+except Exception:
+    # بلا قاعدة tzdata: تقريب ثابت UTC+2 (شتاء القاهرة) + تنبيه في التقرير.
+    CAIRO_TZ = timezone(timedelta(hours=2))
+    CAIRO_TZ_NOTE = "تنبيه: قاعدة tzdata غير متوفرة — التوقيت تقريبي UTC+2 ثابت (بلا توقيت صيفي)."
 
 # --- ثوابت معادلة الطلب (طابقها مع stats.html) ---
 W_SHOWN = 1
@@ -70,6 +86,44 @@ def has_tracked_link(product):
     )
 
 
+def store_link_status(product):
+    """حالة رابط الأفلييت لكل متجر: {'noon': bool, 'jumia': bool} (R2)."""
+    out = {"noon": False, "jumia": False}
+    for r in (product or {}).get("retailers") or []:
+        if r.get("store") in out and is_tracked(r):
+            out[r["store"]] = True
+    return out
+
+
+def rank_reason(d):
+    """سبب الترتيب: المكوّن الأعلى وزنًا في النقاط
+    (تعادل → ضغطات ثم فتحات ثم ظهور) — نفس القاعدة في stats.html."""
+    c, v, s = 3 * d["clicks"], 2 * d["views"], d["shown"]
+    if c >= v and c >= s and c > 0:
+        return "الأعلى ضغطات شراء"
+    if v >= s and v > 0:
+        return "الأعلى فتحات صفحة"
+    if s > 0:
+        return "الأعلى ظهورًا في البحث"
+    return "—"
+
+
+def recommend_store(links, d, totals):
+    """المتجر الذي يستحق تجهيز رابط أفلييت له: بلا رابط + الأعلى ظهورًا
+    لهذا المنتج؛ التعادل يُحسم بضغطات المتجر في النافذة، ثم جوميا
+    (مسار JForce موجود) — نفس القاعدة في stats.html."""
+    cs = totals.get("clicksStore") or {}
+    cands = []
+    if not links["noon"]:
+        cands.append(("noon", d["storeShown"]["noon"], cs.get("noon", 0)))
+    if not links["jumia"]:
+        cands.append(("jumia", d["storeShown"]["jumia"], cs.get("jumia", 0)))
+    if not cands:
+        return None
+    cands.sort(key=lambda c: (-c[1], -c[2], 0 if c[0] == "jumia" else 1))
+    return cands[0][0]
+
+
 def lowest_tracked_price(product):
     prices = []
     for r in (product or {}).get("retailers") or []:
@@ -82,7 +136,11 @@ def lowest_tracked_price(product):
 
 def fetch_stats(args):
     if args.stats_url:
-        req = urllib.request.Request(args.stats_url, headers={"Accept": "application/json"})
+        headers = {"Accept": "application/json"}
+        token = args.token or os.environ.get("ISHTRYEMTA_STATS_TOKEN") or ""
+        if token:
+            headers["Authorization"] = "Bearer " + token
+        req = urllib.request.Request(args.stats_url, headers=headers)
         with urllib.request.urlopen(req, timeout=30) as resp:
             return json.loads(resp.read().decode("utf-8"))
     with open(args.stats_file, encoding="utf-8") as f:
@@ -92,10 +150,17 @@ def fetch_stats(args):
 def build_ranking(stats, products):
     """يدمج /stats مع الكتالوج ويعيد (ranked, needs_link, totals)."""
     by_id = {p["id"]: p for p in products}
-    agg = defaultdict(lambda: {"shown": 0, "views": 0, "clicks": 0})
+    agg = defaultdict(lambda: {"shown": 0, "views": 0, "clicks": 0,
+                               "local": 0, "live": 0,
+                               "storeShown": {"noon": 0, "jumia": 0}})
 
     for pid, s in (stats.get("topShown") or {}).items():
-        agg[pid]["shown"] += (s or {}).get("n", 0) or 0
+        s = s or {}
+        agg[pid]["shown"] += s.get("n", 0) or 0
+        agg[pid]["local"] += s.get("local", 0) or 0
+        agg[pid]["live"] += s.get("live", 0) or 0
+        agg[pid]["storeShown"]["noon"] += s.get("noonShown", 0) or 0
+        agg[pid]["storeShown"]["jumia"] += s.get("jumiaShown", 0) or 0
     for pid, n in (stats.get("topViews") or {}).items():
         agg[pid]["views"] += n or 0
     for key, n in (stats.get("topClicksProduct") or {}).items():
@@ -106,20 +171,28 @@ def build_ranking(stats, products):
         if pid:
             agg[pid]["clicks"] += n or 0
 
+    totals = stats.get("totals") or {}
     ranked = []
     for pid, d in agg.items():
         score = W_SHOWN * d["shown"] + W_VIEWS * d["views"] + W_CLICKS * d["clicks"]
         p = by_id.get(pid)
         tracked = has_tracked_link(p) if p else False
+        links = store_link_status(p) if p else {"noon": False, "jumia": False}
         ranked.append({
             "id": pid,
             "name": p["name"] if p else pid,
             "in_catalog": p is not None,
             "score": score,
             "shown": d["shown"],
+            "shownLocal": d["local"],
+            "shownLive": d["live"],
             "views": d["views"],
             "clicks": d["clicks"],
             "hasTrackedLink": tracked,
+            "links": links,
+            "storeShown": d["storeShown"],
+            "rankReason": rank_reason(d),
+            "recommendedStore": recommend_store(links, d, totals),
             "verdict": (p or {}).get("verdict"),
             "lowestTrackedPrice": lowest_tracked_price(p) if p else None,
         })
@@ -128,13 +201,15 @@ def build_ranking(stats, products):
         r["rank"] = i
 
     needs_link = [r for r in ranked if not r["hasTrackedLink"]]
-    return ranked, needs_link, stats.get("totals") or {}
+    return ranked, needs_link, totals
 
 
 def write_report(path, date_str, days, ranked, needs_link, totals):
     lines = []
     lines.append("تقرير الطلب والأفلييت اليومي — اشتري إمتى")
-    lines.append("التاريخ: " + date_str + "  |  النافذة: آخر " + str(days) + " يوم")
+    lines.append("التاريخ: " + date_str + " (القاهرة)  |  النافذة: آخر " + str(days) + " يوم")
+    if CAIRO_TZ_NOTE:
+        lines.append(CAIRO_TZ_NOTE)
     lines.append("=" * 60)
     lines.append("")
     lines.append("الإجماليات في النافذة:")
@@ -155,12 +230,16 @@ def write_report(path, date_str, days, ranked, needs_link, totals):
         lines.append("أفضل " + str(min(TOP_N, len(ranked))) + " منتجًا حسب الطلب:")
         lines.append("-" * 60)
         for r in ranked[:TOP_N]:
-            link = "رابط جاهز" if r["hasTrackedLink"] else "بلا رابط"
+            noon = "نون ✓" if r["links"]["noon"] else "نون ✗"
+            jumia = "جوميا ✓" if r["links"]["jumia"] else "جوميا ✗"
+            rec = {"noon": " — التوصية: جهّز رابط نون",
+                   "jumia": " — التوصية: جهّز رابط جوميا"}.get(r["recommendedStore"], "")
             price = (" | أقل سعر متتبَّع: " + str(r["lowestTrackedPrice"]) + " ج.م."
                      if r["lowestTrackedPrice"] is not None else "")
             lines.append(
-                f"{r['rank']:>2}. {r['name']}  [نقاط {r['score']} | ظهور {r['shown']} | "
-                f"فتحات {r['views']} | ضغطات {r['clicks']}] — {link}{price}"
+                f"{r['rank']:>2}. {r['name']}  [نقاط {r['score']} | ظهور {r['shown']} "
+                f"(محلي {r['shownLocal']} + مباشر {r['shownLive']}) | فتحات {r['views']} | "
+                f"ضغطات {r['clicks']}] — {noon} | {jumia} — {r['rankReason']}{rec}{price}"
             )
         lines.append("")
         lines.append("يستحقون توليد روابط أفلييت (طلب مرتفع بلا رابط):")
@@ -170,11 +249,15 @@ def write_report(path, date_str, days, ranked, needs_link, totals):
         else:
             for r in needs_link[:TOP_N]:
                 where = "غير موجود في الكتالوج" if not r["in_catalog"] else "في الكتالوج"
+                rec = {"noon": " — جهّز رابط نون",
+                       "jumia": " — جهّز رابط جوميا"}.get(r["recommendedStore"], "")
                 lines.append(
-                    f"{r['rank']:>2}. {r['name']}  [نقاط {r['score']}] — {where}"
+                    f"{r['rank']:>2}. {r['name']}  [نقاط {r['score']}] — {where}{rec}"
                 )
     lines.append("")
+    lines.append("قيد: JForce يسمح بـ 20 رابط جوميا جديدًا يوميًا — جهّز الأعلى نقاطًا أولًا.")
     lines.append("معادلة الطلب: النقاط = الظهور + 2×الفتحات + 3×الضغطات.")
+    lines.append("درجة الطلب مؤشر اهتمام وطلب فقط — ليست مبيعات فعلية.")
     with open(path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
 
@@ -188,6 +271,8 @@ def main():
                     help="مسار products.json (الافتراضي: ../store/products.json)")
     ap.add_argument("--days", type=int, default=1,
                     help="عدد الأيام في التقرير (الافتراضي: 1 — يومي)")
+    ap.add_argument("--token", default=None,
+                    help="رمز الإحصائيات STATS_TOKEN (أو متغير البيئة ISHTRYEMTA_STATS_TOKEN)")
     ap.add_argument("--out-dir", default=".",
                     help="مجلد المخرجات (الافتراضي: المجلد الحالي)")
     args = ap.parse_args()
@@ -196,6 +281,9 @@ def main():
         stats = fetch_stats(args)
     except Exception as e:
         print("خطأ في قراءة الإحصائيات: " + str(e), file=sys.stderr)
+        if "401" in str(e):
+            print("تلميح: /stats يتطلب الرمز — مرّر --token أو اضبط ISHTRYEMTA_STATS_TOKEN.",
+                  file=sys.stderr)
         return 1
     try:
         with open(args.products, encoding="utf-8") as f:
@@ -207,12 +295,14 @@ def main():
 
     ranked, needs_link, totals = build_ranking(stats, products)
 
-    date_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    import os
+    now_cairo = datetime.now(CAIRO_TZ)
+    date_str = now_cairo.strftime("%Y-%m-%d")
     os.makedirs(args.out_dir, exist_ok=True)
 
     top20 = {
-        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "generated_at": now_cairo.isoformat(),
+        "timezone": "Africa/Cairo",
+        "scoreNote": "درجة الطلب مؤشر اهتمام وطلب فقط — ليست مبيعات فعلية",
         "days": args.days,
         "note": "لا توجد بيانات بعد" if not ranked else "",
         "top20": ranked[:TOP_N],

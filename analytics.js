@@ -6,6 +6,7 @@
  *
  * ماذا يراقب (DOM فقط — لا يغيّر أي كود موجود):
  *   - search      : استقرار نص البحث 800ms → نص البحث + المنتجات الظاهرة
+ *                   (مع لقطة حالة كل متجر — نون/جوميا — داخل كل كرت، R2)
  *   - click       : ضغطة زر شراء / رابط متجر / زر رجوع للمتجر
  *   - view        : فتح صفحة منتج (products/<id>.html)
  *   - link_search : ظهور نتيجة «ابحث بالرابط»
@@ -13,7 +14,11 @@
  * ماذا لا يفعل أبدًا:
  *   - لا كوكيز، لا localStorage، لا معرّفات، لا IP، لا User-Agent.
  *   - لا يمنع أي حدث ولا يعدّل أي رابط ولا يوقف أي انتشار.
- *   - لا يرسل نص بحث يبدو رقم هاتف أو بريدًا أو رابطًا.
+ *   - لا يرسل نص بحث يبدو رقم هاتف أو بريدًا أو رابطًا أو رقمًا قوميًا
+ *     (تنقية أشد في R2 — والعامل يعيد الفحص دفاعًا ثانيًا).
+ *
+ * منع التكرار (R2): نفس البحث + نفس قائمة الظهور داخل 60 ثانية يُرسل
+ * مرة واحدة فقط؛ بعد 60 ثانية يُحتسب التكرار بحثًا حقيقيًا.
  *
  * الإرسال: navigator.sendBeacon أولًا، وfetch(keepalive) بديلًا.
  * نوع المحتوى text/plain عمدًا — طلب CORS بسيط بلا preflight،
@@ -41,6 +46,10 @@
 
   var eventsSent = 0;
   var lastSearchSig = "";
+  var lastSearchAt = 0;
+  var DEDUP_MS = 60000; // نافذة منع التكرار (R2): نفس البحث + نفس الظهور
+                        // داخل 60 ثانية يُرسل مرة واحدة فقط؛ بعدها
+                        // يُحتسب التكرار بحثًا حقيقيًا.
 
   /* ---------- أدوات صغيرة ---------- */
   function $(sel, root) { try { return (root || document).querySelector(sel); } catch (e) { return null; } }
@@ -66,14 +75,27 @@
       href.indexOf("tag=ishtryemta-20") !== -1;
   }
 
-  /* نص بحث نظيف؛ "" تعني: لا ترسل (فارغ أو يبدو بيانات شخصية). */
+  /* نص بحث نظيف؛ "" تعني: لا ترسل (فارغ أو يبدو بيانات شخصية).
+     R2 — قواعد أشد (والعامل يعيد الفحص دفاعًا ثانيًا):
+     - توحيد الأرقام العربية المشرقية/الفارسية إلى غربية أولًا.
+     - بريد (@) / رابط (http أو www.) / رقم هاتف.
+     - سلسلة أرقام ≥7 متتالية، أو مجموع أرقام ≥11 (هاتف/رقم قومي بفواصل).
+     - رموز فقط بلا حروف ولا أرقام.
+     بحث مثل «ريدمي نوت 14 برو 256» آمن: أرقامه قليلة ومتفرقة. */
+  function normalizeDigits(s) {
+    return String(s || "").replace(/[٠-٩]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩".indexOf(d); })
+      .replace(/[۰-۹]/g, function (d) { return "۰۱۲۳۴۵۶۷۸۹".indexOf(d); });
+  }
   function cleanQuery(q) {
-    q = String(q || "").trim().replace(/\s+/g, " ");
+    q = normalizeDigits(String(q || "").trim().replace(/\s+/g, " "));
     if (!q) return "";
     if (q.length > MAX_Q_LEN) q = q.slice(0, MAX_Q_LEN);
     if (/@/.test(q)) return "";                                   // بريد
-    if (/^https?:\/\//i.test(q)) return "";                        // رابط
-    if (/^\+?[\d\s\-()]{8,}$/.test(q)) return "";                  // رقم هاتف
+    if (/https?:\/\/|www\./i.test(q)) return "";                   // رابط
+    if (/^\+?[\d\s\-().]{8,}$/.test(q)) return "";                 // رقم هاتف
+    if (/\d{7,}/.test(q)) return "";                               // سلسلة أرقام طويلة
+    if (q.replace(/\D/g, "").length >= 11) return "";              // هاتف/قومي بفواصل
+    if (!/[A-Za-z\u0600-\u06FF0-9]/.test(q)) return "";            // رموز فقط
     return q;
   }
 
@@ -110,6 +132,31 @@
   }
 
   /* ---------- 1) البحث ---------- */
+  /* لقطة حالة كل متجر داخل الكرت (R2 — منتج × متجر): لكل صف سعر
+     (.price-row) نعرف المتجر من نص الصف أو رابط الشراء، والحالة من
+     وجود رابط <a> داخل .store (متتبَّع = 1) مقابل وسم «للعلم فقط»
+     (بلا رابط = 0). أمازون مستبعد عمدًا (غير موثّق). ما يُعرض على
+     الشاشة هو ما يُحتسب — لا نعتمد على مصفوفة PRODUCTS (قد تختلف
+     عما عرضه render فعلًا). رابط متتبَّع يغلب إن تكرر الصف. */
+  function collectCardStores(card) {
+    var stores = {};
+    $all(".price-row", card).forEach(function (row) {
+      var storeEl = $(".store", row);
+      if (!storeEl) return;
+      var link = $("a", storeEl);
+      var store = link ? storeFromUrl(link.getAttribute("href")) : null;
+      if (!store) {
+        var t = storeEl.textContent || "";
+        if (t.indexOf("جوميا") !== -1) store = "jumia";
+        else if (t.indexOf("نون") !== -1) store = "noon";
+      }
+      if (store !== "jumia" && store !== "noon") return;
+      var v = link ? 1 : 0;
+      if (stores[store] == null || v === 1) stores[store] = v;
+    });
+    return stores;
+  }
+
   function collectShown() {
     var grid = $("#grid");
     var shown = [];
@@ -120,7 +167,7 @@
         if (!id || !SLUG_RE.test(id)) return;
         var buyBtn = $(".buy-btn.big", card);
         var verdict = $(".verdict-badge.buy", card) ? "buy" : "wait";
-        shown.push({ id: id, tracked: !!buyBtn, verdict: verdict });
+        shown.push({ id: id, tracked: !!buyBtn, verdict: verdict, stores: collectCardStores(card) });
       });
     }
     return shown;
@@ -156,8 +203,12 @@
     var liveShown = collectLiveShown();
     var sig = q + "|" + shown.map(function (s) { return s.id; }).join(",") +
       "|" + liveShown.map(function (s) { return s.store + ":" + (s.id || "-"); }).join(",");
-    if (sig === lastSearchSig) return; // نفس البحث ونفس الظهور — لا تكرار
+    // R2: منع التكرار داخل 60 ثانية فقط — بعدها يُحتسب التكرار
+    // بحثًا حقيقيًا (الجولة الأولى كانت تحذفه للأبد).
+    var now = Date.now();
+    if (sig === lastSearchSig && now - lastSearchAt < DEDUP_MS) return;
     lastSearchSig = sig;
+    lastSearchAt = now;
     send({ type: "search", q: q, shown: shown, liveShown: liveShown });
   }
 
@@ -222,11 +273,18 @@
 
   /* ---------- 4) «ابحث بالرابط» ---------- */
   var linkSearchPending = false;
+  var linkSearchTimer = null;
   function watchLinkSearch() {
     var btn = $("#linksearch-btn");
     var box = $("#linksearch-result");
     if (!btn || !box) return;
-    btn.addEventListener("click", function () { linkSearchPending = true; });
+    btn.addEventListener("click", function () {
+      linkSearchPending = true;
+      /* R2: مؤقّت لمرة واحدة لكل ضغطة (الجولة الأولى كانت setInterval
+         يعيد الضبط كل 30 ثانية إلى الأبد). */
+      if (linkSearchTimer) clearTimeout(linkSearchTimer);
+      linkSearchTimer = setTimeout(function () { linkSearchPending = false; }, 30000);
+    });
     var obs = new MutationObserver(function () {
       if (!linkSearchPending) return;
       var card = $(".card", box);
@@ -245,8 +303,6 @@
       send({ type: "link_search", store: store, matched: matched });
     });
     obs.observe(box, { childList: true, subtree: true });
-    /* أمان: إن لم تظهر نتيجة خلال 30 ثانية، ألغِ الانتظار. */
-    setInterval(function () { linkSearchPending = false; }, 30000);
   }
 
   /* ---------- الربط ---------- */

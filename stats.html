@@ -46,7 +46,7 @@
 <body>
 <header>
   <h1>إحصائيات الطلب والأفلييت <span>— اشتري إمتى</span></h1>
-  <p>عدّادات مجمّعة فقط — بلا بيانات شخصية، بلا كوكيز، بلا تتبع أفراد.</p>
+  <p>عدّادات مجمّعة فقط — بلا بيانات شخصية، بلا كوكيز، بلا تتبع أفراد. «درجة الطلب» مؤشر اهتمام وطلب فقط — ليست مبيعات فعلية.</p>
 </header>
 <main>
   <div class="range" id="rangeBtns">
@@ -56,17 +56,45 @@
     <button data-days="30">آخر 30 يومًا</button>
   </div>
   <div id="errorBox"></div>
+  <div id="authBox" style="display:none">
+    <section>
+      <h2>الدخول إلى لوحة الإحصائيات</h2>
+      <p class="hint">أدخل رمز الإحصائيات (STATS_TOKEN — يضبطه مالك المتجر كسر في العامل). يُحفظ في الجلسة فقط ويُمسح بإغلاق التبويب، ولا يُكتب في أي كود. رمز واحد مشترك — ليس تسجيل دخول لكل مستخدم.</p>
+      <div id="authError" class="error" style="display:none"></div>
+      <input type="password" id="tokenInput" placeholder="رمز الإحصائيات" autocomplete="off" style="width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;font-size:15px">
+      <button id="tokenBtn" style="margin-top:10px;background:var(--navy);color:#fff;border:0;padding:10px 18px;border-radius:20px;cursor:pointer;font-size:15px">عرض الإحصائيات</button>
+    </section>
+  </div>
   <div id="content">
     <div class="empty"><div class="big">جارٍ تحميل الإحصائيات…</div></div>
   </div>
 </main>
-<footer>معادلة الطلب: النقاط = مرات الظهور في البحث + 2 × فتحات صفحة المنتج + 3 × ضغطات الشراء — نفس المعادلة في top20.py.</footer>
+<footer>معادلة الطلب: النقاط = مرات الظهور في البحث (محلي + مباشر، بلا تكرار داخل نفس البحث) + 2 × فتحات صفحة المنتج + 3 × ضغطات الشراء — نفس المعادلة في top20.py. النقاط مؤشر اهتمام وطلب فقط، ليست مبيعات فعلية.</footer>
 
 <script>
 (function () {
   "use strict";
   var WORKER_URL = "https://ishtryemta-live.ishtryemta.workers.dev";
   var DAYS = 7;
+  var TOKEN_KEY = "di_stats_token"; // sessionStorage فقط — يُمسح بإغلاق التبويب
+
+  function getToken() {
+    try { return sessionStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return ""; }
+  }
+  function setToken(t) {
+    try { sessionStorage.setItem(TOKEN_KEY, t); } catch (e) { /* تجاهل */ }
+  }
+  function clearToken() {
+    try { sessionStorage.removeItem(TOKEN_KEY); } catch (e) { /* تجاهل */ }
+  }
+  function showAuth(msg) {
+    document.getElementById("content").innerHTML = "";
+    document.getElementById("authBox").style.display = "block";
+    var err = document.getElementById("authError");
+    if (msg) { err.textContent = msg; err.style.display = "block"; }
+    else { err.style.display = "none"; }
+  }
+  function hideAuth() { document.getElementById("authBox").style.display = "none"; }
 
   /* نفس قاعدة is_tracked() في build.py — جوميا: jmia.io، نون: UTM، أمازون: مستبعد. */
   function isTracked(r) {
@@ -80,6 +108,40 @@
     return (p.retailers || []).some(function (r) {
       return r.store !== "amazon" && isTracked(r);
     });
+  }
+  /* حالة رابط كل متجر (نفس is_tracked) — للعرض لكل (منتج × متجر). */
+  function storeLinkStatus(p) {
+    var out = { noon: false, jumia: false };
+    (p.retailers || []).forEach(function (r) {
+      if (r.store === "noon" && isTracked(r)) out.noon = true;
+      if (r.store === "jumia" && isTracked(r)) out.jumia = true;
+    });
+    return out;
+  }
+  /* سبب الترتيب: المكوّن الأعلى وزنًا في النقاط (تعادل → ضغطات ثم فتحات ثم ظهور). */
+  function rankReason(d) {
+    var c = 3 * d.clicks, v = 2 * d.views, s = d.shown;
+    if (c >= v && c >= s && c > 0) return "الأعلى ضغطات شراء";
+    if (v >= s && v > 0) return "الأعلى فتحات صفحة";
+    if (s > 0) return "الأعلى ظهورًا في البحث";
+    return "—";
+  }
+  /* التوصية: المتجر بلا رابط والأعلى ظهورًا لهذا المنتج؛ التعادل يُحسم
+     بضغطات المتجر في النافذة، ثم جوميا (مسار JForce موجود). */
+  function recommendStore(d, totals) {
+    if (!d.product) return null;
+    var links = storeLinkStatus(d.product);
+    var cs = totals.clicksStore || { noon: 0, jumia: 0 };
+    var cands = [];
+    if (!links.noon) cands.push({ store: "noon", shown: d.noonShown || 0, clicks: cs.noon || 0 });
+    if (!links.jumia) cands.push({ store: "jumia", shown: d.jumiaShown || 0, clicks: cs.jumia || 0 });
+    if (!cands.length) return null;
+    cands.sort(function (a, b) {
+      if (b.shown !== a.shown) return b.shown - a.shown;
+      if (b.clicks !== a.clicks) return b.clicks - a.clicks;
+      return a.store === "jumia" ? -1 : 1;
+    });
+    return cands[0].store;
   }
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -118,18 +180,22 @@
     var demand = {};
     Object.keys(stats.topShown || {}).forEach(function (id) {
       var s = stats.topShown[id];
-      demand[id] = demand[id] || { id: id, shown: 0, views: 0, clicks: 0 };
+      demand[id] = demand[id] || { id: id, shown: 0, views: 0, clicks: 0, local: 0, live: 0, noonShown: 0, jumiaShown: 0 };
       demand[id].shown += s.n || 0;
+      demand[id].local += s.local || 0;
+      demand[id].live += s.live || 0;
+      demand[id].noonShown += s.noonShown || 0;
+      demand[id].jumiaShown += s.jumiaShown || 0;
     });
     Object.keys(stats.topViews || {}).forEach(function (id) {
-      demand[id] = demand[id] || { id: id, shown: 0, views: 0, clicks: 0 };
+      demand[id] = demand[id] || { id: id, shown: 0, views: 0, clicks: 0, local: 0, live: 0, noonShown: 0, jumiaShown: 0 };
       demand[id].views += stats.topViews[id] || 0;
     });
     Object.keys(stats.topClicksProduct || {}).forEach(function (key) {
       var parts = key.split(":");
       var id = parts.slice(1).join(":");
       if (!id) return;
-      demand[id] = demand[id] || { id: id, shown: 0, views: 0, clicks: 0 };
+      demand[id] = demand[id] || { id: id, shown: 0, views: 0, clicks: 0, local: 0, live: 0, noonShown: 0, jumiaShown: 0 };
       demand[id].clicks += stats.topClicksProduct[key] || 0;
     });
     var ranked = Object.keys(demand).map(function (id) {
@@ -145,6 +211,9 @@
     var cs = t.clicksStore || { noon: 0, jumia: 0, amazon: 0 };
 
     var html = "";
+    if (stats.from && stats.to) {
+      html += '<p class="hint" style="margin-top:0">النافذة: من ' + esc(stats.from) + ' إلى ' + esc(stats.to) + ' — أيام بتوقيت القاهرة (Africa/Cairo).</p>';
+    }
     html += '<div class="cards">' +
       '<div class="card"><div class="num">' + totalSearches + '</div><div class="lbl">عملية بحث</div></div>' +
       '<div class="card"><div class="num">' + totalClicks + '</div><div class="lbl">ضغطة شراء</div></div>' +
@@ -160,7 +229,7 @@
 
     /* أكثر عمليات البحث. */
     var searches = stats.topSearches || [];
-    html += '<section><h2>أكثر عمليات البحث</h2>';
+    html += '<section><h2>أكثر عمليات البحث</h2><p class="hint">تُعرض نصوص البحث المتكررة 3 مرات فأكثر فقط في النافذة (خصوصية).</p>';
     if (!searches.length) { html += '<p class="hint">لا توجد عمليات بحث في هذه الفترة.</p>'; }
     else {
       html += '<table><tr><th>نص البحث</th><th class="num">مرات</th></tr>';
@@ -173,20 +242,21 @@
 
     /* ترتيب المنتجات حسب الطلب. */
     html += '<section><h2>المنتجات حسب الطلب (أعلى 20)</h2>' +
-      '<p class="hint">النقاط = الظهور في البحث + 2 × فتحات الصفحة + 3 × ضغطات الشراء.</p>';
+      '<p class="hint">النقاط = الظهور في البحث (محلي + مباشر، بلا تكرار داخل نفس البحث) + 2 × فتحات الصفحة + 3 × ضغطات الشراء. حالة الرابط لكل متجر على حدة؛ التوصية = المتجر بلا رابط والأعلى ظهورًا لهذا المنتج.</p>';
     if (!ranked.length) { html += '<p class="hint">لا توجد منتجات في هذه الفترة.</p>'; }
     else {
-      html += '<table><tr><th>#</th><th>المنتج</th><th class="num">النقاط</th><th class="num">ظهور</th><th class="num">فتحات</th><th class="num">ضغطات</th><th>رابط أفلييت</th></tr>';
+      html += '<table><tr><th>#</th><th>المنتج</th><th class="num">النقاط</th><th class="num">ظهور</th><th class="num">فتحات</th><th class="num">ضغطات</th><th>سبب الترتيب</th><th>نون</th><th>جوميا</th><th>التوصية</th></tr>';
       ranked.slice(0, 20).forEach(function (d, i) {
         var name = d.product ? d.product.name : d.id;
-        var linkBadge = !d.product
-          ? '<span class="badge gray">غير موجود في الكتالوج</span>'
-          : hasTrackedLink(d.product)
-            ? '<span class="badge ok">رابط جاهز</span>'
-            : '<span class="badge warn">بلا رابط</span>';
+        var links = d.product ? storeLinkStatus(d.product) : { noon: false, jumia: false };
+        var noonBadge = links.noon ? '<span class="badge ok">✓ رابط</span>' : '<span class="badge warn">✗ بلا رابط</span>';
+        var jumiaBadge = links.jumia ? '<span class="badge ok">✓ رابط</span>' : '<span class="badge warn">✗ بلا رابط</span>';
+        var rec = recommendStore(d, t);
+        var recText = rec === "noon" ? "جهّز رابط نون" : rec === "jumia" ? "جهّز رابط جوميا" : "—";
+        var shownCell = d.shown + '<br><span style="font-size:11px;color:var(--muted)">محلي ' + (d.local || 0) + ' • مباشر ' + (d.live || 0) + '</span>';
         html += '<tr><td>' + (i + 1) + '</td><td>' + esc(name) + '</td><td class="num"><b>' + d.score + '</b></td>' +
-          '<td class="num">' + d.shown + '</td><td class="num">' + d.views + '</td><td class="num">' + d.clicks + '</td>' +
-          '<td>' + linkBadge + '</td></tr>';
+          '<td class="num">' + shownCell + '</td><td class="num">' + d.views + '</td><td class="num">' + d.clicks + '</td>' +
+          '<td>' + esc(rankReason(d)) + '</td><td>' + noonBadge + '</td><td>' + jumiaBadge + '</td><td>' + esc(recText) + '</td></tr>';
       });
       html += '</table>';
     }
@@ -194,14 +264,16 @@
 
     /* طلب مرتفع بلا رابط أفلييت. */
     html += '<section><h2>طلب مرتفع بلا رابط أفلييت — أولوية توليد الروابط</h2>' +
-      '<p class="hint">منتجات يبحث عنها العملاء ويفتحون صفحاتها، لكن لا يوجد لها رابط شراء متتبَّع — هذه أول ما يستحق جلب رابط jmia.io أو رابط نون له.</p>';
+      '<p class="hint">منتجات يبحث عنها العملاء ويفتحون صفحاتها، لكن لا يوجد لها رابط شراء متتبَّع — هذه أول ما يستحق جلب رابط jmia.io أو رابط نون له. قيد: JForce يسمح بـ 20 رابط جوميا جديدًا يوميًا — جهّز الأعلى نقاطًا أولًا.</p>';
     if (!noLink.length) { html += '<p class="hint">لا يوجد — كل المنتجات المطلوبة لها روابط جاهزة.</p>'; }
     else {
-      html += '<table><tr><th>#</th><th>المنتج</th><th class="num">النقاط</th><th class="num">ظهور</th><th class="num">فتحات</th><th class="num">ضغطات</th></tr>';
+      html += '<table><tr><th>#</th><th>المنتج</th><th class="num">النقاط</th><th class="num">ظهور</th><th class="num">فتحات</th><th class="num">ضغطات</th><th>التوصية</th></tr>';
       noLink.slice(0, 20).forEach(function (d, i) {
         var name = d.product ? d.product.name : d.id + ' (غير موجود في الكتالوج)';
+        var rec = recommendStore(d, t);
+        var recText = rec === "noon" ? "جهّز رابط نون" : rec === "jumia" ? "جهّز رابط جوميا" : "—";
         html += '<tr><td>' + (i + 1) + '</td><td>' + esc(name) + '</td><td class="num"><b>' + d.score + '</b></td>' +
-          '<td class="num">' + d.shown + '</td><td class="num">' + d.views + '</td><td class="num">' + d.clicks + '</td></tr>';
+          '<td class="num">' + d.shown + '</td><td class="num">' + d.views + '</td><td class="num">' + d.clicks + '</td><td>' + esc(recText) + '</td></tr>';
       });
       html += '</table>';
     }
@@ -212,11 +284,44 @@
     html += '<section><h2>حسب اليوم</h2>';
     if (!perDay.length) { html += '<p class="hint">لا توجد بيانات يومية في هذه الفترة.</p>'; }
     else {
-      html += '<table><tr><th>اليوم (UTC)</th><th class="num">بحث</th><th class="num">ضغطات</th><th class="num">فتحات</th></tr>';
+      html += '<table><tr><th>اليوم (القاهرة)</th><th class="num">بحث</th><th class="num">ضغطات</th><th class="num">فتحات</th></tr>';
       perDay.forEach(function (d) {
         html += '<tr><td>' + esc(d.date) + '</td><td class="num">' + d.searches + '</td><td class="num">' + d.clicks + '</td><td class="num">' + d.views + '</td></tr>';
       });
       html += '</table>';
+    }
+    html += '</section>';
+
+    /* مراقبة النظام (إدارة) — عدّادات تقريبية من ذاكرة العامل. */
+    var ops = stats.ops || null;
+    html += '<section><h2>مراقبة النظام (إدارة)</h2>';
+    if (!ops) { html += '<p class="hint">لا توجد عدّادات مراقبة في هذه النافذة بعد.</p>'; }
+    else {
+      html += '<p class="hint">عدّادات تقريبية (ذاكرة الـ isolate تُحفظ كل 10 دقائق) — تكشف الفيض أو تجاوز الحدود قبل أن تؤثر على الإحصائيات. حد الكتابة المجاني في KV هو 1000 كتابة/يوم للحساب كله.</p>';
+      html += '<table><tr><th>العدّاد</th><th class="num">القيمة</th></tr>' +
+        '<tr><td>أحداث مسجّلة</td><td class="num">' + (ops.recorded || 0) + '</td></tr>' +
+        '<tr><td>أحداث مرفوضة (شكل فاسد)</td><td class="num">' + (ops.rejected || 0) + '</td></tr>' +
+        '<tr><td>JSON فاسد</td><td class="num">' + (ops.invalidJson || 0) + '</td></tr>' +
+        '<tr><td>جسم أكبر من الحد</td><td class="num">' + (ops.tooLarge || 0) + '</td></tr>' +
+        '<tr><td>مرفوضة بحد المعدل (429)</td><td class="num">' + (ops.rateLimited || 0) + '</td></tr>' +
+        '<tr><td>أخطاء كتابة KV</td><td class="num">' + (ops.kvErrors || 0) + '</td></tr>' +
+        '<tr><td>نصوص بحث شخصية أُسقطت</td><td class="num">' + (ops.personalDropped || 0) + '</td></tr>' +
+        '</table>';
+    }
+    html += '</section>';
+
+    /* اهتمام بالنتائج المباشرة بلا مطابقة كتالوج (مستوى المتجر فقط). */
+    var ls2 = stats.topLiveStore || {};
+    var lsTotal = (ls2.noon || 0) + (ls2.jumia || 0) + (ls2.amazon || 0);
+    html += '<section><h2>اهتمام بنتائج مباشرة بلا مطابقة كتالوج</h2>' +
+      '<p class="hint">نتائج مباشرة ظهرت ولم تُطابق أي منتج في الكتالوج — اهتمام على مستوى المتجر فقط، لا على منتج معيّن.</p>';
+    if (!lsTotal) { html += '<p class="hint">لا توجد نتائج من هذا النوع في هذه الفترة.</p>'; }
+    else {
+      html += '<div class="store-row">' +
+        '<div class="store-box"><div class="num">' + (ls2.noon || 0) + '</div><div class="lbl">نون</div></div>' +
+        '<div class="store-box"><div class="num">' + (ls2.jumia || 0) + '</div><div class="lbl">جوميا</div></div>' +
+        '<div class="store-box"><div class="num">' + (ls2.amazon || 0) + '</div><div class="lbl">أمازون</div></div>' +
+        '</div>';
     }
     html += '</section>';
 
@@ -225,10 +330,18 @@
 
   function load() {
     document.getElementById("errorBox").innerHTML = "";
+    var token = getToken();
+    if (!token) { showAuth(""); return; }
+    hideAuth();
     document.getElementById("content").innerHTML =
       '<div class="empty"><div class="big">جارٍ تحميل الإحصائيات…</div></div>';
-    var statsP = fetch(WORKER_URL + "/stats?days=" + DAYS)
-      .then(function (r) { if (!r.ok) throw new Error("stats HTTP " + r.status); return r.json(); });
+    var statsP = fetch(WORKER_URL + "/stats?days=" + DAYS, { headers: { "Authorization": "Bearer " + token } })
+      .then(function (r) {
+        if (r.status === 401) { clearToken(); showAuth("الرمز غير صحيح — أعد إدخاله."); throw new Error("unauthorized"); }
+        if (r.status === 503) throw new Error("الإحصائيات غير مهيأة بعد (STATS_TOKEN أو ANALYTICS_KV) — راجع خطوات الإعداد في ROUND2.md.");
+        if (!r.ok) throw new Error("stats HTTP " + r.status);
+        return r.json();
+      });
     var productsP = fetch("products.json")
       .then(function (r) { if (!r.ok) throw new Error("products.json HTTP " + r.status); return r.json(); })
       .then(function (j) { return j.products || []; })
@@ -240,10 +353,22 @@
     Promise.all([statsP, productsP]).then(function (res) {
       render(res[0], res[1]);
     }).catch(function (e) {
+      if (e.message === "unauthorized") return; // نموذج الرمز ظاهر أصلًا
       document.getElementById("content").innerHTML = emptyState();
       showError("تعذّر تحميل الإحصائيات: " + e.message + " — تأكد أن العامل منشور وأن الاتصال يعمل، ثم أعد تحميل الصفحة.");
     });
   }
+
+  document.getElementById("tokenBtn").addEventListener("click", function () {
+    var t = document.getElementById("tokenInput").value.trim();
+    if (!t) { showAuth("أدخل الرمز أولًا."); return; }
+    setToken(t);
+    document.getElementById("tokenInput").value = "";
+    load();
+  });
+  document.getElementById("tokenInput").addEventListener("keydown", function (e) {
+    if (e.key === "Enter") document.getElementById("tokenBtn").click();
+  });
 
   document.getElementById("rangeBtns").addEventListener("click", function (e) {
     var b = e.target.closest ? e.target.closest("button[data-days]") : null;
