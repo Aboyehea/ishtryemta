@@ -18695,6 +18695,70 @@
           "deep_link_todo": false
         }
       ]
+    },
+    {
+      "category": "phones",
+      "drop": false,
+      "id": "tecno-spark-go-3-4g-4gb-64gb-black",
+      "image": "https://media-cdn.bnn.in.th/589222/tecno-smartphone-spark-go3-464gb-ink-black-01-square_medium.jpg",
+      "name": "تكنو سبارك جو 3 (4G) — 4 جيجا رام + 64 جيجا — أسود",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-06",
+          "price": 7135,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/tecno-spark-go-3-dual-sim-4g-64gb4gb-ink-black-135009109.html"
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-06",
+          "price": 7230,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/spark-go-3-dual-sim-ink-black-4gb-ram-64gb-4g-middle-east-version/N70372335V/p/?o=d6a60a15ac89c0bb"
+        }
+      ],
+      "spec": "شاشة 6.74 بوصة 120Hz • معالج Unisoc T7250 • كاميرا 13 ميجابكسل • بطارية 5000 مللي أمبير • مقاومة IP64 • أندرويد 15",
+      "verdict": "buy",
+      "verdict_reason": "أرخص سعر دلوقتي 7,135 جنيه على جوميا — أقل من سعره الرسمي 10,000 جنيه، ونون بتبيعه بـ 7,230 جنيه. الكمية قربت تخلص."
+    },
+    {
+      "category": "kitchen",
+      "drop": false,
+      "id": "black-decker-airfryer-saf80w-b5-8l",
+      "image": "https://eg-rv.homzmart.net/catalog/product/g/a/gasbrsa61756-2.jpg",
+      "name": "قلاية بلاك أند ديكر الهوائية SAF80W-B5 — 8 لتر، 1700 وات",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-06",
+          "price": 5403,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-saf80w-b5-black-134006960.html"
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-06",
+          "price": 5549,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/air-fryer-1700w-8l-large-capacity-digital-touch-control-7-preset-functions-adjustable-temperature-80-200-c-timer-rapid-air-convection-removable-crisper-plate-8-l-1700-w-saf80w-b5-black/N70125692V/p/?o=b460627adb77c89e"
+        }
+      ],
+      "spec": "سعة 8 لتر • 1700 وات • تحكم ديجيتال باللمس • 7 برامج جاهزة • حرارة 80-200° • نافذة شفافة ولمبة داخلية",
+      "verdict": "buy",
+      "verdict_reason": "أرخص سعر دلوقتي 5,403 جنيه على جوميا — أقل من سعره الرسمي 6,999 جنيه، ونون بتبيعه بـ 5,549 جنيه. سعر ممتاز لقلاية 8 لتر عائلية."
     }
   ]
 }
