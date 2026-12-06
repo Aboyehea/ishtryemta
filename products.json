@@ -11915,7 +11915,7 @@
   },
   {
    "category": "audio",
-   "drop": false,
+   "drop": true,
    "id": "soundcore-by-anker-q20i-hybrid-active-noise",
    "image": "https://f.nooncdn.com/p/pzsku/Z51113759957065E6E574Z/45/_/1780466861/89ed7cca-d3e5-47a2-b04e-c0888db7938c.jpg",
    "name": "سماعات أنكر ساوندكور Q20i بلوتوث فوق الأذن بعزل ضوضاء — أزرق",
@@ -11925,7 +11925,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-06",
-     "price": 3622.1,
+     "price": 3490,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/soundcore-by-anker-q20i-hybrid-active-noise-cancelling-foldable-headphones-wireless-over-ear-bluetooth-40h-long-anc-playtime-hi-res-audio-big-bass-customize-via-an-app-transparency-mode-blue/N53421113A/p/"
@@ -11933,7 +11933,7 @@
    ],
    "spec": "سماعات رأس لاسلكية • إلغاء ضوضاء هجين • 40 ساعة تشغيل • أزرق",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 3,622.1 جنيه"
+   "verdict_reason": "نزل من 3,622.1 لـ 3,490 — وفّرت 132.1 جنيه"
   },
   {
    "category": "audio",
@@ -11981,7 +11981,7 @@
   },
   {
    "category": "audio",
-   "drop": true,
+   "drop": false,
    "id": "wh-ch720-noise-cancelling-wireless-headphones-2",
    "image": "https://f.nooncdn.com/p/pzsku/Z8B4B9234943879BE7B07Z/45/_/1780466857/d06c2579-d7f2-44a8-bdc0-ec91956a7211.jpg",
    "name": "سماعات سوني WH-CH720 بلوتوث بعزل ضوضاء — أسود",
@@ -11991,7 +11991,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-06",
-     "price": 5249,
+     "price": 5250,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/wh-ch720-noise-cancelling-wireless-headphones-bluetooth-over-the-ear-with-mic-for-phone-call-black-black/N53391621A/p/"
@@ -11999,7 +11999,7 @@
    ],
    "spec": "سماعات رأس لاسلكية • إلغاء ضوضاء • ميكروفون للمكالمات • أسود",
    "verdict": "buy",
-   "verdict_reason": "نزل من 5,250 لـ 5,249 — وفّرت 1 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 5,250 جنيه"
   },
   {
    "category": "watches",
