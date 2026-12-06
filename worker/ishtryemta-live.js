@@ -2,7 +2,7 @@
 // GET /search?q=...  -> live product results from Jumia (+ Noon when reachable)
 // GET /go?store=jumia&url=<product-url> -> 302 to the harvested JForce deep link; 404 when none was harvested (never a plain Jumia URL — zero commission).
 // POST /event -> record one anonymous demand-intel event (analytics.js) — R2: sharded ANALYTICS_KV, rate-limited, kill-switch
-// GET /stats?days=N -> aggregated demand stats for stats.html / top20.py — R2: Bearer STATS_TOKEN, Cairo days
+// GET /stats?days=N -> aggregated demand stats for stats.html / top20.py — R2: Bearer STATS_TOKEN, Cairo days — R3: bulk reads (~90 KV ops for 30 days)
 // GET / -> status JSON
 // The store (aboyehea.github.io/ishtryemta) calls /search when the local catalog has few/no hits,
 // so no visitor search ever ends empty. Affiliate links for catalog products stay pre-generated;
@@ -34,6 +34,17 @@ const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods
 //  4) حد معدل عام بلا IP (60 حدثًا/دقيقة لكل isolate) + مفتاح إيقاف
 //     di:kill + عدّادات مراقبة تُحفظ في di:ops:<date>.
 //  5) العرض اليومي بتوقيت القاهرة (Africa/Cairo)؛ التخزين يبقى UTC.
+// R3 (2026-12-07) — قراءة جماعية (bulk reads) في /stats: بدل get منفصل
+//     لكل مفتاح (حتى ~5,760 عملية في استدعاء واحد لنافذة 30 يومًا — فوق
+//     حد الـ 1,000 عملية/استدعاء)، تُقرأ المفاتيح بدفعات 100 عبر
+//     kv.get(array, 'json') — كل دفعة تُحتسب عملية واحدة. نافذة 30 يومًا
+//     كاملة تكلف ~90 عملية بدل ~5,800. لا cron ولا D1 ولا rollup ولا أي
+//     بنية جديدة — نفس الـ namespace ونفس المفاتيح ونفس التجميع.
+//     المصدر: developers.cloudflare.com/kv/api/read-key-value-pairs
+//     (محدَّثة 2026-12-01، جُلبت 2026-12-06): «get(keys) — Max: 100 keys»
+//     و«bulk read operations ... count as a single operation against the
+//     1,000 operation limit». كل مفتاح داخل الدفعة ما زال يُحسب قراءة
+//     ضمن حد الـ 100K قراءة/يوم — القراءات لا العمليات هي ما يُحسب هنا.
 // حدود مجانية موثقة (TESTS_R2.md): KV ‏100K قراءة/يوم، 1K كتابة/يوم،
 // كتابة واحدة/ثانية لنفس المفتاح — القيد الحقيقي هو الـ 1K كتابة/يوم.
 const DI_PREFIX = 'di:day:';
@@ -48,6 +59,8 @@ const DI_OPS_PREFIX = 'di:ops:';
 const DI_TOP_SEARCHES_MIN = 3; // عتبة عرض نص بحث في التقارير (R2 — خصوصية)
 const DI_RATE_LIMIT_PER_MINUTE = 60; // حد عام لكل isolate، بلا أي أثر IP
 const DI_OPS_FLUSH_MS = 10 * 60 * 1000; // حفظ عدّادات المراقبة كل 10 دقائق كحد أقصى
+const DI_BULK_GET_MAX_KEYS = 100; // حد Cloudflare للقراءة الجماعية: 100 مفتاح لكل get (أكثر من ذلك = 400)
+const DI_STATS_OPS_BUDGET = 950; // سقف دفاعي لعمليات KV في استدعاء /stats واحد (الحد الرسمي 1,000؛ هامش 50)
 // --- DEMAND INTEL END ---
 
 // Noon affiliate tracking — VERIFIED live 2026-12-05 01:24: identical on every
@@ -431,6 +444,33 @@ async function diRecord(env, evt) {
   await kv.put(key, JSON.stringify(doc), { expirationTtl: DI_TTL_SECONDS });
 }
 
+/* قراءة جماعية (R3 — Cloudflare KV bulk reads، أبريل 2025):
+   kv.get(arrayOfKeys, 'json') يقرأ حتى 100 مفتاح في عملية KV واحدة
+   (المصدر الرسمي: kv/api/read-key-value-pairs، محدَّثة 2026-12-01:
+   «get(keys) — Max: 100 keys» و«bulk read operations ... count as a
+   single operation against the 1,000 operation limit»). تُرجع Map من
+   المفتاح إلى القيمة المحلَّلة (أو null للمفتاح الغائب). كل مفتاح داخل
+   الدفعة ما زال يُحسب قراءة ضمن حد الـ 100K قراءة/يوم — الدفعات
+   توفر عمليات الاستدعاء لا القراءات. تُجمع كل دفعة فور قراءتها
+   (ذاكرة قصوى = دفعة واحدة ≈ 100 مستند) بدل تجميع كل النافذة.
+   Miniflare يدعمها منذ 4.20250321.1 (PR #8623) — اختبار wrangler
+   المحلي يغطيها. تجاوز 100 مفتاح في دفعة واحدة يرد 400 من KV. */
+async function diBulkGetDocs(kv, keys) {
+  const out = new Map();
+  for (let i = 0; i < keys.length; i += DI_BULK_GET_MAX_KEYS) {
+    const chunk = keys.slice(i, i + DI_BULK_GET_MAX_KEYS);
+    const m = await kv.get(chunk, 'json');
+    if (m && typeof m.entries === 'function') {
+      for (const [k, v] of m.entries()) out.set(k, v);
+    } else if (m && typeof m === 'object') {
+      for (const k of chunk) out.set(k, m[k] == null ? null : m[k]);
+    } else {
+      throw new Error('bulk get returned unexpected type');
+    }
+  }
+  return out;
+}
+
 async function diStats(env, days) {
   // النافذة = آخر N أيام بتوقيت القاهرة. يوم القاهرة يبدأ 22:00 UTC
   // (شتاءً، +2) أو 21:00 UTC (صيفًا، +3)، فيوم قاهرة واحد يمتد على
@@ -439,6 +479,11 @@ async function diStats(env, days) {
   // ≤ 24×8 = 192 مفتاحًا، أي استدعاء list واحد) بدل سرد كل البادئة
   // (90 يومًا × 24 × 8 ≈ 17 ألف مفتاح). كل list يُحتسب ضمن حد
   // الـ 1000 سرد/يوم في الخطة المجانية — انظر TESTS_R2.md.
+  // R3 — القراءة على مرحلتين: (1) جمع أسماء المفاتيح فقط من السرد،
+  // (2) قراءة جماعية بدفعات 100 عبر diBulkGetDocs. نافذة 30 يومًا
+  // كاملة ≈ 31 list + 58 دفعة جماعية + 1 قراءة ops = ~90 عملية،
+  // بدل ~5,800 عملية في R2 (31 list + حتى 5,760 get منفصل) — فوق
+  // حد الـ 1,000 عملية/استدعاء. لا rollup ولا cron ولا كتابة إضافية.
   const now = new Date();
   const wantedCairo = new Set();
   for (let i = 0; i < days; i++) {
@@ -454,6 +499,7 @@ async function diStats(env, days) {
   const perDay = {};
   let listCalls = 0;
   const keyRe = /^di:day:(\d{4}-\d{2}-\d{2}):(\d{2})(?::s\d+)?$/;
+  const names = [];
   for (const d of [...utcDates].sort()) {
     let cursor = undefined;
     let pages = 0;
@@ -466,40 +512,54 @@ async function diStats(env, days) {
         const hourStart = new Date(m[1] + 'T' + m[2] + ':00:00.000Z');
         const cairoDay = diCairoDate(hourStart);
         if (!wantedCairo.has(cairoDay)) continue;
-        const doc = await kv.get(k.name, 'json');
-        if (!doc || typeof doc !== 'object') continue;
-        const day = perDay[cairoDay] || (perDay[cairoDay] = { date: cairoDay, searches: 0, clicks: 0, views: 0 });
-        let daySearches = 0, dayClicks = 0, dayViews = 0;
-        for (const [q, n] of Object.entries(doc.searches || {})) { searches[q] = (searches[q] || 0) + n; daySearches += n; }
-        for (const [id, e] of Object.entries(doc.shown || {})) {
-          const t = shown[id] || (shown[id] = { n: 0, local: 0, live: 0, tracked: 0, buy: 0, noonShown: 0, noonTracked: 0, jumiaShown: 0, jumiaTracked: 0 });
-          t.n += e.n || 0; t.local += e.local || 0; t.live += e.live || 0; t.tracked += e.tracked || 0; t.buy += e.buy || 0;
-          t.noonShown += e.noonShown || 0; t.noonTracked += e.noonTracked || 0;
-          t.jumiaShown += e.jumiaShown || 0; t.jumiaTracked += e.jumiaTracked || 0;
-        }
-        for (const [kk, e] of Object.entries(doc.liveShown || {})) {
-          const t = liveShown[kk] || (liveShown[kk] = { n: 0, tracked: 0 });
-          t.n += e.n || 0; t.tracked += e.tracked || 0;
-        }
-        for (const [s, n] of Object.entries(doc.liveStore || {})) {
-          if (liveStore[s] == null) liveStore[s] = 0;
-          liveStore[s] += n;
-        }
-        for (const [s, n] of Object.entries(doc.clicksStore || {})) {
-          if (totals.clicksStore[s] != null) totals.clicksStore[s] += n;
-          dayClicks += n;
-        }
-        for (const [kk, n] of Object.entries(doc.clicksProduct || {})) { clicksProduct[kk] = (clicksProduct[kk] || 0) + n; }
-        for (const [id, n] of Object.entries(doc.views || {})) { views[id] = (views[id] || 0) + n; dayViews += n; }
-        for (const [s, n] of Object.entries(doc.linkSearch || {})) {
-          if (totals.linkSearch[s] != null) totals.linkSearch[s] += n;
-        }
-        totals.searchEvents += daySearches; totals.views += dayViews;
-        day.searches += daySearches; day.clicks += dayClicks; day.views += dayViews;
+        names.push({ name: k.name, cairoDay });
       }
       cursor = listed.list_complete ? undefined : listed.cursor;
       pages++;
     } while (cursor && pages < 2);
+  }
+  // سقف دفاعي (R3): لو كبرت الأجزاء يومًا ما (مثلًا DI_SHARDS=128 ←
+  // حتى 92,160 مفتاحًا ← 922 دفعة)، يرفض الاستدعاء نظيفًا بـ
+  // stats_too_large بدل الفشل في منتصف القراءة عند حد العمليات.
+  // بالقيم الحالية السقف لا يُبلغ أبدًا (30 يومًا ≈ 90 عملية).
+  const bulkCalls = Math.ceil(names.length / DI_BULK_GET_MAX_KEYS);
+  const kvOps = listCalls + bulkCalls + 1; // +1 = قراءة مستندات ops الجماعية في diReadOps
+  if (kvOps > DI_STATS_OPS_BUDGET) throw new Error('stats_too_large');
+  for (let i = 0; i < names.length; i += DI_BULK_GET_MAX_KEYS) {
+    const slice = names.slice(i, i + DI_BULK_GET_MAX_KEYS);
+    const docs = await diBulkGetDocs(kv, slice.map((n) => n.name));
+    for (const nm of slice) {
+      const doc = docs.get(nm.name);
+      if (!doc || typeof doc !== 'object') continue;
+      const day = perDay[nm.cairoDay] || (perDay[nm.cairoDay] = { date: nm.cairoDay, searches: 0, clicks: 0, views: 0 });
+      let daySearches = 0, dayClicks = 0, dayViews = 0;
+      for (const [q, n] of Object.entries(doc.searches || {})) { searches[q] = (searches[q] || 0) + n; daySearches += n; }
+      for (const [id, e] of Object.entries(doc.shown || {})) {
+        const t = shown[id] || (shown[id] = { n: 0, local: 0, live: 0, tracked: 0, buy: 0, noonShown: 0, noonTracked: 0, jumiaShown: 0, jumiaTracked: 0 });
+        t.n += e.n || 0; t.local += e.local || 0; t.live += e.live || 0; t.tracked += e.tracked || 0; t.buy += e.buy || 0;
+        t.noonShown += e.noonShown || 0; t.noonTracked += e.noonTracked || 0;
+        t.jumiaShown += e.jumiaShown || 0; t.jumiaTracked += e.jumiaTracked || 0;
+      }
+      for (const [kk, e] of Object.entries(doc.liveShown || {})) {
+        const t = liveShown[kk] || (liveShown[kk] = { n: 0, tracked: 0 });
+        t.n += e.n || 0; t.tracked += e.tracked || 0;
+      }
+      for (const [s, n] of Object.entries(doc.liveStore || {})) {
+        if (liveStore[s] == null) liveStore[s] = 0;
+        liveStore[s] += n;
+      }
+      for (const [s, n] of Object.entries(doc.clicksStore || {})) {
+        if (totals.clicksStore[s] != null) totals.clicksStore[s] += n;
+        dayClicks += n;
+      }
+      for (const [kk, n] of Object.entries(doc.clicksProduct || {})) { clicksProduct[kk] = (clicksProduct[kk] || 0) + n; }
+      for (const [id, n] of Object.entries(doc.views || {})) { views[id] = (views[id] || 0) + n; dayViews += n; }
+      for (const [s, n] of Object.entries(doc.linkSearch || {})) {
+        if (totals.linkSearch[s] != null) totals.linkSearch[s] += n;
+      }
+      totals.searchEvents += daySearches; totals.views += dayViews;
+      day.searches += daySearches; day.clicks += dayClicks; day.views += dayViews;
+    }
   }
   // الخصوصية (R2): نص بحث لا يُعرض إلا إن تكرر 3 مرات فأكثر في النافذة.
   const topSearches = Object.entries(searches)
@@ -522,6 +582,9 @@ async function diStats(env, days) {
     topViews: views,
     perDay: Object.values(perDay).sort((a, b) => (a.date < b.date ? -1 : 1)),
     listCalls,
+    bulkCalls,
+    keysRead: names.length,
+    kvOps, // مجموع عمليات KV في هذا الاستدعاء (list + bulk + قراءة ops) — يجب أن يبقى < 1,000
   };
 }
 
@@ -585,19 +648,24 @@ async function diFlushOps(env) {
   }
 }
 
-/* قراءة عدّادات المراقبة لنافذة الأيام (للعرض في /stats — قسم الإدارة). */
+/* قراءة عدّادات المراقبة لنافذة الأيام (للعرض في /stats — قسم الإدارة).
+   R3: قراءة جماعية واحدة (حتى 30 مفتاحًا = عملية واحدة) بدل get
+   منفصل لكل يوم — توفر حتى 29 عملية في استدعاء /stats لنافذة 30 يومًا. */
 async function diReadOps(env, days) {
   const kv = env.ANALYTICS_KV;
   const out = { recorded: 0, rejected: 0, invalidJson: 0, tooLarge: 0, rateLimited: 0, kvErrors: 0, personalDropped: 0 };
   if (!kv) return out;
   const now = new Date();
+  const keys = [];
   for (let i = 0; i < days; i++) {
-    const d = new Date(now.getTime() - i * 86400000).toISOString().slice(0, 10);
-    try {
-      const doc = await kv.get(DI_OPS_PREFIX + d, 'json');
-      if (!doc) continue;
-      for (const f of Object.keys(out)) out[f] += doc[f] || 0;
-    } catch (e) { /* تجاهل */ }
+    keys.push(DI_OPS_PREFIX + new Date(now.getTime() - i * 86400000).toISOString().slice(0, 10));
+  }
+  let docs = null;
+  try { docs = await diBulkGetDocs(kv, keys); } catch (e) { /* فشل القراءة — أعد أصفارًا؛ لا تكسر /stats */ }
+  if (!docs) return out;
+  for (const doc of docs.values()) {
+    if (!doc) continue;
+    for (const f of Object.keys(out)) out[f] += doc[f] || 0;
   }
   return out;
 }
@@ -1310,6 +1378,7 @@ export default {
     // R2: يتطلب Authorization: Bearer <STATS_TOKEN> (سر Worker يضبطه
     // المالك). عدّادات فقط؛ نصوص البحث النادرة (أقل من 3 مرات) تُحذف.
     // الأيام بتوقيت القاهرة. بلا cache. يشمل قسم ops للمراقبة.
+    // R3: قراءة جماعية — نافذة 30 يومًا ≈ 90 عملية KV (انظر diStats).
     if (u.pathname === '/stats' && request.method === 'GET') {
       if (!env.ANALYTICS_KV) return json({ error: 'analytics_not_configured' }, 503);
       const auth = diStatsAuthorized(request, env);
@@ -1318,7 +1387,18 @@ export default {
       let days = parseInt(u.searchParams.get('days') || '7', 10);
       if (!days || days < 1) days = 7;
       if (days > DI_MAX_DAYS) days = DI_MAX_DAYS;
-      const data = await diStats(env, days);
+      let data;
+      try {
+        data = await diStats(env, days);
+      } catch (e) {
+        // السقف الدفاعي (R3): نافذة تكلف أكثر من 950 عملية KV — ترفض
+        // نظيفًا بـ 503 بدل الفشل في منتصف القراءة. بالقيم الحالية
+        // لا يحدث أبدًا (30 يومًا ≈ 90 عملية).
+        if (e && e.message === 'stats_too_large') {
+          return json({ error: 'stats_too_large', message: 'window too large for the KV operation budget; use fewer days' }, 503);
+        }
+        throw e;
+      }
       data.ops = await diReadOps(env, days);
       return new Response(JSON.stringify(data), {
         status: 200,
