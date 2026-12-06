@@ -223,6 +223,10 @@
   {
    "date": "2026-12-05",
    "lowest": 14799
+  },
+  {
+   "date": "2026-12-06",
+   "lowest": 14999.0
   }
  ],
  "panasonic-vacuum": [
@@ -385,6 +389,10 @@
   {
    "date": "2026-12-05",
    "lowest": 1640
+  },
+  {
+   "date": "2026-12-06",
+   "lowest": 1750
   }
  ],
  "sony-dualsense-ps5-white": [
