@@ -2137,12 +2137,20 @@
   {
    "date": "2026-12-05",
    "lowest": 74800
+  },
+  {
+   "date": "2026-12-06",
+   "lowest": 57600
   }
  ],
  "lenovo-ideapad-slim3-15irh10-core-i5-13420h-8gb-512gb": [
   {
    "date": "2026-12-05",
    "lowest": 34788.0
+  },
+  {
+   "date": "2026-12-06",
+   "lowest": 34777
   }
  ],
  "lenovo-ideapad-slim-3-15irh8-core-i5-13420h-8gb-512gb": [
