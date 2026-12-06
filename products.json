@@ -4204,7 +4204,7 @@
     },
     {
       "category": "shoes",
-      "drop": false,
+      "drop": true,
       "id": "nike-run-defy-women-hm9593-002",
       "image": "https://sportsmallegypt.com/cdn/shop/files/download_2_00362bfa-ed2d-4fbb-a3ec-4d2c62e9eb60.webp?v=1760793160",
       "name": "حذاء نايك ران ديفاي حريمي — HM9593-002",
@@ -4224,7 +4224,7 @@
           "custom_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 3065,
+          "price": 2990,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/run-defy/Z00159AEF20EB02C00AB0Z/p/?o=f431dbf741668dac"
@@ -4232,7 +4232,7 @@
       ],
       "spec": "حذاء جري حريمي • HM9593-002",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 3,065 جنيه"
+      "verdict_reason": "نزل من 3,065 لـ 2,990 — وفّرت 75 جنيه"
     },
     {
       "category": "bags",
