@@ -4777,18 +4777,30 @@
     {
       "date": "2026-12-05",
       "lowest": 569.6
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 566.9
     }
   ],
   "10000-mah-22-5w-led-display-battery-status-monitoring-power": [
     {
       "date": "2026-12-05",
       "lowest": 690.45
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 688
     }
   ],
   "10000-mah-pbf12-pro-led-fast-charging-power-bank-10000mah-22": [
     {
       "date": "2026-12-05",
       "lowest": 699
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 691.15
     }
   ],
   "10000-mah-power-bank-10-000mah-20w-pd-usb-c-22-5w-usb-a-port": [
