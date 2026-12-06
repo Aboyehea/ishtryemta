@@ -6167,7 +6167,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "redmi-17-4g-4gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z5DC229C6ED41D10F9120Z/45/_/1788179561/74587f13-1d7d-4a44-a3cf-311be54544d6.jpg",
    "name": "ريدمي 17 (4G) — 4 جيجا رام + 256 جيجا — أسود",
@@ -6176,8 +6176,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-black-4gb-ram-256gb-4g-middle-east-version/N70431089V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
-     "price": 11100.0,
+     "last_checked": "2026-12-06",
+     "price": 11000,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-black-4gb-ram-256gb-4g-middle-east-version/N70431089V/p/"
@@ -6186,7 +6186,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-black-4gb-ram-256gb-4g-with-free-xiaomi-power-bank-lite-10-000-mah-22-5w-fast-charging-color-of-gift-may-vary/N70431086V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-06",
      "price": 13164.0,
      "stale": false,
      "store": "noon",
@@ -6195,11 +6195,11 @@
    ],
    "spec": "شريحتين • 4G • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 11,100 جنيه."
+   "verdict_reason": "نزل من 11,100 لـ 11,000 — وفّرت 100 جنيه"
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "redmi-15c-4g-8gb-256gb-blue",
    "image": "https://f.nooncdn.com/p/pzsku/ZE1D06D5FB91632F9180FZ/45/_/1780466852/1695d33c-9ad1-4bdb-bf11-936a828010b8.jpg",
    "name": "ريدمي 15C (4G) — 8 جيجا رام + 256 جيجا — أزرق فاتح",
@@ -6208,8 +6208,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-15c-dual-sim-moonlight-blue-8gb-ram-256gb-4g-middle-east-version/N70210287V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
-     "price": 12325,
+     "last_checked": "2026-12-06",
+     "price": 12556,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-15c-dual-sim-moonlight-blue-8gb-ram-256gb-4g-middle-east-version/N70210287V/p/"
@@ -6217,7 +6217,7 @@
    ],
    "spec": "شريحتين • 4G • أزرق فاتح",
    "verdict": "buy",
-   "verdict_reason": "نزل من 12,326 لـ 12,325 — وفّرت 1 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 12,556 جنيه"
   },
   {
    "category": "phones",
@@ -6230,7 +6230,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-black-6gb-ram-256gb-4g-middle-east-version/N70431090V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-06",
      "price": 12599.0,
      "stale": false,
      "store": "noon",
@@ -6252,7 +6252,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-deep-blue-6gb-ram-256gb-4g-middle-east-version/N70431147V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-06",
      "price": 12999.0,
      "stale": false,
      "store": "noon",
@@ -6274,7 +6274,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-lotus-purple-6gb-ram-256gb-4g-middle-east-version/N70431092V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-06",
      "price": 13136.0,
      "stale": false,
      "store": "noon",
@@ -6296,7 +6296,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-17-dual-sim-4g-sky-teal-6gb-ram-256gb-with-free-buds-8-active-color-of-gift-may-vary-middle-east-version/N72469322V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-06",
      "price": 16999.0,
      "stale": false,
      "store": "noon",
