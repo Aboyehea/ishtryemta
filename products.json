@@ -133,8 +133,8 @@
           "affiliate_url": "https://jmia.io/1hUzHuf",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 17800,
+          "last_checked": "2026-12-06",
+          "price": 19000,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/ar/redmi-note-15-dual-sim-4g-8gb-256gb-glacier-blue-xiaomi-mpg3968142.html"
@@ -151,7 +151,7 @@
       ],
       "spec": "النسخة الـ 4G • الألوان المتاحة حسب البائع",
       "verdict": "wait",
-      "verdict_reason": "جوميا أرخص سعر حالي 17,800 جنيه"
+      "verdict_reason": "جوميا أرخص سعر حالي 19,000 جنيه"
     },
     {
       "category": "phones",
@@ -173,7 +173,7 @@
           "affiliate_url": "https://jmia.io/8qjyMLC",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 16750,
           "stale": false,
           "store": "jumia",
@@ -183,7 +183,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-gray-8gb-ram-256gb-middle-east-version/N70214274V/p/?o=dc70b4c5afeb136c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 16699,
           "stale": false,
           "store": "noon",
@@ -214,7 +214,7 @@
           "affiliate_url": "https://jmia.io/rqXbuYA",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 20416,
           "stale": false,
           "store": "jumia",
@@ -236,7 +236,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 17999,
           "stale": false,
           "store": "jumia",
@@ -255,7 +255,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/?o=fe1244a5601ce9cb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 16900,
           "stale": false,
           "store": "noon",
@@ -277,7 +277,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": false,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 13737,
           "stale": false,
           "store": "jumia",
@@ -287,8 +287,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?o=e0a7f856414fd16d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 18476,
+          "last_checked": "2026-12-06",
+          "price": 19999,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?o=e0a7f856414fd16d"
@@ -296,11 +296,11 @@
       ],
       "spec": "نسخة 4G • شاشة 120 هرتز",
       "verdict": "wait",
-      "verdict_reason": "السعر طلع لـ 18,476 على نون، وجوميا غير متوفر — استنى نزول"
+      "verdict_reason": "السعر طلع من 18,476 لـ 19,999 — استنى نزول"
     },
     {
       "category": "phones",
-      "drop": false,
+      "drop": true,
       "id": "redmi-17-5g",
       "image": "https://i05.appmifile.com/120_item_it/05/08/2026/96bd0fe82a2f1eed06470c1dbfb523d0.png?thumb=1&q=85",
       "name": "ريدمي 17 (5G) — 6 جيجا رام + 256 جيجا",
@@ -309,7 +309,7 @@
           "affiliate_url": "https://jmia.io/nEtIgGC",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "price": 14666,
           "stale": false,
           "store": "jumia",
@@ -327,8 +327,8 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-black-middle-east-version/N70437687V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 14758,
+          "last_checked": "2026-12-06",
+          "price": 14418,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-black-middle-east-version/N70437687V/p/"
@@ -336,7 +336,7 @@
       ],
       "spec": "أرخص 5G في القايمة • بطارية 5,160 مللي أمبير",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر حالي على جوميا 14,666"
+      "verdict_reason": "نزل من 14,666 لـ 14,418 — وفّرت 248 جنيه"
     },
     {
       "category": "phones",
@@ -18615,7 +18615,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/clary-hair-care-set-shampoo-300-ml-conditioner-300-ml-hair-mask-300-ml-and-hair-serum-100-ml/ZCFDD33E83603972AA003Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
           "stale": false,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "deep_link_todo": false
         },
         {
@@ -18625,7 +18625,7 @@
           "affiliate_url": "",
           "in_stock": true,
           "stale": false,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "deep_link_todo": true
         }
       ]
@@ -18647,7 +18647,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/favelin-miracle-revive-hijab-essentials-hair-care-set-volumizing-shampoo-300-ml-nourishing-hair-mask-300-ml-2-in-1-co-wash-conditioner-300-ml-complete-hair-care-routine-for-covered-weighed-down-hair/ZACFB2E7CC6CFDB585ADEZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
           "stale": false,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "deep_link_todo": false
         }
       ]
@@ -18669,7 +18669,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/defenscalp-hair-care-bundle-2-ampoules-10x10ml-1-lotion-300ml-1-shampoo-300ml-hair-strengthening-nourishing-set-daily-routine-for-smooth-shiny-fuller-looking-hair/Z7936019B14D4BB72E430Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
           "stale": false,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "deep_link_todo": false
         }
       ]
@@ -18691,7 +18691,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/defenscalp-hair-care-set-shampoo-300-ml-leave-in-300-ml-lotion-120-ml-ampoules-5x10-ml/Z074DFC26CD64E2AA4A54Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
           "stale": false,
-          "last_checked": "2026-12-05",
+          "last_checked": "2026-12-06",
           "deep_link_todo": false
         }
       ]
