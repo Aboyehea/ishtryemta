@@ -11849,7 +11849,7 @@
   },
   {
    "category": "audio",
-   "drop": false,
+   "drop": true,
    "id": "q11i-wireless-over-ear-bluetooth-headphones-by",
    "image": "https://f.nooncdn.com/p/pzsku/Z6B230165CBF189FCC91AZ/45/_/1780466893/4675f6fd-0211-4a30-9d93-9d8218ed5543.jpg",
    "name": "سماعات أنكر Q11i بلوتوث فوق الأذن — أبيض",
@@ -11859,7 +11859,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-06",
-     "price": 2040,
+     "price": 1964,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/q11i-wireless-over-ear-bluetooth-headphones-by-anker-deep-bass-60h-playtime-hi-res-audio-detachable-ear-cushions-multipoint-connection-white-white/N70139122V/p/"
@@ -11867,7 +11867,7 @@
    ],
    "spec": "سماعات رأس لاسلكية • فوق الأذن • باس عميق • 60 ساعة تشغيل • أبيض",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,040 جنيه."
+   "verdict_reason": "نزل من 2,040 لـ 1,964 — وفّرت 76 جنيه"
   },
   {
    "category": "audio",
