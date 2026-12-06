@@ -1249,17 +1249,29 @@
   {
    "date": "2026-12-04",
    "lowest": 649
+  },
+  {
+   "date": "2026-12-06",
+   "lowest": 649
   }
  ],
  "maybelline-fit-me-120-classic-ivory": [
   {
    "date": "2026-12-04",
    "lowest": 390
+  },
+  {
+   "date": "2026-12-06",
+   "lowest": 365
   }
  ],
  "lattafa-asad-bourbon-edp-100ml": [
   {
    "date": "2026-12-04",
+   "lowest": 1295
+  },
+  {
+   "date": "2026-12-06",
    "lowest": 1295
   }
  ],
