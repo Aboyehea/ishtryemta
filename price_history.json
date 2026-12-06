@@ -947,6 +947,10 @@
     {
       "date": "2026-12-05",
       "lowest": 1960
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 1945
     }
   ],
   "samsung-galaxy-buds-core": [
@@ -969,6 +973,10 @@
     {
       "date": "2026-12-04",
       "lowest": 21999
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 21951
     }
   ],
   "sony-pulse-elite": [

@@ -3628,7 +3628,7 @@
     },
     {
       "category": "audio",
-      "drop": false,
+      "drop": true,
       "id": "jbl-go-4",
       "image": "https://id.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwded25b3e/JBL_GO_4_DETAIL_2_BLACK_48328_x1.png?sw=537&sfrm=png",
       "name": "جي بي إل جو 4 — سماعة بلوتوث محمولة",
@@ -3647,8 +3647,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/go4-portable-waterproof-speaker-black/N70056564V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 1993.6,
+          "last_checked": "2026-12-06",
+          "price": 1945,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/go4-portable-waterproof-speaker-black/N70056564V/p/"
@@ -3656,7 +3656,7 @@
       ],
       "spec": "صوت JBL Pro • بطارية 7 ساعات • مقاومة IP67 • بلوتوث 5.3 • Auracast",
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 1,993.6 جنيه"
+      "verdict_reason": "نزل من 1,960 لـ 1,945 — وفّرت 15 جنيه"
     },
     {
       "category": "audio",
@@ -3724,7 +3724,7 @@
     },
     {
       "category": "gaming",
-      "drop": false,
+      "drop": true,
       "id": "nintendo-switch-oled",
       "image": "https://f.nooncdn.com/p/pzsku/ZF4E4B2FD98943422F864Z/45/_/1779345759/94d17161-30bc-4107-89b9-5bbe667fb72f.jpg?width=800",
       "name": "نينتندو سويتش OLED — جوي-كون أحمر/أزرق نيون",
@@ -3743,8 +3743,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/switch-oled-2021-model-joy-con/N51213202A/p/?o=de1fd7864e56871d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 21999,
+          "last_checked": "2026-12-06",
+          "price": 21951,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/switch-oled-2021-model-joy-con/N51213202A/p/?o=de1fd7864e56871d"
@@ -3752,7 +3752,7 @@
       ],
       "spec": "شاشة OLED 7 بوصة • ذاكرة 64GB • قاعدة LAN سلكي • 3 أوضاع لعب",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 21,999 جنيه"
+      "verdict_reason": "نزل من 21,999 لـ 21,951 — وفّرت 48 جنيه"
     },
     {
       "category": "gaming",
