@@ -458,6 +458,9 @@ function amazonSearchUrl(q){ return "https://www.amazon.eg/s?k=" + encodeURIComp
 const fmt = n => n.toLocaleString("en-US");
 /* Bell icon (inline SVG — no emoji as UI icons). */
 const BELL_SVG = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z"/></svg>';
+/* Share icon (inline SVG — no emoji as UI icons). The button itself lives in
+   render(); the click logic lives in share.js (loaded with defer). */
+const SHARE_SVG = '<svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92S19.61 16.08 18 16.08z"/></svg>';
 /* Lowest price the customer can actually BUY at — tracked rows only.
    An info-only ("للعلم فقط") price is display-only and never counts here. */
 const lowestFresh = p => Math.min(...p.prices.filter(x => !x.stale && x.inStock !== false && !x.infoOnly).map(x => x.price));
@@ -643,7 +646,8 @@ function render(){
     card.innerHTML =
       imgHtml +
       '<div class="card-top"><span class="cat">' + esc(catLabel) + '</span>' +
-      '<button class="watch-btn' + (watched ? " on" : "") + '" data-id="' + esc(p.id) + '" title="نبّهني لو السعر نزل" aria-label="تنبيه سعر">' + BELL_SVG + '</button></div>' +
+      '<button class="watch-btn' + (watched ? " on" : "") + '" data-id="' + esc(p.id) + '" title="نبّهني لو السعر نزل" aria-label="تنبيه سعر">' + BELL_SVG + '</button>' +
+      '<button class="share-btn" type="button" data-id="' + esc(p.id) + '" data-name="' + esc(p.name) + '" data-price="' + (isFinite(low) ? fmt(low) : "") + '" data-store="' + (lowRow ? esc(lowRow.store) : "") + '" data-verdict="' + esc(p.verdict) + '" title="شارك المنتج" aria-label="شارك المنتج">' + SHARE_SVG + '</button></div>' +
       '<h2><a class="card-name" href="products/' + esc(p.id) + '.html">' + esc(p.name) + '</a></h2>' +
       '<div class="price-line"><b>' + lowTxt + ' <small>جنيه</small></b><span class="store">' + (lowRow ? esc(lowRow.store) : "") + '</span></div>' +
       '<div class="prices">' + cmpRows + '</div>' + saveLine +
@@ -949,6 +953,15 @@ __CSS__
 .coupon-line b{letter-spacing:1px}
 </style>
 
+<!-- «مشاركة المنتج» — المرحلة 1 (2026-12-06): تنسيق زر المشاركة، الرئيسية
+     فقط — هنا وليس في CSS المشترك، حتى لا تتغير أي صفحة منتج. -->
+<style>
+.share-btn{border:1.5px solid var(--line);background:var(--surface);border-radius:10px;width:34px;height:34px;cursor:pointer;flex:none;display:grid;place-items:center;color:var(--muted);padding:0}
+.share-btn svg{width:19px;height:19px}
+.share-btn:hover{border-color:var(--gold);color:var(--gold-strong)}
+.share-btn.done{border-color:var(--gold);background:var(--gold-soft);color:var(--green)}
+</style>
+
 <!-- «ابحث بالرابط» — ADD-ON (2026-12-05): its own box, homepage only. Nothing
      else on the page was changed for it. Scoped .linksearch-* classes + a
      <style> block inside the box; the logic lives in link-search.js. -->
@@ -1025,6 +1038,7 @@ __CSS__
 
 <script src="link-search.js" defer></script>
 <script src="ref-partner.js" defer></script>
+<script src="share.js" defer></script>
 __JS__
 </body>
 </html>

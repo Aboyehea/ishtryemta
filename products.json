@@ -13826,8 +13826,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/response-pace-running-shoes/ZBB9AA5CEB14A0764D196Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 4999,
+          "last_checked": "2026-12-06",
+          "price": 2841,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/response-pace-running-shoes/ZBB9AA5CEB14A0764D196Z/p/"
@@ -13861,7 +13861,7 @@
     },
     {
       "category": "shoes",
-      "drop": false,
+      "drop": true,
       "id": "galaxy-7-running-shoes",
       "image": "https://f.nooncdn.com/p/pzsku/Z98C557997F0A368935E9Z/45/_/1738242900/dc4fd2ed-3f5a-4947-8edf-534b734b5fa6.jpg",
       "name": "حذاء جالاكسي 7 للجري",
@@ -13870,8 +13870,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/galaxy-7-running-shoes/Z98C557997F0A368935E9Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-05",
-          "price": 4599,
+          "last_checked": "2026-12-06",
+          "price": 2758,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/galaxy-7-running-shoes/Z98C557997F0A368935E9Z/p/"
@@ -13879,7 +13879,7 @@
       ],
       "spec": "حذاء جري",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 4,599 جنيه."
+      "verdict_reason": "نزل من 4,599 لـ 2,758 — وفّرت 1,841 جنيه"
     },
     {
       "category": "gaming",
