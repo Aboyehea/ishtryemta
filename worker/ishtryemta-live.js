@@ -1,13 +1,38 @@
 // ishtryemta live-search worker — Cloudflare Workers (free tier, 100k req/day)
 // GET /search?q=...  -> live product results from Jumia (+ Noon when reachable)
-// GET /go?store=jumia&url=<product-url> -> 302 to the harvested JForce deep link when we have one, else the product page itself
+// GET /go?store=jumia&url=<product-url> -> 302 to the harvested JForce deep link; 404 when none was harvested (never a plain Jumia URL — zero commission).
+// POST /event -> record one anonymous demand-intel event (analytics.js)
+// GET /stats?days=N -> aggregated demand stats for stats.html / top20.py
 // GET / -> status JSON
 // The store (aboyehea.github.io/ishtryemta) calls /search when the local catalog has few/no hits,
 // so no visitor search ever ends empty. Affiliate links for catalog products stay pre-generated;
 // live results use the deep-link map below (grows as more links are harvested).
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
+// Jumia bot identity — VERIFIED live 2026-12-06: jumia.com.eg's Cloudflare
+// wall 403s browser UAs but lets a self-identifying bot UA through, per
+// jumia.com.eg/robots.txt (scraping permitted if the UA clearly identifies
+// the bot + owner and stays under 200 req/min). Use ONLY for jumia.com.eg
+// fetches; Noon/Amazon keep the browser UA. Our volume (one fetch per
+// search / resolve) is far below the 200/min allowance.
+const BOT_UA = 'IshtryemtaBot/1.0 (+https://aboyehea.github.io/ishtryemta/)';
 const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type, Authorization' };
+
+// --- DEMAND INTEL BEGIN ---
+// «ذكاء الطلب والأفلييت» (2026-12-06): تسجيل أحداث مجهولة المصدر من
+// المتصفح (analytics.js) وتجميعها في KV ثم عرضها عبر GET /stats.
+// عدّادات فقط: نص بحث + slug منتج + متجر + نوع حدث + يوم/ساعة.
+// لا IP ولا User-Agent ولا كوكيز ولا أي معرّف — ولا تُقرأ أي ترويسة
+// تعريف في هذا القسم إطلاقًا. يستخدم نفس namespace الـ KV المربوط أصلًا
+// (PUSH_SUBS) بمفاتيح مسبوقة بالبادئة di: — لا namespace جديد ولا binding
+// جديد. مفاتيح الدفع تبدأ بـ sub: فلا تداخل معها.
+const DI_PREFIX = 'di:day:';
+const DI_TTL_SECONDS = 90 * 24 * 3600; // 90 يومًا — حذف تلقائي للمستندات القديمة
+const DI_MAX_DAYS = 30;
+const DI_MAX_BODY_BYTES = 8192;
+const DI_SLUG_RE = /^[a-z0-9][a-z0-9\-]{0,80}$/;
+const DI_STORES = { jumia: 1, noon: 1, amazon: 1 };
+// --- DEMAND INTEL END ---
 
 // Noon affiliate tracking — VERIFIED live 2026-12-05 01:24: identical on every
 // generated Noon affiliate link (custom product link + UAE/KSA homepage links).
@@ -186,6 +211,18 @@ const JUMIA_DEEP = {
   'mpg3959075': 'https://jmia.io/PqCns6s', // zanussi-washer-8
   'mpg3968142': 'https://jmia.io/1hUzHuf', // redmi-note-15
   'mpg3968961': 'https://jmia.io/8qjyMLC', // galaxy-a17
+  '134071677': 'https://jmia.io/LqKO3EE', // hp-victus-15-fa2013dx
+  '134272592': 'https://jmia.io/lVurOjg', // braun-hand-blender-mq20001mwh
+  '134376719': 'https://jmia.io/vl3KYAK', // lenovo-ideapad-slim-3-15irh10-i7
+  '134450541': 'https://jmia.io/leCUM6j', // tornado-55ua5300e
+  '134984131': 'https://jmia.io/FZoUJpK', // tefal-airfryer-ey2418eg-5l
+  '135107257': 'https://jmia.io/SMDwNw9', // fresh-airfryer-faf-d1500b-5l
+  '135115067': 'https://jmia.io/sHjQy4H', // hp-15-fd2003ne
+  '135291561': 'https://jmia.io/7nx6iyx', // kenwood-mixer-khh01-000si
+  '135403905': 'https://jmia.io/MgIzJdv', // asus-vivobook-15-x1504ma-bq853w
+  'mpg3898417': 'https://jmia.io/JAGKg1T', // xiaomi-redmi-buds-6-active
+  'mpg3964923': 'https://jmia.io/SvOQ107', // philips-airfryer-hd9200-91
+  'mpg765612': 'https://jmia.io/rE6EyJ2', // microsoft-xbox-wireless-controller-carbon-black
 };
 
 function deepLinkFor(url) {
@@ -201,6 +238,163 @@ function json(data, status = 200) {
     headers: { 'Content-Type': 'application/json; charset=utf-8', ...CORS, 'Cache-Control': 'public, max-age=300' },
   });
 }
+
+// --- DEMAND INTEL BEGIN ---
+// دوال «ذكاء الطلب والأفلييت» — تحقق صارم من الأحداث، تجميع في KV، إحصائيات.
+// الأحداث المقبولة (قائمة سماح — أي حقل خارجها يُحذف، وأي قيمة خارج
+// النطاق ترفض الحدث كله):
+//   {type:'search', q, shown:[{id, tracked, verdict}], liveShown:[{store, tracked, id?}]}
+//   {type:'click', store, kind:'buy'|'store'|'fallback', id?, tracked, live}
+//   {type:'view', id}
+//   {type:'link_search', store, matched?}
+// لا يُقرأ أي ترويسة تعريف (IP / User-Agent / CF-Connecting-IP) هنا أبدًا.
+
+function diValidSlug(s) { return typeof s === 'string' && DI_SLUG_RE.test(s); }
+
+function diValidateEvent(body) {
+  if (!body || typeof body !== 'object' || Array.isArray(body)) return null;
+  const t = body.type;
+  if (t === 'search') {
+    if (typeof body.q !== 'string') return null;
+    const q = body.q.trim().replace(/\s+/g, ' ');
+    if (!q || q.length > 60) return null;
+    const shown = Array.isArray(body.shown) ? body.shown.slice(0, 20) : [];
+    const liveShown = Array.isArray(body.liveShown) ? body.liveShown.slice(0, 12) : [];
+    const cleanShown = [];
+    for (const s of shown) {
+      if (!s || !diValidSlug(s.id)) continue;
+      cleanShown.push({ id: s.id, tracked: s.tracked === true, verdict: s.verdict === 'buy' ? 'buy' : 'wait' });
+    }
+    const cleanLive = [];
+    for (const s of liveShown) {
+      if (!s || !DI_STORES[s.store]) continue;
+      cleanLive.push({ store: s.store, tracked: s.tracked === true, id: diValidSlug(s.id) ? s.id : null });
+    }
+    return { type: 'search', q, shown: cleanShown, liveShown: cleanLive };
+  }
+  if (t === 'click') {
+    if (!DI_STORES[body.store]) return null;
+    if (body.kind !== 'buy' && body.kind !== 'store' && body.kind !== 'fallback') return null;
+    if (body.id != null && !diValidSlug(body.id)) return null;
+    return { type: 'click', store: body.store, kind: body.kind, id: body.id || null, tracked: body.tracked === true, live: body.live === true };
+  }
+  if (t === 'view') {
+    if (!diValidSlug(body.id)) return null;
+    return { type: 'view', id: body.id };
+  }
+  if (t === 'link_search') {
+    if (!DI_STORES[body.store]) return null;
+    if (body.matched != null && !diValidSlug(body.matched)) return null;
+    return { type: 'link_search', store: body.store, matched: body.matched || null };
+  }
+  return null;
+}
+
+// مفتاح مستند الساعة — التاريخ UTC (انظر DESIGN.md §5).
+function diShardKey(d) {
+  const y = d.getUTCFullYear();
+  const m = String(d.getUTCMonth() + 1).padStart(2, '0');
+  const day = String(d.getUTCDate()).padStart(2, '0');
+  const hh = String(d.getUTCHours()).padStart(2, '0');
+  return DI_PREFIX + y + '-' + m + '-' + day + ':' + hh;
+}
+
+function diEmptyDoc() {
+  return { v: 1, searches: {}, shown: {}, liveShown: {}, clicksStore: {}, clicksProduct: {}, views: {}, linkSearch: {} };
+}
+
+function diBump(obj, key, n) {
+  obj[key] = (obj[key] || 0) + (n || 1);
+}
+
+async function diRecord(env, evt) {
+  const key = diShardKey(new Date());
+  let doc = await env.PUSH_SUBS.get(key, 'json');
+  if (!doc || typeof doc !== 'object') doc = diEmptyDoc();
+  if (evt.type === 'search') {
+    diBump(doc.searches, evt.q);
+    for (const s of evt.shown) {
+      const e = doc.shown[s.id] || (doc.shown[s.id] = { n: 0, tracked: 0, buy: 0 });
+      e.n++; if (s.tracked) e.tracked++; if (s.verdict === 'buy') e.buy++;
+    }
+    for (const s of evt.liveShown) {
+      const k = s.store + ':' + (s.id || '-');
+      const e = doc.liveShown[k] || (doc.liveShown[k] = { n: 0, tracked: 0 });
+      e.n++; if (s.tracked) e.tracked++;
+    }
+  } else if (evt.type === 'click') {
+    diBump(doc.clicksStore, evt.store);
+    if (evt.id) diBump(doc.clicksProduct, evt.store + ':' + evt.id);
+  } else if (evt.type === 'view') {
+    diBump(doc.views, evt.id);
+  } else if (evt.type === 'link_search') {
+    diBump(doc.linkSearch, evt.store);
+    if (evt.matched) diBump(doc.linkSearch, 'matched');
+  }
+  await env.PUSH_SUBS.put(key, JSON.stringify(doc), { expirationTtl: DI_TTL_SECONDS });
+}
+
+async function diStats(env, days) {
+  const now = new Date();
+  const wanted = new Set();
+  for (let i = 0; i < days; i++) {
+    const d = new Date(now.getTime() - i * 86400000);
+    wanted.add(d.toISOString().slice(0, 10));
+  }
+  const listed = await env.PUSH_SUBS.list({ prefix: DI_PREFIX, limit: 1000 });
+  const totals = { searchEvents: 0, views: 0, clicksStore: { noon: 0, jumia: 0, amazon: 0 }, linkSearch: { noon: 0, jumia: 0, amazon: 0, matched: 0 } };
+  const searches = {}, shown = {}, liveShown = {}, clicksProduct = {}, views = {};
+  const perDay = {};
+  for (const k of listed.keys) {
+    const m = k.name.match(/^di:day:(\d{4}-\d{2}-\d{2}):(\d{2})$/);
+    if (!m || !wanted.has(m[1])) continue;
+    const doc = await env.PUSH_SUBS.get(k.name, 'json');
+    if (!doc || typeof doc !== 'object') continue;
+    const day = perDay[m[1]] || (perDay[m[1]] = { date: m[1], searches: 0, clicks: 0, views: 0 });
+    let daySearches = 0, dayClicks = 0, dayViews = 0;
+    for (const [q, n] of Object.entries(doc.searches || {})) { searches[q] = (searches[q] || 0) + n; daySearches += n; }
+    for (const [id, e] of Object.entries(doc.shown || {})) {
+      const t = shown[id] || (shown[id] = { n: 0, tracked: 0, buy: 0 });
+      t.n += e.n || 0; t.tracked += e.tracked || 0; t.buy += e.buy || 0;
+    }
+    for (const [kk, e] of Object.entries(doc.liveShown || {})) {
+      const t = liveShown[kk] || (liveShown[kk] = { n: 0, tracked: 0 });
+      t.n += e.n || 0; t.tracked += e.tracked || 0;
+    }
+    for (const [s, n] of Object.entries(doc.clicksStore || {})) {
+      if (totals.clicksStore[s] != null) totals.clicksStore[s] += n;
+      dayClicks += n;
+    }
+    for (const [kk, n] of Object.entries(doc.clicksProduct || {})) { clicksProduct[kk] = (clicksProduct[kk] || 0) + n; }
+    for (const [id, n] of Object.entries(doc.views || {})) { views[id] = (views[id] || 0) + n; dayViews += n; }
+    for (const [s, n] of Object.entries(doc.linkSearch || {})) {
+      if (totals.linkSearch[s] != null) totals.linkSearch[s] += n;
+    }
+    totals.searchEvents += daySearches; totals.views += dayViews;
+    day.searches += daySearches; day.clicks += dayClicks; day.views += dayViews;
+  }
+  // الخصوصية: نص بحث ظهر مرة واحدة فقط في النافذة لا يُعرض — قد يكون
+  // نصًا شخصيًا كُتب خطأً في مربع البحث.
+  const topSearches = Object.entries(searches)
+    .filter(([, n]) => n >= 2)
+    .sort((a, b) => b[1] - a[1]).slice(0, 100)
+    .map(([q, n]) => ({ q, n }));
+  const sortedDays = [...wanted].sort();
+  return {
+    ok: true,
+    days,
+    from: sortedDays[0] || null,
+    to: sortedDays[sortedDays.length - 1] || null,
+    totals,
+    topSearches,
+    topShown: shown,
+    topLiveShown: liveShown,
+    topClicksProduct: clicksProduct,
+    topViews: views,
+    perDay: Object.values(perDay).sort((a, b) => (a.date < b.date ? -1 : 1)),
+  };
+}
+// --- DEMAND INTEL END ---
 
 // Extract every <script type="application/ld+json"> block and return parsed objects.
 function jsonLdBlocks(html) {
@@ -242,13 +436,13 @@ function toResult(store, it) {
   };
 }
 
-async function fetchHtml(url, ms = 8000) {
+async function fetchHtml(url, ms = 8000, ua = UA, lang = 'ar-EG,ar;q=0.9,en;q=0.8') {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), ms);
   try {
     const r = await fetch(url, {
       signal: ctrl.signal,
-      headers: { 'User-Agent': UA, 'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': 'ar-EG,ar;q=0.9,en;q=0.8' },
+      headers: { 'User-Agent': ua, 'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': lang },
       redirect: 'follow',
     });
     if (!r.ok) return { ok: false, status: r.status };
@@ -263,7 +457,7 @@ async function fetchHtml(url, ms = 8000) {
       const cookie = setCookies.map((c) => c.split(';')[0]).join('; ');
       const r2 = await fetch(target, {
         signal: ctrl.signal,
-        headers: { 'User-Agent': UA, 'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': 'ar-EG,ar;q=0.9,en;q=0.8', ...(cookie ? { Cookie: cookie } : {}) },
+        headers: { 'User-Agent': ua, 'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': lang, ...(cookie ? { Cookie: cookie } : {}) },
         redirect: 'follow',
       });
       if (!r2.ok) return { ok: false, status: r2.status };
@@ -278,15 +472,63 @@ async function fetchHtml(url, ms = 8000) {
   }
 }
 
+// Jumia search pages carry NO Product JSON-LD (their only ld+json block is
+// an @graph of CollectionPage/BreadcrumbList/Organization — verified
+// 2026-12-06), so parse the server-rendered product cards instead:
+// <article class="prd ..."> with <a class="core" href="/<slug>-<tail>.html">,
+// <h3 class="name">, <div class="prc ...">EGP 12,599.00</div> and an
+// eg.jumia.is image. The price regex is currency-label agnostic (works for
+// "EGP 12,599.00" and "12,599.00 جنيه") so either locale parses.
+function jumiaSearchResults(html) {
+  const out = [];
+  const seen = new Set();
+  const cards = html.split('<article class="prd');
+  for (let i = 1; i < cards.length; i++) {
+    const card = cards[i];
+    const hrefM = card.match(/href="(\/[^"]*?\.html[^"]*)"\s+class="core"/) || card.match(/href="(\/[^"]*?\.html[^"]*)"/);
+    const nameM = card.match(/<h3 class="name">([^<]+)<\/h3>/);
+    const priceM = card.match(/<div class="prc[^"]*">[^<]*?([\d,]+(?:\.\d{1,2})?)[^<]*<\/div>/);
+    const oldM = card.match(/<div class="old">[^<]*?([\d,]+(?:\.\d{1,2})?)[^<]*<\/div>/);
+    const imgM = card.match(/data-src="(https:\/\/eg\.jumia\.is\/[^"]+)"/);
+    if (!hrefM || !nameM || !priceM) continue;
+    const price = Number(priceM[1].replace(/,/g, ''));
+    if (!price) continue;
+    const url = 'https://www.jumia.com.eg' + hrefM[1].replace(/&amp;/g, '&');
+    if (seen.has(url)) continue;
+    seen.add(url);
+    out.push({
+      store: 'jumia',
+      name: nameM[1].replace(/&amp;/g, '&').trim(),
+      price,
+      oldPrice: oldM ? Number(oldM[1].replace(/,/g, '')) || null : null,
+      currency: 'EGP',
+      url,
+      image: imgM ? imgM[1].replace(/&amp;/g, '&') : null,
+      inStock: true,
+      buyUrl: null, // filled by caller (deep link only — see searchJumia)
+    });
+  }
+  return out;
+}
+
 async function searchJumia(q, debug) {
-  const url = 'https://www.jumia.com.eg/ar/catalog/?q=' + encodeURIComponent(q);
-  const res = await fetchHtml(url);
+  // Non-/ar/ catalog: English product names (match the catalog) and "EGP"
+  // prices. Fetched with the bot UA + English language (see BOT_UA) — a
+  // browser UA gets the Cloudflare challenge here, and Arabic headers make
+  // Jumia redirect product pages to /ar/ (Arabic names, harder to match).
+  const url = 'https://www.jumia.com.eg/catalog/?q=' + encodeURIComponent(q);
+  const res = await fetchHtml(url, 8000, BOT_UA, 'en-US,en;q=0.9');
   if (!res.ok) return { store: 'jumia', ok: false, status: res.status, searchUrl: url, results: [] };
-  const blocks = jsonLdBlocks(res.html);
-  const items = itemsFromJsonLd(blocks).map((it) => toResult('jumia', it)).filter(Boolean);
-  for (const r of items) r.buyUrl = deepLinkFor(r.url) || r.url;
-  const out = { store: 'jumia', ok: true, searchUrl: url, results: items.slice(0, 12) };
-  if (debug) out.diag = { html_len: res.html.length, ld_blocks: blocks.length, has_next_data: res.html.includes('__NEXT_DATA__') };
+  const items = jumiaSearchResults(res.html);
+  // buyUrl is the harvested jmia.io deep link when we have one, else null.
+  // Untracked results are NOT dropped here — the /search handler applies
+  // the "serve Noon" rule (keep only if pricier than Noon's lowest) before
+  // anything reaches the client, so a customer can never buy untracked.
+  const out = { store: 'jumia', ok: true, searchUrl: url, results: items.map((r) => {
+    r.buyUrl = deepLinkFor(r.url);
+    return r;
+  }).slice(0, 12) };
+  if (debug) out.diag = { html_len: res.html.length, cards: (res.html.match(/<article class="prd/g) || []).length, parsed: items.length };
   return out;
 }
 
@@ -555,9 +797,18 @@ function pickNoonResult(results, code, slugName) {
 // with Noon card-price and Amazon offscreen-price fallbacks).
 function parseProductPage(html, finalUrl, pastedUrl, store) {
   let name = null, price = null, image = null;
+  // Jumia product pages nest the Product node inside an @graph array
+  // ([Product, ItemPage, BreadcrumbList, Organization]) — flatten @graph
+  // members so the Product node is found (verified 2026-12-06).
+  const flatNodes = [];
   for (const b of jsonLdBlocks(html)) {
     const arr = Array.isArray(b) ? b : [b];
     for (const node of arr) {
+      if (node && Array.isArray(node['@graph'])) flatNodes.push(...node['@graph']);
+      else flatNodes.push(node);
+    }
+  }
+  for (const node of flatNodes) {
       if (!node || typeof node !== 'object') continue;
       const type = node['@type'];
       if (type !== 'Product' && !(Array.isArray(type) && type.includes('Product'))) continue;
@@ -565,8 +816,14 @@ function parseProductPage(html, finalUrl, pastedUrl, store) {
       const off = node.offers;
       const off0 = Array.isArray(off) ? off[0] : off;
       if (!price && off0 && off0.price != null) price = Number(off0.price) || null;
-      if (!image && node.image) image = Array.isArray(node.image) ? node.image[0] : node.image;
-    }
+      // Jumia's Product.image is an ImageObject ({contentUrl: [...]}) — the
+      // client expects a URL string, so unwrap it (verified 2026-12-06).
+      if (!image && node.image) {
+        const im = node.image;
+        if (typeof im === 'string') image = im;
+        else if (Array.isArray(im)) image = typeof im[0] === 'string' ? im[0] : (im[0] && (im[0].contentUrl || im[0].url)) || null;
+        else if (im && typeof im === 'object') image = (Array.isArray(im.contentUrl) ? im.contentUrl[0] : im.contentUrl) || im.url || null;
+      }
   }
   if (!name) name = cleanTitle(metaContent(html, 'og:title'));
   if (!image) image = metaContent(html, 'og:image');
@@ -638,7 +895,10 @@ async function resolveLink(rawUrl) {
     return { ok: true, store, name: slugName, price: null, currency: 'EGP', image: null, url: u.href, code, tail: null };
   }
   // Jumia / Amazon: try the product page first (fails fast on 403/503).
-  const res = await fetchHtml(u.href, 8000);
+  // Jumia fetches use the bot UA + English language (see BOT_UA) so the
+  // page stays on the English version (Arabic headers redirect to /ar/,
+  // whose names don't match the catalog); Amazon keeps the browser UA.
+  const res = await fetchHtml(u.href, 8000, store === 'jumia' ? BOT_UA : UA, store === 'jumia' ? 'en-US,en;q=0.9' : 'ar-EG,ar;q=0.9,en;q=0.8');
   if (res.ok) {
     const finalUrl = res.url || u.href;
     let finalHost = null;
@@ -750,7 +1010,13 @@ export default {
       const target = u.searchParams.get('url') || '';
       if (!target) return json({ error: 'missing url' }, 400);
       let dest = target;
-      if (store === 'jumia') dest = deepLinkFor(target) || target;
+      // COMMISSION RULE: a Jumia redirect goes ONLY to a harvested jmia.io
+      // deep link — never to the plain product URL (zero commission).
+      if (store === 'jumia') {
+        const deep = deepLinkFor(target);
+        if (!deep) return json({ error: 'no_deep_link' }, 404);
+        dest = deep;
+      }
       return Response.redirect(dest, 302);
     }
 
@@ -768,19 +1034,66 @@ export default {
       if (!q) return json({ error: 'missing q' }, 400);
       const dbg = u.searchParams.get('debug') === '1';
       const [j, n, a] = await Promise.all([searchJumia(q, dbg), searchNoon(q, dbg), searchAmazon(q, dbg)]);
-      const results = [...j.results, ...n.results, ...a.results].sort((a, b) => a.price - b.price);
+      // "SERVE NOON" RULE (owner strategy, 2026-12-06): Jumia results are
+      // filtered against Noon's lowest price in THIS response — prices are
+      // always real, the rule only decides show/hide:
+      //  - tracked Jumia (buyUrl = harvested jmia.io) -> always shown, real
+      //    comparison, cheapest wins, we earn either way;
+      //  - untracked Jumia -> shown display-only (no buyUrl, no buy button)
+      //    ONLY when its price is HIGHER than Noon's lowest (the pricier row
+      //    makes Noon look cheapest, so the customer buys from Noon);
+      //  - untracked Jumia priced <= Noon's lowest -> dropped entirely
+      //    (showing it would send the customer to Jumia with no commission);
+      //  - Noon empty (noonLow = Infinity) -> every untracked Jumia is
+      //    dropped (no reference price to compare against).
+      const noonLow = n.results.length ? Math.min(...n.results.map((r) => r.price)) : Infinity;
+      const jFiltered = j.results.filter((r) => r.buyUrl || r.price > noonLow);
+      const results = [...jFiltered, ...n.results, ...a.results].sort((a, b) => a.price - b.price);
       return json({
         query: q,
         at: new Date().toISOString(),
         results,
         sources: {
-          jumia: { ok: j.ok, count: j.results.length, status: j.status, error: j.error, searchUrl: j.searchUrl, diag: j.diag },
+          jumia: { ok: j.ok, count: jFiltered.length, status: j.status, error: j.error, searchUrl: j.searchUrl, diag: j.diag },
           noon: { ok: n.ok, count: n.results.length, status: n.status, error: n.error, searchUrl: n.searchUrl, diag: n.diag },
           amazon: { ok: a.ok, count: a.results.length, status: a.status, error: a.error, searchUrl: a.searchUrl, diag: a.diag },
         },
       });
     }
 
-    return json({ service: 'ishtryemta-live', ok: true, endpoints: ['/search?q=...', '/resolve-link?url=...', '/go?store=jumia&url=...', 'POST /subscribe', 'POST /notify', 'GET /subs'] });
+    // --- DEMAND INTEL ROUTES BEGIN ---
+    // POST /event — استقبال حدث مجهول من المتصفح (analytics.js).
+    // تحقق صارم من الشكل ثم عدّاد في KV. بلا مصادقة عمدًا (الحدث عام
+    // ومجهول) وبلا أي بيانات شخصية — أي إساءة هنا تلوث الإحصائيات فقط
+    // ولا تمس المتجر أو الأفلييت أو الأسعار.
+    if (u.pathname === '/event' && request.method === 'POST') {
+      if (!env.PUSH_SUBS) return json({ error: 'PUSH_SUBS KV not bound' }, 500);
+      let text;
+      try { text = await request.text(); } catch (e) { return json({ error: 'bad body' }, 400); }
+      if (text.length > DI_MAX_BODY_BYTES) return json({ error: 'body too large' }, 413);
+      let body;
+      try { body = JSON.parse(text); } catch (e) { return json({ error: 'bad json' }, 400); }
+      const evt = diValidateEvent(body);
+      if (!evt) return json({ error: 'invalid event' }, 400);
+      try { await diRecord(env, evt); } catch (e) { return json({ error: 'kv error' }, 500); }
+      return json({ ok: true });
+    }
+
+    // GET /stats?days=N — إحصائيات مجمّعة للوحة stats.html وtop20.py.
+    // عدّادات فقط؛ نصوص البحث النادرة (مرة واحدة) تُحذف. بلا cache.
+    if (u.pathname === '/stats' && request.method === 'GET') {
+      if (!env.PUSH_SUBS) return json({ error: 'PUSH_SUBS KV not bound' }, 500);
+      let days = parseInt(u.searchParams.get('days') || '7', 10);
+      if (!days || days < 1) days = 7;
+      if (days > DI_MAX_DAYS) days = DI_MAX_DAYS;
+      const data = await diStats(env, days);
+      return new Response(JSON.stringify(data), {
+        status: 200,
+        headers: { 'Content-Type': 'application/json; charset=utf-8', ...CORS, 'Cache-Control': 'no-store' },
+      });
+    }
+    // --- DEMAND INTEL ROUTES END ---
+
+    return json({ service: 'ishtryemta-live', ok: true, endpoints: ['/search?q=...', '/resolve-link?url=...', '/go?store=jumia&url=...', 'POST /subscribe', 'POST /notify', 'GET /subs', 'POST /event', 'GET /stats?days=7'] });
   },
 };
