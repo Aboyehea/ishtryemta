@@ -13397,7 +13397,7 @@
   },
   {
    "category": "baby",
-   "drop": false,
+   "drop": true,
    "id": "80-piece-diapers-medium-size-3-4-9-kg",
    "image": "https://f.nooncdn.com/p/pnsku/N53363115A/45/_/1792583591/5e3d474b-35ed-4305-b6ad-2c66ca6568e7.jpg",
    "name": "حفاضات أطفال ميديوم مقاس 3 (4-9 كجم) — 80 قطعة",
@@ -13406,8 +13406,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/80-piece-diapers-medium-size-3-4-9-kg/N53363115A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
-     "price": 456.2,
+     "last_checked": "2026-12-07",
+     "price": 401,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/80-piece-diapers-medium-size-3-4-9-kg/N53363115A/p/"
@@ -13415,7 +13415,7 @@
    ],
    "spec": "حفاضات • ميديوم مقاس 3 • 80 قطعة",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 456.2 جنيه."
+   "verdict_reason": "نزل من 456.2 لـ 401 — وفّرت 55.2 جنيه."
   },
   {
    "category": "baby",
