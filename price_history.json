@@ -1051,24 +1051,40 @@
     {
       "date": "2026-12-04",
       "lowest": 3050
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 2953
     }
   ],
   "adidas-response-runner-2-kk4301": [
     {
       "date": "2026-12-04",
       "lowest": 2658
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 2640
     }
   ],
   "adidas-runfalcon-5-ie8593": [
     {
       "date": "2026-12-04",
       "lowest": 2495
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 2484
     }
   ],
   "nike-court-vision-lo-nn-dh3158-003": [
     {
       "date": "2026-12-04",
       "lowest": 4675
+    },
+    {
+      "date": "2026-12-06",
+      "lowest": 4420
     }
   ],
   "nike-downshifter-13-women-fd6476": [

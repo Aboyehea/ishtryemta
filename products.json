@@ -4012,7 +4012,7 @@
     },
     {
       "category": "shoes",
-      "drop": false,
+      "drop": true,
       "id": "adidas-questar-3-ji4623",
       "image": "https://sporthink.sm.mncdn.com/mnresize/750/-/sporthink/uploads/products/original_158353_1.jpeg",
       "name": "حذاء أديداس كويستار 3 — JI4623",
@@ -4032,7 +4032,7 @@
           "custom_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 3050,
+          "price": 2953,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/questar-3-running-shoes/Z14092FA03B364A5E2140Z/p/?o=c40509528d8b85fa"
@@ -4040,11 +4040,11 @@
       ],
       "spec": "حذاء جري • JI4623",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 3,050 جنيه"
+      "verdict_reason": "نزل من 3,050 لـ 2,953 — وفّرت 97 جنيه"
     },
     {
       "category": "shoes",
-      "drop": false,
+      "drop": true,
       "id": "adidas-response-runner-2-kk4301",
       "image": "https://assets.adidas.com/images/w_600,f_auto,q_auto/be4b49b571c2480b9db9f50c67b4a738_9366/TENIS_RESPONSE_RUNNER_2_Verde_KK4301_01_00_standard.jpg",
       "name": "حذاء أديداس ريسبونس رانر 2 — KK4301",
@@ -4064,7 +4064,7 @@
           "custom_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 2658,
+          "price": 2640,
           "stale": false,
           "store": "noon",
           "url": "http://noon.com/egypt-en/response-runner-2-shoes/ZD9F1D0E350F1E06A230BZ/p/?o=a1937f010411a01a"
@@ -4072,11 +4072,11 @@
       ],
       "spec": "حذاء جري • كلاود فوم • KK4301",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 2,658 جنيه"
+      "verdict_reason": "نزل من 2,658 لـ 2,640 — وفّرت 18 جنيه"
     },
     {
       "category": "shoes",
-      "drop": false,
+      "drop": true,
       "id": "adidas-runfalcon-5-ie8593",
       "image": "https://assets.adidas.com/images/w_940,f_auto,q_auto/dc119b73828c45feb222332e62bec632_9366/IE8593_04_standard.jpg",
       "name": "حذاء أديداس ران فالكون 5 — IE8593",
@@ -4096,7 +4096,7 @@
           "custom_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 2495,
+          "price": 2484,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/runfalcon-5-running-shoes/Z7C761C9095255650342BZ/p/?o=e9bcf47fba4ec1bd"
@@ -4104,11 +4104,11 @@
       ],
       "spec": "حذاء جري • IE8593",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 2,495 جنيه"
+      "verdict_reason": "نزل من 2,495 لـ 2,484 — وفّرت 11 جنيه"
     },
     {
       "category": "shoes",
-      "drop": false,
+      "drop": true,
       "id": "nike-court-vision-lo-nn-dh3158-003",
       "image": "https://f.nooncdn.com/p/pzsku/Z8CC0D1C71C5944D67E83Z/45/_/1781163546/d4353672-132a-4a6a-ba19-c067f599c931.jpg?width=800",
       "name": "حذاء نايك كورت فيجن لو نكست نيتشر حريمي — DH3158-003",
@@ -4128,7 +4128,7 @@
           "custom_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-05",
-          "price": 4675,
+          "price": 4420,
           "stale": false,
           "store": "noon",
           "url": "http://noon.com/egypt-en/court-vision-lo-nn/Z8CC0D1C71C5944D67E83Z/p/?o=d614adfbe2a74d3e"
@@ -4136,7 +4136,7 @@
       ],
       "spec": "حذاء كاجوال حريمي • DH3158-003",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 4,675 جنيه"
+      "verdict_reason": "نزل من 4,675 لـ 4,420 — وفّرت 255 جنيه"
     },
     {
       "category": "shoes",
