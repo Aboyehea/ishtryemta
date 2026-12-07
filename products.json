@@ -3430,14 +3430,14 @@
    "retailers": [
     {
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "broken": true,
      "deep_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-07",
      "price": 28999,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/lenovo-laptop-ideapad-slim-3-15iru8-core-i3-1315u-8gb-256gb-ssd-intel-uhd-15.6-fhd-300nits-arabicenglish-keyboard-arctic-grey-135348830.html",
-     "broken": true
+     "url": "https://www.jumia.com.eg/lenovo-laptop-ideapad-slim-3-15iru8-core-i3-1315u-8gb-256gb-ssd-intel-uhd-15.6-fhd-300nits-arabicenglish-keyboard-arctic-grey-135348830.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/lenovo-ideapad-slim-3-15iru8-laptop-core-i3-1315u-8gb-ram-256gb-ssd-15-6-fhd-300nits-arabic-english-keyboard-arctic-grey-english-arabic-grey/N72921792V/p/?o=be4fb54bd1cc133a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -8717,14 +8717,15 @@
    "drop": true,
    "id": "samsung-55inch-ua55m70hauxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/ZEEBF45FEAC87B196DBF5Z/45/_/1780570280/33acaef0-f8d2-43d5-bfa8-a6889dee9b06.jpg",
+   "last_checked": "2026-12-07",
    "name": "سامسونج 55 بوصة Mini LED 4K — UA55M70HAUXEG (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-mini-led-4k-smart-tv-advanced-ai-picture-engine-hdr10-smart-tizen-os-2026-black-ua55m70hauxeg-ua55m70hauxeg-black/N70373636V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 24169.55,
+     "last_checked": "2026-12-07",
+     "price": 24139.05,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/55-inch-mini-led-4k-smart-tv-advanced-ai-picture-engine-hdr10-smart-tizen-os-2026-black-ua55m70hauxeg-ua55m70hauxeg-black/N70373636V/p/"
@@ -8732,21 +8733,21 @@
    ],
    "spec": "سمارت • نظام Tizen • دقة 4K • HDR",
    "verdict": "buy",
-   "verdict_reason": "نزل من 24385.8 لـ 24169.55 — وفّرت 216.25 جنيه",
-   "last_checked": "2026-12-06"
+   "verdict_reason": "نزل من 24,169.55 لـ 24,139.05 — وفّرت 30.5 جنيه"
   },
   {
    "category": "screens",
    "drop": false,
    "id": "samsung-65inch-ua65u8000huxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z1909FE2F421C11397642Z/45/_/1783345149/5173c8a1-02bc-4095-ab5e-f78ee29d6d9c.jpg",
+   "last_checked": "2026-12-07",
    "name": "سامسونج 65 بوصة كريستال UHD 4K — UA65U8000HUXEG (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/65-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua65u8000huxeg-black/N70369504V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 28999.0,
      "stale": false,
      "store": "noon",
@@ -8755,22 +8756,22 @@
    ],
    "spec": "سمارت • دقة 4K",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 28,999 جنيه.",
-   "last_checked": "2026-12-06"
+   "verdict_reason": "أقل سعر متاح على نون 28,999 جنيه."
   },
   {
    "category": "screens",
-   "drop": false,
+   "drop": true,
    "id": "samsung-65inch-ua65u8000fuxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z9FB21F5EF4DDFB71763DZ/45/_/1772180746/5cebdaa5-ee93-4063-b5b0-0f4c0ee5721c.jpg",
+   "last_checked": "2026-12-07",
    "name": "سامسونج 65 بوصة كريستال UHD 4K — UA65U8000FUXEG (2025)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/65-crystal-uhd-4k-smart-led-tv-crystal-processor-4k-tizen-os-2025-black-ua65u8000fuxeg-ua65u8000fuxeg-black/N70196076V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 30055.0,
+     "last_checked": "2026-12-07",
+     "price": 29179.0,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/65-crystal-uhd-4k-smart-led-tv-crystal-processor-4k-tizen-os-2025-black-ua65u8000fuxeg-ua65u8000fuxeg-black/N70196076V/p/"
@@ -8778,21 +8779,21 @@
    ],
    "spec": "سمارت • نظام Tizen • دقة 4K",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 30,055 جنيه.",
-   "last_checked": "2026-12-06"
+   "verdict_reason": "نزل من 30,055 لـ 29,179 — وفّرت 876 جنيه"
   },
   {
    "category": "screens",
    "drop": true,
    "id": "samsung-75inch-ua75u8000huxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z679699D85D229606690EZ/45/_/1778505389/b7f491e5-ea29-4ea9-852f-7b26bbf299e5.jpg",
+   "last_checked": "2026-12-07",
    "name": "سامسونج 75 بوصة كريستال UHD 4K — UA75U8000HUXEG (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/75-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua75u8000huxeg-black/N70370365V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 37982.85,
      "stale": false,
      "store": "noon",
@@ -8801,45 +8802,45 @@
    ],
    "spec": "سمارت • دقة 4K",
    "verdict": "buy",
-   "verdict_reason": "نزل من 38012.75 لـ 37982.85 — وفّرت 29.9 جنيه",
-   "last_checked": "2026-12-06"
+   "verdict_reason": "نزل من 38012.75 لـ 37982.85 — وفّرت 29.9 جنيه"
   },
   {
    "category": "screens",
-   "drop": true,
+   "drop": false,
    "id": "samsung-85inch-ua85u8000huxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z2AB956B480250119E509Z/45/_/1778505397/b1008fde-eb3a-4d1c-a581-2a896fc0561d.jpg",
+   "last_checked": "2026-12-07",
    "name": "سامسونج 85 بوصة كريستال UHD 4K — UA85U8000HUXEG (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/85-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua85u8000huxeg-black/N70370366V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 60999.0,
+     "last_checked": "2026-12-07",
+     "price": 64999.0,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/85-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua85u8000huxeg-black/N70370366V/p/"
     }
    ],
    "spec": "سمارت • دقة 4K",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 61248.75 لـ 60999 — وفّرت 249.75 جنيه",
-   "last_checked": "2026-12-06"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 60,999 لـ 64,999 — استنى نزول"
   },
   {
    "category": "screens",
-   "drop": false,
+   "drop": true,
    "id": "samsung-85inch-ua85u8000fuxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z8804EED48B3A05809BCEZ/45/_/1772180747/e1ee648f-c95b-4400-8f38-e6bbd70d77ef.jpg",
+   "last_checked": "2026-12-07",
    "name": "سامسونج 85 بوصة كريستال UHD 4K — UA85U8000FUXEG (2025)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/85-crystal-uhd-4k-smart-led-tv-crystal-processor-4k-tizen-os-2025-black-ua85u8000fuxeg-ua85u8000fuxeg-black/N70196037V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 61499.0,
+     "last_checked": "2026-12-07",
+     "price": 59999.0,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/85-crystal-uhd-4k-smart-led-tv-crystal-processor-4k-tizen-os-2025-black-ua85u8000fuxeg-ua85u8000fuxeg-black/N70196037V/p/"
@@ -8847,8 +8848,7 @@
    ],
    "spec": "سمارت • نظام Tizen • دقة 4K",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 61,499 جنيه.",
-   "last_checked": "2026-12-06"
+   "verdict_reason": "نزل من 61,499 لـ 59,999 — وفّرت 1,500 جنيه"
   },
   {
    "category": "screens",
@@ -8987,6 +8987,7 @@
    "drop": false,
    "id": "lg-55inch-55nu850b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/ZE420AF503D500893F812Z/45/_/1780306805/808116f7-b812-4936-ab20-b44a5644d712.jpg",
+   "last_checked": "2026-12-05",
    "name": "إل جي 55 بوصة نانو سيل 4K — 55NU850B (2026)",
    "retailers": [
     {
@@ -9002,14 +9003,14 @@
    ],
    "spec": "سمارت • دقة 4K • HDR",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 25,275 جنيه.",
-   "last_checked": "2026-12-05"
+   "verdict_reason": "أقل سعر متاح على نون 25,275 جنيه."
   },
   {
    "category": "screens",
    "drop": false,
    "id": "lg-65inch-65nu830b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z50AB49B4F0F1E1F35782Z/45/_/1792584484/9f363e35-9bfd-4a9f-acba-324d4f2c29c7.jpg",
+   "last_checked": "2026-12-05",
    "name": "إل جي 65 بوصة نانو سيل 4K — 65NU830B (2026)",
    "retailers": [
     {
@@ -9025,14 +9026,14 @@
    ],
    "spec": "سمارت • نظام webOS • دقة 4K • HDR",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 26,299 جنيه.",
-   "last_checked": "2026-12-05"
+   "verdict_reason": "أقل سعر متاح على نون 26,299 جنيه."
   },
   {
    "category": "screens",
    "drop": false,
    "id": "lg-65inch-65nu8e-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z7814254B058B254B9321Z/45/_/1791898105/f4c98c07-1575-498f-89b6-e14b428a4a90.jpg",
+   "last_checked": "2026-12-05",
    "name": "إل جي 65 بوصة نانو سيل 4K — 65NU8E",
    "retailers": [
     {
@@ -9048,14 +9049,14 @@
    ],
    "spec": "سمارت • دقة 4K",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 26,999 جنيه.",
-   "last_checked": "2026-12-05"
+   "verdict_reason": "أقل سعر متاح على نون 26,999 جنيه."
   },
   {
    "category": "screens",
    "drop": false,
    "id": "lg-75inch-75nu830b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/ZD1505C3EB96B5E8F4340Z/45/_/1792584486/81d9297b-5f8d-475b-bb11-97a158bb30c5.jpg",
+   "last_checked": "2026-12-05",
    "name": "إل جي 75 بوصة نانو سيل 4K — 75NU830B (2026)",
    "retailers": [
     {
@@ -9071,14 +9072,14 @@
    ],
    "spec": "سمارت • نظام webOS • دقة 4K • HDR",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 36,599 جنيه.",
-   "last_checked": "2026-12-05"
+   "verdict_reason": "أقل سعر متاح على نون 36,599 جنيه."
   },
   {
    "category": "screens",
    "drop": false,
    "id": "lg-65inch-65qned86t6a-4k",
    "image": "https://f.nooncdn.com/p/pzsku/ZE7FA14FC50EA6AB257E7Z/45/_/1780306588/503dc41e-316a-41ec-aa3a-8be3b3d01072.jpg",
+   "last_checked": "2026-12-05",
    "name": "إل جي 65 بوصة QNED 4K — 65QNED86T6A",
    "retailers": [
     {
@@ -9094,14 +9095,14 @@
    ],
    "spec": "سمارت • نظام webOS • دقة 4K • HDR",
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
-   "last_checked": "2026-12-05"
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "screens",
    "drop": false,
    "id": "lg-55inch-oled55b56la-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z4A7674CF92DE946D4036Z/45/_/1780306649/18ab7d36-63f2-4fca-9bee-a5ecbfddf5c5.jpg",
+   "last_checked": "2026-12-05",
    "name": "إل جي 55 بوصة OLED 4K — OLED55B56LA (2025)",
    "retailers": [
     {
@@ -9117,8 +9118,7 @@
    ],
    "spec": "سمارت • دقة 4K • HDR • 120 هرتز",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 50,849 جنيه.",
-   "last_checked": "2026-12-05"
+   "verdict_reason": "أقل سعر متاح على نون 50,849 جنيه."
   },
   {
    "category": "screens",
@@ -18460,230 +18460,230 @@
    "verdict_reason": "نزل من 562 لـ 499 — وفّرت 63 جنيه"
   },
   {
+   "category": "beauty",
+   "drop": false,
    "id": "clary-hair-mask-procapil-300ml",
-   "category": "beauty",
-   "drop": false,
-   "name": "ماسك شعر كلاري بروكابيل 300 مل",
-   "spec": "CLARY Hair Mask With Procapil 300ml • ماسك شعر للشعر الجاف والتالف",
    "image": "https://f.nooncdn.com/p/pzsku/Z10EA0A285CE735FE308EZ/45/1749987239/046bf622-cfb7-4674-9ff3-746552d836f4.jpg",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 220 جنيه",
+   "name": "ماسك شعر كلاري بروكابيل 300 مل",
    "retailers": [
     {
-     "store": "noon",
-     "price": 220,
-     "url": "https://www.noon.com/egypt-en/clary-hair-mask-with-procapil-300ml/Z10EA0A285CE735FE308EZ/p/",
      "affiliate_url": "https://www.noon.com/egypt-en/clary-hair-mask-with-procapil-300ml/Z10EA0A285CE735FE308EZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
      "in_stock": true,
-     "stale": false,
      "last_checked": "2026-12-07",
-     "deep_link_todo": false
+     "price": 220,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/clary-hair-mask-with-procapil-300ml/Z10EA0A285CE735FE308EZ/p/"
     },
     {
-     "store": "jumia",
+     "affiliate_url": "",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-07",
      "price": 334.99,
-     "url": "https://www.jumia.com.eg/clary-hair-mask-with-procapil-300ml-130035297.html",
-     "affiliate_url": "",
-     "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-07",
-     "deep_link_todo": true
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/clary-hair-mask-with-procapil-300ml-130035297.html"
     }
-   ]
+   ],
+   "spec": "CLARY Hair Mask With Procapil 300ml • ماسك شعر للشعر الجاف والتالف",
+   "verdict": "buy",
+   "verdict_reason": "أقل سعر متاح على نون 220 جنيه"
   },
   {
+   "category": "beauty",
+   "drop": false,
    "id": "clary-fresh-scalp-spray-120ml",
-   "category": "beauty",
-   "drop": false,
-   "name": "سبراي كلاري المنعش لفروة الرأس 120 مل",
-   "spec": "CLARY Fresh Scalp Spray 120ml • سبراي منعش لفروة الرأس",
    "image": "https://f.nooncdn.com/p/pzsku/Z991880E776E343EFD2B9Z/45/1764758392/0d0b55c2-ad73-4a00-99a6-4af328045d06.jpg?width=800",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 320 جنيه",
+   "name": "سبراي كلاري المنعش لفروة الرأس 120 مل",
    "retailers": [
     {
-     "store": "noon",
-     "price": 320,
-     "url": "https://www.noon.com/egypt-en/clary-fresh-scalp-spray/Z991880E776E343EFD2B9Z/p/",
      "affiliate_url": "https://www.noon.com/egypt-en/clary-fresh-scalp-spray/Z991880E776E343EFD2B9Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
      "in_stock": true,
-     "stale": false,
      "last_checked": "2026-12-07",
-     "deep_link_todo": false
+     "price": 320,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/clary-fresh-scalp-spray/Z991880E776E343EFD2B9Z/p/"
     },
     {
-     "store": "jumia",
+     "affiliate_url": "",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-07",
      "price": 241,
-     "url": "https://www.jumia.com.eg/clary-clary-fresh-scalp-spray120-ml-134145644.html",
-     "affiliate_url": "",
-     "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-07",
-     "deep_link_todo": true
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/clary-clary-fresh-scalp-spray120-ml-134145644.html"
     }
-   ]
+   ],
+   "spec": "CLARY Fresh Scalp Spray 120ml • سبراي منعش لفروة الرأس",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 320 جنيه"
   },
   {
+   "category": "beauty",
+   "drop": false,
    "id": "favelin-miracle-revive-hijab-shampoo-300ml",
-   "category": "beauty",
-   "drop": false,
-   "name": "شامبو فافلين ميراكل ريفايف للحجاب 300 مل",
-   "spec": "Favelin Miracle Revive Hijab Essentials Shampoo 300ml • شامبو مكثف للشعر المغطى",
    "image": "https://f.nooncdn.com/p/pzsku/ZA70CE0EAD14004B8DEC0Z/45/_/1784030871/9831d8a0-c6d7-4114-bf6d-3bca572f01d6.jpg",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 309 جنيه",
+   "name": "شامبو فافلين ميراكل ريفايف للحجاب 300 مل",
    "retailers": [
     {
-     "store": "noon",
-     "price": 309,
-     "url": "https://www.noon.com/egypt-en/favelin-miracle-revive-hijab-essentials-shampoo-300-ml/ZA70CE0EAD14004B8DEC0Z/p/",
      "affiliate_url": "https://www.noon.com/egypt-en/favelin-miracle-revive-hijab-essentials-shampoo-300-ml/ZA70CE0EAD14004B8DEC0Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
      "in_stock": true,
-     "stale": false,
      "last_checked": "2026-12-07",
-     "deep_link_todo": false
+     "price": 309,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/favelin-miracle-revive-hijab-essentials-shampoo-300-ml/ZA70CE0EAD14004B8DEC0Z/p/"
     },
     {
-     "store": "jumia",
+     "affiliate_url": "",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-07",
      "price": 249,
-     "url": "https://www.jumia.com.eg/favelin-miracle-revive-hijab-essentials-shampoo-300-ml-134784237.html",
-     "affiliate_url": "",
-     "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-07",
-     "deep_link_todo": true
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/favelin-miracle-revive-hijab-essentials-shampoo-300-ml-134784237.html"
     }
-   ]
+   ],
+   "spec": "Favelin Miracle Revive Hijab Essentials Shampoo 300ml • شامبو مكثف للشعر المغطى",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 309 جنيه"
   },
   {
+   "category": "beauty",
+   "drop": false,
    "id": "favelin-miracle-revive-co-wash-300ml",
-   "category": "beauty",
-   "drop": false,
-   "name": "بلسم فافلين كو ووش 2 في 1 — 300 مل",
-   "spec": "Favelin Miracle Revive Co-Wash Conditioner 300ml • بلسم وغسول 2 في 1",
    "image": "https://f.nooncdn.com/p/pzsku/ZA6FD00474B54FC8C13CAZ/45/_/1784030175/3d9219af-fbb6-451b-8661-99fff13ae94d.jpg",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 329 جنيه",
+   "name": "بلسم فافلين كو ووش 2 في 1 — 300 مل",
    "retailers": [
     {
-     "store": "noon",
-     "price": 329,
-     "url": "https://www.noon.com/egypt-en/favelin-miracle-revive-co-wash-300ml/ZA6FD00474B54FC8C13CAZ/p/",
      "affiliate_url": "https://www.noon.com/egypt-en/favelin-miracle-revive-co-wash-300ml/ZA6FD00474B54FC8C13CAZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
      "in_stock": true,
-     "stale": false,
      "last_checked": "2026-12-07",
-     "deep_link_todo": false
+     "price": 329,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/favelin-miracle-revive-co-wash-300ml/ZA6FD00474B54FC8C13CAZ/p/"
     },
     {
-     "store": "jumia",
+     "affiliate_url": "",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-07",
      "price": 315,
-     "url": "https://www.jumia.com.eg/favelin-miracle-revive-co-wash-conditioner-300ml-134919118.html",
-     "affiliate_url": "",
-     "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-07",
-     "deep_link_todo": true
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/favelin-miracle-revive-co-wash-conditioner-300ml-134919118.html"
     }
-   ]
+   ],
+   "spec": "Favelin Miracle Revive Co-Wash Conditioner 300ml • بلسم وغسول 2 في 1",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 329 جنيه"
   },
   {
-   "id": "clary-hair-care-set-4pcs",
    "category": "beauty",
    "drop": false,
-   "name": "مجموعة العناية بالشعر كلاري — 4 قطع",
-   "spec": "Clary Hair Care Set: Shampoo 300ml + Conditioner 300ml + Hair Mask 300ml + Hair Serum 100ml • مجموعة كاملة للعناية بالشعر",
+   "id": "clary-hair-care-set-4pcs",
    "image": "https://f.nooncdn.com/p/846cf094860c57a0baede01eb9907e06|pzsku/ZCFDD33E83603972AA003Z/45/1770737828/2fbf8dbd-d2ff-4a24-b20c-7cb8b1d52065.jpg?width=800",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,350.8 جنيه",
+   "name": "مجموعة العناية بالشعر كلاري — 4 قطع",
    "retailers": [
     {
-     "store": "noon",
-     "price": 1350.8,
-     "url": "https://www.noon.com/egypt-en/clary-hair-care-set-shampoo-300-ml-conditioner-300-ml-hair-mask-300-ml-and-hair-serum-100-ml/ZCFDD33E83603972AA003Z/p/",
      "affiliate_url": "https://www.noon.com/egypt-en/clary-hair-care-set-shampoo-300-ml-conditioner-300-ml-hair-mask-300-ml-and-hair-serum-100-ml/ZCFDD33E83603972AA003Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
      "in_stock": true,
-     "stale": false,
      "last_checked": "2026-12-07",
-     "deep_link_todo": false
+     "price": 1350.8,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/clary-hair-care-set-shampoo-300-ml-conditioner-300-ml-hair-mask-300-ml-and-hair-serum-100-ml/ZCFDD33E83603972AA003Z/p/"
     },
     {
-     "store": "jumia",
-     "price": 1780,
-     "url": "https://www.jumia.com.eg/clary-hair-care-set-shampoo-300-ml-conditioner-300-ml-hair-mask-300-ml-and-hair-serum-100-ml.-135436200.html",
      "affiliate_url": "",
+     "deep_link_todo": true,
      "in_stock": true,
-     "stale": false,
      "last_checked": "2026-12-07",
-     "deep_link_todo": true
+     "price": 1780,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/clary-hair-care-set-shampoo-300-ml-conditioner-300-ml-hair-mask-300-ml-and-hair-serum-100-ml.-135436200.html"
     }
-   ]
+   ],
+   "spec": "Clary Hair Care Set: Shampoo 300ml + Conditioner 300ml + Hair Mask 300ml + Hair Serum 100ml • مجموعة كاملة للعناية بالشعر",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 1,350.8 جنيه"
   },
   {
+   "category": "beauty",
+   "drop": false,
    "id": "favelin-miracle-revive-hijab-set-3pcs",
-   "category": "beauty",
-   "drop": false,
-   "name": "مجموعة فافلين ميراكل ريفايف للحجاب — 3 قطع",
-   "spec": "Favelin Miracle Revive Hijab Essentials Hair Care Set: Volumizing Shampoo 300ml + Nourishing Hair Mask 300ml + 2-in-1 Co-Wash 300ml • روتين كامل للشعر المغطى",
    "image": "https://f.nooncdn.com/p/pzsku/ZACFB2E7CC6CFDB585ADEZ/45/_/1789663892/5b49cf47-1d93-4339-be85-5b3bfaeb791f.jpg?width=800",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 1,177 جنيه",
+   "name": "مجموعة فافلين ميراكل ريفايف للحجاب — 3 قطع",
    "retailers": [
     {
-     "store": "noon",
-     "price": 1177,
-     "url": "https://www.noon.com/egypt-en/favelin-miracle-revive-hijab-essentials-hair-care-set-volumizing-shampoo-300-ml-nourishing-hair-mask-300-ml-2-in-1-co-wash-conditioner-300-ml-complete-hair-care-routine-for-covered-weighed-down-hair/ZACFB2E7CC6CFDB585ADEZ/p/",
      "affiliate_url": "https://www.noon.com/egypt-en/favelin-miracle-revive-hijab-essentials-hair-care-set-volumizing-shampoo-300-ml-nourishing-hair-mask-300-ml-2-in-1-co-wash-conditioner-300-ml-complete-hair-care-routine-for-covered-weighed-down-hair/ZACFB2E7CC6CFDB585ADEZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
      "in_stock": true,
-     "stale": false,
      "last_checked": "2026-12-07",
-     "deep_link_todo": false
+     "price": 1177,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/favelin-miracle-revive-hijab-essentials-hair-care-set-volumizing-shampoo-300-ml-nourishing-hair-mask-300-ml-2-in-1-co-wash-conditioner-300-ml-complete-hair-care-routine-for-covered-weighed-down-hair/ZACFB2E7CC6CFDB585ADEZ/p/"
     }
-   ]
+   ],
+   "spec": "Favelin Miracle Revive Hijab Essentials Hair Care Set: Volumizing Shampoo 300ml + Nourishing Hair Mask 300ml + 2-in-1 Co-Wash 300ml • روتين كامل للشعر المغطى",
+   "verdict": "buy",
+   "verdict_reason": "أقل سعر متاح على نون 1,177 جنيه"
   },
   {
+   "category": "beauty",
+   "drop": false,
    "id": "defenscalp-hair-care-bundle",
-   "category": "beauty",
-   "drop": false,
-   "name": "باقة ديفينسكالب للعناية بالشعر",
-   "spec": "Defenscalp Hair Care Bundle: 2 Ampoules 10x10ml + Lotion 300ml + Shampoo 300ml • لتقوية الشعر وتغذيته",
    "image": "https://f.nooncdn.com/p/pzsku/Z7936019B14D4BB72E430Z/45/_/1793202338/4397591b-e3f6-4c90-b2b6-2da5f0dba92a.jpg?width=800",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,425 جنيه",
+   "name": "باقة ديفينسكالب للعناية بالشعر",
    "retailers": [
     {
-     "store": "noon",
-     "price": 2425,
-     "url": "https://www.noon.com/egypt-en/defenscalp-hair-care-bundle-2-ampoules-10x10ml-1-lotion-300ml-1-shampoo-300ml-hair-strengthening-nourishing-set-daily-routine-for-smooth-shiny-fuller-looking-hair/Z7936019B14D4BB72E430Z/p/",
      "affiliate_url": "https://www.noon.com/egypt-en/defenscalp-hair-care-bundle-2-ampoules-10x10ml-1-lotion-300ml-1-shampoo-300ml-hair-strengthening-nourishing-set-daily-routine-for-smooth-shiny-fuller-looking-hair/Z7936019B14D4BB72E430Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
      "in_stock": true,
-     "stale": false,
      "last_checked": "2026-12-07",
-     "deep_link_todo": false
+     "price": 2425,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/defenscalp-hair-care-bundle-2-ampoules-10x10ml-1-lotion-300ml-1-shampoo-300ml-hair-strengthening-nourishing-set-daily-routine-for-smooth-shiny-fuller-looking-hair/Z7936019B14D4BB72E430Z/p/"
     }
-   ]
+   ],
+   "spec": "Defenscalp Hair Care Bundle: 2 Ampoules 10x10ml + Lotion 300ml + Shampoo 300ml • لتقوية الشعر وتغذيته",
+   "verdict": "buy",
+   "verdict_reason": "أقل سعر متاح على نون 2,425 جنيه"
   },
   {
-   "id": "defenscalp-hair-care-set",
    "category": "beauty",
    "drop": false,
-   "name": "مجموعة ديفينسكالب للعناية بالشعر",
-   "spec": "Defenscalp Hair Care Set: Shampoo 300ml + Leave-in 300ml + Lotion 120ml + Ampoules 5x10ml • روتين يومي لشعر أقوى",
+   "id": "defenscalp-hair-care-set",
    "image": "https://f.nooncdn.com/p/pzsku/Z074DFC26CD64E2AA4A54Z/45/_/1793202986/c4e7a7cb-2822-456f-bb67-90e8e5f2ac12.jpg?width=800",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,045 جنيه",
+   "name": "مجموعة ديفينسكالب للعناية بالشعر",
    "retailers": [
     {
-     "store": "noon",
-     "price": 2045,
-     "url": "https://www.noon.com/egypt-en/defenscalp-hair-care-set-shampoo-300-ml-leave-in-300-ml-lotion-120-ml-ampoules-5x10-ml/Z074DFC26CD64E2AA4A54Z/p/",
      "affiliate_url": "https://www.noon.com/egypt-en/defenscalp-hair-care-set-shampoo-300-ml-leave-in-300-ml-lotion-120-ml-ampoules-5x10-ml/Z074DFC26CD64E2AA4A54Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
      "in_stock": true,
-     "stale": false,
      "last_checked": "2026-12-07",
-     "deep_link_todo": false
+     "price": 2045,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/defenscalp-hair-care-set-shampoo-300-ml-leave-in-300-ml-lotion-120-ml-ampoules-5x10-ml/Z074DFC26CD64E2AA4A54Z/p/"
     }
-   ]
+   ],
+   "spec": "Defenscalp Hair Care Set: Shampoo 300ml + Leave-in 300ml + Lotion 120ml + Ampoules 5x10ml • روتين يومي لشعر أقوى",
+   "verdict": "buy",
+   "verdict_reason": "أقل سعر متاح على نون 2,045 جنيه"
   },
   {
    "category": "phones",
