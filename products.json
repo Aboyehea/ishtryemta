@@ -358,7 +358,7 @@
      "affiliate_url": "https://jmia.io/ggnaPN3",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 22000,
      "stale": false,
      "store": "jumia",
@@ -380,7 +380,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a36-5g-dual-sim-awesome-black-8gb-ram-256gb-middle-east-version/N70158922V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 20999,
      "stale": false,
      "store": "noon",
@@ -397,14 +397,13 @@
     },
     {
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "broken": true,
      "deep_link_todo": true,
-     "in_stock": false,
-     "last_checked": "2026-12-04",
-     "price": 21619,
+     "in_stock": true,
+     "last_checked": "2026-12-07",
+     "price": 21800,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/samsung-galaxy-a36-dual-sim-5g-8gb-256gb-awesome-black-135203868.html"
+     "url": "https://www.jumia.com.eg/samsung-galaxy-a36-dual-sim-5g-8gb-256gb-awesome-black-135124284.html"
     }
    ],
    "spec": "بطارية 5,000 • تحديثات نظام 6 سنين",
@@ -413,7 +412,7 @@
   },
   {
    "category": "big",
-   "drop": false,
+   "drop": true,
    "id": "unionair-cooker-max11",
    "image": "https://media.btech.com/catalogs/9/a/b/c/9abc2c57266a61fac697471f9aefdc9e176aaa83_unionaire_gas_cookers_5_burners_2_.jpg",
    "name": "بوتاجاز يونيون إير ماكس 11 — 5 شعلة، 60×80 سم",
@@ -430,8 +429,8 @@
     {
      "affiliate_url": null,
      "in_stock": true,
-     "last_checked": "2026-12-04",
-     "price": 10499,
+     "last_checked": "2026-12-07",
+     "price": 10399,
      "stale": false,
      "store": "raneen",
      "url": "https://www.raneen.com/ar/el1145351bns-conf"
@@ -439,7 +438,7 @@
    ],
    "spec": "نصف أمان + مروحة • ستانلس ستيل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر حالي مؤكد 10,499 على رنين"
+   "verdict_reason": "نزل من 10,499 لـ 10,399 — وفّرت 100 جنيه"
   },
   {
    "category": "big",
@@ -452,7 +451,7 @@
      "affiliate_url": "https://jmia.io/5GjKqCf",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 10877,
      "stale": false,
      "store": "jumia",
@@ -474,7 +473,7 @@
   },
   {
    "category": "big",
-   "drop": true,
+   "drop": false,
    "id": "unionair-fridge-440",
    "image": "https://elghazawy.b-cdn.net/198525/1-1_wedty3eyb3k2m2il.webp",
    "name": "ثلاجة يونيون إير نوفروست — 440 لتر، URN-600",
@@ -483,7 +482,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/350-urn420lbl/ZF2276CB88E857E8166B5Z/p/?o=zf2276cb88e857e8166b5z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-04",
+     "last_checked": "2026-12-07",
      "price": 18999,
      "stale": false,
      "store": "noon",
@@ -492,16 +491,16 @@
     {
      "affiliate_url": null,
      "in_stock": true,
-     "last_checked": "2026-12-04",
-     "price": 19039,
+     "last_checked": "2026-12-07",
+     "price": 20999,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/ar/appliances/sinbo-unionaire?p=3"
+     "url": "https://www.raneen.com/ar/el1141268blk-conf"
     }
    ],
    "spec": "ديجيتال • موتور انفرتر • 2 باب",
-   "verdict": "buy",
-   "verdict_reason": "نون خلصت من المخزون — أقل سعر متاح حاليًا على رنين 19,039"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 19,039 لـ 20,999 — استنى نزول"
   },
   {
    "category": "big",
@@ -514,7 +513,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/no-frost-refrigerator-369-liters-14-feet-fnt-br400kb-black/N52080791A/p/?o=ed7552fb20b6abcc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 21970,
      "stale": false,
      "store": "noon",
@@ -524,7 +523,7 @@
      "affiliate_url": "https://jmia.io/ptx2kOG",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 24999,
      "stale": false,
      "store": "jumia",
