@@ -16916,16 +16916,16 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hand-mixer-electric-whisk-with-5-speeds-turbo-button-twin-stainless-steel-kneader-and-beater-for-mixing-whipping-whisking-kneading-450-w-hmp30-a0wh-white/N48624843A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 2444,
+     "last_checked": "2026-12-07",
+     "price": 2898,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/hand-mixer-electric-whisk-with-5-speeds-turbo-button-twin-stainless-steel-kneader-and-beater-for-mixing-whipping-whisking-kneading-450-w-hmp30-a0wh-white/N48624843A/p/"
     }
    ],
    "spec": "ستانلس ستيل",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,444 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 2,444 لـ 2,898 — استنى نزول"
   },
   {
    "category": "kitchen",
@@ -16938,7 +16938,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/genuine-blender-with-grinder-and-grater-1-5-l-400-w-lm2428eg-black/N36625139A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 1350,
      "stale": false,
      "store": "noon",
@@ -16951,7 +16951,7 @@
   },
   {
    "category": "kitchen",
-   "drop": false,
+   "drop": true,
    "id": "blender-with-mill-2-l-500-w-blp16-150bk-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZE19C5FBB79A44DB75836Z/45/_/1778747883/84716147-ce0e-46c7-bef4-488968123cd8.jpg",
    "name": "خلاط BLP16.150BK — أسود • 500 وات • 2 لتر",
@@ -16960,8 +16960,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/blender-with-mill-2-l-500-w-blp16-150bk-black/N70080654V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 1868,
+     "last_checked": "2026-12-07",
+     "price": 1866,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/blender-with-mill-2-l-500-w-blp16-150bk-black/N70080654V/p/"
@@ -16969,7 +16969,7 @@
    ],
    "spec": "BLP16.150BK",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 1,868 جنيه."
+   "verdict_reason": "نزل من 1,868 لـ 1,866 — وفّرت 2 جنيه"
   },
   {
    "category": "kitchen",
@@ -16982,7 +16982,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/kenwood-blp16-360bk-blender-500w-2l-blender-jar-grinder-mill-chopper-mill-2-speeds-with-pulse-function-ice-crush-function-blp16-360bk-500-w-blp16-360bk-black/N70087583V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 1999,
      "stale": false,
      "store": "noon",
@@ -17004,7 +17004,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/blender-ice-crush-function-multi-mill-grinder-chopper-2-speeds-2-l-500-w-blp15-360wh-white/N41582174A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 2199,
      "stale": false,
      "store": "noon",
@@ -17026,7 +17026,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/blender-2-l-with-pulse-function-and-grinder-mill-attachment-500-w-blp18-150bk-black-grey/N70179845V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 2199,
      "stale": false,
      "store": "noon",
