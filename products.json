@@ -10074,17 +10074,18 @@
   },
   {
    "category": "big",
-   "drop": false,
+   "drop": true,
    "id": "haier-ac-1-5hp-hsu-12kcric",
    "image": "https://f.nooncdn.com/p/pzsku/Z2D462B369BDC9A026B78Z/45/_/1779094557/86dcdec9-86b1-4bc5-92dc-82091cd04e25.jpg",
+   "last_checked": "2026-12-07",
    "name": "تكييف هاير 1.5 حصان — بارد فقط — HSU-12KCRIC",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/haier-1-5-hp-cooling-only-smart-eco-inverter-hsu-12kcric-1-5-m-1000-w-hsu-12kcric-hsu-12kcrica-hsu-12kcroc-r32a-white/N70103858V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
-     "price": 19988.0,
+     "last_checked": "2026-12-07",
+     "price": 19799.0,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/haier-1-5-hp-cooling-only-smart-eco-inverter-hsu-12kcric-1-5-m-1000-w-hsu-12kcric-hsu-12kcrica-hsu-12kcroc-r32a-white/N70103858V/p/"
@@ -10092,20 +10093,21 @@
    ],
    "spec": "سبليت • بارد فقط • أبيض • إنفرتر",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 19,988 جنيه."
+   "verdict_reason": "نزل من 19,988 لـ 19,799 — وفّرت 189 جنيه"
   },
   {
    "category": "big",
    "drop": false,
    "id": "carrier-ac-1-5hp-m1seft-12crn8f-q8",
    "image": "https://f.nooncdn.com/p/pzsku/ZB6D244BE4913B8404008Z/45/_/1794494861/5cf8366e-2879-4da2-a4e7-0d7b32c48707.jpg",
+   "last_checked": "2026-12-07",
    "name": "تكييف كاريير 1.5 حصان — بارد فقط — M1SEFT-12CRN8F-Q8",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/xtreme-pro-1-5hp-cool-only-m1seft-12crn8f-q8-m0seft-12cn8-x2q8-white/N70371023V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 19999.0,
      "stale": false,
      "store": "noon",
@@ -10121,13 +10123,14 @@
    "drop": false,
    "id": "midea-ac-1-5hp-msct-12cr",
    "image": "https://f.nooncdn.com/p/pzsku/ZD5C35AE18E0E3D9F8F49Z/45/_/1778592203/c50187a1-c096-4a11-8101-333cd9cc0a57.jpg",
+   "last_checked": "2026-12-07",
    "name": "تكييف ميديا 1.5 حصان — بارد فقط — MSCT-12CR",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/split-air-conditioner-1-5-horse-power-cooling-only-msct-12cr-white/N52080682A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 20120.0,
      "stale": false,
      "store": "noon",
@@ -10143,13 +10146,14 @@
    "drop": true,
    "id": "xtreme-pro-1-5hp-cool-only-m1seft-12crn8f-q8",
    "image": "https://f.nooncdn.com/p/pzsku/Z37DE523FCAD188C10E9DZ/45/_/1778592381/38bc7d5a-6191-4c49-ae15-c335edc87bea.jpg",
+   "last_checked": "2026-12-07",
    "name": "تكييف إكس تريم برو 1.5 حصان بارد فقط M1SEFT-12CRN8F-Q8 — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/xtreme-pro-1-5hp-cool-only-m1seft-12crn8f-q8-m1seft-12crn8f-q8-white/N70368732V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 20049.85,
      "stale": false,
      "store": "noon",
@@ -10165,13 +10169,14 @@
    "drop": false,
    "id": "air-conditioner-1-5-hp-cool-inverter-eco-hsu",
    "image": "https://f.nooncdn.com/p/pzsku/Z5B14346627319DEB0165Z/45/_/1779094221/d0006212-09e3-43ad-8c9b-110250032cad.jpg",
+   "last_checked": "2026-12-07",
    "name": "تكييف 1.5 حصان بارد انفرتر إيكو HSU-12KCSID — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/air-conditioner-1-5-hp-cool-inverter-eco-hsu-12kcsid-white/N70104520V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 20666,
      "stale": false,
      "store": "noon",
@@ -10187,13 +10192,14 @@
    "drop": false,
    "id": "ai-eco-master-1-5-hp-inverter-cool-only-split-ac",
    "image": "https://f.nooncdn.com/p/pzsku/Z96E3D8E6D0B3EF0FE3BBZ/45/_/1778592381/110cbb9a-b20f-4082-8bd6-cd13eafb6e18.jpg",
+   "last_checked": "2026-12-07",
    "name": "تكييف AI إيكو ماستر 1.5 حصان انفرتر بارد فقط M1SEFT-12CRDN8F — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/ai-eco-master-1-5-hp-inverter-cool-only-split-ac-m1seft-12crdn8f-m1seft-12crdn8f-white/N70213986V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 24350,
      "stale": false,
      "store": "noon",
