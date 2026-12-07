@@ -11031,13 +11031,14 @@
    "drop": false,
    "id": "extra-large-air-fryer-with-rapidair-technology",
    "image": "https://f.nooncdn.com/p/pzsku/Z048D0E88D184ABCCBA2DZ/45/_/1780919475/ab8d16d9-f333-4db6-b5f7-9994a316d56e.jpg",
+   "last_checked": "2026-12-07",
    "name": "قلاية فيليبس الهوائية الكبيرة 1700 وات 6.2 لتر NA130 — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/extra-large-air-fryer-with-rapidair-technology-and-12-preset-menus-6-2-l-1700-w-na130-black/N70109305V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 7777,
      "stale": false,
      "store": "noon",
@@ -11053,13 +11054,14 @@
    "drop": false,
    "id": "philips-airfryer-3000-series-airfryer-xl-see",
    "image": "https://f.nooncdn.com/p/pzsku/Z8C00CAD75EBC4534E12CZ/45/_/1780913881/9653f20e-a29d-4155-8fac-e7416d38e2de.jpg",
+   "last_checked": "2026-12-07",
    "name": "قلاية فيليبس الهوائية 3000 سيريس XL 1700 وات 6.2 لتر NA332/09 — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/philips-airfryer-3000-series-airfryer-xl-see-through-cooking-window-16-cooking-functions-touchscreen-rapidair-plus-technology-6-2-l-1700-w-na332-09-black-6-2-l-1700-w-na332-09-black/N70137330V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 11499,
      "stale": false,
      "store": "noon",
@@ -11075,13 +11077,14 @@
    "drop": false,
    "id": "airfryer-xl-see-through-cooking-window-16-cooking",
    "image": "https://f.nooncdn.com/p/pzsku/Z9741CB48F95E45D70FCCZ/45/_/1780913438/89ea2e11-e21f-47d9-843b-8948bb256302.jpg",
+   "last_checked": "2026-12-07",
    "name": "قلاية فيليبس الهوائية XL 1700 وات 6.2 لتر NA332/00 — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/airfryer-xl-see-through-cooking-window-16-cooking-functions-touchscreen-rapidair-plus-technology-6-2-l-1700-w-na332-00-black/N70131431V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 11499,
      "stale": false,
      "store": "noon",
@@ -11094,17 +11097,18 @@
   },
   {
    "category": "kitchen",
-   "drop": false,
+   "drop": true,
    "id": "microwave-20-l-1200-w-mw20-ja11a-black",
    "image": "https://f.nooncdn.com/p/pnsku/N46938459A/45/_/1766380488/59c797b0-1919-4b20-a572-9b603465f4c3.jpg",
+   "last_checked": "2026-12-07",
    "name": "ميكروويف 20 لتر 1200 وات MW20-JA11A — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/microwave-20-l-1200-w-mw20-ja11a-black/N46938459A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 3870,
+     "last_checked": "2026-12-07",
+     "price": 3865.8,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/microwave-20-l-1200-w-mw20-ja11a-black/N46938459A/p/"
@@ -11112,21 +11116,22 @@
    ],
    "spec": "ميكروويف • 20 لتر • 1200 وات • أسود",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 3,870 جنيه"
+   "verdict_reason": "نزل من 3,870 لـ 3,865.80 — وفّرت 4.20 جنيه"
   },
   {
    "category": "kitchen",
    "drop": false,
    "id": "solo-microwave-oven-with-mechanical-dial-controls",
    "image": "https://f.nooncdn.com/p/pzsku/Z19270842B77E4CEBE4D2Z/45/_/1778748095/88930e83-0f0e-4cee-bbbe-63e3c73355ee.jpg",
+   "last_checked": "2026-12-07",
    "name": "ميكروويف فريش سولو 20 لتر 700 وات FMW-20MC-B — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/solo-microwave-oven-with-mechanical-dial-controls-and-glass-turntable-20-l-700-w-fmw-20mc-b-black/N46456893A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 4266,
+     "last_checked": "2026-12-07",
+     "price": 4299,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/solo-microwave-oven-with-mechanical-dial-controls-and-glass-turntable-20-l-700-w-fmw-20mc-b-black/N46456893A/p/"
@@ -11134,20 +11139,21 @@
    ],
    "spec": "ميكروويف سولو • 20 لتر • 700 وات • تحكم ميكانيكي • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 4,266 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 4,299 جنيه."
   },
   {
    "category": "kitchen",
    "drop": false,
    "id": "fresh-mechanical-microwave-25-liter-solo-silver",
    "image": "https://f.nooncdn.com/p/pzsku/ZCC54A0D9EEA2A463B1B3Z/45/_/1786626974/c6ddc682-b10f-40bd-a472-9d5af1ba1c87.jpg",
+   "last_checked": "2026-12-07",
    "name": "ميكروويف فريش ميكانيكي 25 لتر سولو FMW-25MC-S — فضي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/fresh-mechanical-microwave-25-liter-solo-silver-fmw-25mc-s/ZCC54A0D9EEA2A463B1B3Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 4999,
      "stale": false,
      "store": "noon",
