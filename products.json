@@ -6724,7 +6724,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "oppo-reno-15f-5g-8gb-256gb-blue",
    "image": "https://f.nooncdn.com/p/pzsku/ZDAE3C6F4E6EFA13F62C3Z/45/_/1780306438/51e76a4a-8128-4b63-acde-f52bebc8aad0.jpg",
    "name": "أوبو رينو 15F (5G) — 8 جيجا رام + 256 جيجا — أزرق",
@@ -6733,8 +6733,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/reno-15f-dual-sim-aurora-blue-8gb-ram-256gb-5g-middle-east-version/N70338772V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 27411,
+     "last_checked": "2026-12-07",
+     "price": 27116.35,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/reno-15f-dual-sim-aurora-blue-8gb-ram-256gb-5g-middle-east-version/N70338772V/p/"
@@ -6742,7 +6742,7 @@
    ],
    "spec": "شريحتين • 5G • أزرق",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 27,411 جنيه"
+   "verdict_reason": "نزل من 27,411 لـ 27,116.35 — وفّرت 294.65 جنيه"
   },
   {
    "category": "phones",
@@ -6755,8 +6755,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-twilight-violet-8gb-ram-256gb-middle-east-version/N70405059V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 29377.0,
+     "last_checked": "2026-12-07",
+     "price": 29377.25,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-twilight-violet-8gb-ram-256gb-middle-east-version/N70405059V/p/"
@@ -6764,7 +6764,7 @@
    ],
    "spec": "شريحتين • 5G • بنفسجي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 29,377 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 29,377.25 جنيه."
   },
   {
    "category": "phones",
@@ -6777,8 +6777,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-pop-white-8gb-ram-256gb-middle-east-version/N70405058V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 29377.0,
+     "last_checked": "2026-12-07",
+     "price": 29377.25,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-pop-white-8gb-ram-256gb-middle-east-version/N70405058V/p/"
@@ -6786,7 +6786,7 @@
    ],
    "spec": "شريحتين • 5G • أبيض",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 29,377 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 29,377.25 جنيه."
   },
   {
    "category": "phones",
@@ -6799,8 +6799,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/reno16-f-ai-phone-dual-sim-5g-twilight-violet-12gb-ram-256gb-middle-east-version/N70405268V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 31850.0,
+     "last_checked": "2026-12-07",
+     "price": 32518.6,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/reno16-f-ai-phone-dual-sim-5g-twilight-violet-12gb-ram-256gb-middle-east-version/N70405268V/p/"
@@ -6808,7 +6808,7 @@
    ],
    "spec": "شريحتين • 5G • بنفسجي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 31,850 جنيه."
+   "verdict_reason": "طلع من 31,850 لـ 32,518.6"
   },
   {
    "category": "phones",
@@ -6821,7 +6821,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/reno16-f-ai-phone-dual-sim-5g-pop-white-12gb-ram-256gb-middle-east-version/N70405267V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 32790.0,
      "stale": false,
      "store": "noon",
@@ -6843,7 +6843,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/reno-15-dual-sim-aurora-white-12gb-ram-256gb-5g-middle-east-version/N70275516V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 35749,
      "stale": false,
      "store": "noon",
