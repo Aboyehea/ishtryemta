@@ -6282,7 +6282,7 @@
    ],
    "spec": "شريحتين • 4G • بنفسجي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 13,136 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 13,136.1 جنيه."
   },
   {
    "category": "phones",
@@ -6370,7 +6370,7 @@
    ],
    "spec": "شريحة نانو + eSIM • 5G • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 72,771 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 72,771.05 جنيه."
   },
   {
    "category": "phones",
@@ -6436,7 +6436,7 @@
    ],
    "spec": "eSIM فقط • 5G • لافندر",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 73,093 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 73,093.1 جنيه."
   },
   {
    "category": "phones",
@@ -6458,7 +6458,7 @@
    ],
    "spec": "eSIM فقط • 5G • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 73,093 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 73,093.1 جنيه."
   },
   {
    "category": "phones",
@@ -6534,7 +6534,7 @@
    ],
    "spec": "eSIM فقط • 5G • أزرق داكن",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 101,281 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 101,281.4 جنيه."
   },
   {
    "category": "phones",
@@ -13144,11 +13144,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/loreal-paris-elvive-glycolic-gloss-shampoo-for-dull-porous-hair-400ml/Z146480436FBF8467A3EAZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 294,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/loreal-paris-elvive-glycolic-gloss-shampoo-for-dull-porous-hair-400ml/Z146480436FBF8467A3EAZ/p/"
+     "url": "https://www.noon.com/egypt-en/loreal-paris-elvive-glycolic-gloss-shampoo-for-dull-porous-hair-400ml/Z146480436FBF8467A3EAZ/p/",
+     "old_price": 1099
     }
    ],
    "spec": "شامبو • للشعر الباهت والمسامي • 400 مل",
@@ -13166,7 +13167,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dear-hydration-moisturizing-cream-60-gm/ZD1B095494603CE5D90D9Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 108,
      "stale": false,
      "store": "noon",
@@ -13188,11 +13189,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/instant-hydrating-fast-absorbing-hydrating-creamy-gel/Z1D156912763738538E1EZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 130,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/instant-hydrating-fast-absorbing-hydrating-creamy-gel/Z1D156912763738538E1EZ/p/"
+     "url": "https://www.noon.com/egypt-en/instant-hydrating-fast-absorbing-hydrating-creamy-gel/Z1D156912763738538E1EZ/p/",
+     "old_price": 185
     }
    ],
    "spec": "جل مرطب • سريع الامتصاص",
@@ -13210,11 +13212,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-face-cleanser-gel-for-oliy-acne-skin-with-salicylic-acid-200ml/Z2A78B198F98482867947Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 156,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/dermaelle-face-cleanser-gel-for-oliy-acne-skin-with-salicylic-acid-200ml/Z2A78B198F98482867947Z/p/"
+     "url": "https://www.noon.com/egypt-en/dermaelle-face-cleanser-gel-for-oliy-acne-skin-with-salicylic-acid-200ml/Z2A78B198F98482867947Z/p/",
+     "old_price": 239
     }
    ],
    "spec": "غسول وجه جل • ساليسيليك أسيد • 200 مل",
@@ -13232,7 +13235,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dear-hydration-moisturizing-gel-200-gm/Z0C5BC6D6FB6D7ADF2100Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 163,
      "stale": false,
      "store": "noon",
@@ -13254,7 +13257,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/moist-1-cica-cream-50g/ZC266954B937271C4A72FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 184,
      "stale": false,
      "store": "noon",
@@ -13276,11 +13279,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dear-hydration-moisturizing-cream-200-gm/ZC2EB414D3090F9C97545Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 199,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/dear-hydration-moisturizing-cream-200-gm/ZC2EB414D3090F9C97545Z/p/"
+     "url": "https://www.noon.com/egypt-en/dear-hydration-moisturizing-cream-200-gm/ZC2EB414D3090F9C97545Z/p/",
+     "old_price": 360
     }
    ],
    "spec": "كريم مرطب • 200 جم",
@@ -13298,11 +13302,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-barrier-repair-cica-cream-60ml/ZBC7DF3DC326E2A642BA6Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 214,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/dermaelle-barrier-repair-cica-cream-60ml/ZBC7DF3DC326E2A642BA6Z/p/"
+     "url": "https://www.noon.com/egypt-en/dermaelle-barrier-repair-cica-cream-60ml/ZBC7DF3DC326E2A642BA6Z/p/",
+     "old_price": 343
     }
    ],
    "spec": "كريم سيكا • 60 مل",
@@ -13320,11 +13325,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-pore-refining-brightening-niacinamide-toner-350ml/ZC91EACC779432D5BFD57Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 215,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/dermaelle-pore-refining-brightening-niacinamide-toner-350ml/ZC91EACC779432D5BFD57Z/p/"
+     "url": "https://www.noon.com/egypt-en/dermaelle-pore-refining-brightening-niacinamide-toner-350ml/ZC91EACC779432D5BFD57Z/p/",
+     "old_price": 295
     }
    ],
    "spec": "تونر • نياسيناميد • 350 مل",
@@ -13342,11 +13348,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-hyaluronic-acid-cleansing-gel-200ml-packaging-may-vary/Z7959883FE3B5C58871CFZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 199,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/dermaelle-hyaluronic-acid-cleansing-gel-200ml-packaging-may-vary/Z7959883FE3B5C58871CFZ/p/"
+     "url": "https://www.noon.com/egypt-en/dermaelle-hyaluronic-acid-cleansing-gel-200ml-packaging-may-vary/Z7959883FE3B5C58871CFZ/p/",
+     "old_price": 507
     }
    ],
    "spec": "غسول وجه جل • هيالورونيك أسيد • 200 مل",
@@ -13364,11 +13371,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-brightening-face-neck-cream-60ml/Z175D7B4EA0272B12CA23Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 225,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/dermaelle-brightening-face-neck-cream-60ml/Z175D7B4EA0272B12CA23Z/p/"
+     "url": "https://www.noon.com/egypt-en/dermaelle-brightening-face-neck-cream-60ml/Z175D7B4EA0272B12CA23Z/p/",
+     "old_price": 345
     }
    ],
    "spec": "كريم مفتح • للوجه والرقبة • 60 مل",
@@ -13386,11 +13394,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-hyalu-balance-hydra-gel-cream-hydra-oil-free-60-ml-packaging-may-vary/Z74673C17D2E8BE0441DCZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 253,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/dermaelle-hyalu-balance-hydra-gel-cream-hydra-oil-free-60-ml-packaging-may-vary/Z74673C17D2E8BE0441DCZ/p/"
+     "url": "https://www.noon.com/egypt-en/dermaelle-hyalu-balance-hydra-gel-cream-hydra-oil-free-60-ml-packaging-may-vary/Z74673C17D2E8BE0441DCZ/p/",
+     "old_price": 497
     }
    ],
    "spec": "جل كريم مرطب • خالٍ من الزيوت • 60 مل",
@@ -13430,11 +13439,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/60-piece-diapers-newborn-size-1-2-5-kg/N53402432A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 321,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/60-piece-diapers-newborn-size-1-2-5-kg/N53402432A/p/"
+     "url": "https://www.noon.com/egypt-en/60-piece-diapers-newborn-size-1-2-5-kg/N53402432A/p/",
+     "old_price": 416
     }
    ],
    "spec": "حفاضات • حديثي الولادة • مقاس 1 • 60 قطعة",
@@ -13452,11 +13462,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/molfix-premium-o2-baby-diapers-jumbo-pack-newborn-size-1-58-pieces/Z8FE24137E97FF68FDAF6Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 345,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/molfix-premium-o2-baby-diapers-jumbo-pack-newborn-size-1-58-pieces/Z8FE24137E97FF68FDAF6Z/p/"
+     "url": "https://www.noon.com/egypt-en/molfix-premium-o2-baby-diapers-jumbo-pack-newborn-size-1-58-pieces/Z8FE24137E97FF68FDAF6Z/p/",
+     "old_price": 424.06
     }
    ],
    "spec": "حفاضات • حديثي الولادة • مقاس 1 • عبوة جامبو • 58 قطعة",
@@ -13474,11 +13485,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mega-pack-of-60-xlarge-pants-diapers-size-6/ZDFA8B1122BD783E122C8Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 450,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/mega-pack-of-60-xlarge-pants-diapers-size-6/ZDFA8B1122BD783E122C8Z/p/"
+     "url": "https://www.noon.com/egypt-en/mega-pack-of-60-xlarge-pants-diapers-size-6/ZDFA8B1122BD783E122C8Z/p/",
+     "old_price": 566.27
     }
    ],
    "spec": "حفاضات بانتس • مقاس 6 • عبوة ميجا • 60 قطعة",
@@ -13496,11 +13508,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/baby-diapers-mega-pack-maxi-size-4-80-pieces/N44081635A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 450,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/baby-diapers-mega-pack-maxi-size-4-80-pieces/N44081635A/p/"
+     "url": "https://www.noon.com/egypt-en/baby-diapers-mega-pack-maxi-size-4-80-pieces/N44081635A/p/",
+     "old_price": 566.42
     }
    ],
    "spec": "حفاضات • ماكسي مقاس 4 • عبوة ميجا • 80 قطعة",
@@ -13518,11 +13531,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/80-piece-diapers-large-size-4-7-14-kg/N53363119A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 453.1,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/80-piece-diapers-large-size-4-7-14-kg/N53363119A/p/"
+     "url": "https://www.noon.com/egypt-en/80-piece-diapers-large-size-4-7-14-kg/N53363119A/p/",
+     "old_price": 675
     }
    ],
    "spec": "حفاضات • لارج مقاس 4 • 80 قطعة",
@@ -13544,7 +13558,8 @@
      "price": 401,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/80-piece-diapers-medium-size-3-4-9-kg/N53363115A/p/"
+     "url": "https://www.noon.com/egypt-en/80-piece-diapers-medium-size-3-4-9-kg/N53363115A/p/",
+     "old_price": 675
     }
    ],
    "spec": "حفاضات • ميديوم مقاس 3 • 80 قطعة",
@@ -13562,11 +13577,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/64-piece-diapers-junior-size-6-16-kg/N70043383V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 481.7,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/64-piece-diapers-junior-size-6-16-kg/N70043383V/p/"
+     "url": "https://www.noon.com/egypt-en/64-piece-diapers-junior-size-6-16-kg/N70043383V/p/",
+     "old_price": 655
     }
    ],
    "spec": "حفاضات • جونيور مقاس 6 • 64 قطعة",
@@ -13584,11 +13600,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mega-pack-of-76-maxi-pants-diapers-size-4/ZA4B9674C88B877904B99Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 487.4,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/mega-pack-of-76-maxi-pants-diapers-size-4/ZA4B9674C88B877904B99Z/p/"
+     "url": "https://www.noon.com/egypt-en/mega-pack-of-76-maxi-pants-diapers-size-4/ZA4B9674C88B877904B99Z/p/",
+     "old_price": 567.27
     }
    ],
    "spec": "حفاضات بانتس • ماكسي مقاس 4 • عبوة ميجا • 76 قطعة",
@@ -13606,11 +13623,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mega-pack-of-76-midi-pants-diapers-size-3/Z2E7E107EB136EF0B45C1Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 491.15,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/mega-pack-of-76-midi-pants-diapers-size-3/Z2E7E107EB136EF0B45C1Z/p/"
+     "url": "https://www.noon.com/egypt-en/mega-pack-of-76-midi-pants-diapers-size-3/Z2E7E107EB136EF0B45C1Z/p/",
+     "old_price": 566.34
     }
    ],
    "spec": "حفاضات بانتس • ميدي مقاس 3 • عبوة ميجا • 76 قطعة",
@@ -13628,11 +13646,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mega-pack-of-66-junior-pants-diapers-size-5/Z4E522406D5D5858476AAZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 504.25,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/mega-pack-of-66-junior-pants-diapers-size-5/Z4E522406D5D5858476AAZ/p/"
+     "url": "https://www.noon.com/egypt-en/mega-pack-of-66-junior-pants-diapers-size-5/Z4E522406D5D5858476AAZ/p/",
+     "old_price": 590.08
     }
    ],
    "spec": "حفاضات بانتس • جونيور مقاس 5 • عبوة ميجا • 66 قطعة",
@@ -13650,7 +13669,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mega-pack-of-72-junior-pants-diapers-size-5/Z7D802D47C736D802FF24Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 515,
      "stale": false,
      "store": "noon",
@@ -13672,7 +13691,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/diaper-pants-size-5-12-18-kg-70-diapers/N53377911A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 527.6,
      "stale": false,
      "store": "noon",
@@ -13694,11 +13713,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/lite-racer-4-0-shoes/Z6307C08299F236784069Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 2351,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/lite-racer-4-0-shoes/Z6307C08299F236784069Z/p/"
+     "url": "https://www.noon.com/egypt-en/lite-racer-4-0-shoes/Z6307C08299F236784069Z/p/",
+     "old_price": 4599
     }
    ],
    "spec": "حذاء رياضي",
@@ -13716,11 +13736,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/grand-court-base-3-0-shoes/Z6421C54B97AB17417BDBZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 2457,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/grand-court-base-3-0-shoes/Z6421C54B97AB17417BDBZ/p/"
+     "url": "https://www.noon.com/egypt-en/grand-court-base-3-0-shoes/Z6421C54B97AB17417BDBZ/p/",
+     "old_price": 5499
     }
    ],
    "spec": "حذاء رياضي",
@@ -13738,11 +13759,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/ZFE519CB682D5910EF0C5Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 2507,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/ZFE519CB682D5910EF0C5Z/p/"
+     "url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/ZFE519CB682D5910EF0C5Z/p/",
+     "old_price": 4199
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/Z86EBDBB2937A897E6AC5Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -13770,11 +13792,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/breaknet-sleek-shoes/Z45016C5A03E58529D1A8Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 2750,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/breaknet-sleek-shoes/Z45016C5A03E58529D1A8Z/p/"
+     "url": "https://www.noon.com/egypt-en/breaknet-sleek-shoes/Z45016C5A03E58529D1A8Z/p/",
+     "old_price": 4999
     }
    ],
    "spec": "حذاء رياضي",
@@ -13792,11 +13815,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/vl-court-base-shoes/Z160E68BA63D58206893DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 3000,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/vl-court-base-shoes/Z160E68BA63D58206893DZ/p/"
+     "url": "https://www.noon.com/egypt-en/vl-court-base-shoes/Z160E68BA63D58206893DZ/p/",
+     "old_price": 4999
     }
    ],
    "spec": "حذاء رياضي",
@@ -13814,11 +13838,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/breaknet-3-0-shoes/ZE0457A1CE99FBBE51EE3Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 3150,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/breaknet-3-0-shoes/ZE0457A1CE99FBBE51EE3Z/p/"
+     "url": "https://www.noon.com/egypt-en/breaknet-3-0-shoes/ZE0457A1CE99FBBE51EE3Z/p/",
+     "old_price": 4999
     }
    ],
    "spec": "حذاء رياضي",
@@ -13836,16 +13861,16 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dropset-base-training-shoes/Z5B1B70AB2849C222E560Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
-     "price": 3465,
+     "last_checked": "2026-12-07",
+     "price": 5499,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/dropset-base-training-shoes/Z5B1B70AB2849C222E560Z/p/"
     }
    ],
    "spec": "حذاء تدريب",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,465 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 3,465 لـ 5,499 — استنى نزول"
   },
   {
    "category": "shoes",
@@ -13858,11 +13883,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/vl-court-3-0-shoes/ZC26369A4D7912CC962DCZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 3780,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/vl-court-3-0-shoes/ZC26369A4D7912CC962DCZ/p/"
+     "url": "https://www.noon.com/egypt-en/vl-court-3-0-shoes/ZC26369A4D7912CC962DCZ/p/",
+     "old_price": 6999
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/vl-court-3-0-shoes/Z5D9004A18CD4E9A46CC2Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -13910,11 +13936,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/response-pace-running-shoes/ZB60A240D9AEAF01AD73BZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 2484,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/response-pace-running-shoes/ZB60A240D9AEAF01AD73BZ/p/"
+     "url": "https://www.noon.com/egypt-en/response-pace-running-shoes/ZB60A240D9AEAF01AD73BZ/p/",
+     "old_price": 4599
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/response-pace-running/Z2A2B3BB150BF50F48E2FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -13972,11 +13999,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/runfalcon-6-cloudfoam-running-shoes/ZCD59008B2D73333D4724Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 3300,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/runfalcon-6-cloudfoam-running-shoes/ZCD59008B2D73333D4724Z/p/"
+     "url": "https://www.noon.com/egypt-en/runfalcon-6-cloudfoam-running-shoes/ZCD59008B2D73333D4724Z/p/",
+     "old_price": 5499
     }
    ],
    "spec": "حذاء جري • كلاود فوم",
@@ -13994,11 +14022,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-7-running-shoes/Z98C557997F0A368935E9Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 2519,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/galaxy-7-running-shoes/Z98C557997F0A368935E9Z/p/"
+     "url": "https://www.noon.com/egypt-en/galaxy-7-running-shoes/Z98C557997F0A368935E9Z/p/",
+     "old_price": 4199
     }
    ],
    "spec": "حذاء جري",
@@ -14016,7 +14045,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-portal-remote-player-for-ps5-console/N53377140A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 18999,
      "stale": false,
      "store": "noon",
@@ -14038,7 +14067,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-portal-remote-player-playstation-5/N70027754V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 20754.5,
      "stale": false,
      "store": "noon",
@@ -14051,7 +14080,7 @@
   },
   {
    "category": "gaming",
-   "drop": false,
+   "drop": true,
    "id": "playstation-5-uae-version-console-digital-version",
    "image": "https://f.nooncdn.com/p/pzsku/ZDD017CE798E657838B0AZ/45/_/1780467353/beb024fa-6b15-4202-9ad3-be919286ea44.jpg",
    "name": "بلايستيشن 5 (نسخة الإمارات) ديجيتال مع ذراع تحكم — موديل 2023",
@@ -14060,20 +14089,20 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-digital-version-with-controller-new-model-2023/N70023443V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 50933.05,
+     "last_checked": "2026-12-07",
+     "price": 49719,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-digital-version-with-controller-new-model-2023/N70023443V/p/"
     }
    ],
    "spec": "جهاز بلايستيشن 5 • نسخة رقمية • مع ذراع تحكم • موديل 2023",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 45,490 لـ 50,933.05 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 50,933.05 لـ 49,719 — وفّرت 1,214.05 جنيه"
   },
   {
    "category": "gaming",
-   "drop": false,
+   "drop": true,
    "id": "playstation-5-slim-console-international-version",
    "image": "https://f.nooncdn.com/p/pzsku/ZBD978A7CA7F6ADCFD83DZ/45/_/1784203569/cc82c090-636a-4d34-a7b7-b21352110432.jpg",
    "name": "بلايستيشن 5 سليم (نسخة عالمية) إصدار ديجيتال مع ذراع تحكم",
@@ -14082,20 +14111,20 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 50000,
+     "last_checked": "2026-12-07",
+     "price": 49699,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/"
     }
    ],
    "spec": "جهاز بلايستيشن 5 سليم • إصدار ديجيتال • مع ذراع تحكم",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 46,990 لـ 50,000 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 50,000 لـ 49,699 — وفّرت 301 جنيه"
   },
   {
    "category": "gaming",
-   "drop": false,
+   "drop": true,
    "id": "playstation-5-uae-version-console-disc-version",
    "image": "https://f.nooncdn.com/p/pzsku/ZC5A84B518509B7D5726CZ/45/_/1780466889/b8f0a7ef-8fb7-4820-8e21-1bdb00b959fb.jpg",
    "name": "بلايستيشن 5 (نسخة الإمارات) مع مشغل أقراص وذراع تحكم — موديل 2023",
@@ -14104,16 +14133,16 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-disc-version-with-controller-new-model-2023/N70023437V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 53905.4,
+     "last_checked": "2026-12-07",
+     "price": 53777.45,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-disc-version-with-controller-new-model-2023/N70023437V/p/"
     }
    ],
    "spec": "جهاز بلايستيشن 5 • مع مشغل أقراص • مع ذراع تحكم • موديل 2023",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 47,490 لـ 53,905.4 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 53,905.40 لـ 53,777.45 — وفّرت 127.95 جنيه"
   },
   {
    "category": "gaming",
@@ -14126,7 +14155,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-disc-version-slim-console-with-controller-uae-version/N70022611V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 53905.4,
      "stale": false,
      "store": "noon",
@@ -14148,7 +14177,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-console-disc-version-with-controller-new-model-2023-international-version/N70038189V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 59999,
      "stale": false,
      "store": "noon",
@@ -14170,7 +14199,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-console-disc-version-with-extra-black-controller/N70027875V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 64999,
      "stale": false,
      "store": "noon",
@@ -14192,7 +14221,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-international-version-disc-dualsense-wireless-controller-double-pack/N70023291V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 63999,
      "stale": false,
      "store": "noon",
@@ -14214,8 +14243,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-disc-version-with-controller-new-model-2023/N70022609V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
-     "price": 53000,
+     "last_checked": "2026-12-07",
+     "price": 54000,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-disc-version-with-controller-new-model-2023/N70022609V/p/"
@@ -14223,7 +14252,7 @@
    ],
    "spec": "جهاز بلايستيشن 5 سليم • مع مشغل أقراص • مع ذراع تحكم • موديل 2023",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 53,000 جنيه."
+   "verdict_reason": "نون أرخص سعر حالي 54,000 جنيه"
   },
   {
    "category": "gaming",
@@ -14236,7 +14265,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-pro-international-version-console-with-controller/N70126156V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 94000,
      "stale": false,
      "store": "noon",
@@ -14258,11 +14287,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/gaming-controller-for-xbox-360/N36193967A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 390.16,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/gaming-controller-for-xbox-360/N36193967A/p/"
+     "url": "https://www.noon.com/egypt-en/gaming-controller-for-xbox-360/N36193967A/p/",
+     "old_price": 446.5
     }
    ],
    "spec": "ذراع تحكم سلكي • إكس بوكس 360",
@@ -14280,11 +14310,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/xbox-360-wired-controller-for-microsoft-xbox-360-game-controller-with-dual-vibration-turbo-for-xbox-360-360-slim-and-pc-windows-7-8-10/N14714573A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 435,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/xbox-360-wired-controller-for-microsoft-xbox-360-game-controller-with-dual-vibration-turbo-for-xbox-360-360-slim-and-pc-windows-7-8-10/N14714573A/p/"
+     "url": "https://www.noon.com/egypt-en/xbox-360-wired-controller-for-microsoft-xbox-360-game-controller-with-dual-vibration-turbo-for-xbox-360-360-slim-and-pc-windows-7-8-10/N14714573A/p/",
+     "old_price": 1000.0
     }
    ],
    "spec": "ذراع تحكم سلكي • اهتزاز مزدوج وتوربو • إكس بوكس 360 وPC",
@@ -14302,20 +14333,20 @@
      "affiliate_url": "https://www.noon.com/egypt-en/tegenaria-lite-wired-controller-for-pc-wired-1000hz-polling-rate-hall-effect-joysticks-and-2-remappable-buttons-dual-vibration-turbo-pc-gaming-controller-for-steam-android-ios-switch/N70185578V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
-     "price": 805,
+     "last_checked": "2026-12-07",
+     "price": 849,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/tegenaria-lite-wired-controller-for-pc-wired-1000hz-polling-rate-hall-effect-joysticks-and-2-remappable-buttons-dual-vibration-turbo-pc-gaming-controller-for-steam-android-ios-switch/N70185578V/p/"
     }
    ],
    "spec": "ذراع تحكم سلكي • أزرار هول إفكت • أزرار قابلة لإعادة التعيين • PC",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 805 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 805 لـ 849 — استنى نزول"
   },
   {
    "category": "gaming",
-   "drop": true,
+   "drop": false,
    "id": "k1-kaleid-wired-controller-for-xbox-series-x-s",
    "image": "https://f.nooncdn.com/p/pzsku/Z80EBCB80AFBA2650B7AFZ/45/_/1795593521/e7f01afa-484e-4efa-a107-15761642b117.jpg",
    "name": "ذراع تحكم K1 كاليد سلكي لإكس بوكس سيريس X|S",
@@ -14325,15 +14356,15 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-07",
-     "price": 1831,
+     "price": 2299,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/k1-kaleid-wired-controller-for-xbox-series-x-s-xbox-one-windows-10-11-steam-plug-and-play-gaming-gamepad-transparent-video-game-controller-with-hall-effect-joysticks-hall-trigger/N70097965V/p/"
     }
    ],
    "spec": "ذراع تحكم سلكي • شفاف • أزرار هول إفكت • إكس بوكس وPC",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 1,875 لـ 1,831 — وفّرت 44 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 1,831 لـ 2,299 — استنى نزول"
   },
   {
    "category": "gaming",
@@ -14346,11 +14377,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/k1-kaleid-flux-enhanced-wired-controller-for-xbox-rgb-lighting-and-hall-effect-joystick-compatible-with-xbox-series-x-s-xbox-one-windows-10-11-pc/N70098161V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 2199,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/k1-kaleid-flux-enhanced-wired-controller-for-xbox-rgb-lighting-and-hall-effect-joystick-compatible-with-xbox-series-x-s-xbox-one-windows-10-11-pc/N70098161V/p/"
+     "url": "https://www.noon.com/egypt-en/k1-kaleid-flux-enhanced-wired-controller-for-xbox-rgb-lighting-and-hall-effect-joystick-compatible-with-xbox-series-x-s-xbox-one-windows-10-11-pc/N70098161V/p/",
+     "old_price": 3999
     }
    ],
    "spec": "ذراع تحكم سلكي • إضاءة RGB • عصا هول إفكت • إكس بوكس وPC",
@@ -14372,13 +14404,14 @@
      "price": 2176,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/g7-se-wired-controller-for-xbox-series-x-s-xbox-one-windows-10-11-plug-and-play-gaming-gamepad-with-hall-effect-joysticks-hall-trigger-3-5-mm-audio-jack/N70063316V/p/"
+     "url": "https://www.noon.com/egypt-en/g7-se-wired-controller-for-xbox-series-x-s-xbox-one-windows-10-11-plug-and-play-gaming-gamepad-with-hall-effect-joysticks-hall-trigger-3-5-mm-audio-jack/N70063316V/p/",
+     "old_price": 3499
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/g7-se-wired-controller-for-xbox-series-x-s-xbox-one-windows-10-11-plug-and-play-gaming-gamepad-with-hall-effect-joysticks-hall-trigger-3-5mm-audio-jack/N70136389V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 2389,
      "stale": false,
      "store": "noon",
@@ -14400,7 +14433,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/xbox-wireless-controller-for-xbox-series-x-s-xbox-one-windows10-android-and-ios-velocity-green/N53399907A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 4605,
      "stale": false,
      "store": "noon",
@@ -14422,7 +14455,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/xbox-series-s-console-1tb-white/N70186652V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 34999,
      "stale": false,
      "store": "noon",
@@ -14444,11 +14477,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pair-of-non-slip-vinyl-dumbbells-sports-weights-for-home-workouts-ergonomic-design-for-a-firm-grip-suitable-for-strength-training-cardio-and-body-sculpting/Z454384BBBFD249E353AFZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 360,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/pair-of-non-slip-vinyl-dumbbells-sports-weights-for-home-workouts-ergonomic-design-for-a-firm-grip-suitable-for-strength-training-cardio-and-body-sculpting/Z454384BBBFD249E353AFZ/p/"
+     "url": "https://www.noon.com/egypt-en/pair-of-non-slip-vinyl-dumbbells-sports-weights-for-home-workouts-ergonomic-design-for-a-firm-grip-suitable-for-strength-training-cardio-and-body-sculpting/Z454384BBBFD249E353AFZ/p/",
+     "old_price": 460
     }
    ],
    "spec": "رياضة ولياقة منزلية",
@@ -14466,7 +14500,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/neoprene-dumbbell-pair-for-strength-training-and-fitness-hand-weights-for-home-workout-and-gym/ZBB550856C0B309A52158Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 399,
      "stale": false,
      "store": "noon",
@@ -14488,7 +14522,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hexagonal-vinyl-dumbbell-pair-2-pieces-anti-slip-rust-proof-neoprene-coated-hand-weights-for-strength-training-and-muscle-toning-suitable-for-women-men-home-and-gym/Z2FDAF09FC52F7F68F48EZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 399,
      "stale": false,
      "store": "noon",
@@ -14510,11 +14544,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/unisex-adjustable-wearable-wrist-and-ankle-weights-set-of-2-900g-per-pair-ideal-for-walking-yoga-dance-barre-gym-workouts-and-pilates/Z42FC77AAF5A01D80938FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 699,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/unisex-adjustable-wearable-wrist-and-ankle-weights-set-of-2-900g-per-pair-ideal-for-walking-yoga-dance-barre-gym-workouts-and-pilates/Z42FC77AAF5A01D80938FZ/p/"
+     "url": "https://www.noon.com/egypt-en/unisex-adjustable-wearable-wrist-and-ankle-weights-set-of-2-900g-per-pair-ideal-for-walking-yoga-dance-barre-gym-workouts-and-pilates/Z42FC77AAF5A01D80938FZ/p/",
+     "old_price": 850
     }
    ],
    "spec": "رياضة ولياقة منزلية",
@@ -14523,7 +14558,7 @@
   },
   {
    "category": "sports",
-   "drop": false,
+   "drop": true,
    "id": "double-dumbbells-vinyl-hexagon-hand-weights-for-muscle-train",
    "image": "https://f.nooncdn.com/p/pzsku/ZCA1E03738E1EC166D8B7Z/45/_/1719927477/c545a2fa-7322-4a92-b582-31ae2024c0eb.jpg",
    "name": "دامبل — أزرق • 3 كجم",
@@ -14532,16 +14567,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/double-dumbbells-vinyl-hexagon-hand-weights-for-muscle-training-3kg-blue/ZCA1E03738E1EC166D8B7Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
-     "price": 1200,
+     "last_checked": "2026-12-07",
+     "price": 1170,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/double-dumbbells-vinyl-hexagon-hand-weights-for-muscle-training-3kg-blue/ZCA1E03738E1EC166D8B7Z/p/"
+     "url": "https://www.noon.com/egypt-en/double-dumbbells-vinyl-hexagon-hand-weights-for-muscle-training-3kg-blue/ZCA1E03738E1EC166D8B7Z/p/",
+     "old_price": 2100
     }
    ],
    "spec": "فينيل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 1,200 جنيه."
+   "verdict_reason": "نزل من 1,200 لـ 1,170 — وفّرت 30 جنيه"
   },
   {
    "category": "sports",
@@ -14554,7 +14590,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pair-of-professional-rubber-hex-dumbbells-hex-dumbbell-for-gym-home-workouts-non-slip-steel-handle-multiple-weights-for-muscle-building-strength-cardio-training/Z8A06423A0E5D03DB598BZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 1568,
      "stale": false,
      "store": "noon",
@@ -14576,7 +14612,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/adjustable-30kg-weight-set-convertible-into-dumbbells-a-barbell-and-a-kettlebell-for-home-strength-and-fitness-training/Z58B2C3E5A7C7CF8D2174Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 1950,
      "stale": false,
      "store": "noon",
@@ -14598,7 +14634,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/sportq-6-in-1-multitasking-dumbbell-adjustable-on-weighted-ball-and-olympic-bars-push-up-training-ideal-for-free-weight-exercise-fitness-and-home-workout-unisex/Z3F2C3DDE8D79857679A6Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 1988,
      "stale": false,
      "store": "noon",
@@ -14608,7 +14644,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/sportq-7-in-1-multi-use-dumbbells-set-pair-dumbbell-kettlebell-abdominal-wheel-push-handle-straight-bar-extension-and-zigzag-adjustable-weights-home-gym-in-your-home/ZACEAFFC6B8233156C1CBZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 2950,
      "stale": false,
      "store": "noon",
@@ -14621,7 +14657,7 @@
   },
   {
    "category": "sports",
-   "drop": false,
+   "drop": true,
    "id": "double-dumbbells-vinyl-hexagon-hand-weights-for-muscle-train-2",
    "image": "https://f.nooncdn.com/p/pzsku/Z32EFA6A1C0F7BB848C18Z/45/_/1719927435/6ed14b42-d9ac-4bf9-aa8f-9fc6c90d91cc.jpg",
    "name": "دامبل — أزرق • 5 كجم",
@@ -14630,16 +14666,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/double-dumbbells-vinyl-hexagon-hand-weights-for-muscle-training-5kg-blue/Z32EFA6A1C0F7BB848C18Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
-     "price": 2000,
+     "last_checked": "2026-12-07",
+     "price": 1950,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/double-dumbbells-vinyl-hexagon-hand-weights-for-muscle-training-5kg-blue/Z32EFA6A1C0F7BB848C18Z/p/"
+     "url": "https://www.noon.com/egypt-en/double-dumbbells-vinyl-hexagon-hand-weights-for-muscle-training-5kg-blue/Z32EFA6A1C0F7BB848C18Z/p/",
+     "old_price": 3500
     }
    ],
    "spec": "فينيل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,000 جنيه."
+   "verdict_reason": "نزل من 2,000 لـ 1,950 — وفّرت 50 جنيه"
   },
   {
    "category": "sports",
@@ -14652,11 +14689,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/sportq-ultimate-premium-pro-adjustable-dumbbell-24kg-professional-comprehensive-training-equipment-for-home-gym-non-slip-handle-rust-resistant-1-piece/Z739D730D3969B62C5F11Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 5450,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/sportq-ultimate-premium-pro-adjustable-dumbbell-24kg-professional-comprehensive-training-equipment-for-home-gym-non-slip-handle-rust-resistant-1-piece/Z739D730D3969B62C5F11Z/p/"
+     "url": "https://www.noon.com/egypt-en/sportq-ultimate-premium-pro-adjustable-dumbbell-24kg-professional-comprehensive-training-equipment-for-home-gym-non-slip-handle-rust-resistant-1-piece/Z739D730D3969B62C5F11Z/p/",
+     "old_price": 7245
     }
    ],
    "spec": "قابل للتعديل • مانعة للانزلاق • 1 قطعة",
@@ -14674,11 +14712,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pro-track-1103-treadmill-120kg-user-capacity-adjustable-incline-home-fitness/Z0337E621559E3B2B5353Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 11900,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/pro-track-1103-treadmill-120kg-user-capacity-adjustable-incline-home-fitness/Z0337E621559E3B2B5353Z/p/"
+     "url": "https://www.noon.com/egypt-en/pro-track-1103-treadmill-120kg-user-capacity-adjustable-incline-home-fitness/Z0337E621559E3B2B5353Z/p/",
+     "old_price": 30000
     }
    ],
    "spec": "قابل للتعديل • 1103",
@@ -14696,7 +14735,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/treadmill-3810-2-hp-support-up-to-110-kg/Z605DAEF99BF8528E4FBBZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 14325,
      "stale": false,
      "store": "noon",
@@ -14722,7 +14761,8 @@
      "price": 12650,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/treadmill-x501d-1-5-hp-dc-1425-x-657-x-240-mm-max-supported-weight-up-to-120kg-3-incline-levels/ZFEC5D0DCAFD2FC4BAA5AZ/p/"
+     "url": "https://www.noon.com/egypt-en/treadmill-x501d-1-5-hp-dc-1425-x-657-x-240-mm-max-supported-weight-up-to-120kg-3-incline-levels/ZFEC5D0DCAFD2FC4BAA5AZ/p/",
+     "old_price": 15000
     }
    ],
    "spec": "X501D",
@@ -14740,7 +14780,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/treadmill-multi-func-city-star-track-folding-fitness-5-years-warranty-dc-motor-max-user-weight-150kg-2hp-59cm-110-cm-with-semi-automatic-lubrication-lcd-display-home-use/ZEBBEC2534351F4A3E611Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 14900,
      "stale": false,
      "store": "noon",
@@ -14766,7 +14806,8 @@
      "price": 11750,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/icon-2-in-1-foldable-treadmill-with-crazy-fit-vibration-plate-side-massage-running-walking-machine-adjustable-incline-8-shock-absorbers-110kg-capacity/Z1EF1E175E0618BE46DEEZ/p/"
+     "url": "https://www.noon.com/egypt-en/icon-2-in-1-foldable-treadmill-with-crazy-fit-vibration-plate-side-massage-running-walking-machine-adjustable-incline-8-shock-absorbers-110kg-capacity/Z1EF1E175E0618BE46DEEZ/p/",
+     "old_price": 18000
     }
    ],
    "spec": "قابل للطي • قابل للتعديل",
@@ -14788,7 +14829,8 @@
      "price": 13150,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/con-f02d-multi-function-motorized-treadmill-2-0-hp-120kg-capacity-with-massage-belt-twister-dumbbells/ZA9DED8D222E182C6356BZ/p/"
+     "url": "https://www.noon.com/egypt-en/con-f02d-multi-function-motorized-treadmill-2-0-hp-120kg-capacity-with-massage-belt-twister-dumbbells/ZA9DED8D222E182C6356BZ/p/",
+     "old_price": 15809
     }
    ],
    "spec": "F02D",
@@ -14810,7 +14852,8 @@
      "price": 13950,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/icon-3220-electric-treadmill-2-5hp-motor-14-speeds-15-level-auto-incline-shock-absorption-up-to-120kg/Z8981AB42FFB9FE2858C3Z/p/"
+     "url": "https://www.noon.com/egypt-en/icon-3220-electric-treadmill-2-5hp-motor-14-speeds-15-level-auto-incline-shock-absorption-up-to-120kg/Z8981AB42FFB9FE2858C3Z/p/",
+     "old_price": 16399
     }
    ],
    "spec": "3220",
@@ -14828,7 +14871,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/foldable-home-treadmill-supports-up-to-120-kg-features-a-multi-function-lcd-screen-shock-absorption-system-and-wheels-for-easy-transport-and-storage/Z432F1E02B9528FB99D58Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 17500,
      "stale": false,
      "store": "noon",
@@ -14850,7 +14893,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/foldable-treadmill-3hp-dc-turbo-motor-120kg-speed-1-12km-h-lcd-display-running-surface-42x120cm-manual-incline/Z17FEC2BD304276BEEF58Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 21800,
      "stale": false,
      "store": "noon",
@@ -14860,7 +14903,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/foldable-treadmill-dc-turbo-3hp-120kg-speed-1-12km-h-led-display-manual-incline-3-levels-running-surface-42x120cm-for-home/ZB22098D78B33D73AB17AZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 23180,
      "stale": false,
      "store": "noon",
@@ -14886,7 +14929,8 @@
      "price": 19185,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/wp400f4-foldable-walkingpad-z1f-compact-and-foldable-ultra-quiet-motor-ks-fit-app-handheld-remote-control/Z716B947A95087478DEABZ/p/"
+     "url": "https://www.noon.com/egypt-en/wp400f4-foldable-walkingpad-z1f-compact-and-foldable-ultra-quiet-motor-ks-fit-app-handheld-remote-control/Z716B947A95087478DEABZ/p/",
+     "old_price": 25000.0
     }
    ],
    "spec": "قابل للطي • WP400F4",
@@ -14908,7 +14952,8 @@
      "price": 34880,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/walkingpad-kingsmith-mx16-double-fold-treadmill-16km-h-2-in-1-foldable-walking-pad-for-home-use-running-machine-fitness-exercise-gym-support-app-led-display-pre-installed/Z3A15C818BE171AEAED86Z/p/"
+     "url": "https://www.noon.com/egypt-en/walkingpad-kingsmith-mx16-double-fold-treadmill-16km-h-2-in-1-foldable-walking-pad-for-home-use-running-machine-fitness-exercise-gym-support-app-led-display-pre-installed/Z3A15C818BE171AEAED86Z/p/",
+     "old_price": 49999.0
     }
    ],
    "spec": "قابل للطي • MX16",
@@ -14930,7 +14975,8 @@
      "price": 538,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/yoga-mat-with-carry-bag-68x24inch/N18550930A/p/"
+     "url": "https://www.noon.com/egypt-en/yoga-mat-with-carry-bag-68x24inch/N18550930A/p/",
+     "old_price": 749.0
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/yoga-mat-with-carry-strap-68x24inch/N18550922A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -14988,7 +15034,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/yoga-mat-thick-exercise-mat-with-attached-carrying-bag/ZBBAF89CEB07705833CD7Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 549,
      "stale": false,
      "store": "noon",
@@ -15021,15 +15067,15 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-07",
-     "price": 599,
+     "price": 670.5,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/yoga-and-gymnastics-exercise-mat/ZFA75466780E176AFA3B7Z/p/"
     }
    ],
    "spec": "رياضة ولياقة منزلية",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 599 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 599 لـ 670.50 — استنى نزول"
   },
   {
    "category": "sports",
@@ -15090,7 +15136,8 @@
      "price": 699,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/sportq-10mm-non-slip-yoga-mat-ideal-for-high-intensity-workouts-pilates-yoga-and-many-other-home-exercises/Z285763EA988F694A5ECAZ/p/"
+     "url": "https://www.noon.com/egypt-en/sportq-10mm-non-slip-yoga-mat-ideal-for-high-intensity-workouts-pilates-yoga-and-many-other-home-exercises/Z285763EA988F694A5ECAZ/p/",
+     "old_price": 803
     }
    ],
    "spec": "مانعة للانزلاق",
@@ -15152,11 +15199,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/cordless-drill-with-2-batteries-from-total-tools-green/N52726898A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 1380,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/cordless-drill-with-2-batteries-from-total-tools-green/N52726898A/p/"
+     "url": "https://www.noon.com/egypt-en/cordless-drill-with-2-batteries-from-total-tools-green/N52726898A/p/",
+     "old_price": 2223
     }
    ],
    "spec": "عدد وأدوات",
@@ -15174,7 +15222,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/cordless-drill-li-ion-12v-blue/N52726770A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 1726,
      "stale": false,
      "store": "noon",
@@ -15184,11 +15232,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/lithium-ion-cordless-drill-12v-2-battery-blue/N52726789A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 2426,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/lithium-ion-cordless-drill-12v-2-battery-blue/N52726789A/p/"
+     "url": "https://www.noon.com/egypt-en/lithium-ion-cordless-drill-12v-2-battery-blue/N52726789A/p/",
+     "old_price": 3527
     }
    ],
    "spec": "لاسلكي",
@@ -15206,7 +15255,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/lithium-ion-compact-brushless-impact-drill-20-v-speeds/ZCCA2BB830ACFCB6945E1Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 1975,
      "stale": false,
      "store": "noon",
@@ -15216,7 +15265,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/cordless-drill-20-v-battery-charger-kit-165-pcs/Z7E7E21A61F9BB864F30BZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 3600,
      "stale": false,
      "store": "noon",
@@ -15238,7 +15287,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/total-148-piece-power-tool-set-with-12v-cordless-drill-multicolour/ZAC882C29DF3C75F799F7Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 2222,
      "stale": false,
      "store": "noon",
@@ -15260,11 +15309,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/battery-imapct-drill-totaltools-multicolour/N53252631A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 2800,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/battery-imapct-drill-totaltools-multicolour/N53252631A/p/"
+     "url": "https://www.noon.com/egypt-en/battery-imapct-drill-totaltools-multicolour/N53252631A/p/",
+     "old_price": 3173
     }
    ],
    "spec": "عدد وأدوات",
@@ -15282,7 +15332,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/compact-brushless-cordless-drill-16-v-charger-2-batteries/ZCB09074BE635516447D1Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 2888,
      "stale": false,
      "store": "noon",
@@ -15326,7 +15376,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/total-tools-tool-kit-with-66nm-cordless-impact-drill-battery-charger-166-pcs/Z5FB67691534F9FD22E29Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 3477,
      "stale": false,
      "store": "noon",
@@ -15348,7 +15398,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/irrigation-connectors-set-5-pcs-1-2-inch-thhcs05122/Z19D40F7175F9DFB73738Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 168,
      "stale": false,
      "store": "noon",
@@ -15370,11 +15420,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/12-pcs-1-2-socket-set-silver-multicolour/N53251797A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 888,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/12-pcs-1-2-socket-set-silver-multicolour/N53251797A/p/"
+     "url": "https://www.noon.com/egypt-en/12-pcs-1-2-socket-set-silver-multicolour/N53251797A/p/",
+     "old_price": 1410
     }
    ],
    "spec": "عدد وأدوات",
@@ -15392,7 +15443,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/130w-rotary-tool-kit-with-252-accessories/Z5568FDCF6F1A9418F44EZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 1700,
      "stale": false,
      "store": "noon",
@@ -15414,11 +15465,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/kit-with-a-12-volt-drill-model-127-pieces-black-multicolour/N53252061A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-05",
+     "last_checked": "2026-12-07",
      "price": 3372,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/kit-with-a-12-volt-drill-model-127-pieces-black-multicolour/N53252061A/p/"
+     "url": "https://www.noon.com/egypt-en/kit-with-a-12-volt-drill-model-127-pieces-black-multicolour/N53252061A/p/",
+     "old_price": 4761
     }
    ],
    "spec": "عدد وأدوات",
@@ -15440,7 +15492,8 @@
      "price": 3575,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/socket-set-94-pieces-hexagon-black-32cm/N50792300A/p/"
+     "url": "https://www.noon.com/egypt-en/socket-set-94-pieces-hexagon-black-32cm/N50792300A/p/",
+     "old_price": 5900
     }
    ],
    "spec": "عدد وأدوات",
@@ -15462,7 +15515,8 @@
      "price": 5234,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/corded-electric-dws10501-disc-sanders-orange/N52726972A/p/"
+     "url": "https://www.noon.com/egypt-en/corded-electric-dws10501-disc-sanders-orange/N52726972A/p/",
+     "old_price": 7831
     }
    ],
    "spec": "DWS10501",
@@ -15528,7 +15582,8 @@
      "price": 8319,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/fit-electric-winch-600kg-wire-10-20m-1050w-pa600-20/Z6123C30AD3969E281904Z/p/"
+     "url": "https://www.noon.com/egypt-en/fit-electric-winch-600kg-wire-10-20m-1050w-pa600-20/Z6123C30AD3969E281904Z/p/",
+     "old_price": 9190
     }
    ],
    "spec": "PA600-20",
@@ -15572,7 +15627,8 @@
      "price": 199,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/4-in-1-car-vacuum-and-home-vacuum-cleaner-high-power-cordless-hand-vacuum-portable-dog-head-shape-dust-cleaner-quiet-car-vacuums-for-car-desk-pet-hair/Z38AEEF51CD40EC951C15Z/p/"
+     "url": "https://www.noon.com/egypt-en/4-in-1-car-vacuum-and-home-vacuum-cleaner-high-power-cordless-hand-vacuum-portable-dog-head-shape-dust-cleaner-quiet-car-vacuums-for-car-desk-pet-hair/Z38AEEF51CD40EC951C15Z/p/",
+     "old_price": 480
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/portable-handheld-vacuum-cleaner-designed-primarily-for-use-in-cars-its-sleek-and-ergonomic-design-makes-it-easy-to-hold-and-maneuver-into-tight-spaces-such-as-between-seats-and-in-cup-holders-the-vacuum-features-a-cordless-rechargeable-operation-as-/ZC01E5E9238F9C0348198Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -15604,7 +15660,8 @@
      "price": 1055,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/superdrive-car-portable-vacuum-cleaner-with-powerful-5000pa-suction-dc-12v-150w-high-power-long-cord-handheld-led-light/Z0008C4BB1F901C18BA0DZ/p/"
+     "url": "https://www.noon.com/egypt-en/superdrive-car-portable-vacuum-cleaner-with-powerful-5000pa-suction-dc-12v-150w-high-power-long-cord-handheld-led-light/Z0008C4BB1F901C18BA0DZ/p/",
+     "old_price": 1199
     }
    ],
    "spec": "إكسسوارات سيارات",
@@ -15626,7 +15683,8 @@
      "price": 1372,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/yesido-vc10-handheld-vacuum-cleaner-5000pa-suction-power-45500rpm-home-car-cleaning-tool/ZF098A1CD472C2557EB1EZ/p/"
+     "url": "https://www.noon.com/egypt-en/yesido-vc10-handheld-vacuum-cleaner-5000pa-suction-power-45500rpm-home-car-cleaning-tool/ZF098A1CD472C2557EB1EZ/p/",
+     "old_price": 2199
     }
    ],
    "spec": "VC10",
@@ -15648,7 +15706,8 @@
      "price": 2266,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/fekra-premium-18-pcs-kit-for-xiaomi-x20-x20-plus-x10-x10-plus-robot-vacuum-2-main-brush-4-filter-4-side-brush-4-mop-pads-4-dust-bag-replacement-parts-spare-repair-replace-attachments/Z88B5A2BFE37F8B0A45AAZ/p/"
+     "url": "https://www.noon.com/egypt-en/fekra-premium-18-pcs-kit-for-xiaomi-x20-x20-plus-x10-x10-plus-robot-vacuum-2-main-brush-4-filter-4-side-brush-4-mop-pads-4-dust-bag-replacement-parts-spare-repair-replace-attachments/Z88B5A2BFE37F8B0A45AAZ/p/",
+     "old_price": 2900
     }
    ],
    "spec": "إكسسوارات سيارات",
@@ -15670,7 +15729,8 @@
      "price": 2789,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/yesido-vc15-3-in-1-mini-portable-car-vacuum-cleaner-air-duster-10000pa-strong-suction-100-level-speed-with-led-display-type-c-charging-black/Z3B37C957D258133945FEZ/p/"
+     "url": "https://www.noon.com/egypt-en/yesido-vc15-3-in-1-mini-portable-car-vacuum-cleaner-air-duster-10000pa-strong-suction-100-level-speed-with-led-display-type-c-charging-black/Z3B37C957D258133945FEZ/p/",
+     "old_price": 4999
     }
    ],
    "spec": "VC15",
@@ -15692,7 +15752,8 @@
      "price": 2998,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/akane-2-in-1-vacuum-cleaner-600w-with-14kpa-suction-power-a-80856/Z51641B757D8AC4A27A16Z/p/"
+     "url": "https://www.noon.com/egypt-en/akane-2-in-1-vacuum-cleaner-600w-with-14kpa-suction-power-a-80856/Z51641B757D8AC4A27A16Z/p/",
+     "old_price": 10000
     }
    ],
    "spec": "إكسسوارات سيارات",
@@ -15714,7 +15775,8 @@
      "price": 3214,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/wiwu-air-compressor-vacuum-cleaner-wi-ai002-multifunction-5-in-1-black/Z248D3129F0EC1ED11DB5Z/p/"
+     "url": "https://www.noon.com/egypt-en/wiwu-air-compressor-vacuum-cleaner-wi-ai002-multifunction-5-in-1-black/Z248D3129F0EC1ED11DB5Z/p/",
+     "old_price": 4500
     }
    ],
    "spec": "WI-AI002",
@@ -15753,7 +15815,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large-dust-cup-5-stage-filtration-cyclonic-dust-collector-one-touch-dust-ejection-2400mah-battery-black/Z5EC113C2E02265B2145FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": false,
+     "in_stock": true,
      "last_checked": "2026-12-07",
      "price": 5500,
      "stale": false,
@@ -15762,8 +15824,8 @@
     }
    ],
    "spec": "إكسسوارات سيارات",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "أقل سعر متاح على نون 5,500 جنيه."
   },
   {
    "category": "car",
@@ -15780,7 +15842,8 @@
      "price": 8747,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/car-upholstery-cleaning-machine-24l-1200w-wet-dry-vacuum-cleaner-model-hpw1200-24/ZAF8BC639A24C5D9C6F7DZ/p/"
+     "url": "https://www.noon.com/egypt-en/car-upholstery-cleaning-machine-24l-1200w-wet-dry-vacuum-cleaner-model-hpw1200-24/ZAF8BC639A24C5D9C6F7DZ/p/",
+     "old_price": 9664
     }
    ],
    "spec": "HPW1200",
@@ -15812,7 +15875,8 @@
      "price": 5700,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/oka-dash-cam-car-recorder-1080-hd-night-vision-infrared-sensor/ZB6059188FD6C02174675Z/p/"
+     "url": "https://www.noon.com/egypt-en/oka-dash-cam-car-recorder-1080-hd-night-vision-infrared-sensor/ZB6059188FD6C02174675Z/p/",
+     "old_price": 6000
     }
    ],
    "spec": "إكسسوارات سيارات",
@@ -15834,7 +15898,8 @@
      "price": 1999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/dash-cam-vehicle-dvr-video-recorder-4-cameras-for-cars-black-box-front-rear-internal-night-vision-loop-recording/ZB7882EC45805CD7DABD8Z/p/"
+     "url": "https://www.noon.com/egypt-en/dash-cam-vehicle-dvr-video-recorder-4-cameras-for-cars-black-box-front-rear-internal-night-vision-loop-recording/ZB7882EC45805CD7DABD8Z/p/",
+     "old_price": 3000
     }
    ],
    "spec": "إكسسوارات سيارات",
@@ -15878,7 +15943,8 @@
      "price": 2590,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/mz-01-smart-dash-cam-for-safe-driving/Z7A06FBAA2B1D86239335Z/p/"
+     "url": "https://www.noon.com/egypt-en/mz-01-smart-dash-cam-for-safe-driving/Z7A06FBAA2B1D86239335Z/p/",
+     "old_price": 2999
     }
    ],
    "spec": "MZ-01",
@@ -15900,7 +15966,8 @@
      "price": 2901,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/front-camera-of-the-car-recording-and-viewing/N50853212A/p/"
+     "url": "https://www.noon.com/egypt-en/front-camera-of-the-car-recording-and-viewing/N50853212A/p/",
+     "old_price": 3888
     }
    ],
    "spec": "إكسسوارات سيارات",
@@ -15922,7 +15989,8 @@
      "price": 3700,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/cc3179q4-2k-1080p-mirror-dash-cam-with-10-touch-screen-starvis-2-night-vision-rear-view/Z40270F9FC709F3473441Z/p/"
+     "url": "https://www.noon.com/egypt-en/cc3179q4-2k-1080p-mirror-dash-cam-with-10-touch-screen-starvis-2-night-vision-rear-view/Z40270F9FC709F3473441Z/p/",
+     "old_price": 8500
     }
    ],
    "spec": "رؤية ليلية • شاشة لمس • CC3179Q4",
@@ -15944,7 +16012,8 @@
      "price": 5199,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/advanced-mz-02-car-dash-cam-dual-lens-4k-ultra-hd-resolution/Z5E275F0AF62A53724877Z/p/"
+     "url": "https://www.noon.com/egypt-en/advanced-mz-02-car-dash-cam-dual-lens-4k-ultra-hd-resolution/Z5E275F0AF62A53724877Z/p/",
+     "old_price": 5999
     }
    ],
    "spec": "MZ-02",
@@ -15966,7 +16035,8 @@
      "price": 5699,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/mz-03-professional-triple-lens-dash-cam-ultra-high-4k-resolution/ZC966010285E8BF22D50AZ/p/"
+     "url": "https://www.noon.com/egypt-en/mz-03-professional-triple-lens-dash-cam-ultra-high-4k-resolution/ZC966010285E8BF22D50AZ/p/",
+     "old_price": 6999
     }
    ],
    "spec": "MZ-03",
@@ -15984,11 +16054,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/oka-dash-cam-car-recorder-1080-hd-night-vision-infrared-sensor-bgv200/ZB862BDFE39FE6DA8BAF9Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 6499,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/oka-dash-cam-car-recorder-1080-hd-night-vision-infrared-sensor-bgv200/ZB862BDFE39FE6DA8BAF9Z/p/"
+     "url": "https://www.noon.com/egypt-en/oka-dash-cam-car-recorder-1080-hd-night-vision-infrared-sensor-bgv200/ZB862BDFE39FE6DA8BAF9Z/p/",
+     "old_price": 6999
     }
    ],
    "spec": "رؤية ليلية • BGV200",
@@ -16006,7 +16077,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dash-cam-a200-dual-channel-record-1080p-hdr-2-ips-screen-24h-parking-monitor-70mai-car-dvr-a200-wifi-app-130-fov/N70134115V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 6825,
      "stale": false,
      "store": "noon",
@@ -16028,7 +16099,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dash-cam-lite-vehicle-1080p-camera-midrive-d08-with-70mai-hardware-kit/N50824519A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 6999,
      "stale": false,
      "store": "noon",
@@ -16050,7 +16121,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/sokany-4-in-1-vertical-stick-vacuum-cleaner-sk-3378n-converts-to-handheld-and-car-vacuum-cleaner-2000w-powerful-suction-1-2l-dust-capacity-telescopic-aluminum-tube-insect-killing-function-silver-upgraded-version-1-year-warranty/Z2F9DF65B0313B5E7A757Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2399,
      "stale": false,
      "store": "noon",
@@ -16072,7 +16143,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/sokany-3-in-1-vacuum-cleaner-with-a-5-meter-cord-700ml-capacity-and-2000w-power-it-can-be-used-as-an-upright-vacuum-handheld-vacuum-or-for-cleaning-corners-and-tight-spaces-sk-13044/Z20AB4D7C1FC931D6FA4EZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2799,
      "stale": false,
      "store": "noon",
@@ -16094,7 +16165,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/bissell-bissell-featherweight-2-in-1-upright-vacuum-cleaner-lightweight-0-5l-capacity-450w-power-converts-to-handheld-ideal-for-hard-floors-0-5-l-450-w-2024e-black-titanium-blue-0-5-l-450-w-2024e-black-titanium-blue/N14453328A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 3128,
      "stale": false,
      "store": "noon",
@@ -16116,7 +16187,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/high-quality-vacuum-cleaner-from-sokany-hand-vacuum-cleaner-2000-watts-sk-3378/Z211911B1150930188AD4Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 3199,
      "stale": false,
      "store": "noon",
@@ -16138,11 +16209,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/karcher-cordless-vacuum-cleaner-for-carpets-hardwood-and-tile-floors-white-kb5-370-ml-7-w-kb5-white/N70262840V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 4849,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/karcher-cordless-vacuum-cleaner-for-carpets-hardwood-and-tile-floors-white-kb5-370-ml-7-w-kb5-white/N70262840V/p/"
+     "url": "https://www.noon.com/egypt-en/karcher-cordless-vacuum-cleaner-for-carpets-hardwood-and-tile-floors-white-kb5-370-ml-7-w-kb5-white/N70262840V/p/",
+     "old_price": 5999
     }
    ],
    "spec": "لاسلكي",
@@ -16160,11 +16232,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/compact-power-cyclonic-bagless-canister-vacuum-cleaner-1-5-l-with-parquet-and-crevice-nozzles-750-w-tw3751eg-black-blue/N70014588V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 4999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/compact-power-cyclonic-bagless-canister-vacuum-cleaner-1-5-l-with-parquet-and-crevice-nozzles-750-w-tw3751eg-black-blue/N70014588V/p/"
+     "url": "https://www.noon.com/egypt-en/compact-power-cyclonic-bagless-canister-vacuum-cleaner-1-5-l-with-parquet-and-crevice-nozzles-750-w-tw3751eg-black-blue/N70014588V/p/",
+     "old_price": 6999
     }
    ],
    "spec": "TW3751EG",
@@ -16182,8 +16255,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/electric-canister-vacuum-1-3-l-2000-w-vc5420nntr-multicolour/N52064457A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 6340,
+     "last_checked": "2026-12-08",
+     "price": 6332.55,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/electric-canister-vacuum-1-3-l-2000-w-vc5420nntr-multicolour/N52064457A/p/"
@@ -16191,7 +16264,7 @@
    ],
    "spec": "VC5420NNTR",
    "verdict": "buy",
-   "verdict_reason": "نزل من 6,359 لـ 6,340 — وفّرت 19 جنيه"
+   "verdict_reason": "نزل من 6,340 لـ 6,332.55 — وفّرت 7.45 جنيه"
   },
   {
    "category": "home",
@@ -16204,7 +16277,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/bagless-canister-vacuum-cleaner-2-2-l-2000-w-mc-cl605k747-black/N53378958A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 8530,
      "stale": false,
      "store": "noon",
@@ -16217,7 +16290,7 @@
   },
   {
    "category": "home",
-   "drop": false,
+   "drop": true,
    "id": "bagless-canister-vacuum-cleaner-2-2-l-2000-w-mc-cl605ke47-mc",
    "image": "https://f.nooncdn.com/p/pzsku/Z5DC6453408D3F89A6E4FZ/45/_/1780306484/abf889d3-c43a-40e2-93ea-3829b28dff1a.jpg",
    "name": "مكنسة كهربائية MC-CL605KE47 — أسود • 2000 وات • 2.2 لتر",
@@ -16226,8 +16299,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/bagless-canister-vacuum-cleaner-2-2-l-2000-w-mc-cl605ke47-mc-cl605-mc-cl-605k149-jet-black/N53384941A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 8800,
+     "last_checked": "2026-12-08",
+     "price": 8700,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/bagless-canister-vacuum-cleaner-2-2-l-2000-w-mc-cl605ke47-mc-cl605-mc-cl-605k149-jet-black/N53384941A/p/"
@@ -16235,11 +16308,11 @@
    ],
    "spec": "MC-CL605KE47",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 8,800 جنيه"
+   "verdict_reason": "نزل من 8,800 لـ 8,700 — وفّرت 100 جنيه"
   },
   {
    "category": "home",
-   "drop": true,
+   "drop": false,
    "id": "vacuum-cleaner-2000w-2000-w-mc-yl633-black-green",
    "image": "https://f.nooncdn.com/p/pzsku/Z80E67CB7A0487AABCDE7Z/45/_/1780306757/2dc2f6b7-2ffe-4c31-a6f9-70b1b9504ffe.jpg",
    "name": "مكنسة كهربائية MC-YL633 — أسود • 2000 وات",
@@ -16248,8 +16321,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/vacuum-cleaner-2000w-2000-w-mc-yl633-black-green/N35329989A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 8745,
+     "last_checked": "2026-12-08",
+     "price": 9025,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/vacuum-cleaner-2000w-2000-w-mc-yl633-black-green/N35329989A/p/"
@@ -16257,7 +16330,7 @@
    ],
    "spec": "MC-YL633",
    "verdict": "buy",
-   "verdict_reason": "نزل من 9,025 لـ 8,745 — وفّرت 280 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 9,025 جنيه"
   },
   {
    "category": "home",
@@ -16270,7 +16343,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/vacuum-cleaner-bagless-series-4-hepa-hygienic-filter-2000-w-bgs21wpow-black/N53412006A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 10520,
      "stale": false,
      "store": "noon",
@@ -16283,7 +16356,7 @@
   },
   {
    "category": "home",
-   "drop": false,
+   "drop": true,
    "id": "vacuum-cleaner-2000-watt-series-4-bagless-hepa-hygienic-filt",
    "image": "https://f.nooncdn.com/p/pzsku/ZDF58922ECDBBDC8E733FZ/45/_/1779705788/b0a1ce56-8de6-4734-b2ea-a4c6032a13b8.jpg",
    "name": "مكنسة كهربائية BGS21WPOW — أسود • 2000 وات • 2.4 لتر",
@@ -16292,8 +16365,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/vacuum-cleaner-2000-watt-series-4-bagless-hepa-hygienic-filter-black-bgs21wpow-2-4-l-2000-w-bgs21wpow-black/N70115986V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 11999,
+     "last_checked": "2026-12-08",
+     "price": 10999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/vacuum-cleaner-2000-watt-series-4-bagless-hepa-hygienic-filter-black-bgs21wpow-2-4-l-2000-w-bgs21wpow-black/N70115986V/p/"
@@ -16301,7 +16374,7 @@
    ],
    "spec": "BGS21WPOW",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 11,999 جنيه."
+   "verdict_reason": "نزل من 11,999 لـ 10,999 — وفّرت 1,000 جنيه"
   },
   {
    "category": "home",
@@ -16314,11 +16387,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/steam-iron-2000watt-with-ceramic-soleplate-pi-2000w-bb-italian-components-baby-blue-0-5-l-2000-w-pi-2000w-bb-multicolour/N70396174V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 742,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/steam-iron-2000watt-with-ceramic-soleplate-pi-2000w-bb-italian-components-baby-blue-0-5-l-2000-w-pi-2000w-bb-multicolour/N70396174V/p/"
+     "url": "https://www.noon.com/egypt-en/steam-iron-2000watt-with-ceramic-soleplate-pi-2000w-bb-italian-components-baby-blue-0-5-l-2000-w-pi-2000w-bb-multicolour/N70396174V/p/",
+     "old_price": 1499
     }
    ],
    "spec": "سيراميك • PI-2000W-BB",
@@ -16336,11 +16410,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/virtuo-30-steam-iron-with-ceramic-soleplate-and-anti-drip-240-ml-2000-w-fv2c41g0-fv2c41-blue/N70192969V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 1599,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/virtuo-30-steam-iron-with-ceramic-soleplate-and-anti-drip-240-ml-2000-w-fv2c41g0-fv2c41-blue/N70192969V/p/"
+     "url": "https://www.noon.com/egypt-en/virtuo-30-steam-iron-with-ceramic-soleplate-and-anti-drip-240-ml-2000-w-fv2c41g0-fv2c41-blue/N70192969V/p/",
+     "old_price": 1799
     }
    ],
    "spec": "سيراميك • FV2C41G0",
@@ -16358,11 +16433,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/ceramic-steam-iron-300-ml-2200-w-stp60-blue/N41112608A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 1799,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/ceramic-steam-iron-300-ml-2200-w-stp60-blue/N41112608A/p/"
+     "url": "https://www.noon.com/egypt-en/ceramic-steam-iron-300-ml-2200-w-stp60-blue/N41112608A/p/",
+     "old_price": 2025.34
     }
    ],
    "spec": "سيراميك • STP60",
@@ -16380,11 +16456,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/steam-iron-2500-watt-no-water-stains-auto-off-express-steam-plus-270-ml-2500-w-fv2868e2-blue/N70144360V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 1999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/steam-iron-2500-watt-no-water-stains-auto-off-express-steam-plus-270-ml-2500-w-fv2868e2-blue/N70144360V/p/"
+     "url": "https://www.noon.com/egypt-en/steam-iron-2500-watt-no-water-stains-auto-off-express-steam-plus-270-ml-2500-w-fv2868e2-blue/N70144360V/p/",
+     "old_price": 2499
     }
    ],
    "spec": "FV2868E2",
@@ -16401,8 +16478,8 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/philips-2000-series-steam-iron-non-stick-soleplate-4-steam-settings-250-ml-water-tank-2000w-red-250-ml-2000-w-dst2010-40-red/N70259539V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-07",
+     "in_stock": true,
+     "last_checked": "2026-12-08",
      "price": 1999,
      "stale": false,
      "store": "noon",
@@ -16410,8 +16487,8 @@
     }
    ],
    "spec": "DST2010",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "أقل سعر متاح على نون 1,999 جنيه."
   },
   {
    "category": "home",
@@ -16424,7 +16501,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/steam-iron-anti-calc-210-ml-1800-w-nim300t-violet/N53353401A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 1999,
      "stale": false,
      "store": "noon",
@@ -16446,11 +16523,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/tornado-steam-iron-2400w-tst-2400nc-ceramic-soleplate-vertical-steam-self-clean-anti-drip/ZBE7F0EE46E159393CAD1Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2199,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/tornado-steam-iron-2400w-tst-2400nc-ceramic-soleplate-vertical-steam-self-clean-anti-drip/ZBE7F0EE46E159393CAD1Z/p/"
+     "url": "https://www.noon.com/egypt-en/tornado-steam-iron-2400w-tst-2400nc-ceramic-soleplate-vertical-steam-self-clean-anti-drip/ZBE7F0EE46E159393CAD1Z/p/",
+     "old_price": 2999
     }
    ],
    "spec": "سيراميك • TST-2400NC",
@@ -16468,7 +16546,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/steam-iron-with-160-g-boost-and-drip-stop-system-300-ml-2200-w-dst302026-multicolour/N53373512A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2499,
      "stale": false,
      "store": "noon",
@@ -16490,7 +16568,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/steam-iron-150-ml-1400-w-dt7130g0-dt7130e1-multicolour/N53407798A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2957,
      "stale": false,
      "store": "noon",
@@ -16512,7 +16590,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/steam-iron-ultraglish-iron-steamer-durilium-airglide-soleplate-anti-calc-anti-drip-fv6832e0-blue-black/N44031741A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 3100,
      "stale": false,
      "store": "noon",
@@ -16534,11 +16612,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/powerful-boost-steam-iron-300-ml-2200-w-dst3020-20-blue/N53408781A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 3249,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/powerful-boost-steam-iron-300-ml-2200-w-dst3020-20-blue/N53408781A/p/"
+     "url": "https://www.noon.com/egypt-en/powerful-boost-steam-iron-300-ml-2200-w-dst3020-20-blue/N53408781A/p/",
+     "old_price": 3999
     }
    ],
    "spec": "DST3020",
@@ -16556,11 +16635,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/natural-sky-stand-fan-18-inch-5-blades-3-speed-levels/ZD700E08E680BF5602CDCZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 950,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/natural-sky-stand-fan-18-inch-5-blades-3-speed-levels/ZD700E08E680BF5602CDCZ/p/"
+     "url": "https://www.noon.com/egypt-en/natural-sky-stand-fan-18-inch-5-blades-3-speed-levels/ZD700E08E680BF5602CDCZ/p/",
+     "old_price": 1300
     }
    ],
    "spec": "للبيت",
@@ -16578,11 +16658,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/el-shabah-stand-fan-18-inch-7-5-w-fst-542-multicolor/N44464482A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 1999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/el-shabah-stand-fan-18-inch-7-5-w-fst-542-multicolor/N44464482A/p/"
+     "url": "https://www.noon.com/egypt-en/el-shabah-stand-fan-18-inch-7-5-w-fst-542-multicolor/N44464482A/p/",
+     "old_price": 2600
     }
    ],
    "spec": "FST-542",
@@ -16600,17 +16681,18 @@
      "affiliate_url": "https://www.noon.com/egypt-en/fresh-stand-fan-shabah-18-inch-without-remote/ZE0F53A6661251AB894A4Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2049,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/fresh-stand-fan-shabah-18-inch-without-remote/ZE0F53A6661251AB894A4Z/p/"
+     "url": "https://www.noon.com/egypt-en/fresh-stand-fan-shabah-18-inch-without-remote/ZE0F53A6661251AB894A4Z/p/",
+     "old_price": 2499
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/fresh-stand-fan-18-inch-shabah-with-remote/ZCEC1F0FBCEDFD493180CZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2150,
      "stale": false,
      "store": "noon",
@@ -16632,7 +16714,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/silence-force-desk-fan-16-inches-3-speeds-100-m-75-w-vg4110ee-black/N70060600V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2099,
      "stale": false,
      "store": "noon",
@@ -16658,7 +16740,8 @@
      "price": 2199,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/stand-fan-shabah-remote-18-gsfp-18-red-black/Z2B82320EC3E9526658CEZ/p/"
+     "url": "https://www.noon.com/egypt-en/stand-fan-shabah-remote-18-gsfp-18-red-black/Z2B82320EC3E9526658CEZ/p/",
+     "old_price": 3000
     }
    ],
    "spec": "GSFP-18",
@@ -16724,7 +16807,8 @@
      "price": 2499,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/fresh-stand-fan-top-remote/Z70B53E229638CDCAC7DBZ/p/"
+     "url": "https://www.noon.com/egypt-en/fresh-stand-fan-top-remote/Z70B53E229638CDCAC7DBZ/p/",
+     "old_price": 3700
     }
    ],
    "spec": "للبيت",
@@ -16768,7 +16852,8 @@
      "price": 2649,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/toshiba-fan-stand-18-inch-3-speeds-75-w-f-ase50eg-k-balck/N70369512V/p/"
+     "url": "https://www.noon.com/egypt-en/toshiba-fan-stand-18-inch-3-speeds-75-w-f-ase50eg-k-balck/N70369512V/p/",
+     "old_price": 2788.95
     }
    ],
    "spec": "ASE50EG",
@@ -16786,11 +16871,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pedestal-stand-fan-3-speeds-with-4-blades-and-oscillation-control-tsf-18mb-black-red/N48582695A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2893,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/pedestal-stand-fan-3-speeds-with-4-blades-and-oscillation-control-tsf-18mb-black-red/N48582695A/p/"
+     "url": "https://www.noon.com/egypt-en/pedestal-stand-fan-3-speeds-with-4-blades-and-oscillation-control-tsf-18mb-black-red/N48582695A/p/",
+     "old_price": 3650
     }
    ],
    "spec": "TSF-18MB",
@@ -16808,11 +16894,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/usb-hand-mixer-egg-beater-sk-201a-multicolored/ZA4F8061F5CF9C385F762Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 344,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/usb-hand-mixer-egg-beater-sk-201a-multicolored/ZA4F8061F5CF9C385F762Z/p/"
+     "url": "https://www.noon.com/egypt-en/usb-hand-mixer-egg-beater-sk-201a-multicolored/ZA4F8061F5CF9C385F762Z/p/",
+     "old_price": 555
     }
    ],
    "spec": "SK-201A",
@@ -16830,11 +16917,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/usb-hand-mixer-with-egg-beater-30w-sk-201a-multicolor/ZD00566B5BCF764AE4F7FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 500,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/usb-hand-mixer-with-egg-beater-30w-sk-201a-multicolor/ZD00566B5BCF764AE4F7FZ/p/"
+     "url": "https://www.noon.com/egypt-en/usb-hand-mixer-with-egg-beater-30w-sk-201a-multicolor/ZD00566B5BCF764AE4F7FZ/p/",
+     "old_price": 670
     }
    ],
    "spec": "SK-201A",
@@ -16852,11 +16940,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/sokany-sk-6630-stainless-steel-handheld-electric-egg-beater-800w-with-egg-whisk-and-pastry-maker-5-adjustable-speeds-pure-copper-motor-silver-and-black/Z08D15EC6F94C17FFE1E8Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 960,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/sokany-sk-6630-stainless-steel-handheld-electric-egg-beater-800w-with-egg-whisk-and-pastry-maker-5-adjustable-speeds-pure-copper-motor-silver-and-black/Z08D15EC6F94C17FFE1E8Z/p/"
+     "url": "https://www.noon.com/egypt-en/sokany-sk-6630-stainless-steel-handheld-electric-egg-beater-800w-with-egg-whisk-and-pastry-maker-5-adjustable-speeds-pure-copper-motor-silver-and-black/Z08D15EC6F94C17FFE1E8Z/p/",
+     "old_price": 2000
     }
    ],
    "spec": "ستانلس ستيل • قابل للتعديل • SK-6630",
@@ -16874,11 +16963,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/sokany-3-in-1-stainless-steel-hand-mixer-blender-800w-with-5-speeds-sk-02017/Z6B24EB385EDCEE170E48Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/sokany-3-in-1-stainless-steel-hand-mixer-blender-800w-with-5-speeds-sk-02017/Z6B24EB385EDCEE170E48Z/p/"
+     "url": "https://www.noon.com/egypt-en/sokany-3-in-1-stainless-steel-hand-mixer-blender-800w-with-5-speeds-sk-02017/Z6B24EB385EDCEE170E48Z/p/",
+     "old_price": 1400
     }
    ],
    "spec": "ستانلس ستيل • SK-02017",
@@ -16896,7 +16986,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/sokany-800w-lh-952-electric-double-ball-whisk-and-kneading-tool-5-speeds-for-home-kitchen-baking-cake-chocolate-tea-milk-stainless-steel-silver/Z575016FE5367AE65EC87Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 1250,
      "stale": false,
      "store": "noon",
@@ -16918,7 +17008,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/electric-hand-mixer-5-speeds-with-turbo-button-and-stainless-steel-beaters-300-w-hmp20-000wh-white/N45005973A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 1393,
      "stale": false,
      "store": "noon",
@@ -16940,11 +17030,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/sokani-stainless-egg-beater-model-sk-02017-800-watt-3-in-1/Z7C00402F029902B72669Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 1450,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/sokani-stainless-egg-beater-model-sk-02017-800-watt-3-in-1/Z7C00402F029902B72669Z/p/"
+     "url": "https://www.noon.com/egypt-en/sokani-stainless-egg-beater-model-sk-02017-800-watt-3-in-1/Z7C00402F029902B72669Z/p/",
+     "old_price": 2500
     }
    ],
    "spec": "SK-02017",
@@ -16962,7 +17053,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hand-mixer-electric-whisk-300w-5-speeds-turbo-button-twin-stainless-steel-kneader-and-beater-for-mixing-whipping-whisking-kneading-300-w-hmp20-000wh-white/N70250251V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 1820,
      "stale": false,
      "store": "noon",
@@ -16984,7 +17075,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hand-mixer-450-w-hmp30ao-white/N46753285A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 1938,
      "stale": false,
      "store": "noon",
@@ -17006,7 +17097,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hand-mixer-electric-whisk-450-w-hmp30-a0-white/N44412726A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 1999,
      "stale": false,
      "store": "noon",
@@ -17028,7 +17119,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hmp30aowh-hand-mixer-450-w-hmp30-a0si-silver/N50629741A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2076,
      "stale": false,
      "store": "noon",
