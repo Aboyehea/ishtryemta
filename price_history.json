@@ -15,6 +15,10 @@
   {
    "date": "2026-12-06",
    "lowest": 19000
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 17999
   }
  ],
  "galaxy-a17": [
@@ -89,6 +93,10 @@
   {
    "date": "2026-12-06",
    "lowest": 14418
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 14388
   }
  ],
  "redmi-note-14-pro": [
@@ -123,6 +131,10 @@
   {
    "date": "2026-12-04",
    "lowest": 10499
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 10399
   }
  ],
  "fresh-cooker-jumbo": [
@@ -147,6 +159,10 @@
   {
    "date": "2026-12-04",
    "lowest": 19039
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 20999
   }
  ],
  "fresh-fridge-369": [
@@ -207,6 +223,10 @@
   {
    "date": "2026-12-05",
    "lowest": 4279
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 4299
   }
  ],
  "olympic-heater-turbo": [
@@ -253,12 +273,20 @@
   {
    "date": "2026-12-06",
    "lowest": 9424.9
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 9400
   }
  ],
  "casio-f-91w-1dg": [
   {
    "date": "2026-12-04",
    "lowest": 1199
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 1198
   }
  ],
  "casio-ae-1500wh-1avdf": [
@@ -293,6 +321,10 @@
   {
    "date": "2026-12-06",
    "lowest": 3324
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 2519
   }
  ],
  "garnier-fast-bright-vitamin-c-serum-30ml": [
@@ -527,6 +559,10 @@
   {
    "date": "2026-12-04",
    "lowest": 1799
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 1873
   }
  ],
  "total-ttac2506": [
@@ -559,12 +595,20 @@
   {
    "date": "2026-12-04",
    "lowest": 10899
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 11499
   }
  ],
  "galaxy-a26": [
   {
    "date": "2026-12-04",
    "lowest": 16130
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 17650
   }
  ],
  "galaxy-a35": [
@@ -581,6 +625,10 @@
   {
    "date": "2026-12-06",
    "lowest": 8599
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 8939
   }
  ],
  "honor-x7d": [
@@ -605,12 +653,20 @@
   {
    "date": "2026-12-04",
    "lowest": 13762
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 13720
   }
  ],
  "infinix-note-50s": [
   {
    "date": "2026-12-04",
    "lowest": 19150
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 19764
   }
  ],
  "oppo-reno-16f-5g": [
@@ -625,6 +681,10 @@
   {
    "date": "2026-12-06",
    "lowest": 28777
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 28555
   }
  ],
  "realme-c71": [
@@ -717,6 +777,10 @@
   {
    "date": "2026-12-06",
    "lowest": 8133.5
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 8124
   }
  ],
  "philips-airfryer-hd9200-91": [
@@ -745,12 +809,20 @@
   {
    "date": "2026-12-04",
    "lowest": 6199
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 6242.75
   }
  ],
  "fresh-heater-gas-10l-500021925": [
   {
    "date": "2026-12-04",
    "lowest": 6210
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 5999
   }
  ],
  "fresh-heater-relax-50": [
@@ -823,6 +895,10 @@
   {
    "date": "2026-12-04",
    "lowest": 24199
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 24139.05
   }
  ],
  "samsung-55-u8000h": [
@@ -4959,6 +5035,10 @@
   {
    "date": "2026-12-06",
    "lowest": 1399
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 1393
   }
  ],
  "sokani-stainless-egg-beater-model-sk-02017-800-watt-3-in-1": [
@@ -4971,12 +5051,20 @@
   {
    "date": "2026-12-05",
    "lowest": 1899
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 1820
   }
  ],
  "hand-mixer-450-w-hmp30ao-white": [
   {
    "date": "2026-12-05",
    "lowest": 1967
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 1938
   }
  ],
  "hand-mixer-electric-whisk-450-w-hmp30-a0-white": [
@@ -4989,12 +5077,20 @@
   {
    "date": "2026-12-05",
    "lowest": 2099
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 2076
   }
  ],
  "hand-mixer-electric-whisk-with-5-speeds-turbo-button-twin-st": [
   {
    "date": "2026-12-05",
    "lowest": 2444
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 2898
   }
  ],
  "genuine-blender-with-grinder-and-grater-1-5-l-400-w-lm2428eg": [
@@ -5011,6 +5107,10 @@
   {
    "date": "2026-12-06",
    "lowest": 1868
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 1866
   }
  ],
  "kenwood-blp16-360bk-blender-500w-2l-blender-jar-grinder-mill": [
@@ -5073,6 +5173,10 @@
   {
    "date": "2026-12-06",
    "lowest": 3420.05
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 3412.1
   }
  ],
  "kenwood-blender-blm45-720ss-1000w-2l-glass-jug-with-smoothie": [
@@ -5085,6 +5189,10 @@
   {
    "date": "2026-12-05",
    "lowest": 249
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 246.32
   }
  ],
  "glass-electric-kettle-with-adjustable-thermostat-and-indicat": [
@@ -5113,6 +5221,10 @@
   {
    "date": "2026-12-06",
    "lowest": 1810.15
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 1829
   }
  ],
  "stainless-steel-cordless-electric-kettle-with-auto-shut-off": [
@@ -5245,6 +5357,10 @@
   {
    "date": "2026-12-06",
    "lowest": 566.9
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 777
   }
  ],
  "10000-mah-22-5w-led-display-battery-status-monitoring-power": [
@@ -5255,6 +5371,10 @@
   {
    "date": "2026-12-06",
    "lowest": 688
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 685
   }
  ],
  "10000-mah-pbf12-pro-led-fast-charging-power-bank-10000mah-22": [
@@ -5265,6 +5385,10 @@
   {
    "date": "2026-12-06",
    "lowest": 691.15
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 699
   }
  ],
  "10000-mah-power-bank-10-000mah-20w-pd-usb-c-22-5w-usb-a-port": [
@@ -5277,6 +5401,10 @@
   {
    "date": "2026-12-05",
    "lowest": 920.9
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 1150
   }
  ],
  "10000-mah-anker-zolo-power-bank-10-000mah-22-5w-max-portable": [
@@ -5319,6 +5447,10 @@
   {
    "date": "2026-12-06",
    "lowest": 13100
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 13090
   }
  ],
  "matepad-se-11-inch-tablet-nebula-gray-4gb-ram-128gb-wifi-mid": [
@@ -5423,6 +5555,10 @@
   {
    "date": "2026-12-05",
    "lowest": 2956
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 2908
   }
  ],
  "imou-cell-3c-2k-security-camera-3mp-wi-fi-battery-camera-all": [
@@ -5469,6 +5605,12 @@
   {
    "date": "2026-12-06",
    "lowest": 5403
+  }
+ ],
+ "infinix-smart-20-4g-4gb-128gb-black": [
+  {
+   "date": "2026-12-07",
+   "lowest": 8350
   }
  ]
 }
