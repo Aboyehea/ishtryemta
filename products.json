@@ -6592,7 +6592,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "oppo-a6x-4g-4gb-64gb-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z4374DEA24EA950ACD397Z/45/_/1782645920/9f2c1953-8e53-4505-8dea-e1395d572503.jpg",
    "name": "أوبو A6X (4G) — 4 جيجا رام + 64 جيجا — أزرق ثلجي",
@@ -6601,8 +6601,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/a6x-dual-sim-ice-blue-4gb-ram-64gb-4g-middle-east-version/N70275924V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 9999.0,
+     "last_checked": "2026-12-07",
+     "price": 9985,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/a6x-dual-sim-ice-blue-4gb-ram-64gb-4g-middle-east-version/N70275924V/p/"
@@ -6610,11 +6610,11 @@
    ],
    "spec": "شريحتين • 4G • أزرق ثلجي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 9,999 جنيه."
+   "verdict_reason": "نزل من 9,999 لـ 9,985 — وفّرت 14 جنيه"
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "oppo-a6x-4g-4gb-64gb-purple",
    "image": "https://f.nooncdn.com/p/pzsku/ZF2D882BA41E4CCE575CDZ/45/_/1780306570/9fd5cf97-5966-4157-99e8-41818503591d.jpg",
    "name": "أوبو A6X (4G) — 4 جيجا رام + 64 جيجا — بنفسجي غامق",
@@ -6623,8 +6623,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/a6x-dual-sim-plum-purple-4gb-ram-64gb-4g-middle-east-version/N70275701V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 9911,
+     "last_checked": "2026-12-07",
+     "price": 9935,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/a6x-dual-sim-plum-purple-4gb-ram-64gb-4g-middle-east-version/N70275701V/p/"
@@ -6632,11 +6632,11 @@
    ],
    "spec": "شريحتين • 4G • بنفسجي غامق",
    "verdict": "buy",
-   "verdict_reason": "نزل من 9,999 لـ 9,911 — وفّرت 88 جنيه"
+   "verdict_reason": "طلع من 9,911 لـ 9,935"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "oppo-a6x-4g-4gb-128gb-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z77F3CA97F329405FFE50Z/45/_/1780306622/9959a988-de2d-437d-9fa9-5aa9fb9cc66a.jpg",
    "name": "أوبو A6X (4G) — 4 جيجا رام + 128 جيجا — أزرق ثلجي",
@@ -6645,8 +6645,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/a6x-dual-sim-4g-ice-blue-4gb-ram-128gb-middle-east-version/N70267681V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 11999.0,
+     "last_checked": "2026-12-07",
+     "price": 11990,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/a6x-dual-sim-4g-ice-blue-4gb-ram-128gb-middle-east-version/N70267681V/p/"
@@ -6654,11 +6654,11 @@
    ],
    "spec": "شريحتين • 4G • أزرق ثلجي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 11,999 جنيه."
+   "verdict_reason": "نزل من 11,999 لـ 11,990 — وفّرت 9 جنيه"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "oppo-a6x-4g-4gb-128gb-purple",
    "image": "https://f.nooncdn.com/p/pzsku/Z461648F12DE1D20C86A2Z/45/_/1780306355/63a45ecf-e362-4533-a100-760ba1e06b67.jpg",
    "name": "أوبو A6X (4G) — 4 جيجا رام + 128 جيجا — بنفسجي غامق",
@@ -6667,8 +6667,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/a6x-dual-sim-4g-plum-purple-4gb-ram-128gb-middle-east-version/N70267680V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 11999.0,
+     "last_checked": "2026-12-07",
+     "price": 11990,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/a6x-dual-sim-4g-plum-purple-4gb-ram-128gb-middle-east-version/N70267680V/p/"
@@ -6676,7 +6676,7 @@
    ],
    "spec": "شريحتين • 4G • بنفسجي غامق",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 11,999 جنيه."
+   "verdict_reason": "نزل من 11,999 لـ 11,990 — وفّرت 9 جنيه"
   },
   {
    "category": "phones",
@@ -6689,8 +6689,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/a6-dual-sim-sapphire-blue-8gb-ram-256gb-4g-middle-east-version/N70289979V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 17749.5,
+     "last_checked": "2026-12-07",
+     "price": 17750,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/a6-dual-sim-sapphire-blue-8gb-ram-256gb-4g-middle-east-version/N70289979V/p/"
@@ -6698,11 +6698,11 @@
    ],
    "spec": "شريحتين • 4G • أزرق ياقوتي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 17,749.5 جنيه."
+   "verdict_reason": "طلع من 17,749.5 لـ 17,750"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "oppo-a6-4g-8gb-256gb-gold",
    "image": "https://f.nooncdn.com/p/pzsku/ZD10CBCBB5296F0585081Z/45/_/1780306545/389e1dbf-a369-4932-89ee-bc54346cff08.jpg",
    "name": "أوبو A6 (4G) — 8 جيجا رام + 256 جيجا — ذهبي",
@@ -6711,8 +6711,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/a6-dual-sim-aurora-gold-8gb-ram-256gb-4g-middle-east-version/N70289970V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 17544.0,
+     "last_checked": "2026-12-07",
+     "price": 17514.45,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/a6-dual-sim-aurora-gold-8gb-ram-256gb-4g-middle-east-version/N70289970V/p/"
@@ -6720,7 +6720,7 @@
    ],
    "spec": "شريحتين • 4G • ذهبي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 17,544 جنيه."
+   "verdict_reason": "نزل من 17,544 لـ 17,514.45 — وفّرت 29.55 جنيه"
   },
   {
    "category": "phones",
