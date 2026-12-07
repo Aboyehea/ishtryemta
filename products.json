@@ -3452,7 +3452,7 @@
    ],
    "spec": "معالج Core i3-1315U • رام 8GB • SSD 256GB • شاشة 15.6 بوصة FHD",
    "verdict": "buy",
-   "verdict_reason": "نزل من 29,288 لـ 28,999 — وفّرت 289 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 29,288 جنيه"
   },
   {
    "category": "audio",
@@ -4888,7 +4888,7 @@
    ],
    "spec": "أو دو بارفان • يونيسكس • 100 مل",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,474 لـ 1,295 — وفّرت 179 جنيه"
+   "verdict_reason": "نزل من 1,474 لـ 1,299 — وفّرت 175 جنيه"
   },
   {
    "category": "perfumes",
@@ -5652,7 +5652,7 @@
    ],
    "spec": "أركت بوش GST 650 • 450 وات • 800–3100 ضربة/دقيقة • قطع خشب 65 مم / ألومنيوم 10 مم • 1.9 كجم • موديل 06015A8000",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 1,750 لـ 1,937 — استنى نزول"
+   "verdict_reason": "السعر طلع من 1,750 لـ 1,940 — استنى نزول"
   },
   {
    "category": "tools",
@@ -7516,7 +7516,7 @@
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "honor-x7e-4g-6gb-128gb-orange",
    "image": "https://f.nooncdn.com/p/pzsku/Z2C6F892E907FFC0BE474Z/45/_/1784101266/26e39960-6947-4aad-b0de-dc9a93803e20.jpg",
    "name": "هونر X7e (4G) — 6 جيجا رام + 128 جيجا — برتقالي",
@@ -7525,8 +7525,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x7e-dual-sim-4g-sunrise-orange-6gb-ram-128gb-middle-east-version/N70372357V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 12495,
+     "last_checked": "2026-12-07",
+     "price": 12550,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x7e-dual-sim-4g-sunrise-orange-6gb-ram-128gb-middle-east-version/N70372357V/p/"
@@ -7534,7 +7534,7 @@
    ],
    "spec": "شريحتين • 4G • برتقالي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 12,555 لـ 12,495 — وفّرت 60 جنيه"
+   "verdict_reason": "طلع من 12,495 لـ 12,550"
   },
   {
    "category": "phones",
@@ -7547,7 +7547,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-dessert-gold-middle-east-version/N70211445V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 14699.0,
      "stale": false,
      "store": "noon",
@@ -7560,7 +7560,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "honor-x8d-4g-8gb-256gb-gray",
    "image": "https://f.nooncdn.com/p/pzsku/Z7B7A6DB8EB5CA6EAC737Z/45/_/1780572394/78a503a3-fa7f-47dd-861c-29cb05de046a.jpg",
    "name": "هونر X8d (4G) — 8 جيجا رام + 256 جيجا — رمادي",
@@ -7569,16 +7569,16 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 19999,
+     "last_checked": "2026-12-07",
+     "price": 18908,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/"
     }
    ],
    "spec": "شريحتين • 4G • رمادي",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 18,476 لـ 19,999 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 19,999 لـ 18,908 — وفّرت 1,091 جنيه"
   },
   {
    "category": "phones",
@@ -7591,8 +7591,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x9d-5g-dual-sim-12gb-ram-256gb-sunrise-gold-middle-east-version/N70245191V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 24555,
+     "last_checked": "2026-12-07",
+     "price": 24808.9,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x9d-5g-dual-sim-12gb-ram-256gb-sunrise-gold-middle-east-version/N70245191V/p/"
@@ -7600,7 +7600,7 @@
    ],
    "spec": "شريحتين • 5G • ذهبي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 24,555 جنيه"
+   "verdict_reason": "طلع من 24,555 لـ 24,808.9"
   },
   {
    "category": "phones",
@@ -7613,7 +7613,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8gb-ram-256gb-midnight-black-with-free-honor-earbuds-e6i-color-of-gift-may-vary-middle-east-version/N72566365V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 27799.0,
      "stale": false,
      "store": "noon",
@@ -7635,7 +7635,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/600-5g-dual-sim-12gb-ram-256gb-golden-white-middle-east-version/N70350066V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-07",
      "price": 34269.1,
      "stale": false,
      "store": "noon",

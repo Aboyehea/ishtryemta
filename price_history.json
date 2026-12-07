@@ -975,6 +975,10 @@
   {
    "date": "2026-12-06",
    "lowest": 29288
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 28999
   }
  ],
  "anker-soundcore-liberty-5": [
@@ -1031,6 +1035,10 @@
   {
    "date": "2026-12-06",
    "lowest": 1945
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 1894.9
   }
  ],
  "samsung-galaxy-buds-core": [
@@ -1047,6 +1055,10 @@
   {
    "date": "2026-12-05",
    "lowest": 1754
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 1990
   }
  ],
  "nintendo-switch-oled": [
@@ -1069,6 +1081,10 @@
   {
    "date": "2026-12-04",
    "lowest": 3465
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 5499
   }
  ],
  "adidas-duramo-sl-2-women": [
@@ -1085,6 +1101,10 @@
   {
    "date": "2026-12-06",
    "lowest": 4420
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 4675
   }
  ],
  "nike-downshifter-13-women": [
@@ -1165,6 +1185,10 @@
   {
    "date": "2026-12-06",
    "lowest": 4420
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 4675
   }
  ],
  "nike-downshifter-13-women-fd6476": [
@@ -1187,6 +1211,10 @@
   {
    "date": "2026-12-06",
    "lowest": 2990
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 3335
   }
  ],
  "adidas-classic-3-bar-logo-backpack": [
@@ -1245,6 +1273,10 @@
   {
    "date": "2026-12-06",
    "lowest": 1472
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 2079
   }
  ],
  "casio-w-219h-2avdf": [
@@ -1261,6 +1293,10 @@
   {
    "date": "2026-12-05",
    "lowest": 703.75
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 692.2
   }
  ],
  "cerave-facial-moisturizing-lotion-pm-52ml": [
@@ -1415,6 +1451,10 @@
   {
    "date": "2026-12-04",
    "lowest": 4250
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 4999
   }
  ],
  "tefal-fan-vg4110ee-16": [
@@ -1511,6 +1551,10 @@
   {
    "date": "2026-12-06",
    "lowest": 103
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 89.95
   }
  ],
  "bosch-gst-650-jigsaw": [
@@ -1571,6 +1615,10 @@
   {
    "date": "2026-12-05",
    "lowest": 868.95
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 868.85
   }
  ],
  "bipow-2-power-bank-20000mah-20w": [
@@ -1631,6 +1679,10 @@
   {
    "date": "2026-12-05",
    "lowest": 24777.0
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 24775.0
   }
  ],
  "samsung-galaxy-a56-5g-8gb-256gb-gray": [
@@ -1647,6 +1699,10 @@
   {
    "date": "2026-12-05",
    "lowest": 7649.0
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 7647.7
   }
  ],
  "redmi-a7-pro-4g-4gb-128gb-black": [
@@ -1667,6 +1723,10 @@
   {
    "date": "2026-12-06",
    "lowest": 11000
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 11675.12
   }
  ],
  "redmi-15c-4g-8gb-256gb-blue": [
@@ -1681,6 +1741,10 @@
   {
    "date": "2026-12-06",
    "lowest": 12556
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 12310.0
   }
  ],
  "redmi-17-4g-6gb-256gb-black": [
@@ -1699,6 +1763,10 @@
   {
    "date": "2026-12-05",
    "lowest": 13136.0
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 13136.1
   }
  ],
  "redmi-note-17-4g-6gb-256gb-teal": [
@@ -1719,6 +1787,10 @@
   {
    "date": "2026-12-06",
    "lowest": 17695
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 17825.9
   }
  ],
  "redmi-note-15-5g-8gb-256gb-black": [
@@ -1733,12 +1805,20 @@
   {
    "date": "2026-12-06",
    "lowest": 20025
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 20024.7
   }
  ],
  "iphone-17-5g-256gb-black-nano-esim": [
   {
    "date": "2026-12-05",
    "lowest": 72771.0
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 72771.05
   }
  ],
  "iphone-17-5g-256gb-green-nano-esim": [
@@ -1749,6 +1829,10 @@
   {
    "date": "2026-12-06",
    "lowest": 72700
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 72699.6
   }
  ],
  "iphone-17-5g-256gb-white-nano-esim": [
@@ -1759,18 +1843,30 @@
   {
    "date": "2026-12-05",
    "lowest": 72770
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 72769.95
   }
  ],
  "iphone-17-5g-256gb-lavender-esim-only": [
   {
    "date": "2026-12-05",
    "lowest": 73093.0
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 73093.1
   }
  ],
  "iphone-17-5g-256gb-black-esim-only": [
   {
    "date": "2026-12-05",
    "lowest": 73093.0
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 73093.1
   }
  ],
  "iphone-17-pro-max-5g-256gb-blue-nano-esim": [
@@ -1789,6 +1885,10 @@
   {
    "date": "2026-12-05",
    "lowest": 101281.0
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 101281.4
   }
  ],
  "iphone-17-pro-max-5g-256gb-silver-nano-esim": [
@@ -1799,6 +1899,10 @@
   {
    "date": "2026-12-06",
    "lowest": 101001
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 105394.65
   }
  ],
  "iphone-17-pro-max-5g-256gb-silver-esim-only": [
@@ -1811,6 +1915,10 @@
   {
    "date": "2026-12-05",
    "lowest": 9999.0
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 9985
   }
  ],
  "oppo-a6x-4g-4gb-64gb-purple": [
@@ -1821,18 +1929,30 @@
   {
    "date": "2026-12-05",
    "lowest": 9911
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 9935
   }
  ],
  "oppo-a6x-4g-4gb-128gb-blue": [
   {
    "date": "2026-12-05",
    "lowest": 11999.0
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 11990
   }
  ],
  "oppo-a6x-4g-4gb-128gb-purple": [
   {
    "date": "2026-12-05",
    "lowest": 11999.0
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 11990
   }
  ],
  "oppo-a6-4g-8gb-256gb-blue": [
@@ -1843,12 +1963,20 @@
   {
    "date": "2026-12-06",
    "lowest": 17749.5
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 17750
   }
  ],
  "oppo-a6-4g-8gb-256gb-gold": [
   {
    "date": "2026-12-05",
    "lowest": 17544.0
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 17514.45
   }
  ],
  "oppo-reno-15f-5g-8gb-256gb-blue": [
@@ -1859,24 +1987,40 @@
   {
    "date": "2026-12-05",
    "lowest": 27411
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 27116.35
   }
  ],
  "oppo-reno-16f-5g-8gb-256gb-purple": [
   {
    "date": "2026-12-05",
    "lowest": 29377.0
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 29377.25
   }
  ],
  "oppo-reno-16f-5g-8gb-256gb-white": [
   {
    "date": "2026-12-05",
    "lowest": 29377.0
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 29377.25
   }
  ],
  "oppo-reno-16f-5g-12gb-256gb-purple": [
   {
    "date": "2026-12-05",
    "lowest": 31850.0
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 32518.6
   }
  ],
  "oppo-reno-16f-5g-12gb-256gb-white": [
@@ -1905,6 +2049,10 @@
   {
    "date": "2026-12-05",
    "lowest": 8990.0
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 9377.55
   }
  ],
  "realme-c100i-4g-4gb-128gb-purple": [
@@ -1915,6 +2063,10 @@
   {
    "date": "2026-12-06",
    "lowest": 9999
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 10200.0
   }
  ],
  "realme-note-60x-4g-4gb-128gb-black": [
@@ -2075,6 +2227,10 @@
   {
    "date": "2026-12-05",
    "lowest": 8599.0
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 8999.0
   }
  ],
  "honor-x5c-plus-4g-4gb-128gb-cyan": [
@@ -2085,6 +2241,10 @@
   {
    "date": "2026-12-06",
    "lowest": 8740.0
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 8885.0
   }
  ],
  "honor-play-20a-4g-4gb-128gb-black": [
@@ -2107,6 +2267,10 @@
   {
    "date": "2026-12-06",
    "lowest": 12495
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 12550
   }
  ],
  "honor-x7d-4g-8gb-256gb-gold": [
@@ -2123,6 +2287,10 @@
   {
    "date": "2026-12-06",
    "lowest": 19999
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 18908
   }
  ],
  "honor-x9d-5g-12gb-256gb-gold": [
@@ -2133,6 +2301,10 @@
   {
    "date": "2026-12-06",
    "lowest": 24555
+  },
+  {
+   "date": "2026-12-07",
+   "lowest": 24808.9
   }
  ],
  "honor-x9e-pro-5g-8gb-256gb-black": [
