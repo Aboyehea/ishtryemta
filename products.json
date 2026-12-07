@@ -6308,7 +6308,7 @@
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "redmi-note-15-4g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZD0BD8E01B3814DE1BED0Z/45/_/1780466938/1a401454-b59a-4446-87da-796f5769dcf3.jpg",
    "name": "ريدمي نوت 15 (4G) — 8 جيجا رام + 256 جيجا — أسود",
@@ -6317,8 +6317,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-black-8gb-ram-256gb-4g-middle-east-version/N70286265V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 17695,
+     "last_checked": "2026-12-07",
+     "price": 17825.9,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-black-8gb-ram-256gb-4g-middle-east-version/N70286265V/p/"
@@ -6326,11 +6326,11 @@
    ],
    "spec": "شريحتين • 4G • أسود",
    "verdict": "buy",
-   "verdict_reason": "نزل من 18,200 لـ 17,695 — وفّرت 505 جنيه"
+   "verdict_reason": "طلع من 17,695 لـ 17,825.9"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "redmi-note-15-5g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z748F56AF5F5121471B62Z/45/_/1780466854/0c5040f9-9b93-43d5-a247-9a979d2cb9a5.jpg",
    "name": "ريدمي نوت 15 (5G) — 8 جيجا رام + 256 جيجا — أسود",
@@ -6339,8 +6339,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-black-8gb-ram-256gb-5g-middle-east-version/N70286266V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 20025,
+     "last_checked": "2026-12-07",
+     "price": 20024.7,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-black-8gb-ram-256gb-5g-middle-east-version/N70286266V/p/"
@@ -6348,7 +6348,7 @@
    ],
    "spec": "شريحتين • 5G • أسود",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 20,025 جنيه"
+   "verdict_reason": "نزل من 20,025 لـ 20,024.7 — وفّرت 0.3 جنيه"
   },
   {
    "category": "phones",
@@ -6361,8 +6361,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-black-5g-with-facetime-international-version/N70211553V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 72771.0,
+     "last_checked": "2026-12-07",
+     "price": 72771.05,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-black-5g-with-facetime-international-version/N70211553V/p/"
@@ -6383,8 +6383,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-sage-5g-with-facetime-international-version/N70211552V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 72700,
+     "last_checked": "2026-12-07",
+     "price": 72699.6,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-sage-5g-with-facetime-international-version/N70211552V/p/"
@@ -6392,7 +6392,7 @@
    ],
    "spec": "شريحة نانو + eSIM • 5G • أخضر مريمي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 72,771 لـ 72,700 — وفّرت 71 جنيه"
+   "verdict_reason": "نزل من 72,771 لـ 72,699.6 — وفّرت 71.4 جنيه"
   },
   {
    "category": "phones",
@@ -6405,8 +6405,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-white-5g-with-facetime-international-version/N70211556V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 72770,
+     "last_checked": "2026-12-07",
+     "price": 72769.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-white-5g-with-facetime-international-version/N70211556V/p/"
@@ -6414,7 +6414,7 @@
    ],
    "spec": "شريحة نانو + eSIM • 5G • أبيض",
    "verdict": "buy",
-   "verdict_reason": "نزل من 72,771 لـ 72,770 — وفّرت 1 جنيه"
+   "verdict_reason": "نزل من 72,771 لـ 72,769.95 — وفّرت 1.05 جنيه"
   },
   {
    "category": "phones",
@@ -6427,8 +6427,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-256gb-esim-only-lavender-5g-with-facetime-international-version/N70211669V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
-     "price": 73093.0,
+     "last_checked": "2026-12-07",
+     "price": 73093.1,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/iphone-17-256gb-esim-only-lavender-5g-with-facetime-international-version/N70211669V/p/"
