@@ -13541,7 +13541,7 @@
     },
     {
       "category": "beauty",
-      "drop": true,
+      "drop": false,
       "id": "dermaelle-hyalu-balance-hydra-gel-cream-hydra-oil",
       "image": "https://f.nooncdn.com/p/pzsku/Z74673C17D2E8BE0441DCZ/45/_/1787400202/cb50b260-fda4-435c-9088-c5adcdf38a1f.jpg",
       "name": "جل كريم ديرمايل هيالو بالانس المرطب خالٍ من الزيوت — 60 مل",
@@ -13550,17 +13550,17 @@
           "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-hyalu-balance-hydra-gel-cream-hydra-oil-free-60-ml-packaging-may-vary/Z74673C17D2E8BE0441DCZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-09",
           "old_price": 497,
-          "price": 253,
+          "price": 282,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/dermaelle-hyalu-balance-hydra-gel-cream-hydra-oil-free-60-ml-packaging-may-vary/Z74673C17D2E8BE0441DCZ/p/"
         }
       ],
       "spec": "جل كريم مرطب • خالٍ من الزيوت • 60 مل",
-      "verdict": "buy",
-      "verdict_reason": "نزل من 282 لـ 253 — وفّرت 29 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 253 لـ 282 — استنى نزول"
     },
     {
       "category": "beauty",
@@ -13573,11 +13573,12 @@
           "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-gentle-exfoliating-radiance-glycolic-acid-toner-350ml/ZCF90116585B514D7D897Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-09",
           "price": 250,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/dermaelle-gentle-exfoliating-radiance-glycolic-acid-toner-350ml/ZCF90116585B514D7D897Z/p/"
+          "url": "https://www.noon.com/egypt-en/dermaelle-gentle-exfoliating-radiance-glycolic-acid-toner-350ml/ZCF90116585B514D7D897Z/p/",
+          "old_price": 440
         }
       ],
       "spec": "تونر • جليكوليك أسيد • 350 مل",
@@ -13595,7 +13596,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/60-piece-diapers-newborn-size-1-2-5-kg/N53402432A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "old_price": 416,
           "price": 321,
           "stale": false,
@@ -13618,7 +13619,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/molfix-premium-o2-baby-diapers-jumbo-pack-newborn-size-1-58-pieces/Z8FE24137E97FF68FDAF6Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-09",
           "old_price": 424.06,
           "price": 345,
           "stale": false,
@@ -13641,7 +13642,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/mega-pack-of-60-xlarge-pants-diapers-size-6/ZDFA8B1122BD783E122C8Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-09",
           "old_price": 566.27,
           "price": 450,
           "stale": false,
@@ -13664,7 +13665,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/baby-diapers-mega-pack-maxi-size-4-80-pieces/N44081635A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-09",
           "old_price": 566.42,
           "price": 450,
           "stale": false,
