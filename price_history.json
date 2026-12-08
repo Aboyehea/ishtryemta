@@ -693,12 +693,20 @@
   {
    "date": "2026-12-07",
    "lowest": 85999.0
+  },
+  {
+   "date": "2026-12-08",
+   "lowest": 88000
   }
  ],
  "asus-tuf-gaming-f16-fx608jmi-core-i7-14650hx-16gb-512gb": [
   {
    "date": "2026-12-05",
    "lowest": 87999.0
+  },
+  {
+   "date": "2026-12-08",
+   "lowest": 87777
   }
  ],
  "asus-vivobook-15-x1504ma-bq853w": [
