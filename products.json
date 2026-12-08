@@ -1315,21 +1315,21 @@
      "affiliate_url": "https://jmia.io/KD456Lw",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 405,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/pampers-baby-dry-diapers-60-pieces-130235562.html"
     },
     {
-     "affiliate_url": "http://noon.com/egypt-ar/baby-dry-diapers-size-1-new-born-2-5-kg-60-diapers/N20676311A/p/?o=b907a8629ecd8a7b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "affiliate_url": "https://www.noon.com/egypt-ar/baby-dry-diapers-size-1-new-born-2-5-kg-60-diapers/N20676311A/p/?o=b907a8629ecd8a7b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-07",
+     "in_stock": false,
+     "last_checked": "2026-12-08",
      "price": 649.95,
      "stale": false,
      "store": "noon",
-     "url": "http://noon.com/egypt-ar/baby-dry-diapers-size-1-new-born-2-5-kg-60-diapers/N20676311A/p/?o=b907a8629ecd8a7b"
+     "url": "https://www.noon.com/egypt-ar/baby-dry-diapers-size-1-new-born-2-5-kg-60-diapers/N20676311A/p/?o=b907a8629ecd8a7b"
     }
    ],
    "spec": "60 حفاضة",
@@ -1347,7 +1347,7 @@
      "affiliate_url": "https://jmia.io/6FRhx5T",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 185,
      "stale": false,
      "store": "jumia",
@@ -1357,8 +1357,8 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/baby-hair-shampoo-for-new-born-500-ml/N50750640A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 188.05,
+     "last_checked": "2026-12-08",
+     "price": 185.7,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/baby-hair-shampoo-for-new-born-500-ml/N50750640A/p/"
@@ -1366,7 +1366,8 @@
    ],
    "spec": "500 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 185 جنيه."
+   "verdict_reason": "أقل سعر متاح على جوميا 185 جنيه.",
+   "old_price": 186
   },
   {
    "category": "baby",
@@ -1379,7 +1380,7 @@
      "affiliate_url": "https://jmia.io/jIFp6MT",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 122,
      "stale": false,
      "store": "jumia",
@@ -1389,7 +1390,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/baby-wet-wipes-complete-clean-64-wipes/N11583794A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 105,
      "stale": false,
      "store": "noon",
@@ -1411,8 +1412,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hp-ai-15-fd2003ne-laptop-intel-core-ultra-5-225u-16gb-ram-512gb-ssd-15-6-fhd-natural-silver-english-silver/N70433963V/p/?o=bfeb9c82b73197eb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 45450,
+     "last_checked": "2026-12-08",
+     "price": 47767,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/hp-ai-15-fd2003ne-laptop-intel-core-ultra-5-225u-16gb-ram-512gb-ssd-15-6-fhd-natural-silver-english-silver/N70433963V/p/?o=bfeb9c82b73197eb"
@@ -1421,8 +1422,8 @@
      "affiliate_url": "https://jmia.io/sHjQy4H",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 44999,
+     "last_checked": "2026-12-08",
+     "price": 47147,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/hp-laptop-ai-15-fd2003ne-intel-core-ultra-5-225u16gb-ram-512-gb-ssd-intel-graphics-15.6-fhd-backlit-dos-natural-silver-135115067.html"
@@ -1430,7 +1431,8 @@
    ],
    "spec": "Intel Core Ultra 5-225U، رام 16GB، SSD 512GB، شاشة 15.6 بوصة FHD",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 44,999 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 47,147 جنيه",
+   "old_price": 100000
   },
   {
    "category": "laptops",
@@ -1443,7 +1445,7 @@
      "affiliate_url": "https://jmia.io/vl3KYAK",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 39199,
      "stale": false,
      "store": "jumia",
@@ -1453,7 +1455,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/ideapad-slim-3-15irh10-laptop-with-15-3-inch-wuxga-1920x1200-ips-display-core-i7-13620h-processor-8gb-ram-ddr5-512gb-ssd-intel-uhd-graphics-dos-without-windows-english-arabic-luna-grey/N70284918V/p/?o=f9e05b27c01c0cbf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 37940,
      "stale": false,
      "store": "noon",
@@ -1462,11 +1464,12 @@
    ],
    "spec": "Intel Core i7-13620H، رام 8GB DDR5، SSD 512GB، شاشة 15.3 بوصة WUXGA",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 34,899 لـ 37,940 — استنى نزول"
+   "verdict_reason": "السعر طلع من 34,899 لـ 37,940 — استنى نزول",
+   "old_price": 39999
   },
   {
    "category": "laptops",
-   "drop": true,
+   "drop": false,
    "id": "hp-victus-15-fa2013dx",
    "image": "https://www.laptopstore.lk/public/dbimages/product/1689940456_pdt_2.jpg",
    "name": "لابتوب إتش بي فيكتوس 15-fa2013dx للألعاب",
@@ -1475,7 +1478,7 @@
      "affiliate_url": "https://jmia.io/LqKO3EE",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 50199,
      "stale": false,
      "store": "jumia",
@@ -1485,8 +1488,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hp-victus-15-fa2013dx-laptop-with-15-6-inch-fhd-intel-core-i5-13420h-8-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3050-english-win11-mica-silver-english-mica-silver/N70250131V/p/?o=b05070aa7baa6ecb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 48990,
+     "last_checked": "2026-12-08",
+     "price": 55980,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/hp-victus-15-fa2013dx-laptop-with-15-6-inch-fhd-intel-core-i5-13420h-8-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3050-english-win11-mica-silver-english-mica-silver/N70250131V/p/?o=b05070aa7baa6ecb"
@@ -1494,7 +1497,7 @@
    ],
    "spec": "Intel Core i5-13420H، رام 8GB، SSD 512GB، كارت RTX 3050 6GB، شاشة 15.6 بوصة FHD 144Hz",
    "verdict": "buy",
-   "verdict_reason": "نزل من 50,199 لـ 48,990 — وفّرت 1,209 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 50,199 جنيه"
   },
   {
    "category": "audio",
