@@ -5709,12 +5709,20 @@
   {
    "date": "2026-12-05",
    "lowest": 15118.0
+  },
+  {
+   "date": "2026-12-08",
+   "lowest": 15263
   }
  ],
  "toshiba-washer-aw-uk1100hupeg-11kg": [
   {
    "date": "2026-12-05",
    "lowest": 24022.0
+  },
+  {
+   "date": "2026-12-08",
+   "lowest": 19780
   }
  ],
  "toshiba-washer-tw-bk100gf4eg-9kg": [
@@ -5745,6 +5753,10 @@
   {
    "date": "2026-12-06",
    "lowest": 19154.8
+  },
+  {
+   "date": "2026-12-08",
+   "lowest": 19183.2
   }
  ],
  "toshiba-washer-tw-t25bzu115mweg-10-5kg": [
