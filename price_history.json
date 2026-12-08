@@ -697,6 +697,10 @@
     {
       "date": "2026-12-04",
       "lowest": 32666
+    },
+    {
+      "date": "2026-12-08",
+      "lowest": 32399
     }
   ],
   "asus-vivobook-15-x1504va-bq4615w": [
@@ -1283,6 +1287,10 @@
     {
       "date": "2026-12-05",
       "lowest": 36599
+    },
+    {
+      "date": "2026-12-08",
+      "lowest": 32599
     }
   ],
   "dell-pro-essentials-15-pv15250-8gb-512gb": [
@@ -1718,7 +1726,7 @@
     },
     {
       "date": "2026-12-08",
-      "lowest": 4030
+      "lowest": 3899
     }
   ],
   "fresh-mechanical-microwave-25-liter-solo-silver": [
@@ -4618,7 +4626,7 @@
     },
     {
       "date": "2026-12-08",
-      "lowest": 19025.85
+      "lowest": 18650
     }
   ],
   "samsung-50inch-4k": [
@@ -4689,6 +4697,10 @@
     {
       "date": "2026-12-06",
       "lowest": 26499
+    },
+    {
+      "date": "2026-12-08",
+      "lowest": 25499
     }
   ],
   "samsung-65inch-ua65u8000fuxeg-4k": [
