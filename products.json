@@ -3833,7 +3833,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/smash-3-0-lpum/Z8D7BFEBB03683D0B7190Z/p/?o=f31b5e28bcc3990e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 5499,
      "stale": false,
      "store": "noon",
@@ -3843,7 +3843,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": false,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 4499,
      "stale": false,
      "store": "jumia",
@@ -3865,7 +3865,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/duramo-sl-2-running-shoes/Z429BA0B884BB9DE82015Z/p/?o=ba9f0d96563c332f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2457,
      "stale": false,
      "store": "noon",
@@ -3875,7 +3875,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2729,
      "stale": false,
      "store": "jumia",
@@ -3884,7 +3884,8 @@
    ],
    "spec": "جري • Cloudfoam • خامة نسيج • كود IH8228 على نون وIH8227 على جوميا (لون مختلف لنفس الموديل)",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر على نون 2,457 جنيه"
+   "verdict_reason": "أقل سعر على نون 2,457 جنيه",
+   "old_price": 5499
   },
   {
    "category": "fashion-women",
@@ -3897,7 +3898,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/court-vision-lo-nn/Z8CC0D1C71C5944D67E83Z/p/?o=d614adfbe2a74d3e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 4675,
      "stale": false,
      "store": "noon",
@@ -3907,7 +3908,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 6799,
      "stale": false,
      "store": "jumia",
@@ -3916,7 +3917,8 @@
    ],
    "spec": "سنيكرز • جلد صناعي • مواد معاد تدويرها 20% • كود DH3158-003 أسود/أبيض متطابق على المتجرين",
    "verdict": "wait",
-   "verdict_reason": "طلع من 4,420 لـ 4,675"
+   "verdict_reason": "طلع من 4,420 لـ 4,675",
+   "old_price": 8499
   },
   {
    "category": "fashion-women",
@@ -3929,7 +3931,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/w-nike-downshifter-13/Z798A1464E92CCF2A6432Z/p/?o=z798a1464e92ccf2a6432z-6&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 3151,
      "stale": false,
      "store": "noon",
@@ -3939,7 +3941,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": false,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2141,
      "stale": false,
      "store": "jumia",
@@ -3948,7 +3950,8 @@
    ],
    "spec": "جري • 80% نسيج • كود FD6476 (001 أسود على نون / 110 أبيض على جوميا)",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 2,141 لـ 3,151 — استنى نزول"
+   "verdict_reason": "السعر طلع من 2,141 لـ 3,151 — استنى نزول",
+   "old_price": 6000
   },
   {
    "category": "shoes",
@@ -3961,7 +3964,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2919,
      "stale": false,
      "store": "jumia",
@@ -3971,7 +3974,7 @@
      "affiliate_url": "https://www.noon.com:443/egypt-en/breaknet-3-0-shoes/Z6C8B7D1C14EC9876D5BEZ/p/?o=cac6efbbfa061b9e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2484,
      "stale": false,
      "store": "noon",
@@ -3980,7 +3983,8 @@
    ],
    "spec": "حذاء كاجوال حريمي • JQ4647",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,495 لـ 2,484 — وفّرت 11 جنيه"
+   "verdict_reason": "نزل من 2,495 لـ 2,484 — وفّرت 11 جنيه",
+   "old_price": 4599
   },
   {
    "category": "shoes",
@@ -3993,7 +3997,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2709,
      "stale": false,
      "store": "jumia",
@@ -4003,7 +4007,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/ZFE519CB682D5910EF0C5Z/p/?o=f76148cc0671de2b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2507,
      "stale": false,
      "store": "noon",
@@ -4012,7 +4016,8 @@
    ],
    "spec": "حذاء مشي حريمي • كلاود فوم • HQ4960",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,519 لـ 2,507 — وفّرت 12 جنيه"
+   "verdict_reason": "نزل من 2,519 لـ 2,507 — وفّرت 12 جنيه",
+   "old_price": 4199
   },
   {
    "category": "shoes",
@@ -4024,8 +4029,8 @@
     {
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
-     "in_stock": false,
-     "last_checked": "2026-12-07",
+     "in_stock": true,
+     "last_checked": "2026-12-08",
      "price": 2735,
      "stale": false,
      "store": "jumia",
@@ -4035,7 +4040,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-8-running-shoes/Z2CD24187C1865D183B27Z/p/?o=a4b54606d67e65bf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2898,
      "stale": false,
      "store": "noon",
@@ -4044,7 +4049,8 @@
    ],
    "spec": "حذاء جري • كلاود فوم • IH9796",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 2,529 لـ 2,898 — استنى نزول"
+   "verdict_reason": "السعر طلع من 2,529 لـ 2,898 — استنى نزول",
+   "old_price": 4599
   },
   {
    "category": "shoes",
@@ -4057,7 +4063,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 4199,
      "stale": false,
      "store": "jumia",
@@ -4067,7 +4073,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/questar-3-running-shoes/Z14092FA03B364A5E2140Z/p/?o=c40509528d8b85fa&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2953,
      "stale": false,
      "store": "noon",
@@ -4076,7 +4082,8 @@
    ],
    "spec": "حذاء جري • JI4623",
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,050 لـ 2,953 — وفّرت 97 جنيه"
+   "verdict_reason": "نزل من 3,050 لـ 2,953 — وفّرت 97 جنيه",
+   "old_price": 6999
   },
   {
    "category": "shoes",
@@ -4089,26 +4096,27 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 3079,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/adidas-adidas.response-runner-2-shoes-kk4301-135265280.html"
     },
     {
-     "affiliate_url": "http://noon.com/egypt-en/response-runner-2-shoes/ZD9F1D0E350F1E06A230BZ/p/?o=a1937f010411a01a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "affiliate_url": "https://www.noon.com/egypt-en/response-runner-2-shoes/ZD9F1D0E350F1E06A230BZ/p/?o=a1937f010411a01a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2640,
      "stale": false,
      "store": "noon",
-     "url": "http://noon.com/egypt-en/response-runner-2-shoes/ZD9F1D0E350F1E06A230BZ/p/?o=a1937f010411a01a"
+     "url": "https://www.noon.com/egypt-en/response-runner-2-shoes/ZD9F1D0E350F1E06A230BZ/p/?o=a1937f010411a01a"
     }
    ],
    "spec": "حذاء جري • كلاود فوم • KK4301",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,658 لـ 2,640 — وفّرت 18 جنيه"
+   "verdict_reason": "نزل من 2,658 لـ 2,640 — وفّرت 18 جنيه",
+   "old_price": 4399
   },
   {
    "category": "shoes",
@@ -4121,7 +4129,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2559,
      "stale": false,
      "store": "jumia",
@@ -4131,7 +4139,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/runfalcon-5-running-shoes/Z7C761C9095255650342BZ/p/?o=e9bcf47fba4ec1bd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2484,
      "stale": false,
      "store": "noon",
@@ -4140,7 +4148,8 @@
    ],
    "spec": "حذاء جري • IE8593",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,495 لـ 2,484 — وفّرت 11 جنيه"
+   "verdict_reason": "نزل من 2,495 لـ 2,484 — وفّرت 11 جنيه",
+   "old_price": 4599
   },
   {
    "category": "shoes",
@@ -4153,26 +4162,27 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 6799,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/nike-nike-court-vision-low-next-nature-womens-shoes-dh3158-003-120942134.html"
     },
     {
-     "affiliate_url": "http://noon.com/egypt-en/court-vision-lo-nn/Z8CC0D1C71C5944D67E83Z/p/?o=d614adfbe2a74d3e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "affiliate_url": "https://www.noon.com/egypt-en/court-vision-lo-nn/Z8CC0D1C71C5944D67E83Z/p/?o=d614adfbe2a74d3e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 4675,
      "stale": false,
      "store": "noon",
-     "url": "http://noon.com/egypt-en/court-vision-lo-nn/Z8CC0D1C71C5944D67E83Z/p/?o=d614adfbe2a74d3e"
+     "url": "https://www.noon.com/egypt-en/court-vision-lo-nn/Z8CC0D1C71C5944D67E83Z/p/?o=d614adfbe2a74d3e"
     }
    ],
    "spec": "حذاء كاجوال حريمي • DH3158-003",
    "verdict": "wait",
-   "verdict_reason": "طلع من 4,420 لـ 4,675"
+   "verdict_reason": "طلع من 4,420 لـ 4,675",
+   "old_price": 8499
   },
   {
    "category": "shoes",
@@ -4185,7 +4195,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 4799,
      "stale": false,
      "store": "jumia",
@@ -4195,7 +4205,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/w-nike-downshifter-13/Z798A1464E92CCF2A6432Z/p/?o=z798a1464e92ccf2a6432z-6&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 3151,
      "stale": false,
      "store": "noon",
@@ -4204,7 +4214,8 @@
    ],
    "spec": "حذاء جري حريمي • FD6476",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,151 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 3,151 جنيه",
+   "old_price": 6000
   },
   {
    "category": "shoes",
