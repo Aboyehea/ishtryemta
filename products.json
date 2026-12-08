@@ -17553,7 +17553,8 @@
       ],
       "spec": "ستانلس ستيل • لاسلكي • ZJM10.000SS",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 1,899 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 1,899 جنيه.",
+      "old_price": 1998.96
     },
     {
       "category": "kitchen",
@@ -17567,7 +17568,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-07",
-          "price": 1969.35,
+          "price": 1967.1,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/metal-kettle-1-7-l-2200-w-zjm10-silver-black/N40874227A/p/"
@@ -17575,7 +17576,7 @@
       ],
       "spec": "ZJM10",
       "verdict": "buy",
-      "verdict_reason": "نزل من 1,972 لـ 1,969.35 — وفّرت 2.65 جنيه"
+      "verdict_reason": "نزل من 1,972 لـ 1,967.10 — وفّرت 4.90 جنيه"
     },
     {
       "category": "kitchen",
@@ -17589,15 +17590,16 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-07",
-          "price": 2055,
+          "price": 2330,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/electric-kettle-1-7-l-2200-w-zjm01-a0bk-stainless-steel/N53370354A/p/"
         }
       ],
       "spec": "ستانلس ستيل • ZJM01.A0BK",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 2,055 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 2,055 لـ 2,330 — استنى نزول",
+      "old_price": 3500
     },
     {
       "category": "kitchen",
@@ -17641,7 +17643,8 @@
       ],
       "spec": "ستانلس ستيل • WK1500",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 3,549 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 3,549 جنيه.",
+      "old_price": 4999
     },
     {
       "category": "kitchen",
@@ -17663,7 +17666,8 @@
       ],
       "spec": "WK300",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 3,599 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 3,599 جنيه.",
+      "old_price": 3900
     },
     {
       "category": "power-banks",
