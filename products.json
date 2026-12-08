@@ -13817,7 +13817,7 @@
   },
   {
    "category": "baby",
-   "drop": false,
+   "drop": true,
    "id": "mega-pack-of-72-junior-pants-diapers-size-5",
    "image": "https://f.nooncdn.com/p/pzsku/Z7D802D47C736D802FF24Z/45/1757515799/0f178a5f-13d6-4e4d-b596-db9b3a288441.jpg",
    "name": "حفاضات أطفال بانتس جونيور مقاس 5 — 72 قطعة",
@@ -13826,16 +13826,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mega-pack-of-72-junior-pants-diapers-size-5/Z7D802D47C736D802FF24Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 515,
+     "last_checked": "2026-12-09",
+     "price": 486.95,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/mega-pack-of-72-junior-pants-diapers-size-5/Z7D802D47C736D802FF24Z/p/"
+     "url": "https://www.noon.com/egypt-en/mega-pack-of-72-junior-pants-diapers-size-5/Z7D802D47C736D802FF24Z/p/",
+     "old_price": 515
     }
    ],
    "spec": "حفاضات بانتس • جونيور مقاس 5 • عبوة ميجا • 72 قطعة",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 515 جنيه."
+   "verdict_reason": "نزل من 515 لـ 486.95 — وفّرت 28.05 جنيه"
   },
   {
    "category": "baby",
@@ -13848,7 +13849,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/diaper-pants-size-5-12-18-kg-70-diapers/N53377911A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "price": 527.6,
      "stale": false,
      "store": "noon",
@@ -13870,7 +13871,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/lite-racer-4-0-shoes/Z6307C08299F236784069Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "old_price": 4599,
      "price": 2351,
      "stale": false,
@@ -13884,7 +13885,7 @@
   },
   {
    "category": "shoes",
-   "drop": false,
+   "drop": true,
    "id": "grand-court-base-3-0-shoes",
    "image": "https://f.nooncdn.com/p/pzsku/Z6421C54B97AB17417BDBZ/45/_/1771830228/e1f0bf14-18e2-4ff9-9091-7e471c05fd59.jpg",
    "name": "حذاء جراند كورت بيس 3.0",
@@ -13893,9 +13894,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/grand-court-base-3-0-shoes/Z6421C54B97AB17417BDBZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "old_price": 5499,
-     "price": 2457,
+     "price": 2416,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/grand-court-base-3-0-shoes/Z6421C54B97AB17417BDBZ/p/"
@@ -13903,11 +13904,11 @@
    ],
    "spec": "حذاء رياضي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,457 جنيه."
+   "verdict_reason": "نزل من 2457 لـ 2416 — وفّرت 41 جنيه"
   },
   {
    "category": "shoes",
-   "drop": false,
+   "drop": true,
    "id": "cloudfoam-flex-laces",
    "image": "https://f.nooncdn.com/p/pzsku/ZFE519CB682D5910EF0C5Z/45/_/1784137324/ef874181-d716-4f28-9b86-c254a2b3c55c.jpg",
    "name": "حذاء كلاود فوم فليكس لايسز",
@@ -13916,9 +13917,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/ZFE519CB682D5910EF0C5Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "old_price": 4199,
-     "price": 2507,
+     "price": 2367,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/ZFE519CB682D5910EF0C5Z/p/"
@@ -13927,20 +13928,21 @@
      "affiliate_url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/Z86EBDBB2937A897E6AC5Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 2646,
+     "last_checked": "2026-12-09",
+     "price": 2381,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/Z86EBDBB2937A897E6AC5Z/p/"
+     "url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/Z86EBDBB2937A897E6AC5Z/p/",
+     "old_price": 4199
     }
    ],
    "spec": "حذاء رياضي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,507 جنيه."
+   "verdict_reason": "نزل من 2507 لـ 2367 — وفّرت 140 جنيه"
   },
   {
    "category": "shoes",
-   "drop": false,
+   "drop": true,
    "id": "breaknet-sleek-shoes",
    "image": "https://f.nooncdn.com/p/pzsku/Z45016C5A03E58529D1A8Z/45/_/1788859651/c90678af-6515-40fe-8e20-54b20197c895.jpg",
    "name": "حذاء بريك نت سليك",
@@ -13949,9 +13951,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/breaknet-sleek-shoes/Z45016C5A03E58529D1A8Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "old_price": 4999,
-     "price": 2750,
+     "price": 2658,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/breaknet-sleek-shoes/Z45016C5A03E58529D1A8Z/p/"
@@ -13959,7 +13961,7 @@
    ],
    "spec": "حذاء رياضي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,750 جنيه."
+   "verdict_reason": "نزل من 2750 لـ 2658 — وفّرت 92 جنيه"
   },
   {
    "category": "shoes",
