@@ -3050,7 +3050,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 17148,
      "stale": false,
      "store": "jumia",
@@ -3060,7 +3060,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/43-inch-smart-led-tv-full-hd-hdr-with-built-in-receiver-43lm6370pva-black/N52424423A/p/?o=decff67d8461838b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 17299,
      "stale": false,
      "store": "noon",
@@ -3069,7 +3069,8 @@
    ],
    "spec": "شاشة 43 بوصة FHD • نظام webOS • ريسيفر داخلي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 17,299 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 17,299 جنيه",
+   "old_price": 22798
   },
   {
    "category": "screens",
@@ -3082,7 +3083,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 8599,
      "stale": false,
      "store": "jumia",
@@ -3092,7 +3093,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/32-hd-smart-tv-hyper-real-engine-hdr-ots-lite-tizen-os-2025-black-ua32h5000fuxeg-ua32h5000fuxeg-black/N70199666V/p/?o=d8b43ca34bade03a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 9403,
      "stale": false,
      "store": "noon",
@@ -3114,7 +3115,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 18650,
      "stale": false,
      "store": "jumia",
@@ -3124,8 +3125,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/50-inch-crystal-uhd-4k-smart-tv-vision-ai-hdr10-crystal-processor-4k-motion-xcelerator-tizen-os-2026-ua50u8000huxeg-ua50u8000huxeg-black/N70369505V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 18999,
+     "last_checked": "2026-12-08",
+     "price": 19025.85,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/50-inch-crystal-uhd-4k-smart-tv-vision-ai-hdr10-crystal-processor-4k-motion-xcelerator-tizen-os-2026-ua50u8000huxeg-ua50u8000huxeg-black/N70369505V/p/"
@@ -3133,7 +3134,7 @@
    ],
    "spec": "شاشة 50 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 18,999 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 19,025.85 جنيه"
   },
   {
    "category": "screens",
@@ -3146,7 +3147,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 24199,
      "stale": false,
      "store": "jumia",
@@ -3156,8 +3157,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-mini-led-4k-smart-tv-advanced-ai-picture-engine-hdr10-smart-tizen-os-2026-black-ua55m70hauxeg-ua55m70hauxeg-black/N70373636V/p/?o=d3af9c40a1e58b5b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 24139.05,
+     "last_checked": "2026-12-08",
+     "price": 23791.1,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/55-inch-mini-led-4k-smart-tv-advanced-ai-picture-engine-hdr10-smart-tizen-os-2026-black-ua55m70hauxeg-ua55m70hauxeg-black/N70373636V/p/?o=d3af9c40a1e58b5b"
@@ -3165,11 +3166,11 @@
    ],
    "spec": "شاشة 55 بوصة Mini LED 4K • محرك AI للصورة • نظام Tizen • HDR10+ • ريسيفر داخلي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 24,199 لـ 24,139.05 — وفّرت 59.95 جنيه"
+   "verdict_reason": "نزل من 24,139.05 لـ 23,791.10 — وفّرت 347.95 جنيه"
   },
   {
    "category": "screens",
-   "drop": false,
+   "drop": true,
    "id": "samsung-55-u8000h",
    "image": "https://www.samsungstoretunisie.tn/8126-large_default/samsung-smart-tv-55-crystal-uhd-4k-u8000h-prix-tunisie.jpg",
    "name": "سامسونج 55 بوصة Crystal UHD U8000H (4K) — 2026",
@@ -3178,8 +3179,8 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 20899,
+     "last_checked": "2026-12-08",
+     "price": 20499,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/55-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-samsung-vision-ai-2026-samsung-mpg3930613.html"
@@ -3188,8 +3189,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua55u8000huxeg-black/N70370908V/p/?o=f177a3e10d69282a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 21650,
+     "last_checked": "2026-12-08",
+     "price": 21450,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/55-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua55u8000huxeg-black/N70370908V/p/?o=f177a3e10d69282a"
@@ -3197,7 +3198,8 @@
    ],
    "spec": "شاشة 55 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 21,650 جنيه"
+   "verdict_reason": "نزل من 21,650 لـ 21,450 — وفّرت 200 جنيه",
+   "old_price": 32500
   },
   {
    "category": "screens",
@@ -3210,7 +3212,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 21499,
      "stale": false,
      "store": "jumia",
@@ -3220,7 +3222,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/58-crystal-uhd-4k-smart-tv-crystal-processor-4k-hdr-10-ots-lite-tizen-os-2025-black-ua58u8000fuxeg-ua58u8000fuxeg-black/N70182548V/p/?o=d4c66541dc52dd9f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 22999,
      "stale": false,
      "store": "noon",
@@ -3229,7 +3231,8 @@
    ],
    "spec": "شاشة 58 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 22,999 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 22,999 جنيه",
+   "old_price": 25000
   },
   {
    "category": "screens",
