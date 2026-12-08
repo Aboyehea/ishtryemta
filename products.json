@@ -17689,7 +17689,8 @@
       ],
       "spec": "شحن محمول",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 899 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 899 جنيه.",
+      "old_price": 1999
     },
     {
       "category": "power-banks",
@@ -17711,7 +17712,8 @@
       ],
       "spec": "شحن محمول",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 1,199 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 1,199 جنيه.",
+      "old_price": 1899
     },
     {
       "category": "power-banks",
@@ -17777,7 +17779,8 @@
       ],
       "spec": "كابل مدمج",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 1,838 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 1,838 جنيه.",
+      "old_price": 2999
     },
     {
       "category": "power-banks",
@@ -17799,7 +17802,8 @@
       ],
       "spec": "كابل USB-C مدمج",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 1,855 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 1,855 جنيه.",
+      "old_price": 2999
     },
     {
       "category": "power-banks",
