@@ -12311,7 +12311,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/watch-6n-1-83-hd-screen-and-ai-generated-faces-anti-scratch-panda-glass-heartrate-monitor-and-spo2-up-to-7-days-usage-time-black/N70214978V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "old_price": 999,
      "price": 899,
      "stale": false,
@@ -12334,7 +12334,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playfit-sw90-premium-smartwatch-with-bluetooth-calling-health-tracking-long-battery-life-black/Z613FF6F9DB9972EAEBF0Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 1099,
      "stale": false,
      "store": "noon",
@@ -12356,7 +12356,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/smartwatch-strenght-2-1-43-amoled-screen-with-bluetooth-calling-health-tracking-long-battery-life-black/Z3C4BD7C5244256394122Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 1249,
      "stale": false,
      "store": "noon",
@@ -12369,7 +12369,7 @@
   },
   {
    "category": "watches",
-   "drop": false,
+   "drop": true,
    "id": "band-10-smartwatch-compatible-with-ios-android",
    "image": "https://f.nooncdn.com/p/pzsku/ZC5C5FA696A7204EF95ECZ/45/_/1785747680/121d7187-7777-4b86-b548-6690c78dfc1b.jpg",
    "name": "ساعة ذكية هواوي باند 10 — وردي",
@@ -12378,8 +12378,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/band-10-smartwatch-compatible-with-ios-android-emotional-wellbeing-assistant-fast-charging-and-robust-battery-life-comfortable-wearing-pro-level-sleep-analysis-pink/N70151075V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 1799,
+     "last_checked": "2026-12-08",
+     "price": 1773.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/band-10-smartwatch-compatible-with-ios-android-emotional-wellbeing-assistant-fast-charging-and-robust-battery-life-comfortable-wearing-pro-level-sleep-analysis-pink/N70151075V/p/"
@@ -12387,11 +12387,11 @@
    ],
    "spec": "ساعة ذكية • شحن سريع • بطارية قوية • تحليل نوم • وردي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 1,799 جنيه."
+   "verdict_reason": "نزل من 1,799 لـ 1,773.95 — وفّرت 25.05 جنيه"
   },
   {
    "category": "watches",
-   "drop": false,
+   "drop": true,
    "id": "band-10-smartwatch-compatible-with-ios-android-2",
    "image": "https://f.nooncdn.com/p/pzsku/ZBB29B18737D3ACAD760EZ/45/_/1785747313/6fd6ccbb-2bdf-48dd-8cd9-110c80232704.jpg",
    "name": "ساعة ذكية هواوي باند 10 — أسود",
@@ -12400,8 +12400,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/band-10-smartwatch-compatible-with-ios-android-emotional-wellbeing-assistant-fast-charging-and-robust-battery-life-comfortable-wearing-pro-level-sleep-analysis-black/N70151076V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 1949,
+     "last_checked": "2026-12-08",
+     "price": 1944.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/band-10-smartwatch-compatible-with-ios-android-emotional-wellbeing-assistant-fast-charging-and-robust-battery-life-comfortable-wearing-pro-level-sleep-analysis-black/N70151076V/p/"
@@ -12409,7 +12409,7 @@
    ],
    "spec": "ساعة ذكية • شحن سريع • بطارية قوية • تحليل نوم • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 1,949 جنيه."
+   "verdict_reason": "نزل من 1,949 لـ 1,944.95 — وفّرت 4.05 جنيه"
   },
   {
    "category": "watches",
