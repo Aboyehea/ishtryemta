@@ -5943,7 +5943,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/bipow-2-power-bank-20000mah-20w-with-digital-led-display-qc-pd-1-x-usb-a-1-x-usb-c-built-in-usb-c-cable-p10077101113-01-black/N70340413V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-08",
      "price": 999,
      "stale": false,
      "store": "noon",
@@ -5952,7 +5952,8 @@
    ],
    "spec": "سعة 20000 مللي أمبير • 20 وات • شاشة LED رقمية • كابل USB-C مدمج • QC + PD",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر حالي على نون 999 جنيه — متوفر"
+   "verdict_reason": "أقل سعر حالي على نون 999 جنيه — متوفر",
+   "old_price": 1700
   },
   {
    "category": "phones",
@@ -5965,7 +5966,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-gray-4gb-ram-128gb-middle-east-version/N70214283V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 13499.0,
      "stale": false,
      "store": "noon",
@@ -5987,7 +5988,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-light-blue-8gb-ram-256gb-middle-east-version/N70214292V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-08",
      "price": 16699.0,
      "stale": false,
      "store": "noon",
@@ -5996,7 +5997,8 @@
    ],
    "spec": "شريحتين • 4G • أزرق فاتح",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 16,699 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 16,699 جنيه.",
+   "old_price": 18888
   },
   {
    "category": "phones",
@@ -6009,7 +6011,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-gray-8gb-ram-256gb-middle-east-version/N70214274V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 16699.0,
      "stale": false,
      "store": "noon",
@@ -6018,7 +6020,8 @@
    ],
    "spec": "شريحتين • 4G • رمادي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 16,699 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 16,699 جنيه.",
+   "old_price": 18888
   },
   {
    "category": "phones",
@@ -6031,7 +6034,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-black-8gb-ram-256gb-middle-east-version/N70214277V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 16699.0,
      "stale": false,
      "store": "noon",
@@ -6040,7 +6043,8 @@
    ],
    "spec": "شريحتين • 4G • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 16,699 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 16,699 جنيه.",
+   "old_price": 18888
   },
   {
    "category": "phones",
@@ -6053,7 +6057,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-gray-8gb-256gb-5g-middle-east-version/N70202456V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 18444.0,
      "stale": false,
      "store": "noon",
@@ -6062,7 +6066,8 @@
    ],
    "spec": "شريحتين • 5G • رمادي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 18,444 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 18,444 جنيه.",
+   "old_price": 20999
   },
   {
    "category": "phones",
