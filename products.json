@@ -13267,7 +13267,7 @@
   },
   {
    "category": "beauty",
-   "drop": true,
+   "drop": false,
    "id": "loreal-paris-elvive-hyaluron-72h-moisture-filling",
    "image": "https://f.nooncdn.com/p/pzsku/Z30D6360E06C06D642DDFZ/45/_/1790256511/acedc567-ad64-4580-873f-fbb29fe04bbc.jpg",
    "name": "شامبو لوريال باريس إلفيف هيالورون 72 ساعة ترطيب — 600 مل",
@@ -13276,21 +13276,21 @@
      "affiliate_url": "https://www.noon.com/egypt-en/loreal-paris-elvive-hyaluron-72h-moisture-filling-shampoo-600ml/Z30D6360E06C06D642DDFZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "old_price": 427,
-     "price": 267,
+     "price": 297,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/loreal-paris-elvive-hyaluron-72h-moisture-filling-shampoo-600ml/Z30D6360E06C06D642DDFZ/p/"
     }
    ],
    "spec": "شامبو • ترطيب 72 ساعة • 600 مل",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 297 لـ 267 — وفّرت 30 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 267 لـ 297 — استنى نزول"
   },
   {
    "category": "beauty",
-   "drop": true,
+   "drop": false,
    "id": "loreal-paris-elvive-glycolic-gloss-shampoo-for-2",
    "image": "https://f.nooncdn.com/p/pzsku/Z146480436FBF8467A3EAZ/45/_/1790495950/af4d4a02-63e1-43ac-a8c4-b301c8295632.jpg",
    "name": "شامبو لوريال باريس إلفيف جليكوليك جلوس للشعر الباهت — 400 مل",
@@ -13299,17 +13299,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/loreal-paris-elvive-glycolic-gloss-shampoo-for-dull-porous-hair-400ml/Z146480436FBF8467A3EAZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "old_price": 1099,
-     "price": 294,
+     "price": 327,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/loreal-paris-elvive-glycolic-gloss-shampoo-for-dull-porous-hair-400ml/Z146480436FBF8467A3EAZ/p/"
     }
    ],
    "spec": "شامبو • للشعر الباهت والمسامي • 400 مل",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 327 لـ 294 — وفّرت 33 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 294 لـ 327 — استنى نزول"
   },
   {
    "category": "beauty",
@@ -13322,7 +13322,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dear-hydration-moisturizing-cream-60-gm/ZD1B095494603CE5D90D9Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "price": 108,
      "stale": false,
      "store": "noon",
@@ -13344,7 +13344,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/instant-hydrating-fast-absorbing-hydrating-creamy-gel/Z1D156912763738538E1EZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "old_price": 185,
      "price": 130,
      "stale": false,
@@ -13367,7 +13367,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-face-cleanser-gel-for-oliy-acne-skin-with-salicylic-acid-200ml/Z2A78B198F98482867947Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "old_price": 239,
      "price": 156,
      "stale": false,
@@ -13390,7 +13390,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dear-hydration-moisturizing-gel-200-gm/Z0C5BC6D6FB6D7ADF2100Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "price": 163,
      "stale": false,
      "store": "noon",
