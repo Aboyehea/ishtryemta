@@ -5488,7 +5488,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/58-piece-diapers-large-size-4-7-14-kg/N53363118A/p/?o=d671781c49b7d8cc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 366,
      "stale": false,
      "store": "noon",
@@ -5497,7 +5497,8 @@
    ],
    "spec": "حفاضات فاين بيبي دبل لوك • مقاس 4 كبير 7-14 كجم • 58 حفاضة • تقييم 4.5/5 على نون",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر على نون 366 جنيه — أرخص بـ119 جنيه من جوميا"
+   "verdict_reason": "أقل سعر على نون 366 جنيه — أرخص بـ119 جنيه من جوميا",
+   "old_price": 521
   },
   {
    "category": "baby",
@@ -6080,7 +6081,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-black-8gb-256gb-5g-middle-east-version/N70202458V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 18444.0,
      "stale": false,
      "store": "noon",
@@ -6089,7 +6090,8 @@
    ],
    "spec": "شريحتين • 5G • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 18,444 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 18,444 جنيه.",
+   "old_price": 20999
   },
   {
    "category": "phones",
@@ -6102,7 +6104,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a36-5g-dual-sim-awesome-white-8gb-ram-256gb-middle-east-version/N70158921V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-06",
+     "last_checked": "2026-12-08",
      "price": 20999.0,
      "stale": false,
      "store": "noon",
@@ -6111,7 +6113,8 @@
    ],
    "spec": "شريحتين • 5G • أبيض",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 20,999 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 20,999 جنيه.",
+   "old_price": 27999
   },
   {
    "category": "phones",
@@ -6124,7 +6127,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ram-128gb-middle-east-version/N70158926V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 24000.0,
      "stale": false,
      "store": "noon",
@@ -6137,7 +6140,7 @@
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "samsung-galaxy-a56-5g-8gb-256gb-graphite",
    "image": "https://f.nooncdn.com/p/pzsku/ZCF3C79F1A725B8790F53Z/45/_/1772091250/a96530d6-a004-411b-a566-f1715ddd57b8.jpg",
    "name": "سامسونج جالاكسي A56 (5G) — 8 جيجا رام + 256 جيجا — جرافيت",
@@ -6146,8 +6149,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ram-256gb-middle-east-version/N70158930V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 24775.0,
+     "last_checked": "2026-12-08",
+     "price": 24999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ram-256gb-middle-east-version/N70158930V/p/"
@@ -6156,8 +6159,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ram-256gb-middle-east-version-original-free-samsung-adapter-25w/N72207442V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 25275,
+     "last_checked": "2026-12-08",
+     "price": 25495,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ram-256gb-middle-east-version-original-free-samsung-adapter-25w/N72207442V/p/"
@@ -6165,11 +6168,12 @@
    ],
    "spec": "شريحتين • 5G • جرافيت",
    "verdict": "buy",
-   "verdict_reason": "نزل من 24,777 لـ 24,775 — وفّرت 2 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 24,999 جنيه.",
+   "old_price": 26666
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "samsung-galaxy-a56-5g-8gb-256gb-gray",
    "image": "https://f.nooncdn.com/p/pzsku/ZEFCCF2CA7E03A500BC47Z/45/_/1772091265/bf057696-f7d0-4b75-9362-2a9dad781f74.jpg",
    "name": "سامسونج جالاكسي A56 (5G) — 8 جيجا رام + 256 جيجا — رمادي فاتح",
@@ -6178,16 +6182,16 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-light-gray-8gb-ram-256gb-middle-east-version/N70158928V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 24999,
+     "last_checked": "2026-12-08",
+     "price": 27899.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-light-gray-8gb-ram-256gb-middle-east-version/N70158928V/p/"
     }
    ],
    "spec": "شريحتين • 5G • رمادي فاتح",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 27,900 لـ 24,999 — وفّرت 2,901 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 24,999 لـ 27,899.95 — استنى نزول"
   },
   {
    "category": "phones",
@@ -6200,7 +6204,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-a7-dual-sim-black-3gb-ram-64gb-4g-middle-east-version/N70399962V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 7647.7,
      "stale": false,
      "store": "noon",
