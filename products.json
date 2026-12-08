@@ -6383,7 +6383,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-17-dual-sim-4g-sky-teal-6gb-ram-256gb-with-free-buds-8-active-color-of-gift-may-vary-middle-east-version/N72469322V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 16999.0,
      "stale": false,
      "store": "noon",
@@ -6405,8 +6405,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-black-8gb-ram-256gb-4g-middle-east-version/N70286265V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 17825.9,
+     "last_checked": "2026-12-08",
+     "price": 17886.05,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-black-8gb-ram-256gb-4g-middle-east-version/N70286265V/p/"
@@ -6414,7 +6414,7 @@
    ],
    "spec": "شريحتين • 4G • أسود",
    "verdict": "buy",
-   "verdict_reason": "طلع من 17,695 لـ 17,825.9"
+   "verdict_reason": "نون أرخص سعر حالي 17,886.05 جنيه"
   },
   {
    "category": "phones",
@@ -6427,8 +6427,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-black-8gb-ram-256gb-5g-middle-east-version/N70286266V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 20024.7,
+     "last_checked": "2026-12-08",
+     "price": 20499.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-black-8gb-ram-256gb-5g-middle-east-version/N70286266V/p/"
@@ -6436,11 +6436,11 @@
    ],
    "spec": "شريحتين • 5G • أسود",
    "verdict": "buy",
-   "verdict_reason": "نزل من 20,025 لـ 20,024.7 — وفّرت 0.3 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 20,499.95 جنيه"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "iphone-17-5g-256gb-black-nano-esim",
    "image": "https://f.nooncdn.com/p/pzsku/Z83FF2D6F9F3D5BED88F5Z/45/_/1779094525/b43ec6b0-711c-4fb9-9dd4-abd58b2c0cf5.jpg",
    "name": "آيفون 17 (5G) — 256 جيجا — أسود",
@@ -6449,8 +6449,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-black-5g-with-facetime-international-version/N70211553V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 72771.05,
+     "last_checked": "2026-12-08",
+     "price": 70248,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-black-5g-with-facetime-international-version/N70211553V/p/"
@@ -6458,7 +6458,7 @@
    ],
    "spec": "شريحة نانو + eSIM • 5G • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 72,771.05 جنيه."
+   "verdict_reason": "نزل من 72,771.05 لـ 70,248 — وفّرت 2,523.05 جنيه"
   },
   {
    "category": "phones",
@@ -6471,8 +6471,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-sage-5g-with-facetime-international-version/N70211552V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 72699.6,
+     "last_checked": "2026-12-08",
+     "price": 70248,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-sage-5g-with-facetime-international-version/N70211552V/p/"
@@ -6480,7 +6480,7 @@
    ],
    "spec": "شريحة نانو + eSIM • 5G • أخضر مريمي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 72,771 لـ 72,699.6 — وفّرت 71.4 جنيه"
+   "verdict_reason": "نزل من 72,699.6 لـ 70,248 — وفّرت 2,451.6 جنيه"
   },
   {
    "category": "phones",
