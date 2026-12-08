@@ -130,7 +130,8 @@ UNVERIFIED_STORES = {"amazon"}
 def is_tracked(r):
     """USER RULE 2026-12-05: a retailer row may only be shown to customers
     when its buy link is tracked. Jumia: jmia.io deep link. Noon: UTM
-    affiliate params. Amazon: ?tag=. Raneen / Sharaf DG / Carrefour have no
+    affiliate params. Amazon: ?tag=. AliExpress: Admitad rzekl.com link.
+    Raneen / Sharaf DG / Carrefour have no
     affiliate programme — the plain URL is the link.
     USER DECISION 2026-12-05 03:13: Amazon prices are UNVERIFIED — Amazon
     blocks every live check (bot wall / generic error page on all 13 entries,
@@ -146,6 +147,8 @@ def is_tracked(r):
         return aff.startswith("https://jmia.io/")
     if s == "noon":
         return "utm_medium=AFF5ba6fa48ec76" in aff
+    if s == "aliexpress":
+        return aff.startswith("https://rzekl.com/")
     if s == "amazon":
         return "tag=ishtryemta-20" in aff
     return bool(r.get("url"))
@@ -238,6 +241,7 @@ def js_products(products, history):
                 "buy": (r.get("affiliate_url") or r.get("url")) if tracked else None,
                 "stale": bool(r.get("stale")),
                 "inStock": bool(r.get("in_stock", True)),
+                "shipIncl": bool(r.get("free_shipping_egypt")),
                 "infoOnly": not tracked,
                 "noonCode": noon_code(r.get("affiliate_url") or r.get("url"))
                             if r.get("store") == "noon" else None,
@@ -394,6 +398,7 @@ a{color:var(--gold-strong)}
 .badge-lowest{background:var(--gold);color:var(--navy);font-size:.7rem;font-weight:800;border-radius:999px;padding:2px 8px;margin-inline-start:6px;white-space:nowrap}
 .tag-stale{font-size:.72rem;color:var(--muted);font-weight:600}
 .tag-info{font-size:.72rem;color:var(--gold-strong);font-weight:700}
+.tag-ship{font-size:.72rem;color:var(--green);font-weight:700;white-space:nowrap}
 .buy-btn{display:inline-block;background:var(--gold);color:var(--navy);font-size:.78rem;font-weight:800;border-radius:999px;padding:3px 12px;margin-inline-start:6px;text-decoration:none;white-space:nowrap}
 .buy-btn:hover{filter:brightness(1.07)}
 .verdict{border-radius:12px;padding:10px 12px;font-size:.95rem}
@@ -468,16 +473,28 @@ const lowestFresh = p => Math.min(...p.prices.filter(x => !x.stale && x.inStock 
 /* Noon product code (Z...Z) from a live result's buyUrl — matches the
    catalog product whose Noon URL carries the same code. */
 function noonCode(url){ const m = String(url || "").match(new RegExp("/([A-Z0-9]{10,})/p/")); return m ? m[1] : null; }
+/* Jumia product-URL tail (mpg... or trailing digits) from a live result's
+   URL — matches the catalog product whose Jumia row URL carries the same
+   tail. Exact tail equality (not substring) so similar ids never collide. */
+function jumiaTail(url){
+  const m = String(url || "").match(/\/([^\/\?#]+)\.html(?:[\?#]|$)/);
+  if (!m) return null;
+  const mm = m[1].match(/(mpg\d+|\d{6,})$/);
+  return mm ? mm[1] : null;
+}
 function catalogMatchFor(liveUrl){
   const code = noonCode(liveUrl);
-  if (!code) return null;
-  return PRODUCTS.find(p => p.prices.some(r => r.noonCode === code)) || null;
+  if (code) return PRODUCTS.find(p => p.prices.some(r => r.noonCode === code)) || null;
+  const tail = jumiaTail(liveUrl);
+  if (tail) return PRODUCTS.find(p => p.prices.some(r => r.url && jumiaTail(r.url) === tail)) || null;
+  return null;
 }
-/* Comparison rows for a catalog product, minus its Noon row (the live card
-   already shows the Noon price): tracked rows link to the store, info-only
-   rows show the price as plain text with a "للعلم فقط" tag — no link. */
-function cmpRowsHtml(p){
-  const fresh = p.prices.filter(x => !x.stale && x.inStock !== false && x.store !== "نون");
+/* Comparison rows for a catalog product, minus the row of the store the live
+   card already shows (default "نون"): tracked rows link to the store,
+   info-only rows show the price as plain text with a "للعلم فقط" tag — no link. */
+function cmpRowsHtml(p, excludeStore){
+  const ex = excludeStore || "نون";
+  const fresh = p.prices.filter(x => !x.stale && x.inStock !== false && x.store !== ex);
   const tracked = fresh.filter(x => !x.infoOnly).sort((a, b) => a.price - b.price);
   const info = fresh.filter(x => x.infoOnly).sort((a, b) => a.price - b.price);
   const trackedHtml = tracked.map((r, i) => {
@@ -485,7 +502,8 @@ function cmpRowsHtml(p){
       ? '<a href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">' + esc(r.store) + '</a>'
       : esc(r.store);
     const lowBadge = i === 0 ? '<span class="badge-lowest">أقل سعر</span>' : "";
-    return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>';
+    const shipTag = r.shipIncl ? ' <span class="tag-ship">شامل الشحن لمصر</span>' : "";
+    return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>';
   }).join("");
   const infoHtml = info.map(r =>
     '<div class="price-row"><span class="store">' + esc(r.store) + ' <span class="tag-info">للعلم فقط</span></span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
@@ -493,9 +511,9 @@ function cmpRowsHtml(p){
   return trackedHtml + infoHtml;
 }
 
-/* Arabic-normalized search: أ/إ/آ/ٱ→ا، ة→ه، ى→ي، strip diacritics + tatweel, collapse spaces. */
+/* Arabic-normalized search: أ/إ/آ/ٱ→ا، ة→ه، ى→ي، ٠-٩→0-9، strip diacritics + tatweel, collapse spaces. */
 function normAr(s){
-  return String(s).toLowerCase().replace(/[أإآٱ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي")
+  return String(s).toLowerCase().replace(/[أإآٱ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي").replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d))
     .replace(/[\\u064B-\\u0655\\u0640]/g,"").replace(/\\s+/g," ").trim();
 }
 function searchHay(p){
@@ -504,6 +522,14 @@ function searchHay(p){
 }
 PRODUCTS.forEach(p => { p._hay = searchHay(p); p._tokens = p._hay.split(/[\\s\\-–—\\/().,،:؛]+/).filter(Boolean); });
 
+/* Split tokens at letter↔digit boundaries (UA43F6000 → ua, 43, f6000) and add
+   light-stem variants (شاشات/شاشه → شاش) so size + category words match model
+   codes and plurals. Query words get the same treatment in render(). The stem
+   keeps the original word when it would get shorter than 3 chars, so "وات"
+   never degrades to "و" and still can't match "سنوات". */
+function splitNum(t){ return t.replace(/([a-zا-ي])(\d)/g, "$1 $2").replace(/(\d)([a-zا-ي])/g, "$1 $2").split(" "); }
+function stem(w){ const s = w.replace(/ات$/, "").replace(/ه$/, ""); return s.length >= 3 ? s : w; }
+PRODUCTS.forEach(p => { const sp = p._tokens.flatMap(t => splitNum(t)); p._tokens = sp.concat(sp.map(stem)).filter(Boolean); });
 let activeCat = "all", activeVerdict = "all", query = "";
 const ALERT_KEY = "ishtryemta_alerts_v1";
 const getAlerts = () => { try { return JSON.parse(localStorage.getItem(ALERT_KEY) || "[]"); } catch(e){ return []; } };
@@ -583,7 +609,7 @@ function buildFilters(){
 function render(){
   const grid = document.getElementById("grid");
   const alerts = getAlerts();
-  const qWords = normAr(query).split(" ").filter(Boolean);
+  const qWords = normAr(query).split(" ").filter(Boolean).flatMap(w => splitNum(w)).map(stem).filter(Boolean);
   const list = PRODUCTS.filter(p => {
     if (activeCat !== "all" && p.cat !== activeCat) return false;
     if (activeVerdict === "buy" && p.verdict !== "buy") return false;
@@ -636,7 +662,8 @@ function render(){
         ? '<a href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">' + esc(r.store) + '</a>'
         : esc(r.store);
       const lowBadge = i === 0 ? '<span class="badge-lowest">أقل سعر</span>' : "";
-      return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>';
+      const shipTag = r.shipIncl ? ' <span class="tag-ship">شامل الشحن لمصر</span>' : "";
+      return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>';
     }).join("") + infoRows.map(r =>
       '<div class="price-row"><span class="store">' + esc(r.store) + ' <span class="tag-info">للعلم فقط</span></span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
     ).join("");
@@ -667,63 +694,86 @@ function render(){
 }
 
 /* Live search + retailer fallbacks. Shown only while a search is typed:
-   - fallback buttons: always, for every typed search.
-   - live Noon results: only when the local catalog returned fewer than 4 hits.
+   - fallback buttons: always, for every typed search (Noon + Amazon only —
+     JForce rejects search URLs, so there is never a Jumia fallback chip).
+   - live Noon + Jumia results: only when the local catalog returned fewer
+     than 4 hits. A Jumia live result reaches the page ONLY with a harvested
+     jmia.io buyUrl (the Worker drops the rest) — and the buy button below is
+     still guarded on x.buyUrl, so no customer ever clicks through to Jumia
+     without our affiliate link.
    A worker failure or 5s timeout hides the live section silently — the page
    keeps working with local results only and never breaks. */
 let liveSeq = 0; // guards against stale responses while the user keeps typing
+function liveTitleFor(res){
+  const stores = [...new Set((res || []).map(x => x.store))];
+  const label = stores.length === 2 ? "نون وجوميا" : (stores[0] === "jumia" ? "جوميا" : "نون");
+  return "نتائج مباشرة من " + label;
+}
 function updateLive(localCount){
   const wrap = document.getElementById("liveWrap");
   const liveGrid = document.getElementById("liveGrid");
   const fb = document.getElementById("fallbackBtns");
   const q = query.trim();
-  if (!q){ document.getElementById("liveTitle").textContent = "نتائج مباشرة من نون"; wrap.hidden = true; fb.hidden = true; liveGrid.innerHTML = ""; fb.innerHTML = ""; return; }
+  if (!q){ document.getElementById("liveTitle").textContent = "نتائج مباشرة من نون وجوميا"; wrap.hidden = true; fb.hidden = true; liveGrid.innerHTML = ""; fb.innerHTML = ""; return; }
   fb.hidden = false;
   fb.innerHTML = '<span class="filters-label">مش لاقي اللي بتدور عليه؟ ابحث في المتاجر:</span>' +
     '<a class="chip" target="_blank" rel="noopener nofollow" href="' + esc(noonSearchUrl(q)) + '">ابحث في نون</a>' +
     '<a class="chip" target="_blank" rel="noopener nofollow" href="' + esc(amazonSearchUrl(q)) + '">ابحث في أمازون</a>';
-  if (localCount >= 4){ document.getElementById("liveTitle").textContent = "نتائج مباشرة من نون"; wrap.hidden = true; liveGrid.innerHTML = ""; return; }
+  if (localCount >= 4){ document.getElementById("liveTitle").textContent = "نتائج مباشرة من نون وجوميا"; wrap.hidden = true; liveGrid.innerHTML = ""; return; }
   const seq = ++liveSeq;
   wrap.hidden = false;
-  document.getElementById("liveTitle").textContent = "نتائج مباشرة من نون";
-  liveGrid.innerHTML = '<div class="empty">… جاري جلب نتائج مباشرة من نون</div>';
+  document.getElementById("liveTitle").textContent = "نتائج مباشرة من نون وجوميا";
+  liveGrid.innerHTML = '<div class="empty">… جاري جلب نتائج مباشرة من نون وجوميا</div>';
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), 5000);
   fetch(WORKER_URL + "/search?q=" + encodeURIComponent(q), { signal: ctrl.signal })
     .then(r => { if (!r.ok) throw new Error("worker " + r.status); return r.json(); })
     .then(data => {
       if (seq !== liveSeq) return; // a newer search superseded this one
-      const res = (data.results || []).filter(x => x.store === "noon" && x.buyUrl);
+      /* Jumia results may carry no buyUrl (untracked: display-only per the
+         worker's "serve Noon" rule — pricier than Noon's lowest, never a
+         buy button). Noon rows always carry their UTM buyUrl. */
+      const res = (data.results || []).filter(x => x.store === "noon" ? !!x.buyUrl : x.store === "jumia");
       if (!res.length){
-        document.getElementById("liveTitle").textContent = "نتائج مباشرة من نون";
+        document.getElementById("liveTitle").textContent = "نتائج مباشرة من نون وجوميا";
         liveGrid.innerHTML = '<div class="empty">مفيش نتائج مباشرة دلوقتي — جرّب زرار المتجر اللي تحت.</div>'; return;
       }
       /* Live results: cheapest first, cheapest marked, lowest shown in the header. */
       res.sort((a, b) => a.price - b.price);
-      document.getElementById("liveTitle").textContent = "نتائج مباشرة من نون • أقل سعر لايف: " + fmt(res[0].price) + " جنيه";
+      document.getElementById("liveTitle").textContent = liveTitleFor(res) + " • أقل سعر لايف: " + fmt(res[0].price) + " جنيه";
       liveGrid.innerHTML = "";
       res.forEach(x => {
         const card = document.createElement("article");
         card.className = "card";
+        const isJumia = x.store === "jumia";
         const img = x.image ? '<img class="card-img" src="' + esc(x.image) + '" alt="" loading="lazy" />' : "";
         const lowBadge = (x === res[0]) ? '<span class="badge-lowest">أقل سعر</span>' : "";
         /* Live-search comparison (user order 2026-12-05 16:21): if this live
            result is a product the catalog already carries, show the SAME
            product's prices on the other platforms underneath — tracked rows
-           link to the store, untracked rows are display-only ("للعلم فقط"). */
-        const match = catalogMatchFor(x.buyUrl);
-        const cmp = match ? cmpRowsHtml(match) : "";
+           link to the store, untracked rows are display-only ("للعلم فقط").
+           Noon matches by product code, Jumia by URL tail. */
+        const match = catalogMatchFor(isJumia ? x.url : x.buyUrl);
+        const cmp = match ? cmpRowsHtml(match, isJumia ? "جوميا" : "نون") : "";
         const cmpBlock = cmp ? '<div class="prices">' + cmp + '</div>' : "";
+        /* Buy button ONLY when the result carries a buyUrl (Noon: UTM link;
+           Jumia: harvested jmia.io link — untracked Jumia results arrive
+           display-only by the worker's "serve Noon" rule; this guard is
+           defense in depth). Untracked Jumia cards show the "للعلم فقط"
+           tag next to the store name. */
+        const infoTag = (isJumia && !x.buyUrl) ? ' <span class="tag-info">للعلم فقط</span>' : "";
+        const buyBtn = x.buyUrl
+          ? '<div class="card-actions"><a class="buy-btn big" href="' + esc(x.buyUrl) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a></div>'
+          : "";
         card.innerHTML = img +
-          '<div class="card-top"><span class="cat">نون • مباشر</span></div>' +
+          '<div class="card-top"><span class="cat">' + (isJumia ? "جوميا • مباشر" : "نون • مباشر") + '</span></div>' +
           '<h2>' + esc(x.name) + '</h2>' +
-          '<div class="price-line"><b>' + fmt(x.price) + ' <small>جنيه</small></b><span class="store">نون</span>' + lowBadge + '</div>' +
-          cmpBlock +
-          '<div class="card-actions"><a class="buy-btn big" href="' + esc(x.buyUrl) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a></div>';
+          '<div class="price-line"><b>' + fmt(x.price) + ' <small>جنيه</small></b><span class="store">' + (isJumia ? "جوميا" : "نون") + infoTag + '</span>' + lowBadge + '</div>' +
+          cmpBlock + buyBtn;
         liveGrid.appendChild(card);
       });
     })
-    .catch(() => { if (seq !== liveSeq) return; document.getElementById("liveTitle").textContent = "نتائج مباشرة من نون"; liveGrid.innerHTML = ""; wrap.hidden = true; })
+    .catch(() => { if (seq !== liveSeq) return; document.getElementById("liveTitle").textContent = "نتائج مباشرة من نون وجوميا"; liveGrid.innerHTML = ""; wrap.hidden = true; })
     .finally(() => clearTimeout(timer));
 }
 
@@ -1015,7 +1065,7 @@ __CSS__
   <p class="results-count" id="resultsCount"></p>
   <div class="grid" id="grid"></div>
   <div id="liveWrap" hidden>
-    <h2 class="live-title" id="liveTitle">نتائج مباشرة من نون</h2>
+    <h2 class="live-title" id="liveTitle">نتائج مباشرة من نون وجوميا</h2>
     <div class="grid" id="liveGrid"></div>
   </div>
   <div id="fallbackBtns" class="fallback-btns" hidden></div>
@@ -1241,6 +1291,7 @@ def main():
             buy_url = r.get("affiliate_url") or r.get("url")
             store_html = (f'<a href="{html.escape(buy_url, quote=True)}" target="_blank" rel="noopener nofollow sponsored">{html.escape(label)}</a>'
                           if buy_url else html.escape(label))
+            ship = ' <span class="tag-ship">شامل الشحن لمصر</span>' if r.get("free_shipping_egypt") else ""
             is_low = (low is not None and not r.get("stale") and r.get("in_stock", True)
                       and r["price"] == low)
             badge = '<span class="badge-lowest">أقل سعر</span>' if is_low else ""
@@ -1248,7 +1299,7 @@ def main():
             buy_btn = (f'<a class="buy-btn" href="{html.escape(buy, quote=True)}" target="_blank" rel="noopener nofollow sponsored">اشتري</a>'
                        if is_low and buy else "")
             price_rows.append(
-                f'<div class="price-row"><span class="store">{store_html}{stale}{oos}</span>'
+                f'<div class="price-row"><span class="store">{store_html}{ship}{stale}{oos}</span>'
                 f'<span class="val">{fmt_price(r["price"])} <small>جنيه</small>{badge}{buy_btn}</span></div>')
         verdict = (f'<div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>'
                    if p["verdict"] == "buy" else
