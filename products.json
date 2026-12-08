@@ -7215,7 +7215,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/16-dual-sim-8gb-256gb-air-black-5g-middle-east-version/N70377921V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-08",
           "price": 22137.0,
           "stale": false,
           "store": "noon",
@@ -7237,7 +7237,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-shadow-black-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70357054V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-08",
           "price": 7499.0,
           "stale": false,
           "store": "noon",
@@ -7246,7 +7246,8 @@
       ],
       "spec": "شريحتين • 4G • أسود",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 7,499 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 7,499 جنيه.",
+      "old_price": 10199
     },
     {
       "category": "phones",
@@ -7259,7 +7260,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-polaris-titanium-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70357049V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-08",
           "price": 7499,
           "stale": false,
           "store": "noon",
@@ -7268,7 +7269,8 @@
       ],
       "spec": "شريحتين • 4G • تيتانيوم",
       "verdict": "wait",
-      "verdict_reason": "السعر طلع من 6,799 لـ 7,499 — استنى نزول"
+      "verdict_reason": "السعر طلع من 6,799 لـ 7,499 — استنى نزول",
+      "old_price": 9999
     },
     {
       "category": "phones",
@@ -7281,7 +7283,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-cloudline-blue-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70371796V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-08",
           "price": 7499.0,
           "stale": false,
           "store": "noon",
@@ -7290,7 +7292,8 @@
       ],
       "spec": "شريحتين • 4G • أزرق",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 7,499 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 7,499 جنيه.",
+      "old_price": 10199
     },
     {
       "category": "phones",
@@ -7303,7 +7306,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-shadow-black-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70357053V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-08",
           "price": 8499.0,
           "stale": false,
           "store": "noon",
@@ -7312,7 +7315,8 @@
       ],
       "spec": "شريحتين • 4G • أسود",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 8,499 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 8,499 جنيه.",
+      "old_price": 11399
     },
     {
       "category": "phones",
@@ -7325,7 +7329,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-sunlike-orange-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70357052V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-08",
           "price": 8499.0,
           "stale": false,
           "store": "noon",
@@ -7334,7 +7338,8 @@
       ],
       "spec": "شريحتين • 4G • برتقالي",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 8,499 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 8,499 جنيه.",
+      "old_price": 11399
     },
     {
       "category": "phones",
@@ -7347,11 +7352,12 @@
           "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-cloudline-blue-4gb-ram-128gb-middle-east-version/N70357051V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-08",
           "price": 8499.0,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/smart-20-dual-sim-cloudline-blue-4gb-ram-128gb-middle-east-version/N70357051V/p/"
+          "url": "https://www.noon.com/egypt-en/smart-20-dual-sim-cloudline-blue-4gb-ram-128gb-middle-east-version/N70357051V/p/",
+          "old_price": 11399
         }
       ],
       "spec": "شريحتين • 4G • أزرق",
@@ -7369,11 +7375,12 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-night-pulse-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70379182V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-08",
           "price": 9799.0,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-night-pulse-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70379182V/p/"
+          "url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-night-pulse-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70379182V/p/",
+          "old_price": 14199
         }
       ],
       "spec": "شريحتين • 4G • أسود",
@@ -7391,11 +7398,12 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-silver-dancer-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70379184V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-08",
           "price": 9799.0,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-silver-dancer-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70379184V/p/"
+          "url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-silver-dancer-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70379184V/p/",
+          "old_price": 14199
         }
       ],
       "spec": "شريحتين • 4G • فضي",
@@ -7413,11 +7421,12 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hot-60i-dual-sim-meadow-green-6-6gb-ram-128gb-4g-middle-east-version/N70204493V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-08",
           "price": 10199.0,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/hot-60i-dual-sim-meadow-green-6-6gb-ram-128gb-4g-middle-east-version/N70204493V/p/"
+          "url": "https://www.noon.com/egypt-en/hot-60i-dual-sim-meadow-green-6-6gb-ram-128gb-4g-middle-east-version/N70204493V/p/",
+          "old_price": 13999
         }
       ],
       "spec": "شريحتين • 4G • أخضر",
@@ -7435,11 +7444,12 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-silver-dancer-12gb-6-6-ram-128gb-4g-lte-middle-east-version/N70380850V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-08",
           "price": 11499.0,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-silver-dancer-12gb-6-6-ram-128gb-4g-lte-middle-east-version/N70380850V/p/"
+          "url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-silver-dancer-12gb-6-6-ram-128gb-4g-lte-middle-east-version/N70380850V/p/",
+          "old_price": 16699
         }
       ],
       "spec": "شريحتين • 4G • فضي",
@@ -7457,11 +7467,12 @@
           "affiliate_url": "https://www.noon.com/egypt-en/note-edge-ai-dual-sim-shadow-black-16gb-8-8-ram-256gb-5g-middle-east-version/N70278015V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-08",
           "price": 15370.0,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/note-edge-ai-dual-sim-shadow-black-16gb-8-8-ram-256gb-5g-middle-east-version/N70278015V/p/"
+          "url": "https://www.noon.com/egypt-en/note-edge-ai-dual-sim-shadow-black-16gb-8-8-ram-256gb-5g-middle-east-version/N70278015V/p/",
+          "old_price": 16999
         }
       ],
       "spec": "شريحتين • 5G • أسود",
