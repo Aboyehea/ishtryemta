@@ -10598,7 +10598,7 @@
   },
   {
    "category": "kitchen",
-   "drop": false,
+   "drop": true,
    "id": "bosch-gas-cooker-5-burners-90-cm-stainless-steel",
    "image": "https://f.nooncdn.com/p/pzsku/Z10BFE3D356539C584728Z/45/_/1779704354/bd40a620-0b6b-4afc-adda-bdca6d065d27.jpg",
    "name": "بوتاجاز بوش غاز 5 شعلة 90 سم ستانلس ستيل HGV1F8Y52S",
@@ -10607,8 +10607,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/bosch-gas-cooker-5-burners-90-cm-stainless-steel-hgv1f8y52s-hgv1f8y52s-stainless-steel/N70293356V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 17369,
+     "last_checked": "2026-12-08",
+     "price": 17360,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/bosch-gas-cooker-5-burners-90-cm-stainless-steel-hgv1f8y52s-hgv1f8y52s-stainless-steel/N70293356V/p/"
@@ -10616,25 +10616,27 @@
    ],
    "spec": "بوتاجاز غاز • 5 شعلة • 90 سم • ستانلس ستيل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 17,369 جنيه."
+   "verdict_reason": "نزل من 17,369 لـ 17,360 — وفّرت 9 جنيه",
+   "last_checked": "2026-12-08"
   },
   {
    "category": "kitchen",
    "drop": false,
    "id": "zanussi-5-burner-gas-cooker-full-safety-features",
    "image": "https://f.nooncdn.com/p/pzsku/Z297B07C32D4A6936268BZ/45/_/1785270863/e27227aa-960f-4c05-b4ca-d84302a2ddd8.jpg",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "name": "بوتاجاز زانوسي كول ماكس غاز 5 شعلة ZCG94396XB — فضي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/zanussi-5-burner-gas-cooker-full-safety-features-cool-max-automatic-ignition-zcg94396xb-silver/Z297B07C32D4A6936268BZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 18499,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/zanussi-5-burner-gas-cooker-full-safety-features-cool-max-automatic-ignition-zcg94396xb-silver/Z297B07C32D4A6936268BZ/p/"
+     "url": "https://www.noon.com/egypt-en/zanussi-5-burner-gas-cooker-full-safety-features-cool-max-automatic-ignition-zcg94396xb-silver/Z297B07C32D4A6936268BZ/p/",
+     "old_price": 22000
     }
    ],
    "spec": "بوتاجاز غاز • 5 شعلة • أمان كامل • إشعال تلقائي • فضي",
@@ -10646,15 +10648,15 @@
    "drop": false,
    "id": "series-6-gas-range-cooker-stainless-steel",
    "image": "https://f.nooncdn.com/p/pzsku/ZB835FD199856013DB002Z/45/_/1779705011/b1645121-b27f-4459-9ae1-4cca7adb805a.jpg",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "name": "بوتاجاز بوش سيريس 6 غاز ستانلس ستيل HGP3I8W50S",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/series-6-gas-range-cooker-stainless-steel-hgp3i8w50s-stainless-steel-black/N70178497V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 22468,
+     "last_checked": "2026-12-08",
+     "price": 22976,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/series-6-gas-range-cooker-stainless-steel-hgp3i8w50s-stainless-steel-black/N70178497V/p/"
@@ -10662,25 +10664,26 @@
    ],
    "spec": "بوتاجاز غاز • ستانلس ستيل • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 22,468 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 22,976 جنيه."
   },
   {
    "category": "kitchen",
    "drop": false,
    "id": "series-8-gas-range-cooker-hjy5g7v61s-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZA9317312064B6378FE2FZ/45/_/1779715019/47e89b8b-d0e5-4d59-bbd5-358349185fca.jpg",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "name": "بوتاجاز بوش سيريس 8 غاز HJY5G7V61S — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/series-8-gas-range-cooker-hjy5g7v61s-black/N70178498V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 32900,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/series-8-gas-range-cooker-hjy5g7v61s-black/N70178498V/p/"
+     "url": "https://www.noon.com/egypt-en/series-8-gas-range-cooker-hjy5g7v61s-black/N70178498V/p/",
+     "old_price": 40000
     }
    ],
    "spec": "بوتاجاز غاز • أسود",
@@ -10692,18 +10695,19 @@
    "drop": true,
    "id": "electric-water-heater-relax-30-liter-ewh-relax",
    "image": "https://f.nooncdn.com/p/pzsku/Z7B103C7416D7C3E1953AZ/45/_/1778748219/9684e325-5163-4b04-b4a6-9b3bc00d7619.jpg",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "name": "سخان فريش ريلاكس كهرباء 30 لتر — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/electric-water-heater-relax-30-liter-ewh-relax-30l-white/N46494496A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 2899.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/electric-water-heater-relax-30-liter-ewh-relax-30l-white/N46494496A/p/"
+     "url": "https://www.noon.com/egypt-en/electric-water-heater-relax-30-liter-ewh-relax-30l-white/N46494496A/p/",
+     "old_price": 3299
     }
    ],
    "spec": "سخان كهرباء • 30 لتر • أبيض",
@@ -10715,14 +10719,14 @@
    "drop": false,
    "id": "electric-water-heater-relax-40-liter-white",
    "image": "https://f.nooncdn.com/p/pzsku/Z20278FED21C2DCE1E25DZ/45/1753521036/3c3310e7-05ba-4454-a411-34a000b32a17.jpg",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "name": "سخان فريش ريلاكس كهرباء 40 لتر — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/electric-water-heater-relax-40-liter-white/Z20278FED21C2DCE1E25DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 3150,
      "stale": false,
      "store": "noon",
