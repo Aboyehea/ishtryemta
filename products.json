@@ -18096,7 +18096,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/10000-mah-anker-zolo-power-bank-10-000mah-22-5w-max-portable-charger-usb-c-in-and-out-fast-charging-battery-pack-slim-travel-essential-phone-power-bank-for-iphone-17-16-15-series-ipad-macbook-air-galaxy-and-more-black/N70257504V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-08",
           "price": 998.95,
           "stale": false,
           "store": "noon",
@@ -18105,7 +18105,8 @@
       ],
       "spec": "شحن محمول",
       "verdict": "buy",
-      "verdict_reason": "نزل من 1,001 لـ 998.95 — وفّرت 2.05 جنيه"
+      "verdict_reason": "نزل من 1,001 لـ 998.95 — وفّرت 2.05 جنيه",
+      "old_price": 1111
     },
     {
       "category": "power-banks",
@@ -18118,7 +18119,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/10000-mah-jr-pbf20-25w-digital-fast-charge-mobile-powerbank-10000mah-black/N70185193V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-08",
           "price": 998.95,
           "stale": false,
           "store": "noon",
@@ -18140,7 +18141,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/25000-mah-power-bank-165w-ultra-fast-portable-charger-for-dual-laptops-fast-charging-battery-pack-with-built-in-and-retractable-cables-for-iphone-16-15-series-samsung-and-more-black/N70154049V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-08",
           "price": 3599,
           "stale": false,
           "store": "noon",
@@ -18153,7 +18154,7 @@
     },
     {
       "category": "laptops",
-      "drop": false,
+      "drop": true,
       "id": "pad-x7-8-7-inch-inch-grey-4gb-ram-128gb-with-case-wifi-middl",
       "image": "https://f.nooncdn.com/p/pzsku/ZAC15C1258ACD005D4031Z/45/_/1780572318/f8e26d4b-1bb8-446c-b6d0-751b8bc719b7.jpg",
       "name": "تابلت — رمادي • 8.7 بوصة • 4 جيجا رام + 128 جيجا",
@@ -18162,8 +18163,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/pad-x7-8-7-inch-inch-grey-4gb-ram-128gb-with-case-wifi-middle-east-version/N70194294V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
-          "price": 7333,
+          "last_checked": "2026-12-08",
+          "price": 7332,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/pad-x7-8-7-inch-inch-grey-4gb-ram-128gb-with-case-wifi-middle-east-version/N70194294V/p/"
@@ -18171,7 +18172,8 @@
       ],
       "spec": "مع جراب • واي فاي",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 7,333 جنيه."
+      "verdict_reason": "نزل من 7,333 لـ 7,332 — وفّرت 1 جنيه",
+      "old_price": 8888
     },
     {
       "category": "laptops",
@@ -18184,8 +18186,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/pad-x8b-wifi-space-grey-4gb-ram-128gb-wifi-with-flip-cover-middle-east-version/N70280343V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
-          "price": 13090,
+          "last_checked": "2026-12-08",
+          "price": 12990,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/pad-x8b-wifi-space-grey-4gb-ram-128gb-wifi-with-flip-cover-middle-east-version/N70280343V/p/"
@@ -18193,7 +18195,7 @@
       ],
       "spec": "مع جراب • واي فاي • X8B",
       "verdict": "buy",
-      "verdict_reason": "نزل من 13,100 لـ 13,090 — وفّرت 10 جنيه"
+      "verdict_reason": "نزل من 13,090 لـ 12,990 — وفّرت 100 جنيه"
     },
     {
       "category": "laptops",
@@ -18206,7 +18208,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/matepad-se-11-inch-tablet-nebula-gray-4gb-ram-128gb-wifi-middle-east-version/N70070672V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-08",
           "price": 13500,
           "stale": false,
           "store": "noon",
@@ -18216,7 +18218,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/matepad-se-11-inch-nebula-gray-4gb-ram-128gb-wifi-lte-middle-east-version/N70087852V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-08",
           "price": 13755,
           "stale": false,
           "store": "noon",
