@@ -7895,8 +7895,8 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/victus-gaming-laptop-with-15-6-inch-full-hd-intel-core-i7-13700h-8-gigabyte-512-gigabyte-ssd-nvidia-geforce-rtx-3050-with-logitech-mk270-wireless-combo-keyboard-and-mouse-mica-silver/N70408477V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-07",
+     "in_stock": false,
+     "last_checked": "2026-12-08",
      "price": 65199.0,
      "stale": false,
      "store": "noon",
@@ -7904,8 +7904,8 @@
     }
    ],
    "spec": "شاشة 15.6 بوصة • كارت RTX 3050 • 8GB رام • 512GB تخزين",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 65,199 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "laptops",
@@ -7918,7 +7918,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/probook-460-g11-upgraded-version-laptop-with-16-inch-full-hd-1920x1080-display-intel-core-ultra-7-155u-processor-16gb-ddr5-ram-512gb-ssd-windows-11-pro-integrated-graphics-english-arabic-silver/N70195549V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 77999.0,
      "stale": false,
      "store": "noon",
@@ -7950,7 +7950,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/2024-newest-probook-460-g11-upgraded-version-laptop-with-16-inch-ips-display-intel-core-ultra-5-125u-processor-16gb-ram-1tb-ssd-integrated-graphics-windows-11-english-pike-silver/N70122103V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 57600,
      "stale": false,
      "store": "noon",
@@ -7959,7 +7959,8 @@
    ],
    "spec": "16GB رام • 1TB تخزين",
    "verdict": "buy",
-   "verdict_reason": "نزل من 74,800 لـ 57,600 — وفّرت 17,200 جنيه"
+   "verdict_reason": "نزل من 74,800 لـ 57,600 — وفّرت 17,200 جنيه",
+   "old_price": 69120
   },
   {
    "category": "laptops",
@@ -7972,7 +7973,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/lenovo-ideapad-slim3-15irh10-laptop-core-i5-13420h-8gb-ram-512gb-ssd-15-3-fhd-luna-grey-english-arabic-grey/N72921793V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 34777,
      "stale": false,
      "store": "noon",
@@ -7981,7 +7982,8 @@
    ],
    "spec": "شاشة 15.3 بوصة • 8GB رام • 512GB تخزين",
    "verdict": "buy",
-   "verdict_reason": "نزل من 34,788 لـ 34,777 — وفّرت 11 جنيه"
+   "verdict_reason": "نزل من 34,788 لـ 34,777 — وفّرت 11 جنيه",
+   "old_price": 36999
   },
   {
    "category": "laptops",
@@ -7994,7 +7996,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/ideapad-slim-3-15irh8-upgraded-version-laptop-with-15-6-inch-fhd-ips-display-core-i5-13420h-processor-8gb-ram-512gb-ssd-intel-uhd-graphics-windows-11-english-arabic-arctic-grey-english-arabic-arctic-grey/N70152479V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 39999.0,
      "stale": false,
      "store": "noon",
@@ -8016,7 +8018,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/ideapad-slim-3-15iph11-laptop-intel-core-ultra-5-322-16gb-ram-512gb-intel-graphics-15-3-wuxga-dos-grey-2-years-warranty-83ur003yed-english-arabic-luna-grey/N70381038V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 43999.0,
      "stale": false,
      "store": "noon",
