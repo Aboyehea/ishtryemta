@@ -6506,7 +6506,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "iphone-17-5g-256gb-lavender-esim-only",
    "image": "https://f.nooncdn.com/p/pzsku/ZC6E5CE7D3F1CE19DD286Z/45/_/1779094506/4c66b1ca-1e08-4aba-b938-0a876a49a541.jpg",
    "name": "آيفون 17 (5G) — 256 جيجا — لافندر — eSIM فقط",
@@ -6515,8 +6515,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-256gb-esim-only-lavender-5g-with-facetime-international-version/N70211669V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 73093.1,
+     "last_checked": "2026-12-08",
+     "price": 70248,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/iphone-17-256gb-esim-only-lavender-5g-with-facetime-international-version/N70211669V/p/"
@@ -6524,11 +6524,11 @@
    ],
    "spec": "eSIM فقط • 5G • لافندر",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 73,093.1 جنيه."
+   "verdict_reason": "نزل من 73,093.1 لـ 70,248 — وفّرت 2,845.1 جنيه"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "iphone-17-5g-256gb-black-esim-only",
    "image": "https://f.nooncdn.com/p/pzsku/Z841A71E739CBF0A19402Z/45/_/1790066543/c3c9973e-35e3-4ffc-a5ea-a195ef2fbde7.jpg",
    "name": "آيفون 17 (5G) — 256 جيجا — أسود — eSIM فقط",
@@ -6537,8 +6537,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-256gb-esim-only-black-5g-with-facetime-international-version/N70211665V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 73093.1,
+     "last_checked": "2026-12-08",
+     "price": 70248,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/iphone-17-256gb-esim-only-black-5g-with-facetime-international-version/N70211665V/p/"
@@ -6546,7 +6546,7 @@
    ],
    "spec": "eSIM فقط • 5G • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 73,093.1 جنيه."
+   "verdict_reason": "نزل من 73,093.1 لـ 70,248 — وفّرت 2,845.1 جنيه"
   },
   {
    "category": "phones",
@@ -6559,21 +6559,23 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-deep-blue-5g-nano-sim-e-sim-with-facetime-middle-east-version/N70261591V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 94799.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-deep-blue-5g-nano-sim-e-sim-with-facetime-middle-east-version/N70261591V/p/"
+     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-deep-blue-5g-nano-sim-e-sim-with-facetime-middle-east-version/N70261591V/p/",
+     "old_price": 106999
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-deep-blue-5g-with-facetime-international-version/N70211580V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 94800.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-deep-blue-5g-with-facetime-international-version/N70211580V/p/"
+     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-deep-blue-5g-with-facetime-international-version/N70211580V/p/",
+     "old_price": 103000
     }
    ],
    "spec": "شريحة نانو + eSIM • 5G • أزرق داكن",
@@ -6591,11 +6593,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-pro-max-deep-blue-256-gigabyte-nano-esim-5g-with-facetime-middle-east-version/N70386269V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 94850.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-deep-blue-256-gigabyte-nano-esim-5g-with-facetime-middle-east-version/N70386269V/p/"
+     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-deep-blue-256-gigabyte-nano-esim-5g-with-facetime-middle-east-version/N70386269V/p/",
+     "old_price": 101999
     }
    ],
    "spec": "شريحة نانو + eSIM • 5G • أزرق داكن",
@@ -6613,7 +6616,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-esim-only-deep-blue-5g-with-facetime-international-version/N70211466V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 101281.4,
      "stale": false,
      "store": "noon",
@@ -6635,7 +6638,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-silver-5g-with-facetime-international-version/N70211578V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 105394.65,
      "stale": false,
      "store": "noon",
