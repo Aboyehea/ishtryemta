@@ -585,6 +585,10 @@
   {
    "date": "2026-12-07",
    "lowest": 6242.75
+  },
+  {
+   "date": "2026-12-08",
+   "lowest": 6198.95
   }
  ],
  "ariston-water-heater-10-liter-natural-gas-speed": [
@@ -1697,6 +1701,10 @@
   {
    "date": "2026-12-04",
    "lowest": 3295
+  },
+  {
+   "date": "2026-12-08",
+   "lowest": 3379
   }
  ],
  "fresh-heater-relax-80": [
@@ -1707,6 +1715,10 @@
   {
    "date": "2026-12-05",
    "lowest": 3899
+  },
+  {
+   "date": "2026-12-08",
+   "lowest": 4030
   }
  ],
  "fresh-mechanical-microwave-25-liter-solo-silver": [
