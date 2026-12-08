@@ -7628,11 +7628,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-128gb-light-blue-middle-east-version/N70433721V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 9545.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-128gb-light-blue-middle-east-version/N70433721V/p/"
+     "url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-128gb-light-blue-middle-east-version/N70433721V/p/",
+     "old_price": 12299
     }
    ],
    "spec": "شريحتين • 4G • أزرق فاتح",
@@ -7641,7 +7642,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "honor-x7e-4g-6gb-128gb-orange",
    "image": "https://f.nooncdn.com/p/pzsku/Z2C6F892E907FFC0BE474Z/45/_/1784101266/26e39960-6947-4aad-b0de-dc9a93803e20.jpg",
    "name": "هونر X7e (4G) — 6 جيجا رام + 128 جيجا — برتقالي",
@@ -7650,16 +7651,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x7e-dual-sim-4g-sunrise-orange-6gb-ram-128gb-middle-east-version/N70372357V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 12550,
+     "last_checked": "2026-12-08",
+     "price": 12470,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/x7e-dual-sim-4g-sunrise-orange-6gb-ram-128gb-middle-east-version/N70372357V/p/"
+     "url": "https://www.noon.com/egypt-en/x7e-dual-sim-4g-sunrise-orange-6gb-ram-128gb-middle-east-version/N70372357V/p/",
+     "old_price": 14499
     }
    ],
    "spec": "شريحتين • 4G • برتقالي",
    "verdict": "buy",
-   "verdict_reason": "طلع من 12,495 لـ 12,550"
+   "verdict_reason": "نزل من 12,550 لـ 12,470 — وفّرت 80 جنيه"
   },
   {
    "category": "phones",
@@ -7672,11 +7674,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-dessert-gold-middle-east-version/N70211445V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 14699.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-dessert-gold-middle-east-version/N70211445V/p/"
+     "url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-dessert-gold-middle-east-version/N70211445V/p/",
+     "old_price": 15599
     }
    ],
    "spec": "شريحتين • 4G • ذهبي",
@@ -7694,7 +7697,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 18908,
      "stale": false,
      "store": "noon",
@@ -7716,7 +7719,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x9d-5g-dual-sim-12gb-ram-256gb-sunrise-gold-middle-east-version/N70245191V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 24808.9,
      "stale": false,
      "store": "noon",
@@ -7738,11 +7741,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8gb-ram-256gb-midnight-black-with-free-honor-earbuds-e6i-color-of-gift-may-vary-middle-east-version/N72566365V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-08",
      "price": 27799.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8gb-ram-256gb-midnight-black-with-free-honor-earbuds-e6i-color-of-gift-may-vary-middle-east-version/N72566365V/p/"
+     "url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8gb-ram-256gb-midnight-black-with-free-honor-earbuds-e6i-color-of-gift-may-vary-middle-east-version/N72566365V/p/",
+     "old_price": 29999
     }
    ],
    "spec": "شريحتين • 5G • أسود",
