@@ -759,7 +759,7 @@
      "affiliate_url": "https://jmia.io/HQUt4ju",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 14999.0,
      "stale": false,
      "store": "jumia",
@@ -769,7 +769,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/43-inch-smart-tv-fhd-ua43f6000-hdr-ots-lite-sound-wifi-60hz-tizen-os-adaptive-sound-knox-security-model-2025-ua43f6000f-ua43f6000fuxsa-black/N70166003V/p/?o=cc619f882866308b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "old_price": 32500,
      "price": 15299,
      "stale": false,
@@ -783,7 +783,7 @@
   },
   {
    "category": "screens",
-   "drop": false,
+   "drop": true,
    "id": "panasonic-vacuum",
    "image": "https://api-rayashop.freetls.fastly.net/media/catalog/product/cache/4e49ac3a70c0b98a165f3fa6633ffee1/p/a/panasonic-vacuum-cleaner-canister-2000w_2_1.jpg",
    "name": "مكنسة باناسونيك — 2000 وات، MC-CG713",
@@ -792,8 +792,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/vacuum-cleaner-2000w-6-0-l-2000-0-w-mc-cg713-red-black-silver/N20710821A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 9400,
+     "last_checked": "2026-12-09",
+     "price": 9028,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/vacuum-cleaner-2000w-6-0-l-2000-0-w-mc-cg713-red-black-silver/N20710821A/p/"
@@ -802,7 +802,7 @@
      "affiliate_url": "https://jmia.io/v9lq9fH",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 9499,
      "stale": false,
      "store": "jumia",
@@ -819,8 +819,8 @@
     }
    ],
    "spec": "بكيس غبار 6 لتر • فلتر HEPA • أنبوب تلسكوبي",
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 9,400 جنيه"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 9,400 لـ 9,028 — وفّرت 372 جنيه"
   },
   {
    "category": "watches",
@@ -833,8 +833,8 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/men-water-resistant-digital-watch-f-91w-1dg-black/N11816053A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 1198,
+     "last_checked": "2026-12-09",
+     "price": 1196.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/men-water-resistant-digital-watch-f-91w-1dg-black/N11816053A/p/"
@@ -843,7 +843,7 @@
      "affiliate_url": "https://jmia.io/RN58Hnx",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 1595,
      "stale": false,
      "store": "jumia",
@@ -852,7 +852,7 @@
    ],
    "spec": "كوارتز • حزام راتنج • مقاومة للماء • كيس 38.2 مم",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,199 لـ 1,198 — وفّرت 1 جنيه"
+   "verdict_reason": "نزل من 1,198 لـ 1,196.95 — وفّرت 1.05 جنيه"
   },
   {
    "category": "watches",
@@ -865,7 +865,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/men-rubber-digital-watch-ae-1500wh-1avdf/N49497117A/p/?o=b5142b2eb42763ee&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "old_price": 3104,
      "price": 2221,
      "stale": false,
@@ -906,7 +906,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/leather-analog-wrist-watch-mtp-v001gl-9budf/Z96A16C1472ED0EB43991Z/p/?o=abf3465cd9aecabb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 1990,
      "stale": true,
      "store": "noon",
@@ -928,9 +928,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/runfalcon-6-shoes/ZDF613B613056458FC501Z/p/?o=c8098c39c96aa83c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "old_price": 5499,
-     "price": 3357,
+     "price": 3730,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/runfalcon-6-shoes/ZDF613B613056458FC501Z/p/?o=c8098c39c96aa83c"
@@ -939,7 +939,7 @@
      "affiliate_url": "https://jmia.io/U882uO2",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 3459,
      "stale": false,
      "store": "jumia",
@@ -948,7 +948,7 @@
    ],
    "spec": "Cloudfoam • خامة نسيج/صناعي • مقاس عادي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,357 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 3,459 جنيه"
   },
   {
    "category": "shoes",
