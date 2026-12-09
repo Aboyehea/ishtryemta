@@ -1247,6 +1247,10 @@
   {
    "date": "2026-12-07",
    "lowest": 13150
+  },
+  {
+   "date": "2026-12-09",
+   "lowest": 15809
   }
  ],
  "cooling-only-split-mission-air-conditioner-2-25": [
@@ -2607,6 +2611,10 @@
   {
    "date": "2026-12-07",
    "lowest": 11750
+  },
+  {
+   "date": "2026-12-09",
+   "lowest": 14338.35
   }
  ],
  "icon-3220-electric-treadmill-2-5hp-motor-14-speeds-15-level": [
@@ -6069,6 +6077,10 @@
   {
    "date": "2026-12-07",
    "lowest": 12650
+  },
+  {
+   "date": "2026-12-09",
+   "lowest": 14650
   }
  ],
  "unionair-cooker-max11": [

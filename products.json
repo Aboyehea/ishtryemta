@@ -14882,7 +14882,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pro-track-1103-treadmill-120kg-user-capacity-adjustable-incline-home-fitness/Z0337E621559E3B2B5353Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "old_price": 30000,
      "price": 11900,
      "stale": false,
@@ -14905,7 +14905,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/treadmill-3810-2-hp-support-up-to-110-kg/Z605DAEF99BF8528E4FBBZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "price": 14325,
      "stale": false,
      "store": "noon",
@@ -14918,7 +14918,7 @@
   },
   {
    "category": "sports",
-   "drop": true,
+   "drop": false,
    "id": "treadmill-x501d-1-5-hp-dc-1425-x-657-x-240-mm-max-supported",
    "image": "https://f.nooncdn.com/p/pzsku/ZFEC5D0DCAFD2FC4BAA5AZ/45/_/1794666918/76746f96-6f75-4547-958f-767292db0618.jpg",
    "name": "مشاية كهربائية X501D — 1.5 حصان • 120 كجم • 240 مم",
@@ -14927,17 +14927,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/treadmill-x501d-1-5-hp-dc-1425-x-657-x-240-mm-max-supported-weight-up-to-120kg-3-incline-levels/ZFEC5D0DCAFD2FC4BAA5AZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "old_price": 15000,
-     "price": 12650,
+     "last_checked": "2026-12-09",
+     "old_price": null,
+     "price": 14650,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/treadmill-x501d-1-5-hp-dc-1425-x-657-x-240-mm-max-supported-weight-up-to-120kg-3-incline-levels/ZFEC5D0DCAFD2FC4BAA5AZ/p/"
     }
    ],
    "spec": "X501D",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 14,650 لـ 12,650 — وفّرت 2,000 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 12,650 لـ 14,650 — استنى نزول"
   },
   {
    "category": "sports",
@@ -14950,7 +14950,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/treadmill-multi-func-city-star-track-folding-fitness-5-years-warranty-dc-motor-max-user-weight-150kg-2hp-59cm-110-cm-with-semi-automatic-lubrication-lcd-display-home-use/ZEBBEC2534351F4A3E611Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "price": 14900,
      "stale": false,
      "store": "noon",
@@ -14963,7 +14963,7 @@
   },
   {
    "category": "sports",
-   "drop": true,
+   "drop": false,
    "id": "icon-2-in-1-foldable-treadmill-with-crazy-fit-vibration-plat",
    "image": "https://f.nooncdn.com/p/pzsku/Z1EF1E175E0618BE46DEEZ/45/_/1795093475/3c599cb2-680f-4ad4-86fe-323beb990b4d.jpg",
    "name": "مشاية كهربائية أيكون — 110 كجم",
@@ -14972,21 +14972,21 @@
      "affiliate_url": "https://www.noon.com/egypt-en/icon-2-in-1-foldable-treadmill-with-crazy-fit-vibration-plate-side-massage-running-walking-machine-adjustable-incline-8-shock-absorbers-110kg-capacity/Z1EF1E175E0618BE46DEEZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "old_price": 18000,
-     "price": 11750,
+     "price": 14338.35,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/icon-2-in-1-foldable-treadmill-with-crazy-fit-vibration-plate-side-massage-running-walking-machine-adjustable-incline-8-shock-absorbers-110kg-capacity/Z1EF1E175E0618BE46DEEZ/p/"
     }
    ],
    "spec": "قابل للطي • قابل للتعديل",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 14,338.35 لـ 11,750 — وفّرت 2,588.35 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 11,750 لـ 14,338.35 — استنى نزول"
   },
   {
    "category": "sports",
-   "drop": true,
+   "drop": false,
    "id": "con-f02d-multi-function-motorized-treadmill-2-0-hp-120kg-cap",
    "image": "https://f.nooncdn.com/p/pzsku/ZA9DED8D222E182C6356BZ/45/_/1794666960/522f92bc-0db8-4d7d-b1c8-03b3d950601b.jpg",
    "name": "مشاية كهربائية F02D — 2.0 حصان • 120 كجم",
@@ -14995,17 +14995,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/con-f02d-multi-function-motorized-treadmill-2-0-hp-120kg-capacity-with-massage-belt-twister-dumbbells/ZA9DED8D222E182C6356BZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "old_price": 15809,
-     "price": 13150,
+     "last_checked": "2026-12-09",
+     "old_price": null,
+     "price": 15809,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/con-f02d-multi-function-motorized-treadmill-2-0-hp-120kg-capacity-with-massage-belt-twister-dumbbells/ZA9DED8D222E182C6356BZ/p/"
     }
    ],
    "spec": "F02D",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 15,809 لـ 13,150 — وفّرت 2,659 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 13,150 لـ 15,809 — استنى نزول"
   },
   {
    "category": "sports",
