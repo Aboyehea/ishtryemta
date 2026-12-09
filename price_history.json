@@ -2431,7 +2431,12 @@
    "lowest": 14499
   }
  ],
- "half-finger-gym-gloves": [],
+ "half-finger-gym-gloves": [
+  {
+   "date": "2026-12-10",
+   "lowest": 236.55
+  }
+ ],
  "hand-grip-strengthener-5-60kg-counter": [],
  "hand-mixer-450-w-hmp30ao-white": [
   {
@@ -5293,6 +5298,10 @@
   {
    "date": "2026-12-08",
    "lowest": 103
+  },
+  {
+   "date": "2026-12-10",
+   "lowest": 87.95
   }
  ],
  "response-pace-running-shoes": [
@@ -6461,6 +6470,10 @@
   {
    "date": "2026-12-04",
    "lowest": 304
+  },
+  {
+   "date": "2026-12-10",
+   "lowest": 288.8
   }
  ],
  "total-tckli20256-combo-kit": [

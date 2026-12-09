@@ -5635,7 +5635,7 @@
   },
   {
    "category": "sports",
-   "drop": false,
+   "drop": true,
    "id": "half-finger-gym-gloves",
    "image": "https://f.nooncdn.com/p/pzsku/Z937CF0AD9B8DFA073DEDZ/45/_/1733317432/5c0628a5-70d7-4dec-a524-eaefe18a83d7.jpg?width=800",
    "name": "قفازات جيم نصف أصبع — مانعة للانزلاق، مقاس قابل للتعديل",
@@ -5644,7 +5644,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "price": 229,
      "stale": false,
      "store": "jumia",
@@ -5654,8 +5654,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/workout-gloves-weight-lifting-gloves-for-men-and-women-breathable-half-finger-workout-gloves-for-weight-training-pull-up-gym-fitness-and-exercise-multicolor/Z937CF0AD9B8DFA073DEDZ/p/?o=z937cf0ad9b8dfa073dedz-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 249,
+     "last_checked": "2026-12-10",
+     "price": 236.55,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/workout-gloves-weight-lifting-gloves-for-men-and-women-breathable-half-finger-workout-gloves-for-weight-training-pull-up-gym-fitness-and-exercise-multicolor/Z937CF0AD9B8DFA073DEDZ/p/?o=z937cf0ad9b8dfa073dedz-1"
@@ -5663,7 +5663,7 @@
    ],
    "spec": "قفازات جيم نصف أصبع • مانعة للانزلاق • قابلة للتعديل • لرفع الأثقال والتمارين وركوب الدراجات",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 249 جنيه"
+   "verdict_reason": "نزل من 249 لـ 236.55 — وفّرت 12.45 جنيه"
   },
   {
    "category": "sports",
@@ -5676,8 +5676,8 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 149,
+     "last_checked": "2026-12-10",
+     "price": 134,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-adjustable-hand-grip-strengthener-with-digital-counter-560-kg-resistance-hand-finger-wrist-and-forearm-exerciser-for-strength-training-and-fitness-135461656.html"
@@ -5686,7 +5686,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/55lb-hand-grip-strengthener-with-digital-counter-adjustable-forearm-exerciser-and-finger-trainer-for-home-workout/Z6FED7E20A02C97E44738Z/p/?o=f469a2e65215dc3d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "price": 168,
      "stale": false,
      "store": "noon",
@@ -5699,7 +5699,7 @@
   },
   {
    "category": "sports",
-   "drop": false,
+   "drop": true,
    "id": "resistance-bands-5pcs-latex",
    "image": "https://f.nooncdn.com/p/pnsku/N24042924A/45/_/1766380609/f0152956-dd34-4948-b925-329fec6b2dc3.jpg?width=800",
    "name": "طقم حبال مقاومة لاتكس — 5 قطع بمستويات مختلفة",
@@ -5708,7 +5708,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "price": 292,
      "stale": false,
      "store": "jumia",
@@ -5718,17 +5718,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/set-of-5-crossfit-latex-resistance-bands-0-37pound-0-37pound/N24042924A/p/?o=ed612f6aebde807d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "old_price": 118.3,
-     "price": 103,
+     "price": 87.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/set-of-5-crossfit-latex-resistance-bands-0-37pound-0-37pound/N24042924A/p/?o=ed612f6aebde807d"
     }
    ],
    "spec": "طقم حبال مقاومة لاتكس • 5 قطع • مستويات مقاومة مختلفة • لتمارين الكروسفت والجيم المنزلي",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 89.95 لـ 103 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 103 لـ 87.95 — وفّرت 15.05 جنيه"
   },
   {
    "category": "tools",
@@ -5741,7 +5741,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "price": 1937,
      "stale": false,
      "store": "jumia",
@@ -5751,7 +5751,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/bosch-gst-650-450w-65mm-wood-jigsaw-06015a8000/Z9FEE117AF77CB8E21936Z/p/?o=d34a677a1da1409f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "old_price": 2600,
      "price": 1940,
      "stale": false,
@@ -5765,7 +5765,7 @@
   },
   {
    "category": "tools",
-   "drop": false,
+   "drop": true,
    "id": "total-tacsd30326-precision-screwdriver-set",
    "image": "https://f.nooncdn.com/p/v1634469728/N51381262A_1.jpg?width=800",
    "name": "طقم مفكات دقيقة توتال 32 قطعة TACSD30326 — لإصلاح الإلكترونيات والموبايل",
@@ -5774,7 +5774,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "price": 489,
      "stale": false,
      "store": "jumia",
@@ -5784,8 +5784,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/total-32-pcs-precision-screwdriver-bit-set-tacsd30326-silver-16-8-x-15-8-x-8-8cm/N51381262A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 304,
+     "last_checked": "2026-12-10",
+     "price": 288.8,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/total-32-pcs-precision-screwdriver-bit-set-tacsd30326-silver-16-8-x-15-8-x-8-8cm/N51381262A/p/"
@@ -5793,7 +5793,7 @@
    ],
    "spec": "طقم مفكات دقيقة توتال TACSD30326 • 32 قطعة • 30 سن (SL/PH/Torx/Hex/U/Y/Star) • يد + حامل سنون • مناسب للآيفون والآيباد",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر على نون 304 جنيه — أرخص بـ185 جنيه من جوميا، وأقل سعر في السنة"
+   "verdict_reason": "نزل من 304 لـ 288.8 — وفّرت 15.2 جنيه"
   },
   {
    "category": "tools",
@@ -5806,7 +5806,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "price": 8585,
      "stale": false,
      "store": "jumia",
@@ -5816,7 +5816,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/2-pcs-cordless-combo-kit-tckli20256/Z715EDB84F94C6960B2A0Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "price": 6781,
      "stale": false,
      "store": "noon",
