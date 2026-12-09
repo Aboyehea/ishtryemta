@@ -1098,7 +1098,12 @@
    "lowest": 19999.0
   }
  ],
- "casio-a700wevg-9adf": [],
+ "casio-a700wevg-9adf": [
+  {
+   "date": "2026-12-09",
+   "lowest": 6840
+  }
+ ],
  "casio-ae-1000w-4bvdf": [],
  "casio-ae-1100w-1avdf": [
   {
@@ -3272,8 +3277,18 @@
    "lowest": 1299
   }
  ],
- "lattafa-asad-edp-100ml": [],
- "lattafa-badee-al-oud-honor-glory-edp-100ml": [],
+ "lattafa-asad-edp-100ml": [
+  {
+   "date": "2026-12-09",
+   "lowest": 1200
+  }
+ ],
+ "lattafa-badee-al-oud-honor-glory-edp-100ml": [
+  {
+   "date": "2026-12-09",
+   "lowest": 1340
+  }
+ ],
  "lattafa-fakhar-edp-100ml": [],
  "lattafa-khamrah-edp-100ml": [
   {
@@ -4279,7 +4294,12 @@
    "lowest": 105
   }
  ],
- "pampers-sensitive-protect-wipes-56": [],
+ "pampers-sensitive-protect-wipes-56": [
+  {
+   "date": "2026-12-09",
+   "lowest": 188
+  }
+ ],
  "panasonic-vacuum": [
   {
    "date": "2026-12-04",
@@ -4645,7 +4665,12 @@
   }
  ],
  "rasasi-daarej-pour-homme-verve-edp-100ml": [],
- "rasasi-daarej-women-edp-100ml": [],
+ "rasasi-daarej-women-edp-100ml": [
+  {
+   "date": "2026-12-09",
+   "lowest": 1140
+  }
+ ],
  "rasasi-hawas-black-edp-100ml": [
   {
    "date": "2026-12-04",
@@ -4656,7 +4681,12 @@
    "lowest": 1552
   }
  ],
- "rasasi-hawas-elixir-edp-100ml": [],
+ "rasasi-hawas-elixir-edp-100ml": [
+  {
+   "date": "2026-12-09",
+   "lowest": 1750
+  }
+ ],
  "rasasi-hawas-ice-edp-100ml": [
   {
    "date": "2026-12-04",
@@ -5343,7 +5373,12 @@
    "lowest": 27899.95
   }
  ],
- "samsung-galaxy-buds-core": [],
+ "samsung-galaxy-buds-core": [
+  {
+   "date": "2026-12-09",
+   "lowest": 2650
+  }
+ ],
  "samsung-galaxy-s25-fe-5g-8gb-512gb-white": [
   {
    "date": "2026-12-08",
@@ -5870,7 +5905,12 @@
    "lowest": 2199
   }
  ],
- "tefal-iron-fv5718-2500w": [],
+ "tefal-iron-fv5718-2500w": [
+  {
+   "date": "2026-12-09",
+   "lowest": 2554
+  }
+ ],
  "tefal-iron-fv5751e2-2700w": [
   {
    "date": "2026-12-04",
@@ -6764,7 +6804,7 @@
  "xiaomi-redmi-note-17-4g-8gb-256gb-black": [
   {
    "date": "2026-12-09",
-   "lowest": 16349.8
+   "lowest": 16195
   }
  ],
  "ariston-heater-rubis-pro-80": [
@@ -6776,7 +6816,7 @@
  "earldom-power-bank-et-pd71-10000mah-120w-grey": [
   {
    "date": "2026-12-09",
-   "lowest": 1115
+   "lowest": 999
   }
  ],
  "clary-fresh-scalp-spray-120ml": [
