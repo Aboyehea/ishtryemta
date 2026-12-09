@@ -15498,7 +15498,7 @@
     },
     {
       "category": "tools",
-      "drop": false,
+      "drop": true,
       "id": "compact-brushless-cordless-drill-16-v-charger-2-batteries",
       "image": "https://f.nooncdn.com/p/pzsku/ZCB09074BE635516447D1Z/45/1761740273/f6500d2c-1ca9-4d99-af9b-5636afcd4f41.jpg",
       "name": "شنيور — 16 فولت",
@@ -15507,16 +15507,17 @@
           "affiliate_url": "https://www.noon.com/egypt-en/compact-brushless-cordless-drill-16-v-charger-2-batteries/ZCB09074BE635516447D1Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
-          "price": 2888,
+          "last_checked": "2026-12-09",
+          "price": 2743.6,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/compact-brushless-cordless-drill-16-v-charger-2-batteries/ZCB09074BE635516447D1Z/p/"
+          "url": "https://www.noon.com/egypt-en/compact-brushless-cordless-drill-16-v-charger-2-batteries/ZCB09074BE635516447D1Z/p/",
+          "old_price": 2888
         }
       ],
       "spec": "بدون فرش • لاسلكي • بطاريتين",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 2,888 جنيه."
+      "verdict_reason": "نزل من 2,888 لـ 2,743.6 — وفّرت 144.4 جنيه"
     },
     {
       "category": "tools",
@@ -15529,7 +15530,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/total-166-piece-power-tool-hand-tool-set-with-20v-cordless-impact-drill-thkthp41667/ZAE164DBC25CF8F87D09AZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": false,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-09",
           "price": 2956,
           "stale": false,
           "store": "noon",
@@ -15542,7 +15543,7 @@
     },
     {
       "category": "tools",
-      "drop": false,
+      "drop": true,
       "id": "total-tools-tool-kit-with-66nm-cordless-impact-drill-battery",
       "image": "https://f.nooncdn.com/p/pzsku/Z5FB67691534F9FD22E29Z/45/_/1779532708/b78ab00e-88a4-426c-b0ef-08c65a7774f6.jpg",
       "name": "شنيور توتال — لاسلكي • 166 قطعة",
@@ -15551,16 +15552,17 @@
           "affiliate_url": "https://www.noon.com/egypt-en/total-tools-tool-kit-with-66nm-cordless-impact-drill-battery-charger-166-pcs/Z5FB67691534F9FD22E29Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
-          "price": 3477,
+          "last_checked": "2026-12-09",
+          "price": 3303.15,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/total-tools-tool-kit-with-66nm-cordless-impact-drill-battery-charger-166-pcs/Z5FB67691534F9FD22E29Z/p/"
+          "url": "https://www.noon.com/egypt-en/total-tools-tool-kit-with-66nm-cordless-impact-drill-battery-charger-166-pcs/Z5FB67691534F9FD22E29Z/p/",
+          "old_price": 3477
         }
       ],
       "spec": "عدد وأدوات",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 3,477 جنيه."
+      "verdict_reason": "نزل من 3,477 لـ 3,303.15 — وفّرت 173.85 جنيه"
     },
     {
       "category": "tools",
@@ -15573,7 +15575,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/irrigation-connectors-set-5-pcs-1-2-inch-thhcs05122/Z19D40F7175F9DFB73738Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-09",
           "price": 168,
           "stale": false,
           "store": "noon",
@@ -15586,7 +15588,7 @@
     },
     {
       "category": "tools",
-      "drop": false,
+      "drop": true,
       "id": "12-pcs-1-2-socket-set-silver-multicolour",
       "image": "https://f.nooncdn.com/p/v1651158432/N53251797A_1.jpg",
       "name": "طقم لقم — فضي • 12 قطعة",
@@ -15595,9 +15597,9 @@
           "affiliate_url": "https://www.noon.com/egypt-en/12-pcs-1-2-socket-set-silver-multicolour/N53251797A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "old_price": 1410,
-          "price": 888,
+          "price": 843.6,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/12-pcs-1-2-socket-set-silver-multicolour/N53251797A/p/"
@@ -15605,11 +15607,11 @@
       ],
       "spec": "عدد وأدوات",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 888 جنيه."
+      "verdict_reason": "نزل من 888 لـ 843.6 — وفّرت 44.4 جنيه"
     },
     {
       "category": "tools",
-      "drop": false,
+      "drop": true,
       "id": "130w-rotary-tool-kit-with-252-accessories",
       "image": "https://f.nooncdn.com/p/pzsku/Z5568FDCF6F1A9418F44EZ/45/_/1784552323/e7d4f034-d053-4d1d-8c7d-65e764d64259.jpg",
       "name": "أداة دوارة — 130 وات",
@@ -15618,16 +15620,17 @@
           "affiliate_url": "https://www.noon.com/egypt-en/130w-rotary-tool-kit-with-252-accessories/Z5568FDCF6F1A9418F44EZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 1700,
+          "last_checked": "2026-12-09",
+          "price": 1615,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/130w-rotary-tool-kit-with-252-accessories/Z5568FDCF6F1A9418F44EZ/p/"
+          "url": "https://www.noon.com/egypt-en/130w-rotary-tool-kit-with-252-accessories/Z5568FDCF6F1A9418F44EZ/p/",
+          "old_price": 1700
         }
       ],
       "spec": "عدد وأدوات",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 1,700 جنيه."
+      "verdict_reason": "نزل من 1,700 لـ 1,615 — وفّرت 85 جنيه"
     },
     {
       "category": "tools",
