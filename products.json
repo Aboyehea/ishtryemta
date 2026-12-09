@@ -16076,8 +16076,8 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/dash-cam-vehicle-dvr-video-recorder-4-cameras-for-cars-black-box-front-rear-internal-night-vision-loop-recording/ZB7882EC45805CD7DABD8Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-07",
+     "in_stock": false,
+     "last_checked": "2026-12-09",
      "old_price": 3000,
      "price": 1999,
      "stale": false,
@@ -16086,8 +16086,8 @@
     }
    ],
    "spec": "إكسسوارات سيارات",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 1,999 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "car",
@@ -16100,7 +16100,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/4-channel-car-dash-cam-with-3-built-in-cameras-separate-rear-camera-full-hd-1080p-recording-integrated-display-suction-mount-black/Z9AA8CCE8547CF602BFE2Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 2066,
      "stale": false,
      "store": "noon",
@@ -16122,7 +16122,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mz-01-smart-dash-cam-for-safe-driving/Z7A06FBAA2B1D86239335Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "old_price": 2999,
      "price": 2590,
      "stale": false,
@@ -16145,7 +16145,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/front-camera-of-the-car-recording-and-viewing/N50853212A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "old_price": 3888,
      "price": 2901,
      "stale": false,
@@ -16159,7 +16159,7 @@
   },
   {
    "category": "car",
-   "drop": false,
+   "drop": true,
    "id": "cc3179q4-2k-1080p-mirror-dash-cam-with-10-touch-screen-starv",
    "image": "https://f.nooncdn.com/p/pzsku/Z40270F9FC709F3473441Z/45/_/1796238711/8326390b-d699-4712-82d4-4c9988410fd4.jpg",
    "name": "داش كام CC3179Q4 — 10 بوصة",
@@ -16168,9 +16168,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/cc3179q4-2k-1080p-mirror-dash-cam-with-10-touch-screen-starvis-2-night-vision-rear-view/Z40270F9FC709F3473441Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "old_price": 8500,
-     "price": 3700,
+     "price": 3478,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/cc3179q4-2k-1080p-mirror-dash-cam-with-10-touch-screen-starvis-2-night-vision-rear-view/Z40270F9FC709F3473441Z/p/"
@@ -16178,7 +16178,7 @@
    ],
    "spec": "رؤية ليلية • شاشة لمس • CC3179Q4",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,700 جنيه."
+   "verdict_reason": "نزل من 3,700 لـ 3,478 — وفّرت 222 جنيه"
   },
   {
    "category": "car",
@@ -16191,7 +16191,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/advanced-mz-02-car-dash-cam-dual-lens-4k-ultra-hd-resolution/Z5E275F0AF62A53724877Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "old_price": 5999,
      "price": 5199,
      "stale": false,
