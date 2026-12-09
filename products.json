@@ -2329,7 +2329,7 @@
      "affiliate_url": "https://jmia.io/WhzNLSV",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 11770,
      "stale": false,
      "store": "jumia",
@@ -2339,8 +2339,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c71-dual-sim-forest-owl-4gb-ram-256gb-4g-middle-east-version/N70355975V/p/?o=cec63998425c335b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 12704,
+     "last_checked": "2026-12-09",
+     "price": 12635,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c71-dual-sim-forest-owl-4gb-ram-256gb-4g-middle-east-version/N70355975V/p/?o=cec63998425c335b"
@@ -2352,7 +2352,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "realme-c75",
    "image": "https://www.eo.cz/data/pic_large/PR95REA32-2f.jpg",
    "name": "ريلمي C75 — 8 جيجا رام + 256 جيجا",
@@ -2361,7 +2361,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": false,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 13990,
      "stale": false,
      "store": "jumia",
@@ -2371,16 +2371,16 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c75-dual-sim-storm-black-8gb-256gb-4g-middle-east-version/N70136361V/p/?o=eb766a2ec6da91da&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 16999,
+     "last_checked": "2026-12-09",
+     "price": 15520,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c75-dual-sim-storm-black-8gb-256gb-4g-middle-east-version/N70136361V/p/?o=eb766a2ec6da91da"
     }
    ],
    "spec": "شاشة IPS 6.72 بوصة 90Hz • بطارية 5828 • كاميرا 50MP • مقاومة IP68/IP69",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 15,667 لـ 16,999 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 16,999 لـ 15,520 — وفّرت 1,479 جنيه"
   },
   {
    "category": "phones",
@@ -2394,18 +2394,19 @@
      "affiliate_url": "https://jmia.io/3oE4PDh",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 12080,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/realme-c75x-dual-sim-6gb-ram-128gb-4g-middle-east-version-coral-pink-135137213.html"
+     "url": "https://www.jumia.com.eg/realme-c75x-dual-sim-6gb-ram-128gb-4g-middle-east-version-coral-pink-135137213.html",
+     "old_price": 13500
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/c75x-dual-sim-coral-pink-6gb-ram-128gb-4g-middle-east-version/N70173706V/p/?o=b3f62271856c6efe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 13141,
+     "last_checked": "2026-12-09",
+     "price": 12966,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c75x-dual-sim-coral-pink-6gb-ram-128gb-4g-middle-east-version/N70173706V/p/?o=b3f62271856c6efe"
@@ -2417,7 +2418,7 @@
   },
   {
    "category": "big",
-   "drop": false,
+   "drop": true,
    "id": "lg-fridge-gtf402svan-401",
    "image": "https://f.nooncdn.com/p/pzsku/Z8E3CD3C7542D575B3053Z/45/_/1780306620/5904a792-a29a-4f04-a1a0-bd871c2cadd0.jpg?width=800",
    "name": "ثلاجة إل جي GTF402SVAN — 401 لتر",
@@ -2426,7 +2427,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": false,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 32400,
      "stale": false,
      "store": "jumia",
@@ -2436,16 +2437,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/lg-nofrost-top-freezer-refrigerator-401-liter-inverter-motor-silver-gtf402svan-gtf402svan-silver/N70261164V/p/?o=aca4b9d22c8e2f6c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 31599,
+     "last_checked": "2026-12-09",
+     "price": 30999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/lg-nofrost-top-freezer-refrigerator-401-liter-inverter-motor-silver-gtf402svan-gtf402svan-silver/N70261164V/p/?o=aca4b9d22c8e2f6c"
+     "url": "https://www.noon.com/egypt-en/lg-nofrost-top-freezer-refrigerator-401-liter-inverter-motor-silver-gtf402svan-gtf402svan-silver/N70261164V/p/?o=aca4b9d22c8e2f6c",
+     "old_price": 34000
     }
    ],
    "spec": "نوفروست • انفرتر • ديجيتال • 2 باب • فضي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 31,599 جنيه"
+   "verdict_reason": "نزل من 31,599 لـ 30,999 — وفّرت 600 جنيه"
   },
   {
    "category": "big",
@@ -2458,7 +2460,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 27699,
      "stale": false,
      "store": "jumia",
@@ -2468,8 +2470,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/9-kg-front-load-washing-machine-with-1400-rpm-steam-thinq-wi-fi-platinum-silver-f4y2vygyp-f4y2vygyp-platinum-silver-9-kg-f4y2vygyp-platinum-silver/N70266612V/p/?o=b9801fd4dd9d0b7b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 27499,
+     "last_checked": "2026-12-09",
+     "price": 28499,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/9-kg-front-load-washing-machine-with-1400-rpm-steam-thinq-wi-fi-platinum-silver-f4y2vygyp-f4y2vygyp-platinum-silver-9-kg-f4y2vygyp-platinum-silver/N70266612V/p/?o=b9801fd4dd9d0b7b"
@@ -2477,7 +2479,7 @@
    ],
    "spec": "تحميل أمامي • 1400 لفة • بخار • ThinQ واي فاي • انفرتر دايركت درايف • فضي بلاتينيوم",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 27,499 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 28,499 جنيه"
   },
   {
    "category": "big",
@@ -2490,7 +2492,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 28999,
      "stale": false,
      "store": "jumia",
