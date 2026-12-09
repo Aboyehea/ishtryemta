@@ -1937,9 +1937,9 @@
           "affiliate_url": "https://jmia.io/bo0n7Wa",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "old_price": 6343,
-          "price": 5099,
+          "price": 5357.13,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/xiaomi-mijia-car-vacuum-cleaner-21kpa-suctiontype-c-wireless-vacuum-cleaner-134045236.html"
@@ -1948,7 +1948,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large-dust-cup-5-stage-filtration-cyclonic-dust-collector-one-touch-dust-ejection-2400mah-battery-black/Z5EC113C2E02265B2145FZ/p/?o=e3a8de557c37069d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "price": 5500,
           "stale": false,
           "store": "noon",
@@ -1956,8 +1956,8 @@
         }
       ],
       "spec": "شفط 21kPa، بطارية 2400mAh، فلترة 5 مراحل، كوب غبار 150 مل",
-      "verdict": "buy",
-      "verdict_reason": "جوميا أرخص سعر حالي 5,099 جنيه"
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 5,099 لـ 5,357.13 — استنى نزول"
     },
     {
       "category": "car",
@@ -1970,7 +1970,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/a810-2-dash-cam-set-true-4k-hdr-dual-vision-built-in-gps-logger-adas-starvis-2-imx-678-150-wide-sensor-optional-parking-mode-with-motion-detection-time-lapse/N70071521V/p/?o=b688a4730a1d422d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "price": 12443,
           "stale": false,
           "store": "noon",
@@ -1980,7 +1980,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "price": 14400,
           "stale": false,
           "store": "jumia",
@@ -2002,7 +2002,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": false,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "price": 10899,
           "stale": false,
           "store": "jumia",
@@ -2012,11 +2012,12 @@
           "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a16-4g-dual-sim-light-green-4gb-ram-128gb-middle-east-version/N70126885V/p/?o=be1f4a115337b09f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "price": 11499,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/galaxy-a16-4g-dual-sim-light-green-4gb-ram-128gb-middle-east-version/N70126885V/p/?o=be1f4a115337b09f"
+          "url": "https://www.noon.com/egypt-en/galaxy-a16-4g-dual-sim-light-green-4gb-ram-128gb-middle-east-version/N70126885V/p/?o=be1f4a115337b09f",
+          "old_price": 13199
         }
       ],
       "spec": "شاشة Super AMOLED 6.7 بوصة 90Hz • بطارية 5000 • كاميرا 50MP",
@@ -2025,7 +2026,7 @@
     },
     {
       "category": "phones",
-      "drop": false,
+      "drop": true,
       "id": "galaxy-a26",
       "image": "https://f.nooncdn.com/p/pzsku/ZCB9A79C824FDAE90162FZ/45/_/1772091259/18ebe3c7-d2ab-4d51-8aeb-79b28f06e7d0.jpg?width=800",
       "name": "سامسونج جالاكسي A26 (5G) — 6 جيجا رام + 128 جيجا",
@@ -2034,7 +2035,7 @@
           "affiliate_url": "https://jmia.io/V8WE10i",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "price": 17650,
           "stale": false,
           "store": "jumia",
@@ -2044,20 +2045,20 @@
           "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a26-5g-dual-sim-black-6gb-ram-128gb-middle-east-version/N70158910V/p/?o=f4636c7a4095f0cf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 19798.9,
+          "last_checked": "2026-12-09",
+          "price": 16500,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/galaxy-a26-5g-dual-sim-black-6gb-ram-128gb-middle-east-version/N70158910V/p/?o=f4636c7a4095f0cf"
         }
       ],
       "spec": "شاشة Super AMOLED 6.7 بوصة 120Hz • بطارية 5000 • كاميرا 50MP • مقاومة IP67",
-      "verdict": "wait",
-      "verdict_reason": "جوميا أرخص سعر حالي 17,650 جنيه"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 17,650 لـ 16,500 — وفّرت 1,150 جنيه"
     },
     {
       "category": "phones",
-      "drop": false,
+      "drop": true,
       "id": "galaxy-a35",
       "image": "https://www.mhcworld.co.za/cdn/shop/files/samsung-smart-phones-samsung-galaxy-a35-5g-128gb-dual-sim-awesome-ice-blue-32306309824601.jpg?v=1778446451&width=1200",
       "name": "سامسونج جالاكسي A35 (5G) — 8 جيجا رام + 128 جيجا",
@@ -2066,8 +2067,8 @@
           "affiliate_url": "https://jmia.io/f9L9Ohh",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 22050,
+          "last_checked": "2026-12-09",
+          "price": 21850,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/samsung-galaxy-a35-5g-128gb8gb-awesome-lemon-130598786.html"
@@ -2076,8 +2077,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a35-dual-sim-awesome-ice-blue-8gb-ram-128gb-5g-middle-east-version/N70049810V/p/?o=d5f865bc026657dd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 23657,
+          "last_checked": "2026-12-09",
+          "price": 22150,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/galaxy-a35-dual-sim-awesome-ice-blue-8gb-ram-128gb-5g-middle-east-version/N70049810V/p/?o=d5f865bc026657dd"
@@ -2085,7 +2086,7 @@
       ],
       "spec": "شاشة Super AMOLED 6.6 بوصة • بطارية 5000 • كاميرا 50MP • معالج Exynos 1380",
       "verdict": "buy",
-      "verdict_reason": "جوميا أرخص سعر حالي 22,050 جنيه"
+      "verdict_reason": "نزل من 22,050 لـ 21,850 — وفّرت 200 جنيه"
     },
     {
       "category": "phones",
@@ -2098,7 +2099,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "old_price": 9500,
           "price": 8939,
           "stale": false,
@@ -2109,8 +2110,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/x5c-plus-4g-dual-sim-4gb-ram-128gb-midnight-black-middle-east-version/N70221570V/p/?o=c3d0fcf39087500a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "old_price": 10999,
+          "last_checked": "2026-12-09",
+          "old_price": 10499,
           "price": 8995,
           "stale": false,
           "store": "noon",
