@@ -6636,5 +6636,35 @@
       "date": "2026-12-04",
       "lowest": 17549
     }
+  ],
+  "samsung-galaxy-s26-fe-5g-8gb-512gb-graphite": [
+    {
+      "date": "2026-12-09",
+      "lowest": 45850.7
+    }
+  ],
+  "xiaomi-redmi-note-17-pro-5g-8gb-256gb-black": [
+    {
+      "date": "2026-12-09",
+      "lowest": 26000
+    }
+  ],
+  "xiaomi-redmi-note-17-4g-8gb-256gb-black": [
+    {
+      "date": "2026-12-09",
+      "lowest": 16195
+    }
+  ],
+  "ariston-heater-rubis-pro-80": [
+    {
+      "date": "2026-12-09",
+      "lowest": 4699
+    }
+  ],
+  "earldom-power-bank-et-pd71-10000mah-120w-grey": [
+    {
+      "date": "2026-12-09",
+      "lowest": 999
+    }
   ]
 }

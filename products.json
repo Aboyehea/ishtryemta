@@ -19806,6 +19806,166 @@
       "spec": "شاحن سيارة 6 منافذ • PD و QC3.0 • شاشة عرض فولت",
       "verdict": "buy",
       "verdict_reason": "أقل سعر متاح على علي إكسبريس 74.21 جنيه شامل الشحن لمصر — متوفر"
+    },
+    {
+      "category": "phones",
+      "drop": false,
+      "id": "samsung-galaxy-s26-fe-5g-8gb-512gb-graphite",
+      "image": "https://f.nooncdn.com/p/pzsku/ZD79F42A727E2B860A9E1Z/45/_/1787644587/c458a4d0-3516-469d-a529-39645be9997c.jpg?width=800",
+      "name": "سامسونج جالاكسي S26 FE (5G) — 8 جيجا رام + 512 جيجا — جرافيت",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-09",
+          "price": 46449,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/samsung-galaxy-s26-fe-8gb-512gb-mobile-phone-graphite-135051570.html"
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-09",
+          "price": 45850.7,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/galaxy-s26-fe-ai-dual-sim-5g-graphite-8gb-ram-512gb-middle-east-version/N70408645V/p/?o=d97f97128acf44de"
+        }
+      ],
+      "spec": "شاشة 6.7 بوصة Dynamic LTPO AMOLED 2X 120Hz • معالج Exynos 2500 • كاميرا 50+8+12 ميجابكسل • بطارية 4900 مللي أمبير شحن سريع 45 وات • مقاومة IP68 • أندرويد 17",
+      "verdict": "buy",
+      "verdict_reason": "أرخص سعر دلوقتي 45,850.70 جنيه على نون — أقل من سعره المعلن 56,499 جنيه (خصم 18%)، وجوميا بتبيعه بـ 46,449 جنيه وباقي قطعتين بس."
+    },
+    {
+      "category": "phones",
+      "drop": false,
+      "id": "xiaomi-redmi-note-17-pro-5g-8gb-256gb-black",
+      "image": "https://f.nooncdn.com/p/pzsku/ZF6EBC09AF6C428EC004AZ/45/_/1793294170/fc9c1399-120b-4df9-b5c2-2e1bf80dfcea.jpg?width=800",
+      "name": "شاومي ريدمي نوت 17 برو (5G) — 8 جيجا رام + 256 جيجا — أسود + هدية سماعة وسوار",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-09",
+          "price": 26299,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/xiaomi-redmi-note-17-pro-dual-sim-5g-8gb-256gb-black-free-buds-8-active-band-11-active-135346442.html"
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-09",
+          "price": 26000,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/redmi-note-17-pro-dual-sim-5g-black-8gb-ram-256gb-with-free-buds-8-and-band-11-active-color-of-gifts-may-vary-middle-east-version/N72908373V/p/?o=be09eac86ee0806d"
+        }
+      ],
+      "spec": "شاشة 6.83 بوصة AMOLED 120Hz • معالج Snapdragon 6s Gen 4 • كاميرا 50+8 ميجابكسل • بطارية 8340 مللي أمبير شحن سريع 67 وات • مقاومة IP68/IP69K • أندرويد 16 • هدية: سماعة Buds 8 Active + سوار Band 11 Active",
+      "verdict": "buy",
+      "verdict_reason": "أرخص سعر دلوقتي 26,000 جنيه على نون — أقل من سعره المعلن 27,999 جنيه ومعاه هدية سماعة Buds 8 وسوار Band 11؛ وجوميا بتبيعه بـ 26,299 جنيه."
+    },
+    {
+      "category": "phones",
+      "drop": false,
+      "id": "xiaomi-redmi-note-17-4g-8gb-256gb-black",
+      "image": "https://f.nooncdn.com/p/pzsku/ZE98842C4D4B8EB1AC496Z/45/_/1792584483/a6859f65-c38f-4569-8d26-3ae4899dadb2.jpg?width=800",
+      "name": "شاومي ريدمي نوت 17 (4G) — 8 جيجا رام + 256 جيجا — أسود",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-09",
+          "price": 16195,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/xiaomi-redmi-note-17-dual-sim-4g-8gb-256gb-black-135351388.html"
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-09",
+          "price": 16349.8,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/redmi-17-note-dual-sim-black-8gb-ram-256gb-4g-middle-east-version/N72642772V/p/?o=dd40209b05dd389a"
+        }
+      ],
+      "spec": "شاشة 6.99 بوصة AMOLED 120Hz • معالج Snapdragon 6s 4G Gen 2 • كاميرا 50 ميجابكسل • بطارية 7700 مللي أمبير شحن سريع 45 وات • مقاومة IP65 • أندرويد 16",
+      "verdict": "buy",
+      "verdict_reason": "أرخص سعر دلوقتي 16,195 جنيه على جوميا — أقل من سعره المعلن 19,580 جنيه (خصم 17%)، ونون بتبيعه بـ 16,349.80 جنيه."
+    },
+    {
+      "category": "heaters",
+      "drop": false,
+      "id": "ariston-heater-rubis-pro-80",
+      "image": "https://f.nooncdn.com/p/pzsku/ZAAC2E0D23C21F7F57E56Z/45/_/1779791437/a13725d1-7141-4301-a37b-c2b6ef1f3128.jpg?width=800",
+      "name": "سخان أريستون RUBIS PRO 80 V EG — 80 لتر كهرباء — أبيض",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-09",
+          "price": 4699,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/ariston-rubis-pro-electric-water-heater-80-liters-vertical-installation-white-model-rubis-pro-80-v-eg-135460658.html"
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-09",
+          "price": 4710,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-80-liters-rubis-pro-80-v-eg-rubis-pro-80-v-eg-white/N70152387V/p/?o=e7b754f844cf3cee"
+        }
+      ],
+      "spec": "سعة 80 لتر • قدرة 1500 وات • تركيب رأسي • ضمان 5 سنوات • موديل RUBIS PRO 80 V EG",
+      "verdict": "buy",
+      "verdict_reason": "أرخص سعر دلوقتي 4,699 جنيه على جوميا — أقل من سعره المعلن 10,000 جنيه (خصم 53%)، ونون بتبيعه بـ 4,710 جنيه وباقي 5 بس."
+    },
+    {
+      "category": "power-banks",
+      "drop": false,
+      "id": "earldom-power-bank-et-pd71-10000mah-120w-grey",
+      "image": "https://f.nooncdn.com/p/pzsku/ZBA7969821E6E62984EE8Z/45/_/1790860327/c780df93-746e-4f1d-a4f7-db8cf7d0cb14.jpg?width=800",
+      "name": "باور بانك إيرلدوم ET-PD71 — 10000 مللي أمبير — شحن سريع 120 وات — رمادي",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-09",
+          "price": 999,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/earldom-power-bank-10000mah-120w-super-charge-with-built-in-cables-et-pd71-grey-135233345.html"
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-09",
+          "price": 1115,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/earldom-et-pd71-power-bank-10000mah-120w-fast-charging-built-in-cables-grey/ZBA7969821E6E62984EE8Z/p/?o=cff270b7e620abeb"
+        }
+      ],
+      "spec": "سعة 10000 مللي أمبير • شحن سريع 120 وات • كابلات مدمجة USB-C و8-Pin • شاشة LED رقمية • بروتوكولات PD 3.0 وQC 4+",
+      "verdict": "buy",
+      "verdict_reason": "أرخص سعر دلوقتي 999 جنيه على جوميا — أقل من سعره المعلن 1,450 جنيه (خصم 31%)، ونون بتبيعه بـ 1,115 جنيه وباقي 5 بس."
     }
   ]
 }
