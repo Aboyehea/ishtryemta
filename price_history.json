@@ -959,12 +959,7 @@
    "lowest": 1873
   }
  ],
- "braun-blender-jb-1023": [
-  {
-   "date": "2026-12-04",
-   "lowest": 3499
-  }
- ],
+ "braun-blender-jb-1023": [],
  "braun-hand-blender-mq20001mwh": [
   {
    "date": "2026-12-04",
@@ -1023,18 +1018,8 @@
    "lowest": 19999.0
   }
  ],
- "casio-a700wevg-9adf": [
-  {
-   "date": "2026-12-04",
-   "lowest": 6840
-  }
- ],
- "casio-ae-1000w-4bvdf": [
-  {
-   "date": "2026-12-04",
-   "lowest": 2549
-  }
- ],
+ "casio-a700wevg-9adf": [],
+ "casio-ae-1000w-4bvdf": [],
  "casio-ae-1100w-1avdf": [
   {
    "date": "2026-12-04",
@@ -2197,18 +2182,8 @@
    "lowest": 14499
   }
  ],
- "half-finger-gym-gloves": [
-  {
-   "date": "2026-12-04",
-   "lowest": 229
-  }
- ],
- "hand-grip-strengthener-5-60kg-counter": [
-  {
-   "date": "2026-12-04",
-   "lowest": 149
-  }
- ],
+ "half-finger-gym-gloves": [],
+ "hand-grip-strengthener-5-60kg-counter": [],
  "hand-mixer-450-w-hmp30ao-white": [
   {
    "date": "2026-12-05",
@@ -2625,6 +2600,10 @@
   {
    "date": "2026-12-07",
    "lowest": 13950
+  },
+  {
+   "date": "2026-12-09",
+   "lowest": 16399
   }
  ],
  "idea-tab-luna-grey-11-inch-8gb-256gb-5g-with-tab-pen-and-fol": [
@@ -3129,24 +3108,9 @@
    "lowest": 1299
   }
  ],
- "lattafa-asad-edp-100ml": [
-  {
-   "date": "2026-12-04",
-   "lowest": 1200
-  }
- ],
- "lattafa-badee-al-oud-honor-glory-edp-100ml": [
-  {
-   "date": "2026-12-04",
-   "lowest": 1340
-  }
- ],
- "lattafa-fakhar-edp-100ml": [
-  {
-   "date": "2026-12-04",
-   "lowest": 1290
-  }
- ],
+ "lattafa-asad-edp-100ml": [],
+ "lattafa-badee-al-oud-honor-glory-edp-100ml": [],
+ "lattafa-fakhar-edp-100ml": [],
  "lattafa-khamrah-edp-100ml": [
   {
    "date": "2026-12-04",
@@ -4131,12 +4095,7 @@
    "lowest": 105
   }
  ],
- "pampers-sensitive-protect-wipes-56": [
-  {
-   "date": "2026-12-04",
-   "lowest": 188
-  }
- ],
+ "pampers-sensitive-protect-wipes-56": [],
  "panasonic-vacuum": [
   {
    "date": "2026-12-04",
@@ -4493,18 +4452,8 @@
    "lowest": 1480
   }
  ],
- "rasasi-daarej-pour-homme-verve-edp-100ml": [
-  {
-   "date": "2026-12-04",
-   "lowest": 999
-  }
- ],
- "rasasi-daarej-women-edp-100ml": [
-  {
-   "date": "2026-12-04",
-   "lowest": 1140
-  }
- ],
+ "rasasi-daarej-pour-homme-verve-edp-100ml": [],
+ "rasasi-daarej-women-edp-100ml": [],
  "rasasi-hawas-black-edp-100ml": [
   {
    "date": "2026-12-04",
@@ -4515,12 +4464,7 @@
    "lowest": 1552
   }
  ],
- "rasasi-hawas-elixir-edp-100ml": [
-  {
-   "date": "2026-12-04",
-   "lowest": 1750
-  }
- ],
+ "rasasi-hawas-elixir-edp-100ml": [],
  "rasasi-hawas-ice-edp-100ml": [
   {
    "date": "2026-12-04",
@@ -5203,12 +5147,7 @@
    "lowest": 27899.95
   }
  ],
- "samsung-galaxy-buds-core": [
-  {
-   "date": "2026-12-04",
-   "lowest": 2650
-  }
- ],
+ "samsung-galaxy-buds-core": [],
  "samsung-galaxy-s25-fe-5g-8gb-512gb-white": [
   {
    "date": "2026-12-08",
@@ -5719,12 +5658,7 @@
    "lowest": 2199
   }
  ],
- "tefal-iron-fv5718-2500w": [
-  {
-   "date": "2026-12-04",
-   "lowest": 2554
-  }
- ],
+ "tefal-iron-fv5718-2500w": [],
  "tefal-iron-fv5751e2-2700w": [
   {
    "date": "2026-12-04",
@@ -6233,6 +6167,10 @@
   {
    "date": "2026-12-07",
    "lowest": 34880
+  },
+  {
+   "date": "2026-12-09",
+   "lowest": 45569
   }
  ],
  "watch-6n-1-83-hd-screen-and-ai-generated-faces": [
@@ -6405,6 +6343,10 @@
   {
    "date": "2026-12-07",
    "lowest": 19185
+  },
+  {
+   "date": "2026-12-09",
+   "lowest": 24069
   }
  ],
  "xbox-360-wired-controller-for-microsoft-xbox-360": [
