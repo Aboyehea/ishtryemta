@@ -2708,7 +2708,7 @@
   },
   {
    "category": "kitchen",
-   "drop": false,
+   "drop": true,
    "id": "fresh-airfryer-faf-d1500b-5l",
    "image": "https://f.nooncdn.com/p/pzsku/ZA1E8525EFA23FDB15AC6Z/45/1768137478/3530f8cc-1a76-419a-b27c-b7a3e78569ad.jpg?width=800",
    "name": "قلاية فريش FAF-D1500B — 5 لتر ديجيتال",
@@ -2717,8 +2717,8 @@
      "affiliate_url": "https://jmia.io/SMDwNw9",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 3140,
+     "last_checked": "2026-12-09",
+     "price": 3070,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/fresh-air-fryer-1500-watt-5-liters-digital-black-faf-d1500b-135107257.html"
@@ -2735,11 +2735,11 @@
    ],
    "spec": "1500 وات • 5 لتر • تحكم ديجيتال • 8 برامج طهي • تايمر 60 دقيقة • وظيفة تجفيف وتدفئة • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على رنين 3,089 جنيه"
+   "verdict_reason": "نزل من 3,089 لـ 3,070 — وفّرت 19 جنيه"
   },
   {
    "category": "kitchen",
-   "drop": false,
+   "drop": true,
    "id": "kenwood-mixer-khh01-000si",
    "image": "https://f.nooncdn.com/p/pzsku/Z3308BDE646A000C9164DZ/45/_/1778748241/38cf868d-e659-47bc-a4a5-143ab65a0e4c.jpg?width=800",
    "name": "عجان كينوود HomeBake KHH01.000SI — 1000 وات",
@@ -2748,8 +2748,8 @@
      "affiliate_url": "https://jmia.io/7nx6iyx",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 9354,
+     "last_checked": "2026-12-09",
+     "price": 9445,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/kenwood-homebake-kitchen-chef-stand-mixer-with-attachments-4.3-liters-1000-watts-silver-khh01.000si-135291561.html"
@@ -2758,8 +2758,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/kenwood-homebake-khh01-000si-1400w-5l-silver-mixer-stand-5-2-l-1400-w-khh01-000si-silver/N70111910V/p/?o=e6e8c978699d61ab&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 8217.5,
+     "last_checked": "2026-12-09",
+     "price": 8114.65,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/kenwood-homebake-khh01-000si-1400w-5l-silver-mixer-stand-5-2-l-1400-w-khh01-000si-silver/N70111910V/p/?o=e6e8c978699d61ab"
@@ -2767,11 +2767,11 @@
    ],
    "spec": "1000 وات • وعاء ستانلس • خلط كوكبي • مضرب + خفاقة + خطاف عجين • سرعات متعددة • فضي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 8,217.5 جنيه"
+   "verdict_reason": "نزل من 8,217.50 لـ 8,114.65 — وفّرت 102.85 جنيه"
   },
   {
    "category": "kitchen",
-   "drop": false,
+   "drop": true,
    "id": "philips-airfryer-hd9200-91",
    "image": "https://media.btech.com/catalogs/7/a/0/5/7a05ae973b40c2de88eff345df2080a567f6ea82_philips_hd9200_91_4_1l_essential_airfryer_2.jpg",
    "name": "قلاية فيليبس HD9200/91 — 4.1 لتر",
@@ -2780,8 +2780,8 @@
      "affiliate_url": "https://jmia.io/SvOQ107",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 4704,
+     "last_checked": "2026-12-09",
+     "price": 4585,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/essential-air-fryer-analogue-black-50-hz-hd920091-philips-mpg3964923.html"
@@ -2790,7 +2790,7 @@
      "affiliate_url": "https://www.noon.com:443/egypt-en/essential-air-fryer-with-rapid-air-technology-4-1-l-1400-w-hd9200-91-90-black/N53270133A/p/?o=a5beb27ee81375eb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 6359,
      "stale": false,
      "store": "noon",
@@ -2799,7 +2799,7 @@
    ],
    "spec": "1400 وات • 4.1 لتر • تايمر 30 دقيقة • تحكم يدوي • تقنية Rapid Air",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 4,704 جنيه"
+   "verdict_reason": "نزل من 4,704 لـ 4,585 — وفّرت 119 جنيه"
   },
   {
    "category": "kitchen",
@@ -2813,7 +2813,7 @@
      "affiliate_url": "https://jmia.io/FZoUJpK",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 5249,
      "stale": false,
      "store": "jumia",
@@ -2823,11 +2823,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/oil-less-fryer-easy-fry-max-mechanical-5-l-1550-w-ey2418eg-black/N70305334V/p/?o=fc1e9ce5c8c1d0ac&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 5249,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/oil-less-fryer-easy-fry-max-mechanical-5-l-1550-w-ey2418eg-black/N70305334V/p/?o=fc1e9ce5c8c1d0ac"
+     "url": "https://www.noon.com/egypt-en/oil-less-fryer-easy-fry-max-mechanical-5-l-1550-w-ey2418eg-black/N70305334V/p/?o=fc1e9ce5c8c1d0ac",
+     "old_price": 5899
     }
    ],
    "spec": "1500 وات • 5 لتر • تحكم ميكانيكي • حرارة 80-200° • تايمر 60 دقيقة • سلة غير لاصقة • أسود",
@@ -2846,17 +2847,18 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 4652,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/electric-water-heater-50-literswhite-rubis-pro-50-v-eg-ariston-mpg3966277.html"
+     "url": "https://www.jumia.com.eg/electric-water-heater-50-literswhite-rubis-pro-50-v-eg-ariston-mpg3966277.html",
+     "old_price": 4899
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-50-liters-rubis-pro-50-v-eg-1-white/N70154614V/p/?o=d38adddfd413169d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 4090,
      "stale": false,
      "store": "noon",
@@ -2879,18 +2881,19 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 6800,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ariston-speed-evo-10-ng-gas-water-heater-10-liters-white-133743842.html"
+     "url": "https://www.jumia.com.eg/ariston-speed-evo-10-ng-gas-water-heater-10-liters-white-133743842.html",
+     "old_price": 10000
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-with-adaptor-speed-evo-10-l-ng-adpt-white/N70249482V/p/?o=ae49bd8e43f24bfe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 6198.95,
+     "last_checked": "2026-12-09",
+     "price": 6149,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-with-adaptor-speed-evo-10-l-ng-adpt-white/N70249482V/p/?o=ae49bd8e43f24bfe"
@@ -2898,7 +2901,7 @@
    ],
    "spec": "10 لتر • غاز طبيعي • مع أدابتور • تصميم مدمج • أبيض",
    "verdict": "buy",
-   "verdict_reason": "نزل من 6,242.75 لـ 6,198.95 — وفّرت 43.80 جنيه"
+   "verdict_reason": "نزل من 6,198.95 لـ 6,149 — وفّرت 49.95 جنيه"
   },
   {
    "category": "heaters",
