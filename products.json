@@ -15186,7 +15186,7 @@
   },
   {
    "category": "sports",
-   "drop": false,
+   "drop": true,
    "id": "non-slip-yoga-mat-with-carrying-bag",
    "image": "https://f.nooncdn.com/p/v1596109635/N39552148A_1.jpg",
    "name": "سجادة يوغا — مع حقيبة حمل",
@@ -15195,7 +15195,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/non-slip-yoga-mat-with-carrying-bag/N39552148A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 548,
      "stale": false,
      "store": "noon",
@@ -15205,30 +15205,32 @@
      "affiliate_url": "https://www.noon.com/egypt-en/yoga-mat-thick-exercise-mat-with-attached-carrying-bag/ZBBAF89CEB07705833CD7Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 549,
+     "last_checked": "2026-12-09",
+     "price": 521.55,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/yoga-mat-thick-exercise-mat-with-attached-carrying-bag/ZBBAF89CEB07705833CD7Z/p/"
+     "url": "https://www.noon.com/egypt-en/yoga-mat-thick-exercise-mat-with-attached-carrying-bag/ZBBAF89CEB07705833CD7Z/p/",
+     "old_price": 549
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/yoga-mat-exercise-with-attached-carrying-bag/Z3C89B8E98F88F49A23C9Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 589,
+     "last_checked": "2026-12-09",
+     "price": 559.55,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/yoga-mat-exercise-with-attached-carrying-bag/Z3C89B8E98F88F49A23C9Z/p/"
+     "url": "https://www.noon.com/egypt-en/yoga-mat-exercise-with-attached-carrying-bag/Z3C89B8E98F88F49A23C9Z/p/",
+     "old_price": 589
     }
    ],
    "spec": "رياضة ولياقة منزلية",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 548 جنيه"
+   "verdict_reason": "نزل من 548 لـ 521.55 — وفّرت 26.45 جنيه"
   },
   {
    "category": "sports",
-   "drop": false,
+   "drop": true,
    "id": "yoga-and-gymnastics-exercise-mat",
    "image": "https://f.nooncdn.com/p/pzsku/ZFA75466780E176AFA3B7Z/45/_/1795172489/094c71e9-4191-4a16-a8f8-7247aa908f8c.jpg",
    "name": "سجادة يوغا",
@@ -15237,16 +15239,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/yoga-and-gymnastics-exercise-mat/ZFA75466780E176AFA3B7Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 670.5,
+     "last_checked": "2026-12-09",
+     "price": 636.98,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/yoga-and-gymnastics-exercise-mat/ZFA75466780E176AFA3B7Z/p/"
+     "url": "https://www.noon.com/egypt-en/yoga-and-gymnastics-exercise-mat/ZFA75466780E176AFA3B7Z/p/",
+     "old_price": null
     }
    ],
    "spec": "رياضة ولياقة منزلية",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 599 لـ 670.50 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 670.5 لـ 636.98 — وفّرت 33.52 جنيه"
   },
   {
    "category": "sports",
@@ -15259,7 +15262,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/anti-slip-carrying-strap-yoga-mat/N43218010A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "price": 638,
      "stale": false,
      "store": "noon",
@@ -15281,16 +15284,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/yoga-mat-with-carry-strap/N16718809A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 659,
+     "last_checked": "2026-12-09",
+     "price": 599,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/yoga-mat-with-carry-strap/N16718809A/p/"
+     "url": "https://www.noon.com/egypt-en/yoga-mat-with-carry-strap/N16718809A/p/",
+     "old_price": 1200
     }
    ],
    "spec": "رياضة ولياقة منزلية",
    "verdict": "buy",
-   "verdict_reason": "نزل من 700 لـ 659 — وفّرت 41 جنيه"
+   "verdict_reason": "نزل من 659 لـ 599 — وفّرت 60 جنيه"
   },
   {
    "category": "sports",
@@ -15303,7 +15307,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/sportq-10mm-non-slip-yoga-mat-ideal-for-high-intensity-workouts-pilates-yoga-and-many-other-home-exercises/Z285763EA988F694A5ECAZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "old_price": 803,
      "price": 699,
      "stale": false,
@@ -15326,7 +15330,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/total-12-detachable-and-connected-drill-without-volt-charger-tdli12428-type-c/ZCB050014FB5A2792FD30Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-09",
      "price": 649.5,
      "stale": false,
      "store": "noon",
