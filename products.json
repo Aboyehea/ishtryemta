@@ -17706,8 +17706,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/kettle-stainless-steel-auto-shut-off-removable-mesh-filter-1-7-l-2200-w-zjm10-000ss-silver/N41651499A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 1943.05,
+          "last_checked": "2026-12-09",
+          "price": 1945.35,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/kettle-stainless-steel-auto-shut-off-removable-mesh-filter-1-7-l-2200-w-zjm10-000ss-silver/N41651499A/p/"
@@ -17715,7 +17715,7 @@
       ],
       "spec": "ستانلس ستيل • ZJM10.000SS",
       "verdict": "wait",
-      "verdict_reason": "السعر طلع من 1,829 لـ 1,943.05 — استنى نزول"
+      "verdict_reason": "السعر طلع من 1,829 لـ 1,945.35 — استنى نزول"
     },
     {
       "category": "kitchen",
@@ -17729,7 +17729,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/stainless-steel-cordless-electric-kettle-with-auto-shut-off-and-removable-mesh-filter-silver-black-1-7-l-2200-w-zjm10-000ss-black/N70009531V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-09",
           "price": 1899,
           "stale": false,
           "store": "noon",
@@ -17751,7 +17751,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/metal-kettle-1-7-l-2200-w-zjm10-silver-black/N40874227A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-09",
           "price": 1967.1,
           "stale": false,
           "store": "noon",
@@ -17764,7 +17764,7 @@
     },
     {
       "category": "kitchen",
-      "drop": false,
+      "drop": true,
       "id": "electric-kettle-1-7-l-2200-w-zjm01-a0bk-stainless-steel",
       "image": "https://f.nooncdn.com/p/pzsku/ZBB0C78B8D4A263B410B4Z/45/_/1778748090/a46157d8-568a-476d-95e2-c83af432c63a.jpg",
       "name": "غلاية ZJM01.A0BK — 2200 وات • 1.7 لتر",
@@ -17774,16 +17774,16 @@
           "affiliate_url": "https://www.noon.com/egypt-en/electric-kettle-1-7-l-2200-w-zjm01-a0bk-stainless-steel/N53370354A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
-          "price": 2330,
+          "last_checked": "2026-12-09",
+          "price": 2074,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/electric-kettle-1-7-l-2200-w-zjm01-a0bk-stainless-steel/N53370354A/p/"
         }
       ],
       "spec": "ستانلس ستيل • ZJM01.A0BK",
-      "verdict": "wait",
-      "verdict_reason": "السعر طلع من 2,055 لـ 2,330 — استنى نزول"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 2,330 لـ 2,074 — وفّرت 256 جنيه"
     },
     {
       "category": "kitchen",
@@ -17796,7 +17796,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/glass-kettle-heating-double-wall-wrap-protection-premium-stainless-steel-finish-blue-led-illumination-360-cordless-base-easy-pour-1-7-l-2200-w-gk220-b5-silver/N70009074V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-09",
           "price": 2200,
           "stale": false,
           "store": "noon",
@@ -17819,7 +17819,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/1-7l-kettle-2200w-stainless-steel-case-1-7-l-2200-w-wk1500-black-silver/N70196136V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "price": 3549,
           "stale": false,
           "store": "noon",
