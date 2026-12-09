@@ -19411,11 +19411,12 @@
      "delivery": "6 فبراير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 461.98,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005012727198344.html"
+     "url": "https://www.aliexpress.com/item/1005012727198344.html",
+     "old_price": 923.77
     }
    ],
    "spec": "صوت 360 درجة • تصميم كروي • قماش شبكي • بلوتوث لاسلكي • USB",
@@ -19424,7 +19425,7 @@
   },
   {
    "category": "gaming",
-   "drop": false,
+   "drop": true,
    "id": "ae-logitech-g102",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S158b0a1baa724ac38151a8d7216694c0x.jpg",
    "name": "ماوس ألعاب لوجيتك G102 سلكي إضاءة قابلة للتخصيص",
@@ -19435,20 +19436,21 @@
      "delivery": "16-21 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 1257.15,
+     "last_checked": "2026-12-09",
+     "price": 1255.2,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005006678070473.html"
+     "url": "https://www.aliexpress.com/item/1005006678070473.html",
+     "old_price": 3046.13
     }
    ],
    "spec": "تسارع 30G • سرعة 300 IPS • لليدين الاتنين • ماوس سلكي بإضاءة قابلة للتخصيص",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 1,257.15 جنيه شامل الشحن لمصر — متوفر"
+   "verdict_reason": "نزل من 1,257.15 لـ 1,255.20 — وفّرت 1.95 جنيه"
   },
   {
    "category": "gaming",
-   "drop": false,
+   "drop": true,
    "id": "ae-ajazz-nk61",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S469bc0d89a2a4555bcdfb41a43c7140a1.jpg",
    "name": "لوحة مفاتيح ألعاب ميكانيكية AJAZZ NK61 مفاتيح قابلة للتبديل RGB",
@@ -19459,20 +19461,21 @@
      "delivery": "16-21 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 1832.28,
+     "last_checked": "2026-12-09",
+     "price": 1829.53,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005009916209766.html"
+     "url": "https://www.aliexpress.com/item/1005009916209766.html",
+     "old_price": 4194.8
     }
    ],
    "spec": "مفاتيح قابلة للتبديل Hot-swappable • إضاءة RGB • 61 زر • كيبورد ميكانيكي سلكي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 1,832.28 جنيه شامل الشحن لمصر — متوفر"
+   "verdict_reason": "نزل من 1,832.28 لـ 1,829.53 — وفّرت 2.75 جنيه"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "ae-iphone-case-silicone",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sff356c9ca1fe4fe58bb37d92f8be74ccm.jpg",
    "name": "غطاء هاتف سيليكون سائل لآيفون 17/16 برو ماكس مقاوم للصدمات",
@@ -19483,20 +19486,21 @@
      "delivery": "16-21 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 62.07,
+     "last_checked": "2026-12-09",
+     "price": 61.78,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005013438448221.html"
+     "url": "https://www.aliexpress.com/item/1005013438448221.html",
+     "old_price": 672.66
     }
    ],
    "spec": "سيليكون سائل • مقاوم للصدمات • ضد بصمات الأصابع • قابل للغسل • آيفون 17/16 برو ماكس",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 62.07 جنيه شامل الشحن لمصر — متوفر"
+   "verdict_reason": "نزل من 62.07 لـ 61.78 — وفّرت 0.29 جنيه"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "ae-usbc-cable-240w",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S662a1b9fb4184ebdbc153459dbc275cdY.jpg",
    "name": "كابل شحن 240 واط نايلون USB-C بشاشة LED",
@@ -19507,16 +19511,17 @@
      "delivery": "16-21 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 60.16,
+     "last_checked": "2026-12-09",
+     "price": 60.12,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005013270362263.html"
+     "url": "https://www.aliexpress.com/item/1005013270362263.html",
+     "old_price": 653.58
     }
    ],
    "spec": "شحن سريع 240 واط • نايلون • تيار 5 أمبير • شاشة LED رقمية • أطوال 1 / 1.5 / 2 متر",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 60.16 جنيه شامل الشحن لمصر — متوفر"
+   "verdict_reason": "نزل من 60.16 لـ 60.12 — وفّرت 0.04 جنيه"
   },
   {
    "category": "phones",
@@ -19531,11 +19536,12 @@
      "delivery": "6 فبراير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 149.69,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005010373956403.html"
+     "url": "https://www.aliexpress.com/item/1005010373956403.html",
+     "old_price": 396.23
     }
    ],
    "spec": "شحن لاسلكي مغناطيسي 15 واط • آيفون 12–17 برو ماكس وآيربودز • شهادة RoHS, CE",
@@ -19987,8 +19993,8 @@
     }
    ],
    "spec": "سعة 10000 مللي أمبير • شحن سريع 120 وات • كابلات مدمجة USB-C و8-Pin • شاشة LED رقمية • بروتوكولات PD 3.0 وQC 4+",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 999 لـ 1,115 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "أقل سعر متاح على نون 1,115 جنيه — أقل من سعره المشطوب 1,450 جنيه (خصم 23%)، وباقي 5 بس."
   }
  ]
 }
