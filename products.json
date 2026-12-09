@@ -3685,7 +3685,7 @@
   },
   {
    "category": "audio",
-   "drop": false,
+   "drop": true,
    "id": "jbl-go-4",
    "image": "https://id.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwded25b3e/JBL_GO_4_DETAIL_2_BLACK_48328_x1.png?sw=537&sfrm=png",
    "name": "جي بي إل جو 4 — سماعة بلوتوث محمولة",
@@ -3695,7 +3695,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 1999,
      "stale": false,
      "store": "jumia",
@@ -3705,8 +3705,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/go4-portable-waterproof-speaker-black/N70056564V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 1954,
+     "last_checked": "2026-12-09",
+     "price": 1895,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/go4-portable-waterproof-speaker-black/N70056564V/p/"
@@ -3714,11 +3714,11 @@
    ],
    "spec": "صوت JBL Pro • بطارية 7 ساعات • مقاومة IP67 • بلوتوث 5.3 • Auracast",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,954 جنيه"
+   "verdict_reason": "نزل من 1,954 لـ 1,895 — وفّرت 59 جنيه"
   },
   {
    "category": "audio",
-   "drop": true,
+   "drop": false,
    "id": "samsung-galaxy-buds-core",
    "image": "https://f.nooncdn.com/p/pzsku/Z5720D357505405E7096DZ/45/_/1772090600/33063e91-d445-4ece-9add-eb105d9a1719.jpg?width=800",
    "name": "سامسونج جالاكسي بودز كور — ANC",
@@ -3727,8 +3727,8 @@
      "affiliate_url": "https://jmia.io/pk9LT0y",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 2650,
+     "last_checked": "2026-12-09",
+     "price": 2680,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/samsung-samsung-galaxy-buds-core-wireless-bluetooth-earbuds-with-active-noise-cancellation-and-a-secure-fit.-135248599.html"
@@ -3737,8 +3737,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-buds-core-true-wireless-bluetooth-earbuds-active-noise-cancellation-secure-fit-with-wingtip-easy-pairing-auto-switch-touch-control-black-black/N70187480V/p/?o=a472a8a94b56483d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 2891.95,
+     "last_checked": "2026-12-09",
+     "price": 2942.8,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-buds-core-true-wireless-bluetooth-earbuds-active-noise-cancellation-secure-fit-with-wingtip-easy-pairing-auto-switch-touch-control-black-black/N70187480V/p/?o=a472a8a94b56483d"
@@ -3746,11 +3746,11 @@
    ],
    "spec": "إلغاء ضوضاء ANC • بطارية حتى 35 ساعة • بلوتوث • ترجمة فورية Galaxy AI",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 2,650 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 2,680 جنيه"
   },
   {
    "category": "gaming",
-   "drop": false,
+   "drop": true,
    "id": "logitech-g502-hero",
    "image": "https://f.nooncdn.com/p/pzsku/ZC828F28BBB2158AD1155Z/45/_/1779704343/7ad6add4-8892-4182-829f-97d019bebfde.jpg?width=800",
    "name": "لوجيتك G502 هيرو — ماوس جيمنج سلكي",
@@ -3760,7 +3760,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 2432,
      "stale": false,
      "store": "jumia",
@@ -3770,8 +3770,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/g502-hero-high-performance-wired-gaming-mouse-hero-25k-sensor-25-600-dpi-rgb-adjustable-weights-11-programmable-buttons-on-board-memory-pc-and-mac/N21961435A/p/?o=aecd45b816be2e3f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 1990,
+     "last_checked": "2026-12-09",
+     "price": 1754,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/g502-hero-high-performance-wired-gaming-mouse-hero-25k-sensor-25-600-dpi-rgb-adjustable-weights-11-programmable-buttons-on-board-memory-pc-and-mac/N21961435A/p/?o=aecd45b816be2e3f"
@@ -3790,8 +3790,8 @@
     }
    ],
    "spec": "حساس HERO 25K • 25,600 DPI • 11 زر قابل للبرمجة • إضاءة RGB • أوزان قابلة للتعديل",
-   "verdict": "wait",
-   "verdict_reason": "طلع من 1,754 لـ 1,990"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,990 لـ 1,754 — وفّرت 236 جنيه"
   },
   {
    "category": "gaming",
@@ -3805,7 +3805,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 23390,
      "stale": false,
      "store": "jumia",
@@ -3815,8 +3815,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/switch-oled-2021-model-joy-con/N51213202A/p/?o=de1fd7864e56871d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 21937.95,
+     "last_checked": "2026-12-09",
+     "price": 21918,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/switch-oled-2021-model-joy-con/N51213202A/p/?o=de1fd7864e56871d"
@@ -3824,7 +3824,7 @@
    ],
    "spec": "شاشة OLED 7 بوصة • ذاكرة 64GB • قاعدة LAN سلكي • 3 أوضاع لعب",
    "verdict": "buy",
-   "verdict_reason": "نزل من 21,951 لـ 21,937.95 — وفّرت 13.05 جنيه"
+   "verdict_reason": "نزل من 21,937.95 لـ 21,918 — وفّرت 19.95 جنيه"
   },
   {
    "category": "gaming",
@@ -3837,7 +3837,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 11629,
      "stale": false,
      "store": "jumia",
@@ -3847,7 +3847,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pulse-elite-wireless-headset-white/N70051816V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 10555,
      "stale": false,
      "store": "noon",
@@ -3860,7 +3860,7 @@
   },
   {
    "category": "fashion-men",
-   "drop": false,
+   "drop": true,
    "id": "puma-smash-3-0",
    "image": "https://f.nooncdn.com/p/pzsku/Z8D7BFEBB03683D0B7190Z/45/_/1795106368/6a011018-89a4-4f77-a561-070307b78bcd.jpg?width=800",
    "name": "حذاء بوما Smash 3.0 رجالي — سنيكرز",
@@ -3869,8 +3869,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/smash-3-0-lpum/Z8D7BFEBB03683D0B7190Z/p/?o=f31b5e28bcc3990e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 5499,
+     "last_checked": "2026-12-09",
+     "price": 3118,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/smash-3-0-lpum/Z8D7BFEBB03683D0B7190Z/p/?o=f31b5e28bcc3990e"
@@ -3879,7 +3879,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": false,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 4499,
      "stale": false,
      "store": "jumia",
@@ -3887,8 +3887,9 @@
     }
    ],
    "spec": "سنيكرز كلاسيك • جلد/نسيج • موديل 39098725 على نون واللون الأبيض/الأحمر على جوميا (نفد من جوميا)",
-   "verdict": "wait",
-   "verdict_reason": "طلع من 3,465 لـ 5,499"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 5,499 لـ 3,118 — وفّرت 2,381 جنيه",
+   "old_price": 5499
   },
   {
    "category": "fashion-women",
