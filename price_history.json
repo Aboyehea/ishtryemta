@@ -2758,6 +2758,10 @@
   {
    "date": "2026-12-08",
    "lowest": 3075
+  },
+  {
+   "date": "2026-12-09",
+   "lowest": 3027
   }
  ],
  "infinix-hot-60-pro": [
@@ -6741,6 +6745,18 @@
   {
    "date": "2026-12-09",
    "lowest": 1396.85
+  }
+ ],
+ "ae-smartwatch-health-92": [
+  {
+   "date": "2026-12-09",
+   "lowest": 92.44
+  }
+ ],
+ "ae-smartwatch-series10-2026": [
+  {
+   "date": "2026-12-09",
+   "lowest": 995.08
   }
  ]
 }
