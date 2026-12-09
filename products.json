@@ -4680,7 +4680,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "price": 590,
           "stale": false,
           "store": "jumia",
@@ -4712,7 +4712,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "price": 618,
           "stale": false,
           "store": "jumia",
@@ -4722,8 +4722,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/~cerave/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-236ml/N51065045A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 613.35,
+          "last_checked": "2026-12-09",
+          "price": 600.45,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/~cerave/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-236ml/N51065045A/p/"
@@ -4731,11 +4731,11 @@
       ],
       "spec": "غسول مرطب • سيراميدات + حمض الهيالورونيك • للبشرة العادية إلى الجافة • 236 مل",
       "verdict": "buy",
-      "verdict_reason": "نزل من 618 لـ 613.35 — وفّرت 4.65 جنيه"
+      "verdict_reason": "نزل من 613.35 لـ 600.45 — وفّرت 12.9 جنيه"
     },
     {
       "category": "beauty",
-      "drop": false,
+      "drop": true,
       "id": "cerave-hydrating-cleanser-473ml",
       "image": "https://f.nooncdn.com/p/pnsku/N47570895A/45/_/1776342624/216f3071-01b8-4276-ac25-b6c7d0a4b7f3.jpg?width=800",
       "name": "غسول سيرافي المرطب للبشرة العادية إلى الجافة — 473 مل",
@@ -4744,7 +4744,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "price": 994,
           "stale": false,
           "store": "jumia",
@@ -4754,8 +4754,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-clear-473ml/N47570895A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 965.25,
+          "last_checked": "2026-12-09",
+          "price": 839.4,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-clear-473ml/N47570895A/p/"
@@ -4763,7 +4763,7 @@
       ],
       "spec": "غسول كريمي مرطب • 3 سيراميدات + حمض الهيالورونيك • للوجه والجسم • 473 مل",
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 965.25 جنيه"
+      "verdict_reason": "نزل من 965.25 لـ 839.4 — وفّرت 125.85 جنيه"
     },
     {
       "category": "beauty",
@@ -4776,7 +4776,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "price": 867,
           "stale": false,
           "store": "jumia",
@@ -4786,8 +4786,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/product/N51090534A/p/?o=df31fb8dccdb3e8c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 840.75,
+          "last_checked": "2026-12-09",
+          "price": 747,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/product/N51090534A/p/?o=df31fb8dccdb3e8c"
@@ -4795,11 +4795,11 @@
       ],
       "spec": "كريم مرطب • للبشرة الجافة وشديدة الجفاف • 340 جم",
       "verdict": "buy",
-      "verdict_reason": "نزل من 850 لـ 840.75 — وفّرت 9.25 جنيه"
+      "verdict_reason": "نزل من 840.75 لـ 747 — وفّرت 93.75 جنيه"
     },
     {
       "category": "beauty",
-      "drop": false,
+      "drop": true,
       "id": "cerave-moisturizing-lotion-473ml",
       "image": "https://f.nooncdn.com/p/pnsku/N23157381A/45/_/1776157890/4e35827a-33a7-4240-a810-2cb638835a2e.jpg?width=800",
       "name": "لوشن سيرافي المرطب للبشرة العادية إلى الجافة — 473 مل",
@@ -4808,7 +4808,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "price": 1210,
           "stale": false,
           "store": "jumia",
@@ -4818,8 +4818,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/moisturising-lotion-473ml/N51083231A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 1035,
+          "last_checked": "2026-12-09",
+          "price": 898.07,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/moisturising-lotion-473ml/N51083231A/p/"
@@ -4827,11 +4827,11 @@
       ],
       "spec": "لوشن مرطب • 3 سيراميدات أساسية + حمض الهيالورونيك • ترطيب 24 ساعة • 473 مل",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 1,035 جنيه"
+      "verdict_reason": "نزل من 1,035 لـ 898.07 — وفّرت 136.93 جنيه"
     },
     {
       "category": "beauty",
-      "drop": false,
+      "drop": true,
       "id": "garnier-micellar-water-400ml",
       "image": "https://f.nooncdn.com/p/pnsku/N11294362A/45/_/1770374400/38889d8e-0cc8-49a3-8c2f-f0fee4e0d8f1.jpg?width=800",
       "name": "ماء ميسيلار غارنييه سكين أكتيف — 400 مل",
@@ -4840,7 +4840,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "old_price": 1000,
           "price": 320,
           "stale": false,
@@ -4851,17 +4851,17 @@
           "affiliate_url": "https://www.noon.com/egypt-en/micellar-water-face-cleanser-and-daily-makeup-remover-clear/N11294362A/p/?o=a400fb5154b457ed&shareId=53c6455c-0b5e-4c0e-a949-53690c7be5a9&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "old_price": 343,
-          "price": 315,
+          "price": 291,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/micellar-water-face-cleanser-and-daily-makeup-remover-clear/N11294362A/p/?o=a400fb5154b457ed&shareId=53c6455c-0b5e-4c0e-a949-53690c7be5a9"
         }
       ],
       "spec": "مزيل مكياج ومنظف • للبشرة الحساسة • 400 مل",
-      "verdict": "wait",
-      "verdict_reason": "السعر طلع من 255 لـ 315 — استنى نزول"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 315 لـ 291 — وفّرت 24 جنيه"
     },
     {
       "category": "beauty",
