@@ -5838,7 +5838,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "price": 3432,
      "stale": false,
      "store": "jumia",
@@ -5848,7 +5848,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/total-20v-cordless-drill-driver-50nm-with-2-2-0ah-batteries-charger-tdli205062/ZC7D46F07E428A68B6904Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "price": 3432,
      "stale": false,
      "store": "noon",
@@ -5861,7 +5861,7 @@
   },
   {
    "category": "car",
-   "drop": false,
+   "drop": true,
    "id": "areon-dry-smile-new-car-air-freshener",
    "image": "https://a.allegroimg.com/original/11197f/e0b5c02b4cf9b11d4903821abf24/ZAPACH-SAMOCHODOWY-AREON-DRY-SMILE-NEW-CAR",
    "name": "معطر سيارة أريون دراي سمايل — رائحة سيارة جديدة، تعليق على المراية",
@@ -5870,7 +5870,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "price": 77.5,
      "stale": false,
      "store": "jumia",
@@ -5880,17 +5880,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/areon-dry-smile-car-hanging-fragrance-new-car/Z61F4E75FD03A84B17BA1Z/p/?o=a19d974688c70c5f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "old_price": 175,
-     "price": 73,
+     "price": 68.62,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/areon-dry-smile-car-hanging-fragrance-new-car/Z61F4E75FD03A84B17BA1Z/p/?o=a19d974688c70c5f"
     }
    ],
    "spec": "معطر سيارة أريون دراي سمايل • رائحة سيارة جديدة • ورقي معلّق بشكل وجه مبتسم • موديل CC1377",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 58 لـ 73 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 73 لـ 68.62 — وفّرت 4.38 جنيه"
   },
   {
    "category": "car",
@@ -5903,7 +5903,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "price": 5412,
      "stale": false,
      "store": "jumia",
@@ -5913,7 +5913,7 @@
      "affiliate_url": "https://www.noon.com:443/egypt-en/xiaomi-portable-electric-air-compressor-2-pro/ZCA65E9A95DD90CBE7DC7Z/p/?gad_campaignid=23946618636&o=f3e452ce30cc750c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "price": 3599,
      "stale": false,
      "store": "noon",
@@ -5926,7 +5926,7 @@
   },
   {
    "category": "power-banks",
-   "drop": false,
+   "drop": true,
    "id": "cellularline-power-bank-20000mah-20w",
    "image": "https://f.nooncdn.com/p/pzsku/Z56D65C1557E4A6121C0FZ/45/_/1773139266/259e46b7-0475-43a8-a97e-7a4dfde8338e.jpg",
    "name": "باور بانك سيلولار لاين 20000 مللي أمبير — شحن سريع 20 وات (أسود)",
@@ -5935,9 +5935,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/cellularline-20000mah-power-bank-20w-fast-charging-portable-battery-pack-black/Z56D65C1557E4A6121C0FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "old_price": 699,
-     "price": 499,
+     "price": 479,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/cellularline-20000mah-power-bank-20w-fast-charging-portable-battery-pack-black/Z56D65C1557E4A6121C0FZ/p/"
@@ -5945,7 +5945,7 @@
    ],
    "spec": "سعة 20000 مللي أمبير • شحن سريع 20 وات • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر حالي على نون 499 جنيه — متوفر"
+   "verdict_reason": "نزل من 499 لـ 479 — وفّرت 20 جنيه"
   },
   {
    "category": "power-banks",
@@ -5958,7 +5958,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/jr-qp192-star-series-mini-power-bank-20000mah-22-5w-max-super-fast-charging-digital-display-compact-lightweight-dual-usb-c-in-out-usb-a-black/N70357331V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "old_price": 939,
      "price": 868.85,
      "stale": false,
@@ -5972,7 +5972,7 @@
   },
   {
    "category": "power-banks",
-   "drop": false,
+   "drop": true,
    "id": "bipow-2-power-bank-20000mah-20w",
    "image": "https://f.nooncdn.com/p/pzsku/Z855E5C21171AE0AF6B2CZ/45/_/1792433077/b74a2fe7-d9dd-4318-b7d9-8e194a38c89e.jpg",
    "name": "باور بانك بايبو 2 — 20000 مللي أمبير 20 وات بشاشة LED وكابل USB-C مدمج (أسود)",
@@ -5982,8 +5982,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/bipow-2-power-bank-20000mah-20w-with-digital-led-display-qc-pd-1-x-usb-a-1-x-usb-c-built-in-usb-c-cable-p10077101113-01-black/N70340413V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 999,
+     "last_checked": "2026-12-10",
+     "price": 899,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/bipow-2-power-bank-20000mah-20w-with-digital-led-display-qc-pd-1-x-usb-a-1-x-usb-c-built-in-usb-c-cable-p10077101113-01-black/N70340413V/p/"
@@ -5991,7 +5991,7 @@
    ],
    "spec": "سعة 20000 مللي أمبير • 20 وات • شاشة LED رقمية • كابل USB-C مدمج • QC + PD",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر حالي على نون 999 جنيه — متوفر"
+   "verdict_reason": "نزل من 999 لـ 899 — وفّرت 100 جنيه"
   },
   {
    "category": "phones",
