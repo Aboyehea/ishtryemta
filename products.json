@@ -560,7 +560,7 @@
      "affiliate_url": "https://jmia.io/PqCns6s",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 17549,
      "stale": false,
      "store": "jumia",
@@ -582,7 +582,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/washing-machine-11kg-hwm110-526s8-black-11-kg-hwm110-526s8-black/N72111925V/p/?o=b5218ac8d648adce&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 13750,
      "stale": false,
      "store": "noon",
@@ -592,7 +592,7 @@
      "affiliate_url": "https://jmia.io/BHqDSwn",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 14499,
      "stale": false,
      "store": "jumia",
@@ -614,8 +614,8 @@
      "affiliate_url": "https://jmia.io/O0aUhEm",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 8011,
+     "last_checked": "2026-12-09",
+     "price": 8088,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/philips-essential-airfryer-xl-6.2-liters-2000-watts-black-hd927090-134004202.html"
@@ -632,7 +632,7 @@
    ],
    "spec": "2000 وات • شاشة ديجيتال • تقنية RapidAir",
    "verdict": "wait",
-   "verdict_reason": "جوميا أرخص سعر حالي 8,011 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 8,088 جنيه"
   },
   {
    "category": "kitchen",
@@ -667,7 +667,7 @@
   },
   {
    "category": "heaters",
-   "drop": false,
+   "drop": true,
    "id": "olympic-heater-mech",
    "image": "https://egy.homzmart.net/catalog/product/r/t/rt-175236.jpg",
    "name": "سخان أوليمبيك هيرو — كهرباء 50 لتر، OYE05061WN",
@@ -676,7 +676,7 @@
      "affiliate_url": "https://jmia.io/2EjZ0dn",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 4799,
      "stale": false,
      "store": "jumia",
@@ -686,16 +686,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/olympic-hero-50-l-electric-water-heater-oye05061wn-945105411/ZCB9158241D435AC328CCZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 4532.27,
+     "last_checked": "2026-12-09",
+     "price": 4286,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/olympic-hero-50-l-electric-water-heater-oye05061wn-945105411/ZCB9158241D435AC328CCZ/p/"
+     "url": "https://www.noon.com/egypt-en/olympic-hero-50-l-electric-water-heater-oye05061wn-945105411/ZCB9158241D435AC328CCZ/p/",
+     "old_price": 4699
     },
     {
      "affiliate_url": null,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 4299,
      "stale": false,
      "store": "raneen",
@@ -703,8 +704,8 @@
     }
    ],
    "spec": "ميكانيكي • 1500 وات • أبيض",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 3,999 لـ 4,299 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 4,299 لـ 4,286 — وفّرت 13 جنيه"
   },
   {
    "category": "heaters",
@@ -717,7 +718,7 @@
      "affiliate_url": "https://jmia.io/GGbYAes",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 4950,
      "stale": false,
      "store": "jumia",
@@ -727,7 +728,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/olympic-electric-hero-turbo-digital-electric-water-heater-50-liters-white-945105437/Z431F3AB03709D9DE5B84Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-09",
      "price": 4800,
      "stale": false,
      "store": "noon",
