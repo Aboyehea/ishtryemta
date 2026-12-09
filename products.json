@@ -17842,11 +17842,12 @@
           "affiliate_url": "https://www.noon.com/egypt-en/electric-kettle-1-7-l-2200-w-wk300-red-black/N20428114A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-09",
           "price": 3599,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/electric-kettle-1-7-l-2200-w-wk300-red-black/N20428114A/p/"
+          "url": "https://www.noon.com/egypt-en/electric-kettle-1-7-l-2200-w-wk300-red-black/N20428114A/p/",
+          "old_price": 3900
         }
       ],
       "spec": "WK300",
@@ -17855,7 +17856,7 @@
     },
     {
       "category": "power-banks",
-      "drop": false,
+      "drop": true,
       "id": "20000-mah-kigo-power-bank-portable-charger-simultaneous-char",
       "image": "https://f.nooncdn.com/p/pzsku/Z4A5F7432405D4F710C9EZ/45/_/1790172174/4e5ceb8a-3529-4096-8b76-13ce818452d6.jpg",
       "name": "باور بانك كيجو — أسود • 20000 مللي أمبير",
@@ -17865,16 +17866,17 @@
           "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-kigo-power-bank-portable-charger-simultaneous-charging-for-smartphones-tablets-gaming-devices-bluetooth-more-compact-travel-friendly-design-for-on-the-go-power-anywhere-black/N43864681A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 899,
+          "last_checked": "2026-12-09",
+          "price": 849,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/20000-mah-kigo-power-bank-portable-charger-simultaneous-charging-for-smartphones-tablets-gaming-devices-bluetooth-more-compact-travel-friendly-design-for-on-the-go-power-anywhere-black/N43864681A/p/"
+          "url": "https://www.noon.com/egypt-en/20000-mah-kigo-power-bank-portable-charger-simultaneous-charging-for-smartphones-tablets-gaming-devices-bluetooth-more-compact-travel-friendly-design-for-on-the-go-power-anywhere-black/N43864681A/p/",
+          "old_price": 1999
         }
       ],
       "spec": "شحن محمول",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 899 جنيه."
+      "verdict_reason": "نزل من 899 لـ 849 — وفّرت 50 جنيه"
     },
     {
       "category": "power-banks",
@@ -17888,16 +17890,17 @@
           "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-ugreen-20000mah-20w-two-way-fast-charging-power-bank-grey/N70133647V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 1170,
+          "last_checked": "2026-12-09",
+          "price": 999,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/20000-mah-ugreen-20000mah-20w-two-way-fast-charging-power-bank-grey/N70133647V/p/"
+          "url": "https://www.noon.com/egypt-en/20000-mah-ugreen-20000mah-20w-two-way-fast-charging-power-bank-grey/N70133647V/p/",
+          "old_price": 1899
         }
       ],
       "spec": "شحن محمول",
       "verdict": "buy",
-      "verdict_reason": "نزل من 1,199 لـ 1,170 — وفّرت 29 جنيه"
+      "verdict_reason": "نزل من 1,170 لـ 999 — وفّرت 171 جنيه"
     },
     {
       "category": "power-banks",
@@ -17910,7 +17913,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-power-bank-30w-2type-c-1-usb-a-battery-pack-fast-charging-portable-charger-safe-certificate-led-display-portable-size-compatible-with-iphone-18-pro-iphone-18-pro-max-iphone-duo-ipad-iphone-16-galaxy-s25-s24-ultra-airpods-20000mah-30w/N70193451V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-09",
           "price": 1599,
           "stale": false,
           "store": "noon",
@@ -17932,8 +17935,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-zolo-power-bank-20-000mah-22-5w-max-portable-charger-usb-c-in-and-out-fast-charging-battery-pack-slim-travel-essential-phone-power-bank-for-iphone-17-16-15-series-ipad-macbook-air-galaxy-and-more-black/N70249570V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 1580.84,
+          "last_checked": "2026-12-09",
+          "price": 1399,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/20000-mah-zolo-power-bank-20-000mah-22-5w-max-portable-charger-usb-c-in-and-out-fast-charging-battery-pack-slim-travel-essential-phone-power-bank-for-iphone-17-16-15-series-ipad-macbook-air-galaxy-and-more-black/N70249570V/p/"
@@ -17941,7 +17944,7 @@
       ],
       "spec": "شحن محمول",
       "verdict": "buy",
-      "verdict_reason": "نزل من 1,710 لـ 1,580.84 — وفّرت 129.16 جنيه"
+      "verdict_reason": "نزل من 1,580.84 لـ 1,399 — وفّرت 181.84 جنيه"
     },
     {
       "category": "power-banks",
@@ -17955,16 +17958,17 @@
           "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-anker-zolo-power-bank-45w-max-fast-charging-20-000mah-battery-pack-with-dual-built-in-cables-1-usb-c-and-1-usb-a-port-for-iphone-18-17-16-15-series-samsung-macbook-ipad-and-more-blue-blue/N70246520V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 1838,
+          "last_checked": "2026-12-09",
+          "price": 1867.25,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/20000-mah-anker-zolo-power-bank-45w-max-fast-charging-20-000mah-battery-pack-with-dual-built-in-cables-1-usb-c-and-1-usb-a-port-for-iphone-18-17-16-15-series-samsung-macbook-ipad-and-more-blue-blue/N70246520V/p/"
+          "url": "https://www.noon.com/egypt-en/20000-mah-anker-zolo-power-bank-45w-max-fast-charging-20-000mah-battery-pack-with-dual-built-in-cables-1-usb-c-and-1-usb-a-port-for-iphone-18-17-16-15-series-samsung-macbook-ipad-and-more-blue-blue/N70246520V/p/",
+          "old_price": 2299
         }
       ],
       "spec": "كابل مدمج",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 1,838 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 1,867.25 جنيه."
     },
     {
       "category": "power-banks",
@@ -19825,8 +19829,8 @@
           "url": "https://www.jumia.com.eg/samsung-galaxy-s26-fe-8gb-512gb-mobile-phone-graphite-135051570.html"
         },
         {
-          "affiliate_url": null,
-          "custom_link_todo": true,
+          "affiliate_url": "https://www.noon.com/egypt-en/galaxy-s26-fe-ai-dual-sim-5g-graphite-8gb-ram-512gb-middle-east-version/N70408645V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "custom_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-09",
           "price": 45850.7,
@@ -19857,8 +19861,8 @@
           "url": "https://www.jumia.com.eg/xiaomi-redmi-note-17-pro-dual-sim-5g-8gb-256gb-black-free-buds-8-active-band-11-active-135346442.html"
         },
         {
-          "affiliate_url": null,
-          "custom_link_todo": true,
+          "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-17-pro-dual-sim-5g-black-8gb-ram-256gb-with-free-buds-8-and-band-11-active-color-of-gifts-may-vary-middle-east-version/N72908373V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "custom_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-09",
           "price": 26000,
@@ -19889,8 +19893,8 @@
           "url": "https://www.jumia.com.eg/xiaomi-redmi-note-17-dual-sim-4g-8gb-256gb-black-135351388.html"
         },
         {
-          "affiliate_url": null,
-          "custom_link_todo": true,
+          "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-note-dual-sim-black-8gb-ram-256gb-4g-middle-east-version/N72642772V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "custom_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-09",
           "price": 16349.8,
@@ -19901,7 +19905,7 @@
       ],
       "spec": "شاشة 6.99 بوصة AMOLED 120Hz • معالج Snapdragon 6s 4G Gen 2 • كاميرا 50 ميجابكسل • بطارية 7700 مللي أمبير شحن سريع 45 وات • مقاومة IP65 • أندرويد 16",
       "verdict": "buy",
-      "verdict_reason": "أرخص سعر دلوقتي 16,195 جنيه على جوميا — أقل من سعره المعلن 19,580 جنيه (خصم 17%)، ونون بتبيعه بـ 16,349.80 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 16,349.80 جنيه — ومعاه هدية سماعة Buds 8 وسوار Band 11."
     },
     {
       "category": "heaters",
@@ -19921,8 +19925,8 @@
           "url": "https://www.jumia.com.eg/ar/ariston-rubis-pro-electric-water-heater-80-liters-vertical-installation-white-model-rubis-pro-80-v-eg-135460658.html"
         },
         {
-          "affiliate_url": null,
-          "custom_link_todo": true,
+          "affiliate_url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-80-liters-rubis-pro-80-v-eg-rubis-pro-80-v-eg-white/N70152387V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "custom_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-09",
           "price": 4710,
@@ -19933,7 +19937,7 @@
       ],
       "spec": "سعة 80 لتر • قدرة 1500 وات • تركيب رأسي • ضمان 5 سنوات • موديل RUBIS PRO 80 V EG",
       "verdict": "buy",
-      "verdict_reason": "أرخص سعر دلوقتي 4,699 جنيه على جوميا — أقل من سعره المعلن 10,000 جنيه (خصم 53%)، ونون بتبيعه بـ 4,710 جنيه وباقي 5 بس."
+      "verdict_reason": "أقل سعر متاح على نون 4,710 جنيه — أقل من سعره المشطوب 6,750 جنيه (خصم 30%)، وباقي 5 بس."
     },
     {
       "category": "power-banks",
@@ -19953,8 +19957,8 @@
           "url": "https://www.jumia.com.eg/earldom-power-bank-10000mah-120w-super-charge-with-built-in-cables-et-pd71-grey-135233345.html"
         },
         {
-          "affiliate_url": null,
-          "custom_link_todo": true,
+          "affiliate_url": "https://www.noon.com/egypt-en/earldom-et-pd71-power-bank-10000mah-120w-fast-charging-built-in-cables-grey/ZBA7969821E6E62984EE8Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "custom_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-09",
           "price": 1115,
@@ -19964,8 +19968,8 @@
         }
       ],
       "spec": "سعة 10000 مللي أمبير • شحن سريع 120 وات • كابلات مدمجة USB-C و8-Pin • شاشة LED رقمية • بروتوكولات PD 3.0 وQC 4+",
-      "verdict": "buy",
-      "verdict_reason": "أرخص سعر دلوقتي 999 جنيه على جوميا — أقل من سعره المعلن 1,450 جنيه (خصم 31%)، ونون بتبيعه بـ 1,115 جنيه وباقي 5 بس."
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 999 لـ 1,115 — استنى نزول"
     }
   ]
 }

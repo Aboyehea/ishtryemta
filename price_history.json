@@ -143,12 +143,20 @@
     {
       "date": "2026-12-05",
       "lowest": 1838
+    },
+    {
+      "date": "2026-12-09",
+      "lowest": 1867.25
     }
   ],
   "20000-mah-kigo-power-bank-portable-charger-simultaneous-char": [
     {
       "date": "2026-12-05",
       "lowest": 899
+    },
+    {
+      "date": "2026-12-09",
+      "lowest": 849
     }
   ],
   "20000-mah-nexode-20000mah-130w-power-bank-fast-charger-porta": [
@@ -183,6 +191,10 @@
     {
       "date": "2026-12-08",
       "lowest": 1170
+    },
+    {
+      "date": "2026-12-09",
+      "lowest": 999
     }
   ],
   "20000-mah-zolo-power-bank-20-000mah-22-5w-max-portable-charg": [
@@ -193,6 +205,10 @@
     {
       "date": "2026-12-06",
       "lowest": 1580.84
+    },
+    {
+      "date": "2026-12-09",
+      "lowest": 1399
     }
   ],
   "20000-mah-zolo-power-bank-20-000mah-30w-max-fast-portable-ch": [
