@@ -7400,7 +7400,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-night-pulse-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70379182V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "old_price": 14199,
      "price": 9799.0,
      "stale": false,
@@ -7423,7 +7423,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-silver-dancer-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70379184V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "old_price": 14199,
      "price": 9799.0,
      "stale": false,
@@ -7446,7 +7446,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hot-60i-dual-sim-meadow-green-6-6gb-ram-128gb-4g-middle-east-version/N70204493V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "old_price": 13999,
      "price": 10199.0,
      "stale": false,
@@ -7469,7 +7469,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-silver-dancer-12gb-6-6-ram-128gb-4g-lte-middle-east-version/N70380850V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "old_price": 16699,
      "price": 11499.0,
      "stale": false,
@@ -7483,7 +7483,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "infinix-note-edge-5g-16gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZE0AD0EBF05EE85813978Z/45/_/1779706540/2f049319-215a-4197-9260-365809f19baa.jpg",
    "name": "إنفينكس نوت إيدج (5G) — 16 جيجا رام + 256 جيجا — أسود",
@@ -7492,9 +7492,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/note-edge-ai-dual-sim-shadow-black-16gb-8-8-ram-256gb-5g-middle-east-version/N70278015V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "old_price": 16999,
-     "price": 15370.0,
+     "price": 15150,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/note-edge-ai-dual-sim-shadow-black-16gb-8-8-ram-256gb-5g-middle-east-version/N70278015V/p/"
@@ -7502,11 +7502,11 @@
    ],
    "spec": "شريحتين • 5G • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 15,370 جنيه."
+   "verdict_reason": "نزل من 15,370.0 لـ 15,150 — وفّرت 220 جنيه"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "infinix-note-60-5g-16gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z08EF2F09847714668770Z/45/_/1779705249/918a0e6d-00fc-4523-af00-43df7a7cc397.jpg",
    "name": "إنفينكس نوت 60 (5G) — 16 جيجا رام + 256 جيجا — أسود",
@@ -7515,9 +7515,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/note-60-ai-dual-sim-midnight-black-16gb-8-8-ram-256gb-5g-middle-east-version/N70371028V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "old_price": 20999,
-     "price": 18999.0,
+     "price": 18699,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/note-60-ai-dual-sim-midnight-black-16gb-8-8-ram-256gb-5g-middle-east-version/N70371028V/p/"
@@ -7525,7 +7525,7 @@
    ],
    "spec": "شريحتين • 5G • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 18,999 جنيه."
+   "verdict_reason": "نزل من 18,999.0 لـ 18,699 — وفّرت 300 جنيه"
   },
   {
    "category": "phones",
