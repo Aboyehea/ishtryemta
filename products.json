@@ -10667,7 +10667,7 @@
    "drop": false,
    "id": "zanussi-5-burner-gas-cooker-full-safety-features",
    "image": "https://f.nooncdn.com/p/pzsku/Z297B07C32D4A6936268BZ/45/_/1785270863/e27227aa-960f-4c05-b4ca-d84302a2ddd8.jpg",
-   "last_checked": "2026-12-08",
+   "last_checked": "2026-12-10",
    "name": "بوتاجاز زانوسي كول ماكس غاز 5 شعلة ZCG94396XB — فضي",
    "retailers": [
     {
@@ -10691,7 +10691,7 @@
    "drop": false,
    "id": "series-6-gas-range-cooker-stainless-steel",
    "image": "https://f.nooncdn.com/p/pzsku/ZB835FD199856013DB002Z/45/_/1779705011/b1645121-b27f-4459-9ae1-4cca7adb805a.jpg",
-   "last_checked": "2026-12-08",
+   "last_checked": "2026-12-10",
    "name": "بوتاجاز بوش سيريس 6 غاز ستانلس ستيل HGP3I8W50S",
    "retailers": [
     {
@@ -10714,7 +10714,7 @@
    "drop": false,
    "id": "series-8-gas-range-cooker-hjy5g7v61s-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZA9317312064B6378FE2FZ/45/_/1779715019/47e89b8b-d0e5-4d59-bbd5-358349185fca.jpg",
-   "last_checked": "2026-12-08",
+   "last_checked": "2026-12-10",
    "name": "بوتاجاز بوش سيريس 8 غاز HJY5G7V61S — أسود",
    "retailers": [
     {
@@ -10735,19 +10735,19 @@
   },
   {
    "category": "heaters",
-   "drop": true,
+   "drop": false,
    "id": "electric-water-heater-relax-30-liter-ewh-relax",
    "image": "https://f.nooncdn.com/p/pzsku/Z7B103C7416D7C3E1953AZ/45/_/1778748219/9684e325-5163-4b04-b4a6-9b3bc00d7619.jpg",
-   "last_checked": "2026-12-08",
+   "last_checked": "2026-12-10",
    "name": "سخان فريش ريلاكس كهرباء 30 لتر — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/electric-water-heater-relax-30-liter-ewh-relax-30l-white/N46494496A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "old_price": 3299,
-     "price": 2899.0,
+     "price": 3016.35,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/electric-water-heater-relax-30-liter-ewh-relax-30l-white/N46494496A/p/"
@@ -10755,14 +10755,14 @@
    ],
    "spec": "سخان كهرباء • 30 لتر • أبيض",
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,001.35 لـ 2,899 — وفّرت 102.35 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 3,016.35 جنيه."
   },
   {
    "category": "heaters",
    "drop": false,
    "id": "electric-water-heater-relax-40-liter-white",
    "image": "https://f.nooncdn.com/p/pzsku/Z20278FED21C2DCE1E25DZ/45/1753521036/3c3310e7-05ba-4454-a411-34a000b32a17.jpg",
-   "last_checked": "2026-12-08",
+   "last_checked": "2026-12-10",
    "name": "سخان فريش ريلاكس كهرباء 40 لتر — أبيض",
    "retailers": [
     {
@@ -10785,7 +10785,7 @@
    "drop": false,
    "id": "electric-water-heater-50l-white",
    "image": "https://f.nooncdn.com/p/pzsku/ZCBE4CCFF90A7F878DF39Z/45/_/1778748164/b3fe9107-fa07-41f6-85e5-d05447e9611a.jpg",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-10",
    "name": "سخان كهرباء 50 لتر — أبيض",
    "retailers": [
     {
