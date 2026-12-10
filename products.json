@@ -7130,7 +7130,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c100-dual-sim-glory-white-6gb-128gb-middle-east-version-4g-with-free-buds-t200-lite/N70543685V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "price": 14499.0,
      "stale": false,
      "store": "noon",
@@ -7152,7 +7152,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c85-dual-sim-4g-swan-black-8gb-ram-256gb-international-version/N70278166V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "price": 15199.0,
      "stale": false,
      "store": "noon",
@@ -7174,7 +7174,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c85-dual-sim-4g-kingfisher-blue-8gb-ram-256gb-international-version/N70278167V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "price": 15194.0,
      "stale": false,
      "store": "noon",
@@ -7196,7 +7196,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "price": 16900.0,
      "stale": false,
      "store": "noon",
@@ -7209,7 +7209,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "realme-c100-4g-8gb-256gb-white",
    "image": "https://f.nooncdn.com/p/pzsku/ZC019FABA89366A8665B3Z/45/_/1790680779/93fe18bd-0913-472c-9a59-aad17fa36899.jpg",
    "name": "ريلمي C100 (4G) — 8 جيجا رام + 256 جيجا — أبيض",
@@ -7218,8 +7218,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c100-dual-sim-glory-white-8gb-256gb-4g-middle-east-version/N70543675V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 16909.0,
+     "last_checked": "2026-12-10",
+     "price": 16889,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c100-dual-sim-glory-white-8gb-256gb-4g-middle-east-version/N70543675V/p/"
@@ -7227,7 +7227,7 @@
    ],
    "spec": "شريحتين • 4G • أبيض",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 16,909 جنيه."
+   "verdict_reason": "نزل من 16,909 لـ 16,889 — وفّرت 20 جنيه"
   },
   {
    "category": "phones",
@@ -7240,8 +7240,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/16-dual-sim-8gb-256gb-air-black-5g-middle-east-version/N70377921V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 22137.0,
+     "last_checked": "2026-12-10",
+     "price": 22826,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/16-dual-sim-8gb-256gb-air-black-5g-middle-east-version/N70377921V/p/"
@@ -7249,7 +7249,7 @@
    ],
    "spec": "شريحتين • 5G • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 22,137 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 22,826 جنيه."
   },
   {
    "category": "phones",
