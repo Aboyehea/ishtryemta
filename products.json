@@ -16028,7 +16028,8 @@
       "spec": "WI-AI002",
       "verdict": "buy",
       "verdict_reason": "أقل سعر متاح على نون 3,214 جنيه.",
-      "old_price": 4500
+      "old_price": 4500,
+      "last_checked": "2026-12-10"
     },
     {
       "category": "car",
@@ -16050,7 +16051,8 @@
       ],
       "spec": "OR-DVC602",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 3,499 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 3,499 جنيه.",
+      "last_checked": "2026-12-10"
     },
     {
       "category": "car",
@@ -16096,11 +16098,12 @@
       "spec": "HPW1200",
       "verdict": "buy",
       "verdict_reason": "نزل من 8,747 لـ 8,403 — وفّرت 344 جنيه",
-      "old_price": 9664
+      "old_price": 9664,
+      "last_checked": "2026-12-10"
     },
     {
       "category": "car",
-      "drop": false,
+      "drop": true,
       "id": "rear-mirror-camera-1080p-full-hd-smart-rearview-mirror-for-c",
       "image": "https://f.nooncdn.com/p/pzsku/Z3481DF5B31E2504995D4Z/45/_/1695818966/ff188fc4-0250-401a-9e48-60230acc3cac.jpg",
       "name": "داش كام — رؤية ليلية",
@@ -16110,7 +16113,7 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-07",
-          "price": 1197,
+          "price": 1078,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/rear-mirror-camera-1080p-full-hd-smart-rearview-mirror-for-cars-trucks-front-and-rear-view-dual-cameras-night-vision-parking-assistance/Z3481DF5B31E2504995D4Z/p/"
@@ -16129,11 +16132,12 @@
       ],
       "spec": "إكسسوارات سيارات",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 1,197 جنيه."
+      "verdict_reason": "نزل من 1,197 لـ 1,078 — وفّرت 119 جنيه",
+      "last_checked": "2026-12-10"
     },
     {
       "category": "car",
-      "drop": false,
+      "drop": true,
       "id": "dash-cam-vehicle-dvr-video-recorder-4-cameras-for-cars-black",
       "image": "https://f.nooncdn.com/p/pzsku/ZB7882EC45805CD7DABD8Z/45/_/1795647180/4966494c-c9af-441a-9f78-55f373b44baf.jpg",
       "name": "داش كام — أسود • رؤية ليلية",
@@ -16141,18 +16145,19 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/dash-cam-vehicle-dvr-video-recorder-4-cameras-for-cars-black-box-front-rear-internal-night-vision-loop-recording/ZB7882EC45805CD7DABD8Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
-          "in_stock": false,
+          "in_stock": true,
           "last_checked": "2026-12-09",
           "old_price": 3000,
-          "price": 1999,
+          "price": 1750,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/dash-cam-vehicle-dvr-video-recorder-4-cameras-for-cars-black-box-front-rear-internal-night-vision-loop-recording/ZB7882EC45805CD7DABD8Z/p/"
         }
       ],
       "spec": "إكسسوارات سيارات",
-      "verdict": "wait",
-      "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 1,999 لـ 1,750 — وفّرت 249 جنيه",
+      "last_checked": "2026-12-10"
     },
     {
       "category": "car",
