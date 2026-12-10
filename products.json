@@ -13881,7 +13881,7 @@
   },
   {
    "category": "baby",
-   "drop": false,
+   "drop": true,
    "id": "diaper-pants-size-5-12-18-kg-70-diapers",
    "image": "https://f.nooncdn.com/p/pzsku/ZC5AD9AE360759E607C55Z/45/_/1772529602/7dc3f019-321a-4f7f-be65-48b8716d07db.jpg",
    "name": "حفاضات أطفال بانتس مقاس 5 (12-18 كجم) — 70 قطعة",
@@ -13890,8 +13890,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/diaper-pants-size-5-12-18-kg-70-diapers/N53377911A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 527.6,
+     "last_checked": "2026-12-10",
+     "price": 522.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/diaper-pants-size-5-12-18-kg-70-diapers/N53377911A/p/"
@@ -13899,7 +13899,7 @@
    ],
    "spec": "حفاضات بانتس • مقاس 5 • 70 قطعة",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 527.6 جنيه."
+   "verdict_reason": "نزل من 527.6 لـ 522.95 — وفّرت 4.65 جنيه"
   },
   {
    "category": "shoes",
