@@ -8609,7 +8609,7 @@
   },
   {
    "category": "laptops",
-   "drop": false,
+   "drop": true,
    "id": "asus-tuf-gaming-16-fx610jh-core-i5-14450hx-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z804DCD93E1B119608EA7Z/45/_/1794447744/318a4219-c832-4277-9fa4-5e1dc8bc0b29.jpg",
    "name": "أسوس لابتوب جيمنج تاف 16 FX610JH — Core i5-14450HX • 16GB • 512GB SSD",
@@ -8618,8 +8618,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/asus-tuf-gaming-16-fx610jh-tu655w-gaming-laptop-intel-core-i5-14450hx-512gb-ssd-16gb-ram-ddr5-5600-nvidia-geforce-rtx-5050-8gb-gddr7-16-inch-fhd-1920-x-1200-wuxga-ips-level-144hz-win11-jaeger-gray-english-jaeger-gray/N72920749V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 76899.0,
+     "last_checked": "2026-12-10",
+     "price": 74367,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/asus-tuf-gaming-16-fx610jh-tu655w-gaming-laptop-intel-core-i5-14450hx-512gb-ssd-16gb-ram-ddr5-5600-nvidia-geforce-rtx-5050-8gb-gddr7-16-inch-fhd-1920-x-1200-wuxga-ips-level-144hz-win11-jaeger-gray-english-jaeger-gray/N72920749V/p/"
@@ -8627,11 +8627,11 @@
    ],
    "spec": "شاشة 16 بوصة • كارت RTX 5050 • 16GB رام • 512GB تخزين",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 76,899 جنيه."
+   "verdict_reason": "نزل من 76,899 لـ 74,367 — وفّرت 2,532 جنيه"
   },
   {
    "category": "laptops",
-   "drop": false,
+   "drop": true,
    "id": "asus-tuf-fx608jhi-core-i7-14650hx-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZE59DC55CAAC27794C5EBZ/45/_/1794447680/1f9f13e0-5824-4220-b246-088d0e50f663.jpg",
    "name": "أسوس لابتوب جيمنج تاف FX608JHI — Core i7-14650HX • 16GB • 512GB SSD",
@@ -8640,16 +8640,16 @@
      "affiliate_url": "https://www.noon.com/egypt-en/asus-tuf-fx608jhi-tu657w-gaming-f16-gaming-laptop-intel-core-i7-14650hx-512gb-ssd-16gb-ddr5-ram-nvidia-geforce-rtx-5050-gddr7-8gb-16-inch-fhd-1920-x-1200-wuxga-ips-level-anti-glare-display-144hz-windows-11-jaeger-gray-jaeger-gray/N72920714V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 83888,
+     "last_checked": "2026-12-10",
+     "price": 80849,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/asus-tuf-fx608jhi-tu657w-gaming-f16-gaming-laptop-intel-core-i7-14650hx-512gb-ssd-16gb-ddr5-ram-nvidia-geforce-rtx-5050-gddr7-8gb-16-inch-fhd-1920-x-1200-wuxga-ips-level-anti-glare-display-144hz-windows-11-jaeger-gray-jaeger-gray/N72920714V/p/"
     }
    ],
    "spec": "شاشة 16 بوصة • كارت RTX 5050 • 16GB رام • 512GB تخزين",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 78,980 لـ 83,888 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 83,888 لـ 80,849 — وفّرت 3,039 جنيه"
   },
   {
    "category": "laptops",
@@ -8662,7 +8662,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-tuf-f16-gaming-laptop-with-16-inch-full-hd-1920x1080-display-core-i7-14650hx-processor-16gb-ram-ddr5-512gb-ssd-8gb-nvidia-geforce-rtx-5050-graphics-windows-11-english-arabic-black/N70304941V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "price": 84999.0,
      "stale": false,
      "store": "noon",
@@ -8675,7 +8675,7 @@
   },
   {
    "category": "laptops",
-   "drop": true,
+   "drop": false,
    "id": "asus-tuf-gaming-f16-fx608jmi-core-i7-14650hx-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZE5791DCDD29E2C0B9176Z/45/_/1782992374/a4fdb289-c71b-4ba0-9e88-b6cbdaf73bc2.jpg",
    "name": "أسوس لابتوب جيمنج تاف F16 FX608JMI — Core i7-14650HX • 16GB • 512GB SSD",
@@ -8684,8 +8684,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-tuf-gaming-f16-fx608jmi-tu657w-gaming-laptop-intel-core-i7-14650hx-512gb-ssd-16gb-ram-16-inch-nvidia-geforce-rtx-5060-8gb-gddr6-windows-11-english-arabic-jaeger-gray/N70384391V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 87777,
+     "last_checked": "2026-12-10",
+     "price": 87888,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/upgraded-version-tuf-gaming-f16-fx608jmi-tu657w-gaming-laptop-intel-core-i7-14650hx-512gb-ssd-16gb-ram-16-inch-nvidia-geforce-rtx-5060-8gb-gddr6-windows-11-english-arabic-jaeger-gray/N70384391V/p/"
@@ -8693,11 +8693,11 @@
    ],
    "spec": "شاشة 16 بوصة • كارت RTX 5060 • 16GB رام • 512GB تخزين",
    "verdict": "buy",
-   "verdict_reason": "نزل من 87,999 لـ 87,777 — وفّرت 222 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 87,888 جنيه."
   },
   {
    "category": "laptops",
-   "drop": false,
+   "drop": true,
    "id": "asus-tuf-gaming-f16-fx608jhi-core-i7-14650hx-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z38E646EE40A4EFFC21CCZ/45/_/1782992375/8421f539-7a55-4944-9010-2eb01ed03afa.jpg",
    "name": "أسوس لابتوب جيمنج تاف F16 FX608JHI — Core i7-14650HX • 16GB • 512GB SSD",
@@ -8706,8 +8706,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-tuf-gaming-f16-fx608jhi-tu657wgaming-laptop-intel-core-i7-14650hx-512gb-ssd-16gb-ram-16-inch-wuxga-ips-nvidia-geforce-rtx-5050-8gb-gddr6-windows-11-english-arabic-jaeger-gray/N70384390V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 88000,
+     "last_checked": "2026-12-10",
+     "price": 79870,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/upgraded-version-tuf-gaming-f16-fx608jhi-tu657wgaming-laptop-intel-core-i7-14650hx-512gb-ssd-16gb-ram-16-inch-wuxga-ips-nvidia-geforce-rtx-5050-8gb-gddr6-windows-11-english-arabic-jaeger-gray/N70384390V/p/"
@@ -8715,11 +8715,11 @@
    ],
    "spec": "شاشة 16 بوصة • كارت RTX 5050 • 16GB رام • 512GB تخزين",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 88,000 جنيه"
+   "verdict_reason": "نزل من 88,000 لـ 79,870 — وفّرت 8,130 جنيه"
   },
   {
    "category": "laptops",
-   "drop": false,
+   "drop": true,
    "id": "asus-rog-strix-g16-g614ph-ryzen-9-8940hx-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z1246B7B2D1F9AF74EEB2Z/45/_/1795054218/b546fef8-07a3-4206-91ea-810f9b9a477a.jpg",
    "name": "أسوس لابتوب جيمنج روج ستريكس G16 G614PH — Ryzen 9 8940HX • 16GB • 512GB SSD",
@@ -8728,9 +8728,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/asus-rog-strix-g16-g614ph-rv659w-gaming-laptop-amd-ryzen-9-8940hx-16gb-ddr5-ram-512gb-nvme-ssd-nvidia-geforce-rtx-5050-8gb-gddr7-16-fhd-wuxga-1920x1200-165hz-100-srgb-ips-level-display-windows-11-home-eclipse-gray-90nr0kx7-m00740-english-eclipse-gray/N72964337V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-10",
      "old_price": 109449,
-     "price": 94299.0,
+     "price": 91901,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/asus-rog-strix-g16-g614ph-rv659w-gaming-laptop-amd-ryzen-9-8940hx-16gb-ddr5-ram-512gb-nvme-ssd-nvidia-geforce-rtx-5050-8gb-gddr7-16-fhd-wuxga-1920x1200-165hz-100-srgb-ips-level-display-windows-11-home-eclipse-gray-90nr0kx7-m00740-english-eclipse-gray/N72964337V/p/"
@@ -8738,7 +8738,7 @@
    ],
    "spec": "شاشة 16 بوصة • كارت RTX 5050 • 16GB رام • 512GB تخزين",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 94,299 جنيه."
+   "verdict_reason": "نزل من 94,299 لـ 91,901 — وفّرت 2,398 جنيه"
   },
   {
    "category": "laptops",

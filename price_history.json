@@ -771,6 +771,10 @@
   {
    "date": "2026-12-05",
    "lowest": 94299.0
+  },
+  {
+   "date": "2026-12-10",
+   "lowest": 91901
   }
  ],
  "asus-rog-strix-g16-g614pm-ryzen-9-8940hx-16gb-512gb": [
@@ -803,12 +807,20 @@
   {
    "date": "2026-12-05",
    "lowest": 83888
+  },
+  {
+   "date": "2026-12-10",
+   "lowest": 80849
   }
  ],
  "asus-tuf-gaming-16-fx610jh-core-i5-14450hx-16gb-512gb": [
   {
    "date": "2026-12-05",
    "lowest": 76899.0
+  },
+  {
+   "date": "2026-12-10",
+   "lowest": 74367
   }
  ],
  "asus-tuf-gaming-f16-fx607vjr-core-5-205h-8gb-512gb": [
@@ -845,6 +857,10 @@
   {
    "date": "2026-12-08",
    "lowest": 88000
+  },
+  {
+   "date": "2026-12-10",
+   "lowest": 79870
   }
  ],
  "asus-tuf-gaming-f16-fx608jmi-core-i7-14650hx-16gb-512gb": [
@@ -855,6 +871,10 @@
   {
    "date": "2026-12-08",
    "lowest": 87777
+  },
+  {
+   "date": "2026-12-10",
+   "lowest": 87888
   }
  ],
  "asus-vivobook-15-x1504ma-bq853w": [
