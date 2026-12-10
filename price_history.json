@@ -6710,6 +6710,10 @@
     {
       "date": "2026-12-08",
       "lowest": 19183.2
+    },
+    {
+      "date": "2026-12-10",
+      "lowest": 19104
     }
   ],
   "toshiba-washer-tw-t25bzu115mweg-10-5kg": [
@@ -7445,13 +7449,13 @@
   "samsung-galaxy-s26-ultra-5g-12gb-256gb-black": [
     {
       "date": "2026-12-10",
-      "lowest": 68748
+      "lowest": 72937
     }
   ],
   "samsung-galaxy-s26-plus-5g-12gb-256gb-sky-blue": [
     {
       "date": "2026-12-10",
-      "lowest": 63999
+      "lowest": 64000
     }
   ],
   "hisense-32-inch-32a4q-vidaa-smart-tv": [
@@ -7463,7 +7467,7 @@
   "xiaomi-redmi-17-5g-4gb-256gb-black": [
     {
       "date": "2026-12-10",
-      "lowest": 12736
+      "lowest": 13472.1
     }
   ],
   "itel-a100c-4g-2gb-64gb-titanium-gold": [
