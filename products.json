@@ -14297,8 +14297,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-digital-version-with-controller-new-model-2023/N70023443V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 50659.1,
+     "last_checked": "2026-12-10",
+     "price": 52914.7,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-digital-version-with-controller-new-model-2023/N70023443V/p/"
@@ -14306,8 +14306,8 @@
    ],
    "spec": "جهاز بلايستيشن 5 • نسخة رقمية • مع ذراع تحكم • موديل 2023",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 50,659.10 جنيه.",
-   "last_checked": "2026-12-09"
+   "verdict_reason": "طلع من 50,659.1 لـ 52,914.7",
+   "last_checked": "2026-12-10"
   },
   {
    "category": "gaming",
@@ -14334,7 +14334,7 @@
   },
   {
    "category": "gaming",
-   "drop": true,
+   "drop": false,
    "id": "playstation-5-uae-version-console-disc-version",
    "image": "https://f.nooncdn.com/p/pzsku/ZC5A84B518509B7D5726CZ/45/_/1780466889/b8f0a7ef-8fb7-4820-8e21-1bdb00b959fb.jpg",
    "name": "بلايستيشن 5 (نسخة الإمارات) مع مشغل أقراص وذراع تحكم — موديل 2023",
@@ -14343,8 +14343,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-disc-version-with-controller-new-model-2023/N70023437V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
-     "price": 53000,
+     "last_checked": "2026-12-10",
+     "price": 55000,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-disc-version-with-controller-new-model-2023/N70023437V/p/"
@@ -14352,12 +14352,12 @@
    ],
    "spec": "جهاز بلايستيشن 5 • مع مشغل أقراص • مع ذراع تحكم • موديل 2023",
    "verdict": "buy",
-   "verdict_reason": "نزل من 53,777.45 لـ 53,000 — وفّرت 777.45 جنيه",
-   "last_checked": "2026-12-09"
+   "verdict_reason": "طلع من 53,000 لـ 55,000",
+   "last_checked": "2026-12-10"
   },
   {
    "category": "gaming",
-   "drop": true,
+   "drop": false,
    "id": "playstation-5-disc-version-slim-console-with",
    "image": "https://f.nooncdn.com/p/pzsku/ZD18189D7AC45F5C2EE54Z/45/_/1780466819/7b46575e-f66a-4147-bcd7-0dc9bf21df1a.jpg",
    "name": "بلايستيشن 5 سليم مع مشغل أقراص وذراع تحكم (نسخة الإمارات)",
@@ -14366,8 +14366,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-disc-version-slim-console-with-controller-uae-version/N70022611V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 53000,
+     "last_checked": "2026-12-10",
+     "price": 55000,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-disc-version-slim-console-with-controller-uae-version/N70022611V/p/"
@@ -14375,7 +14375,8 @@
    ],
    "spec": "جهاز بلايستيشن 5 سليم • مع مشغل أقراص • مع ذراع تحكم",
    "verdict": "buy",
-   "verdict_reason": "نزل من 53,905.4 لـ 53,000 — وفّرت 905.4 جنيه"
+   "verdict_reason": "طلع من 53,000 لـ 55,000",
+   "last_checked": "2026-12-10"
   },
   {
    "category": "gaming",
