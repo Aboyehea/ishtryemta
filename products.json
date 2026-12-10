@@ -13614,8 +13614,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-gentle-exfoliating-radiance-glycolic-acid-toner-350ml/ZCF90116585B514D7D897Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 250,
+     "last_checked": "2026-12-10",
+     "price": 237.5,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/dermaelle-gentle-exfoliating-radiance-glycolic-acid-toner-350ml/ZCF90116585B514D7D897Z/p/",
@@ -13624,7 +13624,7 @@
    ],
    "spec": "تونر • جليكوليك أسيد • 350 مل",
    "verdict": "buy",
-   "verdict_reason": "نزل من 440 لـ 250 — وفّرت 190 جنيه"
+   "verdict_reason": "نزل من 250 لـ 237.5 — وفّرت 12.5 جنيه"
   },
   {
    "category": "baby",
@@ -13637,7 +13637,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/60-piece-diapers-newborn-size-1-2-5-kg/N53402432A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "old_price": 416,
      "price": 321,
      "stale": false,
@@ -13660,7 +13660,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/molfix-premium-o2-baby-diapers-jumbo-pack-newborn-size-1-58-pieces/Z8FE24137E97FF68FDAF6Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "old_price": 424.06,
      "price": 345,
      "stale": false,
@@ -13683,7 +13683,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mega-pack-of-60-xlarge-pants-diapers-size-6/ZDFA8B1122BD783E122C8Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "old_price": 566.27,
      "price": 450,
      "stale": false,
@@ -13706,7 +13706,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/baby-diapers-mega-pack-maxi-size-4-80-pieces/N44081635A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "old_price": 566.42,
      "price": 450,
      "stale": false,
@@ -13720,7 +13720,7 @@
   },
   {
    "category": "baby",
-   "drop": false,
+   "drop": true,
    "id": "80-piece-diapers-large-size-4-7-14-kg",
    "image": "https://f.nooncdn.com/p/pnsku/N53363119A/45/_/1792583593/c2218eef-2b00-41b3-a662-b6a61e2c31f3.jpg",
    "name": "حفاضات أطفال لارج مقاس 4 (7-14 كجم) — 80 قطعة",
@@ -13729,9 +13729,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/80-piece-diapers-large-size-4-7-14-kg/N53363119A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "old_price": 675,
-     "price": 453.1,
+     "price": 429.33,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/80-piece-diapers-large-size-4-7-14-kg/N53363119A/p/"
@@ -13739,7 +13739,7 @@
    ],
    "spec": "حفاضات • لارج مقاس 4 • 80 قطعة",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 453.1 جنيه"
+   "verdict_reason": "نزل من 453.1 لـ 429.33 — وفّرت 23.77 جنيه"
   },
   {
    "category": "baby",
