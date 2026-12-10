@@ -15881,7 +15881,8 @@
       ],
       "spec": "إكسسوارات سيارات",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 199 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 199 جنيه.",
+      "last_checked": "2026-12-10"
     },
     {
       "category": "car",
@@ -15904,7 +15905,8 @@
       ],
       "spec": "إكسسوارات سيارات",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 1,055 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 1,055 جنيه.",
+      "last_checked": "2026-12-10"
     },
     {
       "category": "car",
@@ -15927,7 +15929,8 @@
       ],
       "spec": "VC10",
       "verdict": "buy",
-      "verdict_reason": "نزل من 1,372 لـ 1,165 — وفّرت 207 جنيه"
+      "verdict_reason": "نزل من 1,372 لـ 1,165 — وفّرت 207 جنيه",
+      "last_checked": "2026-12-10"
     },
     {
       "category": "car",
@@ -15950,7 +15953,8 @@
       ],
       "spec": "إكسسوارات سيارات",
       "verdict": "wait",
-      "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+      "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
+      "last_checked": "2026-12-10"
     },
     {
       "category": "car",
@@ -15974,7 +15978,8 @@
       "spec": "VC15",
       "verdict": "buy",
       "verdict_reason": "نزل من 2,789 لـ 2,370 — وفّرت 419 جنيه",
-      "old_price": 4999
+      "old_price": 4999,
+      "last_checked": "2026-12-10"
     },
     {
       "category": "car",
@@ -15998,7 +16003,8 @@
       "spec": "إكسسوارات سيارات",
       "verdict": "buy",
       "verdict_reason": "أقل سعر متاح على نون 2,998 جنيه.",
-      "old_price": 10000
+      "old_price": 10000,
+      "last_checked": "2026-12-10"
     },
     {
       "category": "car",
