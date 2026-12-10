@@ -10828,7 +10828,7 @@
   },
   {
    "category": "heaters",
-   "drop": false,
+   "drop": true,
    "id": "vertical-electric-water-heater-with-titanshield",
    "image": "https://f.nooncdn.com/p/pzsku/Z344C8C64B09B1470DF42Z/45/_/1779791503/4615854c-ba7c-4bf7-8abd-d807ab3a636b.jpg",
    "last_checked": "2026-12-07",
@@ -10838,8 +10838,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/vertical-electric-water-heater-with-titanshield-anti-corrosion-enamel-and-copper-heating-element-rubis-pro-50-v-eg-white/N70152388V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 4090,
+     "last_checked": "2026-12-10",
+     "price": 4087.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/vertical-electric-water-heater-with-titanshield-anti-corrosion-enamel-and-copper-heating-element-rubis-pro-50-v-eg-white/N70152388V/p/"
@@ -10847,7 +10847,7 @@
    ],
    "spec": "سخان كهرباء عمودي • 50 لتر • طبقة تيتانشيلد ضد التآكل • عنصر نحاس • أبيض",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 4,090 جنيه."
+   "verdict_reason": "نزل من 4,090 لـ 4,087.95 — وفّرت 2.05 جنيه"
   },
   {
    "category": "heaters",
@@ -10861,8 +10861,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/ariston-andris-electric-water-heater-50-liters-white-rubis-pro-50-v-eg-rubis-pro-50-v-eg-white/N70154614V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 4098.95,
+     "last_checked": "2026-12-10",
+     "price": 4090,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/ariston-andris-electric-water-heater-50-liters-white-rubis-pro-50-v-eg-rubis-pro-50-v-eg-white/N70154614V/p/"
@@ -10870,7 +10870,7 @@
    ],
    "spec": "سخان كهرباء • 50 لتر • أبيض",
    "verdict": "buy",
-   "verdict_reason": "نزل من 4,120 لـ 4,098.95 — وفّرت 21.05 جنيه"
+   "verdict_reason": "نزل من 4,098.95 لـ 4,090 — وفّرت 8.95 جنيه"
   },
   {
    "category": "heaters",
@@ -10884,16 +10884,16 @@
      "affiliate_url": "https://www.noon.com/egypt-en/electric-water-heater-55l-white-rubis-pro-55-veg-white/N70257116V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 3999,
+     "last_checked": "2026-12-10",
+     "price": 4634.66,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/electric-water-heater-55l-white-rubis-pro-55-veg-white/N70257116V/p/"
     }
    ],
    "spec": "سخان كهرباء • 55 لتر • أبيض",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,999 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 3,999 لـ 4,634.66 — استنى نزول"
   },
   {
    "category": "heaters",
@@ -10920,7 +10920,7 @@
   },
   {
    "category": "heaters",
-   "drop": false,
+   "drop": true,
    "id": "ariston-water-heater-10-liter-natural-gas-speed",
    "image": "https://f.nooncdn.com/p/pzsku/ZDFAA285B099C0CE5A4AEZ/45/_/1779791352/089c131d-7817-41da-99e3-e87b6651e914.jpg",
    "last_checked": "2026-12-07",
@@ -10930,8 +10930,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-speed-evo-10-ng-speed-evo-10-ng-white/N70217514V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 6002,
+     "last_checked": "2026-12-10",
+     "price": 5890,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-speed-evo-10-ng-speed-evo-10-ng-white/N70217514V/p/"
@@ -10939,7 +10939,7 @@
    ],
    "spec": "سخان غاز طبيعي • 10 لتر • أبيض",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 6,002 جنيه."
+   "verdict_reason": "نزل من 6,002 لـ 5,890 — وفّرت 112 جنيه"
   },
   {
    "category": "heaters",
