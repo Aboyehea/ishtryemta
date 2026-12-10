@@ -1521,30 +1521,50 @@
   {
    "date": "2026-12-05",
    "lowest": 39499.0
+  },
+  {
+   "date": "2026-12-10",
+   "lowest": 37113
   }
  ],
  "dell-latitude-3450-core-i7-1335u-8gb-512gb": [
   {
    "date": "2026-12-05",
    "lowest": 49999.0
+  },
+  {
+   "date": "2026-12-10",
+   "lowest": 46034
   }
  ],
  "dell-latitude-5440-core-i5-1335u-8gb-256gb": [
   {
    "date": "2026-12-05",
    "lowest": 50499.0
+  },
+  {
+   "date": "2026-12-10",
+   "lowest": 46529
   }
  ],
  "dell-latitude-5440-core-i5-1335u-8gb-512gb": [
   {
    "date": "2026-12-05",
    "lowest": 51888.0
+  },
+  {
+   "date": "2026-12-10",
+   "lowest": 47519
   }
  ],
  "dell-pc14250-core-5-120u-8gb-512gb": [
   {
    "date": "2026-12-05",
    "lowest": 55499.0
+  },
+  {
+   "date": "2026-12-10",
+   "lowest": 51479
   }
  ],
  "dell-pro-14-pc14250-32gb-512gb": [
