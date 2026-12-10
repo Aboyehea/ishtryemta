@@ -14131,7 +14131,7 @@
   },
   {
    "category": "shoes",
-   "drop": false,
+   "drop": true,
    "id": "response-pace-running-shoes",
    "image": "https://f.nooncdn.com/p/pzsku/ZB60A240D9AEAF01AD73BZ/45/_/1771830485/26109f99-04de-40ce-a6e6-7faf235843b4.jpg",
    "name": "حذاء ريسبونس بيس للجري",
@@ -14140,9 +14140,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/response-pace-running-shoes/ZB60A240D9AEAF01AD73BZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "old_price": 4599,
-     "price": 2484,
+     "price": 2445,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/response-pace-running-shoes/ZB60A240D9AEAF01AD73BZ/p/"
@@ -14190,7 +14190,7 @@
    ],
    "spec": "حذاء جري",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,484 جنيه."
+   "verdict_reason": "نزل من 2,484 لـ 2,445 — وفّرت 39 جنيه"
   },
   {
    "category": "shoes",
