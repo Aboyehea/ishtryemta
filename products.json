@@ -13766,7 +13766,7 @@
   },
   {
    "category": "baby",
-   "drop": false,
+   "drop": true,
    "id": "64-piece-diapers-junior-size-6-16-kg",
    "image": "https://f.nooncdn.com/p/pnsku/N70043383V/45/_/1792583595/47151d2f-6987-48af-9874-44e791b57258.jpg",
    "name": "حفاضات أطفال جونيور مقاس 6 (16+ كجم) — 64 قطعة",
@@ -13775,9 +13775,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/64-piece-diapers-junior-size-6-16-kg/N70043383V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "old_price": 655,
-     "price": 481.7,
+     "price": 468.55,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/64-piece-diapers-junior-size-6-16-kg/N70043383V/p/"
@@ -13785,7 +13785,7 @@
    ],
    "spec": "حفاضات • جونيور مقاس 6 • 64 قطعة",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 481.7 جنيه."
+   "verdict_reason": "نزل من 481.7 لـ 468.55 — وفّرت 13.15 جنيه"
   },
   {
    "category": "baby",
@@ -13821,9 +13821,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mega-pack-of-76-midi-pants-diapers-size-3/Z2E7E107EB136EF0B45C1Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "old_price": 566.34,
-     "price": 479.95,
+     "price": 459.0,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/mega-pack-of-76-midi-pants-diapers-size-3/Z2E7E107EB136EF0B45C1Z/p/"
@@ -13831,11 +13831,11 @@
    ],
    "spec": "حفاضات بانتس • ميدي مقاس 3 • عبوة ميجا • 76 قطعة",
    "verdict": "buy",
-   "verdict_reason": "نزل من 491.15 لـ 479.95 — وفّرت 11.2 جنيه"
+   "verdict_reason": "نزل من 479.95 لـ 459 — وفّرت 20.95 جنيه"
   },
   {
    "category": "baby",
-   "drop": false,
+   "drop": true,
    "id": "mega-pack-of-66-junior-pants-diapers-size-5",
    "image": "https://f.nooncdn.com/p/pzsku/Z4E522406D5D5858476AAZ/45/_/1793289238/c7c3ef8a-118f-432b-8ee2-4ed9fe621c83.jpg",
    "name": "حفاضات أطفال بانتس جونيور مقاس 5 — 66 قطعة",
@@ -13844,9 +13844,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mega-pack-of-66-junior-pants-diapers-size-5/Z4E522406D5D5858476AAZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "old_price": 590.08,
-     "price": 504.25,
+     "price": 465.0,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/mega-pack-of-66-junior-pants-diapers-size-5/Z4E522406D5D5858476AAZ/p/"
@@ -13854,7 +13854,7 @@
    ],
    "spec": "حفاضات بانتس • جونيور مقاس 5 • عبوة ميجا • 66 قطعة",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 504.25 جنيه."
+   "verdict_reason": "نزل من 504.25 لـ 465 — وفّرت 39.25 جنيه"
   },
   {
    "category": "baby",
