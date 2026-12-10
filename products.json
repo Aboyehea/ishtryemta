@@ -14389,7 +14389,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-console-disc-version-with-controller-new-model-2023-international-version/N70038189V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "price": 59999,
      "stale": false,
      "store": "noon",
@@ -14411,7 +14411,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-console-disc-version-with-extra-black-controller/N70027875V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "price": 64999,
      "stale": false,
      "store": "noon",
@@ -14433,7 +14433,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-international-version-disc-dualsense-wireless-controller-double-pack/N70023291V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "price": 63999,
      "stale": false,
      "store": "noon",
@@ -14446,7 +14446,7 @@
   },
   {
    "category": "gaming",
-   "drop": true,
+   "drop": false,
    "id": "playstation-5-slim-console-international-version-2",
    "image": "https://f.nooncdn.com/p/pzsku/ZC16790565664993C16C6Z/45/_/1780467076/64f3c076-a87b-451e-8e59-6ac258f179cf.jpg",
    "name": "بلايستيشن 5 سليم (نسخة عالمية) مع مشغل أقراص وذراع تحكم — موديل 2023",
@@ -14455,8 +14455,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-disc-version-with-controller-new-model-2023/N70022609V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 52888,
+     "last_checked": "2026-12-10",
+     "price": 54000,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-disc-version-with-controller-new-model-2023/N70022609V/p/"
@@ -14464,7 +14464,7 @@
    ],
    "spec": "جهاز بلايستيشن 5 سليم • مع مشغل أقراص • مع ذراع تحكم • موديل 2023",
    "verdict": "buy",
-   "verdict_reason": "نزل من 54,000 لـ 52,888 — وفّرت 1,112 جنيه"
+   "verdict_reason": "طلع من 52,888 لـ 54,000"
   },
   {
    "category": "gaming",
@@ -14477,7 +14477,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-pro-international-version-console-with-controller/N70126156V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "price": 94000,
      "stale": false,
      "store": "noon",
@@ -14490,7 +14490,7 @@
   },
   {
    "category": "gaming",
-   "drop": true,
+   "drop": false,
    "id": "gaming-controller-for-xbox-360",
    "image": "https://f.nooncdn.com/p/pzsku/Z5CFD5E0D9BAA1F4C15BFZ/45/_/1779704375/ffe14e67-205e-4a5a-8119-62f1d34cc8d8.jpg",
    "name": "ذراع تحكم ألعاب لجهاز إكس بوكس 360",
@@ -14499,9 +14499,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/gaming-controller-for-xbox-360/N36193967A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "old_price": 446.5,
-     "price": 389.16,
+     "price": 403,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/gaming-controller-for-xbox-360/N36193967A/p/"
@@ -14509,7 +14509,7 @@
    ],
    "spec": "ذراع تحكم سلكي • إكس بوكس 360",
    "verdict": "buy",
-   "verdict_reason": "نزل من 390.16 لـ 389.16 — وفّرت 1 جنيه"
+   "verdict_reason": "طلع من 389.16 لـ 403"
   },
   {
    "category": "gaming",
