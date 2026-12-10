@@ -16462,7 +16462,8 @@
    ],
    "spec": "SK-3378",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,199 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 3,199 جنيه.",
+   "last_checked": "2026-12-10"
   },
   {
    "category": "home",
@@ -16485,11 +16486,12 @@
    ],
    "spec": "لاسلكي",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 4,849 لـ 5,390 — استنى نزول"
+   "verdict_reason": "السعر طلع من 4,849 لـ 5,390 — استنى نزول",
+   "last_checked": "2026-12-10"
   },
   {
    "category": "home",
-   "drop": false,
+   "drop": true,
    "id": "compact-power-cyclonic-bagless-canister-vacuum-cleaner-1-5-l",
    "image": "https://f.nooncdn.com/p/pzsku/Z342E8CCD3EE38EE6F450Z/45/_/1795741373/1b06d974-bd21-437f-952f-14ae47e46d47.jpg",
    "name": "مكنسة كهربائية TW3751EG — أسود • 750 وات • 1.5 لتر",
@@ -16499,8 +16501,8 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-09",
-     "old_price": 6999,
-     "price": 4999,
+     "old_price": 4999,
+     "price": 4980,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/compact-power-cyclonic-bagless-canister-vacuum-cleaner-1-5-l-with-parquet-and-crevice-nozzles-750-w-tw3751eg-black-blue/N70014588V/p/"
@@ -16508,7 +16510,8 @@
    ],
    "spec": "TW3751EG",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 4,999 جنيه."
+   "verdict_reason": "نزل من 4,999 لـ 4,980 — وفّرت 19 جنيه",
+   "last_checked": "2026-12-10"
   },
   {
    "category": "home",
@@ -16522,7 +16525,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-09",
-     "price": 6310.55,
+     "price": 6384.15,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/electric-canister-vacuum-1-3-l-2000-w-vc5420nntr-multicolour/N52064457A/p/"
@@ -16530,7 +16533,8 @@
    ],
    "spec": "VC5420NNTR",
    "verdict": "buy",
-   "verdict_reason": "نزل من 6,332.55 لـ 6,310.55 — وفّرت 22 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 6,384.15 جنيه",
+   "last_checked": "2026-12-10"
   },
   {
    "category": "home",
@@ -16542,7 +16546,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/bagless-canister-vacuum-cleaner-2-2-l-2000-w-mc-cl605k747-black/N53378958A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-09",
      "price": 8530,
      "stale": false,
@@ -16551,8 +16555,9 @@
     }
    ],
    "spec": "MC-CL605K747",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 8,530 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
+   "last_checked": "2026-12-10"
   },
   {
    "category": "home",
@@ -16574,7 +16579,8 @@
    ],
    "spec": "MC-CL605KE47",
    "verdict": "buy",
-   "verdict_reason": "نزل من 8,800 لـ 8,700 — وفّرت 100 جنيه"
+   "verdict_reason": "نزل من 8,800 لـ 8,700 — وفّرت 100 جنيه",
+   "last_checked": "2026-12-10"
   },
   {
    "category": "home",
