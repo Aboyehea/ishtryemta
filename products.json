@@ -10397,7 +10397,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/haier-split-air-conditioner-1-5-hp-cooling-and-heating-inverter-motor-hsu-12khqif-black/N70212067V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-10",
           "price": 27949,
           "stale": false,
           "store": "noon",
@@ -10406,7 +10406,8 @@
       ],
       "spec": "تكييف سبليت 1.5 حصان • انفرتر • بارد وساخن • أسود",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 27,949 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 27,949 جنيه.",
+      "last_checked": "2026-12-10"
     },
     {
       "category": "big",
@@ -10419,7 +10420,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/air-conditioner-mission-pro-cooling-only-1-5-msct-12cr-n-white/N70081053V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-10",
           "price": 29000,
           "stale": false,
           "store": "noon",
@@ -10428,7 +10429,8 @@
       ],
       "spec": "تكييف سبليت 1.5 حصان • تبريد فقط • أبيض",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 29,000 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 29,000 جنيه.",
+      "last_checked": "2026-12-10"
     },
     {
       "category": "big",
@@ -10441,7 +10443,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/cooling-only-split-mission-air-conditioner-2-25-hp-msc1t-18cr-white/N70047004V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-10",
           "price": 31499,
           "stale": false,
           "store": "noon",
@@ -10450,7 +10452,8 @@
       ],
       "spec": "تكييف سبليت 2.25 حصان • تبريد فقط • أبيض",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 31,499 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 31,499 جنيه.",
+      "last_checked": "2026-12-10"
     },
     {
       "category": "kitchen",
@@ -10463,7 +10466,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/global-freestanding-gas-cooker-4-burners-55x55-cm-full-black-with-gold-knobs/ZD5D77955BD3F019582E5Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-10",
           "price": 4500,
           "stale": false,
           "store": "noon",
@@ -10472,7 +10475,8 @@
       ],
       "spec": "بوتاجاز غاز قائم بذاته • 4 شعلة • 55×55 سم • أسود",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 4,500 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 4,500 جنيه.",
+      "last_checked": "2026-12-10"
     },
     {
       "category": "kitchen",
@@ -10485,7 +10489,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/global-55x55-cm-freestanding-gas-cooker-with-4-burners-black/ZF80BD80F8266040B5308Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-10",
           "price": 4500,
           "stale": false,
           "store": "noon",
@@ -10494,7 +10498,8 @@
       ],
       "spec": "بوتاجاز غاز قائم بذاته • 4 شعلة • 55×55 سم • أسود",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 4,500 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 4,500 جنيه.",
+      "last_checked": "2026-12-10"
     },
     {
       "category": "kitchen",
@@ -10506,8 +10511,8 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/chef-cook-4-burner-gas-cooker-full-stainless-steel-60-60-self-ignition-2-separate-knobs-for-oven-and-grill-grill-light/Z07B838B24081B2D3065CZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
-          "in_stock": true,
-          "last_checked": "2026-12-08",
+          "in_stock": false,
+          "last_checked": "2026-12-10",
           "price": 5500,
           "stale": false,
           "store": "noon",
@@ -10515,8 +10520,9 @@
         }
       ],
       "spec": "بوتاجاز غاز • 4 شعلة • ستانلس ستيل كامل • إشعال ذاتي • إضاءة شواية",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 5,500 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "المنتج غير متوفر حاليًا على نون — استنى لحد ما يتوفر بسعر حي مؤكد",
+      "last_checked": "2026-12-10"
     },
     {
       "category": "kitchen",
