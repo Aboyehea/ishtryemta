@@ -7811,8 +7811,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hp-15-fd1062ne-laptop-intel-core-ultra-7-155h-processor-15-6-inch-fhd-display-512-gb-ssd-8-gb-ram-ddr5-intel-arc-graphics-dos-natural-silver-d41p1ea-silver/N70431673V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 44699,
+          "last_checked": "2026-12-10",
+          "price": 44054,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/hp-15-fd1062ne-laptop-intel-core-ultra-7-155h-processor-15-6-inch-fhd-display-512-gb-ssd-8-gb-ram-ddr5-intel-arc-graphics-dos-natural-silver-d41p1ea-silver/N70431673V/p/"
@@ -7820,7 +7820,7 @@
       ],
       "spec": "شاشة 15.6 بوصة • كارت Intel Arc • 8GB رام • 512GB تخزين",
       "verdict": "buy",
-      "verdict_reason": "نزل من 45,000 لـ 44,699 — وفّرت 301 جنيه"
+      "verdict_reason": "نزل من 44,699 لـ 44,054 — وفّرت 645 جنيه"
     },
     {
       "category": "laptops",
@@ -7833,7 +7833,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hp-victus-15-fa2013dx-laptop-with-15-6-inch-fhd-intel-core-i5-13420h-8-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3050-english-win11-mica-silver-english-mica-silver/N70250131V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-10",
           "price": 48990.0,
           "stale": false,
           "store": "noon",
@@ -7855,16 +7855,16 @@
           "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-victus-15-fa2013dx-gaming-laptop-15-6-fhd-144hz-display-intel-core-i5-13420h-8gb-ram-512gb-ssd-geforce-rtx-3050-6gb-gpu-keyboard-windows-11-home-english-mica-silver/N70190800V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 48999.0,
+          "last_checked": "2026-12-10",
+          "price": 55999,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/upgraded-version-victus-15-fa2013dx-gaming-laptop-15-6-fhd-144hz-display-intel-core-i5-13420h-8gb-ram-512gb-ssd-geforce-rtx-3050-6gb-gpu-keyboard-windows-11-home-english-mica-silver/N70190800V/p/"
         }
       ],
       "spec": "شاشة 15.6 بوصة • كارت RTX 3050 • 8GB رام • 512GB تخزين",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 48,999 جنيه."
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 48,999 لـ 55,999 — استنى نزول"
     },
     {
       "category": "laptops",
@@ -7877,7 +7877,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hp-zbook-15-g5-laptop-intel-core-i7-8850h-512gb-ssd-16gb-ram-nvidia-quadro-p2000-4gb-15-6-inch-fhd-display-windows-10-pro-black-renewed-grade-a-6-months-warranty-black/N70248271V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-10",
           "price": 39000,
           "stale": false,
           "store": "noon",
@@ -7890,7 +7890,7 @@
     },
     {
       "category": "laptops",
-      "drop": false,
+      "drop": true,
       "id": "hp-victus-15-fa2025nia-core-i5-13420h-8gb-512gb",
       "image": "https://f.nooncdn.com/p/pzsku/Z823917B948368AB1C96DZ/45/_/1792077333/68ecc818-cc9d-4089-88e3-82f4c0597268.jpg",
       "name": "إتش بي لابتوب جيمنج فيكتوس 15-fa2025nia — Core i5-13420H • 8GB • 512GB SSD",
@@ -7899,8 +7899,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hp-victus-15-fa2025nia-gaming-laptop-intel-core-i5-13420h-512gb-ssd-8gb-ddr4-ram-nvidia-geforce-rtx-2050-4-gb-gddr6-15-6-inch-fhd-144-hz-ips-micro-edge-antiglare-300-nits-62-5-srgb-1920-x-1080-dos-mica-silver-english-mica-silver/N72162758V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 50499.0,
+          "last_checked": "2026-12-10",
+          "price": 48509,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/hp-victus-15-fa2025nia-gaming-laptop-intel-core-i5-13420h-512gb-ssd-8gb-ddr4-ram-nvidia-geforce-rtx-2050-4-gb-gddr6-15-6-inch-fhd-144-hz-ips-micro-edge-antiglare-300-nits-62-5-srgb-1920-x-1080-dos-mica-silver-english-mica-silver/N72162758V/p/"
@@ -7908,7 +7908,7 @@
       ],
       "spec": "شاشة 15.6 بوصة • كارت RTX 2050 • 8GB رام • 512GB تخزين",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 50,499 جنيه."
+      "verdict_reason": "نزل من 50,499 لـ 48,509 — وفّرت 1,990 جنيه"
     },
     {
       "category": "laptops",
@@ -7921,7 +7921,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/victus-gaming-laptop-with-15-6-inch-full-hd-intel-core-i7-13700h-8-gigabyte-512-gigabyte-ssd-nvidia-geforce-rtx-3050-with-logitech-mk270-wireless-combo-keyboard-and-mouse-mica-silver/N70408477V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": false,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-10",
           "price": 65199.0,
           "stale": false,
           "store": "noon",
