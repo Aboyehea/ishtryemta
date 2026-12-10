@@ -505,6 +505,10 @@
     {
       "date": "2026-12-08",
       "lowest": 24416.75
+    },
+    {
+      "date": "2026-12-10",
+      "lowest": 24396.7
     }
   ],
   "air-conditioner-1-5-hp-cool-inverter-eco-hsu": [
@@ -2483,6 +2487,10 @@
     {
       "date": "2026-12-07",
       "lowest": 19799.0
+    },
+    {
+      "date": "2026-12-10",
+      "lowest": 19888
     }
   ],
   "haier-ac-1-5hp-hsu-12kcroc": [
