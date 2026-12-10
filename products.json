@@ -14808,7 +14808,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pair-of-professional-rubber-hex-dumbbells-hex-dumbbell-for-gym-home-workouts-non-slip-steel-handle-multiple-weights-for-muscle-building-strength-cardio-training/Z8A06423A0E5D03DB598BZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "price": 1568,
      "stale": false,
      "store": "noon",
@@ -14830,7 +14830,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/adjustable-30kg-weight-set-convertible-into-dumbbells-a-barbell-and-a-kettlebell-for-home-strength-and-fitness-training/Z58B2C3E5A7C7CF8D2174Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "price": 1950,
      "stale": false,
      "store": "noon",
@@ -14851,8 +14851,8 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/sportq-6-in-1-multitasking-dumbbell-adjustable-on-weighted-ball-and-olympic-bars-push-up-training-ideal-for-free-weight-exercise-fitness-and-home-workout-unisex/Z3F2C3DDE8D79857679A6Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-09",
+     "in_stock": false,
+     "last_checked": "2026-12-10",
      "price": 1988,
      "stale": false,
      "store": "noon",
@@ -14862,7 +14862,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/sportq-7-in-1-multi-use-dumbbells-set-pair-dumbbell-kettlebell-abdominal-wheel-push-handle-straight-bar-extension-and-zigzag-adjustable-weights-home-gym-in-your-home/ZACEAFFC6B8233156C1CBZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "price": 2950,
      "stale": false,
      "store": "noon",
@@ -14870,8 +14870,8 @@
     }
    ],
    "spec": "رياضة ولياقة منزلية",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 1,988 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 1,988 لـ 2,950 — استنى نزول"
   },
   {
    "category": "sports",
@@ -14884,7 +14884,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/double-dumbbells-vinyl-hexagon-hand-weights-for-muscle-training-5kg-blue/Z32EFA6A1C0F7BB848C18Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "old_price": 3500,
      "price": 1950,
      "stale": false,
@@ -14898,7 +14898,7 @@
   },
   {
    "category": "sports",
-   "drop": false,
+   "drop": true,
    "id": "sportq-ultimate-premium-pro-adjustable-dumbbell-24kg-profess",
    "image": "https://f.nooncdn.com/p/pzsku/Z739D730D3969B62C5F11Z/45/1749037241/e63ac84c-8800-4144-9486-31eb72156120.jpg",
    "name": "دامبل سبورت كيو — 24 كجم",
@@ -14907,9 +14907,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/sportq-ultimate-premium-pro-adjustable-dumbbell-24kg-professional-comprehensive-training-equipment-for-home-gym-non-slip-handle-rust-resistant-1-piece/Z739D730D3969B62C5F11Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "old_price": 7245,
-     "price": 5450,
+     "price": 5014,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/sportq-ultimate-premium-pro-adjustable-dumbbell-24kg-professional-comprehensive-training-equipment-for-home-gym-non-slip-handle-rust-resistant-1-piece/Z739D730D3969B62C5F11Z/p/"
@@ -14917,11 +14917,11 @@
    ],
    "spec": "قابل للتعديل • مانعة للانزلاق • 1 قطعة",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 5,450 جنيه."
+   "verdict_reason": "نزل من 5,450 لـ 5,014 — وفّرت 436 جنيه"
   },
   {
    "category": "sports",
-   "drop": false,
+   "drop": true,
    "id": "pro-track-1103-treadmill-120kg-user-capacity-adjustable-incl",
    "image": "https://f.nooncdn.com/p/pzsku/Z0337E621559E3B2B5353Z/45/_/1793269301/e9550032-e95c-4b39-92c4-8806a14e7c31.jpg",
    "name": "مشاية كهربائية برو تراك 1103 — 120 كجم",
@@ -14930,9 +14930,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pro-track-1103-treadmill-120kg-user-capacity-adjustable-incline-home-fitness/Z0337E621559E3B2B5353Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-10",
      "old_price": 30000,
-     "price": 11900,
+     "price": 10948,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/pro-track-1103-treadmill-120kg-user-capacity-adjustable-incline-home-fitness/Z0337E621559E3B2B5353Z/p/"
@@ -14940,7 +14940,7 @@
    ],
    "spec": "قابل للتعديل • 1103",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 11,900 جنيه."
+   "verdict_reason": "نزل من 11,900 لـ 10,948 — وفّرت 952 جنيه"
   },
   {
    "category": "sports",
