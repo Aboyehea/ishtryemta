@@ -19840,20 +19840,20 @@
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007096660981.html&subid=ae-mlg-trimmer",
           "currency": "EGP",
-          "delivery": "17–22 ديسمبر",
+          "delivery": "19 ديسمبر - 2 يناير",
           "free_shipping_egypt": true,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 544.55,
+          "last_checked": "2026-12-11",
+          "price": 545.65,
           "stale": false,
           "store": "aliexpress",
           "url": "https://www.aliexpress.com/item/1005007096660981.html",
-          "old_price": 1622.9
+          "old_price": 1629.46
         }
       ],
       "spec": "شفرة ستانلس ستيل • بطارية 51-90 دقيقة • شحن حتى ساعتين • قابل للغسل بالكامل • جاف ورطب",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على علي إكسبريس 544.55 جنيه شامل الشحن لمصر — متوفر"
+      "verdict_reason": "أقل سعر متاح على علي إكسبريس 545.65 جنيه شامل الشحن لمصر — متوفر"
     },
     {
       "category": "home",
@@ -19865,24 +19865,24 @@
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005012011293002.html&subid=ae-tuya-bulb",
           "currency": "EGP",
-          "delivery": "17–23 ديسمبر",
+          "delivery": "20 ديسمبر - 2 يناير",
           "free_shipping_egypt": true,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 496.51,
+          "last_checked": "2026-12-11",
+          "price": 498.52,
           "stale": false,
           "store": "aliexpress",
           "url": "https://www.aliexpress.com/item/1005012011293002.html",
-          "old_price": 993.03
+          "old_price": 997.04
         }
       ],
       "spec": "لمبة E27 RGB ذكية • 10/15/20 واط • WiFi Tuya • قابلة للتعتيم • تحكم صوتي",
       "verdict": "buy",
-      "verdict_reason": "علي إكسبريس أرخص سعر حالي 496.51 جنيه"
+      "verdict_reason": "أقل سعر متاح على علي إكسبريس 498.52 جنيه"
     },
     {
       "category": "home",
-      "drop": false,
+      "drop": true,
       "id": "ae-tnce-plug",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se3640818b54d48b3aafe046a50d2580fw.jpg",
       "name": "مقبس ذكي TNCE Tuya WiFi مراقبة طاقة تحكم صوتي",
@@ -19890,20 +19890,20 @@
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007129507289.html&subid=ae-tnce-plug",
           "currency": "EGP",
-          "delivery": "17-23 ديسمبر",
+          "delivery": "20 ديسمبر - 2 يناير",
           "free_shipping_egypt": true,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 300.76,
+          "last_checked": "2026-12-11",
+          "price": 271.15,
           "stale": false,
           "store": "aliexpress",
           "url": "https://www.aliexpress.com/item/1005007129507289.html",
-          "old_price": 1076.11
+          "old_price": 1080.46
         }
       ],
       "spec": "مقبس ذكي WiFi/Zigbee • 16/20 أمبير • مراقبة طاقة • مؤقت • تحكم صوتي أليكسا/جوجل",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على علي إكسبريس 300.76 جنيه شامل الشحن لمصر — متوفر"
+      "verdict_reason": "نزل من 300.76 لـ 271.15 — وفّرت 29.61 جنيه"
     },
     {
       "category": "phones",
@@ -19915,20 +19915,20 @@
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007604710891.html&subid=ugreen-65w-gan-charger",
           "currency": "EGP",
-          "delivery": "18–25 ديسمبر 2026",
-          "free_shipping_egypt": true,
+          "delivery": "20 ديسمبر - 4 يناير",
+          "free_shipping_egypt": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 1980.42,
+          "last_checked": "2026-12-11",
+          "price": 1989.42,
           "stale": false,
           "store": "aliexpress",
           "url": "https://www.aliexpress.com/item/1005007604710891.html",
-          "old_price": 2603.66
+          "old_price": 2615.48
         }
       ],
       "spec": "شاحن 65 واط GaN • 3 منافذ • قابس EU • شحن سريع",
       "verdict": "buy",
-      "verdict_reason": "علي إكسبريس أرخص سعر حالي 1,980.42 جنيه"
+      "verdict_reason": "أقل سعر متاح على علي إكسبريس 1,989.42 جنيه"
     },
     {
       "category": "phones",
@@ -19940,24 +19940,24 @@
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009642438607.html&subid=samsung-z-flip7-shockproof-case",
           "currency": "EGP",
-          "delivery": "17–23 ديسمبر 2026",
+          "delivery": "20 ديسمبر - 3 يناير",
           "free_shipping_egypt": true,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 185.17,
+          "last_checked": "2026-12-11",
+          "price": 185.31,
           "stale": false,
           "store": "aliexpress",
           "url": "https://www.aliexpress.com/item/1005009642438607.html",
-          "old_price": 942.93
+          "old_price": 946.74
         }
       ],
       "spec": "جراب ضد الصدمات • سامسونج جالاكسي Z Flip 7 • وردي",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على علي إكسبريس 185.17 جنيه شامل الشحن لمصر — متوفر"
+      "verdict_reason": "أقل سعر متاح على علي إكسبريس 185.31 جنيه شامل الشحن لمصر — متوفر"
     },
     {
       "category": "car",
-      "drop": false,
+      "drop": true,
       "id": "multi-port-usb-car-charger-pd-qc30",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S74167d1af66a4dc39f359569105089e2X.jpg_220x220q75.jpg_.avif",
       "name": "شاحن سيارة متعدد المنافذ PD QC3.0 (6 منافذ بشاشة فولت)",
@@ -19965,20 +19965,20 @@
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009123287178.html&subid=multi-port-usb-car-charger-pd-qc30",
           "currency": "EGP",
-          "delivery": "17–23 ديسمبر 2026",
+          "delivery": "20 ديسمبر - 2 يناير",
           "free_shipping_egypt": true,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 74.21,
+          "last_checked": "2026-12-11",
+          "price": 67.27,
           "stale": false,
           "store": "aliexpress",
           "url": "https://www.aliexpress.com/item/1005009123287178.html",
-          "old_price": 683.53
+          "old_price": 672.69
         }
       ],
       "spec": "شاحن سيارة 6 منافذ • PD و QC3.0 • شاشة عرض فولت",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على علي إكسبريس 74.21 جنيه شامل الشحن لمصر — متوفر"
+      "verdict_reason": "نزل من 74.21 لـ 67.27 — وفّرت 6.94 جنيه"
     },
     {
       "category": "phones",
