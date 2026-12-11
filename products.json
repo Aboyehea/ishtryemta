@@ -2482,7 +2482,7 @@
   },
   {
    "category": "big",
-   "drop": false,
+   "drop": true,
    "id": "samsung-fridge-rt40a3010sa-396",
    "image": "https://aghezty.com/uploads/service1687688190.webp",
    "name": "ثلاجة سامسونج RT40A3010SA-MR — 396 لتر",
@@ -2507,8 +2507,8 @@
     }
    ],
    "spec": "نوفروست • انفرتر رقمي • Twin Cooling • 2 باب • فضي",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 28,999 لـ 28,979 — وفّرت 20 جنيه"
   },
   {
    "category": "big",
@@ -3092,7 +3092,7 @@
   },
   {
    "category": "screens",
-   "drop": false,
+   "drop": true,
    "id": "samsung-32-h5000",
    "image": "https://cdn2.fptshop.com.vn/unsafe/samsung_ua32h5000fkxxv_1_43d6d726c3.png",
    "name": "سامسونج 32 بوصة H5000 — سمارت HD",
@@ -3118,8 +3118,8 @@
     }
    ],
    "spec": "شاشة 32 بوصة HD • نظام Tizen • ريسيفر داخلي • HDR",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 8,599 لـ 9,298.95 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 9,298.95 لـ 8,599 — وفّرت 699.95 جنيه"
   },
   {
    "category": "screens",
@@ -4541,7 +4541,7 @@
      "affiliate_url": "https://jmia.io/MwDVr1v",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 1975,
      "stale": false,
      "store": "jumia",
@@ -4551,7 +4551,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-w-217hm-7bvdf/Z9011DDA449AA0E8B1FCFZ/p/?o=d0a3f700644acafd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 2070,
      "stale": false,
      "store": "noon",
@@ -4573,7 +4573,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/men-resin-digital-wrist-watch-w-218h-4bvdf/N40717826A/p/?o=e50b2f401ce15c8e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 1472,
      "stale": false,
      "store": "noon",
@@ -4603,7 +4603,7 @@
     {
      "affiliate_url": "https://jmia.io/Q4w1tG5",
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 2175,
      "stale": false,
      "store": "jumia",
@@ -4613,7 +4613,7 @@
      "affiliate_url": "https://www.noon.com:443/egypt-en/men-s-watch/N44260489A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 2175,
      "stale": false,
      "store": "noon",
@@ -4635,7 +4635,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 712,
      "stale": false,
      "store": "jumia",
@@ -4645,7 +4645,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/blemish-control-cleanser-for-acne-skin-and-blemish-prone-skin-236ml/N53417489A/p/?o=ada0a09cd7aadc6e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 620.68,
      "stale": false,
      "store": "noon",
@@ -4666,7 +4666,7 @@
     {
      "affiliate_url": "https://jmia.io/191Komy",
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 590,
      "stale": false,
      "store": "jumia",
@@ -4675,8 +4675,8 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/pm-facial-moisturizing-lotion-night-cream-with-hyaluronic-acid-and-niacinamide-52ml/N51065452A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-08",
+     "in_stock": false,
+     "last_checked": "2026-12-11",
      "price": 583.75,
      "stale": false,
      "store": "noon",
@@ -4685,7 +4685,7 @@
    ],
    "spec": "كريم ليلي خفيف • نياسيناميد + حمض الهيالورونيك • 3 سيراميدات أساسية • 52 مل",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 583.75 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 590 جنيه"
   },
   {
    "category": "beauty",
@@ -4697,7 +4697,7 @@
     {
      "affiliate_url": "https://jmia.io/R0n7bBW",
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 618,
      "stale": false,
      "store": "jumia",
@@ -4707,7 +4707,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/~cerave/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-236ml/N51065045A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 600.45,
      "stale": false,
      "store": "noon",
