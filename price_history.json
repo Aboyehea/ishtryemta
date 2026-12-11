@@ -7810,6 +7810,10 @@
     {
       "date": "2026-12-09",
       "lowest": 45850.7
+    },
+    {
+      "date": "2026-12-11",
+      "lowest": 46016.95
     }
   ],
   "xiaomi-redmi-note-17-pro-5g-8gb-256gb-black": [
@@ -7828,12 +7832,20 @@
     {
       "date": "2026-12-09",
       "lowest": 4699
+    },
+    {
+      "date": "2026-12-11",
+      "lowest": 4651
     }
   ],
   "earldom-power-bank-et-pd71-10000mah-120w-grey": [
     {
       "date": "2026-12-09",
       "lowest": 999
+    },
+    {
+      "date": "2026-12-11",
+      "lowest": 1099
     }
   ],
   "clary-fresh-scalp-spray-120ml": [
