@@ -435,8 +435,8 @@
         {
           "affiliate_url": null,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 10399,
+          "last_checked": "2026-12-11",
+          "price": 10499,
           "stale": false,
           "store": "raneen",
           "url": "https://www.raneen.com/ar/el1145351bns-conf"
@@ -444,7 +444,7 @@
       ],
       "spec": "نصف أمان + مروحة • ستانلس ستيل",
       "verdict": "buy",
-      "verdict_reason": "نزل من 10,499 لـ 10,399 — وفّرت 100 جنيه"
+      "verdict_reason": "أقل سعر متاح على رنين 10,499 جنيه."
     },
     {
       "category": "big",
@@ -457,7 +457,7 @@
           "affiliate_url": "https://jmia.io/5GjKqCf",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 10877,
           "stale": false,
           "store": "jumia",
@@ -479,7 +479,7 @@
     },
     {
       "category": "big",
-      "drop": false,
+      "drop": true,
       "id": "unionair-fridge-440",
       "image": "https://elghazawy.b-cdn.net/198525/1-1_wedty3eyb3k2m2il.webp",
       "name": "ثلاجة يونيون إير نوفروست — 440 لتر، URN-600",
@@ -488,7 +488,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/350-urn420lbl/ZF2276CB88E857E8166B5Z/p/?o=zf2276cb88e857e8166b5z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": false,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 18999,
           "stale": false,
           "store": "noon",
@@ -497,16 +497,16 @@
         {
           "affiliate_url": null,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 20999,
+          "last_checked": "2026-12-11",
+          "price": 20699,
           "stale": false,
           "store": "raneen",
           "url": "https://www.raneen.com/ar/el1141268blk-conf"
         }
       ],
       "spec": "ديجيتال • موتور انفرتر • 2 باب",
-      "verdict": "wait",
-      "verdict_reason": "السعر طلع من 19,039 لـ 20,999 — استنى نزول"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 20,999 لـ 20,699 — وفّرت 300 جنيه"
     },
     {
       "category": "big",
@@ -519,7 +519,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/no-frost-refrigerator-369-liters-14-feet-fnt-br400kb-black/N52080791A/p/?o=ed7552fb20b6abcc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 21970,
           "stale": false,
           "store": "noon",
@@ -529,7 +529,7 @@
           "affiliate_url": "https://jmia.io/ptx2kOG",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 24999,
           "stale": false,
           "store": "jumia",
@@ -560,7 +560,7 @@
           "affiliate_url": "https://jmia.io/PqCns6s",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 17549,
           "stale": false,
           "store": "jumia",
@@ -582,7 +582,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/washing-machine-11kg-hwm110-526s8-black-11-kg-hwm110-526s8-black/N72111925V/p/?o=b5218ac8d648adce&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": false,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 13750,
           "stale": false,
           "store": "noon",
@@ -592,7 +592,7 @@
           "affiliate_url": "https://jmia.io/BHqDSwn",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 14499,
           "stale": false,
           "store": "jumia",
@@ -20334,8 +20334,7 @@
           "old_price": 29760
         },
         {
-          "affiliate_url": null,
-          "custom_link_todo": true,
+          "affiliate_url": "https://www.noon.com/egypt-ar/galaxy-a37-dual-sim-awesome-charcoal-12gb-ram-256gb-5g-middle-east-version/N70358188V/p/?o=bf1a680b2d4c9a9f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
           "last_checked": "2026-12-11",
           "price": 26999,
@@ -20347,7 +20346,7 @@
       ],
       "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Exynos 1480 • كاميرا 50+8+5 ميجابكسل • بطارية 5000 مللي أمبير • مقاومة IP68 • أندرويد 16",
       "verdict": "buy",
-      "verdict_reason": "السعر 26,999 جنيه على جوميا ونون زي بعض — أقل بكتير من سعره المشطوب 34,999 جنيه على نون (خصم 22%)، فاشتري دلوقتي.",
+      "verdict_reason": "أقل سعر متاح على نون 26,999 جنيه.",
       "last_checked": "2026-12-11"
     },
     {
@@ -20369,8 +20368,7 @@
           "old_price": 24984
         },
         {
-          "affiliate_url": null,
-          "custom_link_todo": true,
+          "affiliate_url": "https://www.noon.com/egypt-ar/galaxy-a18-dual-sim-4g-black-8gb-ram-256gb-middle-east-version/N70440080V/p/?o=ca60beb70b074a4b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
           "last_checked": "2026-12-11",
           "price": 19399,
@@ -20382,7 +20380,7 @@
       ],
       "spec": "شاشة 6.7 بوصة Super AMOLED 90Hz • معالج Exynos 1610 • كاميرا 50+5+2 ميجابكسل • بطارية 5000 مللي أمبير شحن 25 وات • أندرويد 17",
       "verdict": "buy",
-      "verdict_reason": "أرخص سعر دلوقتي 19,099 جنيه على جوميا — أقل من سعره المشطوب 24,984 جنيه، ونون بتبيعه بـ 19,399 جنيه.",
+      "verdict_reason": "أقل سعر متاح على نون 19,399 جنيه.",
       "last_checked": "2026-12-11"
     },
     {
@@ -20404,8 +20402,7 @@
           "old_price": 13880
         },
         {
-          "affiliate_url": null,
-          "custom_link_todo": true,
+          "affiliate_url": "https://www.noon.com/egypt-ar/galaxy-a08-dual-sim-green-4gb-ram-128gb-4g-middle-east-version/N70438866V/p/?o=d51fc68e8c23160a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
           "last_checked": "2026-12-11",
           "price": 10899,
@@ -20417,7 +20414,7 @@
       ],
       "spec": "شاشة 6.7 بوصة PLS LCD 90Hz • معالج Helio G99 • كاميرا 50 ميجابكسل • بطارية 6000 مللي أمبير شحن 25 وات • أندرويد 17",
       "verdict": "buy",
-      "verdict_reason": "أرخص سعر دلوقتي 10,888 جنيه على جوميا — أقل من سعره المشطوب 13,880 جنيه، ونون بتبيعه بـ 10,899 جنيه.",
+      "verdict_reason": "أقل سعر متاح على نون 10,899 جنيه.",
       "last_checked": "2026-12-11"
     },
     {
@@ -20439,8 +20436,7 @@
           "old_price": 28999
         },
         {
-          "affiliate_url": null,
-          "custom_link_todo": true,
+          "affiliate_url": "https://www.noon.com/egypt-ar/a7-pro-dual-sim-6gb-ram-256gb-shine-titanium-5g-middle-east-version/N72965060V/p/?o=f312b912edeba41a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
           "last_checked": "2026-12-11",
           "price": 26999,
@@ -20473,8 +20469,7 @@
           "old_price": 10500
         },
         {
-          "affiliate_url": null,
-          "custom_link_todo": true,
+          "affiliate_url": "https://www.noon.com/egypt-ar/poco-c71-dual-sim-black-4gb-128gb-4g-global-version/N70170964V/p/?o=ac6949e9b0ea1e9f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
           "last_checked": "2026-12-11",
           "price": 9364.25,
@@ -20485,7 +20480,7 @@
       ],
       "spec": "شاشة 6.88 بوصة LCD 120Hz • معالج Unisoc T7250 • كاميرا 32 ميجابكسل • بطارية 5200 مللي أمبير شحن 15 وات • أندرويد 15 (Go)",
       "verdict": "buy",
-      "verdict_reason": "أرخص سعر دلوقتي 9,364.25 جنيه على نون وباقي قطعتين بس — وجوميا بتبيعه بـ 9,812 جنيه (المشطوب 10,500 جنيه)، فاشتري دلوقتي.",
+      "verdict_reason": "أقل سعر متاح على نون 9,364.25 جنيه.",
       "last_checked": "2026-12-11"
     }
   ]
