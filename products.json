@@ -1229,7 +1229,7 @@
           "affiliate_url": "https://jmia.io/k1nQPjg",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 7260,
           "stale": false,
           "store": "jumia",
@@ -1238,8 +1238,8 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/blanket-spainsh-color-off-white-color-size-king-220-240-model-perla-l76-country-of-origin-spain/ZF2B362153861B1127B00Z/p/?o=c034afc33c111a2b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
-          "in_stock": true,
-          "last_checked": "2026-12-09",
+          "in_stock": false,
+          "last_checked": "2026-12-11",
           "price": 7260,
           "stale": false,
           "store": "noon",
@@ -1248,7 +1248,7 @@
       ],
       "spec": "220×240 سم",
       "verdict": "buy",
-      "verdict_reason": "السعر نفسه على جوميا ونون 7,260 جنيه."
+      "verdict_reason": "أقل سعر متاح على جوميا 7,260 جنيه."
     },
     {
       "category": "home",
@@ -1261,7 +1261,7 @@
           "affiliate_url": "https://jmia.io/zsx6Qky",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 7260,
           "stale": false,
           "store": "jumia",
@@ -1271,7 +1271,7 @@
           "affiliate_url": "https://www.noon.com/egypt-ar/blanket-spainsh-off-white-color-size-king-220-240-model-perla-g18-from-mora/Z624007217B2FA2D22702Z/p/?o=z624007217b2fa2d22702z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 7260,
           "stale": false,
           "store": "noon",
@@ -1293,7 +1293,7 @@
           "affiliate_url": "https://jmia.io/chrhlbX",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 7260,
           "stale": false,
           "store": "jumia",
@@ -1303,7 +1303,7 @@
           "affiliate_url": "https://www.noon.com/egypt-ar/mora-blanket-model-engraved-f93-color-gray-size-220-240-fabric-from-85-acrylic-15-polyester-weight-4-45-kg-country-of-origin-spain/Z5D0DC18C816D68847E5FZ/p/?o=z5d0dc18c816d68847e5fz-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 7260,
           "stale": false,
           "store": "noon",
@@ -1325,7 +1325,7 @@
           "affiliate_url": "https://jmia.io/KD456Lw",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 405,
           "stale": false,
           "store": "jumia",
@@ -1335,7 +1335,7 @@
           "affiliate_url": "https://www.noon.com/egypt-ar/baby-dry-diapers-size-1-new-born-2-5-kg-60-diapers/N20676311A/p/?o=b907a8629ecd8a7b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 549.95,
           "stale": false,
           "store": "noon",
@@ -1358,8 +1358,8 @@
           "affiliate_url": "https://jmia.io/6FRhx5T",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 185,
+          "last_checked": "2026-12-11",
+          "price": 184.99,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/ar/johnsons-shampoo-500ml-46125726.html"
@@ -1368,8 +1368,8 @@
           "affiliate_url": "https://www.noon.com/egypt-ar/baby-hair-shampoo-for-new-born-500-ml/N50750640A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 166.95,
+          "last_checked": "2026-12-11",
+          "price": 164.41,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/baby-hair-shampoo-for-new-born-500-ml/N50750640A/p/"
@@ -1377,7 +1377,7 @@
       ],
       "spec": "500 مل",
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 166.95 جنيه"
+      "verdict_reason": "نزل من 166.95 لـ 164.41 — وفّرت 2.54 جنيه"
     },
     {
       "category": "baby",
@@ -1389,8 +1389,8 @@
         {
           "affiliate_url": "https://jmia.io/jIFp6MT",
           "deep_link_todo": false,
-          "in_stock": true,
-          "last_checked": "2026-12-09",
+          "in_stock": false,
+          "last_checked": "2026-12-11",
           "price": 141,
           "stale": false,
           "store": "jumia",
@@ -1400,7 +1400,7 @@
           "affiliate_url": "https://www.noon.com/egypt-ar/baby-wet-wipes-complete-clean-64-wipes/N11583794A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 147,
           "stale": false,
           "store": "noon",
@@ -1409,7 +1409,7 @@
       ],
       "spec": "64 منديل",
       "verdict": "wait",
-      "verdict_reason": "السعر طلع من 105 لـ 141 — استنى نزول"
+      "verdict_reason": "السعر طلع من 105 لـ 147 — استنى نزول"
     },
     {
       "category": "laptops",
