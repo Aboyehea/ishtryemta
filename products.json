@@ -13105,7 +13105,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mayar-natural-intense-edp-100-ml/Z95E62A46B2499F658DC3Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "price": 1176,
      "stale": false,
      "store": "noon",
@@ -13114,7 +13114,8 @@
    ],
    "spec": "عطر • 100 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 1,176 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 1,176 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "perfumes",
@@ -13127,7 +13128,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/wisal-edp-50ml/N20676987A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "price": 1787,
      "stale": false,
      "store": "noon",
@@ -13136,7 +13137,8 @@
    ],
    "spec": "عطر • 50 مل",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,849 لـ 1,787 — وفّرت 62 جنيه."
+   "verdict_reason": "نزل من 1,849 لـ 1,787 — وفّرت 62 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "beauty",
@@ -13148,8 +13150,8 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/aloe-eva-shampoo-with-aloe-vera-moroccan-argan-oil-230ml/Z5E5C5857BB5A43F83DFEZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-10",
+     "in_stock": false,
+     "last_checked": "2026-12-12",
      "old_price": 250,
      "price": 104,
      "stale": false,
@@ -13160,7 +13162,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/aloe-eva-shampoo-aloe-vera-moroccan-argan-oil-230-ml-packaging-may-vary/ZF3327C559C8FCD4EB6A1Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "price": 112,
      "stale": false,
      "store": "noon",
@@ -13170,8 +13172,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/aloe-eva-shampoo-with-aloe-vera-moroccan-argan-oil-230-ml/ZD0F92FBC44A3AB75F990Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
-     "price": 127,
+     "last_checked": "2026-12-12",
+     "price": 139,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/aloe-eva-shampoo-with-aloe-vera-moroccan-argan-oil-230-ml/ZD0F92FBC44A3AB75F990Z/p/"
@@ -13179,8 +13181,8 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/aloe-eva-shampoo-aloe-vera-moroccan-argan-oil-230-ml-packaging-may-vary/ZB773B831D542A90FFA52Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-10",
+     "in_stock": false,
+     "last_checked": "2026-12-12",
      "price": 145,
      "stale": false,
      "store": "noon",
@@ -13188,8 +13190,9 @@
     }
    ],
    "spec": "شامبو • بالصبار وزيت الأرجان • 230 مل",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 104 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 104 لـ 139 جنيه — استنى نزول",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "beauty",
@@ -13202,7 +13205,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/l-oreal-paris-elvive-fall-resist-with-aminexil-reinforcing-shampoo-200-ml/Z442D631AFB4AEABB53FBZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "old_price": 272,
      "price": 170.1,
      "stale": false,
@@ -13212,7 +13215,8 @@
    ],
    "spec": "شامبو مقوٍّ ضد التساقط • 200 مل",
    "verdict": "buy",
-   "verdict_reason": "نزل من 189 لـ 170.1 — وفّرت 18.9 جنيه"
+   "verdict_reason": "نزل من 189 لـ 170.1 — وفّرت 18.9 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "beauty",
@@ -13225,7 +13229,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/loreal-paris-elvive-glycolic-gloss-shampoo-for-dull-porous-hair-200ml/ZB6D58E4FE026E781CAFAZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "old_price": 782,
      "price": 172.8,
      "stale": false,
@@ -13235,7 +13239,8 @@
    ],
    "spec": "شامبو • للشعر الباهت والمسامي • 200 مل",
    "verdict": "buy",
-   "verdict_reason": "نزل من 192 لـ 172.8 — وفّرت 19.2 جنيه"
+   "verdict_reason": "نزل من 192 لـ 172.8 — وفّرت 19.2 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "beauty",
@@ -13248,7 +13253,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/elvive-hyaluron-moisture-filling-shampoo-400-ml/ZA306AE462D85D6AC7895Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "price": 199,
      "stale": false,
      "store": "noon",
@@ -13257,7 +13262,8 @@
    ],
    "spec": "شامبو • ترطيب بالهيالورون • 400 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 199 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 199 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "beauty",
