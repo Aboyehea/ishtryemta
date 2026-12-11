@@ -824,7 +824,7 @@
     },
     {
       "category": "watches",
-      "drop": true,
+      "drop": false,
       "id": "casio-f-91w-1dg",
       "image": "https://cdn.shopify.com/s/files/1/0574/1992/3648/products/F91W-1_large_890092d6-dc00-436d-90bc-fa8446986e06.png?v=1650245019",
       "name": "ساعة كاسيو F-91W-1DG — رقمية كلاسيكية مقاومة للماء",
@@ -833,8 +833,8 @@
           "affiliate_url": "https://www.noon.com/egypt-ar/men-water-resistant-digital-watch-f-91w-1dg-black/N11816053A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 1196.95,
+          "last_checked": "2026-12-11",
+          "price": 1595,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/men-water-resistant-digital-watch-f-91w-1dg-black/N11816053A/p/"
@@ -843,7 +843,7 @@
           "affiliate_url": "https://jmia.io/RN58Hnx",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 1595,
           "stale": false,
           "store": "jumia",
@@ -851,8 +851,8 @@
         }
       ],
       "spec": "كوارتز • حزام راتنج • مقاومة للماء • كيس 38.2 مم",
-      "verdict": "buy",
-      "verdict_reason": "نزل من 1,198 لـ 1,196.95 — وفّرت 1.05 جنيه"
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 1,196.95 لـ 1,595 — استنى نزول"
     },
     {
       "category": "watches",
@@ -865,9 +865,8 @@
           "affiliate_url": "https://www.noon.com/egypt-ar/men-rubber-digital-watch-ae-1500wh-1avdf/N49497117A/p/?o=b5142b2eb42763ee&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "old_price": 3104,
-          "price": 2221,
+          "last_checked": "2026-12-11",
+          "price": 3105,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/men-rubber-digital-watch-ae-1500wh-1avdf/N49497117A/p/?o=b5142b2eb42763ee"
@@ -875,7 +874,7 @@
         {
           "affiliate_url": null,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-11",
           "price": 3149,
           "stale": false,
           "store": "raneen",
@@ -883,8 +882,8 @@
         }
       ],
       "spec": "كوارتز • حزام مطاطي • مقاومة للماء 100 متر • بطارية 10 سنوات • كيس 54 مم",
-      "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 2,221 جنيه"
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 2,221 لـ 3,105 — استنى نزول"
     },
     {
       "category": "watches",
@@ -896,7 +895,7 @@
         {
           "affiliate_url": null,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-11",
           "price": 1919,
           "stale": false,
           "store": "raneen",
@@ -928,7 +927,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/runfalcon-6-shoes/ZDF613B613056458FC501Z/p/?o=c8098c39c96aa83c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "old_price": 5499,
           "price": 3730,
           "stale": false,
@@ -939,7 +938,7 @@
           "affiliate_url": "https://jmia.io/U882uO2",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 3459,
           "stale": false,
           "store": "jumia",
@@ -961,7 +960,7 @@
           "affiliate_url": "https://jmia.io/Z3B8PUR",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 2439,
           "stale": false,
           "store": "jumia",
@@ -971,7 +970,7 @@
           "affiliate_url": "https://www.noon.com/egypt-ar/lite-racer-4-0/ZEC60956632E567EDF845Z/p/?o=d3bdf2efbbc3e06e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "old_price": 4199,
           "price": 2445,
           "stale": false,
@@ -994,8 +993,8 @@
           "affiliate_url": "https://jmia.io/8SUbIUW",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 2533,
+          "last_checked": "2026-12-11",
+          "price": 2833,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/ar/adidas-galaxy-7-running-shoes-134680415.html",
@@ -1005,7 +1004,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/galaxy-7-running-shoes/ZF74997778F5FE7452071Z/p/?o=b4443d81d7a7e26b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "old_price": 4199,
           "price": 2232,
           "stale": false,
