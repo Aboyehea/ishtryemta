@@ -8503,7 +8503,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/vivobook-16-x1607qa-mb054w-laptop-with-16-inch-wuxga-qualcomm-snapdragon-x-16-gigabyte-1-terabyte-ssd-qualcomm-adreno-x1-45-gpu-silver/N70306768V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-11",
      "old_price": 46999,
      "price": 39302,
      "stale": false,
@@ -8517,7 +8517,7 @@
   },
   {
    "category": "laptops",
-   "drop": true,
+   "drop": false,
    "id": "asus-tuf-gaming-f16-fx607vjr-core-5-205h-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZC081972B170E9F7B3FD0Z/45/_/1794447678/27f20c89-9def-435b-ba51-f572f526c08b.jpg",
    "name": "أسوس لابتوب جيمنج تاف F16 FX607VJR — Core 5-205H • 8GB • 512GB SSD",
@@ -8526,8 +8526,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/asus-tuf-gaming-f16-fx607vjr-tu855w-gaming-laptop-intel-core-5-205h-512gb-ssd-8gb-ddr5-ram-nvidia-geforce-rtx-3050-6gb-gddr6-16-inch-fhd-1920-x-1200-wuxga-ips-level-anti-glare-ag-display-144hz-win11-jaeger-gray-english-jaeger-gray/N72920716V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
-     "price": 53954,
+     "last_checked": "2026-12-11",
+     "price": 54999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/asus-tuf-gaming-f16-fx607vjr-tu855w-gaming-laptop-intel-core-5-205h-512gb-ssd-8gb-ddr5-ram-nvidia-geforce-rtx-3050-6gb-gddr6-16-inch-fhd-1920-x-1200-wuxga-ips-level-anti-glare-ag-display-144hz-win11-jaeger-gray-english-jaeger-gray/N72920716V/p/"
@@ -8535,11 +8535,11 @@
    ],
    "spec": "شاشة 16 بوصة • كارت RTX 3050 • 8GB رام • 512GB تخزين",
    "verdict": "buy",
-   "verdict_reason": "نزل من 55,199 لـ 53,954 — وفّرت 1,245 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 54,999 جنيه."
   },
   {
    "category": "laptops",
-   "drop": false,
+   "drop": true,
    "id": "asus-tuf-gaming-f16-fx607vu-core-7-240h-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z8C153818231173848014Z/45/_/1788880409/38d0c947-fad7-4856-ad0c-7be05a46bc4b.jpg",
    "name": "أسوس لابتوب جيمنج تاف F16 FX607VU — Core 7-240H • 16GB • 512GB SSD",
@@ -8548,8 +8548,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/asus-tuf-gaming-f16-fx607vu-rl167w-laptop-with-16-inch-wuxga-intel-core-7-240h-16-gigabyte-512-gigabyte-ssd-nvidia-geforce-rtx-4050-mecha-grey/N70434353V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
-     "price": 71999.0,
+     "last_checked": "2026-12-11",
+     "price": 71990,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/asus-tuf-gaming-f16-fx607vu-rl167w-laptop-with-16-inch-wuxga-intel-core-7-240h-16-gigabyte-512-gigabyte-ssd-nvidia-geforce-rtx-4050-mecha-grey/N70434353V/p/"
@@ -8557,7 +8557,7 @@
    ],
    "spec": "شاشة 16 بوصة • كارت RTX 4050 • 16GB رام • 512GB تخزين",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 71,999 جنيه."
+   "verdict_reason": "نزل من 71,999 لـ 71,990 — وفّرت 9 جنيه"
   },
   {
    "category": "laptops",
@@ -8570,7 +8570,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/asus-tuf-gaming-f16-fx607vu-rl167w-intel-core-7-processor-240h-2-5-ghz-nvidia-geforce-rtx-4050-laptop-gpu-16-inch-fhd-144hz-gaming-laptop-mecha-gray-mecha-gray/N70410533V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-11",
      "price": 73499.0,
      "stale": false,
      "store": "noon",
@@ -8592,7 +8592,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/asus-tuf-gaming-16-fx610jh-tu655w-gaming-laptop-intel-core-i5-14450hx-512gb-ssd-16gb-ram-ddr5-5600-nvidia-geforce-rtx-5050-8gb-gddr7-16-inch-fhd-1920-x-1200-wuxga-ips-level-144hz-win11-jaeger-gray-english-jaeger-gray/N72920749V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-11",
      "price": 74367,
      "stale": false,
      "store": "noon",
@@ -8614,7 +8614,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/asus-tuf-fx608jhi-tu657w-gaming-f16-gaming-laptop-intel-core-i7-14650hx-512gb-ssd-16gb-ddr5-ram-nvidia-geforce-rtx-5050-gddr7-8gb-16-inch-fhd-1920-x-1200-wuxga-ips-level-anti-glare-display-144hz-windows-11-jaeger-gray-jaeger-gray/N72920714V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-11",
      "price": 80849,
      "stale": false,
      "store": "noon",
