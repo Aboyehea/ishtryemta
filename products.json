@@ -5486,7 +5486,7 @@
   },
   {
    "category": "baby",
-   "drop": false,
+   "drop": true,
    "id": "fine-baby-size-4-58",
    "image": "https://f.nooncdn.com/p/pnsku/N53363118A/45/_/1695628416/3cd8ec1f-a3e8-4d2c-8688-6c2670d7c94b.jpg?width=800",
    "name": "حفاضات فاين بيبي دبل لوك مقاس 4 كبير 7-14 كجم — 58 حفاضة",
@@ -5496,7 +5496,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 459,
      "stale": false,
      "store": "jumia",
@@ -5506,8 +5506,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/58-piece-diapers-large-size-4-7-14-kg/N53363118A/p/?o=d671781c49b7d8cc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 366,
+     "last_checked": "2026-12-11",
+     "price": 334.68,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/58-piece-diapers-large-size-4-7-14-kg/N53363118A/p/?o=d671781c49b7d8cc"
@@ -5515,7 +5515,7 @@
    ],
    "spec": "حفاضات فاين بيبي دبل لوك • مقاس 4 كبير 7-14 كجم • 58 حفاضة • تقييم 4.5/5 على نون",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر على نون 366 جنيه — أرخص بـ93 جنيه من جوميا"
+   "verdict_reason": "نزل من 366 لـ 334.68 — وفّرت 31.32 جنيه"
   },
   {
    "category": "baby",
@@ -5527,8 +5527,8 @@
     {
      "affiliate_url": "https://jmia.io/lV7i5jW",
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 139,
+     "last_checked": "2026-12-11",
+     "price": 138.97,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/johnson-baby-oil-200ml-135184302.html"
@@ -5537,8 +5537,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/baby-oil-200ml/N20438948A/p/?o=c008071c79ba234d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 113.95,
+     "last_checked": "2026-12-11",
+     "price": 110,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/baby-oil-200ml/N20438948A/p/?o=c008071c79ba234d"
@@ -5546,7 +5546,7 @@
    ],
    "spec": "زيت جونسون للأطفال • 200 مل • ترطيب لطيف لبشرة الطفل • مختبر من أطباء الجلد",
    "verdict": "buy",
-   "verdict_reason": "نزل من 120 لـ 113.95 — وفّرت 6.05 جنيه"
+   "verdict_reason": "نزل من 113.95 لـ 110 — وفّرت 3.95 جنيه"
   },
   {
    "category": "baby",
@@ -5559,8 +5559,8 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 631,
+     "last_checked": "2026-12-11",
+     "price": 630.6,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/pampers-baby-dry-diapers-size-4-9-18-kg-58-diapers-134657240.html"
@@ -5569,7 +5569,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/58-piece-baby-dry-diapers-size-4-maxi-9-18-kg/N46218997A/p/?o=bc297b02c426c9ec&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 589.95,
      "stale": false,
      "store": "noon",
@@ -5591,7 +5591,7 @@
      "affiliate_url": "https://jmia.io/EcLzm9O",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 188,
      "stale": false,
      "store": "jumia",
@@ -5601,7 +5601,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pampers-sensitive-protect-baby-wipes-56-wipes/N70064346V/p/?o=d42bfd6a013024ab&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 251,
      "stale": false,
      "store": "noon",
@@ -5622,7 +5622,7 @@
     {
      "affiliate_url": "https://jmia.io/Zku3sAi",
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-11",
      "price": 229,
      "stale": false,
      "store": "jumia",
@@ -5632,7 +5632,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/workout-gloves-weight-lifting-gloves-for-men-and-women-breathable-half-finger-workout-gloves-for-weight-training-pull-up-gym-fitness-and-exercise-multicolor/Z937CF0AD9B8DFA073DEDZ/p/?o=z937cf0ad9b8dfa073dedz-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-11",
      "price": 236.55,
      "stale": false,
      "store": "noon",
@@ -5653,7 +5653,7 @@
     {
      "affiliate_url": "https://jmia.io/fWagfJe",
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-11",
      "price": 134,
      "stale": false,
      "store": "jumia",
@@ -5663,7 +5663,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/55lb-hand-grip-strengthener-with-digital-counter-adjustable-forearm-exerciser-and-finger-trainer-for-home-workout/Z6FED7E20A02C97E44738Z/p/?o=f469a2e65215dc3d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-11",
      "price": 168,
      "stale": false,
      "store": "noon",
