@@ -2667,7 +2667,7 @@
    ],
    "spec": "600 وات • دورق زجاج 1.2 لتر • سرعتان + نبض • مفرمة + مطحنة • تقنية TriAction • أسود",
    "verdict": "buy",
-   "verdict_reason": "كارفور أرخص سعر حالي 3,750 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 3,499 جنيه"
   },
   {
    "category": "kitchen",
@@ -2958,7 +2958,7 @@
    ],
    "spec": "50 لتر • 1500 وات • عزل بولي يوريثان • ترمومتر تناظري • أمان مزدوج • أبيض",
    "verdict": "buy",
-   "verdict_reason": "رنين أرخص سعر حالي 3,369 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 3,295 جنيه"
   },
   {
    "category": "heaters",
@@ -3606,7 +3606,7 @@
    ],
    "spec": "إلغاء ضوضاء ANC • بطارية حتى 38 ساعة • بلوتوث 5.4 • مقاومة IP54",
    "verdict": "wait",
-   "verdict_reason": "طلع من 972 لـ 1,699 — استنى لحد ما ينزل تاني"
+   "verdict_reason": "طلع من 972 لـ 1,350 — استنى لحد ما ينزل تاني"
   },
   {
    "category": "audio",
@@ -4157,8 +4157,8 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 2559,
+     "last_checked": "2026-12-11",
+     "price": 2559.2,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/adidas-runfalcon-5-shoes-ie8593-133884584.html"
@@ -4167,7 +4167,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/runfalcon-5-running-shoes/Z7C761C9095255650342BZ/p/?o=e9bcf47fba4ec1bd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 2445,
      "stale": false,
      "store": "noon",
@@ -4190,7 +4190,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 6799,
      "stale": false,
      "store": "jumia",
@@ -4200,7 +4200,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/court-vision-lo-nn/Z8CC0D1C71C5944D67E83Z/p/?o=d614adfbe2a74d3e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 4079,
      "stale": false,
      "store": "noon",
@@ -4213,7 +4213,7 @@
   },
   {
    "category": "shoes",
-   "drop": false,
+   "drop": true,
    "id": "nike-downshifter-13-women-fd6476",
    "image": "https://f.nooncdn.com/p/pzsku/Z798A1464E92CCF2A6432Z/45/1744312953/dbdea2c1-a2c2-4813-8a20-db4b277196c4.jpg?width=800",
    "name": "حذاء نايك داون شيفتر 13 حريمي — FD6476",
@@ -4223,8 +4223,8 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 4799,
+     "last_checked": "2026-12-11",
+     "price": 4799.2,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/nike-nike-downshifter-13-womens-road-running-shoes-whiteplatinum-tint-fd6476-101-125783608.html"
@@ -4233,8 +4233,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/w-nike-downshifter-13/Z798A1464E92CCF2A6432Z/p/?o=z798a1464e92ccf2a6432z-6&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 3151,
+     "last_checked": "2026-12-11",
+     "price": 3150,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/w-nike-downshifter-13/Z798A1464E92CCF2A6432Z/p/?o=z798a1464e92ccf2a6432z-6"
@@ -4242,7 +4242,7 @@
    ],
    "spec": "حذاء جري حريمي • FD6476",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,151 جنيه"
+   "verdict_reason": "نزل من 3,151 لـ 3,150 — وفّرت 1 جنيه"
   },
   {
    "category": "shoes",
@@ -4256,7 +4256,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 5600,
      "stale": false,
      "store": "jumia",
@@ -4266,7 +4266,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/promina/Z90D0149F9218383ADA67Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 3282,
      "stale": false,
      "store": "noon",
@@ -4289,7 +4289,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 4599,
      "stale": false,
      "store": "jumia",
@@ -4299,7 +4299,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/run-defy/Z00159AEF20EB02C00AB0Z/p/?o=f431dbf741668dac&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 2870,
      "stale": false,
      "store": "noon",
@@ -4322,7 +4322,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/classic-3-bar-logo-backpack/Z0F52E85A3F01B7060839Z/p/?o=b9b803b017a9ba8d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 1169,
      "stale": false,
      "store": "noon",
@@ -4332,7 +4332,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 1539,
      "stale": false,
      "store": "jumia",
@@ -4434,7 +4434,7 @@
    ],
    "spec": "ديجيتال • وقت العالم 31 منطقة زمنية • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.1 مم",
    "verdict": "buy",
-   "verdict_reason": "رنين أرخص سعر حالي 2,789 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 2,750 جنيه"
   },
   {
    "category": "watches",
@@ -4528,7 +4528,7 @@
    ],
    "spec": "أنالوج-ديجيتال • تيليميمو 30 • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.8 مم",
    "verdict": "buy",
-   "verdict_reason": "رنين أرخص سعر حالي 4,359 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 4,300 جنيه"
   },
   {
    "category": "watches",
@@ -20364,7 +20364,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 90Hz • معالج Exynos 1610 • كاميرا 50+5+2 ميجابكسل • بطارية 5000 مللي أمبير شحن 25 وات • أندرويد 17",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 19,399 جنيه.",
+   "verdict_reason": "جوميا أرخص سعر حالي 19,099 جنيه",
    "last_checked": "2026-12-11"
   },
   {
@@ -20397,7 +20397,7 @@
    ],
    "spec": "شاشة 6.7 بوصة PLS LCD 90Hz • معالج Helio G99 • كاميرا 50 ميجابكسل • بطارية 6000 مللي أمبير شحن 25 وات • أندرويد 17",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 10,899 جنيه.",
+   "verdict_reason": "جوميا أرخص سعر حالي 10,888 جنيه",
    "last_checked": "2026-12-11"
   },
   {
