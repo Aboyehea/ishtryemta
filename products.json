@@ -19532,7 +19532,7 @@
   },
   {
    "category": "audio",
-   "drop": false,
+   "drop": true,
    "id": "ae-bt-speaker-ball",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S924125dd30fe402da12e00f127e12f1fG.jpg",
    "name": "مكبر صوت بلوتوث كروي صوت جهير 360 درجة",
@@ -19541,23 +19541,23 @@
      "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005012727198344.html&subid=ae-bt-speaker-ball",
      "currency": "EGP",
      "delivery": "6 فبراير",
-     "free_shipping_egypt": true,
+     "free_shipping_egypt": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 461.98,
+     "last_checked": "2026-12-11",
+     "price": 455.52,
      "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005012727198344.html",
-     "old_price": 923.77
+     "old_price": 927.5
     }
    ],
    "spec": "صوت 360 درجة • تصميم كروي • قماش شبكي • بلوتوث لاسلكي • USB",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 461.98 جنيه شامل الشحن لمصر — متوفر"
+   "verdict_reason": "نزل من 461.98 لـ 455.52 — وفّرت 6.46 جنيه"
   },
   {
    "category": "gaming",
-   "drop": false,
+   "drop": true,
    "id": "ae-logitech-g102",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S158b0a1baa724ac38151a8d7216694c0x.jpg",
    "name": "ماوس ألعاب لوجيتك G102 سلكي إضاءة قابلة للتخصيص",
@@ -19565,20 +19565,20 @@
     {
      "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006678070473.html&subid=ae-logitech-g102",
      "currency": "EGP",
-     "delivery": "16-21 ديسمبر",
+     "delivery": "20 ديسمبر - 2 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 1255.2,
+     "last_checked": "2026-12-11",
+     "price": 1148.43,
      "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005006678070473.html",
-     "old_price": 3046.13
+     "old_price": 2835.03
     }
    ],
    "spec": "تسارع 30G • سرعة 300 IPS • لليدين الاتنين • ماوس سلكي بإضاءة قابلة للتخصيص",
    "verdict": "buy",
-   "verdict_reason": "علي إكسبريس أرخص سعر حالي 1,255.20 جنيه"
+   "verdict_reason": "نزل من 1,255.20 لـ 1,148.43 — وفّرت 106.77 جنيه"
   },
   {
    "category": "gaming",
@@ -19593,17 +19593,17 @@
      "delivery": "16-21 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 1829.53,
+     "last_checked": "2026-12-11",
+     "price": 1836.79,
      "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005009916209766.html",
-     "old_price": 4194.8
+     "old_price": 4211.74
     }
    ],
    "spec": "مفاتيح قابلة للتبديل Hot-swappable • إضاءة RGB • 61 زر • كيبورد ميكانيكي سلكي",
    "verdict": "buy",
-   "verdict_reason": "علي إكسبريس أرخص سعر حالي 1,829.53 جنيه"
+   "verdict_reason": "أقل سعر متاح على علي إكسبريس 1,836.79 جنيه — متوفر"
   },
   {
    "category": "phones",
@@ -19618,17 +19618,17 @@
      "delivery": "16-21 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 61.78,
+     "last_checked": "2026-12-11",
+     "price": 61.89,
      "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005013438448221.html",
-     "old_price": 672.66
+     "old_price": 675.37
     }
    ],
    "spec": "سيليكون سائل • مقاوم للصدمات • ضد بصمات الأصابع • قابل للغسل • آيفون 17/16 برو ماكس",
    "verdict": "buy",
-   "verdict_reason": "علي إكسبريس أرخص سعر حالي 61.78 جنيه"
+   "verdict_reason": "أقل سعر متاح على علي إكسبريس 61.89 جنيه — متوفر"
   },
   {
    "category": "phones",
@@ -19643,17 +19643,17 @@
      "delivery": "16-21 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 60.12,
+     "last_checked": "2026-12-11",
+     "price": 60.39,
      "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005013270362263.html",
-     "old_price": 653.58
+     "old_price": 656.22
     }
    ],
    "spec": "شحن سريع 240 واط • نايلون • تيار 5 أمبير • شاشة LED رقمية • أطوال 1 / 1.5 / 2 متر",
    "verdict": "buy",
-   "verdict_reason": "علي إكسبريس أرخص سعر حالي 60.12 جنيه"
+   "verdict_reason": "أقل سعر متاح على علي إكسبريس 60.39 جنيه — متوفر"
   },
   {
    "category": "phones",
@@ -19666,19 +19666,19 @@
      "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010373956403.html&subid=ae-magsafe-charger",
      "currency": "EGP",
      "delivery": "6 فبراير",
-     "free_shipping_egypt": true,
+     "free_shipping_egypt": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 149.69,
+     "last_checked": "2026-12-11",
+     "price": 150.16,
      "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005010373956403.html",
-     "old_price": 396.23
+     "old_price": 397.83
     }
    ],
    "spec": "شحن لاسلكي مغناطيسي 15 واط • آيفون 12–17 برو ماكس وآيربودز • شهادة RoHS, CE",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 149.69 جنيه شامل الشحن لمصر — متوفر"
+   "verdict_reason": "أقل سعر متاح على علي إكسبريس 150.16 جنيه — متوفر"
   },
   {
    "category": "kitchen",

@@ -7876,24 +7876,40 @@
   {
    "date": "2026-12-09",
    "lowest": 1255.2
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 1148.43
   }
  ],
  "ae-ajazz-nk61": [
   {
    "date": "2026-12-09",
    "lowest": 1829.53
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 1836.79
   }
  ],
  "ae-iphone-case-silicone": [
   {
    "date": "2026-12-09",
    "lowest": 61.78
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 61.89
   }
  ],
  "ae-usbc-cable-240w": [
   {
    "date": "2026-12-09",
    "lowest": 60.12
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 60.39
   }
  ],
  "ae-led-strip-5m": [
@@ -7972,6 +7988,26 @@
   {
    "date": "2026-12-11",
    "lowest": 1285
+  }
+ ],
+ "ae-bt-speaker-ball": [
+  {
+   "date": "2026-12-09",
+   "lowest": 461.98
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 455.52
+  }
+ ],
+ "ae-magsafe-charger": [
+  {
+   "date": "2026-12-09",
+   "lowest": 149.69
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 150.16
   }
  ]
 }
