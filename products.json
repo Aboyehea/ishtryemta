@@ -11394,14 +11394,14 @@
    "drop": false,
    "id": "fresh-25l-digital-microwave-with-black-fmw-25kc",
    "image": "https://f.nooncdn.com/p/bdad23d12b615cfc9fc49afc3cb4a4ba|pzsku/ZF45DD9E5ABA2C160ACF4Z/45/1769455769/31e04cab-4233-40ba-8d4a-2aa10da26c44.jpg",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "name": "ميكروويف فريش ديجيتال 25 لتر FMW-25KC — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/fresh-25l-digital-microwave-with-black-fmw-25kc/ZF45DD9E5ABA2C160ACF4Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-10",
+     "in_stock": false,
+     "last_checked": "2026-12-12",
      "old_price": 9000,
      "price": 5999,
      "stale": false,
@@ -11410,22 +11410,22 @@
     }
    ],
    "spec": "ميكروويف ديجيتال • 25 لتر • أسود",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 5,999 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "kitchen",
    "drop": false,
    "id": "toshiba-microwave-25-liter-inverter-900-watt",
    "image": "https://f.nooncdn.com/p/pzsku/ZCB7EFCDBBE3D0EEA0E20Z/45/_/1779721658/26863d09-a7c0-4527-bcdb-2cd45a0c8b19.jpg",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "name": "ميكروويف توشيبا 25 لتر انفرتر 900 وات MW3-EM25PEI(BK) — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/toshiba-microwave-25-liter-inverter-900-watt-black-mw3-em25pei-bk-25-l-900-w-mw3-em25pei-bk-black/N70214225V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "price": 7249,
      "stale": false,
      "store": "noon",
@@ -11441,14 +11441,14 @@
    "drop": false,
    "id": "toshiba-microwave-oven-with-grill-25l-900w-11",
    "image": "https://f.nooncdn.com/p/pzsku/Z863BFA5BB5EF43BAF923Z/45/_/1795010293/d82a5d49-3034-470c-8042-787b192980de.jpg",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "name": "ميكروويف توشيبا بالشواية 25 لتر 900 وات MW3-EG25PEI(MG) — رمادي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/toshiba-microwave-oven-with-grill-25l-900w-11-power-levels-output-elegant-morandi-gray-design-origin-inverter-technology-powerful-grill-function-easemax-clean-cavity-7-auto-menus-25-l-900-w-mw3-eg25pei-mg-black-mirror-door/N70205247V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "price": 7800,
      "stale": false,
      "store": "noon",
@@ -11464,14 +11464,14 @@
    "drop": true,
    "id": "fresh-25l-microwave-oven-with-grill-black-model",
    "image": "https://f.nooncdn.com/p/pzsku/ZD9B4D825646526574D6FZ/45/_/1792766144/e69b21ac-6959-4c68-94eb-6c7e6543db3c.jpg",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "name": "ميكروويف فريش بالشواية 25 لتر FMW-25KCG-BW — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/fresh-25l-microwave-oven-with-grill-black-model-fmw-25kcg-bw/ZD9B4D825646526574D6FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "price": 7643,
      "stale": false,
      "store": "noon",
@@ -11493,7 +11493,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/toshiba-microwave-oven-with-grill-34l-1100-watts-grill-power-1500-watts-microwave-power-10-power-levels-7-auto-cooking-menu-defrost-by-weight-time-qucik-start-34-l-1500-w-mm-eg34p-bk-black/N36112486A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "price": 11999,
      "stale": false,
      "store": "noon",
@@ -11502,11 +11502,12 @@
    ],
    "spec": "ميكروويف مع شواية • 34 لتر • 1500 وات • 10 مستويات طاقة • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 11,999 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 11,999 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "kitchen",
-   "drop": false,
+   "drop": true,
    "id": "grill-microwave-oven-with-smart-inverter-and",
    "image": "https://f.nooncdn.com/p/pzsku/Z37CC4D347E4B690A91F1Z/45/_/1780306525/7b57b235-25cc-470b-8316-70e61cf50726.jpg",
    "name": "ميكروويف بالشواية انفرتر ذكي 42 لتر 1200 وات MH8265DIS — أسود",
@@ -11515,16 +11516,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/grill-microwave-oven-with-smart-inverter-and-antibacterial-easy-clean-coating-42-l-1200-w-mh8265dis-black/N52484432A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
-     "price": 14459,
+     "last_checked": "2026-12-12",
+     "price": 12999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/grill-microwave-oven-with-smart-inverter-and-antibacterial-easy-clean-coating-42-l-1200-w-mh8265dis-black/N52484432A/p/"
     }
    ],
    "spec": "ميكروويف مع شواية • 42 لتر • 1200 وات • انفرتر ذكي • أسود",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 13,499 لـ 14,459 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 12,999 جنيه — السعر نازل، اشتري دلوقتي",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "audio",
