@@ -17307,7 +17307,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/electric-hand-mixer-5-speeds-with-turbo-button-and-stainless-steel-beaters-300-w-hmp20-000wh-white/N45005973A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 1356.15,
           "stale": false,
           "store": "noon",
@@ -17316,7 +17316,8 @@
       ],
       "spec": "ستانلس ستيل • HMP20.000WH",
       "verdict": "buy",
-      "verdict_reason": "نزل من 1,393 لـ 1,356.15 — وفّرت 36.85 جنيه"
+      "verdict_reason": "نزل من 1,393 لـ 1,356.15 — وفّرت 36.85 جنيه",
+      "last_checked": "2026-12-11"
     },
     {
       "category": "kitchen",
@@ -17329,7 +17330,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/sokani-stainless-egg-beater-model-sk-02017-800-watt-3-in-1/Z7C00402F029902B72669Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "old_price": 2500,
           "price": 1450,
           "stale": false,
@@ -17339,7 +17340,8 @@
       ],
       "spec": "SK-02017",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 1,450 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 1,450 جنيه.",
+      "last_checked": "2026-12-11"
     },
     {
       "category": "kitchen",
@@ -17352,8 +17354,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hand-mixer-electric-whisk-300w-5-speeds-turbo-button-twin-stainless-steel-kneader-and-beater-for-mixing-whipping-whisking-kneading-300-w-hmp20-000wh-white/N70250251V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 1820,
+          "last_checked": "2026-12-11",
+          "price": 1799,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/hand-mixer-electric-whisk-300w-5-speeds-turbo-button-twin-stainless-steel-kneader-and-beater-for-mixing-whipping-whisking-kneading-300-w-hmp20-000wh-white/N70250251V/p/"
@@ -17361,11 +17363,12 @@
       ],
       "spec": "ستانلس ستيل",
       "verdict": "buy",
-      "verdict_reason": "نزل من 1,899 لـ 1,820 — وفّرت 79 جنيه"
+      "verdict_reason": "نزل من 1,820 لـ 1,799 — وفّرت 21 جنيه",
+      "last_checked": "2026-12-11"
     },
     {
       "category": "kitchen",
-      "drop": false,
+      "drop": true,
       "id": "hand-mixer-450-w-hmp30ao-white",
       "image": "https://f.nooncdn.com/p/pzsku/Z70372564520152322783Z/45/_/1778748138/36513ad9-6e1d-4a9a-bbcb-1d6bbb9f40c6.jpg",
       "name": "مضرب يد كهربائي HMP30AO — أبيض • 450 وات",
@@ -17374,8 +17377,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hand-mixer-450-w-hmp30ao-white/N46753285A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 1940.35,
+          "last_checked": "2026-12-11",
+          "price": 1918,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/hand-mixer-450-w-hmp30ao-white/N46753285A/p/"
@@ -17383,7 +17386,8 @@
       ],
       "spec": "HMP30AO",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 1,940.35 جنيه."
+      "verdict_reason": "نزل من 1,940.35 لـ 1,918 — وفّرت 22.35 جنيه",
+      "last_checked": "2026-12-11"
     },
     {
       "category": "kitchen",
@@ -17396,7 +17400,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hand-mixer-electric-whisk-450-w-hmp30-a0-white/N44412726A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 1999,
           "stale": false,
           "store": "noon",
@@ -17405,11 +17409,12 @@
       ],
       "spec": "HMP30.A0",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 1,999 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 1,999 جنيه.",
+      "last_checked": "2026-12-11"
     },
     {
       "category": "kitchen",
-      "drop": false,
+      "drop": true,
       "id": "hmp30aowh-hand-mixer-450-w-hmp30-a0si-silver",
       "image": "https://f.nooncdn.com/p/pzsku/ZB949DCA1D08AD9851FABZ/45/_/1778748347/0004e1e3-0a95-4ab5-b6e8-442a7e9cb37f.jpg",
       "name": "مضرب يد كهربائي HMP30.A0SI — فضي • 450 وات",
@@ -17418,8 +17423,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hmp30aowh-hand-mixer-450-w-hmp30-a0si-silver/N50629741A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 2078.05,
+          "last_checked": "2026-12-11",
+          "price": 2057,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/hmp30aowh-hand-mixer-450-w-hmp30-a0si-silver/N50629741A/p/"
@@ -17427,7 +17432,8 @@
       ],
       "spec": "HMP30.A0SI",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 2,078.05 جنيه."
+      "verdict_reason": "نزل من 2,078.05 لـ 2,057 — وفّرت 21.05 جنيه",
+      "last_checked": "2026-12-11"
     },
     {
       "category": "kitchen",
