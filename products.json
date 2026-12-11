@@ -2778,7 +2778,7 @@
           "affiliate_url": "https://jmia.io/SvOQ107",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 4585,
           "stale": false,
           "store": "jumia",
@@ -2788,7 +2788,7 @@
           "affiliate_url": "https://www.noon.com:443/egypt-en/essential-air-fryer-with-rapid-air-technology-4-1-l-1400-w-hd9200-91-90-black/N53270133A/p/?o=a5beb27ee81375eb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 6359,
           "stale": false,
           "store": "noon",
@@ -2801,7 +2801,7 @@
     },
     {
       "category": "kitchen",
-      "drop": false,
+      "drop": true,
       "id": "tefal-airfryer-ey2418eg-5l",
       "image": "https://f.nooncdn.com/products/pnsku/N70305334V/45/_/1772531619/0fb10480-d25a-45fa-bf9c-c84d71c4ff71.jpg",
       "name": "قلاية تيفال Easy Fry Max EY2418EG — 5 لتر",
@@ -2811,7 +2811,7 @@
           "affiliate_url": "https://jmia.io/FZoUJpK",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 5249,
           "stale": false,
           "store": "jumia",
@@ -2821,8 +2821,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/oil-less-fryer-easy-fry-max-mechanical-5-l-1550-w-ey2418eg-black/N70305334V/p/?o=fc1e9ce5c8c1d0ac&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 5249,
+          "last_checked": "2026-12-11",
+          "price": 5144.02,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/oil-less-fryer-easy-fry-max-mechanical-5-l-1550-w-ey2418eg-black/N70305334V/p/?o=fc1e9ce5c8c1d0ac",
@@ -2831,11 +2831,11 @@
       ],
       "spec": "1500 وات • 5 لتر • تحكم ميكانيكي • حرارة 80-200° • تايمر 60 دقيقة • سلة غير لاصقة • أسود",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على جوميا ونون 5,249 جنيه"
+      "verdict_reason": "نزل من 5,249 لـ 5,144.02 — وفّرت 104.98 جنيه"
     },
     {
       "category": "heaters",
-      "drop": false,
+      "drop": true,
       "id": "ariston-heater-rubis-pro-50",
       "image": "https://f.nooncdn.com/p/pzsku/Z8825D4D513D6EE2F3101Z/45/_/1779791802/af18b539-dd24-4f1e-bd33-96c72045bcf3.jpg?width=800",
       "name": "سخان أريستون RUBIS PRO 50 V EG — 50 لتر كهرباء",
@@ -2845,7 +2845,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 4652,
           "stale": false,
           "store": "jumia",
@@ -2856,8 +2856,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-50-liters-rubis-pro-50-v-eg-1-white/N70154614V/p/?o=d38adddfd413169d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 4090,
+          "last_checked": "2026-12-11",
+          "price": 4030.4,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-50-liters-rubis-pro-50-v-eg-1-white/N70154614V/p/?o=d38adddfd413169d"
@@ -2865,7 +2865,7 @@
       ],
       "spec": "50 لتر • تيتانيوم • عنصر نحاس • 1500 وات • أبيض",
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 4,090 جنيه"
+      "verdict_reason": "نزل من 4,090 لـ 4,030.40 — وفّرت 59.60 جنيه"
     },
     {
       "category": "heaters",
@@ -2879,8 +2879,8 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 6800,
+          "last_checked": "2026-12-11",
+          "price": 6499,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/ariston-speed-evo-10-ng-gas-water-heater-10-liters-white-133743842.html",
@@ -2890,8 +2890,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-with-adaptor-speed-evo-10-l-ng-adpt-white/N70249482V/p/?o=ae49bd8e43f24bfe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 6149,
+          "last_checked": "2026-12-11",
+          "price": 5900,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-with-adaptor-speed-evo-10-l-ng-adpt-white/N70249482V/p/?o=ae49bd8e43f24bfe"
@@ -2899,7 +2899,7 @@
       ],
       "spec": "10 لتر • غاز طبيعي • مع أدابتور • تصميم مدمج • أبيض",
       "verdict": "buy",
-      "verdict_reason": "نزل من 6,198.95 لـ 6,149 — وفّرت 49.95 جنيه"
+      "verdict_reason": "نزل من 6,149 لـ 5,900 — وفّرت 249 جنيه"
     },
     {
       "category": "heaters",
@@ -2913,7 +2913,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 6399,
           "stale": false,
           "store": "jumia",
@@ -2922,8 +2922,8 @@
         {
           "affiliate_url": null,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 5999,
+          "last_checked": "2026-12-11",
+          "price": 5899,
           "stale": false,
           "store": "raneen",
           "url": "https://www.raneen.com/en/el1145627slv-conf"
@@ -2931,7 +2931,7 @@
       ],
       "spec": "10 لتر • غاز طبيعي • شاشة ديجيتال • إشعال إلكتروني • ضمان 3 سنوات • رمادي",
       "verdict": "buy",
-      "verdict_reason": "نزل من 6,210 لـ 5,999 — وفّرت 211 جنيه"
+      "verdict_reason": "نزل من 5,999 لـ 5,899 — وفّرت 100 جنيه"
     },
     {
       "category": "heaters",
@@ -2944,7 +2944,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 3295,
           "stale": false,
           "store": "jumia",
@@ -2953,8 +2953,8 @@
         {
           "affiliate_url": null,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 3379,
+          "last_checked": "2026-12-11",
+          "price": 3369,
           "stale": false,
           "store": "raneen",
           "url": "https://www.raneen.com/en/fresh-relax-electric-water-heater-50-liters-white-2"
@@ -2962,7 +2962,7 @@
       ],
       "spec": "50 لتر • 1500 وات • عزل بولي يوريثان • ترمومتر تناظري • أمان مزدوج • أبيض",
       "verdict": "buy",
-      "verdict_reason": "رنين أرخص سعر حالي 3,379 جنيه"
+      "verdict_reason": "رنين أرخص سعر حالي 3,369 جنيه"
     },
     {
       "category": "heaters",
