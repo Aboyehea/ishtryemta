@@ -8905,7 +8905,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/65-crystal-uhd-4k-smart-led-tv-crystal-processor-4k-tizen-os-2025-black-ua65u8000fuxeg-ua65u8000fuxeg-black/N70196076V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-11",
      "price": 28632,
      "stale": false,
      "store": "noon",
@@ -8918,7 +8918,7 @@
   },
   {
    "category": "screens",
-   "drop": true,
+   "drop": false,
    "id": "samsung-75inch-ua75u8000huxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z679699D85D229606690EZ/45/_/1778505389/b7f491e5-ea29-4ea9-852f-7b26bbf299e5.jpg",
    "last_checked": "2026-12-10",
@@ -8928,8 +8928,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/75-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua75u8000huxeg-black/N70370365V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
-     "price": 37982.85,
+     "last_checked": "2026-12-11",
+     "price": 37983,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/75-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua75u8000huxeg-black/N70370365V/p/"
@@ -8937,11 +8937,11 @@
    ],
    "spec": "سمارت • دقة 4K",
    "verdict": "buy",
-   "verdict_reason": "نزل من 38012.75 لـ 37982.85 — وفّرت 29.9 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 37,983 جنيه"
   },
   {
    "category": "screens",
-   "drop": true,
+   "drop": false,
    "id": "samsung-85inch-ua85u8000huxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z2AB956B480250119E509Z/45/_/1778505397/b1008fde-eb3a-4d1c-a581-2a896fc0561d.jpg",
    "last_checked": "2026-12-10",
@@ -8951,8 +8951,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/85-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua85u8000huxeg-black/N70370366V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
-     "price": 59438.3,
+     "last_checked": "2026-12-11",
+     "price": 59439,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/85-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua85u8000huxeg-black/N70370366V/p/"
@@ -8960,7 +8960,7 @@
    ],
    "spec": "سمارت • دقة 4K",
    "verdict": "buy",
-   "verdict_reason": "نزل من 60,745.8 لـ 59,438.3 — وفّرت 1,307.5 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 59,439 جنيه"
   },
   {
    "category": "screens",
@@ -8974,7 +8974,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/85-crystal-uhd-4k-smart-led-tv-crystal-processor-4k-tizen-os-2025-black-ua85u8000fuxeg-ua85u8000fuxeg-black/N70196037V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-11",
      "price": 59999.0,
      "stale": false,
      "store": "noon",
@@ -8996,7 +8996,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/vision-ai-2026-75-inch-4k-smart-tv-with-mini-led-technology-model-m80h-ua75m80hauxeg-black/N70373661V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-11",
      "price": 64999.0,
      "stale": false,
      "store": "noon",
@@ -9018,8 +9018,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/lg-43-nano-4k-uhd-ai-smart-tv-2026-nanocell-7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-lg-shield-43nu850b6la-43nu850b6la-black/N70373648V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 16159.0,
+     "last_checked": "2026-12-11",
+     "price": 16169,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/lg-43-nano-4k-uhd-ai-smart-tv-2026-nanocell-7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-lg-shield-43nu850b6la-43nu850b6la-black/N70373648V/p/"
@@ -9027,7 +9027,7 @@
    ],
    "spec": "سمارت • نظام webOS • دقة 4K • HDR",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 16,159 جنيه."
+   "verdict_reason": "نون أرخص سعر حالي 16,169 جنيه"
   },
   {
    "category": "screens",
