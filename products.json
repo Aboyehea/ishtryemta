@@ -20314,6 +20314,179 @@
       "verdict": "buy",
       "verdict_reason": "أرخص سعر دلوقتي 6,018.20 جنيه على نون — أرخص موبايل جديد في السوق، وجوميا بتبيعه بـ 6,066 جنيه.",
       "last_checked": "2026-12-10"
+    },
+    {
+      "category": "phones",
+      "drop": false,
+      "id": "samsung-galaxy-a37-5g-12gb-256gb-awesome-charcoal",
+      "image": "https://f.nooncdn.com/p/pzsku/ZDD2E20E86F3BF9DA228AZ/45/_/1776866587/6e15efc1-dcc1-41d0-9a33-e746b60c7e78.jpg?width=800",
+      "name": "سامسونج جالاكسي A37 (5G) — 12 جيجا رام + 256 جيجا — فحمي",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-11",
+          "price": 26999,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/samsung-galaxy-a37-6.7-12gb-ram256gb-rom-android-16-5g-awesome-charcoal-134327220.html",
+          "old_price": 29760
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-11",
+          "price": 26999,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/galaxy-a37-dual-sim-awesome-charcoal-12gb-ram-256gb-5g-middle-east-version/N70358188V/p/?o=bf1a680b2d4c9a9f",
+          "old_price": 34999
+        }
+      ],
+      "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Exynos 1480 • كاميرا 50+8+5 ميجابكسل • بطارية 5000 مللي أمبير • مقاومة IP68 • أندرويد 16",
+      "verdict": "buy",
+      "verdict_reason": "السعر 26,999 جنيه على جوميا ونون زي بعض — أقل بكتير من سعره المشطوب 34,999 جنيه على نون (خصم 22%)، فاشتري دلوقتي.",
+      "last_checked": "2026-12-11"
+    },
+    {
+      "category": "phones",
+      "drop": false,
+      "id": "samsung-galaxy-a18-4g-8gb-256gb-black",
+      "image": "https://f.nooncdn.com/p/pzsku/ZF51052151F29C9E6BF79Z/45/_/1792585671/3d85074d-541c-46f4-983b-1c291dd082cc.jpg?width=800",
+      "name": "سامسونج جالاكسي A18 (4G) — 8 جيجا رام + 256 جيجا — أسود",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-11",
+          "price": 19099,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/samsung-galaxy-a18-dual-sim-4g-8gb-256gb-black-135337045.html",
+          "old_price": 24984
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-11",
+          "price": 19399,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/galaxy-a18-dual-sim-4g-black-8gb-ram-256gb-middle-east-version/N70440080V/p/?o=ca60beb70b074a4b",
+          "old_price": 23099
+        }
+      ],
+      "spec": "شاشة 6.7 بوصة Super AMOLED 90Hz • معالج Exynos 1610 • كاميرا 50+5+2 ميجابكسل • بطارية 5000 مللي أمبير شحن 25 وات • أندرويد 17",
+      "verdict": "buy",
+      "verdict_reason": "أرخص سعر دلوقتي 19,099 جنيه على جوميا — أقل من سعره المشطوب 24,984 جنيه، ونون بتبيعه بـ 19,399 جنيه.",
+      "last_checked": "2026-12-11"
+    },
+    {
+      "category": "phones",
+      "drop": false,
+      "id": "samsung-galaxy-a08-4g-4gb-128gb-green",
+      "image": "https://f.nooncdn.com/p/pzsku/ZA6263F365472E62282FFZ/45/_/1790029313/d90b7ca0-b2e3-466c-b12c-65ff588a8040.jpg?width=800",
+      "name": "سامسونج جالاكسي A08 (4G) — 4 جيجا رام + 128 جيجا — أخضر",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-11",
+          "price": 10888,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/samsung-galaxy-a08-dual-sim-4g-4gb-128gb-green-135203914.html",
+          "old_price": 13880
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-11",
+          "price": 10899,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/galaxy-a08-dual-sim-green-4gb-ram-128gb-4g-middle-east-version/N70438866V/p/?o=d51fc68e8c23160a",
+          "old_price": 13399
+        }
+      ],
+      "spec": "شاشة 6.7 بوصة PLS LCD 90Hz • معالج Helio G99 • كاميرا 50 ميجابكسل • بطارية 6000 مللي أمبير شحن 25 وات • أندرويد 17",
+      "verdict": "buy",
+      "verdict_reason": "أرخص سعر دلوقتي 10,888 جنيه على جوميا — أقل من سعره المشطوب 13,880 جنيه، ونون بتبيعه بـ 10,899 جنيه.",
+      "last_checked": "2026-12-11"
+    },
+    {
+      "category": "phones",
+      "drop": false,
+      "id": "oppo-a7-pro-5g-6gb-256gb-shine-titanium",
+      "image": "https://f.nooncdn.com/p/pzsku/Z0594F957346F5661490EZ/45/_/1795219659/80ca9980-595d-485a-97ec-950f0f6da2c5.jpg?width=800",
+      "name": "أوبو A7 برو (5G) — 6 جيجا رام + 256 جيجا — تيتانيوم لامع",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-11",
+          "price": 26999,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/oppo-a7-pro-dual-sim-5g-6gb-256gb-shine-titanium-135491300.html",
+          "old_price": 28999
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-11",
+          "price": 26999,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/a7-pro-dual-sim-6gb-ram-256gb-shine-titanium-5g-middle-east-version/N72965060V/p/?o=f312b912edeba41a"
+        }
+      ],
+      "spec": "شاشة 6.57 بوصة AMOLED 120Hz • معالج Dimensity 6360 Max • كاميرا 50 ميجابكسل OIS • بطارية 8000 مللي أمبير شحن سريع 45 وات • مقاومة IP68/IP69K • أندرويد 16",
+      "verdict": "wait",
+      "verdict_reason": "السعر 26,999 جنيه على جوميا ونون زي بعض والخصم لسه صغير (المشطوب 28,999 جنيه) — موبايل جديد وبطاريته 8000 مللي أمبير، بس استنى شوية لحد ما سعره ينزل بعد الإطلاق.",
+      "last_checked": "2026-12-11"
+    },
+    {
+      "category": "phones",
+      "drop": false,
+      "id": "poco-c71-4g-4gb-128gb-black",
+      "image": "https://f.nooncdn.com/p/pzsku/Z9EA0E45B905E2DCCFC43Z/45/_/1794811534/5f4af747-40b4-4ea8-9b37-f4dbe35ec907.jpg?width=800",
+      "name": "بوكو C71 (4G) — 4 جيجا رام + 128 جيجا — أسود",
+      "retailers": [
+        {
+          "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+          "deep_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-11",
+          "price": 9812,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/poco-c71-dual-sim-black-4gb-128gb-4g-135493072.html",
+          "old_price": 10500
+        },
+        {
+          "affiliate_url": null,
+          "custom_link_todo": true,
+          "in_stock": true,
+          "last_checked": "2026-12-11",
+          "price": 9364.25,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/poco-c71-dual-sim-black-4gb-128gb-4g-global-version/N70170964V/p/?o=ac6949e9b0ea1e9f"
+        }
+      ],
+      "spec": "شاشة 6.88 بوصة LCD 120Hz • معالج Unisoc T7250 • كاميرا 32 ميجابكسل • بطارية 5200 مللي أمبير شحن 15 وات • أندرويد 15 (Go)",
+      "verdict": "buy",
+      "verdict_reason": "أرخص سعر دلوقتي 9,364.25 جنيه على نون وباقي قطعتين بس — وجوميا بتبيعه بـ 9,812 جنيه (المشطوب 10,500 جنيه)، فاشتري دلوقتي.",
+      "last_checked": "2026-12-11"
     }
   ]
 }
