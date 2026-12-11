@@ -2197,7 +2197,7 @@
         {
           "affiliate_url": "https://jmia.io/j9zLJjJ",
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 9999,
           "stale": false,
           "store": "jumia",
@@ -2207,7 +2207,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hot-60i-dual-sim-sleek-black-6-6gb-ram-128gb-4g-middle-east-version/N70204489V/p/?o=c1323c26d47edd5f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 9999,
           "stale": false,
           "store": "noon",
@@ -2230,7 +2230,7 @@
           "affiliate_url": "https://jmia.io/aJHqePQ",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 13720,
           "stale": false,
           "store": "jumia",
@@ -2240,7 +2240,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hot-70-dual-sim-dive-blue-8gb-ram-256gb-middle-east-version/N70389539V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "old_price": 17999,
           "price": 13599,
           "stale": false,
@@ -2263,7 +2263,7 @@
           "affiliate_url": "https://jmia.io/AGWk14A",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 19764.13,
           "stale": false,
           "store": "jumia",
@@ -2273,8 +2273,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/note-50-s-dual-sim-titanium-grey-8gb-ram-256gb-5g-middle-east-version/N70166624V/p/?o=ffeaed2b0512a9dd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 19998.95,
+          "last_checked": "2026-12-11",
+          "price": 19830.6,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/note-50-s-dual-sim-titanium-grey-8gb-ram-256gb-5g-middle-east-version/N70166624V/p/?o=ffeaed2b0512a9dd"
@@ -2286,7 +2286,7 @@
     },
     {
       "category": "phones",
-      "drop": true,
+      "drop": false,
       "id": "oppo-reno-16f-5g",
       "image": "https://f.nooncdn.com/p/pzsku/Z3C359C112D3A77482917Z/45/_/1786461142/209fb005-7e83-4c92-996e-8606d53e2717.jpg?width=800",
       "name": "أوبو رينو 16f (5G) — 8 جيجا رام + 256 جيجا",
@@ -2295,8 +2295,8 @@
           "affiliate_url": "https://jmia.io/x6m1A6Q",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 27313,
+          "last_checked": "2026-12-11",
+          "price": 27660,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/reno-16f-dual-sim-5g-8gb-256gb-pop-white-oppo-mpg3970089.html"
@@ -2305,7 +2305,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/oppo-reno16-f-dual-sim-pop-white-8gb-ram-256gb-5g-middle-east-version/N70406196V/p/?o=e6e3f101358cb22f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 32999,
           "stale": false,
           "store": "noon",
@@ -2314,7 +2314,7 @@
       ],
       "spec": "شاشة AMOLED 6.57 بوصة 120Hz • بطارية 7000 • كاميرا 50MP ثلاثية • شحن 80W",
       "verdict": "buy",
-      "verdict_reason": "جوميا أرخص سعر حالي 27,313 جنيه"
+      "verdict_reason": "جوميا أرخص سعر حالي 27,660 جنيه"
     },
     {
       "category": "phones",
@@ -2327,7 +2327,7 @@
           "affiliate_url": "https://jmia.io/WhzNLSV",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 11770,
           "stale": false,
           "store": "jumia",
@@ -2337,8 +2337,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/c71-dual-sim-forest-owl-4gb-ram-256gb-4g-middle-east-version/N70355975V/p/?o=cec63998425c335b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 12635,
+          "last_checked": "2026-12-11",
+          "price": 12635.95,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/c71-dual-sim-forest-owl-4gb-ram-256gb-4g-middle-east-version/N70355975V/p/?o=cec63998425c335b"
@@ -2350,7 +2350,7 @@
     },
     {
       "category": "phones",
-      "drop": true,
+      "drop": false,
       "id": "realme-c75",
       "image": "https://www.eo.cz/data/pic_large/PR95REA32-2f.jpg",
       "name": "ريلمي C75 — 8 جيجا رام + 256 جيجا",
@@ -2359,18 +2359,19 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": false,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 13990,
           "stale": false,
           "store": "jumia",
-          "url": "https://www.jumia.com.eg/realme-c75-dual-sim-4g-256gb8gb-mobile-phone-6.7-inches-storm-black-130977992.html"
+          "url": "https://www.jumia.com.eg/realme-c75-dual-sim-4g-256gb8gb-mobile-phone-6.7-inches-storm-black-130977992.html",
+          "broken": true
         },
         {
           "affiliate_url": "https://www.noon.com/egypt-en/c75-dual-sim-storm-black-8gb-256gb-4g-middle-east-version/N70136361V/p/?o=eb766a2ec6da91da&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 15520,
+          "last_checked": "2026-12-11",
+          "price": 15699.4,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/c75-dual-sim-storm-black-8gb-256gb-4g-middle-east-version/N70136361V/p/?o=eb766a2ec6da91da"
@@ -2378,7 +2379,7 @@
       ],
       "spec": "شاشة IPS 6.72 بوصة 90Hz • بطارية 5828 • كاميرا 50MP • مقاومة IP68/IP69",
       "verdict": "buy",
-      "verdict_reason": "نزل من 16,999 لـ 15,520 — وفّرت 1,479 جنيه"
+      "verdict_reason": "نون أرخص سعر حالي 15,699.40 جنيه"
     },
     {
       "category": "phones",
