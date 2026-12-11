@@ -775,6 +775,10 @@
     {
       "date": "2026-12-06",
       "lowest": 4090
+    },
+    {
+      "date": "2026-12-11",
+      "lowest": 4030.4
     }
   ],
   "ariston-heater-speed-evo-10ng-gas": [
@@ -793,6 +797,10 @@
     {
       "date": "2026-12-09",
       "lowest": 6149
+    },
+    {
+      "date": "2026-12-11",
+      "lowest": 5900
     }
   ],
   "ariston-water-heater-10-liter-natural-gas-speed": [
@@ -2273,6 +2281,10 @@
     {
       "date": "2026-12-07",
       "lowest": 5999
+    },
+    {
+      "date": "2026-12-11",
+      "lowest": 5899
     }
   ],
   "fresh-heater-relax-50": [
@@ -2283,6 +2295,10 @@
     {
       "date": "2026-12-08",
       "lowest": 3295
+    },
+    {
+      "date": "2026-12-11",
+      "lowest": 3369
     }
   ],
   "fresh-heater-relax-80": [
@@ -6878,6 +6894,10 @@
     {
       "date": "2026-12-04",
       "lowest": 5249
+    },
+    {
+      "date": "2026-12-11",
+      "lowest": 5144.02
     }
   ],
   "tefal-fan-vg4110ee-16": [
