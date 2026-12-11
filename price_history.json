@@ -549,6 +549,172 @@
    "lowest": 5199
   }
  ],
+ "ae-ajazz-nk61": [
+  {
+   "date": "2026-12-09",
+   "lowest": 1829.53
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 1836.79
+  }
+ ],
+ "ae-bt-speaker-ball": [
+  {
+   "date": "2026-12-09",
+   "lowest": 461.98
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 455.52
+  }
+ ],
+ "ae-car-phone-holder": [
+  {
+   "date": "2026-12-09",
+   "lowest": 60.16
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 60.39
+  }
+ ],
+ "ae-iphone-case-silicone": [
+  {
+   "date": "2026-12-09",
+   "lowest": 61.78
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 61.89
+  }
+ ],
+ "ae-kitchen-scale": [
+  {
+   "date": "2026-12-09",
+   "lowest": 581.15
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 582.35
+  }
+ ],
+ "ae-led-night-light": [
+  {
+   "date": "2026-12-09",
+   "lowest": 132.05
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 132.07
+  }
+ ],
+ "ae-led-strip-5m": [
+  {
+   "date": "2026-12-09",
+   "lowest": 366.55
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 98.95
+  }
+ ],
+ "ae-logitech-g102": [
+  {
+   "date": "2026-12-09",
+   "lowest": 1255.2
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 1148.43
+  }
+ ],
+ "ae-magsafe-charger": [
+  {
+   "date": "2026-12-09",
+   "lowest": 149.69
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 150.16
+  }
+ ],
+ "ae-mini-chopper": [
+  {
+   "date": "2026-12-09",
+   "lowest": 732.19
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 733.78
+  }
+ ],
+ "ae-mini-humidifier": [
+  {
+   "date": "2026-12-09",
+   "lowest": 249.17
+  }
+ ],
+ "ae-mlg-trimmer": [
+  {
+   "date": "2026-12-09",
+   "lowest": 544.55
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 545.65
+  }
+ ],
+ "ae-smartwatch-health-92": [
+  {
+   "date": "2026-12-09",
+   "lowest": 92.44
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 92.69
+  }
+ ],
+ "ae-smartwatch-series10-2026": [
+  {
+   "date": "2026-12-09",
+   "lowest": 995.08
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 998.97
+  }
+ ],
+ "ae-tnce-plug": [
+  {
+   "date": "2026-12-09",
+   "lowest": 300.76
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 271.15
+  }
+ ],
+ "ae-tuya-bulb": [
+  {
+   "date": "2026-12-09",
+   "lowest": 496.51
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 498.52
+  }
+ ],
+ "ae-usbc-cable-240w": [
+  {
+   "date": "2026-12-09",
+   "lowest": 60.12
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 60.39
+  }
+ ],
  "ai-eco-master-1-5-hp-inverter-cool-only-split-ac": [
   {
    "date": "2026-12-05",
@@ -791,6 +957,16 @@
   {
    "date": "2026-12-11",
    "lowest": 4030.4
+  }
+ ],
+ "ariston-heater-rubis-pro-80": [
+  {
+   "date": "2026-12-09",
+   "lowest": 4699
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 4651
   }
  ],
  "ariston-heater-speed-evo-10ng-gas": [
@@ -1563,6 +1739,22 @@
    "lowest": 5500
   }
  ],
+ "clary-fresh-scalp-spray-120ml": [
+  {
+   "date": "2026-12-09",
+   "lowest": 230
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 240
+  }
+ ],
+ "clary-hair-care-set-4pcs": [
+  {
+   "date": "2026-12-09",
+   "lowest": 1396.85
+  }
+ ],
  "cloudfoam-flex-laces": [
   {
    "date": "2026-12-05",
@@ -1681,6 +1873,26 @@
   {
    "date": "2026-12-05",
    "lowest": 163
+  }
+ ],
+ "defenscalp-hair-care-bundle": [
+  {
+   "date": "2026-12-09",
+   "lowest": 2425
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 1358
+  }
+ ],
+ "defenscalp-hair-care-set": [
+  {
+   "date": "2026-12-09",
+   "lowest": 2045
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 1285
   }
  ],
  "dell-g15-5530-core-i5-13450hx-16gb-512gb": [
@@ -1975,6 +2187,16 @@
    "lowest": 3190
   }
  ],
+ "earldom-power-bank-et-pd71-10000mah-120w-grey": [
+  {
+   "date": "2026-12-09",
+   "lowest": 999
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 1099
+  }
+ ],
  "el-shabah-stand-fan-18-inch-7-5-w-fst-542-multicolor": [
   {
    "date": "2026-12-05",
@@ -2131,6 +2353,16 @@
   {
    "date": "2026-12-05",
    "lowest": 2149
+  }
+ ],
+ "favelin-miracle-revive-hijab-set-3pcs": [
+  {
+   "date": "2026-12-09",
+   "lowest": 1177
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 941
   }
  ],
  "fekra-premium-18-pcs-kit-for-xiaomi-x20-x20-plus-x10-x10-plu": [
@@ -2844,6 +3076,12 @@
   {
    "date": "2026-12-05",
    "lowest": 880
+  }
+ ],
+ "hisense-32-inch-32a4q-vidaa-smart-tv": [
+  {
+   "date": "2026-12-10",
+   "lowest": 7800
   }
  ],
  "hisense-55inch-55a6n-4k": [
@@ -3626,6 +3864,12 @@
    "lowest": 168
   }
  ],
+ "itel-a100c-4g-2gb-64gb-titanium-gold": [
+  {
+   "date": "2026-12-10",
+   "lowest": 6018.2
+  }
+ ],
  "jac-oil-heater-ngh-3211b-11": [
   {
    "date": "2026-12-04",
@@ -3734,6 +3978,10 @@
   {
    "date": "2026-12-07",
    "lowest": 868.85
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 1225
   }
  ],
  "k1-kaleid-flux-enhanced-wired-controller-for-xbox": [
@@ -4601,6 +4849,16 @@
    "lowest": 7260
   }
  ],
+ "multi-port-usb-car-charger-pd-qc30": [
+  {
+   "date": "2026-12-09",
+   "lowest": 74.21
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 67.27
+  }
+ ],
  "mz-01-smart-dash-cam-for-safe-driving": [
   {
    "date": "2026-12-05",
@@ -4909,6 +5167,12 @@
   {
    "date": "2026-12-10",
    "lowest": 9779
+  }
+ ],
+ "oppo-a7-pro-5g-6gb-256gb-shine-titanium": [
+  {
+   "date": "2026-12-11",
+   "lowest": 26999
   }
  ],
  "oppo-reno-15-5g-12gb-256gb-white": [
@@ -5389,6 +5653,12 @@
   {
    "date": "2026-12-09",
    "lowest": 19435
+  }
+ ],
+ "poco-c71-4g-4gb-128gb-black": [
+  {
+   "date": "2026-12-11",
+   "lowest": 9364.25
   }
  ],
  "portable-bluetooth-speaker-waterproof-with-rgb": [
@@ -6309,6 +6579,12 @@
    "lowest": 28979
   }
  ],
+ "samsung-galaxy-a08-4g-4gb-128gb-green": [
+  {
+   "date": "2026-12-11",
+   "lowest": 10899
+  }
+ ],
  "samsung-galaxy-a17-4g-4gb-128gb-gray": [
   {
    "date": "2026-12-05",
@@ -6351,10 +6627,22 @@
    "lowest": 12999
   }
  ],
+ "samsung-galaxy-a18-4g-8gb-256gb-black": [
+  {
+   "date": "2026-12-11",
+   "lowest": 19399
+  }
+ ],
  "samsung-galaxy-a36-5g-8gb-256gb-white": [
   {
    "date": "2026-12-05",
    "lowest": 20999.0
+  }
+ ],
+ "samsung-galaxy-a37-5g-12gb-256gb-awesome-charcoal": [
+  {
+   "date": "2026-12-11",
+   "lowest": 26999
   }
  ],
  "samsung-galaxy-a56-5g-8gb-128gb-graphite": [
@@ -6415,6 +6703,32 @@
    "lowest": 43031
   }
  ],
+ "samsung-galaxy-s26-fe-5g-8gb-512gb-graphite": [
+  {
+   "date": "2026-12-09",
+   "lowest": 45850.7
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 46016.95
+  }
+ ],
+ "samsung-galaxy-s26-plus-5g-12gb-256gb-sky-blue": [
+  {
+   "date": "2026-12-10",
+   "lowest": 63999
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 63333
+  }
+ ],
+ "samsung-galaxy-s26-ultra-5g-12gb-256gb-black": [
+  {
+   "date": "2026-12-10",
+   "lowest": 68748
+  }
+ ],
  "samsung-tv-43": [
   {
    "date": "2026-12-04",
@@ -6435,6 +6749,16 @@
   {
    "date": "2026-12-08",
    "lowest": 15299
+  }
+ ],
+ "samsung-z-flip7-shockproof-case": [
+  {
+   "date": "2026-12-09",
+   "lowest": 185.17
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 185.31
   }
  ],
  "sd-1010-wireless-headphones-with-over-ear-deep": [
@@ -7423,6 +7747,16 @@
    "lowest": 12750
   }
  ],
+ "ugreen-65w-gan-charger": [
+  {
+   "date": "2026-12-09",
+   "lowest": 1980.42
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 1989.42
+  }
+ ],
  "unionair-cooker-max11": [
   {
    "date": "2026-12-04",
@@ -7825,6 +8159,10 @@
   {
    "date": "2026-12-04",
    "lowest": 3599
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 3799
   }
  ],
  "xiaomi-mijia-car-vacuum": [
@@ -7841,6 +8179,12 @@
    "lowest": 5050
   }
  ],
+ "xiaomi-redmi-17-5g-4gb-256gb-black": [
+  {
+   "date": "2026-12-10",
+   "lowest": 12736
+  }
+ ],
  "xiaomi-redmi-buds-6-active": [
   {
    "date": "2026-12-04",
@@ -7849,6 +8193,18 @@
   {
    "date": "2026-12-11",
    "lowest": 1667
+  }
+ ],
+ "xiaomi-redmi-note-17-4g-8gb-256gb-black": [
+  {
+   "date": "2026-12-09",
+   "lowest": 16195
+  }
+ ],
+ "xiaomi-redmi-note-17-pro-5g-8gb-256gb-black": [
+  {
+   "date": "2026-12-09",
+   "lowest": 26000
   }
  ],
  "xl-digital-air-fryer-7-5l-capacity-7-presets-360": [
@@ -8005,354 +8361,6 @@
   {
    "date": "2026-12-04",
    "lowest": 17549
-  }
- ],
- "samsung-galaxy-s26-fe-5g-8gb-512gb-graphite": [
-  {
-   "date": "2026-12-09",
-   "lowest": 45850.7
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 46016.95
-  }
- ],
- "xiaomi-redmi-note-17-pro-5g-8gb-256gb-black": [
-  {
-   "date": "2026-12-09",
-   "lowest": 26000
-  }
- ],
- "xiaomi-redmi-note-17-4g-8gb-256gb-black": [
-  {
-   "date": "2026-12-09",
-   "lowest": 16195
-  }
- ],
- "ariston-heater-rubis-pro-80": [
-  {
-   "date": "2026-12-09",
-   "lowest": 4699
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 4651
-  }
- ],
- "earldom-power-bank-et-pd71-10000mah-120w-grey": [
-  {
-   "date": "2026-12-09",
-   "lowest": 999
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 1099
-  }
- ],
- "clary-fresh-scalp-spray-120ml": [
-  {
-   "date": "2026-12-09",
-   "lowest": 230
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 240
-  }
- ],
- "clary-hair-care-set-4pcs": [
-  {
-   "date": "2026-12-09",
-   "lowest": 1396.85
-  }
- ],
- "ae-smartwatch-health-92": [
-  {
-   "date": "2026-12-09",
-   "lowest": 92.44
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 92.69
-  }
- ],
- "ae-smartwatch-series10-2026": [
-  {
-   "date": "2026-12-09",
-   "lowest": 995.08
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 998.97
-  }
- ],
- "ae-logitech-g102": [
-  {
-   "date": "2026-12-09",
-   "lowest": 1255.2
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 1148.43
-  }
- ],
- "ae-ajazz-nk61": [
-  {
-   "date": "2026-12-09",
-   "lowest": 1829.53
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 1836.79
-  }
- ],
- "ae-iphone-case-silicone": [
-  {
-   "date": "2026-12-09",
-   "lowest": 61.78
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 61.89
-  }
- ],
- "ae-usbc-cable-240w": [
-  {
-   "date": "2026-12-09",
-   "lowest": 60.12
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 60.39
-  }
- ],
- "ae-led-strip-5m": [
-  {
-   "date": "2026-12-09",
-   "lowest": 366.55
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 98.95
-  }
- ],
- "ae-tuya-bulb": [
-  {
-   "date": "2026-12-09",
-   "lowest": 496.51
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 498.52
-  }
- ],
- "ugreen-65w-gan-charger": [
-  {
-   "date": "2026-12-09",
-   "lowest": 1980.42
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 1989.42
-  }
- ],
- "samsung-galaxy-s26-ultra-5g-12gb-256gb-black": [
-  {
-   "date": "2026-12-10",
-   "lowest": 68748
-  }
- ],
- "samsung-galaxy-s26-plus-5g-12gb-256gb-sky-blue": [
-  {
-   "date": "2026-12-10",
-   "lowest": 63999
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 63333
-  }
- ],
- "hisense-32-inch-32a4q-vidaa-smart-tv": [
-  {
-   "date": "2026-12-10",
-   "lowest": 7800
-  }
- ],
- "xiaomi-redmi-17-5g-4gb-256gb-black": [
-  {
-   "date": "2026-12-10",
-   "lowest": 12736
-  }
- ],
- "itel-a100c-4g-2gb-64gb-titanium-gold": [
-  {
-   "date": "2026-12-10",
-   "lowest": 6018.2
-  }
- ],
- "favelin-miracle-revive-hijab-set-3pcs": [
-  {
-   "date": "2026-12-09",
-   "lowest": 1177
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 941
-  }
- ],
- "defenscalp-hair-care-bundle": [
-  {
-   "date": "2026-12-09",
-   "lowest": 2425
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 1358
-  }
- ],
- "defenscalp-hair-care-set": [
-  {
-   "date": "2026-12-09",
-   "lowest": 2045
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 1285
-  }
- ],
- "ae-bt-speaker-ball": [
-  {
-   "date": "2026-12-09",
-   "lowest": 461.98
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 455.52
-  }
- ],
- "ae-magsafe-charger": [
-  {
-   "date": "2026-12-09",
-   "lowest": 149.69
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 150.16
-  }
- ],
- "ae-mini-chopper": [
-  {
-   "date": "2026-12-09",
-   "lowest": 732.19
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 733.78
-  }
- ],
- "ae-kitchen-scale": [
-  {
-   "date": "2026-12-09",
-   "lowest": 581.15
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 582.35
-  }
- ],
- "ae-mini-humidifier": [
-  {
-   "date": "2026-12-09",
-   "lowest": 249.17
-  }
- ],
- "ae-led-night-light": [
-  {
-   "date": "2026-12-09",
-   "lowest": 132.05
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 132.07
-  }
- ],
- "ae-car-phone-holder": [
-  {
-   "date": "2026-12-09",
-   "lowest": 60.16
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 60.39
-  }
- ],
- "ae-mlg-trimmer": [
-  {
-   "date": "2026-12-09",
-   "lowest": 544.55
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 545.65
-  }
- ],
- "ae-tnce-plug": [
-  {
-   "date": "2026-12-09",
-   "lowest": 300.76
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 271.15
-  }
- ],
- "samsung-z-flip7-shockproof-case": [
-  {
-   "date": "2026-12-09",
-   "lowest": 185.17
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 185.31
-  }
- ],
- "multi-port-usb-car-charger-pd-qc30": [
-  {
-   "date": "2026-12-09",
-   "lowest": 74.21
-  },
-  {
-   "date": "2026-12-11",
-   "lowest": 67.27
-  }
- ],
- "samsung-galaxy-a37-5g-12gb-256gb-awesome-charcoal": [
-  {
-   "date": "2026-12-11",
-   "lowest": 26999
-  }
- ],
- "samsung-galaxy-a18-4g-8gb-256gb-black": [
-  {
-   "date": "2026-12-11",
-   "lowest": 19399
-  }
- ],
- "samsung-galaxy-a08-4g-4gb-128gb-green": [
-  {
-   "date": "2026-12-11",
-   "lowest": 10899
-  }
- ],
- "oppo-a7-pro-5g-6gb-256gb-shine-titanium": [
-  {
-   "date": "2026-12-11",
-   "lowest": 26999
-  }
- ],
- "poco-c71-4g-4gb-128gb-black": [
-  {
-   "date": "2026-12-11",
-   "lowest": 9364.25
   }
  ]
 }
