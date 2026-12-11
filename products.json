@@ -2587,7 +2587,7 @@
           "affiliate_url": "https://jmia.io/tpl5L3J",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 19787,
           "stale": false,
           "store": "jumia",
@@ -2596,8 +2596,8 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/zanussi-90cm-digital-gas-cooker-5-burners-stainless/Z0A4D53845F71881F659EZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
-          "in_stock": true,
-          "last_checked": "2026-12-09",
+          "in_stock": false,
+          "last_checked": "2026-12-11",
           "price": 20000,
           "stale": false,
           "store": "noon",
@@ -2619,7 +2619,7 @@
         {
           "affiliate_url": "https://jmia.io/xV1594E",
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 3950,
           "stale": false,
           "store": "jumia",
@@ -2629,8 +2629,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/xl-air-fryer-with-1-3kg-anti-stick-with-rapid-air-convection-technology-suitable-for-3-5-people-4-5-l-1500-w-af350-b5-black/N41216984A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 4198.95,
+          "last_checked": "2026-12-11",
+          "price": 4411,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/xl-air-fryer-with-1-3kg-anti-stick-with-rapid-air-convection-technology-suitable-for-3-5-people-4-5-l-1500-w-af350-b5-black/N41216984A/p/"
@@ -2651,7 +2651,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 3499,
           "stale": false,
           "store": "jumia",
@@ -2660,7 +2660,7 @@
         {
           "affiliate_url": null,
           "in_stock": true,
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-11",
           "price": 3750,
           "stale": false,
           "store": "carrefour",
@@ -2673,7 +2673,7 @@
     },
     {
       "category": "kitchen",
-      "drop": false,
+      "drop": true,
       "id": "braun-hand-blender-mq20001mwh",
       "image": "https://media.btech.com/catalogs/6/1/a/6/61a66747cb15a13b8b78aa438fa0a577c7f9a072_sdcfvbdd.png",
       "name": "هاند بلندر براون MultiQuick 2 MQ20001MWH — 600 وات",
@@ -2683,7 +2683,7 @@
           "affiliate_url": "https://jmia.io/lVurOjg",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 2190,
           "stale": false,
           "store": "jumia",
@@ -2693,8 +2693,8 @@
         {
           "affiliate_url": null,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 2299,
+          "last_checked": "2026-12-11",
+          "price": 2175,
           "stale": false,
           "store": "sharafdg",
           "url": "https://egypt.sharafdg.com/product/braun-hand-blender-with-beaker-600ml-600-watt-white-and-blue-mq20001mwh/"
@@ -2702,7 +2702,7 @@
       ],
       "spec": "600 وات • سرعتان • كوب 600 مل • شفرات ستانلس • نظام EasyTwist • أبيض وأزرق",
       "verdict": "buy",
-      "verdict_reason": "جوميا أرخص سعر حالي 2,190 جنيه"
+      "verdict_reason": "نزل من 2,190 لـ 2,175 — وفّرت 15 جنيه"
     },
     {
       "category": "kitchen",
@@ -2715,7 +2715,7 @@
           "affiliate_url": "https://jmia.io/SMDwNw9",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 3070,
           "stale": false,
           "store": "jumia",
@@ -2724,8 +2724,8 @@
         {
           "affiliate_url": null,
           "in_stock": true,
-          "last_checked": "2026-12-08",
-          "price": 3089,
+          "last_checked": "2026-12-11",
+          "price": 2949,
           "stale": false,
           "store": "raneen",
           "url": "https://www.raneen.com/en/el1143517blk-conf#1009=3346"
@@ -2733,11 +2733,11 @@
       ],
       "spec": "1500 وات • 5 لتر • تحكم ديجيتال • 8 برامج طهي • تايمر 60 دقيقة • وظيفة تجفيف وتدفئة • أسود",
       "verdict": "buy",
-      "verdict_reason": "نزل من 3,089 لـ 3,070 — وفّرت 19 جنيه"
+      "verdict_reason": "نزل من 3,070 لـ 2,949 — وفّرت 121 جنيه"
     },
     {
       "category": "kitchen",
-      "drop": true,
+      "drop": false,
       "id": "kenwood-mixer-khh01-000si",
       "image": "https://f.nooncdn.com/p/pzsku/Z3308BDE646A000C9164DZ/45/_/1778748241/38cf868d-e659-47bc-a4a5-143ab65a0e4c.jpg?width=800",
       "name": "عجان كينوود HomeBake KHH01.000SI — 1000 وات",
@@ -2746,7 +2746,7 @@
           "affiliate_url": "https://jmia.io/7nx6iyx",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 9445,
           "stale": false,
           "store": "jumia",
@@ -2756,8 +2756,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/kenwood-homebake-khh01-000si-1400w-5l-silver-mixer-stand-5-2-l-1400-w-khh01-000si-silver/N70111910V/p/?o=e6e8c978699d61ab&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 8114.65,
+          "last_checked": "2026-12-11",
+          "price": 8139.1,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/kenwood-homebake-khh01-000si-1400w-5l-silver-mixer-stand-5-2-l-1400-w-khh01-000si-silver/N70111910V/p/?o=e6e8c978699d61ab"
@@ -2765,7 +2765,7 @@
       ],
       "spec": "1000 وات • وعاء ستانلس • خلط كوكبي • مضرب + خفاقة + خطاف عجين • سرعات متعددة • فضي",
       "verdict": "buy",
-      "verdict_reason": "نزل من 8,217.50 لـ 8,114.65 — وفّرت 102.85 جنيه"
+      "verdict_reason": "نون أرخص سعر حالي 8,139.10 جنيه"
     },
     {
       "category": "kitchen",
