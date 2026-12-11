@@ -9442,7 +9442,7 @@
   },
   {
    "category": "screens",
-   "drop": false,
+   "drop": true,
    "id": "toshiba-43inch-43v35rp",
    "image": "https://f.nooncdn.com/p/pzsku/Z52E2AC894FF603C4A457Z/45/_/1779705137/d89d9049-8cc8-474f-867f-b470ca3a18ab.jpg",
    "name": "توشيبا 43 بوصة HD — 43V35RP",
@@ -9451,8 +9451,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/43-inch-hd-ready-smart-led-tv-with-vidaa-os-regza-engine-dolby-audio-43v35rp-black/N70267283V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 14199.0,
+     "last_checked": "2026-12-11",
+     "price": 13999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/43-inch-hd-ready-smart-led-tv-with-vidaa-os-regza-engine-dolby-audio-43v35rp-black/N70267283V/p/"
@@ -9460,7 +9460,8 @@
    ],
    "spec": "سمارت • نظام VIDAA • دقة HD",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 14,199 جنيه."
+   "verdict_reason": "نون أرخص سعر حالي 13,999 جنيه — السعر نازل، اشتري دلوقتي",
+   "last_checked": "2026-12-11"
   },
   {
    "category": "screens",
@@ -9473,7 +9474,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/43-inch-led-smart-tv-43lm6300pvb-43lm6370pva-black/N45968078A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-11",
      "price": 15777.0,
      "stale": false,
      "store": "noon",
@@ -9482,11 +9483,12 @@
    ],
    "spec": "سمارت • دقة FHD",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 15,777 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 15,777 جنيه.",
+   "last_checked": "2026-12-11"
   },
   {
    "category": "screens",
-   "drop": false,
+   "drop": true,
    "id": "haier-55inch-h55k85gux-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z128B2994FD5825AB547BZ/45/_/1782992587/cb05bd97-4723-47a2-ace0-a8298a461b72.jpg",
    "name": "هاير 55 بوصة 4K UHD — H55K85GUX",
@@ -9495,8 +9497,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-4k-uhd-smart-google-tv-with-hdr10-hdmi-2-1-allm-vrr-chromecast-built-in-satellite-receiver-h55k85gux-black/N70379513V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
-     "price": 18499.0,
+     "last_checked": "2026-12-11",
+     "price": 18300,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/55-inch-4k-uhd-smart-google-tv-with-hdr10-hdmi-2-1-allm-vrr-chromecast-built-in-satellite-receiver-h55k85gux-black/N70379513V/p/"
@@ -9504,7 +9506,8 @@
    ],
    "spec": "سمارت • نظام Google TV • دقة 4K • HDR",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 18,499 جنيه."
+   "verdict_reason": "نون أرخص سعر حالي 18,300 جنيه — السعر نازل، اشتري دلوقتي",
+   "last_checked": "2026-12-11"
   },
   {
    "category": "screens",
@@ -9517,31 +9520,32 @@
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-4k-uhd-vidaa-smart-tv-55-inch-dolby-vision-game-mode-plus-dts-virtual-x-tv-voice-control-dual-volume-control-55a6n-black/N70102527V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-11",
      "old_price": 24999,
-     "price": 18499,
+     "price": 19499,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/55-inch-4k-uhd-vidaa-smart-tv-55-inch-dolby-vision-game-mode-plus-dts-virtual-x-tv-voice-control-dual-volume-control-55a6n-black/N70102527V/p/"
     }
    ],
    "spec": "سمارت • نظام VIDAA • دقة 4K",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 18,499 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "طلع من 18,499 لـ 19,499 — استنى لحد ما ينزل تاني",
+   "last_checked": "2026-12-11"
   },
   {
    "category": "screens",
    "drop": true,
    "id": "toshiba-55inch-55c350rp-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z30287332EA712131F722Z/45/_/1783519858/3056dc8f-9690-4659-b0ca-7645dfd5f6f9.jpg",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "name": "توشيبا 55 بوصة 4K UHD — 55C350RP",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-c350rp-4k-uhd-smart-led-tv-with-vidaa-u9-os-dolby-vision-dolby-atmos-regza-engine-55c350rp-black/N70267274V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-11",
      "old_price": 22000,
      "price": 18949,
      "stale": false,
@@ -9558,14 +9562,14 @@
    "drop": false,
    "id": "haier-55inch-h55s80gux-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z2ED259A6AC218AE88554Z/45/_/1785288153/ae224de1-0d5f-4767-8faa-4b4449b44e9c.jpg",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "name": "هاير 55 بوصة QLED 4K — H55S80GUX",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-4k-uhd-qled-smart-tv-with-built-in-receiver-h55s80gux-black/N70379494V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-11",
      "price": 20999.0,
      "stale": false,
      "store": "noon",
