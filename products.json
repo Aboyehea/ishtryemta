@@ -19362,7 +19362,7 @@
      "affiliate_url": "https://jmia.io/mrI1D7D",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 8350,
      "stale": false,
      "store": "jumia",
@@ -19372,7 +19372,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/smart-20-x6840b-smartphone-128gb-storage-4gb-ram-4g-lte-6-78-inch-hd-display-5200mah-battery-dual-camera-shadow-black/N70337021V/p/?o=e04d270365374f4d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 9333,
      "stale": false,
      "store": "noon",
@@ -19385,7 +19385,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "samsung-galaxy-s25-fe-5g-8gb-512gb-white",
    "image": "https://f.nooncdn.com/p/pzsku/Z1575BB2733EF225F7ED5Z/45/_/1772091401/e00d8db0-b73b-4f16-a125-890c8981e48e.jpg?width=800",
    "name": "سامسونج جالاكسي S25 FE (5G) — 8 جيجا رام + 512 جيجا — أبيض",
@@ -19394,7 +19394,7 @@
      "affiliate_url": "https://jmia.io/lF1HiD1",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 43118,
      "stale": false,
      "store": "jumia",
@@ -19404,8 +19404,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-s25-fe-dual-sim-white-8gb-512gb-5g-middle-east-version/N70208801V/p/?o=c185c503fa9f56cb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 43273.1,
+     "last_checked": "2026-12-11",
+     "price": 43031,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-s25-fe-dual-sim-white-8gb-512gb-5g-middle-east-version/N70208801V/p/?o=c185c503fa9f56cb",
@@ -19414,7 +19414,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Dynamic AMOLED 2X 120Hz • معالج Exynos 2400 • كاميرا 50+8+12 ميجابكسل • بطارية 4900 مللي أمبير • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 43,118 جنيه"
+   "verdict_reason": "نزل من 43,118 لـ 43,031 — وفّرت 87 جنيه"
   },
   {
    "category": "phones",
@@ -19427,7 +19427,7 @@
      "affiliate_url": "https://jmia.io/YjXbG7f",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 15131,
      "stale": false,
      "store": "jumia",
@@ -19437,7 +19437,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x7e-plus-dual-sim-5g-6gb-ram-128gb-velvet-black-middle-east-version/N70389195V/p/?o=e44e72cf64c39a9b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 16499.95,
      "stale": false,
      "store": "noon",
@@ -19458,7 +19458,7 @@
     {
      "affiliate_url": "https://jmia.io/LF2lfCp",
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 3027,
      "stale": false,
      "store": "jumia",
@@ -19469,8 +19469,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/gtwatch-5-pro-smartwatch-amoled-display-multi-gnss-bluetooth-calling-5atm-swim-proof-silver-silver/N70385886V/p/?o=c139865db50f0edc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 3075,
+     "last_checked": "2026-12-11",
+     "price": 3306,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/gtwatch-5-pro-smartwatch-amoled-display-multi-gnss-bluetooth-calling-5atm-swim-proof-silver-silver/N70385886V/p/?o=c139865db50f0edc"
@@ -19493,8 +19493,8 @@
      "delivery": "17-23 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 92.44,
+     "last_checked": "2026-12-11",
+     "price": 92.69,
      "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005012011173209.html",
@@ -19503,7 +19503,7 @@
    ],
    "spec": "شاشة 2.0 بوصة AMOLED لمس كامل • دقة 302×385 • بطارية +450mAh • بلوتوث 5.3 • موديل ET571",
    "verdict": "buy",
-   "verdict_reason": "علي إكسبريس أرخص سعر حالي 92.44 جنيه"
+   "verdict_reason": "علي إكسبريس أرخص سعر حالي 92.69 جنيه"
   },
   {
    "category": "watches",
@@ -19518,8 +19518,8 @@
      "delivery": "18-25 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 995.08,
+     "last_checked": "2026-12-11",
+     "price": 998.97,
      "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005012238682780.html",
@@ -19528,7 +19528,7 @@
    ],
    "spec": "شاشة 1.83 بوصة • GPS • بلوتوث 5.0 • بطارية 300-450mAh • مقاومة مياه IP68",
    "verdict": "buy",
-   "verdict_reason": "علي إكسبريس أرخص سعر حالي 995.08 جنيه"
+   "verdict_reason": "علي إكسبريس أرخص سعر حالي 998.97 جنيه"
   },
   {
    "category": "audio",
