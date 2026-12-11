@@ -3756,7 +3756,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 2432,
      "stale": false,
      "store": "jumia",
@@ -3766,8 +3766,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/g502-hero-high-performance-wired-gaming-mouse-hero-25k-sensor-25-600-dpi-rgb-adjustable-weights-11-programmable-buttons-on-board-memory-pc-and-mac/N21961435A/p/?o=aecd45b816be2e3f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 1754,
+     "last_checked": "2026-12-11",
+     "price": 1756,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/g502-hero-high-performance-wired-gaming-mouse-hero-25k-sensor-25-600-dpi-rgb-adjustable-weights-11-programmable-buttons-on-board-memory-pc-and-mac/N21961435A/p/?o=aecd45b816be2e3f"
@@ -3787,11 +3787,11 @@
    ],
    "spec": "حساس HERO 25K • 25,600 DPI • 11 زر قابل للبرمجة • إضاءة RGB • أوزان قابلة للتعديل",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,990 لـ 1,754 — وفّرت 236 جنيه"
+   "verdict_reason": "نزل من 1,990 لـ 1,756 — وفّرت 234 جنيه"
   },
   {
    "category": "gaming",
-   "drop": true,
+   "drop": false,
    "id": "nintendo-switch-oled",
    "image": "https://f.nooncdn.com/p/pzsku/ZF4E4B2FD98943422F864Z/45/_/1779345759/94d17161-30bc-4107-89b9-5bbe667fb72f.jpg?width=800",
    "name": "نينتندو سويتش OLED — جوي-كون أحمر/أزرق نيون",
@@ -3801,7 +3801,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 23390,
      "stale": false,
      "store": "jumia",
@@ -3811,8 +3811,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/switch-oled-2021-model-joy-con/N51213202A/p/?o=de1fd7864e56871d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 21918,
+     "last_checked": "2026-12-11",
+     "price": 22084,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/switch-oled-2021-model-joy-con/N51213202A/p/?o=de1fd7864e56871d"
@@ -3820,7 +3820,7 @@
    ],
    "spec": "شاشة OLED 7 بوصة • ذاكرة 64GB • قاعدة LAN سلكي • 3 أوضاع لعب",
    "verdict": "buy",
-   "verdict_reason": "نزل من 21,937.95 لـ 21,918 — وفّرت 19.95 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 22,084 جنيه"
   },
   {
    "category": "gaming",
@@ -3833,7 +3833,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 11629,
      "stale": false,
      "store": "jumia",
@@ -3843,7 +3843,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pulse-elite-wireless-headset-white/N70051816V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 10555,
      "stale": false,
      "store": "noon",
@@ -3865,7 +3865,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/smash-3-0-lpum/Z8D7BFEBB03683D0B7190Z/p/?o=f31b5e28bcc3990e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 3118,
      "stale": false,
      "store": "noon",
@@ -3875,7 +3875,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": false,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 4499,
      "stale": false,
      "store": "jumia",
@@ -3899,8 +3899,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/duramo-sl-2-running-shoes/Z429BA0B884BB9DE82015Z/p/?o=ba9f0d96563c332f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 2384,
+     "last_checked": "2026-12-11",
+     "price": 2416,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/duramo-sl-2-running-shoes/Z429BA0B884BB9DE82015Z/p/?o=ba9f0d96563c332f"
@@ -3909,7 +3909,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 2729,
      "stale": false,
      "store": "jumia",
@@ -3918,11 +3918,11 @@
    ],
    "spec": "جري • Cloudfoam • خامة نسيج • كود IH8228 على نون وIH8227 على جوميا (لون مختلف لنفس الموديل)",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,457 لـ 2,384 — وفّرت 73 جنيه"
+   "verdict_reason": "نزل من 2,457 لـ 2,416 — وفّرت 41 جنيه"
   },
   {
    "category": "fashion-women",
-   "drop": true,
+   "drop": false,
    "id": "nike-court-vision-low-next-nature-women",
    "image": "https://f.nooncdn.com/p/pzsku/Z8CC0D1C71C5944D67E83Z/45/_/1781163546/d4353672-132a-4a6a-ba19-c067f599c931.jpg?width=800",
    "name": "حذاء نايك Court Vision Low Next Nature حريمي — سنيكرز",
@@ -3932,8 +3932,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/court-vision-lo-nn/Z8CC0D1C71C5944D67E83Z/p/?o=d614adfbe2a74d3e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 3786,
+     "last_checked": "2026-12-11",
+     "price": 4079,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/court-vision-lo-nn/Z8CC0D1C71C5944D67E83Z/p/?o=d614adfbe2a74d3e"
@@ -3942,7 +3942,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-11",
      "price": 6799,
      "stale": false,
      "store": "jumia",
@@ -3950,8 +3950,8 @@
     }
    ],
    "spec": "سنيكرز • جلد صناعي • مواد معاد تدويرها 20% • كود DH3158-003 أسود/أبيض متطابق على المتجرين",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 4,675 لـ 3,786 — وفّرت 889 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "طلع من 3,786 لـ 4,079 — استنى لحد ما ينزل تاني"
   },
   {
    "category": "fashion-women",
