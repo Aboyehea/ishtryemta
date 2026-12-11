@@ -7148,7 +7148,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c85-dual-sim-4g-kingfisher-blue-8gb-ram-256gb-international-version/N70278167V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-11",
      "price": 15194.0,
      "stale": false,
      "store": "noon",
@@ -7170,8 +7170,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
-     "price": 16900.0,
+     "last_checked": "2026-12-11",
+     "price": 16949,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/"
@@ -7179,7 +7179,7 @@
    ],
    "spec": "شريحتين • 4G • أخضر",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 16,900 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 16,949 جنيه."
   },
   {
    "category": "phones",
@@ -7192,8 +7192,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c100-dual-sim-glory-white-8gb-256gb-4g-middle-east-version/N70543675V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
-     "price": 16889,
+     "last_checked": "2026-12-11",
+     "price": 16520,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c100-dual-sim-glory-white-8gb-256gb-4g-middle-east-version/N70543675V/p/"
@@ -7201,11 +7201,11 @@
    ],
    "spec": "شريحتين • 4G • أبيض",
    "verdict": "buy",
-   "verdict_reason": "نزل من 16,909 لـ 16,889 — وفّرت 20 جنيه"
+   "verdict_reason": "نزل من 16,889 لـ 16,520 — وفّرت 369 جنيه"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "realme-16-5g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z35BAA02D9CC27664584FZ/45/_/1781502890/05c65f05-e926-4dd1-96a7-dc9aedc3ceb0.jpg",
    "name": "ريلمي 16 (5G) — 8 جيجا رام + 256 جيجا — أسود",
@@ -7214,8 +7214,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/16-dual-sim-8gb-256gb-air-black-5g-middle-east-version/N70377921V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
-     "price": 22826,
+     "last_checked": "2026-12-11",
+     "price": 22476,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/16-dual-sim-8gb-256gb-air-black-5g-middle-east-version/N70377921V/p/"
@@ -7223,7 +7223,7 @@
    ],
    "spec": "شريحتين • 5G • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 22,826 جنيه."
+   "verdict_reason": "نزل من 22,826 لـ 22,476 — وفّرت 350 جنيه"
   },
   {
    "category": "phones",
@@ -7237,8 +7237,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-shadow-black-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70357054V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
-     "price": 7499.0,
+     "last_checked": "2026-12-11",
+     "price": 7800,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/smart-20-dual-sim-shadow-black-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70357054V/p/"
@@ -7246,7 +7246,7 @@
    ],
    "spec": "شريحتين • 4G • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 7,499 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 7,800 جنيه."
   },
   {
    "category": "phones",
@@ -7260,8 +7260,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-polaris-titanium-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70357049V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
-     "price": 7499,
+     "last_checked": "2026-12-11",
+     "price": 8044,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/smart-20-dual-sim-polaris-titanium-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70357049V/p/"
@@ -7269,7 +7269,7 @@
    ],
    "spec": "شريحتين • 4G • تيتانيوم",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 6,799 لـ 7,499 — استنى نزول"
+   "verdict_reason": "السعر طلع من 7,499 لـ 8,044 — استنى نزول"
   },
   {
    "category": "phones",
