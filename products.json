@@ -12251,14 +12251,14 @@
    "drop": false,
    "id": "wh-ch720-noise-cancelling-wireless-headphones",
    "image": "https://f.nooncdn.com/p/pzsku/Z687172834FF77B876673Z/45/_/1780467296/0bcbafa3-9f03-4d78-89ed-79e4ef1728a1.jpg",
-   "last_checked": "2026-12-08",
+   "last_checked": "2026-12-12",
    "name": "سماعات سوني WH-CH720 بلوتوث بعزل ضوضاء — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/wh-ch720-noise-cancelling-wireless-headphones-bluetooth-over-the-ear-with-mic-for-phone-call-white/N53391762A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-12",
      "price": 5199,
      "stale": false,
      "store": "noon",
@@ -12271,19 +12271,19 @@
   },
   {
    "category": "audio",
-   "drop": true,
+   "drop": false,
    "id": "wh-ch720-noise-cancelling-wireless-headphones-2",
    "image": "https://f.nooncdn.com/p/pzsku/Z8B4B9234943879BE7B07Z/45/_/1780466857/d06c2579-d7f2-44a8-bdc0-ec91956a7211.jpg",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "name": "سماعات سوني WH-CH720 بلوتوث بعزل ضوضاء — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/wh-ch720-noise-cancelling-wireless-headphones-bluetooth-over-the-ear-with-mic-for-phone-call-black-black/N53391621A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "old_price": 6500,
-     "price": 5213.9,
+     "price": 5214,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/wh-ch720-noise-cancelling-wireless-headphones-bluetooth-over-the-ear-with-mic-for-phone-call-black-black/N53391621A/p/"
@@ -12291,21 +12291,21 @@
    ],
    "spec": "سماعات رأس لاسلكية • إلغاء ضوضاء • ميكروفون للمكالمات • أسود",
    "verdict": "buy",
-   "verdict_reason": "نزل من 5,271.2 لـ 5,213.9 — وفّرت 57.3 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 5,214 جنيه."
   },
   {
    "category": "watches",
    "drop": true,
    "id": "340-mah-fit-o18-smart-watch-2-01-hd-touch-screen",
    "image": "https://f.nooncdn.com/p/pzsku/Z373867A1D9F75402B1C5Z/45/_/1790166600/6567c65c-04ed-4c11-87ca-b5da1c32ec2b.jpg",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "name": "ساعة ذكية Fit O18 بشاشة 2.01 بوصة — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/340-mah-fit-o18-smart-watch-2-01-hd-touch-screen-with-bluetooth-calling-ip68-waterproof-15-day-battery-black/N70439767V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "old_price": 899,
      "price": 599,
      "stale": false,
@@ -12322,14 +12322,14 @@
    "drop": true,
    "id": "340-mah-fit-o18-smart-watch-2-01-hd-touch-screen-2",
    "image": "https://f.nooncdn.com/p/pzsku/ZCD7382F1B72981CD6094Z/45/_/1790166627/53628300-968e-4d85-90d2-83be52cf1f66.jpg",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "name": "ساعة ذكية Fit O18 بشاشة 2.01 بوصة — بيج",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/340-mah-fit-o18-smart-watch-2-01-hd-touch-screen-with-bluetooth-calling-ip68-waterproof-15-day-battery-beige/N70439768V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "old_price": 899,
      "price": 499,
      "stale": false,
@@ -12343,7 +12343,7 @@
   },
   {
    "category": "watches",
-   "drop": true,
+   "drop": false,
    "id": "watch-6n-1-83-hd-screen-and-ai-generated-faces",
    "image": "https://f.nooncdn.com/p/pzsku/Z544FDE99716B1AAD0A48Z/45/_/1778748159/aa467f16-a52d-48b7-8582-7dae574bb176.jpg",
    "name": "ساعة ذكية Watch 6N بشاشة 1.83 بوصة — أسود",
@@ -12352,9 +12352,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/watch-6n-1-83-hd-screen-and-ai-generated-faces-anti-scratch-panda-glass-heartrate-monitor-and-spo2-up-to-7-days-usage-time-black/N70214978V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "old_price": 999,
-     "price": 892,
+     "price": 899,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/watch-6n-1-83-hd-screen-and-ai-generated-faces-anti-scratch-panda-glass-heartrate-monitor-and-spo2-up-to-7-days-usage-time-black/N70214978V/p/"
@@ -12362,7 +12362,8 @@
    ],
    "spec": "ساعة ذكية • شاشة 1.83 بوصة • قياس نبض وأكسجين • حتى 7 أيام • أسود",
    "verdict": "buy",
-   "verdict_reason": "نزل من 899 لـ 892 — وفّرت 7 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 899 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "watches",
@@ -12375,7 +12376,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playfit-sw90-premium-smartwatch-with-bluetooth-calling-health-tracking-long-battery-life-black/Z613FF6F9DB9972EAEBF0Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-12",
      "price": 1099,
      "stale": false,
      "store": "noon",
@@ -12384,7 +12385,8 @@
    ],
    "spec": "ساعة ذكية • مكالمات بلوتوث • تتبع صحي • بطارية طويلة • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 1,099 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 1,099 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "watches",
