@@ -2393,7 +2393,7 @@
           "affiliate_url": "https://jmia.io/3oE4PDh",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 12080,
           "stale": false,
           "store": "jumia",
@@ -2404,8 +2404,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/c75x-dual-sim-coral-pink-6gb-ram-128gb-4g-middle-east-version/N70173706V/p/?o=b3f62271856c6efe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 12966,
+          "last_checked": "2026-12-11",
+          "price": 12966.35,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/c75x-dual-sim-coral-pink-6gb-ram-128gb-4g-middle-east-version/N70173706V/p/?o=b3f62271856c6efe"
@@ -2436,7 +2436,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/lg-nofrost-top-freezer-refrigerator-401-liter-inverter-motor-silver-gtf402svan-gtf402svan-silver/N70261164V/p/?o=aca4b9d22c8e2f6c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 30999,
           "stale": false,
           "store": "noon",
@@ -2450,26 +2450,27 @@
     },
     {
       "category": "big",
-      "drop": false,
+      "drop": true,
       "id": "lg-washer-f4y2vygyp-9kg",
       "image": "https://www.lg.com/content/dam/channel/wcms/eg_ar/images/washing-machines/f4y2vygyp/350-8.jpg",
       "name": "غسالة إل جي F4Y2VYGYP — 9 كجم تحميل أمامي",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/9bUXQv7",
-          "in_stock": true,
-          "last_checked": "2026-12-09",
+          "in_stock": false,
+          "last_checked": "2026-12-11",
           "price": 27699,
           "stale": false,
           "store": "jumia",
-          "url": "https://www.jumia.com.eg/lg-9-kg-front-load-washing-machine-with-1400-rpm-steamtm-thinqtm-wi-fi-platinum-silver-f4y2vygyp-134182296.html"
+          "url": "https://www.jumia.com.eg/lg-9-kg-front-load-washing-machine-with-1400-rpm-steamtm-thinqtm-wi-fi-platinum-silver-f4y2vygyp-134182296.html",
+          "broken": true
         },
         {
           "affiliate_url": "https://www.noon.com/egypt-en/9-kg-front-load-washing-machine-with-1400-rpm-steam-thinq-wi-fi-platinum-silver-f4y2vygyp-f4y2vygyp-platinum-silver-9-kg-f4y2vygyp-platinum-silver/N70266612V/p/?o=b9801fd4dd9d0b7b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 28499,
+          "last_checked": "2026-12-11",
+          "price": 27499,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/9-kg-front-load-washing-machine-with-1400-rpm-steam-thinq-wi-fi-platinum-silver-f4y2vygyp-f4y2vygyp-platinum-silver-9-kg-f4y2vygyp-platinum-silver/N70266612V/p/?o=b9801fd4dd9d0b7b"
@@ -2477,7 +2478,7 @@
       ],
       "spec": "تحميل أمامي • 1400 لفة • بخار • ThinQ واي فاي • انفرتر دايركت درايف • فضي بلاتينيوم",
       "verdict": "buy",
-      "verdict_reason": "جوميا أرخص سعر حالي 27,699 جنيه"
+      "verdict_reason": "نزل من 27,699 لـ 27,499 — وفّرت 200 جنيه"
     },
     {
       "category": "big",
@@ -2490,8 +2491,8 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-09",
-          "price": 28999,
+          "last_checked": "2026-12-11",
+          "price": 28979,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/samsung-nofrost-top-freezer-refrigerator-396-liter-silver-rt40a3010sa-mr-134270679.html"
@@ -2499,7 +2500,7 @@
         {
           "affiliate_url": null,
           "in_stock": false,
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-11",
           "price": 25198,
           "stale": false,
           "store": "raneen",
@@ -2521,7 +2522,7 @@
           "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
           "deep_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 36920,
           "stale": false,
           "store": "jumia",
@@ -2531,7 +2532,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/refrigerator-no-frost-450-liter-2-doors-sj-58c-be-beige/N43912991A/p/?o=b0f9a1b01e12a2ec&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-09",
+          "last_checked": "2026-12-11",
           "price": 36350,
           "stale": false,
           "store": "noon",
