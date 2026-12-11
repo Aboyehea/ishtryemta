@@ -3170,12 +3170,20 @@
   {
    "date": "2026-12-10",
    "lowest": 9666
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 9931
   }
  ],
  "honor-play-20a-4g-4gb-128gb-blue": [
   {
    "date": "2026-12-05",
    "lowest": 9545.0
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 9544
   }
  ],
  "honor-play-20a-4g-4gb-64gb-black": [
@@ -3246,6 +3254,10 @@
   {
    "date": "2026-12-10",
    "lowest": 8720
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 8749
   }
  ],
  "honor-x7d": [
@@ -3280,6 +3292,10 @@
   {
    "date": "2026-12-10",
    "lowest": 12330
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 12220
   }
  ],
  "honor-x7e-plus-5g-6gb-128gb-velvet-black": [
