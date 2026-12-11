@@ -10701,14 +10701,14 @@
    "drop": false,
    "id": "series-8-gas-range-cooker-hjy5g7v61s-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZA9317312064B6378FE2FZ/45/_/1779715019/47e89b8b-d0e5-4d59-bbd5-358349185fca.jpg",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "name": "بوتاجاز بوش سيريس 8 غاز HJY5G7V61S — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/series-8-gas-range-cooker-hjy5g7v61s-black/N70178498V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-11",
      "old_price": 40000,
      "price": 32900,
      "stale": false,
@@ -10722,19 +10722,19 @@
   },
   {
    "category": "heaters",
-   "drop": false,
+   "drop": true,
    "id": "electric-water-heater-relax-30-liter-ewh-relax",
    "image": "https://f.nooncdn.com/p/pzsku/Z7B103C7416D7C3E1953AZ/45/_/1778748219/9684e325-5163-4b04-b4a6-9b3bc00d7619.jpg",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "name": "سخان فريش ريلاكس كهرباء 30 لتر — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/electric-water-heater-relax-30-liter-ewh-relax-30l-white/N46494496A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-11",
      "old_price": 3299,
-     "price": 3016.35,
+     "price": 2942,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/electric-water-heater-relax-30-liter-ewh-relax-30l-white/N46494496A/p/"
@@ -10742,21 +10742,21 @@
    ],
    "spec": "سخان كهرباء • 30 لتر • أبيض",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,016.35 جنيه."
+   "verdict_reason": "نون أرخص سعر حالي 2,942 جنيه — السعر نازل، اشتري دلوقتي"
   },
   {
    "category": "heaters",
    "drop": false,
    "id": "electric-water-heater-relax-40-liter-white",
    "image": "https://f.nooncdn.com/p/pzsku/Z20278FED21C2DCE1E25DZ/45/1753521036/3c3310e7-05ba-4454-a411-34a000b32a17.jpg",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "name": "سخان فريش ريلاكس كهرباء 40 لتر — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/electric-water-heater-relax-40-liter-white/Z20278FED21C2DCE1E25DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-08",
+     "in_stock": false,
+     "last_checked": "2026-12-11",
      "price": 3150,
      "stale": false,
      "store": "noon",
@@ -10764,22 +10764,22 @@
     }
    ],
    "spec": "سخان كهرباء • 40 لتر • أبيض",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,150 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "heaters",
    "drop": false,
    "id": "electric-water-heater-50l-white",
    "image": "https://f.nooncdn.com/p/pzsku/ZCBE4CCFF90A7F878DF39Z/45/_/1778748164/b3fe9107-fa07-41f6-85e5-d05447e9611a.jpg",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "name": "سخان كهرباء 50 لتر — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/electric-water-heater-50l-white/N46050206A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-11",
      "price": 3380,
      "stale": false,
      "store": "noon",
@@ -10795,14 +10795,14 @@
    "drop": false,
    "id": "ariston-electric-water-heater-35l-white-rubis-pro",
    "image": "https://f.nooncdn.com/p/pzsku/ZD73D09B50D438D9D801EZ/45/_/1779791477/98dcd47a-60d0-428f-a01e-6169e75cb507.jpg",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-11",
    "name": "سخان أريستون كهرباء 35 لتر روبيس برو 35 VEG سليم — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-35l-white-rubis-pro-35-veg-slim-white/N70217516V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-08",
+     "last_checked": "2026-12-11",
      "price": 3799,
      "stale": false,
      "store": "noon",
@@ -10818,15 +10818,15 @@
    "drop": true,
    "id": "vertical-electric-water-heater-with-titanshield",
    "image": "https://f.nooncdn.com/p/pzsku/Z344C8C64B09B1470DF42Z/45/_/1779791503/4615854c-ba7c-4bf7-8abd-d807ab3a636b.jpg",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-11",
    "name": "سخان أريستون روبيس برو 50 V EG عمودي — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/vertical-electric-water-heater-with-titanshield-anti-corrosion-enamel-and-copper-heating-element-rubis-pro-50-v-eg-white/N70152388V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
-     "price": 4087.95,
+     "last_checked": "2026-12-11",
+     "price": 3999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/vertical-electric-water-heater-with-titanshield-anti-corrosion-enamel-and-copper-heating-element-rubis-pro-50-v-eg-white/N70152388V/p/"
@@ -10834,7 +10834,7 @@
    ],
    "spec": "سخان كهرباء عمودي • 50 لتر • طبقة تيتانشيلد ضد التآكل • عنصر نحاس • أبيض",
    "verdict": "buy",
-   "verdict_reason": "نزل من 4,090 لـ 4,087.95 — وفّرت 2.05 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 3,999 جنيه — السعر نازل، اشتري دلوقتي"
   },
   {
    "category": "heaters",
