@@ -915,6 +915,10 @@
   {
    "date": "2026-12-05",
    "lowest": 9700.0
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 9699
   }
  ],
  "ariston-andris-electric-water-heater-50-liters": [
@@ -2343,12 +2347,20 @@
   {
    "date": "2026-12-05",
    "lowest": 9099.0
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 9000
   }
  ],
  "evolve-43inch-vld43sd-fhd": [
   {
    "date": "2026-12-05",
    "lowest": 9149.0
+  },
+  {
+   "date": "2026-12-11",
+   "lowest": 9100
   }
  ],
  "extra-large-air-fryer-with-rapidair-technology": [
