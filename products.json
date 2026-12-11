@@ -12964,7 +12964,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/diala-eau-de-perfume-50ml/Z91085C69D02CDB30D6A6Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "old_price": 300,
      "price": 168.78,
      "stale": false,
@@ -12974,7 +12974,8 @@
    ],
    "spec": "عطر • 50 مل",
    "verdict": "buy",
-   "verdict_reason": "نزل من 174 لـ 168.78 — وفّرت 5.22 جنيه"
+   "verdict_reason": "نزل من 174 لـ 168.78 — وفّرت 5.22 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "perfumes",
@@ -12987,7 +12988,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pink-perfume-for-women-my-way-50-ml/Z69CCC699AA4E77B9746DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "old_price": 400,
      "price": 179,
      "stale": false,
@@ -12997,7 +12998,8 @@
    ],
    "spec": "عطر حريمي • 50 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 179 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 179 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "perfumes",
@@ -13010,7 +13012,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pink-eau-de-parfum-for-women-50-ml/Z241CF5BFEF8AB72B89CAZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "old_price": 434,
      "price": 195.3,
      "stale": false,
@@ -13020,7 +13022,8 @@
    ],
    "spec": "عطر حريمي • 50 مل",
    "verdict": "buy",
-   "verdict_reason": "نزل من 217 لـ 195.30 — وفّرت 21.70 جنيه"
+   "verdict_reason": "نزل من 217 لـ 195.30 — وفّرت 21.70 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "perfumes",
@@ -13033,7 +13036,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/soft-natural-edp-35ml/N53333546A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "price": 229,
      "stale": false,
      "store": "noon",
@@ -13042,7 +13045,8 @@
    ],
    "spec": "عطر • 35 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 229 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 229 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "perfumes",
@@ -13055,7 +13059,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/al-fares-natural-edp-spray-50ml/N45795146A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "price": 229,
      "stale": false,
      "store": "noon",
@@ -13064,11 +13068,12 @@
    ],
    "spec": "عطر • 50 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 229 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 229 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "perfumes",
-   "drop": false,
+   "drop": true,
    "id": "pure-sensual-edp",
    "image": "https://f.nooncdn.com/p/v1558804527/N26056594A_1.jpg",
    "name": "عطر بيور سينشوال EDP",
@@ -13077,8 +13082,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pure-sensual-edp/N26056594A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
-     "price": 699,
+     "last_checked": "2026-12-12",
+     "price": 695,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/pure-sensual-edp/N26056594A/p/"
@@ -13086,7 +13091,8 @@
    ],
    "spec": "عطر",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 699 جنيه."
+   "verdict_reason": "نزل من 699 لـ 695 — وفّرت 4 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "perfumes",
