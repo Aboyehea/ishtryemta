@@ -6872,7 +6872,7 @@
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "oppo-reno-16f-5g-8gb-256gb-white",
    "image": "https://f.nooncdn.com/p/pzsku/Z161264BD3F477FFFA405Z/45/_/1786115999/521bb68e-6b44-4f1d-951d-cb0baed40892.jpg",
    "name": "أوبو رينو 16F (5G) — 8 جيجا رام + 256 جيجا — أبيض",
@@ -6881,20 +6881,20 @@
      "affiliate_url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-pop-white-8gb-ram-256gb-middle-east-version/N70405058V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
-     "price": 28999,
+     "last_checked": "2026-12-11",
+     "price": 30459,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-pop-white-8gb-ram-256gb-middle-east-version/N70405058V/p/"
     }
    ],
    "spec": "شريحتين • 5G • أبيض",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 29,377.25 لـ 28,999 — وفّرت 378.25 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 28,999 لـ 30,459 — استنى نزول"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "oppo-reno-16f-5g-12gb-256gb-purple",
    "image": "https://f.nooncdn.com/p/pzsku/Z681441808279DD17B719Z/45/_/1786352531/41928df2-51ba-41ee-affe-20babdad8e13.jpg",
    "name": "أوبو رينو 16F (5G) — 12 جيجا رام + 256 جيجا — بنفسجي",
@@ -6903,8 +6903,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/reno16-f-ai-phone-dual-sim-5g-twilight-violet-12gb-ram-256gb-middle-east-version/N70405268V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
-     "price": 32518.6,
+     "last_checked": "2026-12-11",
+     "price": 31850,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/reno16-f-ai-phone-dual-sim-5g-twilight-violet-12gb-ram-256gb-middle-east-version/N70405268V/p/"
@@ -6912,7 +6912,7 @@
    ],
    "spec": "شريحتين • 5G • بنفسجي",
    "verdict": "buy",
-   "verdict_reason": "طلع من 31,850 لـ 32,518.6"
+   "verdict_reason": "نزل من 32,518.6 لـ 31,850 — وفّرت 668.6 جنيه"
   },
   {
    "category": "phones",
@@ -6925,7 +6925,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/reno16-f-ai-phone-dual-sim-5g-pop-white-12gb-ram-256gb-middle-east-version/N70405267V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-11",
      "price": 32999,
      "stale": false,
      "store": "noon",
@@ -6947,7 +6947,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/reno-15-dual-sim-aurora-white-12gb-ram-256gb-5g-middle-east-version/N70275516V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-11",
      "price": 35999,
      "stale": false,
      "store": "noon",
@@ -6960,7 +6960,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "realme-c100i-4g-4gb-64gb-gray",
    "image": "https://f.nooncdn.com/p/pzsku/Z6B676948FC996EF4CC42Z/45/_/1787234112/54bb9691-d3ca-492c-988c-275e6f8cc194.jpg",
    "name": "ريلمي C100i (4G) — 4 جيجا رام + 64 جيجا — رمادي داكن",
@@ -6969,8 +6969,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c100i-dual-sim-4gb-ram-64gb-dusk-gray-4g-middle-east-version/N70405458V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
-     "price": 9323,
+     "last_checked": "2026-12-11",
+     "price": 9059,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c100i-dual-sim-4gb-ram-64gb-dusk-gray-4g-middle-east-version/N70405458V/p/"
@@ -6978,7 +6978,7 @@
    ],
    "spec": "شريحتين • 4G • رمادي داكن",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 9,323 جنيه"
+   "verdict_reason": "نزل من 9,323 لـ 9,059 — وفّرت 264 جنيه"
   },
   {
    "category": "phones",
@@ -6991,8 +6991,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c100i-dual-sim-4gb-ram-64gb-dawn-purple-4g-middle-east-version/N70405460V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
-     "price": 9346,
+     "last_checked": "2026-12-11",
+     "price": 9059,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c100i-dual-sim-4gb-ram-64gb-dawn-purple-4g-middle-east-version/N70405460V/p/"
@@ -7000,7 +7000,7 @@
    ],
    "spec": "شريحتين • 4G • بنفسجي فاتح",
    "verdict": "buy",
-   "verdict_reason": "نزل من 9,377.55 لـ 9,346 — وفّرت 31.55 جنيه"
+   "verdict_reason": "نزل من 9,346 لـ 9,059 — وفّرت 287 جنيه"
   },
   {
    "category": "phones",
