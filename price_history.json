@@ -7926,12 +7926,20 @@
     {
       "date": "2026-12-09",
       "lowest": 496.51
+    },
+    {
+      "date": "2026-12-11",
+      "lowest": 498.52
     }
   ],
   "ugreen-65w-gan-charger": [
     {
       "date": "2026-12-09",
       "lowest": 1980.42
+    },
+    {
+      "date": "2026-12-11",
+      "lowest": 1989.42
     }
   ],
   "samsung-galaxy-s26-ultra-5g-12gb-256gb-black": [
@@ -8058,6 +8066,46 @@
     {
       "date": "2026-12-11",
       "lowest": 60.39
+    }
+  ],
+  "ae-mlg-trimmer": [
+    {
+      "date": "2026-12-09",
+      "lowest": 544.55
+    },
+    {
+      "date": "2026-12-11",
+      "lowest": 545.65
+    }
+  ],
+  "ae-tnce-plug": [
+    {
+      "date": "2026-12-09",
+      "lowest": 300.76
+    },
+    {
+      "date": "2026-12-11",
+      "lowest": 271.15
+    }
+  ],
+  "samsung-z-flip7-shockproof-case": [
+    {
+      "date": "2026-12-09",
+      "lowest": 185.17
+    },
+    {
+      "date": "2026-12-11",
+      "lowest": 185.31
+    }
+  ],
+  "multi-port-usb-car-charger-pd-qc30": [
+    {
+      "date": "2026-12-09",
+      "lowest": 74.21
+    },
+    {
+      "date": "2026-12-11",
+      "lowest": 67.27
     }
   ]
 }
