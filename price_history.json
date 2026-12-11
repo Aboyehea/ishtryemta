@@ -663,6 +663,10 @@
     {
       "date": "2026-12-09",
       "lowest": 3714
+    },
+    {
+      "date": "2026-12-11",
+      "lowest": 3549
     }
   ],
   "anker-soundcore-r50i": [
@@ -3144,6 +3148,10 @@
     {
       "date": "2026-12-09",
       "lowest": 40140
+    },
+    {
+      "date": "2026-12-11",
+      "lowest": 39199
     }
   ],
   "hp-probook-460-g11-core-ultra-5-125u-16gb-1tb": [
