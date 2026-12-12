@@ -13692,7 +13692,7 @@
   },
   {
    "category": "beauty",
-   "drop": true,
+   "drop": false,
    "id": "dermaelle-pore-refining-and-brightening",
    "image": "https://f.nooncdn.com/p/pzsku/ZC91EACC779432D5BFD57Z/45/_/1777502383/7aff58fa-deff-4b90-8a9f-3915ac1bed8d.jpg",
    "name": "تونر ديرمايل بالنياسيناميد لتنقية المسام وتفتيح البشرة — 350 مل",
@@ -13703,15 +13703,15 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 295,
-     "price": 197.8,
+     "price": 215,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/dermaelle-pore-refining-brightening-niacinamide-toner-350ml/ZC91EACC779432D5BFD57Z/p/"
     }
    ],
    "spec": "تونر • نياسيناميد • 350 مل",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 215 لـ 197.8 — وفّرت 17.2 جنيه",
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 197.8 لـ 215 — استنى نزول",
    "last_checked": "2026-12-12"
   },
   {
