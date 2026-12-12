@@ -43,6 +43,10 @@
   {
    "date": "2026-12-06",
    "lowest": 998.95
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 998.95
   }
  ],
  "10000-mah-joyroom-jr-pbf17-pd-22-5w-fast-charging-10000mah-h": [
@@ -100,6 +104,10 @@
   },
   {
    "date": "2026-12-06",
+   "lowest": 998.95
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 998.95
   }
  ],
@@ -364,6 +372,10 @@
  "25000-mah-power-bank-165w-ultra-fast-portable-charger-for-du": [
   {
    "date": "2026-12-05",
+   "lowest": 3599
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 3599
   }
  ],
@@ -7067,6 +7079,10 @@
   {
    "date": "2026-12-09",
    "lowest": 7222
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 7222
   }
  ],
  "pad-x8b-wifi-space-grey-4gb-ram-128gb-wifi-with-flip-cover-m": [
@@ -7096,7 +7112,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 12446
+   "lowest": 12445.75
   }
  ],
  "pad-x9a-11-5-inch-grey-8gb-ram-128gb-wifi-with-free-protecti": [
