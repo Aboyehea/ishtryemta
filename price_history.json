@@ -2289,6 +2289,10 @@
   {
    "date": "2026-12-09",
    "lowest": 553.49
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 468.05
   }
  ],
  "cerave-hydrating-cleanser-236ml": [
@@ -5763,6 +5767,10 @@
   {
    "date": "2026-12-04",
    "lowest": 1495
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 1495
   }
  ],
  "lattafa-yara-edp-100ml": [
@@ -5773,11 +5781,19 @@
   {
    "date": "2026-12-12",
    "lowest": 1060
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 1060
   }
  ],
  "lattafa-yara-elixir-edp-100ml": [
   {
    "date": "2026-12-04",
+   "lowest": 1160
+  },
+  {
+   "date": "2026-12-13",
    "lowest": 1160
   }
  ],
@@ -6419,6 +6435,10 @@
   {
    "date": "2026-12-09",
    "lowest": 444
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 500
   }
  ],
  "maybelline-lifter-gloss-008-stone": [
@@ -6686,6 +6706,10 @@
  "mora-perla-l76-blanket-220x240": [
   {
    "date": "2026-12-04",
+   "lowest": 7260
+  },
+  {
+   "date": "2026-12-13",
    "lowest": 7260
   }
  ],

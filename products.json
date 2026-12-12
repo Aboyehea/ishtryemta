@@ -1086,9 +1086,9 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/~cerave/foaming-cleanser-for-normal-to-oily-skin-with-hyaluronic-acid-236ml/N47570894A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 620,
-     "price": 553.49,
+     "price": 468.05,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/~cerave/foaming-cleanser-for-normal-to-oily-skin-with-hyaluronic-acid-236ml/N47570894A/p/"
@@ -1097,7 +1097,7 @@
      "affiliate_url": "https://jmia.io/SQwhgdv",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 600,
      "stale": false,
      "store": "jumia",
@@ -1106,11 +1106,12 @@
    ],
    "spec": "236 مل",
    "verdict": "buy",
-   "verdict_reason": "نزل من 600 لـ 553.49 — وفّرت 46.51 جنيه"
+   "verdict_reason": "نزل من 553.49 لـ 468.05 — وفّرت 85.44 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "beauty",
-   "drop": true,
+   "drop": false,
    "id": "maybelline-lash-sensational-sky-high-mascara",
    "image": "https://cdn.sanity.io/images/3mivngsc/production/08a21ebbd560a6281060d0ee08627fd10462fc5f-896x1052.png?w=896&auto=format",
    "name": "ماسكارا مايبلين نيويورك لاش سنسيشينال سكاي هاي",
@@ -1119,9 +1120,9 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/N52474852A/p/?o=be0e7a261fa5623e&shareId=_removed_&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 588,
-     "price": 444,
+     "price": 505,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/N52474852A/p/?o=be0e7a261fa5623e&shareId=_removed_"
@@ -1130,7 +1131,7 @@
      "affiliate_url": "https://jmia.io/Qa3R5cD",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 500,
      "stale": false,
      "store": "jumia",
@@ -1138,8 +1139,9 @@
     }
    ],
    "spec": "أسود",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 500 لـ 444 — وفّرت 56 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 444 لـ 500 — استنى نزول",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "perfumes",
@@ -1153,7 +1155,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/khamra-perfume-eau-de-parfum-for-unisex-100-ml/ZA6AFD0680BB298ADC0A4Z/p/?o=aff5aef703349a6b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 1599,
      "stale": false,
      "store": "noon",
@@ -1163,7 +1165,7 @@
      "affiliate_url": "https://jmia.io/AaTa1ls",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 2500,
      "price": 1495,
      "stale": false,
@@ -1173,7 +1175,8 @@
    ],
    "spec": "100 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 1,495 جنيه."
+   "verdict_reason": "أقل سعر متاح على جوميا 1,495 جنيه.",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "perfumes",
@@ -1187,7 +1190,7 @@
      "affiliate_url": "https://jmia.io/liDcRua",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 1070,
      "stale": false,
      "store": "jumia",
@@ -1197,7 +1200,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/yara-edp-100ml/N52261837A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 1700,
      "price": 1060,
      "stale": false,
@@ -1207,7 +1210,8 @@
    ],
    "spec": "100 مل",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,060 جنيه — نزل من 1,070"
+   "verdict_reason": "نون أرخص سعر حالي 1,060 جنيه — نزل من 1,070",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "perfumes",
@@ -1221,7 +1225,7 @@
      "affiliate_url": "https://jmia.io/Fo9mfyI",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 1190,
      "price": 1160,
      "stale": false,
@@ -1232,9 +1236,9 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/lattafa-yara-elixir-eau-de-parfum-for-women-100ml/ZE932B7D8B163E0EA1A48Z/p/?o=c8605f26af29b19c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 3000,
-     "price": 1500,
+     "price": 1499.9,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/lattafa-yara-elixir-eau-de-parfum-for-women-100ml/ZE932B7D8B163E0EA1A48Z/p/?o=c8605f26af29b19c"
@@ -1242,7 +1246,8 @@
    ],
    "spec": "100 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 1,160 جنيه."
+   "verdict_reason": "أقل سعر متاح على جوميا 1,160 جنيه.",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "home",
@@ -1255,7 +1260,7 @@
      "affiliate_url": "https://jmia.io/k1nQPjg",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 7260,
      "stale": false,
      "store": "jumia",
@@ -1265,7 +1270,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/blanket-spainsh-color-off-white-color-size-king-220-240-model-perla-l76-country-of-origin-spain/ZF2B362153861B1127B00Z/p/?o=c034afc33c111a2b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 7260,
      "stale": false,
      "store": "noon",
@@ -1274,7 +1279,8 @@
    ],
    "spec": "220×240 سم",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 7,260 جنيه."
+   "verdict_reason": "أقل سعر متاح على جوميا 7,260 جنيه.",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "home",
