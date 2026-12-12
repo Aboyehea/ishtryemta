@@ -12481,7 +12481,7 @@
   },
   {
    "category": "watches",
-   "drop": false,
+   "drop": true,
    "id": "watch-6n-1-83-hd-screen-and-ai-generated-faces",
    "image": "https://f.nooncdn.com/p/pzsku/Z544FDE99716B1AAD0A48Z/45/_/1778748159/aa467f16-a52d-48b7-8582-7dae574bb176.jpg",
    "name": "ساعة ذكية Watch 6N بشاشة 1.83 بوصة — أسود",
@@ -12492,7 +12492,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 999,
-     "price": 899,
+     "price": 892,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/watch-6n-1-83-hd-screen-and-ai-generated-faces-anti-scratch-panda-glass-heartrate-monitor-and-spo2-up-to-7-days-usage-time-black/N70214978V/p/"
@@ -12500,7 +12500,7 @@
    ],
    "spec": "ساعة ذكية • شاشة 1.83 بوصة • قياس نبض وأكسجين • حتى 7 أيام • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 899 جنيه.",
+   "verdict_reason": "نزل من 899 لـ 892 — وفّرت 7 جنيه",
    "last_checked": "2026-12-12"
   },
   {
