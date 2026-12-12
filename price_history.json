@@ -1041,12 +1041,20 @@
   {
    "date": "2026-12-11",
    "lowest": 4030
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 4030.4
   }
  ],
  "ariston-electric-water-heater-35l-white-rubis-pro": [
   {
    "date": "2026-12-05",
    "lowest": 3799
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 3798.95
   }
  ],
  "ariston-heater-rubis-pro-50": [
@@ -2677,6 +2685,10 @@
   {
    "date": "2026-12-05",
    "lowest": 3380
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 3380
   }
  ],
  "electric-water-heater-55l-white-rubis-pro-55-veg": [
@@ -2690,6 +2702,10 @@
   },
   {
    "date": "2026-12-11",
+   "lowest": 4699
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 4699
   }
  ],
@@ -9679,6 +9695,10 @@
   {
    "date": "2026-12-11",
    "lowest": 3999
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 3820
   }
  ],
  "virtuo-30-steam-iron-with-ceramic-soleplate-and-anti-drip-24": [
