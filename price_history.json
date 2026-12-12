@@ -1551,6 +1551,10 @@
   {
    "date": "2026-12-05",
    "lowest": 1937
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 1937
   }
  ],
  "bosch-gws-700": [
@@ -3341,9 +3345,18 @@
   {
    "date": "2026-12-10",
    "lowest": 229
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 229
   }
  ],
- "hand-grip-strengthener-5-60kg-counter": [],
+ "hand-grip-strengthener-5-60kg-counter": [
+  {
+   "date": "2026-12-12",
+   "lowest": 134
+  }
+ ],
  "hand-mixer-450-w-hmp30ao-white": [
   {
    "date": "2026-12-05",
@@ -6078,6 +6091,10 @@
   {
    "date": "2026-12-09",
    "lowest": 188
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 188
   }
  ],
  "panasonic-vacuum": [
@@ -7139,6 +7156,10 @@
   },
   {
    "date": "2026-12-10",
+   "lowest": 87.95
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 87.95
   }
  ],
@@ -8705,6 +8726,10 @@
   },
   {
    "date": "2026-12-10",
+   "lowest": 288.8
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 288.8
   }
  ],
