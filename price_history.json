@@ -3,6 +3,10 @@
   {
    "date": "2026-12-05",
    "lowest": 3549
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 3549
   }
  ],
  "10000-mah-22-5w-led-display-battery-status-monitoring-power": [
@@ -2899,6 +2903,10 @@
   {
    "date": "2026-12-09",
    "lowest": 2074
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 2074
   }
  ],
  "electric-water-heater-50l-white": [
@@ -3625,6 +3633,10 @@
   {
    "date": "2026-12-05",
    "lowest": 2200
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 2199.95
   }
  ],
  "global-55x55-cm-freestanding-gas-cooker-with-4": [
@@ -5386,7 +5398,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 1945
+   "lowest": 1945.35
   }
  ],
  "kit-with-a-12-volt-drill-model-127-pieces-black-multicolour": [
@@ -6276,7 +6288,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 1969
+   "lowest": 1969.45
   }
  ],
  "microsoft-xbox-wireless-controller-carbon-black": [
@@ -9490,6 +9502,10 @@
  "stainless-steel-cordless-electric-kettle-with-auto-shut-off": [
   {
    "date": "2026-12-05",
+   "lowest": 1899
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 1899
   }
  ],
