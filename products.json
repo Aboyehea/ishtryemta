@@ -16861,7 +16861,7 @@
   },
   {
    "category": "home",
-   "drop": false,
+   "drop": true,
    "id": "vacuum-cleaner-bagless-series-4-hepa-hygienic-filter-2000-w",
    "image": "https://f.nooncdn.com/p/pzsku/ZD0A37DFCC3FFB8B3057EZ/45/_/1779704106/69df8322-c770-4bc2-9d98-f9c467c60f31.jpg",
    "last_checked": "2026-12-12",
@@ -16872,7 +16872,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 10520,
+     "price": 10450,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/vacuum-cleaner-bagless-series-4-hepa-hygienic-filter-2000-w-bgs21wpow-black/N53412006A/p/"
@@ -16880,7 +16880,7 @@
    ],
    "spec": "BGS21WPOW",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 10,520 جنيه."
+   "verdict_reason": "نزل من 10,520 لـ 10,450 — وفّرت 70 جنيه"
   },
   {
    "category": "home",
@@ -16932,7 +16932,7 @@
   },
   {
    "category": "home",
-   "drop": true,
+   "drop": false,
    "id": "virtuo-30-steam-iron-with-ceramic-soleplate-and-anti-drip-24",
    "image": "https://f.nooncdn.com/p/pzsku/Z350FC0A6267A9FF57728Z/45/_/1779708265/3c90a970-156a-4f2f-8e5c-fbfd63c71065.jpg",
    "last_checked": "2026-12-12",
@@ -16944,7 +16944,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 1599,
-     "price": 1589,
+     "price": 1599,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/virtuo-30-steam-iron-with-ceramic-soleplate-and-anti-drip-240-ml-2000-w-fv2c41g0-fv2c41-blue/N70192969V/p/"
@@ -16952,7 +16952,7 @@
    ],
    "spec": "سيراميك • FV2C41G0",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,599 لـ 1,589 — وفّرت 10 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 1,599 جنيه."
   },
   {
    "category": "home",
