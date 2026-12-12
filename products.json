@@ -20004,7 +20004,7 @@
      "delivery": "6 فبراير",
      "free_shipping_egypt": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 397.83,
      "price": 150.16,
      "stale": false,
@@ -20014,7 +20014,8 @@
    ],
    "spec": "شحن لاسلكي مغناطيسي 15 واط • آيفون 12–17 برو ماكس وآيربودز • شهادة RoHS, CE",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 150.16 جنيه — متوفر"
+   "verdict_reason": "أقل سعر متاح على علي إكسبريس 150.16 جنيه — متوفر",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "kitchen",
@@ -20029,7 +20030,7 @@
      "delivery": "20 ديسمبر - 2 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 2005.72,
      "price": 733.78,
      "stale": false,
@@ -20039,7 +20040,8 @@
    ],
    "spec": "30 واط • شحن USB-C • قابلة لإعادة الشحن • للثوم واللحوم والبصل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 733.78 جنيه شامل الشحن لمصر — متوفر"
+   "verdict_reason": "أقل سعر متاح على علي إكسبريس 733.78 جنيه شامل الشحن لمصر — متوفر",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "kitchen",
@@ -20054,7 +20056,7 @@
      "delivery": "19 ديسمبر - 2 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 1702.85,
      "price": 582.35,
      "stale": false,
@@ -20064,7 +20066,8 @@
    ],
    "spec": "سعة 10/5 كجم • دقة 1 جرام • شاشة LED • سطح ستانلس ستيل • يعمل بالبطارية",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 582.35 جنيه شامل الشحن لمصر — متوفر"
+   "verdict_reason": "أقل سعر متاح على علي إكسبريس 582.35 جنيه شامل الشحن لمصر — متوفر",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "home",
@@ -20079,7 +20082,7 @@
      "delivery": "20 ديسمبر - 2 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 736.06,
      "price": 98.95,
      "stale": false,
@@ -20089,7 +20092,8 @@
    ],
    "spec": "شريط 5050 RGB • طول 5 متر • 5 فولت • USB • خلفية تلفزيون",
    "verdict": "buy",
-   "verdict_reason": "نزل من 366.55 لـ 98.95 — وفّرت 267.6 جنيه"
+   "verdict_reason": "نزل من 366.55 لـ 98.95 — وفّرت 267.6 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "home",
@@ -20104,7 +20108,7 @@
      "delivery": "17-22 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": false,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 1074.15,
      "price": 249.17,
      "stale": false,
@@ -20114,7 +20118,8 @@
    ],
    "spec": "سعة 250 مل • ترطيب 30 مل/ساعة • ضوضاء أقل من 36dB • USB-C • إضاءة RGB ليلية",
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "home",
@@ -20129,7 +20134,7 @@
      "delivery": "19 ديسمبر - 2 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 802.29,
      "price": 132.07,
      "stale": false,
@@ -20139,7 +20144,8 @@
    ],
    "spec": "مستشعر حركة ذكي • LED • فيشة EU • 90-260 فولت • إضاءة ليلية",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 132.07 جنيه شامل الشحن لمصر — متوفر"
+   "verdict_reason": "أقل سعر متاح على علي إكسبريس 132.07 جنيه شامل الشحن لمصر — متوفر",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "car",
