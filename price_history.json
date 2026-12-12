@@ -1589,11 +1589,19 @@
   {
    "date": "2026-12-05",
    "lowest": 3199
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 3198.95
   }
  ],
  "blender-2-l-with-pulse-function-and-grinder-mill-attachment": [
   {
    "date": "2026-12-05",
+   "lowest": 2199
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 2199
   }
  ],
@@ -1614,6 +1622,10 @@
  "blender-smoothie-maker-1-5l-with-multi-mill-grinder-chopper": [
   {
    "date": "2026-12-05",
+   "lowest": 2200
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 2200
   }
  ],
@@ -5275,6 +5287,10 @@
   {
    "date": "2026-12-11",
    "lowest": 2597
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 2597
   }
  ],
  "kenwood-blender-blm45-720ss-1000w-2l-glass-jug-with-smoothie": [
@@ -6328,6 +6344,10 @@
   },
   {
    "date": "2026-12-11",
+   "lowest": 2925
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 2925
   }
  ],

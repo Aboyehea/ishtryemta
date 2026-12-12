@@ -17932,7 +17932,7 @@
   },
   {
    "category": "kitchen",
-   "drop": false,
+   "drop": true,
    "id": "blender-2-l-glass-goblet-2-speeds-with-grinding-mill-and-ice",
    "image": "https://f.nooncdn.com/p/pzsku/Z02E22A0581029742C30CZ/45/_/1778747959/e228d3dc-1cdb-4642-925d-f0dab73ff689.jpg",
    "last_checked": "2026-12-12",
@@ -17943,7 +17943,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 3199,
+     "price": 3198.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/blender-2-l-glass-goblet-2-speeds-with-grinding-mill-and-ice-crush-function-1000-w-blm45-240ss-clear/N53329917A/p/"
@@ -17951,7 +17951,7 @@
    ],
    "spec": "زجاج • BLM45.240SS",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,199 جنيه."
+   "verdict_reason": "نزل من 3,199 لـ 3,198.95 — وفّرت 0.05 جنيه"
   },
   {
    "category": "kitchen",
