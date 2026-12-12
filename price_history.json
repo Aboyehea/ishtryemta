@@ -2106,7 +2106,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 3550
+   "lowest": 3500
   }
  ],
  "cb3-security-camera-with-battery-1080p-wifi-camera-cctv-outd": [
@@ -3126,6 +3126,10 @@
  "ezviz-h8c-pro-2k-3mp-outdoor-wi-fi-cctv-camera-2304-1296-res": [
   {
    "date": "2026-12-05",
+   "lowest": 2149
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 2149
   }
  ],
@@ -4742,6 +4746,10 @@
  "imou-cell-3c-2k-security-camera-3mp-wi-fi-battery-camera-all": [
   {
    "date": "2026-12-05",
+   "lowest": 3099
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 3099
   }
  ],
@@ -9793,6 +9801,10 @@
   {
    "date": "2026-12-11",
    "lowest": 1699
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 1699
   }
  ],
  "tapo-c225-pan-tilt-smart-security-camera-indoor-cctv-smart-a": [
@@ -9803,6 +9815,10 @@
   {
    "date": "2026-12-07",
    "lowest": 2908
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 2908.01
   }
  ],
  "tecno-spark-go-3-4g-4gb-64gb-black": [
@@ -9920,6 +9936,10 @@
   },
   {
    "date": "2026-12-09",
+   "lowest": 2050
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 2050
   }
  ],
