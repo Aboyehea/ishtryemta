@@ -16675,7 +16675,7 @@
   },
   {
    "category": "home",
-   "drop": true,
+   "drop": false,
    "id": "bissell-bissell-featherweight-2-in-1-upright-vacuum-cleaner",
    "image": "https://f.nooncdn.com/p/pzsku/Z4D4B9C206E160701DE7CZ/45/_/1777375591/e129e71d-afab-4e70-8218-2889e8ffa524.jpg",
    "last_checked": "2026-12-12",
@@ -16686,7 +16686,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 3113,
+     "price": 3246.1,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/bissell-bissell-featherweight-2-in-1-upright-vacuum-cleaner-lightweight-0-5l-capacity-450w-power-converts-to-handheld-ideal-for-hard-floors-0-5-l-450-w-2024e-black-titanium-blue-0-5-l-450-w-2024e-black-titanium-blue/N14453328A/p/"
@@ -16694,7 +16694,7 @@
    ],
    "spec": "للبيت",
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,143.55 لـ 3,113 — وفّرت 30.55 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 3,246.1 جنيه."
   },
   {
    "category": "home",
@@ -16769,7 +16769,7 @@
   },
   {
    "category": "home",
-   "drop": true,
+   "drop": false,
    "id": "electric-canister-vacuum-1-3-l-2000-w-vc5420nntr-multicolour",
    "image": "https://f.nooncdn.com/p/pzsku/ZB1D20857D079A283ECC9Z/45/_/1780305999/f9bdea6a-05b3-4e5d-9946-3bd35daa98f5.jpg",
    "last_checked": "2026-12-12",
@@ -16780,7 +16780,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 6367,
+     "price": 6391.7,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/electric-canister-vacuum-1-3-l-2000-w-vc5420nntr-multicolour/N52064457A/p/"
@@ -16788,7 +16788,7 @@
    ],
    "spec": "VC5420NNTR",
    "verdict": "buy",
-   "verdict_reason": "نزل من 6,384.15 لـ 6,367 — وفّرت 17.15 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 6,391.7 جنيه."
   },
   {
    "category": "home",
