@@ -3049,12 +3049,20 @@
   {
    "date": "2026-12-05",
    "lowest": 15499.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 15499
   }
  ],
  "fresh-washer-8kg": [
   {
    "date": "2026-12-05",
    "lowest": 16999.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 16999
   }
  ],
  "front-camera-of-the-car-recording-and-viewing": [
@@ -9227,6 +9235,10 @@
   {
    "date": "2026-12-08",
    "lowest": 15263
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 15263
   }
  ],
  "toshiba-washer-aw-uk1100hupeg-11kg": [
@@ -9247,12 +9259,20 @@
   {
    "date": "2026-12-05",
    "lowest": 22999
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 22899
   }
  ],
  "toshiba-washer-tw-bk90gf4eg-8kg": [
   {
    "date": "2026-12-05",
    "lowest": 19819.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 19819
   }
  ],
  "toshiba-washer-tw-t21bu95uweg-8-5kg": [
@@ -9279,6 +9299,10 @@
   {
    "date": "2026-12-11",
    "lowest": 19133
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 19132.55
   }
  ],
  "toshiba-washer-tw-t25bzu115mweg-10-5kg": [
