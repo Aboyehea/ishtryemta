@@ -839,6 +839,10 @@
   {
    "date": "2026-12-11",
    "lowest": 6493
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 6493.2
   }
  ],
  "airfryer-l-digital-rapid-air-technology-with-see": [
@@ -880,6 +884,10 @@
  "airfryer-xl-see-through-cooking-window-16-cooking": [
   {
    "date": "2026-12-05",
+   "lowest": 11499
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 11499
   }
  ],
@@ -2828,6 +2836,10 @@
  "extra-large-air-fryer-with-rapidair-technology": [
   {
    "date": "2026-12-05",
+   "lowest": 7777
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 7777
   }
  ],
@@ -5932,7 +5944,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 3873
+   "lowest": 3884.7
   }
  ],
  "microwave-mechanical-25l-solo-silver-fmw-25": [
@@ -6735,6 +6747,10 @@
   {
    "date": "2026-12-11",
    "lowest": 8999
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 9799
   }
  ],
  "philips-airfryer-hd9200-91": [

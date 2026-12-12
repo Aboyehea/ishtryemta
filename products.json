@@ -11321,18 +11321,18 @@
   },
   {
    "category": "kitchen",
-   "drop": true,
+   "drop": false,
    "id": "air-fryer-with-touch-panel-uses-up-to-90-less-fat",
    "image": "https://f.nooncdn.com/p/pzsku/Z51155FF658639CC74830Z/45/_/1780913012/08d98f00-45bf-4e91-bcea-d25b9890fa5c.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "قلاية فيليبس الهوائية 1700 وات 6.2 لتر NA231/09 — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/air-fryer-with-touch-panel-uses-up-to-90-less-fat-with-rapid-air-technology-cooking-window-extra-large-6-2-l-1700-w-na231-09-na231-00-black/N70136692V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
-     "price": 6493,
+     "last_checked": "2026-12-12",
+     "price": 6493.2,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/air-fryer-with-touch-panel-uses-up-to-90-less-fat-with-rapid-air-technology-cooking-window-extra-large-6-2-l-1700-w-na231-09-na231-00-black/N70136692V/p/"
@@ -11340,21 +11340,21 @@
    ],
    "spec": "قلاية هوائية • 1700 وات • 6.2 لتر • شاشة لمس • نافذة طهي • أسود",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 6,493 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "أقل سعر متاح على نون 6,493.2 جنيه."
   },
   {
    "category": "kitchen",
    "drop": false,
    "id": "extra-large-air-fryer-with-rapidair-technology",
    "image": "https://f.nooncdn.com/p/pzsku/Z048D0E88D184ABCCBA2DZ/45/_/1780919475/ab8d16d9-f333-4db6-b5f7-9994a316d56e.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "قلاية فيليبس الهوائية الكبيرة 1700 وات 6.2 لتر NA130 — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/extra-large-air-fryer-with-rapidair-technology-and-12-preset-menus-6-2-l-1700-w-na130-black/N70109305V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 7777,
      "stale": false,
      "store": "noon",
@@ -11367,26 +11367,26 @@
   },
   {
    "category": "kitchen",
-   "drop": true,
+   "drop": false,
    "id": "philips-airfryer-3000-series-airfryer-xl-see",
    "image": "https://f.nooncdn.com/p/pzsku/Z8C00CAD75EBC4534E12CZ/45/_/1780913881/9653f20e-a29d-4155-8fac-e7416d38e2de.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "قلاية فيليبس الهوائية 3000 سيريس XL 1700 وات 6.2 لتر NA332/09 — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/philips-airfryer-3000-series-airfryer-xl-see-through-cooking-window-16-cooking-functions-touchscreen-rapidair-plus-technology-6-2-l-1700-w-na332-09-black-6-2-l-1700-w-na332-09-black/N70137330V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
-     "price": 8999,
+     "last_checked": "2026-12-12",
+     "price": 9799,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/philips-airfryer-3000-series-airfryer-xl-see-through-cooking-window-16-cooking-functions-touchscreen-rapidair-plus-technology-6-2-l-1700-w-na332-09-black-6-2-l-1700-w-na332-09-black/N70137330V/p/"
     }
    ],
    "spec": "قلاية هوائية • 1700 وات • 6.2 لتر • نافذة رؤية • 16 وظيفة طهي • شاشة لمس • أسود",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 8,999 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 8,999 لـ 9,799 — استنى نزول"
   },
   {
    "category": "kitchen",
@@ -11413,7 +11413,7 @@
   },
   {
    "category": "kitchen",
-   "drop": true,
+   "drop": false,
    "id": "microwave-20-l-1200-w-mw20-ja11a-black",
    "image": "https://f.nooncdn.com/p/pnsku/N46938459A/45/_/1766380488/59c797b0-1919-4b20-a572-9b603465f4c3.jpg",
    "last_checked": "2026-12-12",
@@ -11424,7 +11424,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 3873,
+     "price": 3884.7,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/microwave-20-l-1200-w-mw20-ja11a-black/N46938459A/p/"
@@ -11432,7 +11432,7 @@
    ],
    "spec": "ميكروويف • 20 لتر • 1200 وات • أسود",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 3,873 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "أقل سعر متاح على نون 3,884.7 جنيه."
   },
   {
    "category": "kitchen",
