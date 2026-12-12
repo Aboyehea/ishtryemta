@@ -14595,7 +14595,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 59999,
+     "price": 64999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-disc-version-with-controller-new-model-2023-international-version/N70038189V/p/"
@@ -14603,7 +14603,7 @@
    ],
    "spec": "جهاز بلايستيشن 5 سليم • مع مشغل أقراص • مع ذراع تحكم • موديل 2023",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 51,500 لـ 59,999 — استنى نزول",
+   "verdict_reason": "السعر طلع من 59,999 لـ 64,999 — استنى نزول",
    "last_checked": "2026-12-12"
   },
   {
@@ -14618,7 +14618,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 64999,
+     "price": 69999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-disc-version-with-extra-black-controller/N70027875V/p/"
@@ -14626,7 +14626,7 @@
    ],
    "spec": "جهاز بلايستيشن 5 سليم • مع مشغل أقراص • مع ذراع تحكم أسود إضافي",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 51,500 لـ 64,999 — استنى نزول",
+   "verdict_reason": "السعر طلع من 64,999 لـ 69,999 — استنى نزول",
    "last_checked": "2026-12-12"
   },
   {
@@ -14641,7 +14641,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 63999,
+     "price": 68999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-slim-international-version-disc-dualsense-wireless-controller-double-pack/N70023291V/p/"
@@ -14649,12 +14649,12 @@
    ],
    "spec": "جهاز بلايستيشن 5 سليم • مع مشغل أقراص • عبوة ذراعين",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 51,990 لـ 63,999 — استنى نزول",
+   "verdict_reason": "السعر طلع من 63,999 لـ 68,999 — استنى نزول",
    "last_checked": "2026-12-12"
   },
   {
    "category": "gaming",
-   "drop": false,
+   "drop": true,
    "id": "playstation-5-slim-console-international-version-2",
    "image": "https://f.nooncdn.com/p/pzsku/ZC16790565664993C16C6Z/45/_/1780467076/64f3c076-a87b-451e-8e59-6ac258f179cf.jpg",
    "name": "بلايستيشن 5 سليم (نسخة عالمية) مع مشغل أقراص وذراع تحكم — موديل 2023",
@@ -14664,7 +14664,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 54000,
+     "price": 53678.3,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-disc-version-with-controller-new-model-2023/N70022609V/p/"
@@ -14672,7 +14672,7 @@
    ],
    "spec": "جهاز بلايستيشن 5 سليم • مع مشغل أقراص • مع ذراع تحكم • موديل 2023",
    "verdict": "buy",
-   "verdict_reason": "طلع من 52,888 لـ 54,000",
+   "verdict_reason": "نزل من 54,000 لـ 53,678.3 — وفّرت 321.7 جنيه",
    "last_checked": "2026-12-12"
   },
   {
