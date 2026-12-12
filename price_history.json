@@ -2281,11 +2281,19 @@
   {
    "date": "2026-12-05",
    "lowest": 108
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 108
   }
  ],
  "dear-hydration-moisturizing-gel-200-gm": [
   {
    "date": "2026-12-05",
+   "lowest": 163
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 163
   }
  ],
@@ -2524,6 +2532,10 @@
  "dermaelle-face-cleanser-gel-for-oliy-acne-skin": [
   {
    "date": "2026-12-05",
+   "lowest": 156
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 156
   }
  ],
@@ -5793,6 +5805,10 @@
   {
    "date": "2026-12-10",
    "lowest": 294.3
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 294.3
   }
  ],
  "loreal-paris-elvive-hyaluron-72h-moisture-filling": [
@@ -5810,6 +5826,10 @@
   },
   {
    "date": "2026-12-10",
+   "lowest": 267.3
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 267.3
   }
  ],
