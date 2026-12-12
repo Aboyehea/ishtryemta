@@ -5911,6 +5911,10 @@
   {
    "date": "2026-12-08",
    "lowest": 35999
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 35999
   }
  ],
  "oppo-reno-15f-5g-8gb-256gb-blue": [
@@ -6775,6 +6779,10 @@
   {
    "date": "2026-12-11",
    "lowest": 10329
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 10329
   }
  ],
  "realme-c100i-4g-4gb-64gb-gray": [
@@ -6807,6 +6815,10 @@
   {
    "date": "2026-12-11",
    "lowest": 9059
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 9059
   }
  ],
  "realme-c100x-4g-6gb-128gb-blue": [
@@ -6826,6 +6838,10 @@
   },
   {
    "date": "2026-12-10",
+   "lowest": 11850
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 11850
   }
  ],
@@ -6923,6 +6939,10 @@
   {
    "date": "2026-12-05",
    "lowest": 10250.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 10250
   }
  ],
  "rear-mirror-camera-1080p-full-hd-smart-rearview-mirror-for-c": [
