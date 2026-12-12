@@ -11977,7 +11977,7 @@
   },
   {
    "category": "audio",
-   "drop": true,
+   "drop": false,
    "id": "select-4-go-ultra-portable-bluetooth-speaker-by",
    "image": "https://f.nooncdn.com/p/pzsku/ZA8062682821091F243C4Z/45/_/1780466850/716f00af-9604-44a4-b241-7a3453daeb93.jpg",
    "last_checked": "2026-12-12",
@@ -11989,7 +11989,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 1432.41,
-     "price": 1330,
+     "price": 1330.27,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/select-4-go-ultra-portable-bluetooth-speaker-by-anker-20h-playtime-ip67-waterproof-and-dustproof-floatable-customisable-pro-eq-wireless-stereo-pairing-ideal-for-home-outdoors-hiking-black/N70118933V/p/"
@@ -12007,7 +12007,7 @@
    ],
    "spec": "سماعة بلوتوث محمولة • 20 ساعة تشغيل • مقاومة للماء والغبار IP67 • أسود",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,330.27 لـ 1,330 — وفّرت 0.27 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 1,330.27 جنيه."
   },
   {
    "category": "audio",
