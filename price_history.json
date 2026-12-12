@@ -789,6 +789,10 @@
   {
    "date": "2026-12-05",
    "lowest": 20666
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 20666
   }
  ],
  "air-conditioner-mission-pro-cooling-only-1-5-msct": [
@@ -1691,12 +1695,20 @@
   {
    "date": "2026-12-06",
    "lowest": 19950
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 19930
   }
  ],
  "carrier-ac-1-5hp-m1seft-12crn8f-q8": [
   {
    "date": "2026-12-05",
    "lowest": 19999.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 19999
   }
  ],
  "casio-a700wevg-9adf": [
@@ -3461,6 +3473,10 @@
   {
    "date": "2026-12-10",
    "lowest": 19888
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 19699
   }
  ],
  "haier-ac-1-5hp-hsu-12kcroc": [
@@ -5837,6 +5853,10 @@
   {
    "date": "2026-12-05",
    "lowest": 20120.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 20120
   }
  ],
  "mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large": [
@@ -9984,6 +10004,10 @@
   },
   {
    "date": "2026-12-11",
+   "lowest": 19990
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 19990
   }
  ],
