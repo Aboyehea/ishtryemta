@@ -19505,7 +19505,7 @@
   },
   {
    "category": "beauty",
-   "drop": false,
+   "drop": true,
    "id": "clary-hair-care-set-4pcs",
    "image": "https://f.nooncdn.com/p/846cf094860c57a0baede01eb9907e06|pzsku/ZCFDD33E83603972AA003Z/45/1770737828/2fbf8dbd-d2ff-4a24-b20c-7cb8b1d52065.jpg?width=800",
    "name": "مجموعة العناية بالشعر كلاري — 4 قطع",
@@ -19516,7 +19516,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 1397,
+     "price": 1396.85,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/clary-hair-care-set-shampoo-300-ml-conditioner-300-ml-hair-mask-300-ml-and-hair-serum-100-ml/ZCFDD33E83603972AA003Z/p/"
@@ -19534,7 +19534,7 @@
    ],
    "spec": "Clary Hair Care Set: Shampoo 300ml + Conditioner 300ml + Hair Mask 300ml + Hair Serum 100ml • مجموعة كاملة للعناية بالشعر",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,397 جنيه",
+   "verdict_reason": "نزل من 1,397 لـ 1,396.85 — وفّرت 0.15 جنيه",
    "last_checked": "2026-12-12"
   },
   {
@@ -19631,7 +19631,7 @@
      "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 7199,
+     "price": 7211,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/spark-go-3-dual-sim-ink-black-4gb-ram-64gb-4g-middle-east-version/N70372335V/p/?o=d6a60a15ac89c0bb"
