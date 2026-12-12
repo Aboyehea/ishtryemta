@@ -2499,7 +2499,7 @@
   },
   {
    "category": "big",
-   "drop": true,
+   "drop": false,
    "id": "samsung-fridge-rt40a3010sa-396",
    "image": "https://aghezty.com/uploads/service1687688190.webp",
    "name": "ثلاجة سامسونج RT40A3010SA-MR — 396 لتر",
@@ -2507,8 +2507,8 @@
     {
      "affiliate_url": "https://jmia.io/TRyMMe1",
      "in_stock": true,
-     "last_checked": "2026-12-11",
-     "price": 28979,
+     "last_checked": "2026-12-12",
+     "price": 28999,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/samsung-nofrost-top-freezer-refrigerator-396-liter-silver-rt40a3010sa-mr-134270679.html"
@@ -2525,7 +2525,7 @@
    ],
    "spec": "نوفروست • انفرتر رقمي • Twin Cooling • 2 باب • فضي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 28,999 لـ 28,979 — وفّرت 20 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 28,999 جنيه"
   },
   {
    "category": "big",
@@ -2538,7 +2538,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 36920,
      "stale": false,
      "store": "jumia",
@@ -2548,7 +2548,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/refrigerator-no-frost-450-liter-2-doors-sj-58c-be-beige/N43912991A/p/?o=b0f9a1b01e12a2ec&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 36350,
      "stale": false,
      "store": "noon",
@@ -2603,7 +2603,7 @@
      "affiliate_url": "https://jmia.io/tpl5L3J",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 19787,
      "stale": false,
      "store": "jumia",
@@ -2612,8 +2612,8 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/zanussi-90cm-digital-gas-cooker-5-burners-stainless/Z0A4D53845F71881F659EZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-11",
+     "in_stock": true,
+     "last_checked": "2026-12-12",
      "old_price": 27847.8,
      "price": 20000,
      "stale": false,
@@ -2635,7 +2635,7 @@
     {
      "affiliate_url": "https://jmia.io/xV1594E",
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 3950,
      "stale": false,
      "store": "jumia",
@@ -2645,7 +2645,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/xl-air-fryer-with-1-3kg-anti-stick-with-rapid-air-convection-technology-suitable-for-3-5-people-4-5-l-1500-w-af350-b5-black/N41216984A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 4411,
      "stale": false,
      "store": "noon",
@@ -2666,7 +2666,7 @@
     {
      "affiliate_url": "https://jmia.io/qs3wGaO",
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 3499,
      "stale": false,
      "store": "jumia",
@@ -2675,7 +2675,7 @@
     {
      "affiliate_url": null,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 3750,
      "stale": false,
      "store": "carrefour",

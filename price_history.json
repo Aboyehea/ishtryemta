@@ -1349,6 +1349,10 @@
   {
    "date": "2026-12-09",
    "lowest": 3950
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 3950
   }
  ],
  "black-decker-airfryer-saf80w-b5-8l": [
@@ -1511,7 +1515,12 @@
    "lowest": 1799
   }
  ],
- "braun-blender-jb-1023": [],
+ "braun-blender-jb-1023": [
+  {
+   "date": "2026-12-12",
+   "lowest": 3499
+  }
+ ],
  "braun-hand-blender-mq20001mwh": [
   {
    "date": "2026-12-04",
@@ -7133,6 +7142,10 @@
   {
    "date": "2026-12-11",
    "lowest": 28979
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 28999
   }
  ],
  "samsung-galaxy-a08-4g-4gb-128gb-green": [
@@ -7392,6 +7405,10 @@
  "sharp-fridge-sj-58c-450": [
   {
    "date": "2026-12-04",
+   "lowest": 36350
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 36350
   }
  ],
@@ -9038,6 +9055,10 @@
   },
   {
    "date": "2026-12-09",
+   "lowest": 19787
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 19787
   }
  ],
