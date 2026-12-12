@@ -20160,7 +20160,7 @@
      "delivery": "20 ديسمبر - 3 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 433.18,
      "price": 60.39,
      "stale": false,
@@ -20170,7 +20170,8 @@
    ],
    "spec": "مغناطيسي قوي • دوران 360° • آيفون وسامسونج وريدمي • أسود وفضي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 60.39 جنيه شامل الشحن لمصر — متوفر"
+   "verdict_reason": "أقل سعر متاح على علي إكسبريس 60.39 جنيه شامل الشحن لمصر — متوفر",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "beauty",
@@ -20184,8 +20185,8 @@
      "currency": "EGP",
      "delivery": "19 ديسمبر - 2 يناير",
      "free_shipping_egypt": true,
-     "in_stock": true,
-     "last_checked": "2026-12-11",
+     "in_stock": false,
+     "last_checked": "2026-12-12",
      "old_price": 1629.46,
      "price": 545.65,
      "stale": false,
@@ -20194,8 +20195,9 @@
     }
    ],
    "spec": "شفرة ستانلس ستيل • بطارية 51-90 دقيقة • شحن حتى ساعتين • قابل للغسل بالكامل • جاف ورطب",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 545.65 جنيه شامل الشحن لمصر — متوفر"
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "home",
@@ -20210,7 +20212,7 @@
      "delivery": "20 ديسمبر - 2 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 997.04,
      "price": 498.52,
      "stale": false,
@@ -20220,11 +20222,12 @@
    ],
    "spec": "لمبة E27 RGB ذكية • 10/15/20 واط • WiFi Tuya • قابلة للتعتيم • تحكم صوتي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 498.52 جنيه"
+   "verdict_reason": "أقل سعر متاح على علي إكسبريس 498.52 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "home",
-   "drop": true,
+   "drop": false,
    "id": "ae-tnce-plug",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se3640818b54d48b3aafe046a50d2580fw.jpg",
    "name": "مقبس ذكي TNCE Tuya WiFi مراقبة طاقة تحكم صوتي",
@@ -20234,8 +20237,8 @@
      "currency": "EGP",
      "delivery": "20 ديسمبر - 2 يناير",
      "free_shipping_egypt": true,
-     "in_stock": true,
-     "last_checked": "2026-12-11",
+     "in_stock": false,
+     "last_checked": "2026-12-12",
      "old_price": 1080.46,
      "price": 271.15,
      "stale": false,
@@ -20244,8 +20247,9 @@
     }
    ],
    "spec": "مقبس ذكي WiFi/Zigbee • 16/20 أمبير • مراقبة طاقة • مؤقت • تحكم صوتي أليكسا/جوجل",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 300.76 لـ 271.15 — وفّرت 29.61 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "phones",
@@ -20260,7 +20264,7 @@
      "delivery": "20 ديسمبر - 4 يناير",
      "free_shipping_egypt": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 2615.48,
      "price": 1989.42,
      "stale": false,
@@ -20270,7 +20274,8 @@
    ],
    "spec": "شاحن 65 واط GaN • 3 منافذ • قابس EU • شحن سريع",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 1,989.42 جنيه"
+   "verdict_reason": "أقل سعر متاح على علي إكسبريس 1,989.42 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "phones",
@@ -20285,7 +20290,7 @@
      "delivery": "20 ديسمبر - 3 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 946.74,
      "price": 185.31,
      "stale": false,
@@ -20295,7 +20300,8 @@
    ],
    "spec": "جراب ضد الصدمات • سامسونج جالاكسي Z Flip 7 • وردي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 185.31 جنيه شامل الشحن لمصر — متوفر"
+   "verdict_reason": "أقل سعر متاح على علي إكسبريس 185.31 جنيه شامل الشحن لمصر — متوفر",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "car",
