@@ -19848,7 +19848,7 @@
      "delivery": "18-25 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 2745.54,
      "price": 998.97,
      "stale": false,
@@ -19858,7 +19858,8 @@
    ],
    "spec": "شاشة 1.83 بوصة • GPS • بلوتوث 5.0 • بطارية 300-450mAh • مقاومة مياه IP68",
    "verdict": "buy",
-   "verdict_reason": "علي إكسبريس أرخص سعر حالي 998.97 جنيه"
+   "verdict_reason": "علي إكسبريس أرخص سعر حالي 998.97 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "audio",
@@ -19873,7 +19874,7 @@
      "delivery": "6 فبراير",
      "free_shipping_egypt": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 927.5,
      "price": 455.52,
      "stale": false,
@@ -19883,7 +19884,8 @@
    ],
    "spec": "صوت 360 درجة • تصميم كروي • قماش شبكي • بلوتوث لاسلكي • USB",
    "verdict": "buy",
-   "verdict_reason": "نزل من 461.98 لـ 455.52 — وفّرت 6.46 جنيه"
+   "verdict_reason": "نزل من 461.98 لـ 455.52 — وفّرت 6.46 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "gaming",
@@ -19898,7 +19900,7 @@
      "delivery": "20 ديسمبر - 2 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 2835.03,
      "price": 1148.43,
      "stale": false,
@@ -19908,7 +19910,8 @@
    ],
    "spec": "تسارع 30G • سرعة 300 IPS • لليدين الاتنين • ماوس سلكي بإضاءة قابلة للتخصيص",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,255.20 لـ 1,148.43 — وفّرت 106.77 جنيه"
+   "verdict_reason": "نزل من 1,255.20 لـ 1,148.43 — وفّرت 106.77 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "gaming",
@@ -19923,7 +19926,7 @@
      "delivery": "16-21 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 4211.74,
      "price": 1836.79,
      "stale": false,
@@ -19933,7 +19936,8 @@
    ],
    "spec": "مفاتيح قابلة للتبديل Hot-swappable • إضاءة RGB • 61 زر • كيبورد ميكانيكي سلكي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 1,836.79 جنيه — متوفر"
+   "verdict_reason": "أقل سعر متاح على علي إكسبريس 1,836.79 جنيه — متوفر",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "phones",
@@ -19948,7 +19952,7 @@
      "delivery": "16-21 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 675.37,
      "price": 61.89,
      "stale": false,
@@ -19958,7 +19962,8 @@
    ],
    "spec": "سيليكون سائل • مقاوم للصدمات • ضد بصمات الأصابع • قابل للغسل • آيفون 17/16 برو ماكس",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 61.89 جنيه — متوفر"
+   "verdict_reason": "أقل سعر متاح على علي إكسبريس 61.89 جنيه — متوفر",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "phones",
@@ -19973,7 +19978,7 @@
      "delivery": "16-21 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 656.22,
      "price": 60.39,
      "stale": false,
@@ -19983,7 +19988,8 @@
    ],
    "spec": "شحن سريع 240 واط • نايلون • تيار 5 أمبير • شاشة LED رقمية • أطوال 1 / 1.5 / 2 متر",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 60.39 جنيه — متوفر"
+   "verdict_reason": "أقل سعر متاح على علي إكسبريس 60.39 جنيه — متوفر",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "phones",
