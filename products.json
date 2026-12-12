@@ -691,7 +691,7 @@
      "affiliate_url": "https://jmia.io/2EjZ0dn",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 4899,
      "stale": false,
      "store": "jumia",
@@ -701,7 +701,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/olympic-hero-50-l-electric-water-heater-oye05061wn-945105411/ZCB9158241D435AC328CCZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 4699,
      "price": 4286,
      "stale": false,
@@ -711,7 +711,7 @@
     {
      "affiliate_url": null,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 4249,
      "stale": false,
      "store": "raneen",
@@ -720,7 +720,8 @@
    ],
    "spec": "ميكانيكي • 1500 وات • أبيض",
    "verdict": "buy",
-   "verdict_reason": "رنين أرخص سعر حالي 4,249 جنيه"
+   "verdict_reason": "رنين أرخص سعر حالي 4,249 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "heaters",
@@ -732,8 +733,8 @@
     {
      "affiliate_url": "https://jmia.io/GGbYAes",
      "deep_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-12",
+     "in_stock": true,
+     "last_checked": "2026-12-13",
      "price": 4950,
      "stale": false,
      "store": "jumia",
@@ -743,8 +744,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/olympic-electric-hero-turbo-digital-electric-water-heater-50-liters-white-945105437/Z431F3AB03709D9DE5B84Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 4800,
+     "last_checked": "2026-12-13",
+     "price": 4799,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/olympic-electric-hero-turbo-digital-electric-water-heater-50-liters-white-945105437/Z431F3AB03709D9DE5B84Z/p/"
@@ -752,8 +753,8 @@
    ],
    "spec": "شاشة رقمية • 1500 وات • تسخين سريع",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر حالي 4,800 على نون",
-   "last_checked": "2026-12-12"
+   "verdict_reason": "أقل سعر حالي 4,799 على نون",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "screens",
@@ -775,7 +776,7 @@
      "affiliate_url": "https://jmia.io/HQUt4ju",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 14999.0,
      "stale": false,
      "store": "jumia",
@@ -785,7 +786,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/43-inch-smart-tv-fhd-ua43f6000-hdr-ots-lite-sound-wifi-60hz-tizen-os-adaptive-sound-knox-security-model-2025-ua43f6000f-ua43f6000fuxsa-black/N70166003V/p/?o=cc619f882866308b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 32500,
      "price": 15299,
      "stale": false,
@@ -796,7 +797,7 @@
    "spec": "سمارت • ريسيفر داخلي • موديل 2025",
    "verdict": "buy",
    "verdict_reason": "أقل سعر متاح على نون 15,299 جنيه.",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "screens",
@@ -809,7 +810,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/vacuum-cleaner-2000w-6-0-l-2000-0-w-mc-cg713-red-black-silver/N20710821A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 9028,
      "stale": false,
      "store": "noon",
@@ -819,7 +820,7 @@
      "affiliate_url": "https://jmia.io/v9lq9fH",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 9499,
      "stale": false,
      "store": "jumia",
@@ -838,7 +839,7 @@
    "spec": "بكيس غبار 6 لتر • فلتر HEPA • أنبوب تلسكوبي",
    "verdict": "wait",
    "verdict_reason": "نون أرخص سعر حالي 9,028 جنيه",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "watches",
@@ -851,7 +852,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/men-water-resistant-digital-watch-f-91w-1dg-black/N11816053A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 1595,
      "stale": false,
      "store": "noon",
@@ -861,7 +862,7 @@
      "affiliate_url": "https://jmia.io/RN58Hnx",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 1595,
      "stale": false,
      "store": "jumia",
@@ -871,7 +872,7 @@
    "spec": "كوارتز • حزام راتنج • مقاومة للماء • كيس 38.2 مم",
    "verdict": "wait",
    "verdict_reason": "السعر طلع من 1,196.95 لـ 1,595 — استنى نزول",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "watches",
