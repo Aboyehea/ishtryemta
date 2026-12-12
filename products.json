@@ -13992,7 +13992,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/grand-court-base-3-0-shoes/Z6421C54B97AB17417BDBZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-12",
      "old_price": 5499,
      "price": 2416,
      "stale": false,
@@ -14002,7 +14002,8 @@
    ],
    "spec": "حذاء رياضي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2457 لـ 2416 — وفّرت 41 جنيه"
+   "verdict_reason": "نزل من 2457 لـ 2416 — وفّرت 41 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "shoes",
@@ -14015,9 +14016,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/ZFE519CB682D5910EF0C5Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-12",
      "old_price": 4199,
-     "price": 2367,
+     "price": 2358,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/ZFE519CB682D5910EF0C5Z/p/"
@@ -14026,9 +14027,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/Z86EBDBB2937A897E6AC5Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-12",
      "old_price": 4199,
-     "price": 2381,
+     "price": 2268,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/Z86EBDBB2937A897E6AC5Z/p/"
@@ -14036,7 +14037,8 @@
    ],
    "spec": "حذاء رياضي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2507 لـ 2367 — وفّرت 140 جنيه"
+   "verdict_reason": "نزل من 2,367 لـ 2,268 — وفّرت 99 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "shoes",
@@ -14050,7 +14052,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/breaknet-sleek-shoes/Z45016C5A03E58529D1A8Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-12",
      "old_price": 4999,
      "price": 2658,
      "stale": false,
@@ -14060,7 +14062,8 @@
    ],
    "spec": "حذاء رياضي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2750 لـ 2658 — وفّرت 92 جنيه"
+   "verdict_reason": "نزل من 2750 لـ 2658 — وفّرت 92 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "shoes",
@@ -14074,7 +14077,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/vl-court-base-shoes/Z160E68BA63D58206893DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-12",
      "old_price": 4999,
      "price": 2700,
      "stale": false,
@@ -14084,11 +14087,12 @@
    ],
    "spec": "حذاء رياضي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,000 لـ 2,700 — وفّرت 300 جنيه"
+   "verdict_reason": "نزل من 3,000 لـ 2,700 — وفّرت 300 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "shoes",
-   "drop": false,
+   "drop": true,
    "id": "breaknet-3-0-shoes",
    "image": "https://f.nooncdn.com/p/pzsku/ZE0457A1CE99FBBE51EE3Z/45/_/1771830519/83fe0b4c-7c63-4586-9c6d-160cd6d3266b.jpg",
    "name": "حذاء بريك نت 3.0",
@@ -14097,9 +14101,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/breaknet-3-0-shoes/ZE0457A1CE99FBBE51EE3Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-12",
      "old_price": 4999,
-     "price": 3150,
+     "price": 2835,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/breaknet-3-0-shoes/ZE0457A1CE99FBBE51EE3Z/p/"
@@ -14107,7 +14111,8 @@
    ],
    "spec": "حذاء رياضي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,150 جنيه."
+   "verdict_reason": "نزل من 3,150 لـ 2,835 — وفّرت 315 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "shoes",
@@ -14121,8 +14126,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dropset-base-training-shoes/Z5B1B70AB2849C222E560Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
-     "price": 3190,
+     "last_checked": "2026-12-12",
+     "price": 3025,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/dropset-base-training-shoes/Z5B1B70AB2849C222E560Z/p/"
@@ -14130,7 +14135,8 @@
    ],
    "spec": "حذاء تدريب",
    "verdict": "buy",
-   "verdict_reason": "نزل من 5,499 لـ 3,190 — وفّرت 2,309 جنيه"
+   "verdict_reason": "نزل من 3,190 لـ 3,025 — وفّرت 165 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "shoes",
