@@ -156,7 +156,7 @@
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "galaxy-a17",
    "image": "https://f.nooncdn.com/p/pzsku/ZDCCD849DD0EE53D33027Z/45/_/1774535657/e99b181e-6424-412c-9119-7a835125c506.jpg?width=800",
    "name": "سامسونج جالاكسي A17 (4G) — 8 جيجا رام + 256 جيجا",
@@ -176,7 +176,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 17125,
+     "price": 17188,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/galaxy-a17-dual-sim-4g-8gb-256gb-black-samsung-mpg3968961.html"
@@ -187,7 +187,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 18888,
-     "price": 16699,
+     "price": 16815,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-gray-8gb-ram-256gb-middle-east-version/N70214274V/p/?o=dc70b4c5afeb136c"
@@ -195,7 +195,7 @@
    ],
    "spec": "نسخة LTE • شاشة Super AMOLED",
    "verdict": "buy",
-   "verdict_reason": "نزل من 16,950 لـ 16,699 — وفّرت 251 جنيه",
+   "verdict_reason": "نون أرخص سعر حالي 16,815 جنيه",
    "last_checked": "2026-12-12"
   },
   {
