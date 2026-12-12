@@ -4205,6 +4205,10 @@
   {
    "date": "2026-12-11",
    "lowest": 111999
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 111999
   }
  ],
  "iphone-17-5g-256gb-black-nano-esim": [
@@ -4271,6 +4275,10 @@
   {
    "date": "2026-12-11",
    "lowest": 75000
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 75000
   }
  ],
  "iphone-17-5g-256gb-white-nano-esim": [
@@ -4315,6 +4323,10 @@
   {
    "date": "2026-12-11",
    "lowest": 99999
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 98722
   }
  ],
  "iphone-17-pro-max-5g-256gb-blue-nano-esim": [
@@ -4329,6 +4341,10 @@
   {
    "date": "2026-12-11",
    "lowest": 94799
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 94799.0
   }
  ],
  "iphone-17-pro-max-5g-256gb-silver-esim-only": [
@@ -4357,6 +4373,10 @@
   {
    "date": "2026-12-11",
    "lowest": 103222.35
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 103222
   }
  ],
  "iphone-17-pro-max-5g-blue-nano-esim": [
@@ -4366,6 +4386,10 @@
   },
   {
    "date": "2026-12-10",
+   "lowest": 99000
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 99000
   }
  ],
