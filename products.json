@@ -8174,7 +8174,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/loq-15iax9e-gaming-2025-laptop-with-15-6-inch-fhd-display-core-i5-12450hx-processor-16gb-ram-512gb-ssd-6gb-nvidia-geforce-rtx-3050-graphics-card-windows-11-home-english-arabic-luna-grey/N70163976V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 50777.0,
      "stale": false,
      "store": "noon",
@@ -8183,11 +8183,12 @@
    ],
    "spec": "كارت RTX 3050 • 16GB رام • 512GB تخزين",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 50,777 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 50,777 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "laptops",
-   "drop": false,
+   "drop": true,
    "id": "lenovo-ideapad-slim-3-15irh10-core-i7-13620h-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z1731C385E79B6497D272Z/45/_/1780913696/3a7289a7-f8ca-4852-be52-d873c578c9da.jpg",
    "name": "لينوفو لابتوب أيدياباد سليم 3 15IRH10 — Core i7-13620H • 16GB • 512GB SSD",
@@ -8196,8 +8197,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/laptop-lenovo-ideapad-slim-3-15irh10-laptop-intel-core-i7-13620h-ram-16gb-ddr5-4800-hdd-512gb-ssd-m2-nvme-intel-uhd-graphics-15-3-wuxga-blue-bag-mouse-2-year-warrenty-83k100qred-english-arabic-cosmic-blue/N70284119V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
-     "price": 51800.0,
+     "last_checked": "2026-12-12",
+     "price": 49999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/laptop-lenovo-ideapad-slim-3-15irh10-laptop-intel-core-i7-13620h-ram-16gb-ddr5-4800-hdd-512gb-ssd-m2-nvme-intel-uhd-graphics-15-3-wuxga-blue-bag-mouse-2-year-warrenty-83k100qred-english-arabic-cosmic-blue/N70284119V/p/"
@@ -8205,7 +8206,8 @@
    ],
    "spec": "شاشة 15.3 بوصة • كارت Intel UHD • 16GB رام • 512GB تخزين",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 51,800 جنيه."
+   "verdict_reason": "نزل من 51,800 لـ 49,999 — وفّرت 1,801 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "laptops",
@@ -8218,7 +8220,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/laptop-lenovo-loq-15iax9-gaming-laptop-intel-core-i5-12450hx-12gb-ram-512gb-ssd-rtx-2050-4gb-15-6-144hz-win11-luna-grey-2-years-warranty-83gs00sked-grey/N70378798V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 55500,
      "price": 50193,
      "stale": false,
@@ -8228,7 +8230,8 @@
    ],
    "spec": "شاشة 15.6 بوصة • كارت RTX 2050 • 12GB رام • 512GB تخزين",
    "verdict": "buy",
-   "verdict_reason": "نزل من 50,999 لـ 50,193 — وفّرت 806 جنيه"
+   "verdict_reason": "نزل من 50,999 لـ 50,193 — وفّرت 806 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "laptops",
@@ -8241,7 +8244,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-thinkpad-e16-gen-3-laptop-intel-core-ultra-7-256v-processor-16gb-lpddr5x-ram-512gb-ssd-16-wuxga-display-dos-backlit-1-year-warranty-22ay0016gr-keyboard-english-arabic-black/N70373100V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 70400,
      "price": 63039,
      "stale": false,
@@ -8251,7 +8254,8 @@
    ],
    "spec": "شاشة 16 بوصة • 16GB رام • 512GB تخزين",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 63,039 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 63,039 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "laptops",
@@ -8264,7 +8268,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/lenovo-thinkpad-e14-gen-7-business-laptop-intel-core-ultra-7-256v-512gb-ssd-16gb-lpddr5x-ram-integrated-intel-arc-graphics-140v-14-inch-wuxga-1920x1200-ips-300nits-anti-glare-45-ntsc-60hz-black-dos-21u2005sed-black/N70408427V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 64790,
      "stale": false,
      "store": "noon",
@@ -8273,7 +8277,8 @@
    ],
    "spec": "شاشة 14 بوصة • كارت Intel Arc • 16GB رام • 512GB تخزين",
    "verdict": "buy",
-   "verdict_reason": "نزل من 66,499 لـ 64,790 — وفّرت 1,709 جنيه"
+   "verdict_reason": "نزل من 66,499 لـ 64,790 — وفّرت 1,709 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "laptops",
@@ -8286,7 +8291,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/loq-15irx9-gaming-laptop-with-15-6-inch-display-core-i7-13650hx-16gb-ram-512gb-ssd-6gb-nvidia-geforce-rtx-4050-graphics-dos-english-arabic-luna-grey/N70056846V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 75930,
      "stale": false,
      "store": "noon",
@@ -8295,7 +8300,8 @@
    ],
    "spec": "كارت RTX 4050 • 16GB رام • 512GB تخزين",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 71,999 لـ 75,930 — استنى نزول"
+   "verdict_reason": "السعر طلع من 71,999 لـ 75,930 — استنى نزول",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "laptops",
