@@ -18779,7 +18779,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/idea-tab-luna-grey-11-inch-8gb-256gb-5g-with-tab-pen-and-folio-case-middle-east-version/N70271231V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 21999,
      "stale": false,
      "store": "noon",
@@ -18788,7 +18788,8 @@
    ],
    "spec": "مع قلم • مع غطاء • 5G",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 21,999 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 21,999 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "laptops",
@@ -18802,7 +18803,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/idea-tab-polar-blue-11-inch-8gb-128gb-5g-with-folio-keyboard-and-pen-middle-east-version/N70215195V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 26999,
      "price": 24999,
      "stale": false,
@@ -18812,11 +18813,12 @@
    ],
    "spec": "مع لوحة مفاتيح • مع غطاء • 5G",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 24,999 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 24,999 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "laptops",
-   "drop": true,
+   "drop": false,
    "id": "matepad-11-5-2025-space-gray-papermatte-edition-8gb-ram-256g",
    "image": "https://f.nooncdn.com/p/pzsku/ZC3B2D1F60713612C22F9Z/45/_/1780572212/dd28aa22-298d-494d-bd0f-5bdda5815d62.jpg",
    "name": "تابلت — رمادي • 8 جيجا رام + 256 جيجا",
@@ -18825,8 +18827,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/matepad-11-5-2025-space-gray-papermatte-edition-8gb-ram-256gb-wifi-middle-east-version-with-free-keyboard/N70194836V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
-     "price": 27568.3,
+     "last_checked": "2026-12-12",
+     "price": 27671,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/matepad-11-5-2025-space-gray-papermatte-edition-8gb-ram-256gb-wifi-middle-east-version-with-free-keyboard/N70194836V/p/"
@@ -18835,7 +18837,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/matepad-11-5-2025-papermatte-edition-tablet-wifi-8-gb-ram-256-gb-space-gray-middle-east-version-with-free-keyboard-m-pencil-middle-east-version/N70203682V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 29000,
      "stale": false,
      "store": "noon",
@@ -18844,7 +18846,8 @@
    ],
    "spec": "مع لوحة مفاتيح • واي فاي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 27,671 لـ 27,568.30 — وفّرت 102.7 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 27,671 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "laptops",
@@ -18857,7 +18860,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/matepad-11-5-2025-violet-papermatte-edition-8gb-ram-256gb-wifi-middle-east-version-with-free-keyboard/N70194831V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 28000,
      "stale": false,
      "store": "noon",
@@ -18866,7 +18869,8 @@
    ],
    "spec": "مع لوحة مفاتيح • واي فاي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 28,000 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 28,000 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "home",
@@ -18880,7 +18884,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hikvision-ds-2ce16d0t-lpfs-2mp-full-hd-smart-hybrid-light-mini-bullet-cctv-camera-1920-1080-2-8mm-25m-ir-20m-white-light-built-in-mic-audio-over-coax-tvi-ahd-cvi-cvbs-digital-wdr-ip67/N70094450V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 1100,
      "price": 849,
      "stale": false,
@@ -18890,7 +18894,8 @@
    ],
    "spec": "DS-2CE16D0T-LPFS",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 849 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 849 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "home",
@@ -18904,7 +18909,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hikvision-ds-2ce76k0t-exlpf-5mp-3k-turbo-hd-cctv-camera-2-8mm-fixed-lens-2960-1665-resolution-smart-hybrid-light-20m-ir-white-light-night-vision-digital-wdr-tvi-ahd-cvi-cvbs-4-in-1-video-output-indoor-turret-camera-12v-dc/N70135169V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 1150,
      "price": 880,
      "stale": false,
@@ -18914,7 +18919,8 @@
    ],
    "spec": "رؤية ليلية • DS-2CE76K0T-EXLPF",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 880 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 880 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "home",
