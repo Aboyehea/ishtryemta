@@ -1573,6 +1573,10 @@
   {
    "date": "2026-12-10",
    "lowest": 17369
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 17369
   }
  ],
  "bosch-gsb-16-re": [
@@ -2709,6 +2713,10 @@
   {
    "date": "2026-12-11",
    "lowest": 2942
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 3222.45
   }
  ],
  "electric-water-heater-relax-40-liter-white": [
@@ -8393,11 +8401,19 @@
   {
    "date": "2026-12-08",
    "lowest": 22976
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 22976
   }
  ],
  "series-8-gas-range-cooker-hjy5g7v61s-black": [
   {
    "date": "2026-12-05",
+   "lowest": 32900
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 32900
   }
  ],
@@ -10160,6 +10176,10 @@
  "zanussi-5-burner-gas-cooker-full-safety-features": [
   {
    "date": "2026-12-05",
+   "lowest": 18499
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 18499
   }
  ],
