@@ -3345,6 +3345,10 @@
   {
    "date": "2026-12-05",
    "lowest": 2499
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 2499
   }
  ],
  "fresh-washer-6kg": [
@@ -8947,6 +8951,10 @@
   {
    "date": "2026-12-05",
    "lowest": 2099
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 2099
   }
  ],
  "silence-force-stand-fan-16-inch-3-speeds-with-remote-control": [
@@ -8960,7 +8968,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 2408
+   "lowest": 2407.5
   }
  ],
  "skyline-43inch-43sf01-fhd": [
@@ -9445,11 +9453,19 @@
   {
    "date": "2026-12-05",
    "lowest": 2599
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 2599
   }
  ],
  "stand-fan-shabah-remote-18-gsfp-18-red-black": [
   {
    "date": "2026-12-05",
+   "lowest": 2199
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 2199
   }
  ],
@@ -9655,6 +9671,10 @@
   {
    "date": "2026-12-05",
    "lowest": 2300
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 2299.95
   }
  ],
  "tefal-vacuum-tw3751eg": [

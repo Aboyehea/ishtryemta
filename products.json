@@ -17298,7 +17298,7 @@
   },
   {
    "category": "home",
-   "drop": false,
+   "drop": true,
    "id": "tefal-turbo-stand-fan-53-w-vy5391e2-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZAD5FF6002D606117EA12Z/45/_/1779704401/ba2308f4-09fa-458b-8d64-8a240133ce9b.jpg",
    "last_checked": "2026-12-12",
@@ -17309,7 +17309,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 2300,
+     "price": 2299.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/tefal-turbo-stand-fan-53-w-vy5391e2-black/N70117215V/p/"
@@ -17317,7 +17317,7 @@
    ],
    "spec": "VY5391E2",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,300 جنيه."
+   "verdict_reason": "نزل من 2,300 لـ 2,299.95 — وفّرت 0.05 جنيه"
   },
   {
    "category": "home",
@@ -17332,7 +17332,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 2408,
+     "price": 2407.5,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/silence-force-stand-fan-16-inch-3-speeds-with-remote-control-and-adjustable-height-vg413-black/N53179755A/p/"
@@ -17340,7 +17340,7 @@
    ],
    "spec": "قابل للتعديل • مع ريموت • VG413",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,470 لـ 2,408 — وفّرت 62 جنيه"
+   "verdict_reason": "نزل من 2,470 لـ 2,407.5 — وفّرت 62.5 جنيه"
   },
   {
    "category": "home",
