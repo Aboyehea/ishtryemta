@@ -5247,7 +5247,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 1980,
      "stale": false,
      "store": "jumia",
@@ -5257,7 +5257,7 @@
      "affiliate_url": "https://www.noon.com:443/egypt-en/product/N70071572V/p/?o=bc7383349319591b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 1900,
      "stale": false,
      "store": "noon",
@@ -5266,7 +5266,8 @@
    ],
    "spec": "أو دو بارفان • رجالي • 100 مل",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,900 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 1,900 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "home",
@@ -5297,7 +5298,8 @@
    ],
    "spec": "11 ريشة • 2000 وات • زيت • 3 مستويات حرارة • حماية من السخونة الزائدة • عجلات • أسود",
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "home",
@@ -5309,7 +5311,7 @@
     {
      "affiliate_url": "https://jmia.io/mUU4AkD",
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 2085,
      "stale": false,
      "store": "jumia",
@@ -5327,7 +5329,8 @@
    ],
    "spec": "16 بوصة • 75 وات • 3 سرعات • 6 ريش • تدفق 100 م³/دقيقة • تذبذب تلقائي • أسود",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 2,085 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 2,085 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "home",
@@ -5340,7 +5343,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 2599,
      "stale": false,
      "store": "jumia",
@@ -5350,7 +5353,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/product/N70061018V/p/?o=eeeb43bf85275e7e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 2400,
      "stale": false,
      "store": "noon",
@@ -5359,7 +5362,8 @@
    ],
    "spec": "16 بوصة • 75 وات • 3 سرعات • ريموت كنترول • تايمر 8 ساعات • 6 ريش • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,400 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 2,400 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "home",
@@ -5372,7 +5376,7 @@
      "affiliate_url": "https://jmia.io/CcAWXjI",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 2199,
      "stale": false,
      "store": "jumia",
@@ -5382,7 +5386,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/tefal-turbo-stand-fan-53-w-vy5391e2-black/N70117215V/p/?o=dd525282ef389d6f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 2300,
      "stale": false,
      "store": "noon",
@@ -5391,7 +5395,8 @@
    ],
    "spec": "15 بوصة • 53 وات • 3 سرعات • 5 ريش • ارتفاع قابل للتعديل • أسود",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 2,199 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 2,199 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "home",
@@ -5404,7 +5409,7 @@
      "affiliate_url": "https://jmia.io/4b2hUUl",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 2554,
      "stale": false,
      "store": "jumia",
@@ -5414,8 +5419,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/easygliss-steam-iron-270-0-ml-2500-0-w-fv5718-blue-and-white/N53412566A/p/?o=cfa11d7246a5088e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
-     "price": 2699.95,
+     "last_checked": "2026-12-12",
+     "price": 2700,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/easygliss-steam-iron-270-0-ml-2500-0-w-fv5718-blue-and-white/N53412566A/p/?o=cfa11d7246a5088e"
@@ -5423,7 +5428,8 @@
    ],
    "spec": "2500 وات • بخار مستمر 45 جم/دقيقة • دفعة بخار 195 جم/دقيقة • قاعدة Durilium Airglide • خزان 270 مل • مضاد للتنقيط • أزرق/أبيض",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 2,554 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 2,554 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "home",
@@ -20640,7 +20646,8 @@
    ],
    "spec": "شاشة 6.7 بوصة PLS LCD 90Hz • معالج Helio G99 • كاميرا 50 ميجابكسل • بطارية 6000 مللي أمبير شحن 25 وات • أندرويد 17",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 10,888 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 10,888 جنيه",
+   "price_drop": true
   },
   {
    "category": "phones",
