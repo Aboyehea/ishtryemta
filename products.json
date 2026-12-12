@@ -17744,10 +17744,10 @@
   },
   {
    "category": "kitchen",
-   "drop": false,
+   "drop": true,
    "id": "blender-with-mill-1-5l-blp16-360bk-1-5-l-500-w-blp16-360bk-b",
    "image": "https://f.nooncdn.com/p/pzsku/ZAC77A4185E6BF638B446Z/45/_/1778748322/49459401-a729-4165-98fa-3bcbdad5d5f8.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "خلاط BLP16.360BK — أسود • 500 وات • 1.5 لتر",
    "old_price": 5149,
    "retailers": [
@@ -17755,23 +17755,23 @@
      "affiliate_url": "https://www.noon.com/egypt-en/blender-with-mill-1-5l-blp16-360bk-1-5-l-500-w-blp16-360bk-black/N70184869V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
-     "price": 2926,
+     "last_checked": "2026-12-12",
+     "price": 2812,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/blender-with-mill-1-5l-blp16-360bk-1-5-l-500-w-blp16-360bk-black/N70184869V/p/"
     }
    ],
    "spec": "BLP16.360BK",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 2,730 لـ 2,926 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,926 لـ 2,812 — وفّرت 114 جنيه"
   },
   {
    "category": "kitchen",
    "drop": true,
    "id": "mixer-mill-1000-w-blm45-240ss-clear",
    "image": "https://f.nooncdn.com/p/pzsku/Z8A472A2C901F2D539927Z/45/_/1778748356/9770cdef-2e5d-475f-a6d7-518765b9074d.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "خلاط BLM45.240SS — 1000 وات",
    "old_price": 4199,
    "retailers": [
@@ -17779,7 +17779,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mixer-mill-1000-w-blm45-240ss-clear/N53381073A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 2925,
      "stale": false,
      "store": "noon",
@@ -17795,14 +17795,14 @@
    "drop": false,
    "id": "blender-2-l-glass-goblet-2-speeds-with-grinding-mill-and-ice",
    "image": "https://f.nooncdn.com/p/pzsku/Z02E22A0581029742C30CZ/45/_/1778747959/e228d3dc-1cdb-4642-925d-f0dab73ff689.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "خلاط BLM45.240SS — 1000 وات • 2 لتر • 2 سرعات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/blender-2-l-glass-goblet-2-speeds-with-grinding-mill-and-ice-crush-function-1000-w-blm45-240ss-clear/N53329917A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 3199,
      "stale": false,
      "store": "noon",
@@ -17818,14 +17818,14 @@
    "drop": true,
    "id": "glass-jar-blender-with-grinder-and-chopper-mills-2-l-1000-w",
    "image": "https://f.nooncdn.com/p/pzsku/Z06A70050039524A95B38Z/45/_/1778748521/efe6a380-3960-4fda-bfdf-76dd086fa18c.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "خلاط BLM45.720SS — أسود • 1000 وات • 2 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/glass-jar-blender-with-grinder-and-chopper-mills-2-l-1000-w-blm45-720ss-silver-clear-black/N41645928A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 3389,
      "stale": false,
      "store": "noon",
@@ -17847,7 +17847,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/kenwood-blender-blm45-720ss-1000w-2l-glass-jug-with-smoothie-maker-grinder-chopper-ice-crush-silver-black-2-l-1000-w-blm45-720ss/N70406781V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 3640,
      "stale": false,
      "store": "noon",
@@ -17856,7 +17856,8 @@
    ],
    "spec": "زجاج • BLM45.720SS",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,640 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 3,640 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "kitchen",
@@ -17869,7 +17870,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/stainless-steel-electric-kettle-1-5-l-1500-w-hoho1-5-multicolour/N14198011A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 249,
      "stale": false,
      "store": "noon",
@@ -17878,7 +17879,8 @@
    ],
    "spec": "ستانلس ستيل • HOHO1.5",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 249 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 249 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "kitchen",
