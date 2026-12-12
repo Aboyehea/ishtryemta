@@ -15939,7 +15939,7 @@
   },
   {
    "category": "tools",
-   "drop": false,
+   "drop": true,
    "id": "kit-with-a-12-volt-drill-model-127-pieces-black-multicolour",
    "image": "https://f.nooncdn.com/p/v1651158455/N53252061A_1.jpg",
    "name": "شنيور — أسود • 127 قطعة",
@@ -15950,7 +15950,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 4761,
-     "price": 3203,
+     "price": 3202.93,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/kit-with-a-12-volt-drill-model-127-pieces-black-multicolour/N53252061A/p/"
@@ -15958,7 +15958,7 @@
    ],
    "spec": "عدد وأدوات",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 3,203 جنيه",
+   "verdict_reason": "نزل من 3,203 لـ 3,202.93 — وفّرت 0.07 جنيه",
    "last_checked": "2026-12-12"
   },
   {
@@ -15987,7 +15987,7 @@
   },
   {
    "category": "tools",
-   "drop": true,
+   "drop": false,
    "id": "corded-electric-dws10501-disc-sanders-orange",
    "image": "https://f.nooncdn.com/p/v1645345741/N52726972A_1.jpg",
    "last_checked": "2026-12-12",
@@ -15999,7 +15999,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 7831,
-     "price": 4972,
+     "price": 4972.3,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/corded-electric-dws10501-disc-sanders-orange/N52726972A/p/"
@@ -16007,7 +16007,7 @@
    ],
    "spec": "DWS10501",
    "verdict": "buy",
-   "verdict_reason": "نزل من 4,972.3 لـ 4,972 — وفّرت 0.3 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 4,972.3 جنيه"
   },
   {
    "category": "tools",
