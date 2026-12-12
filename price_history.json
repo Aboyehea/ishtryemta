@@ -429,6 +429,10 @@
   {
    "date": "2026-12-09",
    "lowest": 1169
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 1169
   }
  ],
  "adidas-cloudfoam-flex-laces-hq4960": [
@@ -1647,12 +1651,25 @@
   {
    "date": "2026-12-09",
    "lowest": 6840
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 6840
   }
  ],
- "casio-ae-1000w-4bvdf": [],
+ "casio-ae-1000w-4bvdf": [
+  {
+   "date": "2026-12-12",
+   "lowest": 2779
+  }
+ ],
  "casio-ae-1100w-1avdf": [
   {
    "date": "2026-12-04",
+   "lowest": 2750
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 2750
   }
  ],
@@ -5472,6 +5489,10 @@
   {
    "date": "2026-12-04",
    "lowest": 3282
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 3282
   }
  ],
  "nike-run-defy-women-hm9593-002": [
@@ -5490,6 +5511,10 @@
   {
    "date": "2026-12-09",
    "lowest": 2870
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 3001
   }
  ],
  "nintendo-switch-oled": [
