@@ -3337,6 +3337,10 @@
   {
    "date": "2026-12-07",
    "lowest": 2519
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 2519
   }
  ],
  "galaxy-a16": [
@@ -7166,7 +7170,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 51734
+   "lowest": 51733.95
   }
  ],
  "playstation-5-uae-version-console-disc-version": [
@@ -7189,11 +7193,19 @@
   {
    "date": "2026-12-10",
    "lowest": 55000
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 55000
   }
  ],
  "playstation-portal-remote-player-for-ps5-console": [
   {
    "date": "2026-12-05",
+   "lowest": 18999
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 18999
   }
  ],
@@ -7209,6 +7221,10 @@
   {
    "date": "2026-12-09",
    "lowest": 19435
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 20627.25
   }
  ],
  "poco-c71-4g-4gb-128gb-black": [

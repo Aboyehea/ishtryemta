@@ -716,7 +716,7 @@
    ],
    "spec": "ميكانيكي • 1500 وات • أبيض",
    "verdict": "buy",
-   "verdict_reason": "رنين أرخص سعر حالي 4,249 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 4,286 جنيه"
   },
   {
    "category": "heaters",
@@ -2945,7 +2945,7 @@
    ],
    "spec": "10 لتر • غاز طبيعي • شاشة ديجيتال • إشعال إلكتروني • ضمان 3 سنوات • رمادي",
    "verdict": "buy",
-   "verdict_reason": "رنين أرخص سعر حالي 5,899 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 6,399 جنيه"
   },
   {
    "category": "heaters",
@@ -5513,7 +5513,7 @@
    ],
    "spec": "2000 وات • سعة 21 لتر • شفط 21,000 باسكال • فلتر HEPA • كابل 6 م • أسود/أزرق مائي",
    "verdict": "buy",
-   "verdict_reason": "رنين أرخص سعر حالي 7,029 جنيه",
+   "verdict_reason": "جوميا أرخص سعر حالي 7,717.63 جنيه",
    "last_checked": "2026-12-12"
   },
   {
@@ -14470,7 +14470,7 @@
   },
   {
    "category": "gaming",
-   "drop": true,
+   "drop": false,
    "id": "playstation-portal-remote-player-playstation-5",
    "image": "https://f.nooncdn.com/p/pzsku/Z381955D66A549CCEA1FDZ/45/_/1780466894/94e3dd0c-de21-4c04-855e-b66367a0a5c3.jpg",
    "last_checked": "2026-12-12",
@@ -14481,15 +14481,15 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 19435,
+     "price": 20627.25,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-portal-remote-player-playstation-5/N70027754V/p/"
     }
    ],
    "spec": "جهاز لعب عن بُعد لبلايستيشن 5",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 20,754.5 لـ 19,435 — وفّرت 1,319.5 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 19,435 لـ 20,627.25 — استنى نزول"
   },
   {
    "category": "gaming",
@@ -14504,7 +14504,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 51734,
+     "price": 51733.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-digital-version-with-controller-new-model-2023/N70023443V/p/"
@@ -14512,7 +14512,7 @@
    ],
    "spec": "جهاز بلايستيشن 5 • نسخة رقمية • مع ذراع تحكم • موديل 2023",
    "verdict": "buy",
-   "verdict_reason": "نزل من 52,914.7 لـ 51,734 — وفّرت 1,180.7 جنيه"
+   "verdict_reason": "نزل من 52,914.7 لـ 51,733.95 — وفّرت 1,180.75 جنيه"
   },
   {
    "category": "gaming",
