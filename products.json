@@ -12350,7 +12350,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 4999,
-     "price": 3374,
+     "price": 3373.65,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/soundcore-by-anker-q20i-hybrid-active-noise-cancelling-foldable-headphones-wireless-over-ear-bluetooth-40h-long-anc-playtime-hi-res-audio-big-bass-customize-via-an-app-transparency-mode-blue/N53421113A/p/"
@@ -12358,11 +12358,11 @@
    ],
    "spec": "سماعات رأس لاسلكية • إلغاء ضوضاء هجين • 40 ساعة تشغيل • أزرق",
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,490 لـ 3,374 — وفّرت 116 جنيه"
+   "verdict_reason": "نزل من 3,374 لـ 3,373.65 — وفّرت 0.35 جنيه"
   },
   {
    "category": "audio",
-   "drop": true,
+   "drop": false,
    "id": "soundcore-c50i-by-anker-open-ear-headphones-clip",
    "image": "https://f.nooncdn.com/p/pzsku/Z4DC2D571EAE88B938165Z/45/_/1780467427/b91e9896-7b54-4fde-b137-8d41ec0ccc60.jpg",
    "last_checked": "2026-12-12",
@@ -12374,7 +12374,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 4598.11,
-     "price": 3827,
+     "price": 3827.45,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/soundcore-c50i-by-anker-open-ear-headphones-clip-on-earbuds-ultra-comfort-flexiclip-design-12mm-drivers-for-powerful-bass-ai-clear-calls-28h-playtime-secure-fit-hi-res-ip55-bluetooth-6-0-white/N70278484V/p/"
@@ -12382,7 +12382,7 @@
    ],
    "spec": "سماعات أذن مفتوحة • تصميم مشبك • بلوتوث 6.0 • 28 ساعة تشغيل • أبيض",
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,827.45 لـ 3,827 — وفّرت 0.45 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 3,827.45 جنيه."
   },
   {
    "category": "audio",
@@ -12409,7 +12409,7 @@
   },
   {
    "category": "audio",
-   "drop": false,
+   "drop": true,
    "id": "wh-ch720-noise-cancelling-wireless-headphones-2",
    "image": "https://f.nooncdn.com/p/pzsku/Z8B4B9234943879BE7B07Z/45/_/1780466857/d06c2579-d7f2-44a8-bdc0-ec91956a7211.jpg",
    "last_checked": "2026-12-12",
@@ -12421,7 +12421,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 6500,
-     "price": 5214,
+     "price": 5213.9,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/wh-ch720-noise-cancelling-wireless-headphones-bluetooth-over-the-ear-with-mic-for-phone-call-black-black/N53391621A/p/"
@@ -12429,7 +12429,7 @@
    ],
    "spec": "سماعات رأس لاسلكية • إلغاء ضوضاء • ميكروفون للمكالمات • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 5,214 جنيه."
+   "verdict_reason": "نزل من 5,214 لـ 5,213.9 — وفّرت 0.1 جنيه"
   },
   {
    "category": "watches",

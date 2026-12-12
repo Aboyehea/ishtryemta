@@ -305,6 +305,10 @@
   {
    "date": "2026-12-10",
    "lowest": 599
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 599
   }
  ],
  "340-mah-fit-o18-smart-watch-2-01-hd-touch-screen-2": [
@@ -8762,7 +8766,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 3374
+   "lowest": 3373.65
   }
  ],
  "soundcore-by-anker-r50i-true-wireless-black": [
@@ -8824,7 +8828,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 3827
+   "lowest": 3827.45
   }
  ],
  "soundcore-k20i-by-anker-semi-in-ear-earbuds": [
@@ -10003,6 +10007,10 @@
   {
    "date": "2026-12-07",
    "lowest": 2299
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 2299
   }
  ],
  "wh-ch720-noise-cancelling-wireless-headphones": [
@@ -10016,6 +10024,10 @@
   },
   {
    "date": "2026-12-08",
+   "lowest": 5199
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 5199
   }
  ],
@@ -10038,7 +10050,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 5214
+   "lowest": 5213.9
   }
  ],
  "wireless-over-ear-headphone-black": [
