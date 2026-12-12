@@ -4137,12 +4137,20 @@
   {
    "date": "2026-12-05",
    "lowest": 8499.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 8499
   }
  ],
  "infinix-smart-20-4g-8gb-128gb-orange": [
   {
    "date": "2026-12-05",
    "lowest": 8499.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 8499
   }
  ],
  "infinix-smart-20-4g-8gb-64gb-black": [
@@ -4153,12 +4161,20 @@
   {
    "date": "2026-12-11",
    "lowest": 7800
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 7499
   }
  ],
  "infinix-smart-20-4g-8gb-64gb-blue": [
   {
    "date": "2026-12-05",
    "lowest": 7499.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 7499
   }
  ],
  "infinix-smart-20-4g-8gb-64gb-titanium": [
@@ -4177,6 +4193,10 @@
   {
    "date": "2026-12-11",
    "lowest": 8044
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 7499
   }
  ],
  "instant-hydrating-fast-absorbing-hydrating-creamy": [
@@ -6737,6 +6757,10 @@
   {
    "date": "2026-12-11",
    "lowest": 22476
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 22475.98
   }
  ],
  "realme-c100-4g-6gb-128gb-white": [
