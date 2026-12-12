@@ -14256,7 +14256,7 @@
   },
   {
    "category": "shoes",
-   "drop": true,
+   "drop": false,
    "id": "dropset-base-training-shoes",
    "image": "https://f.nooncdn.com/p/pzsku/Z5B1B70AB2849C222E560Z/45/_/1771830221/69abdf77-3e8e-4a44-9a98-f48a3f12e96a.jpg",
    "name": "حذاء دروب ست بيس للتدريب",
@@ -14267,15 +14267,15 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 3025,
+     "price": 3190,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/dropset-base-training-shoes/Z5B1B70AB2849C222E560Z/p/"
     }
    ],
    "spec": "حذاء تدريب",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 3,190 لـ 3,025 — وفّرت 165 جنيه",
+   "verdict": "wait",
+   "verdict_reason": "نون أرخص سعر حالي 3,190 جنيه — زاد أكتر من 5%، استنى",
    "last_checked": "2026-12-12"
   },
   {
@@ -14312,7 +14312,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 3780,
+     "price": 4168,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/vl-court-3-0-shoes/Z47A405BEF22ACAD1E96AZ/p/"

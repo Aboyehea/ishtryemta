@@ -2730,7 +2730,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 3025
+   "lowest": 3190
   }
  ],
  "earldom-power-bank-et-pd71-10000mah-120w-grey": [
@@ -8099,6 +8099,10 @@
   {
    "date": "2026-12-10",
    "lowest": 2445
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 2445
   }
  ],
  "runfalcon-6-cloudfoam-running-shoes": [
@@ -10083,6 +10087,10 @@
   {
    "date": "2026-12-08",
    "lowest": 3402
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 3402
   }
  ],
  "vl-court-base-shoes": [
@@ -10092,6 +10100,10 @@
   },
   {
    "date": "2026-12-09",
+   "lowest": 2700
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 2700
   }
  ],
