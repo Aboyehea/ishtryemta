@@ -466,7 +466,7 @@
      "affiliate_url": "https://jmia.io/5GjKqCf",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 10877,
      "stale": false,
      "store": "jumia",
@@ -485,7 +485,7 @@
    "spec": "أمان فرن وشواية • موديل 20798 / 20584",
    "verdict": "buy",
    "verdict_reason": "نزل من 11,086 لـ 10,877 — وفّرت 209 جنيه",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "big",
@@ -498,7 +498,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/350-urn420lbl/ZF2276CB88E857E8166B5Z/p/?o=zf2276cb88e857e8166b5z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 18999,
      "stale": false,
      "store": "noon",
@@ -507,7 +507,7 @@
     {
      "affiliate_url": null,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 20699,
      "stale": false,
      "store": "raneen",
@@ -517,7 +517,7 @@
    "spec": "ديجيتال • موتور انفرتر • 2 باب",
    "verdict": "buy",
    "verdict_reason": "نزل من 20,999 لـ 20,699 — وفّرت 300 جنيه",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "big",
@@ -530,7 +530,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/no-frost-refrigerator-369-liters-14-feet-fnt-br400kb-black/N52080791A/p/?o=ed7552fb20b6abcc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 21970,
      "stale": false,
      "store": "noon",
@@ -540,7 +540,7 @@
      "affiliate_url": "https://jmia.io/ptx2kOG",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 24999,
      "stale": false,
      "store": "jumia",
@@ -549,7 +549,8 @@
    ],
    "spec": "نوفروست • أسود • 2 باب",
    "verdict": "wait",
-   "verdict_reason": "نون 21,970 (نزل 29 جنيه بس) ولسه أعلى بكتير من 19,699 — استنى نزول؛ جوميا طلع لـ 24,999"
+   "verdict_reason": "نون 21,970 (نزل 29 جنيه بس) ولسه أعلى بكتير من 19,699 — استنى نزول؛ جوميا طلع لـ 24,999",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "big",
@@ -571,7 +572,7 @@
      "affiliate_url": "https://jmia.io/PqCns6s",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 17549,
      "stale": false,
      "store": "jumia",
@@ -580,11 +581,12 @@
    ],
    "spec": "تحميل أمامي • 1200 لفة • بخار • انفرتر",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر حالي على جوميا 17,549"
+   "verdict_reason": "أقل سعر حالي على جوميا 17,549",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "big",
-   "drop": false,
+   "drop": true,
    "id": "haier-washer-11",
    "image": "https://cairosales.com/146457-large_default/haier-top-loading-washing-machine-11-kg-dark-silver-hwm110-526s8.jpg",
    "name": "غسالة هاير تحميل علوي — 11 كيلو، HWM110-526S8",
@@ -592,8 +594,8 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/washing-machine-11kg-hwm110-526s8-black-11-kg-hwm110-526s8-black/N72111925V/p/?o=b5218ac8d648adce&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-11",
+     "in_stock": true,
+     "last_checked": "2026-12-13",
      "price": 13750,
      "stale": false,
      "store": "noon",
@@ -603,7 +605,7 @@
      "affiliate_url": "https://jmia.io/BHqDSwn",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 14499,
      "stale": false,
      "store": "jumia",
@@ -611,8 +613,9 @@
     }
    ],
    "spec": "ديجيتال • انفرتر • 8 برامج",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 13,750 لـ 14,499 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "رجع على نون بـ 13,750 جنيه — أرخص سعر حالي، نزل من 14,499",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "kitchen",
@@ -625,7 +628,7 @@
      "affiliate_url": "https://jmia.io/O0aUhEm",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 8088,
      "stale": false,
      "store": "jumia",
@@ -643,7 +646,8 @@
    ],
    "spec": "2000 وات • شاشة ديجيتال • تقنية RapidAir",
    "verdict": "wait",
-   "verdict_reason": "جوميا أرخص سعر حالي 8,088 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 8,088 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "kitchen",
