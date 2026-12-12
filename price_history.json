@@ -3039,6 +3039,10 @@
   {
    "date": "2026-12-05",
    "lowest": 7750.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 7750
   }
  ],
  "fresh-washer-7kg": [
@@ -9119,6 +9123,10 @@
   {
    "date": "2026-12-05",
    "lowest": 28999.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 28999
   }
  ],
  "toshiba-fridge-gr-rt559we-411": [
@@ -9131,12 +9139,20 @@
   {
    "date": "2026-12-05",
    "lowest": 28499.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 28499
   }
  ],
  "toshiba-fridge-gr-rt559we-dmn49-411l": [
   {
    "date": "2026-12-05",
    "lowest": 28499.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 28499
   }
  ],
  "toshiba-fridge-gr-rt559we-pmn-49-411l": [
@@ -9151,12 +9167,20 @@
   {
    "date": "2026-12-10",
    "lowest": 27707.29
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 27707.29
   }
  ],
  "toshiba-fridge-gr-rt624we-pgn-72-450l": [
   {
    "date": "2026-12-05",
    "lowest": 32777.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 32777
   }
  ],
  "toshiba-microwave-25-liter-inverter-900-watt": [
