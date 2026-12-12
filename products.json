@@ -716,7 +716,7 @@
    ],
    "spec": "ميكانيكي • 1500 وات • أبيض",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 4,286 جنيه"
+   "verdict_reason": "رنين أرخص سعر حالي 4,249 جنيه"
   },
   {
    "category": "heaters",
@@ -2945,7 +2945,7 @@
    ],
    "spec": "10 لتر • غاز طبيعي • شاشة ديجيتال • إشعال إلكتروني • ضمان 3 سنوات • رمادي",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 6,399 جنيه"
+   "verdict_reason": "رنين أرخص سعر حالي 5,899 جنيه"
   },
   {
    "category": "heaters",
@@ -5513,7 +5513,7 @@
    ],
    "spec": "2000 وات • سعة 21 لتر • شفط 21,000 باسكال • فلتر HEPA • كابل 6 م • أسود/أزرق مائي",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 7,717.63 جنيه",
+   "verdict_reason": "رنين أرخص سعر حالي 7,029 جنيه",
    "last_checked": "2026-12-12"
   },
   {
@@ -15049,15 +15049,15 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 1950,
+     "price": 2350,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/adjustable-30kg-weight-set-convertible-into-dumbbells-a-barbell-and-a-kettlebell-for-home-strength-and-fitness-training/Z58B2C3E5A7C7CF8D2174Z/p/"
     }
    ],
    "spec": "قابل للتعديل",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 1,950 جنيه.",
+   "verdict": "wait",
+   "verdict_reason": "السعر زاد من 1,950 لـ 2,350 جنيه على نون (+20.5%) — استنى لما ينزل",
    "last_checked": "2026-12-12"
   },
   {
