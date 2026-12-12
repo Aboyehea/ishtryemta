@@ -1011,6 +1011,10 @@
   {
    "date": "2026-12-11",
    "lowest": 4651
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 4699
   }
  ],
  "ariston-heater-speed-evo-10ng-gas": [
@@ -3504,6 +3508,10 @@
   {
    "date": "2026-12-09",
    "lowest": 18823.95
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 18824
   }
  ],
  "honor-x8d-4g-8gb-256gb-gray": [
@@ -4136,6 +4144,10 @@
   {
    "date": "2026-12-10",
    "lowest": 6018.2
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 6018
   }
  ],
  "jac-oil-heater-ngh-3211b-11": [
@@ -5345,6 +5357,10 @@
   {
    "date": "2026-12-11",
    "lowest": 4229
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 4249
   }
  ],
  "olympic-heater-turbo": [
@@ -6011,6 +6027,10 @@
   {
    "date": "2026-12-11",
    "lowest": 9364.25
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 9364
   }
  ],
  "portable-bluetooth-speaker-waterproof-with-rgb": [
@@ -6407,6 +6427,10 @@
   {
    "date": "2026-12-05",
    "lowest": 16900
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 16949
   }
  ],
  "realme-c85-pro-4g-8gb-256gb-green": [
@@ -7083,6 +7107,10 @@
   {
    "date": "2026-12-11",
    "lowest": 19399
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 19099
   }
  ],
  "samsung-galaxy-a36-5g-8gb-256gb-white": [
@@ -7175,6 +7203,10 @@
   {
    "date": "2026-12-11",
    "lowest": 46016.95
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 46174.7
   }
  ],
  "samsung-galaxy-s26-plus-5g-12gb-256gb-sky-blue": [
@@ -7185,12 +7217,20 @@
   {
    "date": "2026-12-11",
    "lowest": 63333
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 63000
   }
  ],
  "samsung-galaxy-s26-ultra-5g-12gb-256gb-black": [
   {
    "date": "2026-12-10",
    "lowest": 68748
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 71222
   }
  ],
  "samsung-tv-43": [
@@ -8731,6 +8771,10 @@
   {
    "date": "2026-12-10",
    "lowest": 12736
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 13622
   }
  ],
  "xiaomi-redmi-buds-6-active": [
@@ -8747,6 +8791,10 @@
   {
    "date": "2026-12-09",
    "lowest": 16195
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 16124
   }
  ],
  "xiaomi-redmi-note-17-pro-5g-8gb-256gb-black": [
