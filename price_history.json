@@ -783,6 +783,10 @@
   {
    "date": "2026-12-10",
    "lowest": 24396.7
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 24396.75
   }
  ],
  "air-conditioner-1-5-hp-cool-inverter-eco-hsu": [
@@ -799,6 +803,10 @@
   {
    "date": "2026-12-05",
    "lowest": 29000
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 28999.95
   }
  ],
  "air-fryer-1700w-8l-large-capacity-digital-touch": [
@@ -2117,6 +2125,10 @@
   {
    "date": "2026-12-05",
    "lowest": 31499
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 31499
   }
  ],
  "corded-electric-dws10501-disc-sanders-orange": [
@@ -3287,11 +3299,19 @@
   {
    "date": "2026-12-05",
    "lowest": 4500
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 4500
   }
  ],
  "global-freestanding-gas-cooker-4-burners-55x55-cm": [
   {
    "date": "2026-12-05",
+   "lowest": 4500
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 4500
   }
  ],
@@ -3496,6 +3516,10 @@
  "haier-split-air-conditioner-1-5-hp-cooling-and": [
   {
    "date": "2026-12-05",
+   "lowest": 27949
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 27949
   }
  ],
