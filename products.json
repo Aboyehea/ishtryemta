@@ -13908,7 +13908,7 @@
   },
   {
    "category": "baby",
-   "drop": true,
+   "drop": false,
    "id": "80-piece-diapers-large-size-4-7-14-kg",
    "image": "https://f.nooncdn.com/p/pnsku/N53363119A/45/_/1792583593/c2218eef-2b00-41b3-a662-b6a61e2c31f3.jpg",
    "name": "حفاضات أطفال لارج مقاس 4 (7-14 كجم) — 80 قطعة",
@@ -13919,20 +13919,20 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 675,
-     "price": 429.33,
+     "price": 453.0,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/80-piece-diapers-large-size-4-7-14-kg/N53363119A/p/"
     }
    ],
    "spec": "حفاضات • لارج مقاس 4 • 80 قطعة",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 453.1 لـ 429.33 — وفّرت 23.77 جنيه",
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 429.33 لـ 453 — استنى نزول",
    "last_checked": "2026-12-12"
   },
   {
    "category": "baby",
-   "drop": true,
+   "drop": false,
    "id": "80-piece-diapers-medium-size-3-4-9-kg",
    "image": "https://f.nooncdn.com/p/pnsku/N53363115A/45/_/1792583591/5e3d474b-35ed-4305-b6ad-2c66ca6568e7.jpg",
    "name": "حفاضات أطفال ميديوم مقاس 3 (4-9 كجم) — 80 قطعة",
@@ -13943,20 +13943,20 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 675,
-     "price": 400.95,
+     "price": 518.1,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/80-piece-diapers-medium-size-3-4-9-kg/N53363115A/p/"
     }
    ],
    "spec": "حفاضات • ميديوم مقاس 3 • 80 قطعة",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 401 لـ 400.95 — وفّرت 0.05 جنيه",
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 400.95 لـ 518.1 — استنى نزول",
    "last_checked": "2026-12-12"
   },
   {
    "category": "baby",
-   "drop": true,
+   "drop": false,
    "id": "64-piece-diapers-junior-size-6-16-kg",
    "image": "https://f.nooncdn.com/p/pnsku/N70043383V/45/_/1792583595/47151d2f-6987-48af-9874-44e791b57258.jpg",
    "name": "حفاضات أطفال جونيور مقاس 6 (16+ كجم) — 64 قطعة",
@@ -13967,7 +13967,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 655,
-     "price": 468.55,
+     "price": 481.7,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/64-piece-diapers-junior-size-6-16-kg/N70043383V/p/"
@@ -13975,7 +13975,7 @@
    ],
    "spec": "حفاضات • جونيور مقاس 6 • 64 قطعة",
    "verdict": "buy",
-   "verdict_reason": "نزل من 481.7 لـ 468.55 — وفّرت 13.15 جنيه",
+   "verdict_reason": "أقل سعر متاح على نون 481.7 جنيه.",
    "last_checked": "2026-12-12"
   },
   {
