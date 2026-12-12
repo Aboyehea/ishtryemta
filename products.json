@@ -1529,7 +1529,7 @@
   },
   {
    "category": "audio",
-   "drop": false,
+   "drop": true,
    "id": "anker-soundcore-r50i",
    "image": "https://najemstarcall.com/wp-content/uploads/2023/05/Anker-Soundcore-R50i-Earbuds-tws-earphone-true-wireless-earphone-768x768.jpg",
    "name": "سماعات أنكر ساوندكور R50i اللاسلكية",
@@ -1537,9 +1537,9 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/r50i-true-wireless-earbuds-10mm-drivers-with-big-bass-30h-playtime-ipx5-water-resistant-ai-clear-calls-with-2-mics-22-preset-eqs-via-app-black/N53409767A/p/?o=ceefd524f9606d4e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-11",
-     "price": 813.65,
+     "in_stock": true,
+     "last_checked": "2026-12-12",
+     "price": 814.2,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/r50i-true-wireless-earbuds-10mm-drivers-with-big-bass-30h-playtime-ipx5-water-resistant-ai-clear-calls-with-2-mics-22-preset-eqs-via-app-black/N53409767A/p/?o=ceefd524f9606d4e"
@@ -1548,7 +1548,7 @@
      "affiliate_url": "https://jmia.io/teFiMWG",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 855,
      "stale": false,
      "store": "jumia",
@@ -1556,12 +1556,12 @@
     }
    ],
    "spec": "بلوتوث 5.3، بطارية حتى 30 ساعة، مقاومة IPX5، درايفر 10 مم",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 813.65 لـ 855 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 814.2 جنيه — نزل من 855"
   },
   {
    "category": "audio",
-   "drop": false,
+   "drop": true,
    "id": "xiaomi-redmi-buds-6-active",
    "image": "https://microless.com/cdn/products/2d57698b83fe81964a87d488f7102dc9-hi.jpg",
    "name": "سماعات شاومي ريدمي بودز 6 أكتيف",
@@ -1570,9 +1570,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-buds-6-active-wireles-earbuds-black/N70161137V/p/?o=fb7fdc0eaa85376e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 1500,
-     "price": 2498.95,
+     "price": 1570,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-buds-6-active-wireles-earbuds-black/N70161137V/p/?o=fb7fdc0eaa85376e"
@@ -1581,7 +1581,7 @@
      "affiliate_url": "https://jmia.io/JAGKg1T",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 1667,
      "stale": false,
      "store": "jumia",
@@ -1589,8 +1589,8 @@
     }
    ],
    "spec": "بلوتوث 5.3، إلغاء ضوضاء للمكالمات، بطارية حتى 30 ساعة",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 1,400 لـ 1,667 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 1,570 جنيه — نزل من 1,667"
   },
   {
    "category": "audio",
@@ -1603,7 +1603,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/soundcore-r60i-nc-by-anker-real-time-adaptive-noise-cancelling-hi-res-sound-wireless-bluetooth-earbuds-translation-earbuds-50h-playtime-wireless-earbuds-bluetooth-earbuds-bluetooth-headphones-black/N70304821V/p/?o=d68bba65c919e80e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 1688,
      "stale": false,
      "store": "noon",
@@ -1613,7 +1613,7 @@
      "affiliate_url": "https://jmia.io/ODFsRTh",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 1800,
      "price": 1630,
      "stale": false,
@@ -1627,7 +1627,7 @@
   },
   {
    "category": "gaming",
-   "drop": true,
+   "drop": false,
    "id": "sony-dualsense-ps5-white",
    "image": "https://media.extra.com/s/aurora/100486154_800/Sony-PS5-Dual-Sense-Wireless-Controller%2C-White?locale=en-GB,en-*,*",
    "name": "يد تحكم سوني دوال سينس لبلايستيشن 5 (أبيض)",
@@ -1636,8 +1636,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dualsense-wireless-controller-for-playstation-5-white/N40633049A/p/?o=ae1603b6a8de4f9e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
-     "price": 3935,
+     "last_checked": "2026-12-12",
+     "price": 4333,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/dualsense-wireless-controller-for-playstation-5-white/N40633049A/p/?o=ae1603b6a8de4f9e"
@@ -1646,7 +1646,7 @@
      "affiliate_url": "https://jmia.io/beny0Tk",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 5409.0,
      "stale": false,
      "store": "jumia",
@@ -1654,12 +1654,12 @@
     }
    ],
    "spec": "لاسلكية، اهتزاز لمسي، أزرار تكيفية، ميكروفون مدمج",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 4,099 لـ 3,935 — وفّرت 164 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 3,935 لـ 4,333 — استنى نزول"
   },
   {
    "category": "gaming",
-   "drop": true,
+   "drop": false,
    "id": "microsoft-xbox-wireless-controller-carbon-black",
    "image": "https://media.gamestop.com/i/gamestop/11108954/Microsoft-Xbox-Series-X-Wireless-Controller-Carbon-Black",
    "name": "يد تحكم مايكروسوفت إكس بوكس اللاسلكية (أسود كربوني)",
@@ -1668,8 +1668,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/xbox-wireless-controller-carbon-black-compatible-with-xbox-series-x-s-xbox-one-windows-pc-android-ios-carbon-black/N40754691A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
-     "price": 3763.88,
+     "last_checked": "2026-12-12",
+     "price": 3764,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/xbox-wireless-controller-carbon-black-compatible-with-xbox-series-x-s-xbox-one-windows-pc-android-ios-carbon-black/N40754691A/p/"
@@ -1678,7 +1678,7 @@
      "affiliate_url": "https://jmia.io/rE6EyJ2",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 4354,
      "stale": false,
      "store": "jumia",
@@ -1687,11 +1687,11 @@
    ],
    "spec": "متوافقة مع Xbox Series X|S وOne وويندوز، بلوتوث",
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,921 لـ 3,763.88 — وفّرت 157.12 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 3,764 جنيه"
   },
   {
    "category": "gaming",
-   "drop": false,
+   "drop": true,
    "id": "sony-playstation-5-slim-digital",
    "image": "https://api2.zoomit.ir/media/662f764738477a35277fc27f?w=1920&q=75",
    "name": "جهاز سوني بلايستيشن 5 سليم نسخة ديجيتال",
@@ -1700,8 +1700,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/?o=fef7fc20742203bb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
-     "price": 50000,
+     "last_checked": "2026-12-12",
+     "price": 48500,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/?o=fef7fc20742203bb"
@@ -1711,7 +1711,7 @@
      "broken": true,
      "deep_link_todo": true,
      "in_stock": false,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 48999,
      "stale": false,
      "store": "jumia",
@@ -1719,8 +1719,8 @@
     }
    ],
    "spec": "تخزين 1TB، نسخة ديجيتال بدون مشغل أقراص، مع يد دوال سينس",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 46,990 لـ 50,000 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 48,500 جنيه — نزل من 50,000"
   },
   {
    "category": "sports",
