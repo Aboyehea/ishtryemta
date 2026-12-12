@@ -207,6 +207,10 @@
   {
    "date": "2026-12-11",
    "lowest": 1866
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 1866
   }
  ],
  "20000-mah-kigo-power-bank-portable-charger-simultaneous-char": [
@@ -216,6 +220,10 @@
   },
   {
    "date": "2026-12-09",
+   "lowest": 849
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 849
   }
  ],
@@ -238,6 +246,10 @@
  "20000-mah-power-bank-30w-2type-c-1-usb-a-battery-pack-fast-c": [
   {
    "date": "2026-12-05",
+   "lowest": 1599
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 1599
   }
  ],
@@ -263,6 +275,10 @@
   {
    "date": "2026-12-09",
    "lowest": 999
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 999
   }
  ],
  "20000-mah-zolo-power-bank-20-000mah-22-5w-max-portable-charg": [
@@ -284,7 +300,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 1352
+   "lowest": 1352.37
   }
  ],
  "20000-mah-zolo-power-bank-20-000mah-30w-max-fast-portable-ch": [
@@ -1884,7 +1900,7 @@
  "casio-ae-1000w-4bvdf": [
   {
    "date": "2026-12-12",
-   "lowest": 2779
+   "lowest": 2549
   }
  ],
  "casio-ae-1100w-1avdf": [
@@ -11108,13 +11124,13 @@
  "oppo-reno-16-5g-12gb-256gb-pop-white": [
   {
    "date": "2026-12-12",
-   "lowest": 41700
+   "lowest": 38999
   }
  ],
  "honor-600-5g-8gb-256gb-orange": [
   {
    "date": "2026-12-12",
-   "lowest": 28500
+   "lowest": 28199
   }
  ],
  "infinix-note-60-pro-5g-12gb-256gb-mist-titanium": [

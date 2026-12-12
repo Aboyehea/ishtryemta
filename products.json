@@ -18334,7 +18334,7 @@
   },
   {
    "category": "power-banks",
-   "drop": true,
+   "drop": false,
    "id": "20000-mah-zolo-power-bank-20-000mah-22-5w-max-portable-charg",
    "image": "https://f.nooncdn.com/p/pzsku/Z8C7054D6ED281E92135EZ/45/_/1793791050/9a3d3442-c4fe-4317-a234-3f0c4c7a23ef.jpg",
    "name": "باور بانك زولو — أسود • 20000 مللي أمبير • 22.5 وات",
@@ -18346,7 +18346,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 1640,
-     "price": 1352,
+     "price": 1352.37,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/20000-mah-zolo-power-bank-20-000mah-22-5w-max-portable-charger-usb-c-in-and-out-fast-charging-battery-pack-slim-travel-essential-phone-power-bank-for-iphone-17-16-15-series-ipad-macbook-air-galaxy-and-more-black/N70249570V/p/"
@@ -18354,7 +18354,7 @@
    ],
    "spec": "شحن محمول",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,352.37 لـ 1,352 — وفّرت 0.37 جنيه",
+   "verdict_reason": "أقل سعر متاح على نون 1,352.37 جنيه.",
    "last_checked": "2026-12-12"
   },
   {
