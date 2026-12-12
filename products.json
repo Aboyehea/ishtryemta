@@ -10232,14 +10232,14 @@
    "drop": true,
    "id": "lg-washer-f4y2tyg6x-8kg",
    "image": "https://f.nooncdn.com/p/pzsku/Z9976C9329852147A6DA2Z/45/_/1780306570/7713a534-e659-4872-9f2c-6d1790f3ccf8.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "غسالة إل جي تحميل أمامي 8 كجم — F4Y2TYG6X",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/lg-front-loading-wifi-inverter-washing-machine-8kg-onyx-black-f4y2tyg6x-8-kg-f4y2tyg6x-black/N70251510V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 21799,
      "stale": false,
      "store": "noon",
@@ -10255,14 +10255,14 @@
    "drop": true,
    "id": "toshiba-washer-aw-uk1100hupeg-11kg",
    "image": "https://f.nooncdn.com/p/pzsku/Z962A81391747B7BE4FF9Z/45/_/1779704702/4aa1c164-869e-442b-a33f-6dac30dcabd7.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "غسالة توشيبا تحميل علوي 11 كجم — AW-UK1100HUPEG",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/top-load-washing-machine-11-kg-aw-uk1100hupeg-mk-morandy-grey/N70148913V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 19780,
      "stale": false,
      "store": "noon",
@@ -10275,18 +10275,18 @@
   },
   {
    "category": "big",
-   "drop": true,
+   "drop": false,
    "id": "toshiba-washer-tw-t25bzu115mweg-10-5kg",
    "image": "https://f.nooncdn.com/p/pzsku/Z6DA03AE63FC64DC69434Z/45/_/1779704325/2fb450e4-fae6-4df5-91f4-57739da54513.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "غسالة توشيبا تحميل أمامي 10.5 كجم — TW-T25BZU115MWEG",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/toshiba-front-load-washing-machine-10-5-kg-steam-inverter-touch-screen-10-5-kg-tw-t25bzu115mweg-mg-morandi-grey/N70278451V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
-     "price": 30000,
+     "last_checked": "2026-12-12",
+     "price": 30199,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/toshiba-front-load-washing-machine-10-5-kg-steam-inverter-touch-screen-10-5-kg-tw-t25bzu115mweg-mg-morandi-grey/N70278451V/p/"
@@ -10294,21 +10294,21 @@
    ],
    "spec": "تحميل أمامي • 10.5 كجم • إنفرتر • بخار",
    "verdict": "buy",
-   "verdict_reason": "نزل من 30,199 لـ 30,000 — وفّرت 199 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 30,199 جنيه"
   },
   {
    "category": "big",
    "drop": false,
    "id": "lg-washer-f4r5vgg2e-9kg",
    "image": "https://f.nooncdn.com/p/pzsku/Z15F42EC51026EFA295F5Z/45/_/1780306209/962bb208-e4e4-4d27-ae61-63e25caa1641.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "غسالة إل جي 9 كجم — F4R5VGG2E — 1400 لفة",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/washing-machine-9-kg-1400-rpm-steam-with-dryer-5-kg-direct-drive-motion-black-steel-f4r5vgg2e-f4r5vgg2e-black-black/N52080796A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 35499.0,
      "stale": false,
      "store": "noon",
@@ -10324,14 +10324,14 @@
    "drop": true,
    "id": "fresh-ac-1-5hp-500011943",
    "image": "https://f.nooncdn.com/p/pzsku/ZEAC62C6586E694231F82Z/45/_/1778748067/18f0d7e0-dcfc-4ec0-80af-e503301911c2.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "تكييف فريش 1.5 حصان — بارد فقط — 500011943",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/split-air-conditioner-1-5-hp-cooling-only-500011943-white/N52744013A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 17390,
      "stale": false,
      "store": "noon",
@@ -10347,14 +10347,14 @@
    "drop": true,
    "id": "haier-ac-1-5hp-hsu-12kcroc",
    "image": "https://f.nooncdn.com/p/pzsku/ZFB01488147117E31AD0BZ/45/_/1779199156/ca2f39bd-53c0-433e-aa20-2f6f58769ebd.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "تكييف هاير 1.5 حصان — بارد فقط — HSU-12KCROC",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/split-air-conditioner-1-5-hp-cooling-only-white-hsu-12kcroc-white/N70068664V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 18650,
      "stale": false,
      "store": "noon",
