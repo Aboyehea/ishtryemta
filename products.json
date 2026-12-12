@@ -15483,7 +15483,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 548,
+     "price": 699,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/non-slip-yoga-mat-with-carrying-bag/N39552148A/p/"
@@ -15518,7 +15518,7 @@
   },
   {
    "category": "sports",
-   "drop": true,
+   "drop": false,
    "id": "yoga-and-gymnastics-exercise-mat",
    "image": "https://f.nooncdn.com/p/pzsku/ZFA75466780E176AFA3B7Z/45/_/1795172489/094c71e9-4191-4a16-a8f8-7247aa908f8c.jpg",
    "name": "سجادة يوغا",
@@ -15529,20 +15529,20 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": null,
-     "price": 569.05,
+     "price": 636.98,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/yoga-and-gymnastics-exercise-mat/ZFA75466780E176AFA3B7Z/p/"
     }
    ],
    "spec": "رياضة ولياقة منزلية",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 636.98 لـ 569.05 — وفّرت 67.93 جنيه",
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 569.05 لـ 636.98 — استنى نزول",
    "last_checked": "2026-12-12"
   },
   {
    "category": "sports",
-   "drop": true,
+   "drop": false,
    "id": "anti-slip-carrying-strap-yoga-mat",
    "image": "https://f.nooncdn.com/p/v1608462009/N43218010A_1.jpg",
    "name": "سجادة يوغا — مانعة للانزلاق • مع حزام حمل",
@@ -15552,15 +15552,15 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 638,
+     "price": 699,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/anti-slip-carrying-strap-yoga-mat/N43218010A/p/"
     }
    ],
    "spec": "رياضة ولياقة منزلية",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 699 لـ 638 — وفّرت 61 جنيه",
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 638 لـ 699 — استنى نزول",
    "last_checked": "2026-12-12"
   },
   {
