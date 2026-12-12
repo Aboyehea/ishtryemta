@@ -19615,7 +19615,7 @@
      "affiliate_url": "https://jmia.io/YjXbG7f",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 15131,
      "stale": false,
      "store": "jumia",
@@ -19625,8 +19625,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x7e-plus-dual-sim-5g-6gb-ram-128gb-velvet-black-middle-east-version/N70389195V/p/?o=e44e72cf64c39a9b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
-     "price": 16499.95,
+     "last_checked": "2026-12-12",
+     "price": 16500,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x7e-plus-dual-sim-5g-6gb-ram-128gb-velvet-black-middle-east-version/N70389195V/p/?o=e44e72cf64c39a9b"
@@ -19634,7 +19634,8 @@
    ],
    "spec": "شاشة 6.87 بوصة 120Hz • معالج Snapdragon 4 Gen 4 • كاميرا 50 ميجابكسل • بطارية 8100 مللي أمبير • شحن سريع 45 وات • مقاومة IP68/IP69 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 15,131 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 15,131 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "watches",
@@ -19646,7 +19647,7 @@
     {
      "affiliate_url": "https://jmia.io/LF2lfCp",
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 4500,
      "price": 3027,
      "stale": false,
@@ -19657,7 +19658,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/gtwatch-5-pro-smartwatch-amoled-display-multi-gnss-bluetooth-calling-5atm-swim-proof-silver-silver/N70385886V/p/?o=c139865db50f0edc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 3306,
      "stale": false,
      "store": "noon",
@@ -19666,7 +19667,8 @@
    ],
    "spec": "شاشة AMOLED 1.43 بوصة • مكالمات بلوتوث • تتبع GPS متعدد • مقاومة 5ATM • بطارية 460 مللي أمبير • حزام سيليكون + حزام نايلون إضافي",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 3,027 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 3,027 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "watches",
