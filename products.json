@@ -14147,7 +14147,7 @@
   },
   {
    "category": "shoes",
-   "drop": true,
+   "drop": false,
    "id": "cloudfoam-flex-laces",
    "image": "https://f.nooncdn.com/p/pzsku/ZFE519CB682D5910EF0C5Z/45/_/1784137324/ef874181-d716-4f28-9b86-c254a2b3c55c.jpg",
    "name": "حذاء كلاود فوم فليكس لايسز",
@@ -14158,7 +14158,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 4199,
-     "price": 2358,
+     "price": 2367,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/ZFE519CB682D5910EF0C5Z/p/"
@@ -14169,7 +14169,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 4199,
-     "price": 2268,
+     "price": 2381,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/Z86EBDBB2937A897E6AC5Z/p/"
@@ -14177,7 +14177,7 @@
    ],
    "spec": "حذاء رياضي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,367 لـ 2,268 — وفّرت 99 جنيه",
+   "verdict_reason": "أقل سعر متاح على نون 2,367 جنيه.",
    "last_checked": "2026-12-12"
   },
   {
