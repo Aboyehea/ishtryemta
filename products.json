@@ -7600,7 +7600,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/note-60-ai-dual-sim-midnight-black-16gb-8-8-ram-256gb-5g-middle-east-version/N70371028V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 20999,
      "price": 18699,
      "stale": false,
@@ -7610,7 +7610,8 @@
    ],
    "spec": "شريحتين • 5G • أسود",
    "verdict": "buy",
-   "verdict_reason": "نزل من 18,999.0 لـ 18,699 — وفّرت 300 جنيه"
+   "verdict_reason": "نزل من 18,999.0 لـ 18,699 — وفّرت 300 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "phones",
@@ -7623,7 +7624,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-midnight-black-4gb-ram-64gb-middle-east-version/N70407561V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 10499,
      "price": 7555,
      "stale": false,
@@ -7633,7 +7634,8 @@
    ],
    "spec": "شريحتين • 4G • أسود",
    "verdict": "buy",
-   "verdict_reason": "نزل من 7,650.0 لـ 7,555 — وفّرت 95 جنيه"
+   "verdict_reason": "نزل من 7,650.0 لـ 7,555 — وفّرت 95 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "phones",
@@ -7646,9 +7648,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-64gb-light-blue-middle-east-version/N70407562V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 10499,
-     "price": 7555,
+     "price": 7550,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-64gb-light-blue-middle-east-version/N70407562V/p/"
@@ -7656,7 +7658,8 @@
    ],
    "spec": "شريحتين • 4G • أزرق فاتح",
    "verdict": "buy",
-   "verdict_reason": "نزل من 7,650.0 لـ 7,555 — وفّرت 95 جنيه"
+   "verdict_reason": "نزل من 7,555 لـ 7,550 — وفّرت 5 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "phones",
@@ -7669,7 +7672,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x5c-plus-4g-dual-sim-4gb-ram-128gb-midnight-black-middle-east-version/N70221570V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 10999,
      "price": 8787,
      "stale": false,
@@ -7679,7 +7682,8 @@
    ],
    "spec": "شريحتين • 4G • أسود",
    "verdict": "buy",
-   "verdict_reason": "نزل من 8,999.0 لـ 8,787 — وفّرت 212 جنيه"
+   "verdict_reason": "نزل من 8,999.0 لـ 8,787 — وفّرت 212 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "phones",
@@ -7692,9 +7696,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x5c-plus-4g-dual-sim-4gb-ram-128gb-ocean-cyan-middle-east-version/N70221571V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 9899,
-     "price": 8749,
+     "price": 8777,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x5c-plus-4g-dual-sim-4gb-ram-128gb-ocean-cyan-middle-east-version/N70221571V/p/"
@@ -7702,11 +7706,12 @@
    ],
    "spec": "شريحتين • 4G • سماوي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 8,749 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 8,777 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "honor-play-20a-4g-4gb-128gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z03D2A416843AD463B2A5Z/45/_/1788869635/47c53ed7-4f0e-45fc-901e-e2e75cd70808.jpg",
    "name": "هونر بلاي 20A (4G) — 4 جيجا رام + 128 جيجا — أسود",
@@ -7715,9 +7720,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-midnight-black-4gb-ram-128gb-middle-east-version/N70434314V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 12299,
-     "price": 9931,
+     "price": 9800,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-midnight-black-4gb-ram-128gb-middle-east-version/N70434314V/p/"
@@ -7725,7 +7730,8 @@
    ],
    "spec": "شريحتين • 4G • أسود",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 9,931 جنيه"
+   "verdict_reason": "نزل من 9,931 لـ 9,800 — وفّرت 131 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "phones",
