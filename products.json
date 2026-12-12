@@ -13418,17 +13418,18 @@
      "affiliate_url": "https://www.noon.com/egypt-en/instant-hydrating-fast-absorbing-hydrating-creamy-gel/Z1D156912763738538E1EZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "old_price": 185,
-     "price": 130,
+     "price": 139,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/instant-hydrating-fast-absorbing-hydrating-creamy-gel/Z1D156912763738538E1EZ/p/"
     }
    ],
    "spec": "جل مرطب • سريع الامتصاص",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 130 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 130 لـ 139 — استنى نزول",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "beauty",
@@ -13441,7 +13442,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-face-cleanser-gel-for-oliy-acne-skin-with-salicylic-acid-200ml/Z2A78B198F98482867947Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "old_price": 239,
      "price": 156,
      "stale": false,
@@ -13451,7 +13452,8 @@
    ],
    "spec": "غسول وجه جل • ساليسيليك أسيد • 200 مل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 156 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 156 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "beauty",
@@ -13464,7 +13466,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dear-hydration-moisturizing-gel-200-gm/Z0C5BC6D6FB6D7ADF2100Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "price": 163,
      "stale": false,
      "store": "noon",
@@ -13473,7 +13475,8 @@
    ],
    "spec": "جل مرطب • 200 جم",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 163 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 163 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "beauty",
@@ -13486,7 +13489,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/moist-1-cica-cream-50g/ZC266954B937271C4A72FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "old_price": 190,
      "price": 174.8,
      "stale": false,
@@ -13496,7 +13499,8 @@
    ],
    "spec": "كريم سيكا • 50 جم",
    "verdict": "buy",
-   "verdict_reason": "نزل من 184 لـ 174.8 — وفّرت 9.2 جنيه"
+   "verdict_reason": "نزل من 184 لـ 174.8 — وفّرت 9.2 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "beauty",
@@ -13509,7 +13513,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dear-hydration-moisturizing-cream-200-gm/ZC2EB414D3090F9C97545Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "old_price": 360,
      "price": 199,
      "stale": false,
@@ -13519,7 +13523,8 @@
    ],
    "spec": "كريم مرطب • 200 جم",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 199 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 199 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "beauty",
@@ -13532,7 +13537,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-barrier-repair-cica-cream-60ml/ZBC7DF3DC326E2A642BA6Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "old_price": 343,
      "price": 192.9,
      "stale": false,
@@ -13542,7 +13547,8 @@
    ],
    "spec": "كريم سيكا • 60 مل",
    "verdict": "buy",
-   "verdict_reason": "نزل من 214 لـ 192.9 — وفّرت 21.1 جنيه"
+   "verdict_reason": "نزل من 214 لـ 192.9 — وفّرت 21.1 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "beauty",
