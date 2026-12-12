@@ -4706,9 +4706,18 @@
   {
    "date": "2026-12-09",
    "lowest": 1340
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 1340
   }
  ],
- "lattafa-fakhar-edp-100ml": [],
+ "lattafa-fakhar-edp-100ml": [
+  {
+   "date": "2026-12-12",
+   "lowest": 1202
+  }
+ ],
  "lattafa-khamrah-edp-100ml": [
   {
    "date": "2026-12-04",
@@ -6537,11 +6546,19 @@
   {
    "date": "2026-12-11",
    "lowest": 1059
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 1059
   }
  ],
  "rasasi-daarej-women-edp-100ml": [
   {
    "date": "2026-12-09",
+   "lowest": 1140
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 1140
   }
  ],
@@ -6557,11 +6574,19 @@
   {
    "date": "2026-12-09",
    "lowest": 1500
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 1500
   }
  ],
  "rasasi-hawas-elixir-edp-100ml": [
   {
    "date": "2026-12-09",
+   "lowest": 1750
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 1750
   }
  ],
