@@ -4181,6 +4181,10 @@
   {
    "date": "2026-12-10",
    "lowest": 7800
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 7800
   }
  ],
  "hisense-55inch-55a6n-4k": [
@@ -5310,7 +5314,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 6018
+   "lowest": 6018.25
   }
  ],
  "jac-oil-heater-ngh-3211b-11": [
@@ -9027,6 +9031,10 @@
   {
    "date": "2026-12-11",
    "lowest": 26999
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 26999
   }
  ],
  "samsung-galaxy-a56-5g-8gb-128gb-graphite": [
@@ -11114,7 +11122,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 13622
+   "lowest": 12840
   }
  ],
  "xiaomi-redmi-buds-6-active": [

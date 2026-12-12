@@ -20601,7 +20601,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "xiaomi-redmi-17-5g-4gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z454CC9910110E14046FAZ/45/_/1789654811/27be73e1-09d7-4ff4-b1fb-df2c21e7739f.jpg?width=800",
    "last_checked": "2026-12-12",
@@ -20611,8 +20611,8 @@
      "affiliate_url": "https://jmia.io/4BE4I1A",
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "old_price": 15283,
-     "price": 14699,
+     "old_price": 15408,
+     "price": 12840,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/redmi-17-dual-sim-5g-4gb-256gb-black-xiaomi-mpg3969706.html"
@@ -20623,19 +20623,19 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 15199,
-     "price": 13622,
+     "price": 13574.7,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-4gb-ram-256gb-black-middle-east-version/N70437686V/p/?o=d69fe4fa23c25a1f"
     }
    ],
    "spec": "شاشة 6.9 بوصة IPS LCD 120Hz • معالج Snapdragon 4 Gen 5 • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير شحن سريع 45 وات • مقاومة IP64 • أندرويد 16",
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 13,622 جنيه — السعر طلع من 12,736 جنيه، استنى شوية"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 13,622 لـ 12,840 — وفّرت 782 جنيه"
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "itel-a100c-4g-2gb-64gb-titanium-gold",
    "image": "https://f.nooncdn.com/p/pzsku/Z7765D6824F9B4E3A8EADZ/45/_/1778747999/e3fe0f0c-5db7-4c6b-8f49-ce1fddb98326.jpg?width=800",
    "last_checked": "2026-12-12",
@@ -20644,7 +20644,7 @@
     {
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
-     "in_stock": false,
+     "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 7867,
      "price": 6066,
@@ -20658,7 +20658,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 6399,
-     "price": 6018,
+     "price": 6018.25,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/a100c-titanium-gold-2-4gb-ram-64gb-4g-middle-east-version/N70248113V/p/?o=b4a3f3eb5283bf0d"
@@ -20666,7 +20666,7 @@
    ],
    "spec": "شاشة 6.6 بوصة IPS LCD 90Hz • معالج Unisoc T7100 • كاميرا 8 ميجابكسل • بطارية 5000 مللي أمبير • بصمة جانبية • أندرويد 15 (Go)",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 6,018 جنيه على نون — أرخص موبايل جديد في السوق"
+   "verdict_reason": "نون أرخص سعر حالي 6,018.25 جنيه"
   },
   {
    "category": "phones",
