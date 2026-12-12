@@ -18035,7 +18035,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/electric-kettle-1-7-l-2200-w-zjm01-a0bk-stainless-steel/N53370354A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 2074,
      "stale": false,
      "store": "noon",
@@ -18044,7 +18044,8 @@
    ],
    "spec": "ستانلس ستيل • ZJM01.A0BK",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,330 لـ 2,074 — وفّرت 256 جنيه"
+   "verdict_reason": "نزل من 2,330 لـ 2,074 — وفّرت 256 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "kitchen",
@@ -18057,7 +18058,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/glass-kettle-heating-double-wall-wrap-protection-premium-stainless-steel-finish-blue-led-illumination-360-cordless-base-easy-pour-1-7-l-2200-w-gk220-b5-silver/N70009074V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 2200,
      "stale": false,
      "store": "noon",
@@ -18066,7 +18067,8 @@
    ],
    "spec": "ستانلس ستيل • زجاج • لاسلكي • GK220-B5",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,200 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 2,200 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "kitchen",
@@ -18079,8 +18081,8 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/1-7l-kettle-2200w-stainless-steel-case-1-7-l-2200-w-wk1500-black-silver/N70196136V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-11",
+     "in_stock": false,
+     "last_checked": "2026-12-12",
      "price": 3549,
      "stale": false,
      "store": "noon",
@@ -18088,8 +18090,9 @@
     }
    ],
    "spec": "ستانلس ستيل • WK1500",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,549 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "kitchen",
@@ -18103,9 +18106,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/electric-kettle-1-7-l-2200-w-wk300-red-black/N20428114A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 3900,
-     "price": 3599,
+     "price": 3600,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/electric-kettle-1-7-l-2200-w-wk300-red-black/N20428114A/p/"
@@ -18113,7 +18116,8 @@
    ],
    "spec": "WK300",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,599 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 3,600 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "power-banks",
@@ -18127,7 +18131,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-kigo-power-bank-portable-charger-simultaneous-charging-for-smartphones-tablets-gaming-devices-bluetooth-more-compact-travel-friendly-design-for-on-the-go-power-anywhere-black/N43864681A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 1999,
      "price": 849,
      "stale": false,
@@ -18137,7 +18141,8 @@
    ],
    "spec": "شحن محمول",
    "verdict": "buy",
-   "verdict_reason": "نزل من 899 لـ 849 — وفّرت 50 جنيه"
+   "verdict_reason": "نزل من 899 لـ 849 — وفّرت 50 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "power-banks",
@@ -18151,7 +18156,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-ugreen-20000mah-20w-two-way-fast-charging-power-bank-grey/N70133647V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 1899,
      "price": 999,
      "stale": false,
@@ -18161,7 +18166,8 @@
    ],
    "spec": "شحن محمول",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,170 لـ 999 — وفّرت 171 جنيه"
+   "verdict_reason": "نزل من 1,170 لـ 999 — وفّرت 171 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "power-banks",
