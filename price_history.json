@@ -7086,7 +7086,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 2923
+   "lowest": 2923.35
   }
  ],
  "philips-2000-series-steam-iron-non-stick-soleplate-4-steam-s": [
@@ -9031,6 +9031,10 @@
   {
    "date": "2026-12-05",
    "lowest": 999
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 999
   }
  ],
  "sokany-3-in-1-vacuum-cleaner-with-a-5-meter-cord-700ml-capac": [
@@ -9078,6 +9082,10 @@
   },
   {
    "date": "2026-12-11",
+   "lowest": 955.57
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 955.57
   }
  ],
@@ -9776,7 +9784,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 2639
+   "lowest": 2630.85
   }
  ],
  "toshiba-fridge-406l": [
@@ -10281,11 +10289,19 @@
   {
    "date": "2026-12-06",
    "lowest": 344
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 344
   }
  ],
  "usb-hand-mixer-with-egg-beater-30w-sk-201a-multicolor": [
   {
    "date": "2026-12-05",
+   "lowest": 500
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 500
   }
  ],
