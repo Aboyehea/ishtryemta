@@ -17674,7 +17674,7 @@
   },
   {
    "category": "kitchen",
-   "drop": false,
+   "drop": true,
    "id": "hmp30aowh-hand-mixer-450-w-hmp30-a0si-silver",
    "image": "https://f.nooncdn.com/p/pzsku/ZB949DCA1D08AD9851FABZ/45/_/1778748347/0004e1e3-0a95-4ab5-b6e8-442a7e9cb37f.jpg",
    "last_checked": "2026-12-12",
@@ -17685,7 +17685,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 2076,
+     "price": 2075.65,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/hmp30aowh-hand-mixer-450-w-hmp30-a0si-silver/N50629741A/p/"
@@ -17693,7 +17693,7 @@
    ],
    "spec": "HMP30.A0SI",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,076 جنيه."
+   "verdict_reason": "نزل من 2,076 لـ 2,075.65 — وفّرت 0.35 جنيه"
   },
   {
    "category": "kitchen",
@@ -17744,7 +17744,7 @@
   },
   {
    "category": "kitchen",
-   "drop": true,
+   "drop": false,
    "id": "blender-with-mill-2-l-500-w-blp16-150bk-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZE19C5FBB79A44DB75836Z/45/_/1778747883/84716147-ce0e-46c7-bef4-488968123cd8.jpg",
    "last_checked": "2026-12-12",
@@ -17755,7 +17755,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 1868,
+     "price": 1868.3,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/blender-with-mill-2-l-500-w-blp16-150bk-black/N70080654V/p/"
@@ -17763,7 +17763,7 @@
    ],
    "spec": "BLP16.150BK",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,868.3 لـ 1,868 — وفّرت 0.3 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 1,868.3 جنيه."
   },
   {
    "category": "kitchen",
