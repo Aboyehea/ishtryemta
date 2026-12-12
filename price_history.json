@@ -364,7 +364,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 320.95
+   "lowest": 321.6
   }
  ],
  "64-piece-diapers-junior-size-6-16-kg": [
@@ -1414,6 +1414,10 @@
  "baby-diapers-mega-pack-maxi-size-4-80-pieces": [
   {
    "date": "2026-12-05",
+   "lowest": 450
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 450
   }
  ],
@@ -2563,6 +2567,10 @@
   {
    "date": "2026-12-10",
    "lowest": 237.5
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 237.5
   }
  ],
  "dermaelle-hyalu-balance-hydra-gel-cream-hydra-oil": [
@@ -2580,6 +2588,10 @@
   },
   {
    "date": "2026-12-10",
+   "lowest": 253.8
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 253.8
   }
  ],
@@ -5950,6 +5962,10 @@
  "mega-pack-of-60-xlarge-pants-diapers-size-6": [
   {
    "date": "2026-12-05",
+   "lowest": 450
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 450
   }
  ],

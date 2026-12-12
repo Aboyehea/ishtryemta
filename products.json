@@ -13812,7 +13812,7 @@
   },
   {
    "category": "baby",
-   "drop": true,
+   "drop": false,
    "id": "60-piece-diapers-newborn-size-1-2-5-kg",
    "image": "https://f.nooncdn.com/p/pnsku/N53402432A/45/_/1792578814/bf58ce7b-c60c-4f5e-ab73-c851e0977f77.jpg",
    "name": "حفاضات أطفال حديثي الولادة مقاس 1 (2-5 كجم) — 60 قطعة",
@@ -13823,7 +13823,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 416,
-     "price": 320.95,
+     "price": 321.6,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/60-piece-diapers-newborn-size-1-2-5-kg/N53402432A/p/"
@@ -13831,7 +13831,7 @@
    ],
    "spec": "حفاضات • حديثي الولادة • مقاس 1 • 60 قطعة",
    "verdict": "buy",
-   "verdict_reason": "نزل من 321 لـ 320.95 — وفّرت 0.05 جنيه",
+   "verdict_reason": "أقل سعر متاح على نون 321.6 جنيه.",
    "last_checked": "2026-12-12"
   },
   {
