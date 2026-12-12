@@ -6971,6 +6971,10 @@
   {
    "date": "2026-12-11",
    "lowest": 7648
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 7650
   }
  ],
  "redmi-a7-pro-4g-4gb-128gb-black": [
@@ -7517,6 +7521,10 @@
   {
    "date": "2026-12-05",
    "lowest": 18444.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 18444
   }
  ],
  "samsung-galaxy-a17-5g-8gb-256gb-gray": [
@@ -7545,6 +7553,10 @@
   {
    "date": "2026-12-05",
    "lowest": 20999.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 20999
   }
  ],
  "samsung-galaxy-a37-5g-12gb-256gb-awesome-charcoal": [
@@ -7579,6 +7591,10 @@
   {
    "date": "2026-12-11",
    "lowest": 25111
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 25195
   }
  ],
  "samsung-galaxy-a56-5g-8gb-256gb-gray": [
@@ -7596,6 +7612,10 @@
   },
   {
    "date": "2026-12-11",
+   "lowest": 28050
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 28050
   }
  ],
