@@ -137,6 +137,10 @@
   {
    "date": "2026-12-09",
    "lowest": 843.6
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 843.6
   }
  ],
  "130w-rotary-tool-kit-with-252-accessories": [
@@ -146,6 +150,10 @@
   },
   {
    "date": "2026-12-09",
+   "lowest": 1615
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 1615
   }
  ],
@@ -2190,7 +2198,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 2744
+   "lowest": 2743.6
   }
  ],
  "compact-power-cyclonic-bagless-canister-vacuum-cleaner-1-5-l": [
@@ -4988,6 +4996,10 @@
  "irrigation-connectors-set-5-pcs-1-2-inch-thhcs05122": [
   {
    "date": "2026-12-05",
+   "lowest": 168
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 168
   }
  ],
@@ -9996,7 +10008,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 3303
+   "lowest": 3303.15
   }
  ],
  "total-ttac2506": [
