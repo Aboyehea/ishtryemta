@@ -716,7 +716,7 @@
    ],
    "spec": "ميكانيكي • 1500 وات • أبيض",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 4,286 جنيه"
+   "verdict_reason": "رنين أرخص سعر حالي 4,249 جنيه"
   },
   {
    "category": "heaters",
@@ -2945,7 +2945,7 @@
    ],
    "spec": "10 لتر • غاز طبيعي • شاشة ديجيتال • إشعال إلكتروني • ضمان 3 سنوات • رمادي",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 6,399 جنيه"
+   "verdict_reason": "رنين أرخص سعر حالي 5,899 جنيه"
   },
   {
    "category": "heaters",
@@ -5513,7 +5513,7 @@
    ],
    "spec": "2000 وات • سعة 21 لتر • شفط 21,000 باسكال • فلتر HEPA • كابل 6 م • أسود/أزرق مائي",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 7,717.63 جنيه",
+   "verdict_reason": "رنين أرخص سعر حالي 7,029 جنيه",
    "last_checked": "2026-12-12"
   },
   {
@@ -17075,7 +17075,7 @@
   },
   {
    "category": "home",
-   "drop": false,
+   "drop": true,
    "id": "steam-iron-with-160-g-boost-and-drip-stop-system-300-ml-2200",
    "image": "https://f.nooncdn.com/p/pzsku/Z26116C9CD560A4FF87C0Z/45/_/1780912994/b1a00a2a-ae75-4271-8a98-0751ba166e3a.jpg",
    "last_checked": "2026-12-12",
@@ -17086,7 +17086,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 2499,
+     "price": 2498.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/steam-iron-with-160-g-boost-and-drip-stop-system-300-ml-2200-w-dst302026-multicolour/N53373512A/p/"
@@ -17094,7 +17094,7 @@
    ],
    "spec": "DST302026",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,499 جنيه."
+   "verdict_reason": "نزل من 2,499 لـ 2,498.95 — وفّرت 0.05 جنيه"
   },
   {
    "category": "home",
