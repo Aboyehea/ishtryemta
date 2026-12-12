@@ -15347,7 +15347,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 20056,
+     "price": 18842,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/foldable-treadmill-3hp-dc-turbo-motor-120kg-speed-1-12km-h-lcd-display-running-surface-42x120cm-manual-incline/Z17FEC2BD304276BEEF58Z/p/"
@@ -15357,7 +15357,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 21326,
+     "price": 20240,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/foldable-treadmill-dc-turbo-3hp-120kg-speed-1-12km-h-led-display-manual-incline-3-levels-running-surface-42x120cm-for-home/ZB22098D78B33D73AB17AZ/p/"
@@ -15365,7 +15365,7 @@
    ],
    "spec": "قابل للطي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 21,800 لـ 20,056 — وفّرت 1,744 جنيه",
+   "verdict_reason": "نزل من 20,056 لـ 18,842 — وفّرت 1,214 جنيه",
    "last_checked": "2026-12-12"
   },
   {
@@ -15418,7 +15418,7 @@
   },
   {
    "category": "sports",
-   "drop": true,
+   "drop": false,
    "id": "yoga-mat-with-carry-bag-68x24inch",
    "image": "https://f.nooncdn.com/p/v1542349232/N18550930A_1.jpg",
    "name": "سجادة يوغا — 24 بوصة",
@@ -15429,7 +15429,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 749.0,
-     "price": 538,
+     "price": 655,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/yoga-mat-with-carry-bag-68x24inch/N18550930A/p/"
@@ -15439,7 +15439,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 539,
+     "price": 595,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/yoga-mat-with-carry-strap-68x24inch/N18550922A/p/"
@@ -15450,7 +15450,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 699,
-     "price": 555,
+     "price": 699,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/yoga-mat-with-carry-strap-68x24inch/N18550925A/p/"
@@ -15460,15 +15460,15 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 571,
+     "price": 655,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/yoga-mat-with-carry-strap-68x24inch/N18550926A/p/"
     }
    ],
    "spec": "مع حقيبة حمل",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 555 لـ 538 — وفّرت 17 جنيه",
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 538 لـ 595 — استنى نزول",
    "last_checked": "2026-12-12"
   },
   {
