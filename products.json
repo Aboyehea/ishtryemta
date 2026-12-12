@@ -17181,18 +17181,18 @@
   },
   {
    "category": "home",
-   "drop": false,
+   "drop": true,
    "id": "silence-force-stand-fan-16-inch-3-speeds-with-remote-control",
    "image": "https://f.nooncdn.com/p/pzsku/Z19123B3624A304E6CC8FZ/45/_/1779705164/54c3e1ef-828e-44e4-8bfb-1889989ac48a.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "مروحة VG413 — أسود • 16 بوصة • 3 سرعات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/silence-force-stand-fan-16-inch-3-speeds-with-remote-control-and-adjustable-height-vg413-black/N53179755A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
-     "price": 2470,
+     "last_checked": "2026-12-12",
+     "price": 2408,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/silence-force-stand-fan-16-inch-3-speeds-with-remote-control-and-adjustable-height-vg413-black/N53179755A/p/"
@@ -17200,21 +17200,21 @@
    ],
    "spec": "قابل للتعديل • مع ريموت • VG413",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,470 جنيه"
+   "verdict_reason": "نزل من 2,470 لـ 2,408 — وفّرت 62 جنيه"
   },
   {
    "category": "home",
    "drop": false,
    "id": "fresh-stand-fan-top-remote",
    "image": "https://f.nooncdn.com/p/pzsku/Z70B53E229638CDCAC7DBZ/45/1751464635/a6aa24db-7f6c-4c20-a8c3-5296b1e6bc0b.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "مروحة فريش",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/fresh-stand-fan-top-remote/Z70B53E229638CDCAC7DBZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 3700,
      "price": 2499,
      "stale": false,
@@ -17231,14 +17231,14 @@
    "drop": false,
    "id": "stand-fan-18-quot-remote",
    "image": "https://f.nooncdn.com/p/pzsku/Z2C773F69DCBB506D682DZ/45/_/1788266310/e11f25f2-cac4-460d-bfba-d3164af230e7.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "مروحة",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/stand-fan-18-quot-remote/Z2C773F69DCBB506D682DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 2599,
      "stale": false,
      "store": "noon",
@@ -17251,19 +17251,19 @@
   },
   {
    "category": "home",
-   "drop": false,
+   "drop": true,
    "id": "toshiba-fan-stand-18-inch-3-speeds-75-w-f-ase50eg-k-balck",
    "image": "https://f.nooncdn.com/p/pzsku/Z9567EAFBA08973A2EFE2Z/45/_/1780404534/818e7aa3-1b24-420f-b5ce-e6635c09b1b6.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "مروحة توشيبا ASE50EG — 75 وات • 3 سرعات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/toshiba-fan-stand-18-inch-3-speeds-75-w-f-ase50eg-k-balck/N70369512V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 2788.95,
-     "price": 2649,
+     "price": 2639,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/toshiba-fan-stand-18-inch-3-speeds-75-w-f-ase50eg-k-balck/N70369512V/p/"
@@ -17271,23 +17271,23 @@
    ],
    "spec": "ASE50EG",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,649 جنيه."
+   "verdict_reason": "نزل من 2,649 لـ 2,639 — وفّرت 10 جنيه"
   },
   {
    "category": "home",
    "drop": false,
    "id": "pedestal-stand-fan-3-speeds-with-4-blades-and-oscillation-co",
    "image": "https://f.nooncdn.com/p/pzsku/Z1E488CDD751D0DBE61F8Z/45/_/1779705196/34b647bb-31a0-4b8a-8b4e-b8fe47b953d7.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "مروحة TSF-18MB — أسود • 3 سرعات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/pedestal-stand-fan-3-speeds-with-4-blades-and-oscillation-control-tsf-18mb-black-red/N48582695A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 3650,
-     "price": 2898.05,
+     "price": 2923,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/pedestal-stand-fan-3-speeds-with-4-blades-and-oscillation-control-tsf-18mb-black-red/N48582695A/p/"
@@ -17295,21 +17295,21 @@
    ],
    "spec": "TSF-18MB",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,898.05 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 2,923 جنيه"
   },
   {
    "category": "kitchen",
    "drop": true,
    "id": "usb-hand-mixer-egg-beater-sk-201a-multicolored",
    "image": "https://f.nooncdn.com/p/pzsku/ZA4F8061F5CF9C385F762Z/45/1761671164/50996b9e-137d-443c-9ecf-5d7edbb6b5a8.jpg",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "name": "مضرب يد كهربائي SK-201A",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/usb-hand-mixer-egg-beater-sk-201a-multicolored/ZA4F8061F5CF9C385F762Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 555,
      "price": 344,
      "stale": false,
