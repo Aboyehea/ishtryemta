@@ -317,7 +317,7 @@
      "affiliate_url": "https://jmia.io/nEtIgGC",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 14388,
      "stale": false,
      "store": "jumia",
@@ -335,7 +335,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-black-middle-east-version/N70437687V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 17199,
      "price": 14418,
      "stale": false,
@@ -345,7 +345,8 @@
    ],
    "spec": "أرخص 5G في القايمة • بطارية 5,160 مللي أمبير",
    "verdict": "buy",
-   "verdict_reason": "نزل من 14,418 لـ 14,388 — وفّرت 30 جنيه"
+   "verdict_reason": "نزل من 14,418 لـ 14,388 — وفّرت 30 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "phones",
@@ -367,7 +368,7 @@
      "affiliate_url": "https://jmia.io/ggnaPN3",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 22000,
      "stale": false,
      "store": "jumia",
@@ -376,7 +377,8 @@
    ],
    "spec": "كاميرا 200 ميجا • شاشة أموليد منحنية",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر حالي على جوميا 22,000"
+   "verdict_reason": "أقل سعر حالي على جوميا 22,000",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "phones",
@@ -390,7 +392,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a36-5g-dual-sim-awesome-black-8gb-ram-256gb-middle-east-version/N70158922V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 27999,
      "price": 20999,
      "stale": false,
@@ -410,7 +412,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 22850,
      "stale": false,
      "store": "jumia",
@@ -419,7 +421,8 @@
    ],
    "spec": "بطارية 5,000 • تحديثات نظام 6 سنين",
    "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 20,999 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 20,999 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "big",
@@ -440,7 +443,7 @@
     {
      "affiliate_url": null,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 10499,
      "stale": false,
      "store": "raneen",
@@ -449,7 +452,8 @@
    ],
    "spec": "نصف أمان + مروحة • ستانلس ستيل",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على رنين 10,499 جنيه."
+   "verdict_reason": "أقل سعر متاح على رنين 10,499 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "big",
@@ -462,7 +466,7 @@
      "affiliate_url": "https://jmia.io/5GjKqCf",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 10877,
      "stale": false,
      "store": "jumia",
@@ -480,7 +484,8 @@
    ],
    "spec": "أمان فرن وشواية • موديل 20798 / 20584",
    "verdict": "buy",
-   "verdict_reason": "نزل من 11,086 لـ 10,877 — وفّرت 209 جنيه"
+   "verdict_reason": "نزل من 11,086 لـ 10,877 — وفّرت 209 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "big",
@@ -493,7 +498,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/350-urn420lbl/ZF2276CB88E857E8166B5Z/p/?o=zf2276cb88e857e8166b5z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 18999,
      "stale": false,
      "store": "noon",
@@ -502,7 +507,7 @@
     {
      "affiliate_url": null,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 20699,
      "stale": false,
      "store": "raneen",
@@ -511,7 +516,8 @@
    ],
    "spec": "ديجيتال • موتور انفرتر • 2 باب",
    "verdict": "buy",
-   "verdict_reason": "نزل من 20,999 لـ 20,699 — وفّرت 300 جنيه"
+   "verdict_reason": "نزل من 20,999 لـ 20,699 — وفّرت 300 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "big",
