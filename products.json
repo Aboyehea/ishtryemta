@@ -20724,7 +20724,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 23099,
-     "price": 19099,
+     "price": 19399,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/galaxy-a18-dual-sim-4g-black-8gb-ram-256gb-middle-east-version/N70440080V/p/?o=ca60beb70b074a4b"
@@ -20732,7 +20732,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 90Hz • معالج Exynos 1610 • كاميرا 50+5+2 ميجابكسل • بطارية 5000 مللي أمبير شحن 25 وات • أندرويد 17",
    "verdict": "buy",
-   "verdict_reason": "جوميا ونون أرخص سعر حالي 19,099 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 19,099 جنيه"
   },
   {
    "category": "phones",
@@ -20801,7 +20801,7 @@
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "poco-c71-4g-4gb-128gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z9EA0E45B905E2DCCFC43Z/45/_/1794811534/5f4af747-40b4-4ea8-9b37-f4dbe35ec907.jpg?width=800",
    "last_checked": "2026-12-12",
@@ -20822,7 +20822,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/poco-c71-dual-sim-black-4gb-128gb-4g-global-version/N70170964V/p/?o=ac6949e9b0ea1e9f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 9364,
+     "price": 9364.25,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/poco-c71-dual-sim-black-4gb-128gb-4g-global-version/N70170964V/p/?o=ac6949e9b0ea1e9f"
@@ -20830,7 +20830,7 @@
    ],
    "spec": "شاشة 6.88 بوصة LCD 120Hz • معالج Unisoc T7250 • كاميرا 32 ميجابكسل • بطارية 5200 مللي أمبير شحن 15 وات • أندرويد 15 (Go)",
    "verdict": "buy",
-   "verdict_reason": "نزل من 9,364.25 لـ 9,364 — أقل سعر متاح على نون"
+   "verdict_reason": "نون أرخص سعر حالي 9,364.25 جنيه"
   },
   {
    "category": "phones",
@@ -20843,7 +20843,7 @@
      "affiliate_url": "https://jmia.io/FIounSD",
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 21460,
+     "price": 21820,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/samsung-a27-dual-sim-5g-8gb256gb-black-135259071.html",
