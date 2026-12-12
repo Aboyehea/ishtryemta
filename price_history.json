@@ -3593,6 +3593,10 @@
   {
    "date": "2026-12-05",
    "lowest": 850
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 850
   }
  ],
  "glass-jar-blender-with-grinder-and-chopper-mills-2-l-1000-w": [
@@ -3610,6 +3614,10 @@
   },
   {
    "date": "2026-12-11",
+   "lowest": 3389
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 3389
   }
  ],
@@ -5296,6 +5304,10 @@
  "kenwood-blender-blm45-720ss-1000w-2l-glass-jug-with-smoothie": [
   {
    "date": "2026-12-05",
+   "lowest": 3640
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 3640
   }
  ],
@@ -9493,6 +9505,10 @@
   {
    "date": "2026-12-08",
    "lowest": 249
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 241
   }
  ],
  "stainless-steel-electric-kettle-1-7-l-2200-w-zjm01-zjm01-a0b": [
@@ -9510,7 +9526,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 1599
+   "lowest": 1625
   }
  ],
  "stand-fan-18-quot-remote": [
