@@ -13849,7 +13849,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mega-pack-of-76-maxi-pants-diapers-size-4/ZA4B9674C88B877904B99Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-12",
      "old_price": 567.27,
      "price": 487.4,
      "stale": false,
@@ -13859,7 +13859,8 @@
    ],
    "spec": "حفاضات بانتس • ماكسي مقاس 4 • عبوة ميجا • 76 قطعة",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 487.4 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 487.4 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "baby",
@@ -13872,7 +13873,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mega-pack-of-76-midi-pants-diapers-size-3/Z2E7E107EB136EF0B45C1Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "old_price": 566.34,
      "price": 459.0,
      "stale": false,
@@ -13882,11 +13883,12 @@
    ],
    "spec": "حفاضات بانتس • ميدي مقاس 3 • عبوة ميجا • 76 قطعة",
    "verdict": "buy",
-   "verdict_reason": "نزل من 479.95 لـ 459 — وفّرت 20.95 جنيه"
+   "verdict_reason": "نزل من 479.95 لـ 459 — وفّرت 20.95 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "baby",
-   "drop": true,
+   "drop": false,
    "id": "mega-pack-of-66-junior-pants-diapers-size-5",
    "image": "https://f.nooncdn.com/p/pzsku/Z4E522406D5D5858476AAZ/45/_/1793289238/c7c3ef8a-118f-432b-8ee2-4ed9fe621c83.jpg",
    "name": "حفاضات أطفال بانتس جونيور مقاس 5 — 66 قطعة",
@@ -13895,17 +13897,18 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mega-pack-of-66-junior-pants-diapers-size-5/Z4E522406D5D5858476AAZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "old_price": 590.08,
-     "price": 465.0,
+     "price": 503.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/mega-pack-of-66-junior-pants-diapers-size-5/Z4E522406D5D5858476AAZ/p/"
     }
    ],
    "spec": "حفاضات بانتس • جونيور مقاس 5 • عبوة ميجا • 66 قطعة",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 504.25 لـ 465 — وفّرت 39.25 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 465 لـ 503.95 — استنى نزول",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "baby",
@@ -13918,7 +13921,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mega-pack-of-72-junior-pants-diapers-size-5/Z7D802D47C736D802FF24Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-12",
      "old_price": 515,
      "price": 486.95,
      "stale": false,
@@ -13928,7 +13931,8 @@
    ],
    "spec": "حفاضات بانتس • جونيور مقاس 5 • عبوة ميجا • 72 قطعة",
    "verdict": "buy",
-   "verdict_reason": "نزل من 515 لـ 486.95 — وفّرت 28.05 جنيه"
+   "verdict_reason": "نزل من 515 لـ 486.95 — وفّرت 28.05 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "baby",
@@ -13941,7 +13945,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/diaper-pants-size-5-12-18-kg-70-diapers/N53377911A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-10",
+     "last_checked": "2026-12-12",
      "price": 522.95,
      "stale": false,
      "store": "noon",
@@ -13950,7 +13954,8 @@
    ],
    "spec": "حفاضات بانتس • مقاس 5 • 70 قطعة",
    "verdict": "buy",
-   "verdict_reason": "نزل من 527.6 لـ 522.95 — وفّرت 4.65 جنيه"
+   "verdict_reason": "نزل من 527.6 لـ 522.95 — وفّرت 4.65 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "shoes",
@@ -13963,7 +13968,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/lite-racer-4-0-shoes/Z6307C08299F236784069Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-12",
      "old_price": 4599,
      "price": 2351,
      "stale": false,
@@ -13973,7 +13978,8 @@
    ],
    "spec": "حذاء رياضي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,351 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 2,351 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "shoes",
