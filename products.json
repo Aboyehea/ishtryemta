@@ -14500,7 +14500,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-international-version-disc-dualsense-wireless-controller-double-pack/N70023291V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-10",
+          "last_checked": "2026-12-12",
           "price": 63999,
           "stale": false,
           "store": "noon",
@@ -14509,7 +14509,8 @@
       ],
       "spec": "جهاز بلايستيشن 5 سليم • مع مشغل أقراص • عبوة ذراعين",
       "verdict": "wait",
-      "verdict_reason": "السعر طلع من 51,990 لـ 63,999 — استنى نزول"
+      "verdict_reason": "السعر طلع من 51,990 لـ 63,999 — استنى نزول",
+      "last_checked": "2026-12-12"
     },
     {
       "category": "gaming",
@@ -14522,7 +14523,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-disc-version-with-controller-new-model-2023/N70022609V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-10",
+          "last_checked": "2026-12-12",
           "price": 54000,
           "stale": false,
           "store": "noon",
@@ -14531,7 +14532,8 @@
       ],
       "spec": "جهاز بلايستيشن 5 سليم • مع مشغل أقراص • مع ذراع تحكم • موديل 2023",
       "verdict": "buy",
-      "verdict_reason": "طلع من 52,888 لـ 54,000"
+      "verdict_reason": "طلع من 52,888 لـ 54,000",
+      "last_checked": "2026-12-12"
     },
     {
       "category": "gaming",
@@ -14544,7 +14546,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-pro-international-version-console-with-controller/N70126156V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-10",
+          "last_checked": "2026-12-12",
           "price": 94000,
           "stale": false,
           "store": "noon",
@@ -14553,7 +14555,8 @@
       ],
       "spec": "جهاز بلايستيشن 5 برو • مع ذراع تحكم",
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 94,000 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 94,000 جنيه.",
+      "last_checked": "2026-12-12"
     },
     {
       "category": "gaming",
@@ -14566,7 +14569,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/gaming-controller-for-xbox-360/N36193967A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-10",
+          "last_checked": "2026-12-12",
           "old_price": 446.5,
           "price": 403,
           "stale": false,
@@ -14576,21 +14579,22 @@
       ],
       "spec": "ذراع تحكم سلكي • إكس بوكس 360",
       "verdict": "buy",
-      "verdict_reason": "طلع من 389.16 لـ 403"
+      "verdict_reason": "طلع من 389.16 لـ 403",
+      "last_checked": "2026-12-12"
     },
     {
       "category": "gaming",
       "drop": true,
       "id": "xbox-360-wired-controller-for-microsoft-xbox-360",
       "image": "https://f.nooncdn.com/p/pzsku/ZE2531BD7E6530FEED42FZ/45/_/1779704517/3ba00297-ab95-451c-87d3-363949c25dd0.jpg",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-12",
       "name": "ذراع تحكم إكس بوكس 360 سلكي",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/xbox-360-wired-controller-for-microsoft-xbox-360-game-controller-with-dual-vibration-turbo-for-xbox-360-360-slim-and-pc-windows-7-8-10/N14714573A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-10",
+          "last_checked": "2026-12-12",
           "old_price": 1000.0,
           "price": 417.6,
           "stale": false,
@@ -14607,14 +14611,14 @@
       "drop": false,
       "id": "tegenaria-lite-wired-controller-for-pc-wired",
       "image": "https://f.nooncdn.com/p/pzsku/ZE216025A95B536CE9F83Z/45/_/1777376089/ba15830a-9161-421c-9b55-984839abf2a2.jpg",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-12",
       "name": "ذراع تحكم تيجيناريا لايت سلكي للكمبيوتر",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/tegenaria-lite-wired-controller-for-pc-wired-1000hz-polling-rate-hall-effect-joysticks-and-2-remappable-buttons-dual-vibration-turbo-pc-gaming-controller-for-steam-android-ios-switch/N70185578V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": false,
-          "last_checked": "2026-12-10",
+          "last_checked": "2026-12-12",
           "price": 849,
           "stale": false,
           "store": "noon",
