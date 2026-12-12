@@ -885,7 +885,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/men-rubber-digital-watch-ae-1500wh-1avdf/N49497117A/p/?o=b5142b2eb42763ee&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 3105,
      "stale": false,
      "store": "noon",
@@ -894,7 +894,7 @@
     {
      "affiliate_url": null,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 3149,
      "stale": false,
      "store": "raneen",
@@ -904,7 +904,7 @@
    "spec": "كوارتز • حزام مطاطي • مقاومة للماء 100 متر • بطارية 10 سنوات • كيس 54 مم",
    "verdict": "wait",
    "verdict_reason": "السعر طلع من 2,221 لـ 3,105 — استنى نزول",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "watches",
@@ -916,7 +916,7 @@
     {
      "affiliate_url": null,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 1919,
      "stale": false,
      "store": "raneen",
@@ -926,7 +926,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/leather-analog-wrist-watch-mtp-v001gl-9budf/Z96A16C1472ED0EB43991Z/p/?o=abf3465cd9aecabb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-13",
      "price": 1990,
      "stale": true,
      "store": "noon",
@@ -936,11 +936,11 @@
    "spec": "كوارتز • حزام جلد بني • ميناء ذهبي • كيس 38 مم • مقاومة للماء",
    "verdict": "buy",
    "verdict_reason": "أقل سعر متاح على رنين 1,919 جنيه",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "shoes",
-   "drop": true,
+   "drop": false,
    "id": "adidas-runfalcon-6",
    "image": "https://f.nooncdn.com/p/pzsku/ZDF613B613056458FC501Z/45/_/1791710294/11b8dc3b-9fee-4129-a120-5973f16b2011.jpg?width=800",
    "name": "حذاء أديداس Runfalcon 6 — جري",
@@ -949,9 +949,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/runfalcon-6-shoes/ZDF613B613056458FC501Z/p/?o=c8098c39c96aa83c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 5499,
-     "price": 3110,
+     "price": 3730,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/runfalcon-6-shoes/ZDF613B613056458FC501Z/p/?o=c8098c39c96aa83c"
@@ -960,7 +960,7 @@
      "affiliate_url": "https://jmia.io/U882uO2",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 3459,
      "stale": false,
      "store": "jumia",
@@ -968,8 +968,9 @@
     }
    ],
    "spec": "Cloudfoam • خامة نسيج/صناعي • مقاس عادي",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 3,110 جنيه — نزل من 3,459"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 3,110 لـ 3,459 — استنى نزول",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "shoes",
@@ -982,7 +983,7 @@
      "affiliate_url": "https://jmia.io/Z3B8PUR",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 2439,
      "stale": false,
      "store": "jumia",
@@ -992,7 +993,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/lite-racer-4-0/ZEC60956632E567EDF845Z/p/?o=d3bdf2efbbc3e06e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 4199,
      "price": 2445,
      "stale": false,
@@ -1002,7 +1003,8 @@
    ],
    "spec": "Cloudfoam • خامة نسيج • أكواد موديل مختلفة حسب المتجر (JQ4706 على نون / IE6133 على جوميا)",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 2,439 جنيه"
+   "verdict_reason": "أقل سعر متاح على جوميا 2,439 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "shoes",
@@ -1015,7 +1017,7 @@
      "affiliate_url": "https://jmia.io/8SUbIUW",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 4599,
      "price": 2833,
      "stale": false,
@@ -1026,7 +1028,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-7-running-shoes/ZF74997778F5FE7452071Z/p/?o=b4443d81d7a7e26b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 4199,
      "price": 2232,
      "stale": false,
@@ -1036,11 +1038,12 @@
    ],
    "spec": "Cloudfoam • خامة نسيج • وزن 319 جم • أكواد موديل مختلفة حسب المتجر (ID8757 على جوميا / JP6593 على نون)",
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,324 لـ 2,232 — وفّرت 1,092 جنيه"
+   "verdict_reason": "نزل من 3,324 لـ 2,232 — وفّرت 1,092 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "beauty",
-   "drop": true,
+   "drop": false,
    "id": "garnier-fast-bright-vitamin-c-serum-30ml",
    "image": "https://ckd.ae/cdn/shop/files/GarnierSkinActiveFastBright30xVitaminCFaceSerum-30ml1.png?v=1716987964&width=1946",
    "name": "سيروم غارنييه فاست برايت 30 ضعف فيتامين سي مضاد للبقع الداكنة",
@@ -1049,7 +1052,7 @@
      "affiliate_url": "https://jmia.io/qUfgeyP",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 418,
      "stale": false,
      "store": "jumia",
@@ -1059,17 +1062,18 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/fast-bright-booster-serum-30x-vitamin-c-30-ml/N45380432A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 308,
-     "price": 258,
+     "price": 306,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/fast-bright-booster-serum-30x-vitamin-c-30-ml/N45380432A/p/"
     }
    ],
    "spec": "30 مل",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 306 لـ 258 — وفّرت 48 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 258 لـ 306 — استنى نزول",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "beauty",
