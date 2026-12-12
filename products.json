@@ -17558,7 +17558,7 @@
   },
   {
    "category": "kitchen",
-   "drop": false,
+   "drop": true,
    "id": "electric-hand-mixer-5-speeds-with-turbo-button-and-stainless",
    "image": "https://f.nooncdn.com/p/pzsku/Z2BC698B552A4CC08A194Z/45/_/1778747866/2c53444b-dec9-4b98-af75-c0571a54061c.jpg",
    "last_checked": "2026-12-12",
@@ -17569,7 +17569,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 1358,
+     "price": 1357.75,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/electric-hand-mixer-5-speeds-with-turbo-button-and-stainless-steel-beaters-300-w-hmp20-000wh-white/N45005973A/p/"
@@ -17577,7 +17577,7 @@
    ],
    "spec": "ستانلس ستيل • HMP20.000WH",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 1,358 جنيه."
+   "verdict_reason": "نزل من 1,358 لـ 1,357.75 — وفّرت 0.25 جنيه"
   },
   {
    "category": "kitchen",
@@ -17651,7 +17651,7 @@
   },
   {
    "category": "kitchen",
-   "drop": false,
+   "drop": true,
    "id": "hand-mixer-electric-whisk-450-w-hmp30-a0-white",
    "image": "https://f.nooncdn.com/p/pzsku/ZC2D5E4CB61F6C85C7207Z/45/_/1778748238/925fc737-816d-4b30-9c22-22c956ed3a39.jpg",
    "last_checked": "2026-12-12",
@@ -17662,7 +17662,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 1999,
+     "price": 1998.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/hand-mixer-electric-whisk-450-w-hmp30-a0-white/N44412726A/p/"
@@ -17670,7 +17670,7 @@
    ],
    "spec": "HMP30.A0",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 1,999 جنيه."
+   "verdict_reason": "نزل من 1,999 لـ 1,998.95 — وفّرت 0.05 جنيه"
   },
   {
    "category": "kitchen",

@@ -2858,7 +2858,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 1358
+   "lowest": 1357.75
   }
  ],
  "electric-kettle-1-7-l-2200-w-wk300-red-black": [
@@ -3877,6 +3877,10 @@
   {
    "date": "2026-12-11",
    "lowest": 1918
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 1918
   }
  ],
  "hand-mixer-electric-whisk-300w-5-speeds-turbo-button-twin-st": [
@@ -3891,12 +3895,20 @@
   {
    "date": "2026-12-11",
    "lowest": 1799
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 1799
   }
  ],
  "hand-mixer-electric-whisk-450-w-hmp30-a0-white": [
   {
    "date": "2026-12-05",
    "lowest": 1999
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 1998.95
   }
  ],
  "hand-mixer-electric-whisk-with-5-speeds-turbo-button-twin-st": [
@@ -9025,6 +9037,10 @@
   {
    "date": "2026-12-05",
    "lowest": 1450
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 1450
   }
  ],
  "sokany-3-in-1-stainless-steel-hand-mixer-blender-800w-with-5": [
@@ -9072,6 +9088,10 @@
  "sokany-800w-lh-952-electric-double-ball-whisk-and-kneading-t": [
   {
    "date": "2026-12-05",
+   "lowest": 1250
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 1250
   }
  ],
