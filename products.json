@@ -16178,7 +16178,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large-dust-cup-5-stage-filtration-cyclonic-dust-collector-one-touch-dust-ejection-2400mah-battery-black/Z5EC113C2E02265B2145FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-12",
      "price": 5500,
      "stale": false,
      "store": "noon",
@@ -16187,14 +16187,15 @@
    ],
    "spec": "إكسسوارات سيارات",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 5,500 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 5,500 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "car",
    "drop": true,
    "id": "car-upholstery-cleaning-machine-24l-1200w-wet-dry-vacuum-cle",
    "image": "https://f.nooncdn.com/p/pzsku/ZAF8BC639A24C5D9C6F7DZ/45/1755238880/e5f0b4ef-ab90-4502-918d-fad28eea82f3.jpg",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "name": "مكنسة سيارة HPW1200 — 1200 وات • 24 لتر",
    "old_price": 9664,
    "retailers": [
@@ -16202,7 +16203,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/car-upholstery-cleaning-machine-24l-1200w-wet-dry-vacuum-cleaner-model-hpw1200-24/ZAF8BC639A24C5D9C6F7DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-12",
      "old_price": 9664,
      "price": 8403,
      "stale": false,
@@ -16219,14 +16220,14 @@
    "drop": true,
    "id": "rear-mirror-camera-1080p-full-hd-smart-rearview-mirror-for-c",
    "image": "https://f.nooncdn.com/p/pzsku/Z3481DF5B31E2504995D4Z/45/_/1695818966/ff188fc4-0250-401a-9e48-60230acc3cac.jpg",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "name": "داش كام — رؤية ليلية",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/rear-mirror-camera-1080p-full-hd-smart-rearview-mirror-for-cars-trucks-front-and-rear-view-dual-cameras-night-vision-parking-assistance/Z3481DF5B31E2504995D4Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-12",
      "price": 1078,
      "stale": false,
      "store": "noon",
@@ -16236,7 +16237,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/oka-dash-cam-car-recorder-1080-hd-night-vision-infrared-sensor/ZB6059188FD6C02174675Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-07",
+     "last_checked": "2026-12-12",
      "old_price": 6000,
      "price": 5700,
      "stale": false,
@@ -16250,45 +16251,22 @@
   },
   {
    "category": "car",
-   "drop": true,
+   "drop": false,
    "id": "dash-cam-vehicle-dvr-video-recorder-4-cameras-for-cars-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZB7882EC45805CD7DABD8Z/45/_/1795647180/4966494c-c9af-441a-9f78-55f373b44baf.jpg",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "name": "داش كام — أسود • رؤية ليلية",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/dash-cam-vehicle-dvr-video-recorder-4-cameras-for-cars-black-box-front-rear-internal-night-vision-loop-recording/ZB7882EC45805CD7DABD8Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-09",
+     "in_stock": false,
+     "last_checked": "2026-12-12",
      "old_price": 3000,
      "price": 1750,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/dash-cam-vehicle-dvr-video-recorder-4-cameras-for-cars-black-box-front-rear-internal-night-vision-loop-recording/ZB7882EC45805CD7DABD8Z/p/"
-    }
-   ],
-   "spec": "إكسسوارات سيارات",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 1,999 لـ 1,750 — وفّرت 249 جنيه"
-  },
-  {
-   "category": "car",
-   "drop": false,
-   "id": "4-channel-car-dash-cam-with-3-built-in-cameras-separate-rear",
-   "image": "https://f.nooncdn.com/p/pzsku/Z9AA8CCE8547CF602BFE2Z/45/_/1792686953/09471345-1cfa-4615-a773-17267228545b.jpg",
-   "last_checked": "2026-12-10",
-   "name": "داش كام — أسود",
-   "retailers": [
-    {
-     "affiliate_url": "https://www.noon.com/egypt-en/4-channel-car-dash-cam-with-3-built-in-cameras-separate-rear-camera-full-hd-1080p-recording-integrated-display-suction-mount-black/Z9AA8CCE8547CF602BFE2Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "deep_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-09",
-     "price": 2066,
-     "stale": false,
-     "store": "noon",
-     "url": "https://www.noon.com/egypt-en/4-channel-car-dash-cam-with-3-built-in-cameras-separate-rear-camera-full-hd-1080p-recording-integrated-display-suction-mount-black/Z9AA8CCE8547CF602BFE2Z/p/"
     }
    ],
    "spec": "إكسسوارات سيارات",
@@ -16298,16 +16276,39 @@
   {
    "category": "car",
    "drop": false,
+   "id": "4-channel-car-dash-cam-with-3-built-in-cameras-separate-rear",
+   "image": "https://f.nooncdn.com/p/pzsku/Z9AA8CCE8547CF602BFE2Z/45/_/1792686953/09471345-1cfa-4615-a773-17267228545b.jpg",
+   "last_checked": "2026-12-12",
+   "name": "داش كام — أسود",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-en/4-channel-car-dash-cam-with-3-built-in-cameras-separate-rear-camera-full-hd-1080p-recording-integrated-display-suction-mount-black/Z9AA8CCE8547CF602BFE2Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-12",
+     "price": 2450,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/4-channel-car-dash-cam-with-3-built-in-cameras-separate-rear-camera-full-hd-1080p-recording-integrated-display-suction-mount-black/Z9AA8CCE8547CF602BFE2Z/p/"
+    }
+   ],
+   "spec": "إكسسوارات سيارات",
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 2,066 لـ 2,450 — استنى نزول"
+  },
+  {
+   "category": "car",
+   "drop": false,
    "id": "mz-01-smart-dash-cam-for-safe-driving",
    "image": "https://f.nooncdn.com/p/pzsku/Z7A06FBAA2B1D86239335Z/45/_/1795007967/f63a7168-3d3d-4842-ae86-9518b79f3d0f.jpg",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "name": "داش كام MZ-01",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/mz-01-smart-dash-cam-for-safe-driving/Z7A06FBAA2B1D86239335Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-09",
+     "last_checked": "2026-12-12",
      "old_price": 2999,
      "price": 2590,
      "stale": false,
