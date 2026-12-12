@@ -19765,7 +19765,7 @@
      "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-12",
-     "price": 16500,
+     "price": 16499.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x7e-plus-dual-sim-5g-6gb-ram-128gb-velvet-black-middle-east-version/N70389195V/p/?o=e44e72cf64c39a9b"
@@ -19788,7 +19788,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 4500,
-     "price": 3027,
+     "price": 3100,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/infinix-gt-watch-5-pro-smartwatch-silver-case-with-blue-silicone-strap-and-extra-nylon-strap-silver-135255033.html"
@@ -19806,7 +19806,7 @@
    ],
    "spec": "شاشة AMOLED 1.43 بوصة • مكالمات بلوتوث • تتبع GPS متعدد • مقاومة 5ATM • بطارية 460 مللي أمبير • حزام سيليكون + حزام نايلون إضافي",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 3,027 جنيه",
+   "verdict_reason": "جوميا أرخص سعر حالي 3,100 جنيه",
    "last_checked": "2026-12-12"
   },
   {
@@ -19822,7 +19822,7 @@
      "delivery": "17-23 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 720.62,
      "price": 92.69,
      "stale": false,
@@ -19832,7 +19832,8 @@
    ],
    "spec": "شاشة 2.0 بوصة AMOLED لمس كامل • دقة 302×385 • بطارية +450mAh • بلوتوث 5.3 • موديل ET571",
    "verdict": "buy",
-   "verdict_reason": "علي إكسبريس أرخص سعر حالي 92.69 جنيه"
+   "verdict_reason": "علي إكسبريس أرخص سعر حالي 92.69 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "watches",
