@@ -241,7 +241,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 18099,
      "stale": false,
      "store": "jumia",
@@ -260,7 +260,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/?o=fe1244a5601ce9cb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 16949,
      "stale": false,
      "store": "noon",
@@ -270,11 +270,11 @@
    "spec": "بطارية كبيرة • مقاومة الماء والغبار",
    "verdict": "buy",
    "verdict_reason": "أقل سعر حالي على نون 16,949 جنيه.",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "honor-x8d",
    "image": "https://img.cartimex.com/v2/upload/HONOR-X8D-512-BK%20gr.jpg",
    "name": "هونر X8d — 8 جيجا رام + 256 جيجا",
@@ -283,7 +283,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": false,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 13737,
      "stale": false,
      "store": "jumia",
@@ -293,17 +293,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?o=e0a7f856414fd16d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 18824,
+     "last_checked": "2026-12-13",
+     "price": 19999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?o=e0a7f856414fd16d"
     }
    ],
    "spec": "نسخة 4G • شاشة 120 هرتز",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 18,908 لـ 18,824 — وفّرت 84 جنيه",
-   "last_checked": "2026-12-12"
+   "verdict": "wait",
+   "verdict_reason": "طلع من 18,824 لـ 19,999 جنيه على نون — استنى",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
@@ -317,7 +317,7 @@
      "affiliate_url": "https://jmia.io/nEtIgGC",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 14388,
      "stale": false,
      "store": "jumia",
@@ -335,7 +335,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-black-middle-east-version/N70437687V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 17199,
      "price": 14418,
      "stale": false,
@@ -346,7 +346,7 @@
    "spec": "أرخص 5G في القايمة • بطارية 5,160 مللي أمبير",
    "verdict": "buy",
    "verdict_reason": "نزل من 14,418 لـ 14,388 — وفّرت 30 جنيه",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
@@ -368,7 +368,7 @@
      "affiliate_url": "https://jmia.io/ggnaPN3",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 22000,
      "stale": false,
      "store": "jumia",
@@ -378,7 +378,7 @@
    "spec": "كاميرا 200 ميجا • شاشة أموليد منحنية",
    "verdict": "buy",
    "verdict_reason": "أقل سعر حالي على جوميا 22,000",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
@@ -392,7 +392,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a36-5g-dual-sim-awesome-black-8gb-ram-256gb-middle-east-version/N70158922V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 27999,
      "price": 20999,
      "stale": false,
@@ -412,8 +412,8 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 22850,
+     "last_checked": "2026-12-13",
+     "price": 22455,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/samsung-galaxy-a36-dual-sim-5g-8gb-256gb-awesome-black-135124284.html"
@@ -422,7 +422,7 @@
    "spec": "بطارية 5,000 • تحديثات نظام 6 سنين",
    "verdict": "wait",
    "verdict_reason": "نون أرخص سعر حالي 20,999 جنيه",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "big",
@@ -443,7 +443,7 @@
     {
      "affiliate_url": null,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 10499,
      "stale": false,
      "store": "raneen",
@@ -453,7 +453,7 @@
    "spec": "نصف أمان + مروحة • ستانلس ستيل",
    "verdict": "buy",
    "verdict_reason": "أقل سعر متاح على رنين 10,499 جنيه.",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "big",
