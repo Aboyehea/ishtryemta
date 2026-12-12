@@ -1497,6 +1497,10 @@
   {
    "date": "2026-12-09",
    "lowest": 2660
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 2660
   }
  ],
  "bipow-2-power-bank-20000mah-20w": [
@@ -2253,6 +2257,10 @@
   {
    "date": "2026-12-05",
    "lowest": 1726
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 1726
   }
  ],
  "cordless-drill-with-2-batteries-from-total-tools-green": [
@@ -2262,6 +2270,10 @@
   },
   {
    "date": "2026-12-09",
+   "lowest": 1311
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 1311
   }
  ],
@@ -5790,6 +5802,10 @@
  "lithium-ion-compact-brushless-impact-drill-20-v-speeds": [
   {
    "date": "2026-12-05",
+   "lowest": 1975
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 1975
   }
  ],
@@ -9901,6 +9917,10 @@
   {
    "date": "2026-12-05",
    "lowest": 2222
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 2222
   }
  ],
  "total-166-piece-power-tool-hand-tool-set-with-20v-cordless-i": [
@@ -9932,6 +9952,10 @@
  "total-cordless-drill-12v-20n-tdli12206": [
   {
    "date": "2026-12-05",
+   "lowest": 1132
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 1132
   }
  ],
