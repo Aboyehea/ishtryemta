@@ -1593,6 +1593,10 @@
   {
    "date": "2026-12-10",
    "lowest": 3599
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 3599
   }
  ],
  "boom-go-3i-portable-bluetooth-speaker-by-anker-2": [
@@ -1606,7 +1610,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 3740
+   "lowest": 3740.15
   }
  ],
  "bosch-gas-cooker-5-burners-90-cm-stainless-steel": [
@@ -3432,7 +3436,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 1991
+   "lowest": 1991.45
   }
  ],
  "grand-court-base-3-0-shoes": [
@@ -8725,6 +8729,10 @@
   {
    "date": "2026-12-05",
    "lowest": 3699
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 3699
   }
  ],
  "soundcore-by-anker-q20i-hybrid-active-noise": [
@@ -8894,6 +8902,10 @@
   },
   {
    "date": "2026-12-06",
+   "lowest": 1399
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 1399
   }
  ],

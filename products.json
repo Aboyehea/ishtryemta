@@ -12058,7 +12058,7 @@
   },
   {
    "category": "audio",
-   "drop": true,
+   "drop": false,
    "id": "go4-portable-waterproof-speaker-multicolor",
    "image": "https://f.nooncdn.com/p/pzsku/ZE5ACA9CE4D3F2E744C3DZ/45/_/1779705889/ad75af2e-cf4f-4711-b972-d511e89ea0f9.jpg",
    "last_checked": "2026-12-12",
@@ -12070,7 +12070,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 3200,
-     "price": 1991,
+     "price": 1991.45,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/go4-portable-waterproof-speaker-multicolor/N70056568V/p/"
@@ -12078,7 +12078,7 @@
    ],
    "spec": "سماعة محمولة • مقاومة للماء • متعدد الألوان",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,991.45 لـ 1,991 — وفّرت 0.45 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 1,991.45 جنيه."
   },
   {
    "category": "audio",
@@ -12152,7 +12152,7 @@
   },
   {
    "category": "audio",
-   "drop": true,
+   "drop": false,
    "id": "boom-go-3i-portable-bluetooth-speaker-by-anker-2",
    "image": "https://f.nooncdn.com/p/pzsku/ZC6B3424FB5E7B67D8DCCZ/45/_/1780466874/d68d20fa-83d0-4634-9f4c-5fa97d9d84f6.jpg",
    "last_checked": "2026-12-12",
@@ -12164,7 +12164,7 @@
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 7999,
-     "price": 3740,
+     "price": 3740.15,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/boom-go-3i-portable-bluetooth-speaker-by-anker-24h-playtime-15w-punchy-sound-emergency-power-bank-powerful-bassup-2-0-bluetooth-6-0-ip68-waterproof-for-hiking-cycling-camping-black/N70356814V/p/"
@@ -12172,7 +12172,7 @@
    ],
    "spec": "سماعة بلوتوث محمولة • 24 ساعة تشغيل • 15 وات • IP68 • أسود",
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,740.15 لـ 3,740 — وفّرت 0.15 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 3,740.15 جنيه."
   },
   {
    "category": "audio",
