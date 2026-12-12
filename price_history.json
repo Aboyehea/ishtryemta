@@ -1765,6 +1765,10 @@
   {
    "date": "2026-12-08",
    "lowest": 151.81
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 151.81
   }
  ],
  "carrier-ac-1-5hp-m1sct-12crn-q8": [
@@ -5927,6 +5931,10 @@
   {
    "date": "2026-12-10",
    "lowest": 3512
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 3512
   }
  ],
  "men-stainless-steel-analog-wrist-watch-mtp-v005d": [
@@ -8987,6 +8995,10 @@
   {
    "date": "2026-12-05",
    "lowest": 6025
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 6025
   }
  ],
  "stainless-steel-analog-watch-mtp-v005d-7b4udf": [
@@ -9012,6 +9024,10 @@
  "stainless-steel-analog-wrist-watch-mtp-vd01d-2": [
   {
    "date": "2026-12-05",
+   "lowest": 3520
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 3520
   }
  ],
@@ -10143,6 +10159,10 @@
   {
    "date": "2026-12-05",
    "lowest": 2928
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 2928
   }
  ],
  "women-stainless-steel-analog-watch-ltp-v004d": [
@@ -10158,6 +10178,10 @@
  "women-water-resistant-analog-watch-ltp-1335d-7avdf": [
   {
    "date": "2026-12-05",
+   "lowest": 2928
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 2928
   }
  ],
