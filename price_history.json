@@ -4717,6 +4717,10 @@
   {
    "date": "2026-12-05",
    "lowest": 24999
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 24999
   }
  ],
  "imou-cell-3c-2k-security-camera-3mp-wi-fi-battery-camera-all": [
@@ -6176,7 +6180,7 @@
   },
   {
    "date": "2026-12-12",
-   "lowest": 27671
+   "lowest": 27670.65
   }
  ],
  "matepad-11-5-2025-violet-papermatte-edition-8gb-ram-256gb-wi": [
@@ -6188,6 +6192,10 @@
  "matepad-se-11-inch-tablet-nebula-gray-4gb-ram-128gb-wifi-mid": [
   {
    "date": "2026-12-05",
+   "lowest": 13500
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 13500
   }
  ],
@@ -7122,6 +7130,10 @@
   },
   {
    "date": "2026-12-06",
+   "lowest": 14333
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 14333
   }
  ],
