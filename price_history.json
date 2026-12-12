@@ -639,6 +639,10 @@
   {
    "date": "2026-12-05",
    "lowest": 5199
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 5199
   }
  ],
  "ae-ajazz-nk61": [
@@ -3360,6 +3364,10 @@
  "front-camera-of-the-car-recording-and-viewing": [
   {
    "date": "2026-12-05",
+   "lowest": 2901
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 2901
   }
  ],
@@ -6330,6 +6338,10 @@
  "mz-01-smart-dash-cam-for-safe-driving": [
   {
    "date": "2026-12-05",
+   "lowest": 2590
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 2590
   }
  ],
