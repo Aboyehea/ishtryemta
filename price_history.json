@@ -4035,6 +4035,10 @@
   {
    "date": "2026-12-05",
    "lowest": 10199.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 10199
   }
  ],
  "infinix-hot-70": [
@@ -4059,18 +4063,30 @@
   {
    "date": "2026-12-05",
    "lowest": 11499.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 11499
   }
  ],
  "infinix-hot-70-4g-8gb-128gb-black": [
   {
    "date": "2026-12-05",
    "lowest": 9799.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 9799
   }
  ],
  "infinix-hot-70-4g-8gb-128gb-silver": [
   {
    "date": "2026-12-05",
    "lowest": 9799.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 9799
   }
  ],
  "infinix-note-50s": [
@@ -4119,6 +4135,10 @@
   {
    "date": "2026-12-10",
    "lowest": 15150
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 14699
   }
  ],
  "infinix-smart-20-4g-4gb-128gb-black": [
@@ -4131,6 +4151,10 @@
   {
    "date": "2026-12-05",
    "lowest": 8499.0
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 8499
   }
  ],
  "infinix-smart-20-4g-8gb-128gb-black": [
