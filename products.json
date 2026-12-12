@@ -728,8 +728,8 @@
     {
      "affiliate_url": "https://jmia.io/GGbYAes",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-11",
+     "in_stock": false,
+     "last_checked": "2026-12-12",
      "price": 4950,
      "stale": false,
      "store": "jumia",
@@ -739,7 +739,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/olympic-electric-hero-turbo-digital-electric-water-heater-50-liters-white-945105437/Z431F3AB03709D9DE5B84Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 4800,
      "stale": false,
      "store": "noon",
@@ -748,7 +748,8 @@
    ],
    "spec": "شاشة رقمية • 1500 وات • تسخين سريع",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر حالي 4,800 على نون"
+   "verdict_reason": "أقل سعر حالي 4,800 على نون",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "screens",
@@ -770,7 +771,7 @@
      "affiliate_url": "https://jmia.io/HQUt4ju",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 14999.0,
      "stale": false,
      "store": "jumia",
@@ -780,7 +781,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/43-inch-smart-tv-fhd-ua43f6000-hdr-ots-lite-sound-wifi-60hz-tizen-os-adaptive-sound-knox-security-model-2025-ua43f6000f-ua43f6000fuxsa-black/N70166003V/p/?o=cc619f882866308b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "old_price": 32500,
      "price": 15299,
      "stale": false,
@@ -790,7 +791,8 @@
    ],
    "spec": "سمارت • ريسيفر داخلي • موديل 2025",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 15,299 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 15,299 جنيه.",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "screens",
@@ -803,7 +805,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/vacuum-cleaner-2000w-6-0-l-2000-0-w-mc-cg713-red-black-silver/N20710821A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 9028,
      "stale": false,
      "store": "noon",
@@ -813,7 +815,7 @@
      "affiliate_url": "https://jmia.io/v9lq9fH",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 9499,
      "stale": false,
      "store": "jumia",
@@ -831,7 +833,8 @@
    ],
    "spec": "بكيس غبار 6 لتر • فلتر HEPA • أنبوب تلسكوبي",
    "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 9,028 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 9,028 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "watches",
@@ -844,7 +847,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/men-water-resistant-digital-watch-f-91w-1dg-black/N11816053A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 1595,
      "stale": false,
      "store": "noon",
@@ -854,7 +857,7 @@
      "affiliate_url": "https://jmia.io/RN58Hnx",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 1595,
      "stale": false,
      "store": "jumia",
@@ -863,7 +866,8 @@
    ],
    "spec": "كوارتز • حزام راتنج • مقاومة للماء • كيس 38.2 مم",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 1,196.95 لـ 1,595 — استنى نزول"
+   "verdict_reason": "السعر طلع من 1,196.95 لـ 1,595 — استنى نزول",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "watches",
@@ -876,7 +880,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/men-rubber-digital-watch-ae-1500wh-1avdf/N49497117A/p/?o=b5142b2eb42763ee&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 3105,
      "stale": false,
      "store": "noon",
@@ -885,7 +889,7 @@
     {
      "affiliate_url": null,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 3149,
      "stale": false,
      "store": "raneen",
@@ -894,7 +898,8 @@
    ],
    "spec": "كوارتز • حزام مطاطي • مقاومة للماء 100 متر • بطارية 10 سنوات • كيس 54 مم",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 2,221 لـ 3,105 — استنى نزول"
+   "verdict_reason": "السعر طلع من 2,221 لـ 3,105 — استنى نزول",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "watches",
@@ -906,7 +911,7 @@
     {
      "affiliate_url": null,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-12",
      "price": 1919,
      "stale": false,
      "store": "raneen",
@@ -925,7 +930,8 @@
    ],
    "spec": "كوارتز • حزام جلد بني • ميناء ذهبي • كيس 38 مم • مقاومة للماء",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على رنين 1,919 جنيه"
+   "verdict_reason": "أقل سعر متاح على رنين 1,919 جنيه",
+   "last_checked": "2026-12-12"
   },
   {
    "category": "shoes",
