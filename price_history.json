@@ -29,6 +29,10 @@
   {
    "date": "2026-12-11",
    "lowest": 675
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 675
   }
  ],
  "10000-mah-anker-zolo-power-bank-10-000mah-22-5w-max-portable": [
@@ -83,6 +87,10 @@
   {
    "date": "2026-12-11",
    "lowest": 575
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 548
   }
  ],
  "10000-mah-jr-pbf20-25w-digital-fast-charge-mobile-powerbank": [
@@ -98,6 +106,10 @@
  "10000-mah-kigo-power-bank-portable-charger-simultaneous-char": [
   {
    "date": "2026-12-05",
+   "lowest": 499
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 499
   }
  ],
@@ -117,6 +129,10 @@
   {
    "date": "2026-12-09",
    "lowest": 649
+  },
+  {
+   "date": "2026-12-12",
+   "lowest": 649
   }
  ],
  "10000-mah-power-bank-10-000mah-20w-pd-usb-c-22-5w-usb-a-port": [
@@ -130,6 +146,10 @@
   },
   {
    "date": "2026-12-09",
+   "lowest": 799
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 799
   }
  ],
@@ -168,6 +188,10 @@
   },
   {
    "date": "2026-12-09",
+   "lowest": 3199
+  },
+  {
+   "date": "2026-12-12",
    "lowest": 3199
   }
  ],
