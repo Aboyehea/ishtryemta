@@ -18754,14 +18754,14 @@
    "drop": true,
    "id": "10000-mah-pbf12-pro-led-fast-charging-power-bank-10000mah-22",
    "image": "https://f.nooncdn.com/p/pzsku/Z7C968EB0D890CE8C1041Z/45/_/1793627696/dc07b21b-2cf0-4d78-907b-7635b62acccf.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "باور بانك PBF12 — أسود • 10000 مللي أمبير • 22.5 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/10000-mah-pbf12-pro-led-fast-charging-power-bank-10000mah-22-5w-super-fast-portable-charger-ultra-slim-lightweight-battery-pack-3-device-charging-usb-c-pd-input-output-low-current-mode-for-earbuds-smartwatches-safe-charging-for-iphone-samsung-galaxy-/N70088280V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "old_price": 705,
      "price": 649,
      "stale": false,
@@ -18775,10 +18775,10 @@
   },
   {
    "category": "power-banks",
-   "drop": true,
+   "drop": false,
    "id": "10000-mah-power-bank-10-000mah-20w-pd-usb-c-22-5w-usb-a-port",
    "image": "https://f.nooncdn.com/p/pzsku/ZBFF7D399CD007360CC78Z/45/_/1790680687/2059c44f-9933-4d91-aeac-efccb6a980fa.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "باور بانك — رمادي • 10000 مللي أمبير • 20 وات",
    "old_price": 1599,
    "retailers": [
@@ -18786,46 +18786,48 @@
      "affiliate_url": "https://www.noon.com/egypt-en/10000-mah-power-bank-10-000mah-20w-pd-usb-c-22-5w-usb-a-portable-charger-usb-c-in-and-out-fast-charging-battery-pack-slim-mini-travel-essential-phone-power-bank-for-iphone-17-16-15-series-ipad-macbook-air-galaxy-gray/N70543630V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 799,
+     "last_checked": "2026-12-14",
+     "price": 875,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/10000-mah-power-bank-10-000mah-20w-pd-usb-c-22-5w-usb-a-portable-charger-usb-c-in-and-out-fast-charging-battery-pack-slim-mini-travel-essential-phone-power-bank-for-iphone-17-16-15-series-ipad-macbook-air-galaxy-gray/N70543630V/p/"
+     "url": "https://www.noon.com/egypt-en/10000-mah-power-bank-10-000mah-20w-pd-usb-c-22-5w-usb-a-portable-charger-usb-c-in-and-out-fast-charging-battery-pack-slim-mini-travel-essential-phone-power-bank-for-iphone-17-16-15-series-ipad-macbook-air-galaxy-gray/N70543630V/p/",
+     "old_price": 1599
     }
    ],
    "spec": "شحن محمول",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 875 لـ 799 — وفّرت 76 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "طلع من 799 لـ 875 — استنى لحد ما ينزل تاني"
   },
   {
    "category": "power-banks",
    "drop": true,
    "id": "10000-mah-joyroom-jr-pbf17-pd-22-5w-fast-charging-10000mah-h",
    "image": "https://f.nooncdn.com/p/pzsku/ZE784B63B0ED3CAC313D6Z/45/_/1779721219/093e7978-6c11-4df4-881b-03956386c316.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "باور بانك جوي روم JR-PBF17 — أسود • 10000 مللي أمبير • 22.5 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/10000-mah-joyroom-jr-pbf17-pd-22-5w-fast-charging-10000mah-high-capacity-power-bank-with-type-c-cable-black/N70214378V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 920.9,
+     "last_checked": "2026-12-14",
+     "price": 916.6,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/10000-mah-joyroom-jr-pbf17-pd-22-5w-fast-charging-10000mah-high-capacity-power-bank-with-type-c-cable-black/N70214378V/p/"
+     "url": "https://www.noon.com/egypt-en/10000-mah-joyroom-jr-pbf17-pd-22-5w-fast-charging-10000mah-high-capacity-power-bank-with-type-c-cable-black/N70214378V/p/",
+     "old_price": 1095
     }
    ],
    "spec": "JR-PBF17",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,083.25 لـ 920.9 — وفّرت 162.35 جنيه"
+   "verdict_reason": "نزل من 920.9 لـ 916.6 — وفّرت 4.3 جنيه"
   },
   {
    "category": "power-banks",
    "drop": true,
    "id": "10000-mah-anker-zolo-power-bank-10-000mah-22-5w-max-portable",
    "image": "https://f.nooncdn.com/p/pzsku/Z7D7B8C0F265CFA7D74FAZ/45/_/1793791052/80430045-1242-4736-a8fa-923d06a6b619.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "باور بانك أنكر — أسود • 10000 مللي أمبير • 22.5 وات",
    "old_price": 1111,
    "retailers": [
@@ -18833,7 +18835,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/10000-mah-anker-zolo-power-bank-10-000mah-22-5w-max-portable-charger-usb-c-in-and-out-fast-charging-battery-pack-slim-travel-essential-phone-power-bank-for-iphone-17-16-15-series-ipad-macbook-air-galaxy-and-more-black/N70257504V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "price": 998.95,
      "stale": false,
      "store": "noon",
