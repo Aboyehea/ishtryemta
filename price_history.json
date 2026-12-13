@@ -5417,6 +5417,10 @@
   {
    "date": "2026-12-12",
    "lowest": 111999
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 111999
   }
  ],
  "iphone-17-5g-256gb-black-nano-esim": [
@@ -5469,6 +5473,10 @@
   {
    "date": "2026-12-12",
    "lowest": 72476
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 72476.25
   }
  ],
  "iphone-17-5g-256gb-lavender-esim-only": [
@@ -5490,6 +5498,10 @@
   },
   {
    "date": "2026-12-12",
+   "lowest": 75000
+  },
+  {
+   "date": "2026-12-13",
    "lowest": 75000
   }
  ],
@@ -5517,6 +5529,10 @@
   {
    "date": "2026-12-12",
    "lowest": 72770
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 72769.95
   }
  ],
  "iphone-17-pro-max-5g-256gb-blue-esim-only": [
@@ -5557,6 +5573,10 @@
   {
    "date": "2026-12-12",
    "lowest": 94799.0
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 94850
   }
  ],
  "iphone-17-pro-max-5g-256gb-silver-esim-only": [
@@ -5607,6 +5627,10 @@
   {
    "date": "2026-12-12",
    "lowest": 99000
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 111998.95
   }
  ],
  "irrigation-connectors-set-5-pcs-1-2-inch-thhcs05122": [
