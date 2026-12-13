@@ -1451,6 +1451,10 @@
   {
    "date": "2026-12-12",
    "lowest": 5890
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 5899
   }
  ],
  "ariston-water-heater-10-liter-natural-gas-with": [
@@ -1473,6 +1477,10 @@
   {
    "date": "2026-12-12",
    "lowest": 6317.9
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 6299.95
   }
  ],
  "asus-rog-strix-g16-g614ph-ryzen-9-8940hx-16gb-512gb": [
@@ -3425,6 +3433,10 @@
   {
    "date": "2026-12-12",
    "lowest": 4699
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 4699
   }
  ],
  "electric-water-heater-relax-30-liter-ewh-relax": [
@@ -5158,6 +5170,10 @@
   },
   {
    "date": "2026-12-12",
+   "lowest": 7498.95
+  },
+  {
+   "date": "2026-12-13",
    "lowest": 7498.95
   }
  ],
