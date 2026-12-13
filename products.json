@@ -426,7 +426,7 @@
   },
   {
    "category": "big",
-   "drop": true,
+   "drop": false,
    "id": "unionair-cooker-max11",
    "image": "https://media.btech.com/catalogs/9/a/b/c/9abc2c57266a61fac697471f9aefdc9e176aaa83_unionaire_gas_cookers_5_burners_2_.jpg",
    "last_checked": "2026-12-13",
@@ -452,8 +452,8 @@
     }
    ],
    "spec": "نصف أمان + مروحة • ستانلس ستيل",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على رنين 10,499 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "مفيش سعر متتبع متوفر حاليًا — استنى لما يتوفر سعر نقدر نتحقق منه"
   },
   {
    "category": "big",
@@ -489,7 +489,7 @@
   },
   {
    "category": "big",
-   "drop": true,
+   "drop": false,
    "id": "unionair-fridge-440",
    "image": "https://elghazawy.b-cdn.net/198525/1-1_wedty3eyb3k2m2il.webp",
    "last_checked": "2026-12-13",
@@ -516,8 +516,8 @@
     }
    ],
    "spec": "ديجيتال • موتور انفرتر • 2 باب",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 20,999 لـ 20,699 — وفّرت 300 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "مفيش سعر متتبع متوفر حاليًا — استنى لما يتوفر سعر نقدر نتحقق منه"
   },
   {
    "category": "big",
@@ -935,8 +935,8 @@
     }
    ],
    "spec": "كوارتز • حزام جلد بني • ميناء ذهبي • كيس 38 مم • مقاومة للماء",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على رنين 1,919 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "مفيش سعر متتبع متوفر حاليًا — استنى لما يتوفر سعر نقدر نتحقق منه"
   },
   {
    "category": "shoes",
@@ -4620,7 +4620,7 @@
    ],
    "spec": "ديجيتال • بطارية 7 سنوات • مقاومة للماء 50 متر • 44.4 مم",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 1,472 لـ 2,150 على نون، وأرخص سعر حالي رنين 2,079 جنيه — استنى نزول"
+   "verdict_reason": "السعر طلع من 1,472 لـ 2,150 على نون — استنى نزول"
   },
   {
    "category": "watches",
@@ -18307,14 +18307,14 @@
    "drop": true,
    "id": "glass-kettle-heating-double-wall-wrap-protection-premium-sta",
    "image": "https://f.nooncdn.com/p/pzsku/Z7023268047889663C51AZ/45/_/1779705237/261ec935-11bf-4387-8df8-8c995bc7c81d.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "غلاية GK220-B5 — أزرق • 2200 وات • 1.7 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/glass-kettle-heating-double-wall-wrap-protection-premium-stainless-steel-finish-blue-led-illumination-360-cordless-base-easy-pour-1-7-l-2200-w-gk220-b5-silver/N70009074V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "price": 2199.95,
      "stale": false,
      "store": "noon",
@@ -18330,7 +18330,7 @@
    "drop": false,
    "id": "1-7l-kettle-2200w-stainless-steel-case-1-7-l-2200-w-wk1500-b",
    "image": "https://f.nooncdn.com/p/pzsku/Z2B005DB57054066449BEZ/45/_/1779704837/08daa0bf-1f58-4aad-afdf-34e6645290fb.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "غلاية WK1500 — أسود • 2200 وات • 1.7 لتر",
    "old_price": 4999,
    "retailers": [
@@ -18338,7 +18338,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/1-7l-kettle-2200w-stainless-steel-case-1-7-l-2200-w-wk1500-black-silver/N70196136V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "price": 3549,
      "stale": false,
      "store": "noon",
@@ -18354,7 +18354,7 @@
    "drop": false,
    "id": "electric-kettle-1-7-l-2200-w-wk300-red-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZFCF7F61BA064ACCB6F94Z/45/_/1779705874/eb776167-2c60-4128-86d3-abcdf8527cd6.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "غلاية WK300 — أسود • 2200 وات • 1.7 لتر",
    "old_price": 3900,
    "retailers": [
@@ -18362,7 +18362,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/electric-kettle-1-7-l-2200-w-wk300-red-black/N20428114A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "old_price": 3900,
      "price": 3600,
      "stale": false,
@@ -18379,7 +18379,7 @@
    "drop": true,
    "id": "20000-mah-kigo-power-bank-portable-charger-simultaneous-char",
    "image": "https://f.nooncdn.com/p/pzsku/Z4A5F7432405D4F710C9EZ/45/_/1790172174/4e5ceb8a-3529-4096-8b76-13ce818452d6.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "باور بانك كيجو — أسود • 20000 مللي أمبير",
    "old_price": 1999,
    "retailers": [
@@ -18387,7 +18387,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-kigo-power-bank-portable-charger-simultaneous-charging-for-smartphones-tablets-gaming-devices-bluetooth-more-compact-travel-friendly-design-for-on-the-go-power-anywhere-black/N43864681A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "old_price": 1999,
      "price": 849,
      "stale": false,
@@ -18404,7 +18404,7 @@
    "drop": true,
    "id": "20000-mah-ugreen-20000mah-20w-two-way-fast-charging-power-ba",
    "image": "https://f.nooncdn.com/p/pzsku/Z7649B4AB7D841D462C5EZ/45/1761032871/9a91e757-f210-408e-a91c-b157981c15c8.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "باور بانك يوجرين — رمادي • 20000 مللي أمبير • 20 وات",
    "old_price": 1899,
    "retailers": [
@@ -18412,7 +18412,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-ugreen-20000mah-20w-two-way-fast-charging-power-bank-grey/N70133647V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "old_price": 1899,
      "price": 999,
      "stale": false,
@@ -18429,14 +18429,14 @@
    "drop": false,
    "id": "20000-mah-power-bank-30w-2type-c-1-usb-a-battery-pack-fast-c",
    "image": "https://f.nooncdn.com/p/pzsku/ZCB7DCC009CD86B7779E7Z/45/_/1787047523/71fbc8ca-de6d-40ac-a0ba-ffa68c9714df.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "باور بانك — 20000 مللي أمبير • 30 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-power-bank-30w-2type-c-1-usb-a-battery-pack-fast-charging-portable-charger-safe-certificate-led-display-portable-size-compatible-with-iphone-18-pro-iphone-18-pro-max-iphone-duo-ipad-iphone-16-galaxy-s25-s24-ultra-airpods-20000mah-30w/N70193451V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "price": 1599,
      "stale": false,
      "store": "noon",

@@ -122,6 +122,8 @@ STORE_LABELS = {
     "amazon": "أمازون",
     "noon": "نون",
     "raneen": "رنين",
+    "sharafdg": "شرف دي جي",
+    "carrefour": "كارفور",
     "aliexpress": "علي إكسبريس",
 }
 
@@ -134,7 +136,9 @@ def is_tracked(r):
     when its buy link is tracked. Jumia: jmia.io deep link. Noon: UTM
     affiliate params. Amazon: ?tag=. AliExpress: Admitad rzekl.com link.
     Raneen / Sharaf DG / Carrefour have no
-    affiliate programme — the plain URL is the link.
+    affiliate programme — untracked, display-only («للعلم فقط»), never
+    a buy link, never the lowest price (fixed 2026-12-14: the old
+    bool(url) fallback gave them the lowest badge + buy button live).
     USER DECISION 2026-12-05 03:13: Amazon prices are UNVERIFIED — Amazon
     blocks every live check (bot wall / generic error page on all 13 entries,
     verified 03:11) — so Amazon rows are hidden from customers until a price
@@ -153,7 +157,7 @@ def is_tracked(r):
         return aff.startswith("https://rzekl.com/")
     if s == "amazon":
         return "tag=ishtryemta-20" in aff
-    return bool(r.get("url"))
+    return False
 
 def tracked_fresh(p):
     """Fresh in-stock rows with a tracked buy link — the only rows a
