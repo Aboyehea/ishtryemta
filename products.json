@@ -9257,7 +9257,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/43-nano-4k-uhd-ai-smart-tv-2026-nanocell-7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-lg-shield-43nu85cb6la-black/N70431094V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 17625.0,
      "stale": false,
      "store": "noon",
@@ -9266,7 +9266,8 @@
    ],
    "spec": "سمارت • نظام webOS • دقة 4K • HDR",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 17,625 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 17,625 جنيه.",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "screens",
@@ -9279,30 +9280,32 @@
      "affiliate_url": "https://www.noon.com/egypt-en/50-nano-4k-uhd-ai-smart-tv-2026-nanocell-a7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-geforce-now-lg-shield-50nu830b6la-afu-black/N72642764V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 20390.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/50-nano-4k-uhd-ai-smart-tv-2026-nanocell-a7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-geforce-now-lg-shield-50nu830b6la-afu-black/N72642764V/p/"
+     "url": "https://www.noon.com/egypt-en/50-nano-4k-uhd-ai-smart-tv-2026-nanocell-a7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-geforce-now-lg-shield-50nu830b6la-afu-black/N72642764V/p/",
+     "old_price": 22000
     }
    ],
    "spec": "سمارت • نظام webOS • دقة 4K • HDR",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 20,390 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 20,390 جنيه.",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "screens",
    "drop": false,
    "id": "lg-55inch-55nu830b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z6A6AE43FFDBA680E8B23Z/45/_/1795760318/6c7cc488-4f33-4d71-91f5-87a7c9fe7c2f.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-13",
    "name": "إل جي 55 بوصة نانو سيل 4K — 55NU830B (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-nano-4k-uhd-ai-smart-tv-2026-nanocell-a7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-geforce-now-lg-shield-55nu830b6la-afu-black/N72642765V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 22499.0,
      "stale": false,
      "store": "noon",
@@ -9318,14 +9321,14 @@
    "drop": false,
    "id": "lg-55inch-55nu850b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/ZE420AF503D500893F812Z/45/_/1780306805/808116f7-b812-4936-ab20-b44a5644d712.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-13",
    "name": "إل جي 55 بوصة نانو سيل 4K — 55NU850B (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-nano-nu850-4k-uhd-smart-tv-2026-nano-detail-enhancer-alpha-7-ai-processor-gen9-hdr10-ai-magic-remote-55nu850b6la-black/N70370403V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 25275.0,
      "stale": false,
      "store": "noon",
@@ -9341,14 +9344,14 @@
    "drop": false,
    "id": "lg-65inch-65nu830b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z50AB49B4F0F1E1F35782Z/45/_/1792584484/9f363e35-9bfd-4a9f-acba-324d4f2c29c7.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-13",
    "name": "إل جي 65 بوصة نانو سيل 4K — 65NU830B (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/65-nano-4k-uhd-ai-smart-tv-2026-nanocell-a7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-geforce-now-lg-shield-65nu830b6la-afu-black/N72642766V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 26299.0,
      "stale": false,
      "store": "noon",
@@ -9364,14 +9367,14 @@
    "drop": true,
    "id": "lg-65inch-65nu8e-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z7814254B058B254B9321Z/45/_/1791898105/f4c98c07-1575-498f-89b6-e14b428a4a90.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-13",
    "name": "إل جي 65 بوصة نانو سيل 4K — 65NU8E",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/65-inch-nano-4k-uhd-smart-tv-with-webos-65nu8e0b6la-black/N72138536V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 26750.0,
      "stale": false,
      "store": "noon",
@@ -21076,8 +21079,8 @@
      "url": "https://www.jumia.com.eg/ar/honor-600-lite-dual-sim-5g-8gb-256gb-velvet-black-135248432.html"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/600-lite-dual-sim-5g-velvet-black-8gb-ram-256gb-middle-east-version/N70306363V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
      "price": 24200,
@@ -21088,7 +21091,7 @@
    ],
    "spec": "شاشة 6.6 بوصة AMOLED 120Hz • معالج Dimensity 7100 Elite • كاميرا 108+5 ميجابكسل • بطارية 6520 مللي أمبير شحن 45 وات • مقاومة IP66 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 22,768 جنيه على جوميا — أقل من سعره المشطوب 27,321.60 جنيه، ونون بتبيعه بـ 24,200 جنيه، فاشتري من جوميا دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 24,200 جنيه"
   },
   {
    "category": "phones",
@@ -21110,8 +21113,8 @@
      "url": "https://www.jumia.com.eg/ar/samsung-galaxy-a27-dual-sim-5g-6gb-128gb-black-135241110.html"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-black-6gb-ram-128gb-middle-east-version/N70379502V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
      "price": 17500,
@@ -21122,7 +21125,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Snapdragon 6 Gen 3 • كاميرا 50+5+2 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 25 وات • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 16,300 جنيه على جوميا — أقل من سعره المشطوب 19,358.40 جنيه، ونون بتبيعه بـ 17,500 جنيه، فاشتري من جوميا دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 17,500 جنيه"
   },
   {
    "category": "phones",
@@ -21144,8 +21147,8 @@
      "url": "https://www.jumia.com.eg/ar/samsung-galaxy-a37-dual-sim-5g-8gb-256gb-awesome-gray-green-135188690.html?seller_product=1"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a37-dual-sim-awesome-graygreen-8gb-ram-256gb-5g-middle-east-version/N70320354V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
      "old_price": 25999,
@@ -21157,7 +21160,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Exynos 1480 • كاميرا 50+8+5 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 24,230 جنيه على جوميا — أقل من سعره المشطوب 29,076 جنيه، ونون بتبيعه بـ 24,499 جنيه، فاشتري من جوميا دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 24,499 جنيه"
   },
   {
    "category": "phones",
@@ -21179,8 +21182,8 @@
      "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-17-dual-sim-5g-6gb-256gb-black-135175152.html"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-black-middle-east-version/N70437687V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
      "old_price": 17199,
@@ -21192,7 +21195,7 @@
    ],
    "spec": "شاشة 6.9 بوصة IPS LCD 120Hz • معالج Snapdragon 4 Gen 5 • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير شحن 45 وات • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 14,388 جنيه على جوميا — أقل من سعره المشطوب 16,500 جنيه، ونون بتبيعه بـ 14,418 جنيه وباقي قطعة واحدة، فاشتري دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 14,418 جنيه"
   },
   {
    "category": "phones",
@@ -21214,8 +21217,8 @@
      "url": "https://www.jumia.com.eg/ar/samsung-galaxy-a08-dual-sim-4g-6gb-128gb-silver-135410136.html?seller_product=1"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a08-dual-sim-silver-6gb-ram-128gb-4g-middle-east-version/N70438870V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
      "old_price": 15199,
@@ -21227,7 +21230,7 @@
    ],
    "spec": "شاشة 6.7 بوصة PLS LCD 90Hz • معالج Helio G99 • كاميرا 50 ميجابكسل • بطارية 6000 مللي أمبير شحن 25 وات • مقاومة IP64 • أندرويد 17",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 12,575 جنيه على نون وباقي قطعة واحدة — أقل من سعره المشطوب 15,199 جنيه، وجوميا بتبيعه بـ 12,788 جنيه، فاشتري دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 12,575 جنيه"
   },
   {
    "category": "phones",
@@ -21249,8 +21252,8 @@
      "url": "https://www.jumia.com.eg/ar/vivo-y31d-dual-sim-4g-8gb-128gb-gold-135241132.html"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/vivo-y31d-dual-sim-gold-8gb-ram-128gb-4g-middle-east-version/N70305111V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
      "price": 16072.5,
@@ -21261,7 +21264,7 @@
    ],
    "spec": "شاشة 6.75 بوصة IPS LCD 120Hz • معالج Snapdragon 6s 4G Gen 2 • كاميرا 50 ميجابكسل • بطارية 7200 مللي أمبير شحن 44 وات • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 15,452 جنيه على جوميا — أقل من سعره المشطوب 18,542.40 جنيه، ونون بتبيعه بـ 16,072.50 جنيه وباقي قطعة واحدة، فاشتري من جوميا دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 16,072.5 جنيه"
   },
   {
    "category": "phones",
@@ -21283,8 +21286,8 @@
      "url": "https://www.jumia.com.eg/ar/samsung-s26-ultra-12gb-512gb-black-5g-dual-sim-134237295.html"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/galaxy-s26-ultra-dual-sim-black-12gb-ram-512gb-5g-middle-east-version/N70283859V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
      "price": 81201.65,
@@ -21295,7 +21298,7 @@
    ],
    "spec": "شاشة 6.9 بوصة Dynamic AMOLED 2X QHD+ 120Hz • معالج Snapdragon 8 Elite Gen 5 • كاميرا 200+50+50+10 ميجابكسل • بطارية 5000 مللي أمبير • قلم S Pen • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 81,201.65 جنيه على نون — وجوميا بتبيعه بـ 81,250 جنيه (المشطوب 90,740 جنيه)، فاشتري دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 81,201.65 جنيه"
   },
   {
    "category": "phones",
@@ -21317,8 +21320,8 @@
      "url": "https://www.jumia.com.eg/ar/600-lite-dual-sim-5g-8gb-128gb-desert-gold-honor-mpg3974937.html"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/600-lite-dual-sim-5g-desert-gold-8gb-ram-128gb-middle-east-version/N70314490V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
      "price": 20200,
@@ -21329,7 +21332,7 @@
    ],
    "spec": "شاشة 6.6 بوصة AMOLED 120Hz • معالج Dimensity 7100 Elite • كاميرا 108+5 ميجابكسل • بطارية 6520 مللي أمبير شحن 45 وات • مقاومة IP66 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 20,155 جنيه على جوميا — أقل من سعره المشطوب 24,186 جنيه، ونون بتبيعه بـ 20,200 جنيه، فاشتري من جوميا دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 20,200 جنيه"
   }
  ]
 }
