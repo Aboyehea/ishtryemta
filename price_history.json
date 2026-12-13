@@ -37,6 +37,10 @@
   {
    "date": "2026-12-12",
    "lowest": 675
+  },
+  {
+   "date": "2026-12-14",
+   "lowest": 680
   }
  ],
  "10000-mah-anker-zolo-power-bank-10-000mah-22-5w-max-portable": [
@@ -99,6 +103,10 @@
   {
    "date": "2026-12-12",
    "lowest": 548
+  },
+  {
+   "date": "2026-12-14",
+   "lowest": 572.25
   }
  ],
  "10000-mah-jr-pbf20-25w-digital-fast-charge-mobile-powerbank": [
@@ -122,6 +130,10 @@
   },
   {
    "date": "2026-12-12",
+   "lowest": 499
+  },
+  {
+   "date": "2026-12-14",
    "lowest": 499
   }
  ],
@@ -213,6 +225,10 @@
   {
    "date": "2026-12-12",
    "lowest": 3199
+  },
+  {
+   "date": "2026-12-14",
+   "lowest": 3445.9
   }
  ],
  "20000-mah-anker-zolo-power-bank-20-000mah-30w-max-fast-porta": [
@@ -299,6 +315,10 @@
   {
    "date": "2026-12-12",
    "lowest": 2899
+  },
+  {
+   "date": "2026-12-14",
+   "lowest": 2899
   }
  ],
  "20000-mah-power-bank-20-000-mah-87w-total-output-with-built": [
@@ -312,6 +332,10 @@
   },
   {
    "date": "2026-12-12",
+   "lowest": 3000
+  },
+  {
+   "date": "2026-12-14",
    "lowest": 3000
   }
  ],
