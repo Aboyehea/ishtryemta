@@ -4357,6 +4357,10 @@
   {
    "date": "2026-12-12",
    "lowest": 22999
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 22999
   }
  ],
  "haier-55inch-h55s80gux-4k": [
@@ -11453,6 +11457,10 @@
   {
    "date": "2026-12-08",
    "lowest": 22203
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 22203
   }
  ],
  "toshiba-fridge-gr-rt468we-dmn-49-338l-2": [
@@ -11465,6 +11473,10 @@
   {
    "date": "2026-12-05",
    "lowest": 19999.0
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 19999
   }
  ],
  "toshiba-fridge-gr-rt468we-pmn-49-338l": [
@@ -11491,12 +11503,20 @@
   {
    "date": "2026-12-12",
    "lowest": 19842.05
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 19842.05
   }
  ],
  "toshiba-fridge-gr-rt468we-pmn-57-338l": [
   {
    "date": "2026-12-05",
    "lowest": 19899.0
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 19899
   }
  ],
  "toshiba-fridge-gr-rt558we-pmn-57-411l": [
