@@ -160,10 +160,11 @@ a{color:var(--gold-strong)}
 .verdict .why{display:block;font-size:.88rem;font-weight:500;margin-top:2px}
 .checked{font-size:.78rem;color:var(--muted);margin-top:auto}
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0}
-/* Live results (Worker) + retailer fallback buttons — shown only while searching. */
+/* Live Noon results (Worker) — automatic, shown only when the catalog has zero hits. */
 .live-title{font-family:"Cairo",sans-serif;font-size:1.25rem;margin:6px 0 4px}
-.fallback-btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:6px 0 18px}
-.fallback-btns .chip{text-decoration:none}
+.live-loading{grid-column:1/-1;text-align:center;color:var(--muted);padding:34px 0;font-weight:700}
+.live-spinner{display:inline-block;width:22px;height:22px;border:3px solid var(--line);border-top-color:var(--gold);border-radius:50%;vertical-align:-6px;margin-inline-end:8px;animation:live-spin .8s linear infinite}
+@keyframes live-spin{to{transform:rotate(360deg)}}
 .crumb{font-size:.88rem;color:var(--muted);margin:0 0 6px}
 .crumb a{color:var(--gold-strong);text-decoration:none}
 .related{margin:0 0 30px}
@@ -203,7 +204,7 @@ footer p{margin:0}
   <img class="card-img" style="max-width:480px" src="https://f.nooncdn.com/p/pzsku/Z8A472A2C901F2D539927Z/45/_/1778748356/9770cdef-2e5d-475f-a6d7-518765b9074d.jpg" alt="" loading="lazy" />
   <div class="prices" style="max-width:640px"><div class="price-row"><span class="store"><a href="https://www.noon.com/egypt-en/mixer-mill-1000-w-blm45-240ss-clear/N53381073A/p/?utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">نون</a></span><span class="val">2,925 <small>جنيه</small><span class="badge-lowest">أقل سعر</span><a class="buy-btn" href="https://www.noon.com/egypt-en/mixer-mill-1000-w-blm45-240ss-clear/N53381073A/p/?utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">اشتري</a></span></div></div>
   <div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">نزل من 2,956 لـ 2,925 — وفّرت 31 جنيه</span></div>
-  <p class="checked">اتفحص يوم 5 ديسمبر 2026 • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>
+  <p class="checked">اتفحص يوم 12 ديسمبر 2026 • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>
   <section class="related">
     <h2>منتجات مشابهة</h2>
     <ul><li><a href="philips-airfryer-hd9270.html">قلاية فيليبس Essential XL — 6.2 لتر، HD9270</a><span>2000 وات • شاشة ديجيتال • تقنية RapidAir</span></li><li><a href="black-decker-airfryer-af350-b5.html">قلاية بلاك أند ديكر AF350-B5 — 4.5 لتر</a><span>1500 وات • 4.5 لتر / سلة 1.3 كجم • تحكم ميكانيكي • حرارة 80-200° • تايمر 30 دقيقة • تقنية Rapid Air • أسود</span></li><li><a href="braun-blender-jb-1023.html">خلاط براون PowerBlend JB-1023 — 600 وات 1.2 لتر</a><span>600 وات • دورق زجاج 1.2 لتر • سرعتان + نبض • مفرمة + مطحنة • تقنية TriAction • أسود</span></li><li><a href="braun-hand-blender-mq20001mwh.html">هاند بلندر براون MultiQuick 2 MQ20001MWH — 600 وات</a><span>600 وات • سرعتان • كوب 600 مل • شفرات ستانلس • نظام EasyTwist • أبيض وأزرق</span></li></ul>
