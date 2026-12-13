@@ -8929,6 +8929,10 @@
   {
    "date": "2026-12-12",
    "lowest": 55000
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 55000
   }
  ],
  "playstation-5-pro-international-version-console": [
@@ -8953,6 +8957,10 @@
   {
    "date": "2026-12-12",
    "lowest": 64999
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 64999
   }
  ],
  "playstation-5-slim-console-disc-version-with-2": [
@@ -8966,6 +8974,10 @@
   },
   {
    "date": "2026-12-12",
+   "lowest": 69999
+  },
+  {
+   "date": "2026-12-13",
    "lowest": 69999
   }
  ],
@@ -8989,6 +9001,10 @@
   {
    "date": "2026-12-12",
    "lowest": 48500
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 50500
   }
  ],
  "playstation-5-slim-console-international-version-2": [
@@ -9024,6 +9040,10 @@
   },
   {
    "date": "2026-12-12",
+   "lowest": 68999
+  },
+  {
+   "date": "2026-12-13",
    "lowest": 68999
   }
  ],
@@ -9080,6 +9100,10 @@
   },
   {
    "date": "2026-12-12",
+   "lowest": 55000
+  },
+  {
+   "date": "2026-12-13",
    "lowest": 55000
   }
  ],
