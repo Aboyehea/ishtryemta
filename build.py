@@ -7,6 +7,8 @@ build.py — يولّد index.html (و sitemap.xml) من products.json.
 التصميم: هوية كحلي #0a2540 + ذهبي #e8a90c، RTL، خطا Cairo + IBM Plex Sans Arabic — شريط تصنيفات أفقي، كروت مبسطة (سعر واحد + زر شراء + شارة حكم)، المقارنة الكاملة في صفحة المنتج.
 """
 import json, html, os, re, sys
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "products.json")
@@ -181,6 +183,45 @@ AR_MONTHS = {
 def ar_date(iso):
     y, m, d = iso.split("-")
     return f"{int(d)} {AR_MONTHS[m]} {y}"
+
+CAIRO_TZ = ZoneInfo("Africa/Cairo")
+
+def _checked_dt(value):
+    """Parse a real last_checked value into an Africa/Cairo datetime.
+    Accepts an ISO date (2026-12-13), an ISO datetime (naive = Cairo local,
+    offset/Z = converted to Cairo so the shown day never slips back), or
+    epoch seconds (UTC). Anything missing/unparseable -> None."""
+    if value is None or value == "":
+        return None
+    if isinstance(value, (int, float)) and not isinstance(value, bool):
+        try:
+            return datetime.fromtimestamp(value, timezone.utc).astimezone(CAIRO_TZ)
+        except (OverflowError, OSError, ValueError):
+            return None
+    if not isinstance(value, str):
+        return None
+    text = value.strip()
+    if not text:
+        return None
+    try:
+        dt = datetime.fromisoformat(text.replace("Z", "+00:00").replace("z", "+00:00"))
+    except ValueError:
+        return None
+    if dt.tzinfo is None:
+        return dt.replace(tzinfo=CAIRO_TZ)
+    return dt.astimezone(CAIRO_TZ)
+
+def product_checked_ar(p):
+    """«اتفحص يوم ...» line for ONE product page, from that product's own
+    real check times: the latest of the product-level last_checked and every
+    retailer's last_checked. No recorded check time -> explicit unknown,
+    never a borrowed/global date."""
+    candidates = [_checked_dt(p.get("last_checked"))]
+    candidates += [_checked_dt(r.get("last_checked")) for r in p.get("retailers", [])]
+    latest = max((c for c in candidates if c is not None), default=None)
+    if latest is None:
+        return "آخر تحديث غير معروف"
+    return f"اتفحص يوم {latest.day} {AR_MONTHS[f'{latest.month:02d}']} {latest.year}"
 
 def lowest_fresh(p):
     """Lowest price the customer can actually buy at — tracked link only.
@@ -1189,7 +1230,7 @@ __CSS__
   __IMG__
   <div class="prices" style="max-width:640px">__PRICE_ROWS__</div>
   __VERDICT__
-  <p class="checked">اتفحص يوم __UPDATED_AR__ • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>
+  <p class="checked">__CHECKED_AR__ • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>
   <section class="related">
     <h2>منتجات مشابهة</h2>
     __RELATED__
@@ -1379,7 +1420,7 @@ def main():
                 .replace("__VERDICT__", verdict)
                 .replace("__RELATED__", rel_html)
                 .replace("__PID__", p["id"])
-                .replace("__UPDATED_AR__", updated_ar))
+                .replace("__CHECKED_AR__", product_checked_ar(p)))
         with open(os.path.join(PRODUCTS_DIR, p["id"] + ".html"), "w", encoding="utf-8") as f:
             f.write(page)
 
