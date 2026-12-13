@@ -720,7 +720,7 @@
    ],
    "spec": "ميكانيكي • 1500 وات • أبيض",
    "verdict": "buy",
-   "verdict_reason": "رنين أرخص سعر حالي 4,249 جنيه",
+   "verdict_reason": "نون أرخص سعر حالي 4,286 جنيه",
    "last_checked": "2026-12-13"
   },
   {
@@ -2703,7 +2703,7 @@
   },
   {
    "category": "kitchen",
-   "drop": true,
+   "drop": false,
    "id": "braun-hand-blender-mq20001mwh",
    "image": "https://media.btech.com/catalogs/6/1/a/6/61a66747cb15a13b8b78aa438fa0a577c7f9a072_sdcfvbdd.png",
    "name": "هاند بلندر براون MultiQuick 2 MQ20001MWH — 600 وات",
@@ -2732,11 +2732,11 @@
    ],
    "spec": "600 وات • سرعتان • كوب 600 مل • شفرات ستانلس • نظام EasyTwist • أبيض وأزرق",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,190 لـ 2,175 — وفّرت 15 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 2,190 جنيه"
   },
   {
    "category": "kitchen",
-   "drop": true,
+   "drop": false,
    "id": "fresh-airfryer-faf-d1500b-5l",
    "image": "https://f.nooncdn.com/p/pzsku/ZA1E8525EFA23FDB15AC6Z/45/1768137478/3530f8cc-1a76-419a-b27c-b7a3e78569ad.jpg?width=800",
    "name": "قلاية فريش FAF-D1500B — 5 لتر ديجيتال",
@@ -2763,7 +2763,7 @@
    ],
    "spec": "1500 وات • 5 لتر • تحكم ديجيتال • 8 برامج طهي • تايمر 60 دقيقة • وظيفة تجفيف وتدفئة • أسود",
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,070 لـ 2,949 — وفّرت 121 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 3,070 جنيه"
   },
   {
    "category": "kitchen",
@@ -2960,7 +2960,7 @@
    ],
    "spec": "10 لتر • غاز طبيعي • شاشة ديجيتال • إشعال إلكتروني • ضمان 3 سنوات • رمادي",
    "verdict": "buy",
-   "verdict_reason": "رنين أرخص سعر حالي 5,899 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 6,399 جنيه"
   },
   {
    "category": "heaters",
@@ -3036,7 +3036,7 @@
      "affiliate_url": "https://jmia.io/viwgdDy",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 3999,
      "stale": false,
      "store": "jumia",
@@ -3046,7 +3046,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/zanussi-electric-water-heater-50-liter-digital-termo-plus-white-zye05031wn/ZA073032F83C77EA6D520Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 5089,
      "stale": false,
      "store": "noon",
@@ -3055,7 +3055,8 @@
    ],
    "spec": "50 لتر • ديجيتال LED • 1500 وات • موفر للطاقة • مضاد للبكتيريا • أبيض",
    "verdict": "buy",
-   "verdict_reason": "نزل من 4,649 لـ 3,999 — وفّرت 650 جنيه"
+   "verdict_reason": "نزل من 4,649 لـ 3,999 — وفّرت 650 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "screens",
@@ -3068,7 +3069,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 13700,
      "stale": false,
      "store": "jumia",
@@ -3078,7 +3079,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/43-inch-full-hd-smart-google-tv-with-wide-color-gamut-hdr10-chromecast-bluetooth-5-1-built-in-satellite-receiver-h43s80gfx-black/N70379490V/p/?o=dceed6879e2f2dae&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 13490,
      "stale": false,
      "store": "noon",
@@ -3087,7 +3088,8 @@
    ],
    "spec": "شاشة 43 بوصة FHD QLED • جوجل TV • HDR10 • كروم كاست • ريسيفر داخلي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 13,490 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 13,490 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "screens",
@@ -3101,7 +3103,7 @@
      "affiliate_url": "https://jmia.io/LIICmO8",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 16987,
      "stale": false,
      "store": "jumia",
@@ -3111,7 +3113,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/43-inch-smart-led-tv-full-hd-hdr-with-built-in-receiver-43lm6370pva-black/N52424423A/p/?o=decff67d8461838b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 17137,
      "stale": false,
      "store": "noon",
@@ -3120,7 +3122,8 @@
    ],
    "spec": "شاشة 43 بوصة FHD • نظام webOS • ريسيفر داخلي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 17,148 لـ 16,987 — وفّرت 161 جنيه"
+   "verdict_reason": "نزل من 17,148 لـ 16,987 — وفّرت 161 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "screens",
@@ -3132,7 +3135,7 @@
     {
      "affiliate_url": "https://jmia.io/7zD5CYH",
      "in_stock": false,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-13",
      "price": 8599,
      "stale": false,
      "store": "jumia",
@@ -3142,8 +3145,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/32-hd-smart-tv-hyper-real-engine-hdr-ots-lite-tizen-os-2025-black-ua32h5000fuxeg-ua32h5000fuxeg-black/N70199666V/p/?o=d8b43ca34bade03a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 9299,
+     "last_checked": "2026-12-13",
+     "price": 9298.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/32-hd-smart-tv-hyper-real-engine-hdr-ots-lite-tizen-os-2025-black-ua32h5000fuxeg-ua32h5000fuxeg-black/N70199666V/p/?o=d8b43ca34bade03a"
@@ -3151,7 +3154,8 @@
    ],
    "spec": "شاشة 32 بوصة HD • نظام Tizen • ريسيفر داخلي • HDR",
    "verdict": "wait",
-   "verdict_reason": "جوميا خلص من المخزون ونون أرخص سعر حالي 9,299 جنيه — استنى نزول"
+   "verdict_reason": "جوميا خلص من المخزون ونون أرخص سعر حالي 9,298.95 جنيه — استنى نزول",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "screens",
@@ -3164,7 +3168,7 @@
      "affiliate_url": "https://jmia.io/hqtvBEA",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 18650,
      "stale": false,
      "store": "jumia",
@@ -3174,8 +3178,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/50-inch-crystal-uhd-4k-smart-tv-vision-ai-hdr10-crystal-processor-4k-motion-xcelerator-tizen-os-2026-ua50u8000huxeg-ua50u8000huxeg-black/N70369505V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 18999,
+     "last_checked": "2026-12-13",
+     "price": 18800,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/50-inch-crystal-uhd-4k-smart-tv-vision-ai-hdr10-crystal-processor-4k-motion-xcelerator-tizen-os-2026-ua50u8000huxeg-ua50u8000huxeg-black/N70369505V/p/"
@@ -3183,7 +3187,8 @@
    ],
    "spec": "شاشة 50 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 18,650 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 18,650 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "screens",
@@ -3196,7 +3201,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 24199,
      "stale": false,
      "store": "jumia",
@@ -3206,8 +3211,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-mini-led-4k-smart-tv-advanced-ai-picture-engine-hdr10-smart-tizen-os-2026-black-ua55m70hauxeg-ua55m70hauxeg-black/N70373636V/p/?o=d3af9c40a1e58b5b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 23218,
+     "last_checked": "2026-12-13",
+     "price": 23217.5,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/55-inch-mini-led-4k-smart-tv-advanced-ai-picture-engine-hdr10-smart-tizen-os-2026-black-ua55m70hauxeg-ua55m70hauxeg-black/N70373636V/p/?o=d3af9c40a1e58b5b"
@@ -3215,7 +3220,8 @@
    ],
    "spec": "شاشة 55 بوصة Mini LED 4K • محرك AI للصورة • نظام Tizen • HDR10+ • ريسيفر داخلي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 23,247 لـ 23,218 — وفّرت 29 جنيه"
+   "verdict_reason": "نزل من 23,247 لـ 23,217.50 — وفّرت 29.50 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "screens",
@@ -5528,7 +5534,7 @@
    ],
    "spec": "2000 وات • سعة 21 لتر • شفط 21,000 باسكال • فلتر HEPA • كابل 6 م • أسود/أزرق مائي",
    "verdict": "buy",
-   "verdict_reason": "رنين أرخص سعر حالي 7,029 جنيه",
+   "verdict_reason": "جوميا أرخص سعر حالي 7,717.63 جنيه",
    "last_checked": "2026-12-12"
   },
   {
