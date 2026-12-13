@@ -11879,11 +11879,17 @@ function render(){
   if (sortMode === "drop") list.sort((a, b) => (b.dropPct || 0) - (a.dropPct || 0));
   else if (sortMode === "low") list.sort((a, b) => nullsLast(lowVal(a), lowVal(b), (x, y) => x - y));
   else if (sortMode === "high") list.sort((a, b) => nullsLast(lowVal(a), lowVal(b), (x, y) => y - x));
-  document.getElementById("resultsCount").textContent = list.length === PRODUCTS.length
+  /* The count shows only when there are results — never "لقيت 0 منتج"
+     (owner order 2026-12-13: the customer is never told there are no
+     results). The empty state promises nothing below: while the live
+     search loads its own loading line shows, and if it comes back empty
+     real catalog suggestions appear under «شوف دول عندنا». */
+  document.getElementById("resultsCount").textContent = !list.length ? ""
+    : list.length === PRODUCTS.length
     ? "عرض " + list.length + " منتج — كل الأسعار بالجنيه المصري"
     : "لقيت " + list.length + " منتج من أصل " + PRODUCTS.length;
   updateLive(list.length);
-  if (!list.length){ grid.innerHTML = '<div class="empty">' + (query.trim() ? "المنتج ده مش عندنا في الكتالوج — بنبحثلك عنه مباشرة تحت، أو جرّب كلمة مختلفة." : "لا توجد نتائج مطابقة حاليًا — جرّب كلمة مختلفة أو غيّر الفلتر.") + '</div>'; return; }
+  if (!list.length){ grid.innerHTML = query.trim() ? "" : '<div class="empty">جرّب كلمة مختلفة أو غيّر الفلتر.</div>'; return; }
   grid.innerHTML = "";
   list.forEach(p => {
     const low = lowestFresh(p);
@@ -11952,8 +11958,56 @@ function render(){
    وجوميا». Every card's buy button is tracked only: Noon = product URL +
    our affiliate UTM, Jumia = harvested jmia.io deep link; anything else
    is dropped here too (defense in depth — the Worker already filters).
-   If both sources fail or return nothing tracked, the section simply
-   hides — never a zero-results message to the customer. */
+   If both sources fail or return nothing tracked, real catalog
+   suggestions show under «شوف دول عندنا» instead — never a
+   zero-results message and never a promise of results below that
+   are not actually there (owner order 2026-12-13). */
+/* Empty live search -> real catalog suggestions, never a dead end:
+   closest partial matches first (any query word matching a product
+   token), then today's deals (verdict "buy", biggest price drop
+   first) filling up to 8 cards. Cards are normal catalog cards:
+   tracked buy buttons only, info-only rows display-only. */
+function showSuggestions(q){
+  const wrap = document.getElementById("liveWrap");
+  const liveGrid = document.getElementById("liveGrid");
+  const title = document.getElementById("liveTitle");
+  const qWords = normAr(q).split(" ").filter(Boolean).flatMap(w => splitNum(w)).map(stem).filter(Boolean);
+  const usable = p => isFinite(lowestFresh(p));
+  const scored = PRODUCTS.filter(usable).map(p => {
+    let score = 0;
+    qWords.forEach(w => { if (p._tokens.some(t => t.startsWith(w) || (t.length >= 3 && w.startsWith(t)))) score++; });
+    return {p: p, score: score};
+  }).filter(x => x.score > 0).sort((a, b) => b.score - a.score || (b.p.dropPct || 0) - (a.p.dropPct || 0));
+  const picks = scored.map(x => x.p);
+  const deals = PRODUCTS.filter(p => usable(p) && p.verdict === "buy" && !picks.includes(p))
+    .sort((a, b) => (b.dropPct || 0) - (a.dropPct || 0));
+  const list = picks.concat(deals).slice(0, 8);
+  if (!list.length){ wrap.hidden = true; liveGrid.innerHTML = ""; return; }
+  wrap.hidden = false;
+  title.textContent = "شوف دول عندنا";
+  liveGrid.innerHTML = '<div class="empty" style="padding:2px 0 6px">جرّب كلمة مختلفة أو شوف أقرب حاجة عندنا</div>';
+  list.forEach(p => {
+    const low = lowestFresh(p);
+    const trackedRows = p.prices.filter(x => !x.stale && x.inStock !== false && !x.infoOnly).sort((a, b) => a.price - b.price);
+    const lowRow = trackedRows.length ? trackedRows[0] : null;
+    const catLabel = (CATS.find(c => c.id === p.cat) || {label:""}).label;
+    const imgHtml = p.image ? '<a href="products/' + esc(p.id) + '.html"><img class="card-img" src="' + esc(p.image) + '" alt="" loading="lazy" /></a>' : "";
+    const buyBtn = (lowRow && lowRow.buy) ? '<a class="buy-btn big" href="' + esc(lowRow.buy) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a>' : "";
+    const badge = p.verdict === "buy"
+      ? '<span class="verdict-badge buy">✓ اشتري دلوقتي</span>'
+      : '<span class="verdict-badge wait">استنى</span>';
+    const cmp = cmpRowsHtml(p, "__none__");
+    const card = document.createElement("article");
+    card.className = "card";
+    card.innerHTML = imgHtml +
+      '<div class="card-top"><span class="cat">' + esc(catLabel) + '</span></div>' +
+      '<h2><a class="card-name" href="products/' + esc(p.id) + '.html">' + esc(p.name) + '</a></h2>' +
+      '<div class="price-line"><b>' + fmt(low) + ' <small>جنيه</small></b><span class="store">' + (lowRow ? esc(lowRow.store) : "") + '</span></div>' +
+      (cmp ? '<div class="prices">' + cmp + '</div>' : "") +
+      '<div class="card-actions">' + buyBtn + badge + '</div>';
+    liveGrid.appendChild(card);
+  });
+}
 let liveSeq = 0; // guards against stale responses while the user keeps typing
 let liveTimer = null;
 let liveDoneQ = ""; // query already loading/shown — re-renders never refetch it
@@ -11990,7 +12044,7 @@ function updateLive(localCount){
             x.buyUrl.indexOf("utm_campaign=CMP2ce0b63a6a1anoon") >= 0 &&
             x.buyUrl.indexOf("utm_source=C1000264L") >= 0) ||
           (x.store === "jumia" && x.buyUrl.indexOf("jmia.io") >= 0)));
-        if (!res.length){ wrap.hidden = true; liveGrid.innerHTML = ""; return; }
+        if (!res.length){ showSuggestions(q); return; }
         res.sort((a, b) => a.price - b.price);
         title.textContent = "نتائج مباشرة من نون وجوميا • أقل سعر لايف: " + fmt(res[0].price) + " جنيه";
         liveGrid.innerHTML = "";
@@ -12017,7 +12071,7 @@ function updateLive(localCount){
       })
       .catch(() => {
         if (seq !== liveSeq) return;
-        wrap.hidden = true; liveGrid.innerHTML = "";
+        showSuggestions(q);
       })
       .finally(() => clearTimeout(timer));
   }, 300);
