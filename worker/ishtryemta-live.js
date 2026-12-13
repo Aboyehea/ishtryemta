@@ -1,12 +1,20 @@
 // ishtryemta live-search worker — Cloudflare Workers (free tier, 100k req/day)
-// GET /search?q=...  -> live product results from Jumia (+ Noon when reachable)
-// GET /go?store=jumia&url=<product-url> -> 302 to the harvested JForce deep link when we have one, else the product page itself
+// GET /search?q=...  -> live product results from NOON ONLY (owner order 2026-12-13 18:35:
+// live search is Noon only — no Jumia/Amazon in live search, every buyUrl carries our Noon UTM)
+// GET /go?store=jumia&url=<product-url> -> 302 to the harvested JForce deep link; 404 when none was harvested (never a plain Jumia URL — zero commission).
 // GET / -> status JSON
 // The store (aboyehea.github.io/ishtryemta) calls /search when the local catalog has few/no hits,
 // so no visitor search ever ends empty. Affiliate links for catalog products stay pre-generated;
 // live results use the deep-link map below (grows as more links are harvested).
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
+// Jumia bot identity — VERIFIED live 2026-12-06: jumia.com.eg's Cloudflare
+// wall 403s browser UAs but lets a self-identifying bot UA through, per
+// jumia.com.eg/robots.txt (scraping permitted if the UA clearly identifies
+// the bot + owner and stays under 200 req/min). Use ONLY for jumia.com.eg
+// fetches; Noon/Amazon keep the browser UA. Our volume (one fetch per
+// search / resolve) is far below the 200/min allowance.
+const BOT_UA = 'IshtryemtaBot/1.0 (+https://aboyehea.github.io/ishtryemta/)';
 const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type, Authorization' };
 
 // Noon affiliate tracking — VERIFIED live 2026-12-05 01:24: identical on every
@@ -186,6 +194,18 @@ const JUMIA_DEEP = {
   'mpg3959075': 'https://jmia.io/PqCns6s', // zanussi-washer-8
   'mpg3968142': 'https://jmia.io/1hUzHuf', // redmi-note-15
   'mpg3968961': 'https://jmia.io/8qjyMLC', // galaxy-a17
+  '134071677': 'https://jmia.io/LqKO3EE', // hp-victus-15-fa2013dx
+  '134272592': 'https://jmia.io/lVurOjg', // braun-hand-blender-mq20001mwh
+  '134376719': 'https://jmia.io/vl3KYAK', // lenovo-ideapad-slim-3-15irh10-i7
+  '134450541': 'https://jmia.io/leCUM6j', // tornado-55ua5300e
+  '134984131': 'https://jmia.io/FZoUJpK', // tefal-airfryer-ey2418eg-5l
+  '135107257': 'https://jmia.io/SMDwNw9', // fresh-airfryer-faf-d1500b-5l
+  '135115067': 'https://jmia.io/sHjQy4H', // hp-15-fd2003ne
+  '135291561': 'https://jmia.io/7nx6iyx', // kenwood-mixer-khh01-000si
+  '135403905': 'https://jmia.io/MgIzJdv', // asus-vivobook-15-x1504ma-bq853w
+  'mpg3898417': 'https://jmia.io/JAGKg1T', // xiaomi-redmi-buds-6-active
+  'mpg3964923': 'https://jmia.io/SvOQ107', // philips-airfryer-hd9200-91
+  'mpg765612': 'https://jmia.io/rE6EyJ2', // microsoft-xbox-wireless-controller-carbon-black
 };
 
 function deepLinkFor(url) {
@@ -242,51 +262,124 @@ function toResult(store, it) {
   };
 }
 
-async function fetchHtml(url, ms = 8000) {
-  const ctrl = new AbortController();
-  const t = setTimeout(() => ctrl.abort(), ms);
-  try {
-    const r = await fetch(url, {
-      signal: ctrl.signal,
-      headers: { 'User-Agent': UA, 'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': 'ar-EG,ar;q=0.9,en;q=0.8' },
-      redirect: 'follow',
-    });
-    if (!r.ok) return { ok: false, status: r.status };
-    let html = await r.text();
-    let finalUrl = r.url || url;
-    // Amazon bot-check: a meta refresh to a bm-verify URL. Follow it once
-    // with the stub's cookies; if the follow-up is another challenge, give up.
-    const refresh = html.match(/<meta[^>]*http-equiv=["']refresh["'][^>]*content=["']\d+;\s*URL='([^']+)'["']/i);
-    if (refresh) {
-      const target = new URL(refresh[1], url).href;
-      const setCookies = (typeof r.headers.getSetCookie === 'function' ? r.headers.getSetCookie() : [r.headers.get('set-cookie') || '']).filter(Boolean);
-      const cookie = setCookies.map((c) => c.split(';')[0]).join('; ');
-      const r2 = await fetch(target, {
+// Retryable upstream failures (transient — a second attempt often succeeds):
+// network/timeout (status 0), rate limit (429), server/origin errors (5xx
+// incl. Cloudflare 520-524). 4xx (403 bot wall, 404) are NOT retried —
+// retrying a wall only burns time and looks like abuse. One retry (2
+// attempts total) with a 500ms pause: the 2026-12-07 outages (Jumia
+// timeout, Noon 520, Amazon 503, twice, all three stores at once) would
+// have been absorbed instead of returning zero results.
+const RETRYABLE = (s) => s === 0 || s === 429 || (s >= 500 && s <= 599);
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function fetchHtml(url, ms = 8000, ua = UA, lang = 'ar-EG,ar;q=0.9,en;q=0.8', tries = 2, extraHeaders = null) {
+  let last = { ok: false, status: 0, error: 'unknown', attempts: 0 };
+  for (let attempt = 1; attempt <= tries; attempt++) {
+    const ctrl = new AbortController();
+    const t = setTimeout(() => ctrl.abort(), ms);
+    try {
+      const r = await fetch(url, {
         signal: ctrl.signal,
-        headers: { 'User-Agent': UA, 'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': 'ar-EG,ar;q=0.9,en;q=0.8', ...(cookie ? { Cookie: cookie } : {}) },
+        headers: { 'User-Agent': ua, 'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': lang, ...(extraHeaders || {}) },
         redirect: 'follow',
       });
-      if (!r2.ok) return { ok: false, status: r2.status };
-      html = await r2.text();
-      finalUrl = r2.url || target;
+      if (r.ok) {
+        let html = await r.text();
+        let finalUrl = r.url || url;
+        // Amazon bot-check: a meta refresh to a bm-verify URL. Follow it once
+        // with the stub's cookies; if the follow-up is another challenge, give up.
+        const refresh = html.match(/<meta[^>]*http-equiv=["']refresh["'][^>]*content=["']\d+;\s*URL='([^']+)'["']/i);
+        if (refresh) {
+          const target = new URL(refresh[1], url).href;
+          const setCookies = (typeof r.headers.getSetCookie === 'function' ? r.headers.getSetCookie() : [r.headers.get('set-cookie') || '']).filter(Boolean);
+          const cookie = setCookies.map((c) => c.split(';')[0]).join('; ');
+          const r2 = await fetch(target, {
+            signal: ctrl.signal,
+            headers: { 'User-Agent': ua, 'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': lang, ...(cookie ? { Cookie: cookie } : {}) },
+            redirect: 'follow',
+          });
+          if (!r2.ok) throw { status: r2.status };
+          html = await r2.text();
+          finalUrl = r2.url || target;
+        }
+        return { ok: true, html, url: finalUrl, attempts: attempt };
+      }
+      last = { ok: false, status: r.status, error: 'http_' + r.status, attempts: attempt };
+      if (!RETRYABLE(r.status)) return last;
+    } catch (e) {
+      if (e && typeof e.status === 'number') {
+        last = { ok: false, status: e.status, error: 'http_' + e.status, attempts: attempt };
+        if (!RETRYABLE(e.status)) return last;
+      } else {
+        // Network error / timeout (AbortError) — retryable.
+        last = { ok: false, status: 0, error: String(e && e.name || e), attempts: attempt };
+      }
+    } finally {
+      clearTimeout(t);
     }
-    return { ok: true, html, url: finalUrl };
-  } catch (e) {
-    return { ok: false, status: 0, error: String(e && e.name || e) };
-  } finally {
-    clearTimeout(t);
+    if (attempt < tries) await sleep(500);
   }
+  return last;
+}
+
+// Jumia search pages carry NO Product JSON-LD (their only ld+json block is
+// an @graph of CollectionPage/BreadcrumbList/Organization — verified
+// 2026-12-06), so parse the server-rendered product cards instead:
+// <article class="prd ..."> with <a class="core" href="/<slug>-<tail>.html">,
+// <h3 class="name">, <div class="prc ...">EGP 12,599.00</div> and an
+// eg.jumia.is image. The price regex is currency-label agnostic (works for
+// "EGP 12,599.00" and "12,599.00 جنيه") so either locale parses.
+function jumiaSearchResults(html) {
+  const out = [];
+  const seen = new Set();
+  const cards = html.split('<article class="prd');
+  for (let i = 1; i < cards.length; i++) {
+    const card = cards[i];
+    const hrefM = card.match(/href="(\/[^"]*?\.html[^"]*)"\s+class="core"/) || card.match(/href="(\/[^"]*?\.html[^"]*)"/);
+    const nameM = card.match(/<h3 class="name">([^<]+)<\/h3>/);
+    const priceM = card.match(/<div class="prc[^"]*">[^<]*?([\d,]+(?:\.\d{1,2})?)[^<]*<\/div>/);
+    const oldM = card.match(/<div class="old">[^<]*?([\d,]+(?:\.\d{1,2})?)[^<]*<\/div>/);
+    const imgM = card.match(/data-src="(https:\/\/eg\.jumia\.is\/[^"]+)"/);
+    if (!hrefM || !nameM || !priceM) continue;
+    const price = Number(priceM[1].replace(/,/g, ''));
+    if (!price) continue;
+    const url = 'https://www.jumia.com.eg' + hrefM[1].replace(/&amp;/g, '&');
+    if (seen.has(url)) continue;
+    seen.add(url);
+    out.push({
+      store: 'jumia',
+      name: nameM[1].replace(/&amp;/g, '&').trim(),
+      price,
+      oldPrice: oldM ? Number(oldM[1].replace(/,/g, '')) || null : null,
+      currency: 'EGP',
+      url,
+      image: imgM ? imgM[1].replace(/&amp;/g, '&') : null,
+      inStock: true,
+      buyUrl: null, // filled by caller (deep link only — see searchJumia)
+    });
+  }
+  return out;
 }
 
 async function searchJumia(q, debug) {
-  const url = 'https://www.jumia.com.eg/ar/catalog/?q=' + encodeURIComponent(q);
-  const res = await fetchHtml(url);
-  if (!res.ok) return { store: 'jumia', ok: false, status: res.status, searchUrl: url, results: [] };
-  const blocks = jsonLdBlocks(res.html);
-  const items = itemsFromJsonLd(blocks).map((it) => toResult('jumia', it)).filter(Boolean);
-  for (const r of items) r.buyUrl = deepLinkFor(r.url) || r.url;
-  const out = { store: 'jumia', ok: true, searchUrl: url, results: items.slice(0, 12) };
-  if (debug) out.diag = { html_len: res.html.length, ld_blocks: blocks.length, has_next_data: res.html.includes('__NEXT_DATA__') };
+  // Non-/ar/ catalog: English product names (match the catalog) and "EGP"
+  // prices. Fetched with the bot UA + English language (see BOT_UA) — a
+  // browser UA gets the Cloudflare challenge here, and Arabic headers make
+  // Jumia redirect product pages to /ar/ (Arabic names, harder to match).
+  const url = 'https://www.jumia.com.eg/catalog/?q=' + encodeURIComponent(q);
+  const res = await fetchHtml(url, 8000, BOT_UA, 'en-US,en;q=0.9');
+  if (!res.ok) return { store: 'jumia', ok: false, status: res.status, error: res.error || null, attempts: res.attempts, searchUrl: url, results: [] };
+  const items = jumiaSearchResults(res.html);
+  // buyUrl is the harvested jmia.io deep link when we have one, else null.
+  // Untracked results are NOT dropped here — the /search handler applies
+  // the "serve Noon" rule before anything reaches the client (pricier than
+  // Noon's lowest, or display-only when Noon is empty — 2026-12-13 fix),
+  // so a customer can never buy untracked.
+  const out = { store: 'jumia', ok: true, status: 200, attempts: res.attempts, searchUrl: url, results: items.map((r) => {
+    r.buyUrl = deepLinkFor(r.url);
+    return r;
+  }).slice(0, 12) };
+  if (debug) out.diag = { html_len: res.html.length, cards: (res.html.match(/<article class="prd/g) || []).length, parsed: items.length };
   return out;
 }
 
@@ -322,10 +415,9 @@ function imageNear(html, code) {
   return m ? m[0] : null;
 }
 
-async function searchNoon(q, debug) {
-  const url = 'https://www.noon.com/egypt-en/search/?q=' + encodeURIComponent(q);
-  const res = await fetchHtml(url);
-  if (!res.ok) return { store: 'noon', ok: false, status: res.status, searchUrl: url, results: [] };
+async function searchNoonAt(q, debug, url, extraHeaders) {
+  const res = await fetchHtml(url, 5000, UA, 'ar-EG,ar;q=0.9,en;q=0.8', 1, extraHeaders || null);
+  if (!res.ok) return { store: 'noon', ok: false, status: res.status, error: res.error || null, attempts: res.attempts, searchUrl: url, results: [] };
   const blocks = jsonLdBlocks(res.html);
   const items = itemsFromJsonLd(blocks);
   const results = [];
@@ -347,7 +439,7 @@ async function searchNoon(q, debug) {
     });
     if (results.length >= 12) break;
   }
-  const out = { store: 'noon', ok: true, searchUrl: url, results };
+  const out = { store: 'noon', ok: true, status: 200, attempts: res.attempts, searchUrl: url, results };
   if (debug) {
     const il = blocks.find((b) => b && b['@type'] === 'ItemList');
     const sample = il && Array.isArray(il.itemListElement) ? JSON.stringify(il.itemListElement.slice(0, 2)).slice(0, 600) : null;
@@ -384,18 +476,60 @@ async function searchNoon(q, debug) {
         }
       }
     }
-    out.diag = { html_len: res.html.length, ld_blocks: blocks.length, ld_types: blocks.map((b) => Array.isArray(b) ? b.map((x) => x && x['@type']) : (b && b['@type'])), itemlist_len: il && Array.isArray(il.itemListElement) ? il.itemListElement.length : 0, itemlist_sample: sample, code0, occ_total: occTotal, occ_outside_script: occOutside, card_sample: cardSample, card_ctx: cardCtx, has_next_data: res.html.includes('__NEXT_DATA__'), has_preloaded: res.html.includes('__PRELOADED_STATE__') };
+    out.diag = { html_len: res.html.length, ld_blocks: blocks.length, ld_types: blocks.map((b) => Array.isArray(b) ? b.map((x) => x && x['@type']) : (b && b['@type'])), itemlist_len: il && Array.isArray(il.itemListElement) ? il.itemListElement.length : 0, itemlist_sample: sample, code0, occ_total: occTotal, occ_outside_script: occOutside, card_sample: cardSample, card_ctx: cardCtx, has_next_data: res.html.includes('__NEXT_DATA__'), has_preloaded: res.html.includes('__PRELOADED_STATE__'), head: res.html.slice(0, 500) };
   }
   return out;
 }
 
+// Noon-only live search (owner order 2026-12-13 18:35). Noon started
+// returning Cloudflare 520s to the worker, so try in order until one
+// returns real parsed results: (a) egypt-en/search, (b) egypt-ar/search,
+// (c) egypt-en/search with full browser headers, (d) egypt-ar/search with
+// full browser headers. If all fail, return the real error — never invent
+// results or prices, and never fall back to another store.
+const NOON_BROWSER_HEADERS = {
+  'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
+  'Accept-Language': 'ar-EG,ar;q=0.9,en-US;q=0.8,en;q=0.7',
+  'Referer': 'https://www.noon.com/egypt-en/',
+  'Sec-Fetch-Dest': 'document',
+  'Sec-Fetch-Mode': 'navigate',
+  'Sec-Fetch-Site': 'same-origin',
+  'Sec-Fetch-User': '?1',
+  'Upgrade-Insecure-Requests': '1',
+};
+async function searchNoon(q, debug) {
+  const enc = encodeURIComponent(q);
+  const variants = [
+    ['https://www.noon.com/egypt-en/search/?q=' + enc, null],
+    ['https://www.noon.com/egypt-ar/search/?q=' + enc, null],
+    ['https://www.noon.com/egypt-en/search/?q=' + enc, NOON_BROWSER_HEADERS],
+    ['https://www.noon.com/egypt-ar/search/?q=' + enc, NOON_BROWSER_HEADERS],
+    ['https://www.noon.com/egypt-en/search?q=' + enc, NOON_BROWSER_HEADERS],
+    ['https://www.noon.com/_svc/catalog/api/v3/u/search?q=' + enc, { ...NOON_BROWSER_HEADERS, 'Accept': 'application/json', 'x-locale': 'en-eg' }],
+  ];
+  let lastOkEmpty = null;
+  let last = null;
+  for (const [url, headers] of variants) {
+    const r = await searchNoonAt(q, debug, url, headers);
+    last = r;
+    if (r.ok && r.results.length) return r;
+    if (r.ok && !lastOkEmpty) lastOkEmpty = r;
+  }
+  return lastOkEmpty || last;
+}
+
 // Amazon: results are <div data-asin="B0..."> blocks; the price lives in the
-// .a-offscreen span (EGP ...), the title in the product image alt, the image
-// in img.s-image. Buy URL carries our Associates tag.
+// .a-offscreen span, the title in the product image alt (h2 / a-link-normal
+// spans as fallbacks), the image in img.s-image. Buy URL carries our
+// Associates tag. FIX 2026-12-13: amazon.eg now writes the offscreen price
+// as «جنيه175» (Arabic, no EGP), so the old EGP-only regex parsed zero of
+// 112 ASINs; accept جنيه and EGP. Each product segment is bounded at the
+// next data-asin (chunks are already split on it) and capped at 20000 chars
+// so a price/title is never borrowed from the following product.
 async function searchAmazon(q, debug) {
   const url = 'https://www.amazon.eg/s?k=' + encodeURIComponent(q);
   const res = await fetchHtml(url, 4000); // short timeout: Amazon throttles the edge (503) and must not slow the whole search
-  if (!res.ok) return { store: 'amazon', ok: false, status: res.status, searchUrl: url, results: [] };
+  if (!res.ok) return { store: 'amazon', ok: false, status: res.status, error: res.error || null, attempts: res.attempts, searchUrl: url, results: [] };
   const html = res.html;
   const chunks = html.split('data-asin="').slice(1);
   const results = [];
@@ -403,18 +537,18 @@ async function searchAmazon(q, debug) {
     const asinM = ch.match(/^(B[A-Z0-9]{9})/);
     if (!asinM) continue;
     const asin = asinM[1];
-    const seg = ch;
+    const seg = ch.slice(0, 20000);
     const imgTag = seg.match(/<img[^>]*class="s-image"[^>]*>/);
     const altM = imgTag ? imgTag[0].match(/alt="([^"]+)"/) : null;
-    const titleM = altM || seg.match(/<span class="a-size-base-plus[^"]*"[^>]*>([^<]+)</) || seg.match(/<span class="a-size-medium[^"]*"[^>]*>([^<]+)</);
-    const priceM = seg.match(/<span class="a-offscreen">([^<]*EGP[^<]*)<\/span>/);
+    const titleM = altM || seg.match(/<h2[^>]*>\s*(?:<a[^>]*>)?\s*<span[^>]*>([^<]+)</) || seg.match(/<a[^>]*class="[^"]*a-link-normal[^"]*"[^>]*>\s*<span[^>]*>([^<]+)</) || seg.match(/<span class="a-size-base-plus[^"]*"[^>]*>([^<]+)</) || seg.match(/<span class="a-size-medium[^"]*"[^>]*>([^<]+)</);
+    const priceM = seg.match(/<span class="a-offscreen">([^<]*(?:EGP|جنيه)[^<]*)<\/span>/);
     if (!titleM || !priceM) continue;
-    const price = Number(priceM[1].replace(/[^0-9.]/g, ''));
+    const price = Number(priceM[1].replace(/,/g, '').replace(/[^0-9.]/g, ''));
     if (!price) continue;
     const srcM = imgTag ? (imgTag[0].match(/src="(https:[^"]+)"/) || imgTag[0].match(/data-src="(https:[^"]+)"/)) : null;
     results.push({
       store: 'amazon',
-      name: titleM[1].trim(),
+      name: titleM[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").trim(),
       price,
       oldPrice: null,
       currency: 'EGP',
@@ -425,7 +559,7 @@ async function searchAmazon(q, debug) {
     });
     if (results.length >= 12) break;
   }
-  const out = { store: 'amazon', ok: true, searchUrl: url, results };
+  const out = { store: 'amazon', ok: true, status: 200, attempts: res.attempts, searchUrl: url, results };
   if (debug) {
     let first = null;
     for (const ch of chunks) {
@@ -555,9 +689,18 @@ function pickNoonResult(results, code, slugName) {
 // with Noon card-price and Amazon offscreen-price fallbacks).
 function parseProductPage(html, finalUrl, pastedUrl, store) {
   let name = null, price = null, image = null;
+  // Jumia product pages nest the Product node inside an @graph array
+  // ([Product, ItemPage, BreadcrumbList, Organization]) — flatten @graph
+  // members so the Product node is found (verified 2026-12-06).
+  const flatNodes = [];
   for (const b of jsonLdBlocks(html)) {
     const arr = Array.isArray(b) ? b : [b];
     for (const node of arr) {
+      if (node && Array.isArray(node['@graph'])) flatNodes.push(...node['@graph']);
+      else flatNodes.push(node);
+    }
+  }
+  for (const node of flatNodes) {
       if (!node || typeof node !== 'object') continue;
       const type = node['@type'];
       if (type !== 'Product' && !(Array.isArray(type) && type.includes('Product'))) continue;
@@ -565,8 +708,14 @@ function parseProductPage(html, finalUrl, pastedUrl, store) {
       const off = node.offers;
       const off0 = Array.isArray(off) ? off[0] : off;
       if (!price && off0 && off0.price != null) price = Number(off0.price) || null;
-      if (!image && node.image) image = Array.isArray(node.image) ? node.image[0] : node.image;
-    }
+      // Jumia's Product.image is an ImageObject ({contentUrl: [...]}) — the
+      // client expects a URL string, so unwrap it (verified 2026-12-06).
+      if (!image && node.image) {
+        const im = node.image;
+        if (typeof im === 'string') image = im;
+        else if (Array.isArray(im)) image = typeof im[0] === 'string' ? im[0] : (im[0] && (im[0].contentUrl || im[0].url)) || null;
+        else if (im && typeof im === 'object') image = (Array.isArray(im.contentUrl) ? im.contentUrl[0] : im.contentUrl) || im.url || null;
+      }
   }
   if (!name) name = cleanTitle(metaContent(html, 'og:title'));
   if (!image) image = metaContent(html, 'og:image');
@@ -638,7 +787,10 @@ async function resolveLink(rawUrl) {
     return { ok: true, store, name: slugName, price: null, currency: 'EGP', image: null, url: u.href, code, tail: null };
   }
   // Jumia / Amazon: try the product page first (fails fast on 403/503).
-  const res = await fetchHtml(u.href, 8000);
+  // Jumia fetches use the bot UA + English language (see BOT_UA) so the
+  // page stays on the English version (Arabic headers redirect to /ar/,
+  // whose names don't match the catalog); Amazon keeps the browser UA.
+  const res = await fetchHtml(u.href, 8000, store === 'jumia' ? BOT_UA : UA, store === 'jumia' ? 'en-US,en;q=0.9' : 'ar-EG,ar;q=0.9,en;q=0.8');
   if (res.ok) {
     const finalUrl = res.url || u.href;
     let finalHost = null;
@@ -664,7 +816,7 @@ async function resolveLink(rawUrl) {
 // --- RESOLVE-LINK END ---
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const u = new URL(request.url);
     if (request.method === 'OPTIONS') return new Response(null, { headers: CORS });
 
@@ -714,32 +866,37 @@ export default {
       try { body = await request.json(); } catch (e) { /* fall through to 400 */ }
       const token = auth || (body && body.token) || '';
       if (!env.NOTIFY_TOKEN || token !== env.NOTIFY_TOKEN) return json({ error: 'unauthorized' }, 401);
-      if (!body || !body.productId || !body.title) return json({ error: 'missing productId/title' }, 400);
+      const items = (body && Array.isArray(body.items) && body.items.length)
+        ? body.items.filter(i => i && i.productId && i.title)
+        : (body && body.productId && body.title ? [body] : []);
+      if (!items.length) return json({ error: 'missing productId/title' }, 400);
       if (!env.VAPID_PRIVATE_KEY) return json({ error: 'VAPID_PRIVATE_KEY secret not set' }, 500);
       if (!env.PUSH_SUBS) return json({ error: 'PUSH_SUBS KV not bound' }, 500);
       const listed = await env.PUSH_SUBS.list({ prefix: 'sub:', limit: 1000 });
-      const payload = {
-        title: body.title,
-        body: body.body || '',
-        url: body.url || ('https://aboyehea.github.io/ishtryemta/products/' + body.productId + '.html'),
-        productId: body.productId,
-      };
+      const payloadFor = (it) => ({
+        title: it.title,
+        body: it.body || '',
+        url: it.url || ('https://aboyehea.github.io/ishtryemta/products/' + it.productId + '.html'),
+        productId: it.productId,
+      });
       let sent = 0, failed = 0, gone = 0, matched = 0;
       const jobs = [];
       for (const k of listed.keys) {
         const v = await env.PUSH_SUBS.get(k.name, 'json');
         if (!v) continue;
         const follows = [...(v.productIds || []), ...(v.interests || [])];
-        if (!follows.includes(body.productId)) continue;
+        for (const it of items) {
+        if (!follows.includes(it.productId)) continue;
         matched++;
         jobs.push((async () => {
           try {
-            const status = await sendWebPush(v, payload, env);
+            const status = await sendWebPush(v, payloadFor(it), env);
             if (status === 201 || status === 200) { sent++; }
             else if (status === 404 || status === 410) { gone++; await env.PUSH_SUBS.delete(k.name); }
             else { failed++; }
           } catch (e) { failed++; }
         })());
+        }
       }
       await Promise.all(jobs);
       return json({ ok: true, matched, sent, failed, gone });
@@ -750,7 +907,13 @@ export default {
       const target = u.searchParams.get('url') || '';
       if (!target) return json({ error: 'missing url' }, 400);
       let dest = target;
-      if (store === 'jumia') dest = deepLinkFor(target) || target;
+      // COMMISSION RULE: a Jumia redirect goes ONLY to a harvested jmia.io
+      // deep link — never to the plain product URL (zero commission).
+      if (store === 'jumia') {
+        const deep = deepLinkFor(target);
+        if (!deep) return json({ error: 'no_deep_link' }, 404);
+        dest = deep;
+      }
       return Response.redirect(dest, 302);
     }
 
@@ -767,17 +930,66 @@ export default {
       const q = (u.searchParams.get('q') || '').trim();
       if (!q) return json({ error: 'missing q' }, 400);
       const dbg = u.searchParams.get('debug') === '1';
-      const [j, n, a] = await Promise.all([searchJumia(q, dbg), searchNoon(q, dbg), searchAmazon(q, dbg)]);
-      const results = [...j.results, ...n.results, ...a.results].sort((a, b) => a.price - b.price);
+      // NOON ONLY (owner order 2026-12-13 18:35): live search never calls
+      // Jumia/Amazon. Every returned result is store=noon with a buyUrl =
+      // Noon product URL + our full affiliate UTM; anything else is dropped
+      // before responding, so a customer can never buy untracked.
+      const noonOnly = (arr) => (Array.isArray(arr) ? arr : []).filter((r) =>
+        r && r.store === 'noon' && r.buyUrl &&
+        r.buyUrl.includes('noon.com') &&
+        r.buyUrl.includes('utm_campaign=CMP2ce0b63a6a1anoon') &&
+        r.buyUrl.includes('utm_medium=AFF5ba6fa48ec76') &&
+        r.buyUrl.includes('utm_source=C1000264L'));
+      const qKey = 'sc:' + q.toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 100);
+      // Fresh-cache fast path: a repeated query within 10 minutes is served
+      // instantly from KV (Noon results only — old mixed-store cache entries
+      // are filtered by noonOnly and ignored when nothing Noon remains).
+      // debug=1 always bypasses it so diagnostics show Noon's real status.
+      if (!dbg && env.PUSH_SUBS) {
+        try {
+          const cached = await env.PUSH_SUBS.get(qKey, 'json');
+          const fresh = cached && cached.at && (Date.now() - Date.parse(cached.at) < 600000);
+          const cachedResults = fresh ? noonOnly(cached.results) : [];
+          if (cachedResults.length) {
+            return json({ query: q, at: new Date().toISOString(), results: cachedResults, cached: true, cached_at: cached.at, sources: { noon: { ok: true, count: cachedResults.length, status: 200, cached: true } } });
+          }
+        } catch { /* cache read must never break search */ }
+      }
+      const n = await searchNoon(q, dbg);
+      const results = noonOnly(n.results).sort((a, b) => a.price - b.price);
+      const sources = {
+        noon: { ok: n.ok, count: results.length, status: n.status, error: n.error, attempts: n.attempts, searchUrl: n.searchUrl, diag: n.diag },
+      };
+      // STALE CACHE FALLBACK: when Noon itself fails (e.g. Cloudflare 520),
+      // serve the last good Noon-only results for this exact query (at most
+      // 1h old, flagged stale) instead of an empty search. Cache lives in
+      // PUSH_SUBS KV under 'sc:'; writes throttled to one per query per
+      // 50 min (KV free-tier write cap) via ctx.waitUntil.
+      if (results.length === 0 && !n.ok && env.PUSH_SUBS) {
+        try {
+          const cached = await env.PUSH_SUBS.get(qKey, 'json');
+          const cachedResults = cached ? noonOnly(cached.results) : [];
+          if (cachedResults.length) {
+            return json({ query: q, at: new Date().toISOString(), results: cachedResults, stale: true, cached_at: cached.at, sources: { ...sources, cache: { hit: true, cached_at: cached.at } } });
+          }
+        } catch { /* cache read must never break search */ }
+      }
+      if (results.length > 0 && env.PUSH_SUBS && ctx && typeof ctx.waitUntil === 'function') {
+        const payload = { at: new Date().toISOString(), results };
+        ctx.waitUntil((async () => {
+          try {
+            const prev = await env.PUSH_SUBS.get(qKey, 'json');
+            if (!prev || !prev.at || Date.now() - Date.parse(prev.at) > 3000000) {
+              await env.PUSH_SUBS.put(qKey, JSON.stringify(payload), { expirationTtl: 3600 });
+            }
+          } catch { /* cache write must never break search */ }
+        })());
+      }
       return json({
         query: q,
         at: new Date().toISOString(),
         results,
-        sources: {
-          jumia: { ok: j.ok, count: j.results.length, status: j.status, error: j.error, searchUrl: j.searchUrl, diag: j.diag },
-          noon: { ok: n.ok, count: n.results.length, status: n.status, error: n.error, searchUrl: n.searchUrl, diag: n.diag },
-          amazon: { ok: a.ok, count: a.results.length, status: a.status, error: a.error, searchUrl: a.searchUrl, diag: a.diag },
-        },
+        sources,
       });
     }
 
