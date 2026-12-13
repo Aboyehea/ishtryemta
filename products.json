@@ -720,7 +720,7 @@
    ],
    "spec": "ميكانيكي • 1500 وات • أبيض",
    "verdict": "buy",
-   "verdict_reason": "رنين أرخص سعر حالي 4,249 جنيه",
+   "verdict_reason": "نون أرخص سعر حالي 4,286 جنيه",
    "last_checked": "2026-12-13"
   },
   {
@@ -2732,7 +2732,7 @@
    ],
    "spec": "600 وات • سرعتان • كوب 600 مل • شفرات ستانلس • نظام EasyTwist • أبيض وأزرق",
    "verdict": "buy",
-   "verdict_reason": "شرف دي جي أرخص سعر حالي 2,175 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 2,190 جنيه"
   },
   {
    "category": "kitchen",
@@ -2763,7 +2763,7 @@
    ],
    "spec": "1500 وات • 5 لتر • تحكم ديجيتال • 8 برامج طهي • تايمر 60 دقيقة • وظيفة تجفيف وتدفئة • أسود",
    "verdict": "buy",
-   "verdict_reason": "رنين أرخص سعر حالي 2,949 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 3,070 جنيه"
   },
   {
    "category": "kitchen",
@@ -2960,7 +2960,7 @@
    ],
    "spec": "10 لتر • غاز طبيعي • شاشة ديجيتال • إشعال إلكتروني • ضمان 3 سنوات • رمادي",
    "verdict": "buy",
-   "verdict_reason": "رنين أرخص سعر حالي 5,899 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 6,399 جنيه"
   },
   {
    "category": "heaters",
@@ -4599,7 +4599,7 @@
   },
   {
    "category": "watches",
-   "drop": true,
+   "drop": false,
    "id": "casio-w-218h-4bvdf",
    "image": "https://media.centrepointstores.com/i/centrepoint/163619927-W218H4BVDFCP18102021_01-2100.jpg",
    "name": "ساعة كاسيو W-218H-4BVDF ديجيتال — مقاومة للماء 50 متر",
@@ -4608,8 +4608,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/men-resin-digital-wrist-watch-w-218h-4bvdf/N40717826A/p/?o=e50b2f401ce15c8e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 1472,
+     "last_checked": "2026-12-13",
+     "price": 2150,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/men-resin-digital-wrist-watch-w-218h-4bvdf/N40717826A/p/?o=e50b2f401ce15c8e"
@@ -4617,7 +4617,7 @@
     {
      "affiliate_url": null,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 2079,
      "stale": false,
      "store": "raneen",
@@ -4625,8 +4625,8 @@
     }
    ],
    "spec": "ديجيتال • بطارية 7 سنوات • مقاومة للماء 50 متر • 44.4 مم",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 2,079 لـ 1,472 — وفّرت 607 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 1,472 لـ 2,150 على نون — استنى نزول"
   },
   {
    "category": "watches",
@@ -4638,7 +4638,7 @@
     {
      "affiliate_url": "https://jmia.io/Q4w1tG5",
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 2175,
      "stale": false,
      "store": "jumia",
@@ -4648,7 +4648,7 @@
      "affiliate_url": "https://www.noon.com:443/egypt-en/men-s-watch/N44260489A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 2175,
      "stale": false,
      "store": "noon",
@@ -4669,7 +4669,7 @@
     {
      "affiliate_url": "https://jmia.io/RAvMwoJ",
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 712,
      "stale": false,
      "store": "jumia",
@@ -4679,8 +4679,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/blemish-control-cleanser-for-acne-skin-and-blemish-prone-skin-236ml/N53417489A/p/?o=ada0a09cd7aadc6e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 620.68,
+     "last_checked": "2026-12-13",
+     "price": 524.26,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/blemish-control-cleanser-for-acne-skin-and-blemish-prone-skin-236ml/N53417489A/p/?o=ada0a09cd7aadc6e"
@@ -4688,7 +4688,7 @@
    ],
    "spec": "جل-رغوة • حمض الساليسيليك 2% + نياسيناميد • 3 سيراميدات أساسية • 236 مل",
    "verdict": "buy",
-   "verdict_reason": "نزل من 692.20 لـ 620.68 — وفّرت 71.52 جنيه",
+   "verdict_reason": "نزل من 692.20 لـ 524.26 — وفّرت 167.94 جنيه",
    "last_checked": "2026-12-12"
   },
   {
@@ -4701,7 +4701,7 @@
     {
      "affiliate_url": "https://jmia.io/191Komy",
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 590,
      "stale": false,
      "store": "jumia",
@@ -4711,7 +4711,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pm-facial-moisturizing-lotion-night-cream-with-hyaluronic-acid-and-niacinamide-52ml/N51065452A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-13",
      "price": 583.75,
      "stale": false,
      "store": "noon",
@@ -4733,7 +4733,7 @@
     {
      "affiliate_url": "https://jmia.io/R0n7bBW",
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 618,
      "stale": false,
      "store": "jumia",
@@ -4743,8 +4743,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/~cerave/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-236ml/N51065045A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 600.45,
+     "last_checked": "2026-12-13",
+     "price": 532.34,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/~cerave/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-236ml/N51065045A/p/"
@@ -4752,7 +4752,7 @@
    ],
    "spec": "غسول مرطب • سيراميدات + حمض الهيالورونيك • للبشرة العادية إلى الجافة • 236 مل",
    "verdict": "buy",
-   "verdict_reason": "نزل من 613.35 لـ 600.45 — وفّرت 12.9 جنيه",
+   "verdict_reason": "نزل من 613.35 لـ 532.34 — وفّرت 81.01 جنيه",
    "last_checked": "2026-12-12"
   },
   {
@@ -4765,7 +4765,7 @@
     {
      "affiliate_url": "https://jmia.io/KzmyG3D",
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 994,
      "stale": false,
      "store": "jumia",
@@ -4775,8 +4775,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-clear-473ml/N47570895A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 839.4,
+     "last_checked": "2026-12-13",
+     "price": 748.49,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-clear-473ml/N47570895A/p/"
@@ -4784,7 +4784,7 @@
    ],
    "spec": "غسول كريمي مرطب • 3 سيراميدات + حمض الهيالورونيك • للوجه والجسم • 473 مل",
    "verdict": "buy",
-   "verdict_reason": "نزل من 965.25 لـ 839.4 — وفّرت 125.85 جنيه",
+   "verdict_reason": "نزل من 965.25 لـ 748.49 — وفّرت 216.76 جنيه",
    "last_checked": "2026-12-12"
   },
   {
@@ -5534,7 +5534,7 @@
    ],
    "spec": "2000 وات • سعة 21 لتر • شفط 21,000 باسكال • فلتر HEPA • كابل 6 م • أسود/أزرق مائي",
    "verdict": "buy",
-   "verdict_reason": "رنين أرخص سعر حالي 7,029 جنيه",
+   "verdict_reason": "جوميا أرخص سعر حالي 7,717.63 جنيه",
    "last_checked": "2026-12-12"
   },
   {
