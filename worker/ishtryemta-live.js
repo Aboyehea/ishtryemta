@@ -1,6 +1,9 @@
 // ishtryemta live-search worker — Cloudflare Workers (free tier, 100k req/day)
-// GET /search?q=...  -> live product results from NOON ONLY (owner order 2026-12-13 18:35:
-// live search is Noon only — no Jumia/Amazon in live search, every buyUrl carries our Noon UTM)
+// GET /search?q=...  -> live results: NOON (buyUrl = product URL + our UTM) +
+// JUMIA TRACKED ONLY (owner order 2026-12-13 18:48, amending 18:35 noon-only:
+// a Jumia result appears ONLY when its jmia.io deep link is already harvested;
+// untracked Jumia is dropped before responding — no display-only in live
+// search. Amazon stays out of live search entirely.)
 // GET /go?store=jumia&url=<product-url> -> 302 to the harvested JForce deep link; 404 when none was harvested (never a plain Jumia URL — zero commission).
 // GET / -> status JSON
 // The store (aboyehea.github.io/ishtryemta) calls /search when the local catalog has few/no hits,
@@ -162,54 +165,206 @@ async function sendWebPush(sub, payloadObj, env) {
 }
 // --- WEB PUSH END ---
 
-// Jumia product-URL tail -> harvested JForce deep link (jmia.io). Update when new links are harvested.
-// Tails are the unique id at the end of the Jumia product URL (mpg... or the numeric id).
+// Jumia product-URL tail -> harvested JForce deep link (jmia.io).
+// Static snapshot regenerated 2026-12-13 from products.json (165 links, was 44);
+// at runtime getJumiaDeep() merges in the published products.json (1h module
+// cache) so daily JForce links join automatically. Tails are the unique id
+// at the end of the Jumia product URL (mpg... or the numeric id) — the same
+// tail Jumia search-result URLs carry (verified against live results).
 const JUMIA_DEEP = {
-  '116159564': 'https://jmia.io/AaTa1ls', // lattafa-khamrah-edp-100ml
-  '130235562': 'https://jmia.io/KD456Lw', // pampers-baby-dry-size-1-60
-  '133608272': 'https://jmia.io/chrhlbX', // mora-engraved-f93-blanket-220x240
-  '133711734': 'https://jmia.io/k1nQPjg', // mora-perla-l76-blanket-220x240
-  '133915272': 'https://jmia.io/GGbYAes', // olympic-heater-turbo
-  '133953278': 'https://jmia.io/jIFp6MT', // pampers-complete-clean-wipes-64
-  '134004202': 'https://jmia.io/O0aUhEm', // philips-airfryer-hd9270
-  '134057213': 'https://jmia.io/RN58Hnx', // casio-f-91w-1dg
-  '134233475': 'https://jmia.io/Z3B8PUR', // adidas-lite-racer-4-0
-  '134268906': 'https://jmia.io/Fo9mfyI', // lattafa-yara-elixir-edp-100ml
-  '134292045': 'https://jmia.io/zsx6Qky', // mora-perla-g18-blanket-220x240
-  '134515924': 'https://jmia.io/rqXbuYA', // infinix-note-60
-  '134530951': 'https://jmia.io/5GjKqCf', // fresh-cooker-jumbo
-  '134680415': 'https://jmia.io/8SUbIUW', // adidas-galaxy-7
-  '134699146': 'https://jmia.io/SQwhgdv', // cerave-foaming-cleanser-236ml
-  '134739651': 'https://jmia.io/qUfgeyP', // garnier-fast-bright-vitamin-c-serum-30ml
-  '134922979': 'https://jmia.io/v9lq9fH', // panasonic-vacuum
-  '134989838': 'https://jmia.io/ptx2kOG', // fresh-fridge-369
-  '135148900': 'https://jmia.io/U882uO2', // adidas-runfalcon-6
-  '135175152': 'https://jmia.io/nEtIgGC', // redmi-17-5g
-  '135443390': 'https://jmia.io/ggnaPN3', // redmi-note-14-pro
-  '135493618': 'https://jmia.io/BHqDSwn', // haier-washer-11
-  '30915897': 'https://jmia.io/Qa3R5cD', // maybelline-lash-sensational-sky-high-mascara
-  '39067424': 'https://jmia.io/2EjZ0dn', // olympic-heater-mech
-  '46125726': 'https://jmia.io/6FRhx5T', // johnsons-baby-shampoo-500ml
-  'mpg1114698': 'https://jmia.io/liDcRua', // lattafa-yara-edp-100ml
-  'mpg3959075': 'https://jmia.io/PqCns6s', // zanussi-washer-8
-  'mpg3968142': 'https://jmia.io/1hUzHuf', // redmi-note-15
-  'mpg3968961': 'https://jmia.io/8qjyMLC', // galaxy-a17
-  '134071677': 'https://jmia.io/LqKO3EE', // hp-victus-15-fa2013dx
-  '134272592': 'https://jmia.io/lVurOjg', // braun-hand-blender-mq20001mwh
-  '134376719': 'https://jmia.io/vl3KYAK', // lenovo-ideapad-slim-3-15irh10-i7
-  '134450541': 'https://jmia.io/leCUM6j', // tornado-55ua5300e
-  '134984131': 'https://jmia.io/FZoUJpK', // tefal-airfryer-ey2418eg-5l
-  '135107257': 'https://jmia.io/SMDwNw9', // fresh-airfryer-faf-d1500b-5l
-  '135115067': 'https://jmia.io/sHjQy4H', // hp-15-fd2003ne
-  '135291561': 'https://jmia.io/7nx6iyx', // kenwood-mixer-khh01-000si
-  '135403905': 'https://jmia.io/MgIzJdv', // asus-vivobook-15-x1504ma-bq853w
-  'mpg3898417': 'https://jmia.io/JAGKg1T', // xiaomi-redmi-buds-6-active
-  'mpg3964923': 'https://jmia.io/SvOQ107', // philips-airfryer-hd9200-91
-  'mpg765612': 'https://jmia.io/rE6EyJ2', // microsoft-xbox-wireless-controller-carbon-black
+  '116159564': 'https://jmia.io/AaTa1ls',
+  '125189305': 'https://jmia.io/IXEg6Mc',
+  '130035297': 'https://jmia.io/JgT9p24',
+  '130235562': 'https://jmia.io/KD456Lw',
+  '130598786': 'https://jmia.io/f9L9Ohh',
+  '130603668': 'https://jmia.io/EXqcQBF',
+  '131931982': 'https://jmia.io/Z79CMrF',
+  '133041935': 'https://jmia.io/aQzoMZv',
+  '133551027': 'https://jmia.io/Cxopd8P',
+  '133563621': 'https://jmia.io/qs3wGaO',
+  '133565087': 'https://jmia.io/MwDVr1v',
+  '133608272': 'https://jmia.io/chrhlbX',
+  '133621740': 'https://jmia.io/SyRXnAP',
+  '133711734': 'https://jmia.io/k1nQPjg',
+  '133743842': 'https://jmia.io/70nrGeQ',
+  '133782404': 'https://jmia.io/AGWk14A',
+  '133884584': 'https://jmia.io/n6rbnGq',
+  '133902232': 'https://jmia.io/hLkHKiN',
+  '133915272': 'https://jmia.io/GGbYAes',
+  '133948567': 'https://jmia.io/bT7RkUv',
+  '133949061': 'https://jmia.io/R0n7bBW',
+  '133949071': 'https://jmia.io/RAvMwoJ',
+  '133953278': 'https://jmia.io/jIFp6MT',
+  '133977043': 'https://jmia.io/FhqrY8j',
+  '133987537': 'https://jmia.io/Ec5VKWK',
+  '134004202': 'https://jmia.io/O0aUhEm',
+  '134006960': 'https://jmia.io/zIuQX6q',
+  '134007694': 'https://jmia.io/FCQ6AFi',
+  '134038835': 'https://jmia.io/j9zLJjJ',
+  '134045236': 'https://jmia.io/bo0n7Wa',
+  '134057213': 'https://jmia.io/RN58Hnx',
+  '134070533': 'https://jmia.io/ZXpgqrE',
+  '134077036': 'https://jmia.io/W9GJCWx',
+  '134124765': 'https://jmia.io/YSTNf7k',
+  '134145644': 'https://jmia.io/lhNDk33',
+  '134163219': 'https://jmia.io/skPqv7T',
+  '134180273': 'https://jmia.io/FCLWwZx',
+  '134182296': 'https://jmia.io/9bUXQv7',
+  '134185963': 'https://jmia.io/PhkpGVb',
+  '134199523': 'https://jmia.io/XlyZHB9',
+  '134215663': 'https://jmia.io/tpl5L3J',
+  '134221494': 'https://jmia.io/xV1594E',
+  '134233475': 'https://jmia.io/Z3B8PUR',
+  '134237295': 'https://jmia.io/gByoW4X',
+  '134258444': 'https://jmia.io/Q4w1tG5',
+  '134268906': 'https://jmia.io/Fo9mfyI',
+  '134270679': 'https://jmia.io/TRyMMe1',
+  '134272592': 'https://jmia.io/lVurOjg',
+  '134292045': 'https://jmia.io/zsx6Qky',
+  '134327220': 'https://jmia.io/agN6H8a',
+  '134338418': 'https://jmia.io/SNVjH7k',
+  '134338424': 'https://jmia.io/qKA2XAJ',
+  '134346021': 'https://jmia.io/HoIwDmr',
+  '134376719': 'https://jmia.io/vl3KYAK',
+  '134427968': 'https://jmia.io/XcuWE9l',
+  '134437792': 'https://jmia.io/K0fGrJI',
+  '134445466': 'https://jmia.io/t6djreL',
+  '134450541': 'https://jmia.io/leCUM6j',
+  '134469342': 'https://jmia.io/7pJ7B6D',
+  '134470436': 'https://jmia.io/lF1HiD1',
+  '134481323': 'https://jmia.io/lOv2XyW',
+  '134485555': 'https://jmia.io/nx6pyNz',
+  '134491098': 'https://jmia.io/HQUt4ju',
+  '134515918': 'https://jmia.io/mrI1D7D',
+  '134515924': 'https://jmia.io/rqXbuYA',
+  '134526497': 'https://jmia.io/Fz3EiB9',
+  '134530951': 'https://jmia.io/5GjKqCf',
+  '134548637': 'https://jmia.io/teFiMWG',
+  '134611637': 'https://jmia.io/LIICmO8',
+  '134627694': 'https://jmia.io/M5POEWj',
+  '134631792': 'https://jmia.io/PvnZm7w',
+  '134635380': 'https://jmia.io/cc4FqiQ',
+  '134643328': 'https://jmia.io/RF8f5NW',
+  '134657240': 'https://jmia.io/SEzy9b9',
+  '134680415': 'https://jmia.io/8SUbIUW',
+  '134680418': 'https://jmia.io/Ktv7Z5E',
+  '134680487': 'https://jmia.io/8iu7eEO',
+  '134699146': 'https://jmia.io/SQwhgdv',
+  '134706571': 'https://jmia.io/ODFsRTh',
+  '134739651': 'https://jmia.io/qUfgeyP',
+  '134784237': 'https://jmia.io/lcTcmsF',
+  '134799971': 'https://jmia.io/hqtvBEA',
+  '134894667': 'https://jmia.io/YjXbG7f',
+  '134919118': 'https://jmia.io/eycJQOA',
+  '134922979': 'https://jmia.io/v9lq9fH',
+  '134961497': 'https://jmia.io/4b2hUUl',
+  '134977355': 'https://jmia.io/aE3huJa',
+  '134981223': 'https://jmia.io/I9xYGwg',
+  '134984131': 'https://jmia.io/FZoUJpK',
+  '134984150': 'https://jmia.io/CcAWXjI',
+  '134989838': 'https://jmia.io/ptx2kOG',
+  '135009109': 'https://jmia.io/HZJRv7c',
+  '135051570': 'https://jmia.io/HKbNZA6',
+  '135073628': 'https://jmia.io/mUU4AkD',
+  '135073877': 'https://jmia.io/hNZXCwE',
+  '135107257': 'https://jmia.io/SMDwNw9',
+  '135108725': 'https://jmia.io/zK3TIsu',
+  '135115067': 'https://jmia.io/sHjQy4H',
+  '135118305': 'https://jmia.io/bXBR3aB',
+  '135124860': 'https://jmia.io/SpZ6jYQ',
+  '135136946': 'https://jmia.io/WhzNLSV',
+  '135137213': 'https://jmia.io/3oE4PDh',
+  '135148900': 'https://jmia.io/U882uO2',
+  '135148901': 'https://jmia.io/OtfjeRj',
+  '135175152': 'https://jmia.io/yAm0M1t',
+  '135184302': 'https://jmia.io/lV7i5jW',
+  '135196059': 'https://jmia.io/Ey646Xw',
+  '135196509': 'https://jmia.io/GX1fHog',
+  '135203914': 'https://jmia.io/Gxpz5nm',
+  '135204650': 'https://jmia.io/fQLkp4n',
+  '135231614': 'https://jmia.io/mHJ0J6l',
+  '135233345': 'https://jmia.io/XwEEYvk',
+  '135233787': 'https://jmia.io/saaBhOz',
+  '135241110': 'https://jmia.io/7xRSx87',
+  '135241132': 'https://jmia.io/zW5sKSG',
+  '135243348': 'https://jmia.io/gk5Uwe5',
+  '135248432': 'https://jmia.io/BQ5Qb0Z',
+  '135248599': 'https://jmia.io/pk9LT0y',
+  '135255033': 'https://jmia.io/LF2lfCp',
+  '135259071': 'https://jmia.io/FIounSD',
+  '135261448': 'https://jmia.io/aJHqePQ',
+  '135270981': 'https://jmia.io/Zku3sAi',
+  '135274080': 'https://jmia.io/4fwTRJI',
+  '135291561': 'https://jmia.io/7nx6iyx',
+  '135291736': 'https://jmia.io/V8WE10i',
+  '135301093': 'https://jmia.io/EcLzm9O',
+  '135337044': 'https://jmia.io/MKZ0ENw',
+  '135337045': 'https://jmia.io/iV4VwDz',
+  '135346442': 'https://jmia.io/2ruwJJZ',
+  '135351388': 'https://jmia.io/yNfmZcs',
+  '135356023': 'https://jmia.io/hAZnYLF',
+  '135403905': 'https://jmia.io/MgIzJdv',
+  '135443390': 'https://jmia.io/ggnaPN3',
+  '135460658': 'https://jmia.io/LfEKWki',
+  '135461656': 'https://jmia.io/fWagfJe',
+  '135491300': 'https://jmia.io/b7uF3ql',
+  '135493618': 'https://jmia.io/BHqDSwn',
+  '23081069': 'https://jmia.io/WMNz6oE',
+  '25270728': 'https://jmia.io/KzmyG3D',
+  '30915897': 'https://jmia.io/Qa3R5cD',
+  '32835507': 'https://jmia.io/2LQIwZC',
+  '39067424': 'https://jmia.io/2EjZ0dn',
+  '44388557': 'https://jmia.io/viwgdDy',
+  '45702866': 'https://jmia.io/beny0Tk',
+  '46125726': 'https://jmia.io/6FRhx5T',
+  '95314097': 'https://jmia.io/zY8q44V',
+  'mpg1114698': 'https://jmia.io/liDcRua',
+  'mpg1154126': 'https://jmia.io/9G5vvA0',
+  'mpg3898417': 'https://jmia.io/JAGKg1T',
+  'mpg3898893': 'https://jmia.io/J7uHh4w',
+  'mpg3921203': 'https://jmia.io/ESAJrbV',
+  'mpg3927715': 'https://jmia.io/7zD5CYH',
+  'mpg3930613': 'https://jmia.io/enx5IJu',
+  'mpg3959075': 'https://jmia.io/PqCns6s',
+  'mpg3964923': 'https://jmia.io/SvOQ107',
+  'mpg3966375': 'https://jmia.io/CSkiQzh',
+  'mpg3967965': 'https://jmia.io/sLIPeV4',
+  'mpg3968142': 'https://jmia.io/1hUzHuf',
+  'mpg3968961': 'https://jmia.io/8qjyMLC',
+  'mpg3969706': 'https://jmia.io/4BE4I1A',
+  'mpg3970089': 'https://jmia.io/x6m1A6Q',
+  'mpg3974937': 'https://jmia.io/nemcTqM',
+  'mpg765612': 'https://jmia.io/rE6EyJ2',
+  'mpg847261': 'https://jmia.io/qSyg7yO',
+  'mpg981402': 'https://jmia.io/191Komy',
 };
 
-function deepLinkFor(url) {
-  for (const [tail, link] of Object.entries(JUMIA_DEEP)) {
+let jumiaDeepCache = null; // {at, map}
+async function getJumiaDeep() {
+  if (jumiaDeepCache && Date.now() - jumiaDeepCache.at < 3600000) return jumiaDeepCache.map;
+  const map = { ...JUMIA_DEEP };
+  try {
+    const res = await fetch('https://aboyehea.github.io/ishtryemta/products.json', { headers: { 'User-Agent': BOT_UA } });
+    if (res.ok) {
+      const data = await res.json();
+      for (const p of (data.products || [])) {
+        for (const r of (p.retailers || [])) {
+          if (r.store !== 'jumia' || !r.affiliate_url || !r.affiliate_url.includes('jmia.io') || !r.url) continue;
+          const m = r.url.match(/-(mpg\d+|\d{6,})\.html/);
+          if (m) map[m[1]] = r.affiliate_url;
+        }
+      }
+    }
+  } catch { /* static map still applies */ }
+  jumiaDeepCache = { at: Date.now(), map };
+  return map;
+}
+
+function deepLinkFor(url, map) {
+  const m = String(url).match(/-(mpg\d+|\d{6,})\.html/);
+  const deep = map || JUMIA_DEEP;
+  if (m && deep[m[1]]) return deep[m[1]];
+  for (const [tail, link] of Object.entries(deep)) {
     if (url.includes(tail)) return link;
   }
   return null;
@@ -361,7 +516,7 @@ function jumiaSearchResults(html) {
   return out;
 }
 
-async function searchJumia(q, debug) {
+async function searchJumia(q, debug, deepMap) {
   // Non-/ar/ catalog: English product names (match the catalog) and "EGP"
   // prices. Fetched with the bot UA + English language (see BOT_UA) — a
   // browser UA gets the Cloudflare challenge here, and Arabic headers make
@@ -370,16 +525,17 @@ async function searchJumia(q, debug) {
   const res = await fetchHtml(url, 8000, BOT_UA, 'en-US,en;q=0.9');
   if (!res.ok) return { store: 'jumia', ok: false, status: res.status, error: res.error || null, attempts: res.attempts, searchUrl: url, results: [] };
   const items = jumiaSearchResults(res.html);
-  // buyUrl is the harvested jmia.io deep link when we have one, else null.
-  // Untracked results are NOT dropped here — the /search handler applies
-  // the "serve Noon" rule before anything reaches the client (pricier than
-  // Noon's lowest, or display-only when Noon is empty — 2026-12-13 fix),
-  // so a customer can never buy untracked.
-  const out = { store: 'jumia', ok: true, status: 200, attempts: res.attempts, searchUrl: url, results: items.map((r) => {
-    r.buyUrl = deepLinkFor(r.url);
+  // TRACKED ONLY (owner order 2026-12-13 18:48): keep a Jumia result ONLY
+  // when its harvested jmia.io deep link exists; buyUrl IS that link.
+  // Untracked results are dropped here, before responding — never
+  // display-only, never plain Jumia URL, so a customer can never buy
+  // untracked. Filter runs over ALL parsed cards, then cap at 12.
+  const tracked = items.map((r) => {
+    r.buyUrl = deepLinkFor(r.url, deepMap);
     return r;
-  }).slice(0, 12) };
-  if (debug) out.diag = { html_len: res.html.length, cards: (res.html.match(/<article class="prd/g) || []).length, parsed: items.length };
+  }).filter((r) => r.buyUrl && r.buyUrl.includes('jmia.io'));
+  const out = { store: 'jumia', ok: true, status: 200, attempts: res.attempts, searchUrl: url, results: tracked.slice(0, 12) };
+  if (debug) out.diag = { html_len: res.html.length, cards: (res.html.match(/<article class="prd/g) || []).length, parsed: items.length, tracked: tracked.length, deep_map: deepMap ? Object.keys(deepMap).length : Object.keys(JUMIA_DEEP).length };
   return out;
 }
 
@@ -910,7 +1066,7 @@ export default {
       // COMMISSION RULE: a Jumia redirect goes ONLY to a harvested jmia.io
       // deep link — never to the plain product URL (zero commission).
       if (store === 'jumia') {
-        const deep = deepLinkFor(target);
+        const deep = deepLinkFor(target, await getJumiaDeep());
         if (!deep) return json({ error: 'no_deep_link' }, 404);
         dest = deep;
       }
@@ -930,45 +1086,52 @@ export default {
       const q = (u.searchParams.get('q') || '').trim();
       if (!q) return json({ error: 'missing q' }, 400);
       const dbg = u.searchParams.get('debug') === '1';
-      // NOON ONLY (owner order 2026-12-13 18:35): live search never calls
-      // Jumia/Amazon. Every returned result is store=noon with a buyUrl =
-      // Noon product URL + our full affiliate UTM; anything else is dropped
-      // before responding, so a customer can never buy untracked.
-      const noonOnly = (arr) => (Array.isArray(arr) ? arr : []).filter((r) =>
-        r && r.store === 'noon' && r.buyUrl &&
-        r.buyUrl.includes('noon.com') &&
-        r.buyUrl.includes('utm_campaign=CMP2ce0b63a6a1anoon') &&
-        r.buyUrl.includes('utm_medium=AFF5ba6fa48ec76') &&
-        r.buyUrl.includes('utm_source=C1000264L'));
+      // NOON + JUMIA-TRACKED-ONLY (owner order 2026-12-13 18:48, amending
+      // 18:35 noon-only): Noon results carry our full affiliate UTM; Jumia
+      // results appear ONLY with a harvested jmia.io buyUrl; Amazon never
+      // enters live search. Anything else is dropped before responding, so
+      // a customer can never buy untracked.
+      const trackedOnly = (arr) => (Array.isArray(arr) ? arr : []).filter((r) =>
+        r && r.buyUrl && (
+          (r.store === 'noon' &&
+            r.buyUrl.includes('noon.com') &&
+            r.buyUrl.includes('utm_campaign=CMP2ce0b63a6a1anoon') &&
+            r.buyUrl.includes('utm_medium=AFF5ba6fa48ec76') &&
+            r.buyUrl.includes('utm_source=C1000264L')) ||
+          (r.store === 'jumia' && r.buyUrl.includes('jmia.io'))));
       const qKey = 'sc:' + q.toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 100);
       // Fresh-cache fast path: a repeated query within 10 minutes is served
-      // instantly from KV (Noon results only — old mixed-store cache entries
-      // are filtered by noonOnly and ignored when nothing Noon remains).
-      // debug=1 always bypasses it so diagnostics show Noon's real status.
+      // instantly from KV (tracked results only — old cache entries are
+      // filtered by trackedOnly and ignored when nothing tracked remains).
+      // debug=1 always bypasses it so diagnostics show the real status.
       if (!dbg && env.PUSH_SUBS) {
         try {
           const cached = await env.PUSH_SUBS.get(qKey, 'json');
           const fresh = cached && cached.at && (Date.now() - Date.parse(cached.at) < 600000);
-          const cachedResults = fresh ? noonOnly(cached.results) : [];
+          const cachedResults = fresh ? trackedOnly(cached.results) : [];
           if (cachedResults.length) {
-            return json({ query: q, at: new Date().toISOString(), results: cachedResults, cached: true, cached_at: cached.at, sources: { noon: { ok: true, count: cachedResults.length, status: 200, cached: true } } });
+            return json({ query: q, at: new Date().toISOString(), results: cachedResults, cached: true, cached_at: cached.at, sources: { cache: { ok: true, count: cachedResults.length, status: 200, cached: true } } });
           }
         } catch { /* cache read must never break search */ }
       }
-      const n = await searchNoon(q, dbg);
-      const results = noonOnly(n.results).sort((a, b) => a.price - b.price);
+      const deepMap = await getJumiaDeep();
+      const [n, j] = await Promise.all([searchNoon(q, dbg), searchJumia(q, dbg, deepMap)]);
+      const noonResults = trackedOnly(n.results);
+      const jumiaResults = trackedOnly(j.results);
+      const results = [...noonResults, ...jumiaResults].sort((a, b) => a.price - b.price);
       const sources = {
-        noon: { ok: n.ok, count: results.length, status: n.status, error: n.error, attempts: n.attempts, searchUrl: n.searchUrl, diag: n.diag },
+        noon: { ok: n.ok, count: noonResults.length, status: n.status, error: n.error, attempts: n.attempts, searchUrl: n.searchUrl, diag: n.diag },
+        jumia: { ok: j.ok, count: jumiaResults.length, status: j.status, error: j.error, attempts: j.attempts, searchUrl: j.searchUrl, diag: j.diag },
       };
-      // STALE CACHE FALLBACK: when Noon itself fails (e.g. Cloudflare 520),
-      // serve the last good Noon-only results for this exact query (at most
+      // STALE CACHE FALLBACK: when both sources fail (e.g. Noon 520),
+      // serve the last good tracked results for this exact query (at most
       // 1h old, flagged stale) instead of an empty search. Cache lives in
       // PUSH_SUBS KV under 'sc:'; writes throttled to one per query per
       // 50 min (KV free-tier write cap) via ctx.waitUntil.
-      if (results.length === 0 && !n.ok && env.PUSH_SUBS) {
+      if (results.length === 0 && !n.ok && !j.ok && env.PUSH_SUBS) {
         try {
           const cached = await env.PUSH_SUBS.get(qKey, 'json');
-          const cachedResults = cached ? noonOnly(cached.results) : [];
+          const cachedResults = cached ? trackedOnly(cached.results) : [];
           if (cachedResults.length) {
             return json({ query: q, at: new Date().toISOString(), results: cachedResults, stale: true, cached_at: cached.at, sources: { ...sources, cache: { hit: true, cached_at: cached.at } } });
           }
