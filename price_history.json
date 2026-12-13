@@ -2035,6 +2035,10 @@
   {
    "date": "2026-12-12",
    "lowest": 2199
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 2199
   }
  ],
  "blender-ice-crush-function-multi-mill-grinder-chopper-2-spee": [
@@ -2049,6 +2053,10 @@
   {
    "date": "2026-12-12",
    "lowest": 3249
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 3249
   }
  ],
  "blender-smoothie-maker-1-5l-with-multi-mill-grinder-chopper": [
@@ -2058,6 +2066,10 @@
   },
   {
    "date": "2026-12-12",
+   "lowest": 2200
+  },
+  {
+   "date": "2026-12-13",
    "lowest": 2200
   }
  ],
@@ -2072,6 +2084,10 @@
   },
   {
    "date": "2026-12-12",
+   "lowest": 2812
+  },
+  {
+   "date": "2026-12-13",
    "lowest": 2812
   }
  ],
@@ -6697,6 +6713,10 @@
   {
    "date": "2026-12-12",
    "lowest": 2597
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 2597
   }
  ],
  "kenwood-blender-blm45-720ss-1000w-2l-glass-jug-with-smoothie": [
@@ -6724,6 +6744,10 @@
   },
   {
    "date": "2026-12-12",
+   "lowest": 1978
+  },
+  {
+   "date": "2026-12-13",
    "lowest": 1978
   }
  ],
