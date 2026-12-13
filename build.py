@@ -515,7 +515,7 @@ function normAr(s){
 }
 function searchHay(p){
   const catLabel = (CATS.find(c => c.id === p.cat) || {label:""}).label;
-  return normAr([p.name, p.spec, catLabel, p.brand || "", p.prices.map(x => x.store).join(" ")].join(" "));
+  return normAr([p.name, p.spec, catLabel, p.brand || "", p.id.replace(/-/g, " "), p.prices.map(x => x.store).join(" ")].join(" "));
 }
 PRODUCTS.forEach(p => { p._hay = searchHay(p); p._tokens = p._hay.split(/[\\s\\-–—\\/().,،:؛]+/).filter(Boolean); });
 
@@ -612,7 +612,8 @@ function render(){
     if (activeVerdict === "buy" && p.verdict !== "buy") return false;
     if (activeVerdict === "wait" && p.verdict !== "wait") return false;
     /* Flexible search: EVERY query word must be a PREFIX of some token in the
-       normalized searchable text (name + spec + Arabic category + brand + stores).
+       normalized searchable text (name + spec + Arabic category + brand + id words + stores —
+       id words make English queries like "redmi" match Arabic-named products).
        Prefix-of-token (not substring) so "1500 وات" finds the heaters but not a
        watch whose model merely contains "1500" and "سنوات". */
     if (qWords.length && !qWords.every(w => p._tokens.some(t => t.startsWith(w)))) return false;
