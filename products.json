@@ -7136,7 +7136,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "realme-note-60x-4g-4gb-128gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZB0AE780A5D8AD585E3E2Z/45/_/1779345009/8293afb0-03d4-4362-a531-1df67259efbe.jpg",
    "name": "ريلمي نوت 60x (4G) — 4 جيجا رام + 128 جيجا — أسود",
@@ -7146,8 +7146,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/note-60x-4g-dual-sim-marble-black-4gb-ram-128gb-middle-east-version/N70161873V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 10250.0,
+     "last_checked": "2026-12-13",
+     "price": 10249.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/note-60x-4g-dual-sim-marble-black-4gb-ram-128gb-middle-east-version/N70161873V/p/"
@@ -7155,8 +7155,8 @@
    ],
    "spec": "شريحتين • 4G • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 10,250 جنيه.",
-   "last_checked": "2026-12-12"
+   "verdict_reason": "نزل من 10,250 لـ 10,249.95 — وفّرت 0.05 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
@@ -7169,7 +7169,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c100x-dual-sim-golden-coast-6gb-128gb-4g-middle-east-version/N70543680V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 11850,
      "stale": false,
      "store": "noon",
@@ -7179,7 +7179,7 @@
    "spec": "شريحتين • 4G • ذهبي",
    "verdict": "buy",
    "verdict_reason": "نزل من 11,999 لـ 11,850 — وفّرت 149 جنيه",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
@@ -7193,7 +7193,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c100x-dual-sim-deepblue-tides-6gb-128gb-4g-middle-east-version/N70543687V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-11",
+     "last_checked": "2026-12-13",
      "price": 11850,
      "stale": false,
      "store": "noon",
@@ -7202,7 +7202,8 @@
    ],
    "spec": "شريحتين • 4G • أزرق داكن",
    "verdict": "buy",
-   "verdict_reason": "نزل من 11,999 لـ 11,850 — وفّرت 149 جنيه"
+   "verdict_reason": "نزل من 11,999 لـ 11,850 — وفّرت 149 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
@@ -7216,7 +7217,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c100-dual-sim-glory-white-6gb-128gb-middle-east-version-4g-with-free-buds-t200-lite/N70543685V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 14499.0,
      "stale": false,
      "store": "noon",
@@ -7226,7 +7227,7 @@
    "spec": "شريحتين • 4G • أبيض • نسخة الشرق الأوسط",
    "verdict": "buy",
    "verdict_reason": "أقل سعر متاح على نون 14,499 جنيه.",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
@@ -7239,7 +7240,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c85-dual-sim-4g-swan-black-8gb-ram-256gb-international-version/N70278166V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 15199.0,
      "stale": false,
      "store": "noon",
@@ -7249,7 +7250,7 @@
    "spec": "شريحتين • 4G • أسود",
    "verdict": "buy",
    "verdict_reason": "أقل سعر متاح على نون 15,199 جنيه.",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
@@ -7262,7 +7263,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c85-dual-sim-4g-kingfisher-blue-8gb-ram-256gb-international-version/N70278167V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 15194.0,
      "stale": false,
      "store": "noon",
@@ -7272,7 +7273,7 @@
    "spec": "شريحتين • 4G • أزرق",
    "verdict": "buy",
    "verdict_reason": "أقل سعر متاح على نون 15,194 جنيه.",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
