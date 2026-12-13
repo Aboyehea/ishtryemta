@@ -2805,6 +2805,10 @@
   {
    "date": "2026-12-12",
    "lowest": 13550
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 13550
   }
  ],
  "cooling-only-split-mission-air-conditioner-2-25": [
@@ -3823,6 +3827,10 @@
   {
    "date": "2026-12-12",
    "lowest": 16100
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 16100
   }
  ],
  "foldable-treadmill-3hp-dc-turbo-motor-120kg-speed-1-12km-h-l": [
@@ -3836,6 +3844,10 @@
   },
   {
    "date": "2026-12-12",
+   "lowest": 18842
+  },
+  {
+   "date": "2026-12-13",
    "lowest": 18842
   }
  ],
@@ -5653,6 +5665,10 @@
   {
    "date": "2026-12-12",
    "lowest": 11999
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 11999
   }
  ],
  "icon-3220-electric-treadmill-2-5hp-motor-14-speeds-15-level": [
@@ -5674,6 +5690,10 @@
   },
   {
    "date": "2026-12-12",
+   "lowest": 13999
+  },
+  {
+   "date": "2026-12-13",
    "lowest": 13999
   }
  ],
@@ -13208,6 +13228,10 @@
   },
   {
    "date": "2026-12-12",
+   "lowest": 19750
+  },
+  {
+   "date": "2026-12-13",
    "lowest": 19750
   }
  ],
