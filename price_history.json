@@ -1015,6 +1015,10 @@
   {
    "date": "2026-12-12",
    "lowest": 24396.75
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 24330
   }
  ],
  "air-conditioner-1-5-hp-cool-inverter-eco-hsu": [
@@ -1025,6 +1029,10 @@
   {
    "date": "2026-12-12",
    "lowest": 20666
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 20666
   }
  ],
  "air-conditioner-mission-pro-cooling-only-1-5-msct": [
@@ -1034,6 +1042,10 @@
   },
   {
    "date": "2026-12-12",
+   "lowest": 28999.95
+  },
+  {
+   "date": "2026-12-13",
    "lowest": 28999.95
   }
  ],
@@ -2674,6 +2686,10 @@
   },
   {
    "date": "2026-12-12",
+   "lowest": 31499
+  },
+  {
+   "date": "2026-12-13",
    "lowest": 31499
   }
  ],
@@ -4462,6 +4478,10 @@
   },
   {
    "date": "2026-12-12",
+   "lowest": 27949
+  },
+  {
+   "date": "2026-12-13",
    "lowest": 27949
   }
  ],
@@ -12653,6 +12673,10 @@
   {
    "date": "2026-12-12",
    "lowest": 19990
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 20050.1
   }
  ],
  "yesido-vc10-handheld-vacuum-cleaner-5000pa-suction-power-455": [
