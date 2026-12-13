@@ -9543,6 +9543,10 @@
   {
    "date": "2026-12-05",
    "lowest": 16699.0
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 16699
   }
  ],
  "samsung-galaxy-a17-4g-8gb-256gb-blue": [
@@ -9573,12 +9577,20 @@
   {
    "date": "2026-12-12",
    "lowest": 18444
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 18444
   }
  ],
  "samsung-galaxy-a17-5g-8gb-256gb-gray": [
   {
    "date": "2026-12-05",
    "lowest": 18444.0
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 18444
   }
  ],
  "samsung-galaxy-a18-4g-4gb-128gb-silver": [
@@ -9608,6 +9620,10 @@
   },
   {
    "date": "2026-12-12",
+   "lowest": 20999
+  },
+  {
+   "date": "2026-12-13",
    "lowest": 20999
   }
  ],
@@ -9651,6 +9667,10 @@
   {
    "date": "2026-12-12",
    "lowest": 25195
+  },
+  {
+   "date": "2026-12-13",
+   "lowest": 25699
   }
  ],
  "samsung-galaxy-a56-5g-8gb-256gb-gray": [
