@@ -5572,7 +5572,7 @@
   },
   {
    "category": "baby",
-   "drop": true,
+   "drop": false,
    "id": "johnsons-baby-oil-200ml",
    "image": "https://f.nooncdn.com/p/pnsku/N20438948A/45/_/1767607791/06aa7969-4402-4372-b179-1e3033b391eb.jpg?width=800",
    "name": "زيت جونسون للأطفال 200 مل",
@@ -5580,7 +5580,7 @@
     {
      "affiliate_url": "https://jmia.io/lV7i5jW",
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 138.97,
      "stale": false,
      "store": "jumia",
@@ -5590,8 +5590,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/baby-oil-200ml/N20438948A/p/?o=c008071c79ba234d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 110,
+     "last_checked": "2026-12-13",
+     "price": 113.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/baby-oil-200ml/N20438948A/p/?o=c008071c79ba234d"
@@ -5599,12 +5599,12 @@
    ],
    "spec": "زيت جونسون للأطفال • 200 مل • ترطيب لطيف لبشرة الطفل • مختبر من أطباء الجلد",
    "verdict": "buy",
-   "verdict_reason": "نزل من 113.95 لـ 110 — وفّرت 3.95 جنيه",
-   "last_checked": "2026-12-12"
+   "verdict_reason": "نون أرخص سعر حالي 113.95 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "baby",
-   "drop": false,
+   "drop": true,
    "id": "pampers-baby-dry-size-4-58",
    "image": "https://talabat.dhmedia.io/image/talabat-nv/SSC_PIM_2/98195.jpg?width=800",
    "name": "حفاضات بامبرز بيبي دراي مقاس 4 كبير 9-18 كجم — 58 حفاضة",
@@ -5612,7 +5612,7 @@
     {
      "affiliate_url": "https://jmia.io/SEzy9b9",
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 630.6,
      "stale": false,
      "store": "jumia",
@@ -5622,17 +5622,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/58-piece-baby-dry-diapers-size-4-maxi-9-18-kg/N46218997A/p/?o=bc297b02c426c9ec&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 589.95,
+     "last_checked": "2026-12-13",
+     "price": 495,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/58-piece-baby-dry-diapers-size-4-maxi-9-18-kg/N46218997A/p/?o=bc297b02c426c9ec"
     }
    ],
    "spec": "حفاضات بيبي دراي • مقاس 4 كبير 9-18 كجم • 58 حفاضة",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 495 لـ 589.95 — استنى نزول",
-   "last_checked": "2026-12-12"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 589.95 لـ 495 — وفّرت 94.95 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "baby",
@@ -5645,7 +5645,7 @@
      "affiliate_url": "https://jmia.io/EcLzm9O",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 188,
      "stale": false,
      "store": "jumia",
@@ -5655,7 +5655,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pampers-sensitive-protect-baby-wipes-56-wipes/N70064346V/p/?o=d42bfd6a013024ab&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 251,
      "stale": false,
      "store": "noon",
@@ -5665,7 +5665,7 @@
    "spec": "مناديل بامبرز سينسيتيف بروتكت • 56 منديل • لطيفة على بشرة الطفل الحساسة • بدون كحول",
    "verdict": "buy",
    "verdict_reason": "جوميا أرخص سعر حالي 188 جنيه",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "sports",
@@ -5677,7 +5677,7 @@
     {
      "affiliate_url": "https://jmia.io/Zku3sAi",
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 229,
      "stale": false,
      "store": "jumia",
@@ -5687,7 +5687,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/workout-gloves-weight-lifting-gloves-for-men-and-women-breathable-half-finger-workout-gloves-for-weight-training-pull-up-gym-fitness-and-exercise-multicolor/Z937CF0AD9B8DFA073DEDZ/p/?o=z937cf0ad9b8dfa073dedz-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 236.55,
      "stale": false,
      "store": "noon",
@@ -5697,7 +5697,7 @@
    "spec": "قفازات جيم نصف أصبع • مانعة للانزلاق • قابلة للتعديل • لرفع الأثقال والتمارين وركوب الدراجات",
    "verdict": "buy",
    "verdict_reason": "جوميا أرخص سعر حالي 229 جنيه",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "sports",
@@ -5709,7 +5709,7 @@
     {
      "affiliate_url": "https://jmia.io/fWagfJe",
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 134,
      "stale": false,
      "store": "jumia",
@@ -5719,7 +5719,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/55lb-hand-grip-strengthener-with-digital-counter-adjustable-forearm-exerciser-and-finger-trainer-for-home-workout/Z6FED7E20A02C97E44738Z/p/?o=f469a2e65215dc3d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 168,
      "stale": false,
      "store": "noon",
@@ -5729,7 +5729,7 @@
    "spec": "مقوّي قبضة يد • قابل للتعديل 5–60 كجم • عدّاد رقمي • لتقوية الأصابع والمعصم والساعد",
    "verdict": "buy",
    "verdict_reason": "جوميا أرخص سعر حالي 134 جنيه",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "sports",
@@ -5742,7 +5742,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 292,
      "stale": false,
      "store": "jumia",
@@ -5752,7 +5752,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/set-of-5-crossfit-latex-resistance-bands-0-37pound-0-37pound/N24042924A/p/?o=ed612f6aebde807d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 118.3,
      "price": 87.95,
      "stale": false,
@@ -5763,7 +5763,7 @@
    "spec": "طقم حبال مقاومة لاتكس • 5 قطع • مستويات مقاومة مختلفة • لتمارين الكروسفت والجيم المنزلي",
    "verdict": "buy",
    "verdict_reason": "نزل من 103 لـ 87.95 — وفّرت 15.05 جنيه",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "tools",
