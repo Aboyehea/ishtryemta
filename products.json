@@ -1867,8 +1867,7 @@
    "name": "شنيور بوش GSB 16 RE",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/K0fGrJI",
      "in_stock": true,
      "last_checked": "2026-12-12",
      "price": 4400,
@@ -2906,8 +2905,7 @@
    "old_price": 10000,
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/70nrGeQ",
      "in_stock": true,
      "last_checked": "2026-12-13",
      "old_price": 10000,
@@ -3067,8 +3065,7 @@
    "name": "هاير 43 بوصة H43S80GFX — QLED FHD جوجل TV",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/aE3huJa",
      "in_stock": true,
      "last_checked": "2026-12-13",
      "price": 13700,
@@ -3937,8 +3934,7 @@
      "url": "https://www.noon.com/egypt-en/duramo-sl-2-running-shoes/Z429BA0B884BB9DE82015Z/p/?o=ba9f0d96563c332f"
     },
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/Ktv7Z5E",
      "in_stock": true,
      "last_checked": "2026-12-13",
      "price": 2729,
@@ -4026,8 +4022,7 @@
    "old_price": 4599,
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/8iu7eEO",
      "in_stock": true,
      "last_checked": "2026-12-13",
      "price": 2619,
@@ -4059,8 +4054,7 @@
    "old_price": 4199,
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/hAZnYLF",
      "in_stock": true,
      "last_checked": "2026-12-13",
      "price": 2709,
@@ -4796,8 +4790,7 @@
    "name": "كريم سيرافي المرطب للبشرة الجافة — 340 جم",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/2LQIwZC",
      "in_stock": true,
      "last_checked": "2026-12-13",
      "price": 867,
@@ -5351,8 +5344,7 @@
    "name": "مروحة تيفال Silence Force VG4130EE — 16 بوصة بريموت",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/PhkpGVb",
      "in_stock": true,
      "last_checked": "2026-12-13",
      "price": 2599,
@@ -5740,8 +5732,7 @@
    "name": "طقم حبال مقاومة لاتكس — 5 قطع بمستويات مختلفة",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/nx6pyNz",
      "in_stock": true,
      "last_checked": "2026-12-13",
      "price": 292,
@@ -5807,8 +5798,7 @@
    "name": "طقم مفكات دقيقة توتال 32 قطعة TACSD30326 — لإصلاح الإلكترونيات والموبايل",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/Fz3EiB9",
      "in_stock": true,
      "last_checked": "2026-12-13",
      "price": 489,
@@ -9251,6 +9241,7 @@
    "drop": false,
    "id": "lg-43inch-43nu85cb-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z8EA103CAFBEE1E2AC235Z/45/_/1788179564/db0a6ac0-b4c7-4382-93e8-4bbc2045525c.jpg",
+   "last_checked": "2026-12-13",
    "name": "إل جي 43 بوصة نانو سيل 4K — 43NU85CB (2026)",
    "retailers": [
     {
@@ -9266,14 +9257,14 @@
    ],
    "spec": "سمارت • نظام webOS • دقة 4K • HDR",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 17,625 جنيه.",
-   "last_checked": "2026-12-13"
+   "verdict_reason": "أقل سعر متاح على نون 17,625 جنيه."
   },
   {
    "category": "screens",
    "drop": false,
    "id": "lg-50inch-50nu830b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z73040FA009B4134449A4Z/45/_/1792584486/4753af46-027a-4ff1-b373-c804a589a2f8.jpg",
+   "last_checked": "2026-12-13",
    "name": "إل جي 50 بوصة نانو سيل 4K — 50NU830B (2026)",
    "retailers": [
     {
@@ -9281,17 +9272,16 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 22000,
      "price": 20390.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/50-nano-4k-uhd-ai-smart-tv-2026-nanocell-a7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-geforce-now-lg-shield-50nu830b6la-afu-black/N72642764V/p/",
-     "old_price": 22000
+     "url": "https://www.noon.com/egypt-en/50-nano-4k-uhd-ai-smart-tv-2026-nanocell-a7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-geforce-now-lg-shield-50nu830b6la-afu-black/N72642764V/p/"
     }
    ],
    "spec": "سمارت • نظام webOS • دقة 4K • HDR",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 20,390 جنيه.",
-   "last_checked": "2026-12-13"
+   "verdict_reason": "أقل سعر متاح على نون 20,390 جنيه."
   },
   {
    "category": "screens",
@@ -9444,11 +9434,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 59999,
      "price": 50799.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/55-inch-oled-ai-b5-4k-120hz-smart-tv-ai-magic-remote-webos25-dolby-vision-hdr10-h-dolby-atmos-model-year-2025-2-year-warranty-oled55b56la-black/N70198915V/p/",
-     "old_price": 59999
+     "url": "https://www.noon.com/egypt-en/55-inch-oled-ai-b5-4k-120hz-smart-tv-ai-magic-remote-webos25-dolby-vision-hdr10-h-dolby-atmos-model-year-2025-2-year-warranty-oled55b56la-black/N70198915V/p/"
     }
    ],
    "spec": "سمارت • دقة 4K • HDR • 120 هرتز",
@@ -9491,11 +9481,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 9899,
      "price": 9099.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/43-inch-full-hd-led-smart-frameless-tv-with-google-tv-and-magic-remote-gld43sa-mgcv2/Z8D4BE551ED06EEB477E5Z/p/",
-     "old_price": 9899
+     "url": "https://www.noon.com/egypt-en/43-inch-full-hd-led-smart-frameless-tv-with-google-tv-and-magic-remote-gld43sa-mgcv2/Z8D4BE551ED06EEB477E5Z/p/"
     }
    ],
    "spec": "سمارت • نظام Google TV • دقة FHD",
@@ -9515,11 +9505,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 10500,
      "price": 9099.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/skyline-43-inch-fhd-smart-led-tv-black-43sf01/ZAED30F9852E23D0C2AB6Z/p/",
-     "old_price": 10500
+     "url": "https://www.noon.com/egypt-en/skyline-43-inch-fhd-smart-led-tv-black-43sf01/ZAED30F9852E23D0C2AB6Z/p/"
     }
    ],
    "spec": "سمارت • دقة FHD",
@@ -9539,11 +9529,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 9999,
      "price": 9000,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/evolve-43-inch-fhd-smart-led-tv-frameless-google-tv-android-14-model-vld43sawor/Z84331B4246D41EAA2474Z/p/",
-     "old_price": 9999
+     "url": "https://www.noon.com/egypt-en/evolve-43-inch-fhd-smart-led-tv-frameless-google-tv-android-14-model-vld43sawor/Z84331B4246D41EAA2474Z/p/"
     }
    ],
    "spec": "سمارت • نظام Google TV • دقة FHD",
@@ -9563,11 +9553,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 10000,
      "price": 9100,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/evolve-43-inch-fhd-smart-led-tv-frameless-with-built-in-receiver-vld43sd/Z4D344BE1F1135DD28400Z/p/",
-     "old_price": 10000
+     "url": "https://www.noon.com/egypt-en/evolve-43-inch-fhd-smart-led-tv-frameless-with-built-in-receiver-vld43sd/Z4D344BE1F1135DD28400Z/p/"
     }
    ],
    "spec": "سمارت • دقة FHD",
@@ -9587,11 +9577,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 9999,
      "price": 9299.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/grouhy-43-inch-fhd-smart-led-tv-frameless-with-built-in-receiver-gld43sdv2/Z7C0998A19C8950D156B8Z/p/",
-     "old_price": 9999
+     "url": "https://www.noon.com/egypt-en/grouhy-43-inch-fhd-smart-led-tv-frameless-with-built-in-receiver-gld43sdv2/Z7C0998A19C8950D156B8Z/p/"
     }
    ],
    "spec": "سمارت • دقة FHD",
@@ -9657,11 +9647,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 18999,
      "price": 14099.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/43-inch-hd-ready-smart-led-tv-with-vidaa-os-regza-engine-dolby-audio-43v35rp-black/N70267283V/p/",
-     "old_price": 18999
+     "url": "https://www.noon.com/egypt-en/43-inch-hd-ready-smart-led-tv-with-vidaa-os-regza-engine-dolby-audio-43v35rp-black/N70267283V/p/"
     }
    ],
    "spec": "سمارت • نظام VIDAA • دقة HD",
@@ -9704,11 +9694,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 19998,
      "price": 18300,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/55-inch-4k-uhd-smart-google-tv-with-hdr10-hdmi-2-1-allm-vrr-chromecast-built-in-satellite-receiver-h55k85gux-black/N70379513V/p/",
-     "old_price": 19998
+     "url": "https://www.noon.com/egypt-en/55-inch-4k-uhd-smart-google-tv-with-hdr10-hdmi-2-1-allm-vrr-chromecast-built-in-satellite-receiver-h55k85gux-black/N70379513V/p/"
     }
    ],
    "spec": "سمارت • نظام Google TV • دقة 4K • HDR",
@@ -9892,11 +9882,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 25990,
      "price": 19999.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/no-frost-refrigerator-338-liters-lixiue-gr-rt468we-dmn49-grey/N70019807V/p/",
-     "old_price": 25990
+     "url": "https://www.noon.com/egypt-en/no-frost-refrigerator-338-liters-lixiue-gr-rt468we-dmn49-grey/N70019807V/p/"
     }
    ],
    "spec": "نو فروست • عادي",
@@ -9949,11 +9939,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 29883,
      "price": 22203,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/refrigerator-inverter-motor-338l-gr-rt468we-dmn-49-silver/N70035996V/p/",
-     "old_price": 29883
+     "url": "https://www.noon.com/egypt-en/refrigerator-inverter-motor-338l-gr-rt468we-dmn-49-silver/N70035996V/p/"
     }
    ],
    "spec": "نو فروست • إنفرتر",
@@ -9996,11 +9986,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 33999,
      "price": 26999.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/neofrost-top-freezer-refrigerator-406-liters-prosmart-inverter-motor-harvest-fresh-technology-dairy-compartment-digital-touch-control-tact-display-rdne455m20xbids-silver-brushed-rdne455m20xbids-silver-brushed/N70112109V/p/",
-     "old_price": 33999
+     "url": "https://www.noon.com/egypt-en/neofrost-top-freezer-refrigerator-406-liters-prosmart-inverter-motor-harvest-fresh-technology-dairy-compartment-digital-touch-control-tact-display-rdne455m20xbids-silver-brushed-rdne455m20xbids-silver-brushed/N70112109V/p/"
     }
    ],
    "spec": "نو فروست • إنفرتر",
@@ -10020,11 +10010,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 30000,
      "price": 28499.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/no-frost-refrigerator-lixiue-411-l-gr-rt559we-dmn49-grey/N70019808V/p/",
-     "old_price": 30000
+     "url": "https://www.noon.com/egypt-en/no-frost-refrigerator-lixiue-411-l-gr-rt559we-dmn49-grey/N70019808V/p/"
     }
    ],
    "spec": "نو فروست • عادي",
@@ -10044,11 +10034,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 34000,
      "price": 28499.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/toshiba-fridge-2d-411l-fixed-speed-gr-rt559we-dmn-49-grey/N70022328V/p/",
-     "old_price": 34000
+     "url": "https://www.noon.com/egypt-en/toshiba-fridge-2d-411l-fixed-speed-gr-rt559we-dmn-49-grey/N70022328V/p/"
     }
    ],
    "spec": "نو فروست • عادي",
@@ -10137,11 +10127,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 9500,
      "price": 7750.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/fresh-6kg-top-load-automatic-washing-machine-silver/ZBA4C8F6C3698B6BA2520Z/p/",
-     "old_price": 9500
+     "url": "https://www.noon.com/egypt-en/fresh-6kg-top-load-automatic-washing-machine-silver/ZBA4C8F6C3698B6BA2520Z/p/"
     }
    ],
    "spec": "تحميل علوي • 6 كجم",
@@ -10161,11 +10151,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 17000,
      "price": 15263,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/top-load-automatic-washing-machine-9-kg-silver-aw-j900dupeg-9-kg-aw-j900dupeg-silver/N70023253V/p/",
-     "old_price": 17000
+     "url": "https://www.noon.com/egypt-en/top-load-automatic-washing-machine-9-kg-silver-aw-j900dupeg-9-kg-aw-j900dupeg-silver/N70023253V/p/"
     }
    ],
    "spec": "تحميل علوي • 9 كجم",
@@ -10185,11 +10175,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 18000,
      "price": 15499.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/fresh-fully-automatic-front-loading-washing-machine-7-kg-capacity-1200-rpm-inverter-silver/ZB44EEDB88A8B2ADD848FZ/p/",
-     "old_price": 18000
+     "url": "https://www.noon.com/egypt-en/fresh-fully-automatic-front-loading-washing-machine-7-kg-capacity-1200-rpm-inverter-silver/ZB44EEDB88A8B2ADD848FZ/p/"
     }
    ],
    "spec": "7 كجم • 1200 لفة/دقيقة • إنفرتر",
@@ -10209,11 +10199,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 22000,
      "price": 16999.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/fresh-fully-automatic-washing-machine-8-kg-1200-rpm-inverter-motor-digital-display-steam-wash-dark-silver/Z7E1478AB3315069EFE1BZ/p/",
-     "old_price": 22000
+     "url": "https://www.noon.com/egypt-en/fresh-fully-automatic-washing-machine-8-kg-1200-rpm-inverter-motor-digital-display-steam-wash-dark-silver/Z7E1478AB3315069EFE1BZ/p/"
     }
    ],
    "spec": "8 كجم • 1200 لفة/دقيقة • إنفرتر • بخار",
@@ -10256,11 +10246,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 22599,
      "price": 19819.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/front-load-automatic-washing-machine-inverter-motor-morandi-8-kg-tw-bk90gf4eg-mk-morandy-grey/N70024375V/p/",
-     "old_price": 22599
+     "url": "https://www.noon.com/egypt-en/front-load-automatic-washing-machine-inverter-motor-morandi-8-kg-tw-bk90gf4eg-mk-morandy-grey/N70024375V/p/"
     }
    ],
    "spec": "تحميل أمامي • 8 كجم • إنفرتر",
@@ -10303,11 +10293,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 25000,
      "price": 21799,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/lg-front-loading-wifi-inverter-washing-machine-8kg-onyx-black-f4y2tyg6x-8-kg-f4y2tyg6x-black/N70251510V/p/",
-     "old_price": 25000
+     "url": "https://www.noon.com/egypt-en/lg-front-loading-wifi-inverter-washing-machine-8kg-onyx-black-f4y2tyg6x-8-kg-f4y2tyg6x-black/N70251510V/p/"
     }
    ],
    "spec": "تحميل أمامي • 8 كجم • إنفرتر • واي فاي",
@@ -10327,11 +10317,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 24022,
      "price": 19780,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/top-load-washing-machine-11-kg-aw-uk1100hupeg-mk-morandy-grey/N70148913V/p/",
-     "old_price": 24022
+     "url": "https://www.noon.com/egypt-en/top-load-washing-machine-11-kg-aw-uk1100hupeg-mk-morandy-grey/N70148913V/p/"
     }
    ],
    "spec": "تحميل علوي • 11 كجم",
@@ -10351,11 +10341,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 35000,
      "price": 30199,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/toshiba-front-load-washing-machine-10-5-kg-steam-inverter-touch-screen-10-5-kg-tw-t25bzu115mweg-mg-morandi-grey/N70278451V/p/",
-     "old_price": 35000
+     "url": "https://www.noon.com/egypt-en/toshiba-front-load-washing-machine-10-5-kg-steam-inverter-touch-screen-10-5-kg-tw-t25bzu115mweg-mg-morandi-grey/N70278451V/p/"
     }
    ],
    "spec": "تحميل أمامي • 10.5 كجم • إنفرتر • بخار",
@@ -10375,11 +10365,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 38000,
      "price": 35499.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/washing-machine-9-kg-1400-rpm-steam-with-dryer-5-kg-direct-drive-motion-black-steel-f4r5vgg2e-f4r5vgg2e-black-black/N52080796A/p/",
-     "old_price": 38000
+     "url": "https://www.noon.com/egypt-en/washing-machine-9-kg-1400-rpm-steam-with-dryer-5-kg-direct-drive-motion-black-steel-f4r5vgg2e-f4r5vgg2e-black-black/N52080796A/p/"
     }
    ],
    "spec": "9 كجم • 1400 لفة/دقيقة • بخار • مجفف",
@@ -10514,11 +10504,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 24550,
      "price": 20120.0,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/split-air-conditioner-1-5-horse-power-cooling-only-msct-12cr-white/N52080682A/p/",
-     "old_price": 24550
+     "url": "https://www.noon.com/egypt-en/split-air-conditioner-1-5-horse-power-cooling-only-msct-12cr-white/N52080682A/p/"
     }
    ],
    "spec": "سبليت • بارد فقط • أبيض",
@@ -10584,11 +10574,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 29680,
      "price": 24330,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/ai-eco-master-1-5-hp-inverter-cool-only-split-ac-m1seft-12crdn8f-m1seft-12crdn8f-white/N70213986V/p/",
-     "old_price": 29680
+     "url": "https://www.noon.com/egypt-en/ai-eco-master-1-5-hp-inverter-cool-only-split-ac-m1seft-12crdn8f-m1seft-12crdn8f-white/N70213986V/p/"
     }
    ],
    "spec": "تكييف سبليت 1.5 حصان • انفرتر • تبريد فقط • أبيض",
@@ -10700,11 +10690,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 5500,
      "price": 4500,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/global-55x55-cm-freestanding-gas-cooker-with-4-burners-black/ZF80BD80F8266040B5308Z/p/",
-     "old_price": 5500
+     "url": "https://www.noon.com/egypt-en/global-55x55-cm-freestanding-gas-cooker-with-4-burners-black/ZF80BD80F8266040B5308Z/p/"
     }
    ],
    "spec": "بوتاجاز غاز قائم بذاته • 4 شعلة • 55×55 سم • أسود",
@@ -10747,11 +10737,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 18500,
      "price": 11900,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/universal-super-class-plus-gas-cooker-5-burners-90-cm-stainless-steel-2905f-7pd/ZAA275651D4A79B3BE1C5Z/p/",
-     "old_price": 18500
+     "url": "https://www.noon.com/egypt-en/universal-super-class-plus-gas-cooker-5-burners-90-cm-stainless-steel-2905f-7pd/ZAA275651D4A79B3BE1C5Z/p/"
     }
    ],
    "spec": "بوتاجاز غاز • 5 شعلة • 90 سم • ستانلس ستيل",
@@ -10771,11 +10761,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 17900,
      "price": 11999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/fresh-primo-5-burner-gas-cooker-60-90-cm-oven-and-grill-safety-features-silver-finish-oven-fan-2-oven-and-grill-knobs/ZD5198C59AE1399D56E6CZ/p/",
-     "old_price": 17900
+     "url": "https://www.noon.com/egypt-en/fresh-primo-5-burner-gas-cooker-60-90-cm-oven-and-grill-safety-features-silver-finish-oven-fan-2-oven-and-grill-knobs/ZD5198C59AE1399D56E6CZ/p/"
     }
    ],
    "spec": "بوتاجاز غاز • 5 شعلة • 60×90 سم • أمان كامل للفرن والشواية • مروحة فرن • فضي",
@@ -10795,11 +10785,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 20000,
      "price": 12499,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/fresh-5-burner-gas-cooker-60-90-cm-black-stainless-steel-surface-with-fan-2-knobs-for-oven-and-grill/Z0917EDD6B90CA46627BEZ/p/",
-     "old_price": 20000
+     "url": "https://www.noon.com/egypt-en/fresh-5-burner-gas-cooker-60-90-cm-black-stainless-steel-surface-with-fan-2-knobs-for-oven-and-grill/Z0917EDD6B90CA46627BEZ/p/"
     }
    ],
    "spec": "بوتاجاز غاز • 5 شعلة • 60×90 سم • سطح ستانلس ستيل • مروحة • أسود",
@@ -10819,11 +10809,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 15500,
      "price": 13799,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/zanussi-cool-max-4-burner-gas-cooker-with-full-safety-features-60-60-zcg64396xb/Z0AFA0340041B1ECF8FEEZ/p/",
-     "old_price": 15500
+     "url": "https://www.noon.com/egypt-en/zanussi-cool-max-4-burner-gas-cooker-with-full-safety-features-60-60-zcg64396xb/Z0AFA0340041B1ECF8FEEZ/p/"
     }
    ],
    "spec": "بوتاجاز غاز • 4 شعلة • 60×60 سم • أمان كامل",
@@ -10843,11 +10833,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 16999,
      "price": 14699,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/steelplus-5-burner-cooker-with-gas-oven-hob-zcg922a6xb/Z65B93F39A9F419BE7F3AZ/p/",
-     "old_price": 16999
+     "url": "https://www.noon.com/egypt-en/steelplus-5-burner-cooker-with-gas-oven-hob-zcg922a6xb/Z65B93F39A9F419BE7F3AZ/p/"
     }
    ],
    "spec": "بوتاجاز غاز • 5 شعلة • فرن غاز",
@@ -11053,11 +11043,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 6199,
      "price": 3960,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/vertical-electric-water-heater-with-titanshield-anti-corrosion-enamel-and-copper-heating-element-rubis-pro-50-v-eg-white/N70152388V/p/",
-     "old_price": 6199
+     "url": "https://www.noon.com/egypt-en/vertical-electric-water-heater-with-titanshield-anti-corrosion-enamel-and-copper-heating-element-rubis-pro-50-v-eg-white/N70152388V/p/"
     }
    ],
    "spec": "سخان كهرباء عمودي • 50 لتر • طبقة تيتانشيلد ضد التآكل • عنصر نحاس • أبيض",
@@ -11238,11 +11228,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 5980,
      "price": 4399.95,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/digital-7-in-1-multifunction-air-fryer-1500w-8-6l-1-4kg-capacity-with-rapid-hot-air-circulation-for-frying-grilling-broiling-roasting-and-baking-5-5-l-1500-w-af5539-b5-black/N70068614V/p/",
-     "old_price": 5980
+     "url": "https://www.noon.com/egypt-en/digital-7-in-1-multifunction-air-fryer-1500w-8-6l-1-4kg-capacity-with-rapid-hot-air-circulation-for-frying-grilling-broiling-roasting-and-baking-5-5-l-1500-w-af5539-b5-black/N70068614V/p/"
     }
    ],
    "spec": "قلاية هوائية رقمية • 1500 وات • 5.5 لتر • 7 وظائف • أسود",
@@ -11262,11 +11252,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 7499,
      "price": 5449,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/black-decker-1700w-air-fryer-8l-capacity-digital-touch-control-7-preset-functions-adjustable-temp-timer-rapid-air-convection-shake-alert-removable-crisper-plate-saf80-b5-8-l-1700-w-saf80-b5-black/N70131919V/p/",
-     "old_price": 7499
+     "url": "https://www.noon.com/egypt-en/black-decker-1700w-air-fryer-8l-capacity-digital-touch-control-7-preset-functions-adjustable-temp-timer-rapid-air-convection-shake-alert-removable-crisper-plate-saf80-b5-8-l-1700-w-saf80-b5-black/N70131919V/p/"
     }
    ],
    "spec": "قلاية هوائية • 1700 وات • 8 لتر • تحكم رقمي باللمس • 7 برامج • أسود",
@@ -11286,11 +11276,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 7999,
      "price": 5549,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/air-fryer-1700w-8l-large-capacity-digital-touch-control-7-preset-functions-adjustable-temperature-80-200-c-timer-rapid-air-convection-removable-crisper-plate-8-l-1700-w-saf80w-b5-black/N70125692V/p/",
-     "old_price": 7999
+     "url": "https://www.noon.com/egypt-en/air-fryer-1700w-8l-large-capacity-digital-touch-control-7-preset-functions-adjustable-temperature-80-200-c-timer-rapid-air-convection-removable-crisper-plate-8-l-1700-w-saf80w-b5-black/N70125692V/p/"
     }
    ],
    "spec": "قلاية هوائية • 1700 وات • 8 لتر • تحكم رقمي باللمس • 7 برامج • أسود",
@@ -11310,11 +11300,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 7999,
      "price": 6199,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/airfryer-xl-see-through-cooking-window-13-cooking-methods-9-preset-functions-touchscreen-rapid-air-technology-6-2-l-1700-w-na230-09-black/N70131429V/p/",
-     "old_price": 7999
+     "url": "https://www.noon.com/egypt-en/airfryer-xl-see-through-cooking-window-13-cooking-methods-9-preset-functions-touchscreen-rapid-air-technology-6-2-l-1700-w-na230-09-black/N70131429V/p/"
     }
    ],
    "spec": "قلاية هوائية • 1700 وات • 6.2 لتر • نافذة رؤية • 13 طريقة طهي • 9 برامج • أسود",
@@ -11334,11 +11324,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 6765.59,
      "price": 5999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/5-6l-1-5kg-xl-digital-air-fryer-for-frying-grilling-broiling-roasting-and-baking-5-6-l-1800-w-af625-b5-black/N53368555A/p/",
-     "old_price": 6765.59
+     "url": "https://www.noon.com/egypt-en/5-6l-1-5kg-xl-digital-air-fryer-for-frying-grilling-broiling-roasting-and-baking-5-6-l-1800-w-af625-b5-black/N53368555A/p/"
     }
    ],
    "spec": "قلاية هوائية رقمية • 1800 وات • 5.6 لتر • أسود",
@@ -11358,11 +11348,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 7000,
      "price": 6332,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/xl-digital-air-fryer-7-5l-capacity-7-presets-360-rapid-air-convection-tech-temp-time-control-for-little-nooil-healthy-frying-grilling-roasting-and-baking-5-8-l-1700-w-af700-b5-black/N53332985A/p/",
-     "old_price": 7000
+     "url": "https://www.noon.com/egypt-en/xl-digital-air-fryer-7-5l-capacity-7-presets-360-rapid-air-convection-tech-temp-time-control-for-little-nooil-healthy-frying-grilling-roasting-and-baking-5-8-l-1700-w-af700-b5-black/N53332985A/p/"
     }
    ],
    "spec": "قلاية هوائية رقمية • 1700 وات • 5.8 لتر • 7 برامج • أسود",
@@ -11451,11 +11441,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 9999,
      "price": 7777,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/extra-large-air-fryer-with-rapidair-technology-and-12-preset-menus-6-2-l-1700-w-na130-black/N70109305V/p/",
-     "old_price": 9999
+     "url": "https://www.noon.com/egypt-en/extra-large-air-fryer-with-rapidair-technology-and-12-preset-menus-6-2-l-1700-w-na130-black/N70109305V/p/"
     }
    ],
    "spec": "قلاية هوائية • 1700 وات • 6.2 لتر • 12 قائمة مسبقة • أسود",
@@ -11475,11 +11465,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 10999,
      "price": 9799,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/philips-airfryer-3000-series-airfryer-xl-see-through-cooking-window-16-cooking-functions-touchscreen-rapidair-plus-technology-6-2-l-1700-w-na332-09-black-6-2-l-1700-w-na332-09-black/N70137330V/p/",
-     "old_price": 10999
+     "url": "https://www.noon.com/egypt-en/philips-airfryer-3000-series-airfryer-xl-see-through-cooking-window-16-cooking-functions-touchscreen-rapidair-plus-technology-6-2-l-1700-w-na332-09-black-6-2-l-1700-w-na332-09-black/N70137330V/p/"
     }
    ],
    "spec": "قلاية هوائية • 1700 وات • 6.2 لتر • نافذة رؤية • 16 وظيفة طهي • شاشة لمس • أسود",
@@ -11499,11 +11489,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 12999,
      "price": 11499,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/airfryer-xl-see-through-cooking-window-16-cooking-functions-touchscreen-rapidair-plus-technology-6-2-l-1700-w-na332-00-black/N70131431V/p/",
-     "old_price": 12999
+     "url": "https://www.noon.com/egypt-en/airfryer-xl-see-through-cooking-window-16-cooking-functions-touchscreen-rapidair-plus-technology-6-2-l-1700-w-na332-00-black/N70131431V/p/"
     }
    ],
    "spec": "قلاية هوائية • 1700 وات • 6.2 لتر • نافذة رؤية • 16 وظيفة طهي • شاشة لمس • أسود",
@@ -11569,11 +11559,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 8150,
      "price": 4999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/fresh-mechanical-microwave-25-liter-solo-silver-fmw-25mc-s/ZCC54A0D9EEA2A463B1B3Z/p/",
-     "old_price": 8150
+     "url": "https://www.noon.com/egypt-en/fresh-mechanical-microwave-25-liter-solo-silver-fmw-25mc-s/ZCC54A0D9EEA2A463B1B3Z/p/"
     }
    ],
    "spec": "ميكروويف سولو • 25 لتر • ميكانيكي • فضي",
@@ -11617,11 +11607,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 6040,
      "price": 5699,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/fresh-microwave-25-digital-silver-fmw-25kc-sw/Z080F2F1444B8E6FFD7BCZ/p/",
-     "old_price": 6040
+     "url": "https://www.noon.com/egypt-en/fresh-microwave-25-digital-silver-fmw-25kc-sw/Z080F2F1444B8E6FFD7BCZ/p/"
     }
    ],
    "spec": "ميكروويف ديجيتال • 25 لتر • فضي",
@@ -11711,11 +11701,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 8135,
      "price": 7643,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/fresh-25l-microwave-oven-with-grill-black-model-fmw-25kcg-bw/ZD9B4D825646526574D6FZ/p/",
-     "old_price": 8135
+     "url": "https://www.noon.com/egypt-en/fresh-25l-microwave-oven-with-grill-black-model-fmw-25kcg-bw/ZD9B4D825646526574D6FZ/p/"
     }
    ],
    "spec": "ميكروويف مع شواية • 25 لتر • أسود",
@@ -11996,11 +11986,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
+     "old_price": 1480,
      "price": 1319,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-blue-blue/N70092324V/p/",
-     "old_price": 1480
+     "url": "https://www.noon.com/egypt-en/r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-blue-blue/N70092324V/p/"
     }
    ],
    "spec": "سماعات أذن لاسلكية • إلغاء ضوضاء • 45 ساعة تشغيل • بلوتوث 5.4 • أزرق",
@@ -19450,8 +19440,7 @@
    "old_price": 600,
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/GX1fHog",
      "in_stock": true,
      "last_checked": "2026-12-12",
      "price": 715,
@@ -20441,8 +20430,7 @@
    "name": "سامسونج جالاكسي S26 FE (5G) — 8 جيجا رام + 512 جيجا — جرافيت",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/HKbNZA6",
      "in_stock": true,
      "last_checked": "2026-12-12",
      "price": 46449,
@@ -20475,8 +20463,7 @@
    "name": "شاومي ريدمي نوت 17 برو (5G) — 8 جيجا رام + 256 جيجا — أسود + هدية سماعة وسوار",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/2ruwJJZ",
      "in_stock": true,
      "last_checked": "2026-12-12",
      "price": 26299,
@@ -20745,8 +20732,7 @@
    "name": "آيتل A100C (4G) — 2 جيجا رام + 64 جيجا — ذهبي تيتانيوم",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/7pJ7B6D",
      "in_stock": true,
      "last_checked": "2026-12-12",
      "old_price": 7867,
@@ -21112,8 +21098,7 @@
    "name": "هونر 600 لايت (5G) — 8 جيجا رام + 256 جيجا — أسود مخملي",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/BQ5Qb0Z",
      "in_stock": true,
      "last_checked": "2026-12-13",
      "old_price": 27321.6,
@@ -21146,8 +21131,7 @@
    "name": "سامسونج جالاكسي A27 (5G) — 6 جيجا رام + 128 جيجا — أسود",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/7xRSx87",
      "in_stock": true,
      "last_checked": "2026-12-13",
      "old_price": 19358.4,
@@ -21215,8 +21199,7 @@
    "name": "شاومي ريدمي 17 (5G) — 6 جيجا رام + 256 جيجا — أسود",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/yAm0M1t",
      "in_stock": true,
      "last_checked": "2026-12-13",
      "old_price": 16500,
@@ -21285,8 +21268,7 @@
    "name": "فيفو Y31D (4G) — 8 جيجا رام + 128 جيجا — ذهبي",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/zW5sKSG",
      "in_stock": true,
      "last_checked": "2026-12-13",
      "old_price": 18542.4,
@@ -21319,8 +21301,7 @@
    "name": "سامسونج جالاكسي S26 ألترا (5G) — 12 جيجا رام + 512 جيجا — أسود",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/gByoW4X",
      "in_stock": true,
      "last_checked": "2026-12-13",
      "old_price": 90740,
@@ -21353,8 +21334,7 @@
    "name": "هونر 600 لايت (5G) — 8 جيجا رام + 128 جيجا — ذهبي صحراوي",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/nemcTqM",
      "in_stock": true,
      "last_checked": "2026-12-13",
      "old_price": 24186,
