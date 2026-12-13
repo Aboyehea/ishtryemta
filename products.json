@@ -6710,7 +6710,7 @@
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "iphone-17-pro-max-5g-256gb-blue-esim-only",
    "image": "https://f.nooncdn.com/p/pzsku/Z4AEC1BA6ECB4841878ECZ/45/_/1779094376/a09b4e3f-6baf-4adb-831b-07995a07bc61.jpg",
    "name": "آيفون 17 Pro Max (5G) — 256 جيجا — أزرق داكن — eSIM فقط",
@@ -6719,8 +6719,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-esim-only-deep-blue-5g-with-facetime-international-version/N70211466V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 98722,
+     "last_checked": "2026-12-13",
+     "price": 98722.05,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-esim-only-deep-blue-5g-with-facetime-international-version/N70211466V/p/"
@@ -6728,8 +6728,8 @@
    ],
    "spec": "eSIM فقط • 5G • أزرق داكن",
    "verdict": "buy",
-   "verdict_reason": "نزل من 99,999 لـ 98,722 — وفّرت 1,277 جنيه",
-   "last_checked": "2026-12-12"
+   "verdict_reason": "نون أرخص سعر حالي 98,722.05 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
@@ -6742,8 +6742,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-silver-5g-with-facetime-international-version/N70211578V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 103222,
+     "last_checked": "2026-12-13",
+     "price": 103000.1,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-silver-5g-with-facetime-international-version/N70211578V/p/"
@@ -6751,8 +6751,8 @@
    ],
    "spec": "شريحة نانو + eSIM • 5G • فضي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 105,394.65 لـ 103,222 — وفّرت 2,172.65 جنيه",
-   "last_checked": "2026-12-12"
+   "verdict_reason": "نزل من 103,222 لـ 103,000.10 — وفّرت 221.90 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
@@ -6765,8 +6765,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-esim-only-silver-5g-with-facetime-international-version/N70211464V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 101869,
+     "last_checked": "2026-12-13",
+     "price": 101868.5,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-esim-only-silver-5g-with-facetime-international-version/N70211464V/p/"
@@ -6775,8 +6775,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-silver-5g-e-sim-only-middle-east-version/N70211544V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 101969,
+     "last_checked": "2026-12-13",
+     "price": 101968.55,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-silver-5g-e-sim-only-middle-east-version/N70211544V/p/"
@@ -6784,8 +6784,8 @@
    ],
    "spec": "eSIM فقط • 5G • فضي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 101,869 جنيه.",
-   "last_checked": "2026-12-12"
+   "verdict_reason": "نون أرخص سعر حالي 101,868.50 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
@@ -6798,7 +6798,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/a6x-dual-sim-ice-blue-4gb-ram-64gb-4g-middle-east-version/N70275924V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 9829,
      "stale": false,
      "store": "noon",
@@ -6808,7 +6808,7 @@
    "spec": "شريحتين • 4G • أزرق ثلجي",
    "verdict": "buy",
    "verdict_reason": "نزل من 9,965 لـ 9,829 — وفّرت 136 جنيه",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
@@ -6821,9 +6821,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/a6x-dual-sim-plum-purple-4gb-ram-64gb-4g-middle-east-version/N70275701V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 10500,
-     "price": 9779,
+     "price": 9775,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/a6x-dual-sim-plum-purple-4gb-ram-64gb-4g-middle-east-version/N70275701V/p/"
@@ -6831,8 +6831,8 @@
    ],
    "spec": "شريحتين • 4G • بنفسجي غامق",
    "verdict": "buy",
-   "verdict_reason": "نزل من 9,890 لـ 9,779 — وفّرت 111 جنيه",
-   "last_checked": "2026-12-12"
+   "verdict_reason": "نزل من 9,779 لـ 9,775 — وفّرت 4 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
@@ -6845,7 +6845,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/a6x-dual-sim-4g-ice-blue-4gb-ram-128gb-middle-east-version/N70267681V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 13000,
      "price": 11699,
      "stale": false,
@@ -6856,7 +6856,7 @@
    "spec": "شريحتين • 4G • أزرق ثلجي",
    "verdict": "buy",
    "verdict_reason": "نزل من 11,895 لـ 11,699 — وفّرت 196 جنيه",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
