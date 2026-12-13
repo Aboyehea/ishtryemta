@@ -631,7 +631,7 @@ function render(){
     ? "عرض " + list.length + " منتج — كل الأسعار بالجنيه المصري"
     : "لقيت " + list.length + " منتج من أصل " + PRODUCTS.length;
   updateLive(list.length);
-  if (!list.length){ grid.innerHTML = '<div class="empty">' + (query.trim() ? "المنتج ده مش عندنا في الكتالوج — بنجيبلك نتائج مباشرة من نون تحت." : "لا توجد نتائج مطابقة حاليًا — جرّب كلمة مختلفة أو غيّر الفلتر.") + '</div>'; return; }
+  if (!list.length){ grid.innerHTML = '<div class="empty">' + (query.trim() ? "المنتج ده مش عندنا في الكتالوج — بنبحثلك عنه مباشرة تحت، أو جرّب كلمة مختلفة." : "لا توجد نتائج مطابقة حاليًا — جرّب كلمة مختلفة أو غيّر الفلتر.") + '</div>'; return; }
   grid.innerHTML = "";
   list.forEach(p => {
     const low = lowestFresh(p);
@@ -691,16 +691,17 @@ function render(){
   });
 }
 
-/* Live search — NOON ONLY, automatic (owner order 2026-12-13 18:35/18:36):
-   the customer types in our search; local catalog results show instantly.
-   Only when local results are ZERO does the live Noon search start by
-   itself (short debounce, no button of any kind — there is no external
-   search button anywhere on the page) and Noon cards appear inside our
-   page under «نتائج مباشرة من نون». Every card's buy button goes to the
-   tracked Noon buyUrl (product URL + our affiliate UTM) only; a result
-   without it is dropped here too (defense in depth — the Worker already
-   filters). If Noon is unreachable the customer sees an honest message,
-   never a fake result and never another store. */
+/* Live search — NOON + JUMIA-TRACKED-ONLY, automatic (owner orders
+   2026-12-13 18:35/18:36, amended 18:48): the customer types in our
+   search; local catalog results show instantly. Only when local results
+   are ZERO does the live search start by itself (short debounce, no
+   button of any kind — there is no external search button anywhere on
+   the page) and cards appear inside our page under «نتائج مباشرة من نون
+   وجوميا». Every card's buy button is tracked only: Noon = product URL +
+   our affiliate UTM, Jumia = harvested jmia.io deep link; anything else
+   is dropped here too (defense in depth — the Worker already filters).
+   If both sources fail or return nothing tracked, the section simply
+   hides — never a zero-results message to the customer. */
 let liveSeq = 0; // guards against stale responses while the user keeps typing
 let liveTimer = null;
 let liveDoneQ = ""; // query already loading/shown — re-renders never refetch it
@@ -712,7 +713,7 @@ function updateLive(localCount){
   if (!q || localCount > 0){
     liveSeq++; liveDoneQ = "";
     if (liveTimer) clearTimeout(liveTimer);
-    title.textContent = "نتائج مباشرة من نون";
+    title.textContent = "نتائج مباشرة من نون وجوميا";
     wrap.hidden = true; liveGrid.innerHTML = "";
     return;
   }
@@ -720,8 +721,8 @@ function updateLive(localCount){
   liveDoneQ = q;
   const seq = ++liveSeq;
   wrap.hidden = false;
-  title.textContent = "نتائج مباشرة من نون";
-  liveGrid.innerHTML = '<div class="live-loading"><span class="live-spinner"></span>بنجيبلك نتائج مباشرة من نون…</div>';
+  title.textContent = "نتائج مباشرة من نون وجوميا";
+  liveGrid.innerHTML = '<div class="live-loading"><span class="live-spinner"></span>بنجيبلك نتائج مباشرة من نون وجوميا…</div>';
   if (liveTimer) clearTimeout(liveTimer);
   liveTimer = setTimeout(() => {
     if (seq !== liveSeq) return;
@@ -731,18 +732,15 @@ function updateLive(localCount){
       .then(r => { if (!r.ok) throw new Error("worker " + r.status); return r.json(); })
       .then(data => {
         if (seq !== liveSeq) return; // a newer search superseded this one
-        const res = (data.results || []).filter(x =>
-          x.store === "noon" && x.buyUrl &&
-          x.buyUrl.indexOf("noon.com") >= 0 &&
-          x.buyUrl.indexOf("utm_campaign=CMP2ce0b63a6a1anoon") >= 0 &&
-          x.buyUrl.indexOf("utm_source=C1000264L") >= 0);
-        if (!res.length){
-          title.textContent = "نتائج مباشرة من نون";
-          liveGrid.innerHTML = '<div class="empty">المنتج ده مش عندنا دلوقتي، ونتائج نون المباشرة مش متاحة حاليًا — جرّب كلمة تانية أو ارجع بعد شوية.</div>';
-          return;
-        }
+        const res = (data.results || []).filter(x => x.buyUrl && (
+          (x.store === "noon" &&
+            x.buyUrl.indexOf("noon.com") >= 0 &&
+            x.buyUrl.indexOf("utm_campaign=CMP2ce0b63a6a1anoon") >= 0 &&
+            x.buyUrl.indexOf("utm_source=C1000264L") >= 0) ||
+          (x.store === "jumia" && x.buyUrl.indexOf("jmia.io") >= 0)));
+        if (!res.length){ wrap.hidden = true; liveGrid.innerHTML = ""; return; }
         res.sort((a, b) => a.price - b.price);
-        title.textContent = "نتائج مباشرة من نون • أقل سعر لايف: " + fmt(res[0].price) + " جنيه";
+        title.textContent = "نتائج مباشرة من نون وجوميا • أقل سعر لايف: " + fmt(res[0].price) + " جنيه";
         liveGrid.innerHTML = "";
         res.forEach(x => {
           const card = document.createElement("article");
@@ -752,13 +750,14 @@ function updateLive(localCount){
           /* If this Noon result is a product the catalog already carries,
              show the same product's other-platform prices underneath —
              tracked rows link, untracked rows are display-only. */
-          const match = catalogMatchFor(x.buyUrl);
-          const cmp = match ? cmpRowsHtml(match, "نون") : "";
+          const storeLabel = x.store === "jumia" ? "جوميا" : "نون";
+          const match = catalogMatchFor(x.store === "jumia" ? x.url : x.buyUrl);
+          const cmp = match ? cmpRowsHtml(match, storeLabel) : "";
           const cmpBlock = cmp ? '<div class="prices">' + cmp + '</div>' : "";
           card.innerHTML = img +
-            '<div class="card-top"><span class="cat">نون • مباشر</span></div>' +
+            '<div class="card-top"><span class="cat">' + storeLabel + ' • مباشر</span></div>' +
             '<h2>' + esc(x.name) + '</h2>' +
-            '<div class="price-line"><b>' + fmt(x.price) + ' <small>جنيه</small></b><span class="store">نون</span>' + lowBadge + '</div>' +
+            '<div class="price-line"><b>' + fmt(x.price) + ' <small>جنيه</small></b><span class="store">' + storeLabel + '</span>' + lowBadge + '</div>' +
             cmpBlock +
             '<div class="card-actions"><a class="buy-btn big" href="' + esc(x.buyUrl) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a></div>';
           liveGrid.appendChild(card);
@@ -766,8 +765,7 @@ function updateLive(localCount){
       })
       .catch(() => {
         if (seq !== liveSeq) return;
-        title.textContent = "نتائج مباشرة من نون";
-        liveGrid.innerHTML = '<div class="empty">المنتج ده مش عندنا دلوقتي، ونتائج نون المباشرة مش متاحة حاليًا — جرّب كلمة تانية أو ارجع بعد شوية.</div>';
+        wrap.hidden = true; liveGrid.innerHTML = "";
       })
       .finally(() => clearTimeout(timer));
   }, 300);
@@ -1061,7 +1059,7 @@ __CSS__
   <p class="results-count" id="resultsCount"></p>
   <div class="grid" id="grid"></div>
   <div id="liveWrap" hidden>
-    <h2 class="live-title" id="liveTitle">نتائج مباشرة من نون</h2>
+    <h2 class="live-title" id="liveTitle">نتائج مباشرة من نون وجوميا</h2>
     <div class="grid" id="liveGrid"></div>
   </div>
 
