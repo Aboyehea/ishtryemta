@@ -12022,7 +12022,7 @@
   },
   {
    "category": "audio",
-   "drop": true,
+   "drop": false,
    "id": "freebuds-7i-wireless-bluetooth-earbuds-2",
    "image": "https://f.nooncdn.com/p/pzsku/Z3B66EAC34C957EA49B2CZ/45/_/1780572387/cd2207cd-9f83-4739-8cd5-d1a10563733f.jpg",
    "last_checked": "2026-12-13",
@@ -12033,8 +12033,8 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
-     "old_price": 4200,
-     "price": 3950,
+     "old_price": 4399,
+     "price": 3999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/freebuds-7i-wireless-bluetooth-earbuds-intelligent-active-noise-cancellation-4-0-unlimited-spatial-audio-ios-and-android-stable-clear-calls-fast-charging-white/N70210649V/p/"
@@ -12042,7 +12042,7 @@
    ],
    "spec": "سماعات أذن لاسلكية • إلغاء ضوضاء ذكي • بلوتوث • أبيض",
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,999 لـ 3,950 — وفّرت 49 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 3,999 جنيه"
   },
   {
    "category": "audio",
@@ -21120,7 +21120,7 @@
    ],
    "spec": "شاشة 6.6 بوصة AMOLED 120Hz • معالج Dimensity 7100 Elite • كاميرا 108+5 ميجابكسل • بطارية 6520 مللي أمبير شحن 45 وات • مقاومة IP66 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 24,200 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 22,768 جنيه"
   },
   {
    "category": "phones",
@@ -21153,7 +21153,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Snapdragon 6 Gen 3 • كاميرا 50+5+2 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 25 وات • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 17,500 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 16,300 جنيه"
   },
   {
    "category": "phones",
@@ -21222,7 +21222,7 @@
    ],
    "spec": "شاشة 6.9 بوصة IPS LCD 120Hz • معالج Snapdragon 4 Gen 5 • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير شحن 45 وات • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 14,418 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 14,388 جنيه"
   },
   {
    "category": "phones",
@@ -21290,7 +21290,7 @@
    ],
    "spec": "شاشة 6.75 بوصة IPS LCD 120Hz • معالج Snapdragon 6s 4G Gen 2 • كاميرا 50 ميجابكسل • بطارية 7200 مللي أمبير شحن 44 وات • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 16,072.5 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 15,452 جنيه"
   },
   {
    "category": "phones",
@@ -21356,7 +21356,7 @@
    ],
    "spec": "شاشة 6.6 بوصة AMOLED 120Hz • معالج Dimensity 7100 Elite • كاميرا 108+5 ميجابكسل • بطارية 6520 مللي أمبير شحن 45 وات • مقاومة IP66 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 20,200 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 20,155 جنيه"
   }
  ]
 }
