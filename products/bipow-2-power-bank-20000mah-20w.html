@@ -160,10 +160,11 @@ a{color:var(--gold-strong)}
 .verdict .why{display:block;font-size:.88rem;font-weight:500;margin-top:2px}
 .checked{font-size:.78rem;color:var(--muted);margin-top:auto}
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0}
-/* Live results (Worker) + retailer fallback buttons — shown only while searching. */
+/* Live Noon results (Worker) — automatic, shown only when the catalog has zero hits. */
 .live-title{font-family:"Cairo",sans-serif;font-size:1.25rem;margin:6px 0 4px}
-.fallback-btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:6px 0 18px}
-.fallback-btns .chip{text-decoration:none}
+.live-loading{grid-column:1/-1;text-align:center;color:var(--muted);padding:34px 0;font-weight:700}
+.live-spinner{display:inline-block;width:22px;height:22px;border:3px solid var(--line);border-top-color:var(--gold);border-radius:50%;vertical-align:-6px;margin-inline-end:8px;animation:live-spin .8s linear infinite}
+@keyframes live-spin{to{transform:rotate(360deg)}}
 .crumb{font-size:.88rem;color:var(--muted);margin:0 0 6px}
 .crumb a{color:var(--gold-strong);text-decoration:none}
 .related{margin:0 0 30px}
@@ -206,7 +207,7 @@ footer p{margin:0}
   <p class="checked">اتفحص يوم 5 ديسمبر 2026 • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>
   <section class="related">
     <h2>منتجات مشابهة</h2>
-    <ul><li><a href="cellularline-power-bank-20000mah-20w.html">باور بانك سيلولار لاين 20000 مللي أمبير — شحن سريع 20 وات (أسود)</a><span>سعة 20000 مللي أمبير • شحن سريع 20 وات • أسود</span></li><li><a href="joyroom-qp192-star-power-bank-20000mah.html">باور بانك جوي روم JR-QP192 ستار سيريس 20000 مللي أمبير — 22.5 وات بشاشة رقمية (أسود)</a><span>سعة 20000 مللي أمبير • شحن فائق السرعة 22.5 وات • شاشة رقمية • USB-C مزدوج + USB-A</span></li><li><a href="20000-mah-kigo-power-bank-portable-charger-simultaneous-char.html">باور بانك كيجو — أسود • 20000 مللي أمبير</a><span>شحن محمول</span></li><li><a href="20000-mah-ugreen-20000mah-20w-two-way-fast-charging-power-ba.html">باور بانك يوجرين — رمادي • 20000 مللي أمبير • 20 وات</a><span>شحن محمول</span></li></ul>
+    <ul><li><a href="joyroom-qp192-star-power-bank-20000mah.html">باور بانك جوي روم JR-QP192 ستار سيريس 20000 مللي أمبير — 22.5 وات بشاشة رقمية (أسود)</a><span>سعة 20000 مللي أمبير • شحن فائق السرعة 22.5 وات • شاشة رقمية • USB-C مزدوج + USB-A</span></li><li><a href="20000-mah-kigo-power-bank-portable-charger-simultaneous-char.html">باور بانك كيجو — أسود • 20000 مللي أمبير</a><span>شحن محمول</span></li><li><a href="20000-mah-ugreen-20000mah-20w-two-way-fast-charging-power-ba.html">باور بانك يوجرين — رمادي • 20000 مللي أمبير • 20 وات</a><span>شحن محمول</span></li><li><a href="20000-mah-power-bank-30w-2type-c-1-usb-a-battery-pack-fast-c.html">باور بانك — 20000 مللي أمبير • 30 وات</a><span>شحن محمول</span></li></ul>
   </section>
   <p><a href="../index.html?cat=power-banks">← شوف كل باور بانك</a> | <a href="../index.html">← رجوع للمتجر</a></p>
 </main>
