@@ -5775,7 +5775,7 @@
     {
      "affiliate_url": "https://jmia.io/cc4FqiQ",
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 1937,
      "stale": false,
      "store": "jumia",
@@ -5785,7 +5785,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/bosch-gst-650-450w-65mm-wood-jigsaw-06015a8000/Z9FEE117AF77CB8E21936Z/p/?o=d34a677a1da1409f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 2600,
      "price": 1940,
      "stale": false,
@@ -5796,7 +5796,7 @@
    "spec": "أركت بوش GST 650 • 450 وات • 800–3100 ضربة/دقيقة • قطع خشب 65 مم / ألومنيوم 10 مم • 1.9 كجم • موديل 06015A8000",
    "verdict": "wait",
    "verdict_reason": "السعر طلع من 1,750 لـ 1,937 — استنى نزول",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "tools",
@@ -5809,7 +5809,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 489,
      "stale": false,
      "store": "jumia",
@@ -5819,7 +5819,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/total-32-pcs-precision-screwdriver-bit-set-tacsd30326-silver-16-8-x-15-8-x-8-8cm/N51381262A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 288.8,
      "stale": false,
      "store": "noon",
@@ -5829,7 +5829,7 @@
    "spec": "طقم مفكات دقيقة توتال TACSD30326 • 32 قطعة • 30 سن (SL/PH/Torx/Hex/U/Y/Star) • يد + حامل سنون • مناسب للآيفون والآيباد",
    "verdict": "buy",
    "verdict_reason": "نزل من 304 لـ 288.8 — وفّرت 15.2 جنيه",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "tools",
@@ -5842,7 +5842,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 8585,
      "stale": false,
      "store": "jumia",
@@ -5852,7 +5852,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/2-pcs-cordless-combo-kit-tckli20256/Z715EDB84F94C6960B2A0Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 6781,
      "stale": false,
      "store": "noon",
@@ -5861,7 +5861,8 @@
    ],
    "spec": "طقم توتال TCKLI20256 • شنيور بروشلس 66 نيوتن + صاروخ 4.5 بوصة • 20 فولت • بطاريتين 4.0 أمبير + شاحن سريع • 47 إكسسوار",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر على نون 6,781 جنيه — أرخص بـ1,804 جنيه من جوميا"
+   "verdict_reason": "أقل سعر على نون 6,781 جنيه — أرخص بـ1,804 جنيه من جوميا",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "tools",
@@ -5873,7 +5874,7 @@
     {
      "affiliate_url": "https://jmia.io/saaBhOz",
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 3432,
      "stale": false,
      "store": "jumia",
@@ -5883,7 +5884,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/total-20v-cordless-drill-driver-50nm-with-2-2-0ah-batteries-charger-tdli205062/ZC7D46F07E428A68B6904Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 3432,
      "stale": false,
      "store": "noon",
@@ -5892,11 +5893,12 @@
    ],
    "spec": "شنيور توتال TDLI205062 • 20 فولت • 50 نيوتن • ظرف 13 مم • سرعتين • بطاريتين 2.0 أمبير + شاحن",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 3,432 جنيه."
+   "verdict_reason": "أقل سعر متاح على جوميا 3,432 جنيه.",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "car",
-   "drop": true,
+   "drop": false,
    "id": "areon-dry-smile-new-car-air-freshener",
    "image": "https://a.allegroimg.com/original/11197f/e0b5c02b4cf9b11d4903821abf24/ZAPACH-SAMOCHODOWY-AREON-DRY-SMILE-NEW-CAR",
    "name": "معطر سيارة أريون دراي سمايل — رائحة سيارة جديدة، تعليق على المراية",
@@ -5904,7 +5906,7 @@
     {
      "affiliate_url": "https://jmia.io/SyRXnAP",
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 77.5,
      "stale": false,
      "store": "jumia",
@@ -5913,8 +5915,8 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/areon-dry-smile-car-hanging-fragrance-new-car/Z61F4E75FD03A84B17BA1Z/p/?o=a19d974688c70c5f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-12",
+     "in_stock": false,
+     "last_checked": "2026-12-13",
      "old_price": 175,
      "price": 68.62,
      "stale": false,
@@ -5923,8 +5925,9 @@
     }
    ],
    "spec": "معطر سيارة أريون دراي سمايل • رائحة سيارة جديدة • ورقي معلّق بشكل وجه مبتسم • موديل CC1377",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 73 لـ 68.62 — وفّرت 4.38 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 68.62 لـ 77.5 — استنى نزول",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "car",
@@ -5937,7 +5940,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 5412,
      "stale": false,
      "store": "jumia",
@@ -5947,7 +5950,7 @@
      "affiliate_url": "https://www.noon.com:443/egypt-en/xiaomi-portable-electric-air-compressor-2-pro/ZCA65E9A95DD90CBE7DC7Z/p/?gad_campaignid=23946618636&o=f3e452ce30cc750c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 3799,
      "stale": false,
      "store": "noon",
@@ -5956,7 +5959,8 @@
    ],
    "spec": "منفاخ شاومي 2 برو • 150 PSI • بطارية تكفي حتى 16 إطار • شاشة رقمية • موديل MJCQB07PQW",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 3,599 لـ 3,799 — استنى نزول"
+   "verdict_reason": "السعر طلع من 3,599 لـ 3,799 — استنى نزول",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "power-banks",
