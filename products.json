@@ -7849,7 +7849,7 @@
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "honor-x9d-5g-12gb-256gb-gold",
    "image": "https://f.nooncdn.com/p/pzsku/Z610166C49F5CF4E1CF2EZ/45/_/1780572524/2ac468b3-6977-4b78-b632-7ed59fad74da.jpg",
    "name": "هونر X9d (5G) — 12 جيجا رام + 256 جيجا — ذهبي",
@@ -7858,8 +7858,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x9d-5g-dual-sim-12gb-ram-256gb-sunrise-gold-middle-east-version/N70245191V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 24333,
+     "last_checked": "2026-12-13",
+     "price": 25398.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x9d-5g-dual-sim-12gb-ram-256gb-sunrise-gold-middle-east-version/N70245191V/p/"
@@ -7867,8 +7867,8 @@
    ],
    "spec": "شريحتين • 5G • ذهبي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 24,555 لـ 24,333 — وفّرت 222 جنيه",
-   "last_checked": "2026-12-12"
+   "verdict_reason": "أقل سعر متاح على نون 25,398.95 جنيه.",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
@@ -7881,9 +7881,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8gb-ram-256gb-midnight-black-with-free-honor-earbuds-e6i-color-of-gift-may-vary-middle-east-version/N72566365V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "old_price": 29999,
-     "price": 26998.2,
+     "price": 26896.45,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8gb-ram-256gb-midnight-black-with-free-honor-earbuds-e6i-color-of-gift-may-vary-middle-east-version/N72566365V/p/"
@@ -7891,8 +7891,8 @@
    ],
    "spec": "شريحتين • 5G • أسود",
    "verdict": "buy",
-   "verdict_reason": "نزل من 27,799 لـ 26,998.20 — وفّرت 800.80 جنيه",
-   "last_checked": "2026-12-12"
+   "verdict_reason": "نزل من 26,998.20 لـ 26,896.45 — وفّرت 101.75 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "phones",
@@ -7905,8 +7905,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/600-5g-dual-sim-12gb-ram-256gb-golden-white-middle-east-version/N70350066V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 33819.6,
+     "last_checked": "2026-12-13",
+     "price": 33802.85,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-12gb-ram-256gb-golden-white-middle-east-version/N70350066V/p/"
@@ -7914,8 +7914,8 @@
    ],
    "spec": "شريحتين • 5G • أبيض ذهبي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 34,085.34 لـ 33,819.60 — وفّرت 265.74 جنيه",
-   "last_checked": "2026-12-12"
+   "verdict_reason": "نزل من 33,819.60 لـ 33,802.85 — وفّرت 16.75 جنيه",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "laptops",
@@ -7928,7 +7928,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hp-15-fd1062ne-laptop-intel-core-ultra-7-155h-processor-15-6-inch-fhd-display-512-gb-ssd-8-gb-ram-ddr5-intel-arc-graphics-dos-natural-silver-d41p1ea-silver/N70431673V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 44054,
      "stale": false,
      "store": "noon",
@@ -7938,7 +7938,7 @@
    "spec": "شاشة 15.6 بوصة • كارت Intel Arc • 8GB رام • 512GB تخزين",
    "verdict": "buy",
    "verdict_reason": "نزل من 44,699 لـ 44,054 — وفّرت 645 جنيه",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "laptops",
@@ -7951,7 +7951,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hp-victus-15-fa2013dx-laptop-with-15-6-inch-fhd-intel-core-i5-13420h-8-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3050-english-win11-mica-silver-english-mica-silver/N70250131V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-13",
      "price": 48990,
      "stale": false,
      "store": "noon",
@@ -7961,7 +7961,7 @@
    "spec": "شاشة 15.6 بوصة • كارت RTX 3050 • 8GB رام • 512GB تخزين",
    "verdict": "buy",
    "verdict_reason": "أقل سعر متاح على نون 48,990 جنيه.",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-13"
   },
   {
    "category": "laptops",
@@ -7974,8 +7974,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-victus-15-fa2013dx-gaming-laptop-15-6-fhd-144hz-display-intel-core-i5-13420h-8gb-ram-512gb-ssd-geforce-rtx-3050-6gb-gpu-keyboard-windows-11-home-english-mica-silver/N70190800V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 55999,
+     "last_checked": "2026-12-13",
+     "price": 55980,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/upgraded-version-victus-15-fa2013dx-gaming-laptop-15-6-fhd-144hz-display-intel-core-i5-13420h-8gb-ram-512gb-ssd-geforce-rtx-3050-6gb-gpu-keyboard-windows-11-home-english-mica-silver/N70190800V/p/"
@@ -7983,8 +7983,8 @@
    ],
    "spec": "شاشة 15.6 بوصة • كارت RTX 3050 • 8GB رام • 512GB تخزين",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 48,999 لـ 55,999 — استنى نزول",
-   "last_checked": "2026-12-12"
+   "verdict_reason": "السعر طلع من 48,999 لـ 55,980 — استنى نزول",
+   "last_checked": "2026-12-13"
   },
   {
    "category": "laptops",
