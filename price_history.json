@@ -5511,6 +5511,12 @@
    "lowest": 33802.85
   }
  ],
+ "honor-600-5g-8gb-256gb-golden-white": [
+  {
+   "date": "2026-12-14",
+   "lowest": 28724
+  }
+ ],
  "honor-600-5g-8gb-256gb-orange": [
   {
    "date": "2026-12-12",
@@ -5539,6 +5545,12 @@
   {
    "date": "2026-12-14",
    "lowest": 22768
+  }
+ ],
+ "honor-600-pro-5g-12gb-512gb-orange": [
+  {
+   "date": "2026-12-14",
+   "lowest": 50485
   }
  ],
  "honor-choice-earbuds-x5-anc": [
@@ -5783,6 +5795,12 @@
    "lowest": 14699
   }
  ],
+ "honor-x7e-4g-6gb-128gb-midnight-black": [
+  {
+   "date": "2026-12-14",
+   "lowest": 12195
+  }
+ ],
  "honor-x7e-4g-6gb-128gb-orange": [
   {
    "date": "2026-12-05",
@@ -5815,6 +5833,12 @@
   {
    "date": "2026-12-13",
    "lowest": 12195
+  }
+ ],
+ "honor-x7e-4g-6gb-256gb-sunrise-orange": [
+  {
+   "date": "2026-12-14",
+   "lowest": 13199
   }
  ],
  "honor-x7e-plus-5g-6gb-128gb-velvet-black": [
@@ -11699,6 +11723,12 @@
    "lowest": 16300
   }
  ],
+ "samsung-galaxy-a27-5g-6gb-128gb-light-pink": [
+  {
+   "date": "2026-12-14",
+   "lowest": 16300
+  }
+ ],
  "samsung-galaxy-a27-5g-8gb-256gb-black": [
   {
    "date": "2026-12-12",
@@ -11745,6 +11775,12 @@
   {
    "date": "2026-12-14",
    "lowest": 24499
+  }
+ ],
+ "samsung-galaxy-a37-5g-8gb-256gb-awesome-lavender": [
+  {
+   "date": "2026-12-14",
+   "lowest": 24230
   }
  ],
  "samsung-galaxy-a56-5g-8gb-128gb-graphite": [
@@ -11829,6 +11865,12 @@
   {
    "date": "2026-12-14",
    "lowest": 2680
+  }
+ ],
+ "samsung-galaxy-s25-fe-5g-8gb-512gb-navy": [
+  {
+   "date": "2026-12-14",
+   "lowest": 43118
   }
  ],
  "samsung-galaxy-s25-fe-5g-8gb-512gb-white": [
@@ -14471,6 +14513,12 @@
    "lowest": 12840
   }
  ],
+ "xiaomi-redmi-17-5g-4gb-256gb-deep-blue": [
+  {
+   "date": "2026-12-14",
+   "lowest": 13190
+  }
+ ],
  "xiaomi-redmi-17-5g-6gb-256gb-black": [
   {
    "date": "2026-12-13",
@@ -14501,6 +14549,18 @@
   {
    "date": "2026-12-14",
    "lowest": 1570.25
+  }
+ ],
+ "xiaomi-redmi-note-15-pro-5g-12gb-256gb-black": [
+  {
+   "date": "2026-12-14",
+   "lowest": 23186
+  }
+ ],
+ "xiaomi-redmi-note-15-pro-5g-12gb-512gb-black": [
+  {
+   "date": "2026-12-14",
+   "lowest": 25276
   }
  ],
  "xiaomi-redmi-note-17-4g-8gb-256gb-black": [
