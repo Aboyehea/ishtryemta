@@ -5391,6 +5391,10 @@
   {
    "date": "2026-12-12",
    "lowest": 28199
+  },
+  {
+   "date": "2026-12-14",
+   "lowest": 28199
   }
  ],
  "honor-600-lite-5g-8gb-128gb-desert-gold": [
@@ -5402,6 +5406,10 @@
  "honor-600-lite-5g-8gb-256gb-velvet-black": [
   {
    "date": "2026-12-13",
+   "lowest": 22768
+  },
+  {
+   "date": "2026-12-14",
    "lowest": 22768
   }
  ],
@@ -6315,6 +6323,10 @@
   {
    "date": "2026-12-12",
    "lowest": 24888
+  },
+  {
+   "date": "2026-12-14",
+   "lowest": 28400
   }
  ],
  "infinix-note-edge-5g-16gb-256gb-black": [
@@ -8989,6 +9001,10 @@
   {
    "date": "2026-12-12",
    "lowest": 38999
+  },
+  {
+   "date": "2026-12-14",
+   "lowest": 38999
   }
  ],
  "oppo-reno-16f-5g": [
@@ -11337,6 +11353,10 @@
   {
    "date": "2026-12-12",
    "lowest": 13999
+  },
+  {
+   "date": "2026-12-14",
+   "lowest": 13999
   }
  ],
  "samsung-galaxy-a18-4g-8gb-256gb-black": [
@@ -11362,6 +11382,10 @@
  "samsung-galaxy-a27-5g-8gb-256gb-black": [
   {
    "date": "2026-12-12",
+   "lowest": 21299
+  },
+  {
+   "date": "2026-12-14",
    "lowest": 21299
   }
  ],
