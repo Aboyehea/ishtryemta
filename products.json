@@ -7884,14 +7884,14 @@
    "drop": false,
    "id": "honor-x7d-4g-8gb-256gb-gold",
    "image": "https://f.nooncdn.com/p/pzsku/Z8B22971D8EAECA21FA66Z/45/_/1780572344/a87d83ab-47c0-4307-b105-8349381696e1.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "هونر X7d (4G) — 8 جيجا رام + 256 جيجا — ذهبي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-dessert-gold-middle-east-version/N70211445V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 15599,
      "price": 14699,
      "stale": false,
@@ -7901,7 +7901,7 @@
    ],
    "spec": "شريحتين • 4G • ذهبي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 14,699 جنيه."
+   "verdict_reason": "نون أرخص سعر حالي 14,699 جنيه"
   },
   {
    "category": "phones",
@@ -7931,15 +7931,15 @@
    "drop": false,
    "id": "honor-x9d-5g-12gb-256gb-gold",
    "image": "https://f.nooncdn.com/p/pzsku/Z610166C49F5CF4E1CF2EZ/45/_/1780572524/2ac468b3-6977-4b78-b632-7ed59fad74da.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "هونر X9d (5G) — 12 جيجا رام + 256 جيجا — ذهبي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x9d-5g-dual-sim-12gb-ram-256gb-sunrise-gold-middle-east-version/N70245191V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 25398.95,
+     "last_checked": "2026-12-14",
+     "price": 25399.15,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x9d-5g-dual-sim-12gb-ram-256gb-sunrise-gold-middle-east-version/N70245191V/p/"
@@ -7947,7 +7947,7 @@
    ],
    "spec": "شريحتين • 5G • ذهبي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 25,398.95 جنيه."
+   "verdict_reason": "نون أرخص سعر حالي 25,399.15 جنيه"
   },
   {
    "category": "phones",
