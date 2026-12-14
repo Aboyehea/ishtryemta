@@ -20708,7 +20708,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "samsung-galaxy-s26-fe-5g-8gb-512gb-graphite",
    "image": "https://f.nooncdn.com/p/pzsku/ZD79F42A727E2B860A9E1Z/45/_/1787644587/c458a4d0-3516-469d-a529-39645be9997c.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -20719,7 +20719,7 @@
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 51700,
-     "price": 46999,
+     "price": 45500,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/samsung-galaxy-s26-fe-8gb-512gb-mobile-phone-graphite-135051570.html"
@@ -20738,11 +20738,11 @@
    ],
    "spec": "شاشة 6.7 بوصة Dynamic LTPO AMOLED 2X 120Hz • معالج Exynos 2500 • كاميرا 50+8+12 ميجابكسل • بطارية 4900 مللي أمبير شحن سريع 45 وات • مقاومة IP68 • أندرويد 17",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 46,095.15 جنيه"
+   "verdict_reason": "نزل من 46,095.15 لـ 45,500 جنيه على جوميا — أرخص سعر حالي"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "xiaomi-redmi-note-17-pro-5g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZF6EBC09AF6C428EC004AZ/45/_/1793294170/fc9c1399-120b-4df9-b5c2-2e1bf80dfcea.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -20753,7 +20753,7 @@
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 29370,
-     "price": 26299,
+     "price": 25999,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/xiaomi-redmi-note-17-pro-dual-sim-5g-8gb-256gb-black-free-buds-8-active-band-11-active-135346442.html"
@@ -20772,11 +20772,11 @@
    ],
    "spec": "شاشة 6.83 بوصة AMOLED 120Hz • معالج Snapdragon 6s Gen 4 • كاميرا 50+8 ميجابكسل • بطارية 8340 مللي أمبير شحن سريع 67 وات • مقاومة IP68/IP69K • أندرويد 16 • هدية: سماعة Buds 8 Active + سوار Band 11 Active",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 26,000 جنيه"
+   "verdict_reason": "نزل من 26,000 لـ 25,999 جنيه على جوميا — أرخص سعر حالي"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "xiaomi-redmi-note-17-4g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZE98842C4D4B8EB1AC496Z/45/_/1792584483/a6859f65-c38f-4569-8d26-3ae4899dadb2.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -20788,7 +20788,7 @@
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 19580,
-     "price": 17799,
+     "price": 16180,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/xiaomi-redmi-note-17-dual-sim-4g-8gb-256gb-black-135351388.html"
@@ -20798,8 +20798,7 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "old_price": 18000,
-     "price": 16590,
+     "price": 16900,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-17-note-dual-sim-black-8gb-ram-256gb-4g-middle-east-version/N72642772V/p/?o=dd40209b05dd389a"
@@ -20807,7 +20806,7 @@
    ],
    "spec": "شاشة 6.99 بوصة AMOLED 120Hz • معالج Snapdragon 6s 4G Gen 2 • كاميرا 50 ميجابكسل • بطارية 7700 مللي أمبير شحن سريع 45 وات • مقاومة IP65 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 16,590 جنيه"
+   "verdict_reason": "نزل من 16,590 لـ 16,180 جنيه على جوميا — أرخص سعر حالي"
   },
   {
    "category": "heaters",
@@ -20831,9 +20830,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-80-liters-rubis-pro-80-v-eg-rubis-pro-80-v-eg-white/N70152387V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "old_price": 6750,
-     "price": 4710,
+     "last_checked": "2026-12-14",
+     "old_price": 8000,
+     "price": 4750,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-80-liters-rubis-pro-80-v-eg-rubis-pro-80-v-eg-white/N70152387V/p/?o=e7b754f844cf3cee"
