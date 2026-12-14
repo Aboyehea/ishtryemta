@@ -8543,41 +8543,41 @@
   },
   {
    "category": "laptops",
-   "drop": true,
+   "drop": false,
    "id": "dell-pro-essentials-15-pv15250-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z4F2C24388F24527758A5Z/45/_/1785151981/2169c9ca-a5c4-4318-8786-65198492d559.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "ديل لابتوب برو إسنشالز 15 PV15250 — 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-dell-pro-essentials-15-pv15250-i5-1334u-8gb-512gb-ssd-intel-uhd-15-6-fhd-eng-keyboard-dos-1yr-ps-black/N70385975V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 33332.0,
+     "last_checked": "2026-12-14",
+     "price": 36999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/upgraded-version-dell-pro-essentials-15-pv15250-i5-1334u-8gb-512gb-ssd-intel-uhd-15-6-fhd-eng-keyboard-dos-1yr-ps-black/N70385975V/p/"
     }
    ],
    "spec": "شاشة 15.6 بوصة • كارت Intel UHD • 8GB رام • 512GB تخزين",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 36,999 لـ 33,332 — وفّرت 3,667 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 33,332 لـ 36,999 — استنى نزول"
   },
   {
    "category": "laptops",
    "drop": true,
    "id": "dell-vostro-3530-core-i7-1355u-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z3BA9477AD3739DC3B922Z/45/_/1780572478/b7f091b9-6ff2-48db-897a-c6ab5b986ef2.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "ديل لابتوب فوسترو 3530 — Core i7-1355U • 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-vostro-3530-laptop-with-15-6-inch-display-core-i7-1355u-processor-8gb-ram-512gb-ssd-intel-hd-graphics-windows-11-english-arabic-black/N70167174V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 36666.0,
+     "last_checked": "2026-12-14",
+     "price": 36666,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/upgraded-version-vostro-3530-laptop-with-15-6-inch-display-core-i7-1355u-processor-8gb-ram-512gb-ssd-intel-hd-graphics-windows-11-english-arabic-black/N70167174V/p/"
@@ -8589,26 +8589,26 @@
   },
   {
    "category": "laptops",
-   "drop": true,
+   "drop": false,
    "id": "dell-latitude-3450-core-i5-1335u-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZDCBB223B03504ED6428BZ/45/_/1780572680/e45c820f-fbbd-48eb-8365-6caf26989cd3.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "ديل لابتوب لاتيتيود 3450 — Core i5-1335U • 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-latitude-3450-laptop-with-14-inch-fhd-intel-core-i5-1335u-8-gb-ram-512-gb-ssd-intel-iris-xe-graphics-dos-english-silver/N70250574V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 37113,
+     "last_checked": "2026-12-14",
+     "price": 39499,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/upgraded-version-latitude-3450-laptop-with-14-inch-fhd-intel-core-i5-1335u-8-gb-ram-512-gb-ssd-intel-iris-xe-graphics-dos-english-silver/N70250574V/p/"
     }
    ],
    "spec": "شاشة 14 بوصة • كارت Intel Iris Xe • 8GB رام • 512GB تخزين",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 39,499 لـ 37,113 — وفّرت 2,386 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 37,113 لـ 39,499 — استنى نزول"
   },
   {
    "category": "laptops",
@@ -8635,49 +8635,49 @@
   },
   {
    "category": "laptops",
-   "drop": true,
+   "drop": false,
    "id": "dell-latitude-5440-core-i5-1335u-8gb-256gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z15F8B86878593622ED15Z/45/_/1780572663/6613a558-286c-4991-a2ff-ad3841d3de84.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "ديل لابتوب لاتيتيود 5440 — Core i5-1335U • 8GB • 256GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/latitude-5440-upgraded-version-laptop-with-14-inch-display-core-i5-1335u-processor-8gb-ram-256gb-ssd-intel-iris-xe-graphics-windows-11-pro-english-grey/N70056479V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 46529,
+     "last_checked": "2026-12-14",
+     "price": 50499,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/latitude-5440-upgraded-version-laptop-with-14-inch-display-core-i5-1335u-processor-8gb-ram-256gb-ssd-intel-iris-xe-graphics-windows-11-pro-english-grey/N70056479V/p/"
     }
    ],
    "spec": "كارت Intel Iris Xe • 8GB رام • 256GB تخزين",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 50,499 لـ 46,529 — وفّرت 3,970 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 46,529 لـ 50,499 — استنى نزول"
   },
   {
    "category": "laptops",
-   "drop": true,
+   "drop": false,
    "id": "dell-latitude-5440-core-i5-1335u-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZBA8D6E3A55150364891CZ/45/_/1786980379/46ab150a-5d2a-41c2-9ac3-5a064f61462c.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "ديل لابتوب لاتيتيود 5440 — Core i5-1335U • 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/latitude-5440-laptop-with-14-inch-full-hd-intel-core-i5-1335u-8-gigabyte-512-gigabyte-ssd-intel-iris-xe-with-logitech-mk270-wireless-combo-keyboard-and-mouse-english-grey/N70408493V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 47519,
+     "last_checked": "2026-12-14",
+     "price": 51888,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/latitude-5440-laptop-with-14-inch-full-hd-intel-core-i5-1335u-8-gigabyte-512-gigabyte-ssd-intel-iris-xe-with-logitech-mk270-wireless-combo-keyboard-and-mouse-english-grey/N70408493V/p/"
     }
    ],
    "spec": "شاشة 14 بوصة • كارت Intel Iris Xe • 8GB رام • 512GB تخزين",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 51,888 لـ 47,519 — وفّرت 4,369 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 47,519 لـ 51,888 — استنى نزول"
   },
   {
    "category": "laptops",
@@ -21524,7 +21524,7 @@
    ],
    "spec": "شاشة 6.57 بوصة AMOLED 120Hz • معالج Snapdragon 7 Gen 4 • كاميرا 200+12 ميجابكسل OIS • بطارية 7000 مللي أمبير شحن 80 وات • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 28,724 جنيه على جوميا — أقل من سعره المشطوب 34,468.80 جنيه، ونون بتبيعه بـ 29,699.95 جنيه وباقي قطعتين، فاشتري من جوميا دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 29,699.95 جنيه"
   },
   {
    "category": "phones",
@@ -21559,7 +21559,7 @@
    ],
    "spec": "شاشة 6.61 بوصة TFT LCD 120Hz • معالج Helio G81 Ultra • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير شحن 45 وات • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 13,199 جنيه على جوميا — أقل من سعره المشطوب 16,610 جنيه، ونون بتبيعه بـ 14,075 جنيه وباقي قطعة واحدة، فاشتري من جوميا دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 14,075 جنيه"
   },
   {
    "category": "phones",
@@ -21593,7 +21593,7 @@
    ],
    "spec": "شاشة 6.61 بوصة TFT LCD 120Hz • معالج Helio G81 Ultra • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير شحن 45 وات • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 12,195 جنيه على جوميا — أقل من سعره المشطوب 14,170 جنيه، ونون بتبيعه بـ 12,266 جنيه وباقي قطعة واحدة، فاشتري من جوميا دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 12,266 جنيه"
   },
   {
    "category": "phones",
@@ -21627,7 +21627,7 @@
    ],
    "spec": "شاشة 6.57 بوصة AMOLED 120Hz • معالج Snapdragon 8 Elite • كاميرا 200+50+12 ميجابكسل OIS تقريب بصري 3.5x • بطارية 7000 مللي أمبير شحن 80 وات ولاسلكي 50 وات • مقاومة IP68/IP69K • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 50,485 جنيه على جوميا — أقل من سعره المشطوب 58,340 جنيه، ونون بتبيعه بـ 53,444 جنيه وباقي قطعتين، فاشتري من جوميا دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 53,444 جنيه"
   },
   {
    "category": "phones",
@@ -21661,7 +21661,7 @@
    ],
    "spec": "شاشة 6.83 بوصة AMOLED 120Hz • معالج Dimensity 7400 Ultra • كاميرا 200+8 ميجابكسل OIS • بطارية 6580 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 15",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 25,276 جنيه على جوميا — أقل من سعره المشطوب 30,331.20 جنيه، ونون بتبيعه بـ 26,700 جنيه، فاشتري من جوميا دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 26,700 جنيه"
   },
   {
    "category": "phones",
@@ -21696,7 +21696,7 @@
    ],
    "spec": "شاشة 6.83 بوصة AMOLED 120Hz • معالج Dimensity 7400 Ultra • كاميرا 200+8 ميجابكسل OIS • بطارية 6580 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 15",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 23,186 جنيه على جوميا — أقل من سعره المشطوب 27,823.20 جنيه، ونون بتبيعه بـ 23,500 جنيه، فاشتري من جوميا دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 23,500 جنيه"
   },
   {
    "category": "phones",
@@ -21731,7 +21731,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Dynamic AMOLED 2X 120Hz • معالج Exynos 2400 • كاميرا 50+8+12 ميجابكسل تقريب بصري 3x • بطارية 4900 مللي أمبير • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 43,118 جنيه على جوميا — أقل من سعره المشطوب 50,090 جنيه، ونون بتبيعه بـ 46,900 جنيه وباقي قطعتين، فاشتري من جوميا دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 46,900 جنيه"
   },
   {
    "category": "phones",
@@ -21765,7 +21765,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Snapdragon 6 Gen 3 • كاميرا 50+5+2 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 25 وات • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 16,300 جنيه على جوميا — أقل من سعره المشطوب 19,358.40 جنيه، ونون بتبيعه بـ 18,000 جنيه، فاشتري من جوميا دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 18,000 جنيه"
   },
   {
    "category": "phones",
@@ -21799,7 +21799,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Exynos 1480 • كاميرا 50+8+5 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 24,230 جنيه على جوميا — أقل من سعره المشطوب 29,076 جنيه، ونون بتبيعه بـ 24,900 جنيه، فاشتري من جوميا دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 24,900 جنيه"
   },
   {
    "category": "phones",
@@ -21833,7 +21833,7 @@
    ],
    "spec": "شاشة 6.9 بوصة IPS LCD 120Hz • معالج Snapdragon 4 Gen 5 • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير شحن 45 وات • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر دلوقتي 13,190 جنيه على جوميا — أقل من سعره المشطوب 15,400 جنيه، ونون بتبيعه بـ 13,776.95 جنيه وباقي قطعتين، فاشتري من جوميا دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 13,776.95 جنيه"
   }
  ]
 }
