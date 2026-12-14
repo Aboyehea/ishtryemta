@@ -8024,14 +8024,14 @@
    "drop": false,
    "id": "hp-victus-15-fa2013dx-core-i5-13420h-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZE552C39BB2B18514FCBEZ/45/_/1780306557/e980e221-d1e0-4139-9aff-99b861b45efa.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "إتش بي لابتوب جيمنج فيكتوس 15-fa2013DX — Core i5-13420H • 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/hp-victus-15-fa2013dx-laptop-with-15-6-inch-fhd-intel-core-i5-13420h-8-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3050-english-win11-mica-silver-english-mica-silver/N70250131V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 48990,
      "stale": false,
      "store": "noon",
@@ -8040,7 +8040,7 @@
    ],
    "spec": "شاشة 15.6 بوصة • كارت RTX 3050 • 8GB رام • 512GB تخزين",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 48,990 جنيه."
+   "verdict_reason": "نون أرخص سعر حالي 48,990 جنيه"
   },
   {
    "category": "laptops",
@@ -8067,18 +8067,18 @@
   },
   {
    "category": "laptops",
-   "drop": true,
+   "drop": false,
    "id": "hp-zbook-15-g5-core-i7-8850h-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZE8E3D03795B0275FAA60Z/45/_/1780306669/44a31471-b8b9-4373-8056-d640b8f0fead.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "إتش بي لابتوب زد بوك 15 G5 — Core i7-8850H • 16GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/hp-zbook-15-g5-laptop-intel-core-i7-8850h-512gb-ssd-16gb-ram-nvidia-quadro-p2000-4gb-15-6-inch-fhd-display-windows-10-pro-black-renewed-grade-a-6-months-warranty-black/N70248271V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 38999,
+     "last_checked": "2026-12-14",
+     "price": 39000,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/hp-zbook-15-g5-laptop-intel-core-i7-8850h-512gb-ssd-16gb-ram-nvidia-quadro-p2000-4gb-15-6-inch-fhd-display-windows-10-pro-black-renewed-grade-a-6-months-warranty-black/N70248271V/p/"
@@ -8086,7 +8086,7 @@
    ],
    "spec": "شاشة 15.6 بوصة • كارت Quadro P2000 • 16GB رام • 512GB تخزين",
    "verdict": "buy",
-   "verdict_reason": "نزل من 39,000 لـ 38,999 — وفّرت 1 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 39,000 جنيه"
   },
   {
    "category": "laptops",
