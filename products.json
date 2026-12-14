@@ -4746,13 +4746,13 @@
    "drop": true,
    "id": "cerave-blemish-control-cleanser-236ml",
    "image": "https://f.nooncdn.com/p/pzsku/ZA44533D42E2B2D62C1EEZ/45/_/1778231322/5cd615be-b7da-4ff6-b4f5-8020368d3aff.jpg?width=800",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "غسول سيرافي بليميش كونترول للبشرة المعرضة للحبوب — 236 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/RAvMwoJ",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 712,
      "stale": false,
      "store": "jumia",
@@ -4778,13 +4778,13 @@
    "drop": false,
    "id": "cerave-facial-moisturizing-lotion-pm-52ml",
    "image": "https://f.nooncdn.com/p/pzsku/ZFB31B9735D6EC12958F7Z/45/_/1787126521/514b1763-d1b3-4942-b0f8-92fd7bee6424.jpg?width=800",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "لوشن سيرافي PM الليلي المرطب للوجه — 52 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/191Komy",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 590,
      "stale": false,
      "store": "jumia",
@@ -4807,16 +4807,16 @@
   },
   {
    "category": "beauty",
-   "drop": true,
+   "drop": false,
    "id": "cerave-hydrating-cleanser-236ml",
    "image": "https://f.nooncdn.com/p/pnsku/N51065045A/45/_/1776342617/cf818379-6734-4523-ae64-19f8fe1c450e.jpg?width=800",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "غسول سيرافي المرطب للبشرة العادية إلى الجافة — 236 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/R0n7bBW",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 618,
      "stale": false,
      "store": "jumia",
@@ -4826,23 +4826,23 @@
      "affiliate_url": "https://www.noon.com/egypt-en/~cerave/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-236ml/N51065045A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 532.34,
+     "last_checked": "2026-12-14",
+     "price": 613.35,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/~cerave/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-236ml/N51065045A/p/"
     }
    ],
    "spec": "غسول مرطب • سيراميدات + حمض الهيالورونيك • للبشرة العادية إلى الجافة • 236 مل",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 613.35 لـ 532.34 — وفّرت 81.01 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 532.34 لـ 613.35 — استنى نزول"
   },
   {
    "category": "beauty",
-   "drop": true,
+   "drop": false,
    "id": "cerave-hydrating-cleanser-473ml",
    "image": "https://f.nooncdn.com/p/pnsku/N47570895A/45/_/1776342624/216f3071-01b8-4276-ac25-b6c7d0a4b7f3.jpg?width=800",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "غسول سيرافي المرطب للبشرة العادية إلى الجافة — 473 مل",
    "retailers": [
     {
@@ -4858,29 +4858,29 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-clear-473ml/N47570895A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 748.49,
+     "last_checked": "2026-12-14",
+     "price": 965.25,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-clear-473ml/N47570895A/p/"
     }
    ],
    "spec": "غسول كريمي مرطب • 3 سيراميدات + حمض الهيالورونيك • للوجه والجسم • 473 مل",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 965.25 لـ 748.49 — وفّرت 216.76 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 748.49 لـ 965.25 — استنى نزول"
   },
   {
    "category": "beauty",
    "drop": true,
    "id": "cerave-moisturizing-cream-340g",
    "image": "https://cfn-catalog-prod.tradeling.com/up/6203eb1023da84001b32626e/b8d4088b79b41f332ebe98773c929917.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "كريم سيرافي المرطب للبشرة الجافة — 340 جم",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/2LQIwZC",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 867,
      "stale": false,
      "store": "jumia",
