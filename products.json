@@ -19099,14 +19099,14 @@
    "drop": true,
    "id": "10000-mah-jr-pbf20-25w-digital-fast-charge-mobile-powerbank",
    "image": "https://f.nooncdn.com/p/pzsku/ZC73102801C325AAAF295Z/45/_/1779713649/5e525acc-5205-4293-bb17-6ca1b6637917.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "باور بانك JR-PBF20 — أسود • 10000 مللي أمبير • 25 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/10000-mah-jr-pbf20-25w-digital-fast-charge-mobile-powerbank-10000mah-black/N70185193V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "price": 998.95,
      "stale": false,
      "store": "noon",
@@ -19119,10 +19119,10 @@
   },
   {
    "category": "power-banks",
-   "drop": true,
+   "drop": false,
    "id": "25000-mah-power-bank-165w-ultra-fast-portable-charger-for-du",
    "image": "https://f.nooncdn.com/p/pzsku/Z5E39BA2896BBE3B869C2Z/45/1759223380/cbd464a2-d3b0-4655-8bcf-debf666759b7.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "باور بانك — أسود • 25000 مللي أمبير • 165 وات",
    "retailers": [
     {
@@ -19130,16 +19130,15 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "price": 3289,
+     "price": 3599,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/25000-mah-power-bank-165w-ultra-fast-portable-charger-for-dual-laptops-fast-charging-battery-pack-with-built-in-and-retractable-cables-for-iphone-16-15-series-samsung-and-more-black/N70154049V/p/",
-     "old_price": 3899
+     "url": "https://www.noon.com/egypt-en/25000-mah-power-bank-165w-ultra-fast-portable-charger-for-dual-laptops-fast-charging-battery-pack-with-built-in-and-retractable-cables-for-iphone-16-15-series-samsung-and-more-black/N70154049V/p/"
     }
    ],
    "spec": "شحن محمول",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 3,289 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 3,289 لـ 3,599 — استنى نزول"
   },
   {
    "category": "laptops",
@@ -19180,7 +19179,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "price": 12377.25,
+     "price": 12122.75,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/pad-x8b-wifi-space-grey-4gb-ram-128gb-wifi-with-flip-cover-middle-east-version/N70280343V/p/"
@@ -19188,7 +19187,7 @@
    ],
    "spec": "مع جراب • واي فاي • X8B",
    "verdict": "buy",
-   "verdict_reason": "نزل من 12,445.75 لـ 12,377.25 — وفّرت 68.5 جنيه"
+   "verdict_reason": "نزل من 12,377.25 لـ 12,122.75 — وفّرت 254.5 جنيه"
   },
   {
    "category": "laptops",
