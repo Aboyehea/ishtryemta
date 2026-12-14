@@ -239,8 +239,8 @@
    "name": "ريلمي C85 برو — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/36RtXmQ",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "price": 18499,
@@ -2582,8 +2582,8 @@
    "name": "ثلاجة شارب SJ-58C(BE) — 450 لتر",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/CMHrBy3",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "price": 36920,
@@ -3243,8 +3243,8 @@
    "name": "سامسونج 55 بوصة Mini LED 4K UA55M70H — 2026",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/94kB88q",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-13",
      "price": 24199,
@@ -3576,9 +3576,9 @@
    "name": "لينوفو أيدياباد سليم 3 15IRU8 — Core i3-1315U • 8GB • 256GB",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "affiliate_url": "https://jmia.io/nXboVAL",
      "broken": true,
-     "deep_link_todo": true,
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "price": 28999,
@@ -3952,6 +3952,7 @@
    "drop": false,
    "id": "puma-smash-3-0",
    "image": "https://f.nooncdn.com/p/pzsku/Z8D7BFEBB03683D0B7190Z/45/_/1795106368/6a011018-89a4-4f77-a561-070307b78bcd.jpg?width=800",
+   "last_checked": "2026-12-14",
    "name": "حذاء بوما Smash 3.0 رجالي — سنيكرز",
    "old_price": 5499,
    "retailers": [
@@ -3978,14 +3979,14 @@
    ],
    "spec": "سنيكرز كلاسيك • جلد/نسيج • موديل 39098725 على نون واللون الأبيض/الأحمر على جوميا (نفد من جوميا)",
    "verdict": "wait",
-   "verdict_reason": "غير متوفر حاليًا — استنى رجوعه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "غير متوفر حاليًا — استنى رجوعه"
   },
   {
    "category": "fashion-women",
    "drop": false,
    "id": "adidas-duramo-sl-2-women",
    "image": "https://f.nooncdn.com/p/pzsku/Z429BA0B884BB9DE82015Z/45/_/1771830204/8ba28271-e62c-4fd3-8037-e32fa380afaa.jpg?width=800",
+   "last_checked": "2026-12-14",
    "name": "حذاء أديداس Duramo SL 2 حريمي — جري",
    "old_price": 5499,
    "retailers": [
@@ -4011,14 +4012,14 @@
    ],
    "spec": "جري • Cloudfoam • خامة نسيج • كود IH8228 على نون وIH8227 على جوميا (لون مختلف لنفس الموديل)",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 2,457 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "نون أرخص سعر حالي 2,457 جنيه"
   },
   {
    "category": "fashion-women",
    "drop": false,
    "id": "nike-court-vision-low-next-nature-women",
    "image": "https://f.nooncdn.com/p/pzsku/Z8CC0D1C71C5944D67E83Z/45/_/1781163546/d4353672-132a-4a6a-ba19-c067f599c931.jpg?width=800",
+   "last_checked": "2026-12-14",
    "name": "حذاء نايك Court Vision Low Next Nature حريمي — سنيكرز",
    "old_price": 8499,
    "retailers": [
@@ -4033,8 +4034,8 @@
      "url": "https://www.noon.com/egypt-en/court-vision-lo-nn/Z8CC0D1C71C5944D67E83Z/p/?o=d614adfbe2a74d3e"
     },
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/SrnQZLW",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "price": 6799,
@@ -4045,14 +4046,14 @@
    ],
    "spec": "سنيكرز • جلد صناعي • مواد معاد تدويرها 20% • كود DH3158-003 أسود/أبيض متطابق على المتجرين",
    "verdict": "wait",
-   "verdict_reason": "طلع من 4,079 لـ 4,207 — استنى لحد ما ينزل تاني",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "طلع من 4,079 لـ 4,207 — استنى لحد ما ينزل تاني"
   },
   {
    "category": "fashion-women",
    "drop": false,
    "id": "nike-downshifter-13-women",
    "image": "https://f.nooncdn.com/p/pzsku/Z798A1464E92CCF2A6432Z/45/1744312953/dbdea2c1-a2c2-4813-8a20-db4b277196c4.jpg?width=800",
+   "last_checked": "2026-12-14",
    "name": "حذاء نايك Downshifter 13 حريمي — جري",
    "old_price": 6000,
    "retailers": [
@@ -4079,14 +4080,14 @@
    ],
    "spec": "جري • 80% نسيج • كود FD6476 (001 أسود على نون / 110 أبيض على جوميا)",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 2,141 لـ 3,151 — استنى نزول",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "السعر طلع من 2,141 لـ 3,151 — استنى نزول"
   },
   {
    "category": "shoes",
    "drop": true,
    "id": "adidas-breaknet-3-0-jq4647",
    "image": "https://assets.adidas.com/images/w_940,f_auto,q_auto/14384266cb884d2c8ec91d14e69c285d_9366/JQ4647_01_00_standard.jpg",
+   "last_checked": "2026-12-14",
    "name": "حذاء أديداس بريك نت 3.0 حريمي — JQ4647",
    "old_price": 4599,
    "retailers": [
@@ -4112,14 +4113,14 @@
    ],
    "spec": "حذاء كاجوال حريمي • JQ4647",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,484 لـ 2,445 — وفّرت 39 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "نزل من 2,484 لـ 2,445 — وفّرت 39 جنيه"
   },
   {
    "category": "shoes",
    "drop": false,
    "id": "adidas-cloudfoam-flex-laces-hq4960",
    "image": "https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/da8e79db9e1342df82e1fc82ba572b9c_9366/CLOUDFOAM_FLEX_LACES_SHOES_Black_HQ4960_04_standard.jpg",
+   "last_checked": "2026-12-14",
    "name": "حذاء أديداس كلاود فوم فليكس لايسز حريمي — HQ4960",
    "old_price": 4199,
    "retailers": [
@@ -4145,14 +4146,14 @@
    ],
    "spec": "حذاء مشي حريمي • كلاود فوم • HQ4960",
    "verdict": "wait",
-   "verdict_reason": "طلع من 2,358 لـ 2,481 — استنى لحد ما ينزل تاني",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "طلع من 2,358 لـ 2,481 — استنى لحد ما ينزل تاني"
   },
   {
    "category": "shoes",
    "drop": false,
    "id": "adidas-galaxy-8",
    "image": "https://www.cosmossport.gr/3277235-product_large/adidas-w-galaxy-8.jpg",
+   "last_checked": "2026-12-14",
    "name": "حذاء أديداس جالاكسي 8 — IH9796",
    "old_price": 4599,
    "retailers": [
@@ -4179,14 +4180,14 @@
    ],
    "spec": "حذاء جري • كلاود فوم • IH9796",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 2,608 لـ 2,898 — استنى نزول",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "السعر طلع من 2,608 لـ 2,898 — استنى نزول"
   },
   {
    "category": "shoes",
    "drop": false,
    "id": "adidas-questar-3-ji4623",
    "image": "https://sporthink.sm.mncdn.com/mnresize/750/-/sporthink/uploads/products/original_158353_1.jpeg",
+   "last_checked": "2026-12-14",
    "name": "حذاء أديداس كويستار 3 — JI4623",
    "old_price": 6999,
    "retailers": [
@@ -4213,14 +4214,14 @@
    ],
    "spec": "حذاء جري • JI4623",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 2,953 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "نون أرخص سعر حالي 2,953 جنيه"
   },
   {
    "category": "shoes",
    "drop": true,
    "id": "adidas-response-runner-2-kk4301",
    "image": "https://assets.adidas.com/images/w_600,f_auto,q_auto/be4b49b571c2480b9db9f50c67b4a738_9366/TENIS_RESPONSE_RUNNER_2_Verde_KK4301_01_00_standard.jpg",
+   "last_checked": "2026-12-14",
    "name": "حذاء أديداس ريسبونس رانر 2 — KK4301",
    "old_price": 4399,
    "retailers": [
@@ -4247,14 +4248,14 @@
    ],
    "spec": "حذاء جري • كلاود فوم • KK4301",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,640 لـ 2,376 — وفّرت 264 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "نزل من 2,640 لـ 2,376 — وفّرت 264 جنيه"
   },
   {
    "category": "shoes",
    "drop": true,
    "id": "adidas-runfalcon-5-ie8593",
    "image": "https://assets.adidas.com/images/w_940,f_auto,q_auto/dc119b73828c45feb222332e62bec632_9366/IE8593_04_standard.jpg",
+   "last_checked": "2026-12-14",
    "name": "حذاء أديداس ران فالكون 5 — IE8593",
    "old_price": 4599,
    "retailers": [
@@ -4280,14 +4281,14 @@
    ],
    "spec": "حذاء جري • IE8593",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,484 لـ 2,445 — وفّرت 39 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "نزل من 2,484 لـ 2,445 — وفّرت 39 جنيه"
   },
   {
    "category": "shoes",
    "drop": true,
    "id": "nike-court-vision-lo-nn-dh3158-003",
    "image": "https://f.nooncdn.com/p/pzsku/Z8CC0D1C71C5944D67E83Z/45/_/1781163546/d4353672-132a-4a6a-ba19-c067f599c931.jpg?width=800",
+   "last_checked": "2026-12-14",
    "name": "حذاء نايك كورت فيجن لو نكست نيتشر حريمي — DH3158-003",
    "old_price": 8499,
    "retailers": [
@@ -4314,20 +4315,20 @@
    ],
    "spec": "حذاء كاجوال حريمي • DH3158-003",
    "verdict": "buy",
-   "verdict_reason": "نزل من 4,675 لـ 4,207 — وفّرت 468 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "نزل من 4,675 لـ 4,207 — وفّرت 468 جنيه"
   },
   {
    "category": "shoes",
    "drop": false,
    "id": "nike-downshifter-13-women-fd6476",
    "image": "https://f.nooncdn.com/p/pzsku/Z798A1464E92CCF2A6432Z/45/1744312953/dbdea2c1-a2c2-4813-8a20-db4b277196c4.jpg?width=800",
+   "last_checked": "2026-12-14",
    "name": "حذاء نايك داون شيفتر 13 حريمي — FD6476",
    "old_price": 6000,
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/WLvv3r7",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "price": 4799.2,
@@ -4348,20 +4349,20 @@
    ],
    "spec": "حذاء جري حريمي • FD6476",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 3,151 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "نون أرخص سعر حالي 3,151 جنيه"
   },
   {
    "category": "shoes",
    "drop": false,
    "id": "nike-promina-fv6343",
    "image": "https://images.novelship.com/product/_women__nike_promina__black_white___fv6343-002_0_14219.jpeg?fit=fill&bg=FFFFFF&trim=color&q=75&w=1200&h=1200&pad=80&fm=webp&auto=compress",
+   "last_checked": "2026-12-14",
    "name": "حذاء نايك برومينا حريمي — FV6343",
    "old_price": 6499,
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/RMsQy9B",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "price": 5600,
@@ -4382,20 +4383,20 @@
    ],
    "spec": "حذاء تدريب حريمي • FV6343",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,282 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "أقل سعر متاح على نون 3,282 جنيه"
   },
   {
    "category": "shoes",
    "drop": true,
    "id": "nike-run-defy-women-hm9593-002",
    "image": "https://sportsmallegypt.com/cdn/shop/files/download_2_00362bfa-ed2d-4fbb-a3ec-4d2c62e9eb60.webp?v=1760793160",
+   "last_checked": "2026-12-14",
    "name": "حذاء نايك ران ديفاي حريمي — HM9593-002",
    "old_price": 5749,
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/Nrw6Wdi",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "price": 4599,
@@ -4416,14 +4417,14 @@
    ],
    "spec": "حذاء جري حريمي • HM9593-002",
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,335 لـ 3,001 — وفّرت 334 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "نزل من 3,335 لـ 3,001 — وفّرت 334 جنيه"
   },
   {
    "category": "bags",
    "drop": false,
    "id": "adidas-classic-3-bar-logo-backpack",
    "image": "https://f.nooncdn.com/p/pzsku/Z0F52E85A3F01B7060839Z/45/_/1788861185/1bec0fb9-1240-4e37-a90b-faa5d950bc80.jpg?width=800",
+   "last_checked": "2026-12-14",
    "name": "شنطة ظهر أديداس Classic 3 Bar Logo",
    "old_price": 2199,
    "retailers": [
@@ -4450,14 +4451,14 @@
    ],
    "spec": "27.5 لتر • 15×31×44 سم • جيب أمامي بسوستة • كود KQ6739",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,210 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "نون أرخص سعر حالي 1,210 جنيه"
   },
   {
    "category": "watches",
    "drop": false,
    "id": "casio-a700wevg-9adf",
    "image": "https://f.nooncdn.com/p/pzsku/ZD04CB7345508A1104F6BZ/45/_/1777885158/1ba13435-c572-4923-8259-a407d426e024.jpg?width=800",
+   "last_checked": "2026-12-14",
    "name": "ساعة كاسيو A700WEVG-9ADF فينتج ديجيتال — ذهبي",
    "retailers": [
     {
@@ -4483,14 +4484,14 @@
    ],
    "spec": "ديجيتال • سوار ستانلس ستيل ذهبي • إضاءة LED • ستوب ووتش • 33.2 مم",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 6,840 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "جوميا أرخص سعر حالي 6,840 جنيه"
   },
   {
    "category": "watches",
    "drop": false,
    "id": "casio-ae-1000w-4bvdf",
    "image": "https://dominowatches.om/cdn/shop/files/AE-1000W-4BV.png?v=1748027462&width=1600",
+   "last_checked": "2026-12-14",
    "name": "ساعة كاسيو AE-1000W-4BVDF ديجيتال — وقت العالم • برتقالي",
    "retailers": [
     {
@@ -4514,14 +4515,14 @@
    ],
    "spec": "ديجيتال • وقت العالم 31 منطقة زمنية • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.2 مم",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 2,549 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "جوميا أرخص سعر حالي 2,549 جنيه"
   },
   {
    "category": "watches",
    "drop": false,
    "id": "casio-ae-1100w-1avdf",
    "image": "https://newworld.co.za/cdn/shop/files/AE-1100W-1AV_01.png?v=1744339616",
+   "last_checked": "2026-12-14",
    "name": "ساعة كاسيو AE-1100W-1AVDF ديجيتال — وقت العالم • أسود",
    "retailers": [
     {
@@ -4545,14 +4546,14 @@
    ],
    "spec": "ديجيتال • وقت العالم 31 منطقة زمنية • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.1 مم",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 2,750 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "جوميا أرخص سعر حالي 2,750 جنيه"
   },
   {
    "category": "watches",
    "drop": false,
    "id": "casio-ae-1300wh-1a2vdf",
    "image": "https://f.nooncdn.com/p/pzsku/Z5976ABFF17FB72EF8E88Z/45/_/1787569555/09a3c76b-60e2-4ffd-b2bc-37e1e75fce74.jpg?width=800",
+   "last_checked": "2026-12-14",
    "name": "ساعة كاسيو AE-1300WH ديجيتال — مقاومة للماء 100 متر",
    "retailers": [
     {
@@ -4578,14 +4579,14 @@
    ],
    "spec": "ديجيتال • بطارية 10 سنوات • مقاومة للماء 100 متر • 42.1 مم",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,620 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "أقل سعر متاح على نون 2,620 جنيه"
   },
   {
    "category": "watches",
    "drop": false,
    "id": "casio-gbx-100-8dr",
    "image": "https://f.nooncdn.com/p/pzsku/Z430390A55E2F9A35BBF9Z/45/_/1773668181/1e027332-6322-49bc-88c5-3f65ca0293b9.jpg?width=800",
+   "last_checked": "2026-12-14",
    "name": "ساعة كاسيو جي شوك GBX-100-8DR ديجيتال — بلوتوث وبيانات المد والجزر",
    "retailers": [
     {
@@ -4611,14 +4612,14 @@
    ],
    "spec": "جي شوك G-LIDE • بلوتوث • رسم بياني للمد والجزر وبيانات القمر • مقاومة للماء 200 متر • 46 مم",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 12,409 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "جوميا أرخص سعر حالي 12,409 جنيه"
   },
   {
    "category": "watches",
    "drop": false,
    "id": "casio-hdc-700-1avdf",
    "image": "https://media.falabella.com/falabellaCO/72891589_1/w=1200,h=1200,fit=cover",
+   "last_checked": "2026-12-14",
    "name": "ساعة كاسيو HDC-700-1AVDF أنالوج-ديجيتال — بطارية 10 سنوات",
    "retailers": [
     {
@@ -4642,14 +4643,14 @@
    ],
    "spec": "أنالوج-ديجيتال • تيليميمو 30 • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.8 مم",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 4,300 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "جوميا أرخص سعر حالي 4,300 جنيه"
   },
   {
    "category": "watches",
    "drop": false,
    "id": "casio-w-217hm-5avdf",
    "image": "https://f.nooncdn.com/p/pzsku/Z9011DDA449AA0E8B1FCFZ/45/_/1787569555/10fae81a-8468-413e-88a7-35ed2ea888b6.jpg?width=800",
+   "last_checked": "2026-12-14",
    "name": "ساعة كاسيو W-217HM ديجيتال — مقاومة للماء 50 متر",
    "retailers": [
     {
@@ -4675,8 +4676,7 @@
    ],
    "spec": "ديجيتال • بطارية 7 سنوات • مقاومة للماء 50 متر • 41.2 مم",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,975 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "جوميا أرخص سعر حالي 1,975 جنيه"
   },
   {
    "category": "watches",
@@ -4714,6 +4714,7 @@
    "drop": false,
    "id": "casio-w-219h-2avdf",
    "image": "https://www.swisstimehouse.com/145431-medium_default/casio-i122-w-219h-2avdf-youth-mens-watch.jpg",
+   "last_checked": "2026-12-14",
    "name": "ساعة كاسيو W-219H-2AVDF ديجيتال — مقاومة للماء 50 متر",
    "retailers": [
     {
@@ -4738,8 +4739,7 @@
    ],
    "spec": "ديجيتال • بطارية 7 سنوات • مقاومة للماء 50 متر • 48 مم",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 2,175 جنيه.",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "أقل سعر متاح على جوميا 2,175 جنيه."
   },
   {
    "category": "beauty",
@@ -6949,11 +6949,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
+     "old_price": 13500,
      "price": 11870,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/a6x-dual-sim-4g-plum-purple-4gb-ram-128gb-middle-east-version/N70267680V/p/",
-     "old_price": 13500
+     "url": "https://www.noon.com/egypt-en/a6x-dual-sim-4g-plum-purple-4gb-ram-128gb-middle-east-version/N70267680V/p/"
     }
    ],
    "spec": "شريحتين • 4G • بنفسجي غامق",
@@ -9054,6 +9054,7 @@
    "drop": false,
    "id": "samsung-43inch-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z548C66B5BC5DE72F84C7Z/45/_/1788152624/8d758176-f25b-4089-b0ea-89360876e40a.jpg",
+   "last_checked": "2026-12-14",
    "name": "سامسونج 43 بوصة كريستال UHD 4K (2026)",
    "retailers": [
     {
@@ -9069,14 +9070,14 @@
    ],
    "spec": "سمارت • نظام Tizen • دقة 4K • HDR",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 17,684 جنيه",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "نون أرخص سعر حالي 17,684 جنيه"
   },
   {
    "category": "screens",
    "drop": false,
    "id": "samsung-50inch-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z2AB2AA4A01CA144FBDCCZ/45/_/1791863068/1b6fa901-9491-46bf-bc32-ede6201c6e53.jpg",
+   "last_checked": "2026-12-14",
    "name": "سامسونج 50 بوصة كريستال UHD 4K (2025)",
    "retailers": [
     {
@@ -9092,8 +9093,7 @@
    ],
    "spec": "سمارت • نظام Tizen • دقة 4K • HDR",
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
-   "last_checked": "2026-12-14"
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "screens",
@@ -9261,14 +9261,14 @@
    "drop": false,
    "id": "samsung-75inch-ua75m80hauxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/ZBCD20AB345864405B81AZ/45/_/1779616938/998a9fce-a4fb-4c67-afd3-755cb8a879c1.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "سامسونج 75 بوصة Mini LED 4K — UA75M80HAUXEG (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/vision-ai-2026-75-inch-4k-smart-tv-with-mini-led-technology-model-m80h-ua75m80hauxeg-black/N70373661V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 70000,
      "price": 64999.0,
      "stale": false,
@@ -21033,8 +21033,8 @@
    "name": "بوكو C71 (4G) — 4 جيجا رام + 128 جيجا — أسود",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/JW5fdMf",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 10500,
@@ -21166,8 +21166,8 @@
    "name": "إنفينيكس نوت 60 برو (5G) — 12 جيجا رام + 256 جيجا — تيتانيوم ضبابي",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/RUvAkIn",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 28600,
@@ -21503,8 +21503,8 @@
    "name": "هونر 600 (5G) — 8 جيجا رام + 256 جيجا — أبيض ذهبي",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/zDDCRVL",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 34468.8,
@@ -21537,8 +21537,8 @@
    "name": "هونر X7e (4G) — 6 جيجا رام + 256 جيجا — برتقالي شروق الشمس",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/2jqghZs",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 16610,
@@ -21572,8 +21572,8 @@
    "name": "هونر X7e (4G) — 6 جيجا رام + 128 جيجا — أسود ليلي",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/p91DceX",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 14170,
@@ -21606,8 +21606,8 @@
    "name": "هونر 600 برو (5G) — 12 جيجا رام + 512 جيجا — برتقالي",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/cV8KWcG",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 58340,
@@ -21640,8 +21640,8 @@
    "name": "شاومي ريدمي نوت 15 برو (5G) — 12 جيجا رام + 512 جيجا — أسود",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/Y7s8AhS",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 30331.2,
@@ -21674,8 +21674,8 @@
    "name": "شاومي ريدمي نوت 15 برو (5G) — 12 جيجا رام + 256 جيجا — أسود",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/JLHlLTB",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 27823.2,
@@ -21709,8 +21709,8 @@
    "name": "سامسونج جالاكسي S25 FE (5G) — 8 جيجا رام + 512 جيجا — كحلي",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/7yuoYK4",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 50090,
@@ -21744,8 +21744,8 @@
    "name": "سامسونج جالاكسي A27 (5G) — 6 جيجا رام + 128 جيجا — وردي فاتح",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/5VTUyg0",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 19358.4,
@@ -21778,8 +21778,8 @@
    "name": "سامسونج جالاكسي A37 (5G) — 8 جيجا رام + 256 جيجا — لافندر",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/YvXnisW",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 29076,
@@ -21812,8 +21812,8 @@
    "name": "شاومي ريدمي 17 (5G) — 4 جيجا رام + 256 جيجا — أزرق غامق",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/3av3dyf",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 15400,
