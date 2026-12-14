@@ -237,14 +237,14 @@
    "drop": true,
    "id": "realme-c85-pro",
    "image": "https://f.nooncdn.com/p/pzsku/ZC74C24C6576B689F03CCZ/45/_/1779345616/b7f162ef-8e79-4b0b-9e1e-baead8212206.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ريلمي C85 برو — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/36RtXmQ",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 25549,
      "price": 18499,
      "stale": false,
@@ -264,7 +264,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/?o=fe1244a5601ce9cb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 17795,
      "price": 16490,
      "stale": false,
@@ -281,14 +281,14 @@
    "drop": false,
    "id": "honor-x8d",
    "image": "https://img.cartimex.com/v2/upload/HONOR-X8D-512-BK%20gr.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "هونر X8d — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": false,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 13737,
      "stale": true,
      "store": "jumia",
@@ -298,7 +298,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?o=e0a7f856414fd16d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 19056,
      "stale": false,
      "store": "noon",
@@ -314,7 +314,7 @@
    "drop": false,
    "id": "redmi-17-5g",
    "image": "https://i05.appmifile.com/120_item_it/05/08/2026/96bd0fe82a2f1eed06470c1dbfb523d0.png?thumb=1&q=85",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ريدمي 17 (5G) — 6 جيجا رام + 256 جيجا",
    "old_price": 17199,
    "retailers": [
@@ -322,11 +322,12 @@
      "affiliate_url": "https://jmia.io/nEtIgGC",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 14388,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/xiaomi-redmi-17-dual-sim-5g-6gb-256gb-black-135175152.html"
+     "url": "https://www.jumia.com.eg/xiaomi-redmi-17-dual-sim-5g-6gb-256gb-black-135175152.html",
+     "old_price": 16500
     },
     {
      "affiliate_url": null,
@@ -340,9 +341,9 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-black-middle-east-version/N70437687V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 17199,
-     "price": 14555,
+     "price": 15098.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-black-middle-east-version/N70437687V/p/"
@@ -357,7 +358,7 @@
    "drop": false,
    "id": "redmi-note-14-pro",
    "image": "https://mobilesdetail.com/wp-content/uploads/2025/02/Redmi-Note-14-Pro-5G-India-Ivy-Green.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ريدمي نوت 14 برو (4G) — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
@@ -373,7 +374,7 @@
      "affiliate_url": "https://jmia.io/ggnaPN3",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 30000,
      "price": 22000,
      "stale": false,
@@ -390,7 +391,7 @@
    "drop": false,
    "id": "galaxy-a36",
    "image": "https://f.nooncdn.com/p/pzsku/ZF8497F284E09C47F72EEZ/45/_/1772091241/70e46c9f-e3d1-45c4-a722-6fe7a29d8da2.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "سامسونج جالاكسي A36 (5G) — 8 جيجا رام + 256 جيجا",
    "old_price": 27999,
    "retailers": [
@@ -398,7 +399,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a36-5g-dual-sim-awesome-black-8gb-ram-256gb-middle-east-version/N70158922V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 27999,
      "price": 20999,
      "stale": false,
@@ -417,12 +418,13 @@
     {
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
-     "in_stock": false,
-     "last_checked": "2026-12-14",
-     "price": 30000,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "price": 22177,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/samsung-galaxy-a36-dual-sim-5g-8gb-256gb-awesome-black-135124284.html"
+     "url": "https://www.jumia.com.eg/samsung-galaxy-a36-dual-sim-5g-8gb-256gb-awesome-black-135124284.html",
+     "old_price": 30000
     }
    ],
    "spec": "بطارية 5,000 • تحديثات نظام 6 سنين",
@@ -434,7 +436,7 @@
    "drop": false,
    "id": "unionair-cooker-max11",
    "image": "https://media.btech.com/catalogs/9/a/b/c/9abc2c57266a61fac697471f9aefdc9e176aaa83_unionaire_gas_cookers_5_burners_2_.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "بوتاجاز يونيون إير ماكس 11 — 5 شعلة، 60×80 سم",
    "retailers": [
     {
@@ -448,12 +450,13 @@
     },
     {
      "affiliate_url": null,
-     "in_stock": false,
-     "last_checked": "2026-12-14",
-     "price": 10499,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "price": 10449,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/ar/el1145351bns-conf"
+     "url": "https://www.raneen.com/ar/el1145351bns-conf",
+     "old_price": 11249
     }
    ],
    "spec": "نصف أمان + مروحة • ستانلس ستيل",
