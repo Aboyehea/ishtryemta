@@ -1107,65 +1107,68 @@
   },
   {
    "category": "beauty",
-   "drop": true,
+   "drop": false,
    "id": "cerave-foaming-cleanser-236ml",
    "image": "https://welzo.com/cdn/shop/files/pk7a4bVHT8sEEaOZRXTaAAM0kOqL69RYiduNBjze.png?v=1767011966",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "غسول سيرافي الرغوي للبشرة العادية إلى الدهنية مع حمض الهيالورونيك",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/~cerave/foaming-cleanser-for-normal-to-oily-skin-with-hyaluronic-acid-236ml/N47570894A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 613.2,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/~cerave/foaming-cleanser-for-normal-to-oily-skin-with-hyaluronic-acid-236ml/N47570894A/p/"
+     "url": "https://www.noon.com/egypt-ar/~cerave/foaming-cleanser-for-normal-to-oily-skin-with-hyaluronic-acid-236ml/N47570894A/p/",
+     "old_price": null
     },
     {
      "affiliate_url": "https://jmia.io/SQwhgdv",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 900,
-     "price": 520,
+     "price": 600,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/cerave-ceraave-foaming-cleanser-for-normal-to-oily-skin-with-hyaluronic-acid-236ml-134699146.html"
     }
    ],
    "spec": "236 مل",
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 520 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "جوميا أرخص سعر حالي 600 جنيه — السعر طلع، استنى نزول"
   },
   {
    "category": "beauty",
    "drop": false,
    "id": "maybelline-lash-sensational-sky-high-mascara",
    "image": "https://cdn.sanity.io/images/3mivngsc/production/08a21ebbd560a6281060d0ee08627fd10462fc5f-896x1052.png?w=896&auto=format",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ماسكارا مايبلين نيويورك لاش سنسيشينال سكاي هاي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/N52474852A/p/?o=be0e7a261fa5623e&shareId=_removed_&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 560,
+     "last_checked": "2026-12-15",
+     "price": 505,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/N52474852A/p/?o=be0e7a261fa5623e&shareId=_removed_"
+     "url": "https://www.noon.com/egypt-ar/N52474852A/p/?o=be0e7a261fa5623e&shareId=_removed_",
+     "old_price": 588
     },
     {
      "affiliate_url": "https://jmia.io/Qa3R5cD",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 500,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/maybelline-maybelline-new-york-lash-sensational-sky-high-mascara-30915897.html"
+     "url": "https://www.jumia.com.eg/ar/maybelline-maybelline-new-york-lash-sensational-sky-high-mascara-30915897.html",
+     "old_price": 600
     }
    ],
    "spec": "أسود",
@@ -1177,7 +1180,7 @@
    "drop": false,
    "id": "lattafa-khamrah-edp-100ml",
    "image": "https://www.theperfumestation.co.uk/images/gallery_image/1776236072_1709214185_04.webp",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "عطر لطافة خمرة أو دو بارفان للجنسين",
    "old_price": 2500,
    "retailers": [
@@ -1185,17 +1188,18 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/khamra-perfume-eau-de-parfum-for-unisex-100-ml/ZA6AFD0680BB298ADC0A4Z/p/?o=aff5aef703349a6b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 1599,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/khamra-perfume-eau-de-parfum-for-unisex-100-ml/ZA6AFD0680BB298ADC0A4Z/p/?o=aff5aef703349a6b"
+     "url": "https://www.noon.com/egypt-ar/khamra-perfume-eau-de-parfum-for-unisex-100-ml/ZA6AFD0680BB298ADC0A4Z/p/?o=aff5aef703349a6b",
+     "old_price": null
     },
     {
      "affiliate_url": "https://jmia.io/AaTa1ls",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 2500,
      "price": 1495,
      "stale": false,
@@ -1212,7 +1216,7 @@
    "drop": false,
    "id": "lattafa-yara-edp-100ml",
    "image": "https://cdnx.jumpseller.com/perfumes-william/image/38552656/resize/1200/1200?1711039712",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "عطر لطافة يارا أو دو بارفان للنساء",
    "old_price": 1700,
    "retailers": [
@@ -1220,7 +1224,7 @@
      "affiliate_url": "https://jmia.io/liDcRua",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 1200,
      "price": 1070,
      "stale": false,
@@ -1231,9 +1235,9 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/yara-edp-100ml/N52261837A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 1700,
-     "price": 1099,
+     "price": 1073.75,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/yara-edp-100ml/N52261837A/p/"
@@ -1248,7 +1252,7 @@
    "drop": false,
    "id": "lattafa-yara-elixir-edp-100ml",
    "image": "https://f.nooncdn.com/p/pzsku/ZE932B7D8B163E0EA1A48Z/45/_/1788026640/0749e0a0-bdc3-46a0-b1d0-a336f6fd284e.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "عطر لطافة يارا إليكسير أو دو بارفان للنساء",
    "old_price": 3000,
    "retailers": [
@@ -1256,7 +1260,7 @@
      "affiliate_url": "https://jmia.io/Fo9mfyI",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 1190,
      "price": 1160,
      "stale": false,
@@ -1267,7 +1271,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/lattafa-yara-elixir-eau-de-parfum-for-women-100ml/ZE932B7D8B163E0EA1A48Z/p/?o=c8605f26af29b19c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 3000,
      "price": 1299.9,
      "stale": false,
@@ -1284,28 +1288,30 @@
    "drop": false,
    "id": "mora-perla-l76-blanket-220x240",
    "image": "https://f.nooncdn.com/p/pzsku/ZF2B362153861B1127B00Z/45/_/1794045533/c7259138-c208-45d6-b0f1-e7dd7e851bc3.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "بطانية مورا بيرلا L76 إسباني",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/k1nQPjg",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 7260,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/mora-textile-drill-blanket-model-l76-size-220-240-country-of-origin-spain.-133711734.html"
+     "url": "https://www.jumia.com.eg/ar/mora-textile-drill-blanket-model-l76-size-220-240-country-of-origin-spain.-133711734.html",
+     "old_price": null
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/blanket-spainsh-color-off-white-color-size-king-220-240-model-perla-l76-country-of-origin-spain/ZF2B362153861B1127B00Z/p/?o=c034afc33c111a2b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-14",
+     "in_stock": true,
+     "last_checked": "2026-12-15",
      "price": 7260,
-     "stale": true,
+     "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/blanket-spainsh-color-off-white-color-size-king-220-240-model-perla-l76-country-of-origin-spain/ZF2B362153861B1127B00Z/p/?o=c034afc33c111a2b"
+     "url": "https://www.noon.com/egypt-ar/blanket-spainsh-color-off-white-color-size-king-220-240-model-perla-l76-country-of-origin-spain/ZF2B362153861B1127B00Z/p/?o=c034afc33c111a2b",
+     "old_price": null
     }
    ],
    "spec": "220×240 سم",
