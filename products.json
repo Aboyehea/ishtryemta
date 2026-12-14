@@ -468,18 +468,19 @@
    "drop": false,
    "id": "fresh-cooker-jumbo",
    "image": "https://be.fresh.com.eg/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/f/r/fresh_gas_cooker_jumbo_stainless_cb_90x60.png",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "بوتاجاز فريش جامبو ستار — 5 شعلة، 60×90 سم",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/5GjKqCf",
      "deep_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-14",
+     "in_stock": true,
+     "last_checked": "2026-12-15",
      "price": 10877,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/fresh-jumbo-star-gas-cooker-5-burners-90-cm-black-20798-134530951.html"
+     "url": "https://www.jumia.com.eg/fresh-jumbo-star-gas-cooker-5-burners-90-cm-black-20798-134530951.html",
+     "old_price": 11086
     },
     {
      "affiliate_url": "https://www.amazon.eg/dp/B0FF3MG52Y?tag=ishtryemta-20",
@@ -492,22 +493,22 @@
     }
    ],
    "spec": "أمان فرن وشواية • موديل 20798 / 20584",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 10,877 جنيه"
   },
   {
    "category": "big",
    "drop": false,
    "id": "unionair-fridge-440",
    "image": "https://elghazawy.b-cdn.net/198525/1-1_wedty3eyb3k2m2il.webp",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ثلاجة يونيون إير نوفروست — 440 لتر، URN-600",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/350-urn420lbl/ZF2276CB88E857E8166B5Z/p/?o=zf2276cb88e857e8166b5z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 18999,
      "stale": true,
      "store": "noon",
@@ -515,12 +516,13 @@
     },
     {
      "affiliate_url": null,
-     "in_stock": false,
-     "last_checked": "2026-12-14",
-     "price": 20699,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "price": 20999,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/ar/el1141268blk-conf"
+     "url": "https://www.raneen.com/ar/el1141268blk-conf",
+     "old_price": 23009
     }
    ],
    "spec": "ديجيتال • موتور انفرتر • 2 باب",
@@ -532,41 +534,42 @@
    "drop": false,
    "id": "fresh-fridge-369",
    "image": "https://www.raneen.com/media/catalog/product/e/l/el1051227blk-conf-radiotalaat_ehloyvracw6zntjt.jpeg?optimize=high&bg-color=255,255,255&fit=bounds&height=1000&width=1000&canvas=1000:1000",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ثلاجة فريش — 369 لتر، FNT-BR400KB",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/no-frost-refrigerator-369-liters-14-feet-fnt-br400kb-black/N52080791A/p/?o=ed7552fb20b6abcc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 21970,
+     "last_checked": "2026-12-15",
+     "price": 23344,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/no-frost-refrigerator-369-liters-14-feet-fnt-br400kb-black/N52080791A/p/?o=ed7552fb20b6abcc"
+     "url": "https://www.noon.com/egypt-en/no-frost-refrigerator-369-liters-14-feet-fnt-br400kb-black/N52080791A/p/?o=ed7552fb20b6abcc",
+     "old_price": null
     },
     {
      "affiliate_url": "https://jmia.io/ptx2kOG",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "old_price": 24999,
-     "price": 23650,
+     "last_checked": "2026-12-15",
+     "old_price": null,
+     "price": 24999,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/fresh-fresh-refrigerator-369-liters-black-fnt-b400-kb-134989838.html"
     }
    ],
    "spec": "نوفروست • أسود • 2 باب",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 21,970 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "نون أرخص سعر حالي 23,344 جنيه — استنى نزول"
   },
   {
    "category": "big",
    "drop": false,
    "id": "zanussi-washer-8",
    "image": "https://assets.kenzz.com/products/339955/002_BC-ZWF8240SB5.jpeg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "غسالة زانوسي بيرلاماكس — 8 كيلو، ZWF8240SV5",
    "retailers": [
     {
@@ -581,8 +584,8 @@
     {
      "affiliate_url": "https://jmia.io/PqCns6s",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-14",
+     "in_stock": false,
+     "last_checked": "2026-12-15",
      "old_price": 17999,
      "price": 17549,
      "stale": false,
@@ -591,22 +594,22 @@
     }
    ],
    "spec": "تحميل أمامي • 1200 لفة • بخار • انفرتر",
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 17,549 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "big",
    "drop": false,
    "id": "haier-washer-11",
    "image": "https://cairosales.com/146457-large_default/haier-top-loading-washing-machine-11-kg-dark-silver-hwm110-526s8.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "غسالة هاير تحميل علوي — 11 كيلو، HWM110-526S8",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/washing-machine-11kg-hwm110-526s8-black-11-kg-hwm110-526s8-black/N72111925V/p/?o=b5218ac8d648adce&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 16000,
      "price": 13990,
      "stale": false,
@@ -617,7 +620,7 @@
      "affiliate_url": "https://jmia.io/BHqDSwn",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 14599,
      "price": 14499,
      "stale": false,
@@ -634,16 +637,16 @@
    "drop": false,
    "id": "philips-airfryer-hd9270",
    "image": "https://bizweb.dktcdn.net/100/038/351/files/philips-hd9270.jpg?v=1643078529506",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "قلاية فيليبس Essential XL — 6.2 لتر، HD9270",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/O0aUhEm",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 10924,
-     "price": 8011,
+     "price": 8088,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/philips-essential-airfryer-xl-6.2-liters-2000-watts-black-hd927090-134004202.html"
@@ -660,7 +663,7 @@
    ],
    "spec": "2000 وات • شاشة ديجيتال • تقنية RapidAir",
    "verdict": "wait",
-   "verdict_reason": "جوميا أرخص سعر حالي 8,011 جنيه — استنى نزول"
+   "verdict_reason": "جوميا أرخص سعر حالي 8,088 جنيه — استنى نزول"
   },
   {
    "category": "kitchen",
