@@ -5526,13 +5526,13 @@
    "drop": false,
    "id": "tefal-iron-fv5751e2-2700w",
    "image": "https://f.nooncdn.com/p/pzsku/ZB8CEFD620FDED299A2C8Z/45/_/1779705405/f83985f9-af8c-421c-abe6-3d56fd5bcbf8.jpg?width=800",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "مكواة بخار تيفال Easygliss Plus FV5751E2 — 2700 وات",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/hNZXCwE",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 2740,
      "stale": false,
      "store": "jumia",
@@ -5588,17 +5588,17 @@
   },
   {
    "category": "home",
-   "drop": false,
+   "drop": true,
    "id": "toshiba-vacuum-vc-dr200acme-21l",
    "image": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/eg/eg-new-assets/vc/200ac/dr200acme1.png/jcr:content/renditions/dr200acme1.webp",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "مكنسة توشيبا VC-DR200ACME(B) — 21 لتر 2000 وات",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/lOv2XyW",
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 7717.63,
+     "last_checked": "2026-12-14",
+     "price": 7712.63,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/toshiba-liter-vacuum-cleaner-with-precise-and-adjustable-airflow-21-liter-capacity-2000-watts-blackaqua-blue-vc-dr200acmeb-134481323.html"
@@ -5615,21 +5615,21 @@
    ],
    "spec": "2000 وات • سعة 21 لتر • شفط 21,000 باسكال • فلتر HEPA • كابل 6 م • أسود/أزرق مائي",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 7,717.63 جنيه"
+   "verdict_reason": "نزل من 7,717.63 لـ 7,712.63 على جوميا — أرخص سعر متتبَّع حالي"
   },
   {
    "category": "baby",
    "drop": false,
    "id": "fine-baby-size-4-58",
    "image": "https://f.nooncdn.com/p/pnsku/N53363118A/45/_/1695628416/3cd8ec1f-a3e8-4d2c-8688-6c2670d7c94b.jpg?width=800",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "حفاضات فاين بيبي دبل لوك مقاس 4 كبير 7-14 كجم — 58 حفاضة",
    "old_price": 521,
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/M5POEWj",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 485,
      "stale": false,
      "store": "jumia",
@@ -5639,7 +5639,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/58-piece-diapers-large-size-4-7-14-kg/N53363118A/p/?o=d671781c49b7d8cc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 367,
      "stale": false,
      "store": "noon",
@@ -5655,13 +5655,13 @@
    "drop": false,
    "id": "johnsons-baby-oil-200ml",
    "image": "https://f.nooncdn.com/p/pnsku/N20438948A/45/_/1767607791/06aa7969-4402-4372-b179-1e3033b391eb.jpg?width=800",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "زيت جونسون للأطفال 200 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/lV7i5jW",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 138.97,
      "stale": false,
      "store": "jumia",
@@ -5671,7 +5671,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/baby-oil-200ml/N20438948A/p/?o=c008071c79ba234d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 113.95,
      "stale": false,
      "store": "noon",
@@ -5687,13 +5687,13 @@
    "drop": true,
    "id": "pampers-baby-dry-size-4-58",
    "image": "https://talabat.dhmedia.io/image/talabat-nv/SSC_PIM_2/98195.jpg?width=800",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "حفاضات بامبرز بيبي دراي مقاس 4 كبير 9-18 كجم — 58 حفاضة",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/SEzy9b9",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 630.6,
      "stale": false,
      "store": "jumia",
