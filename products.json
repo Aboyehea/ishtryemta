@@ -20889,7 +20889,7 @@
      "affiliate_url": "https://jmia.io/sLIPeV4",
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "price": 72222,
+     "price": 75555,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/galaxy-s26-ultra-dual-sim-5g-12gb-256gb-black-samsung-mpg3967965.html"
@@ -20922,8 +20922,8 @@
      "affiliate_url": "https://jmia.io/RF8f5NW",
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "old_price": 82600,
-     "price": 65555,
+     "old_price": 81550,
+     "price": 63999,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/samsung-galaxy-s26-plus-256gb-12gb-ram-5g-sky-blue-134643328.html"
@@ -20945,7 +20945,7 @@
   },
   {
    "category": "screens",
-   "drop": true,
+   "drop": false,
    "id": "hisense-32-inch-32a4q-vidaa-smart-tv",
    "image": "https://f.nooncdn.com/p/pzsku/Z6D367152D2DD2F2153FFZ/45/_/1793627898/0f7a7baf-f9d3-4a6e-9ac5-3961a56fb833.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -20956,7 +20956,7 @@
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 10999,
-     "price": 7599,
+     "price": 7899,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/hisense-32-inch-hd-vidaa-smart-led-tv-bezel-less-design-dts-virtual-x-built-in-wi-fi-black-32a4q-135124860.html"
@@ -20965,7 +20965,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/32-inch-vidaa-smart-hd-tv-dolby-audio-dts-virtual-x-hdmi-usb-screen-mirroring-netflix-youtube-prime-video-32a4q-black/N70223016V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "old_price": 12100,
      "price": 7800,
      "stale": false,
@@ -20975,11 +20975,11 @@
    ],
    "spec": "شاشة 32 بوصة HD (1366×768) • نظام VIDAA • واي فاي مدمج • DTS Virtual:X • منفذا HDMI ومنفذا USB • ضمان سنتين",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 7,599 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "نون أرخص سعر حالي 7,800 جنيه"
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "xiaomi-redmi-17-5g-4gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z454CC9910110E14046FAZ/45/_/1789654811/27be73e1-09d7-4ff4-b1fb-df2c21e7739f.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -20989,8 +20989,8 @@
      "affiliate_url": "https://jmia.io/4BE4I1A",
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "old_price": 13903,
-     "price": 11586,
+     "old_price": 19799,
+     "price": 12699,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/redmi-17-dual-sim-5g-4gb-256gb-black-xiaomi-mpg3969706.html"
@@ -21008,12 +21008,12 @@
     }
    ],
    "spec": "شاشة 6.9 بوصة IPS LCD 120Hz • معالج Snapdragon 4 Gen 5 • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير شحن سريع 45 وات • مقاومة IP64 • أندرويد 16",
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 11,586 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "جوميا أرخص سعر حالي 12,699 جنيه — السعر طلع، استنى نزول"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "itel-a100c-4g-2gb-64gb-titanium-gold",
    "image": "https://f.nooncdn.com/p/pzsku/Z7765D6824F9B4E3A8EADZ/45/_/1778747999/e3fe0f0c-5db7-4c6b-8f49-ce1fddb98326.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -21023,29 +21023,31 @@
      "affiliate_url": "https://jmia.io/7pJ7B6D",
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "price": 6066,
+     "price": 6055,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/itel-a100c-64gb2gb-titanium-gold-134469342.html"
+     "url": "https://www.jumia.com.eg/ar/itel-a100c-64gb2gb-titanium-gold-134469342.html",
+     "old_price": 6606
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/a100c-titanium-gold-2-4gb-ram-64gb-4g-middle-east-version/N70248113V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "price": 6206.55,
+     "price": 6000,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/a100c-titanium-gold-2-4gb-ram-64gb-4g-middle-east-version/N70248113V/p/?o=b4a3f3eb5283bf0d"
+     "url": "https://www.noon.com/egypt-en/a100c-titanium-gold-2-4gb-ram-64gb-4g-middle-east-version/N70248113V/p/?o=b4a3f3eb5283bf0d",
+     "old_price": 6399
     }
    ],
    "spec": "شاشة 6.6 بوصة IPS LCD 90Hz • معالج Unisoc T7100 • كاميرا 8 ميجابكسل • بطارية 5000 مللي أمبير • بصمة جانبية • أندرويد 15 (Go)",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 6,066 جنيه"
+   "verdict_reason": "نزل من 6,066 لـ 6,000 جنيه على نون — أرخص سعر حالي"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "samsung-galaxy-a37-5g-12gb-256gb-awesome-charcoal",
    "image": "https://f.nooncdn.com/p/pzsku/ZDD2E20E86F3BF9DA228AZ/45/_/1776866587/6e15efc1-dcc1-41d0-9a33-e746b60c7e78.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -21056,7 +21058,7 @@
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 29760,
-     "price": 27055,
+     "price": 26450,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/samsung-galaxy-a37-6.7-12gb-ram256gb-rom-android-16-5g-awesome-charcoal-134327220.html"
@@ -21074,7 +21076,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Exynos 1480 • كاميرا 50+8+5 ميجابكسل • بطارية 5000 مللي أمبير • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 26,499 جنيه"
+   "verdict_reason": "نزل من 26,499 لـ 26,450 جنيه على جوميا — أرخص سعر حالي"
   },
   {
    "category": "phones",
