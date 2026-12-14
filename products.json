@@ -7336,15 +7336,15 @@
    "drop": false,
    "id": "realme-c85-4g-8gb-256gb-blue",
    "image": "https://f.nooncdn.com/p/pzsku/ZB10DC1DD2A928BC39F51Z/45/_/1779345217/e1bd14e1-074a-4cbf-8921-bce50c6eb27f.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "ريلمي C85 (4G) — 8 جيجا رام + 256 جيجا — أزرق",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/c85-dual-sim-4g-kingfisher-blue-8gb-ram-256gb-international-version/N70278167V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 15194.0,
+     "last_checked": "2026-12-14",
+     "price": 15199,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c85-dual-sim-4g-kingfisher-blue-8gb-ram-256gb-international-version/N70278167V/p/"
@@ -7352,22 +7352,22 @@
    ],
    "spec": "شريحتين • 4G • أزرق",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 15,194 جنيه."
+   "verdict_reason": "نون أرخص سعر حالي 15,199 جنيه"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "realme-c85-pro-4g-8gb-256gb-green",
    "image": "https://f.nooncdn.com/p/pzsku/ZC74C24C6576B689F03CCZ/45/_/1779345616/b7f162ef-8e79-4b0b-9e1e-baead8212206.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "ريلمي C85 Pro (4G) — 8 جيجا رام + 256 جيجا — أخضر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 16949,
+     "last_checked": "2026-12-14",
+     "price": 16490,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/"
@@ -7375,21 +7375,21 @@
    ],
    "spec": "شريحتين • 4G • أخضر",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 16,949 جنيه."
+   "verdict_reason": "نزل من 16,949 لـ 16,490 — وفّرت 459 جنيه"
   },
   {
    "category": "phones",
    "drop": true,
    "id": "realme-c100-4g-8gb-256gb-white",
    "image": "https://f.nooncdn.com/p/pzsku/ZC019FABA89366A8665B3Z/45/_/1790680779/93fe18bd-0913-472c-9a59-aad17fa36899.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "ريلمي C100 (4G) — 8 جيجا رام + 256 جيجا — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/c100-dual-sim-glory-white-8gb-256gb-4g-middle-east-version/N70543675V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 16520,
      "stale": false,
      "store": "noon",
