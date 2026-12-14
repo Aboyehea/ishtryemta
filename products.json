@@ -1535,7 +1535,7 @@
    "drop": false,
    "id": "lenovo-ideapad-slim-3-15irh10-i7",
    "image": "https://interlink-static1.tsbohemia.cz/lenovo-ideapad-slim-3-15irh10-luna-grey-83k100dlck-big_ies93697573.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "لابتوب لينوفو أيدياباد سليم 3 15IRH10",
    "old_price": 39999,
    "retailers": [
@@ -1543,7 +1543,7 @@
      "affiliate_url": "https://jmia.io/vl3KYAK",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 40777,
      "price": 40144,
      "stale": false,
@@ -1554,7 +1554,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/ideapad-slim-3-15irh10-laptop-with-15-3-inch-wuxga-1920x1200-ips-display-core-i7-13620h-processor-8gb-ram-ddr5-512gb-ssd-intel-uhd-graphics-dos-without-windows-english-arabic-luna-grey/N70284918V/p/?o=f9e05b27c01c0cbf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 39999,
      "price": 37940,
      "stale": false,
@@ -1568,10 +1568,10 @@
   },
   {
    "category": "laptops",
-   "drop": true,
+   "drop": false,
    "id": "hp-victus-15-fa2013dx",
    "image": "https://www.laptopstore.lk/public/dbimages/product/1689940456_pdt_2.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "لابتوب إتش بي فيكتوس 15-fa2013dx للألعاب",
    "retailers": [
     {
@@ -1579,42 +1579,43 @@
      "broken": true,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 53599,
+     "last_checked": "2026-12-15",
+     "price": 48799,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/hp-victus-15-fa2013dx-intel-core-i5-13420h-512gb-ssd-8gb-ram-nvidia-geforce-rtx-3050-15.6-inch-fhd-win.11-mica-silver-b95whua-134071677.html"
+     "url": "https://www.jumia.com.eg/hp-victus-15-fa2013dx-intel-core-i5-13420h-512gb-ssd-8gb-ram-nvidia-geforce-rtx-3050-15.6-inch-fhd-win.11-mica-silver-b95whua-134071677.html",
+     "old_price": 53599
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/hp-victus-15-fa2013dx-laptop-with-15-6-inch-fhd-intel-core-i5-13420h-8-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3050-english-win11-mica-silver-english-mica-silver/N70250131V/p/?o=b05070aa7baa6ecb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 48990,
+     "last_checked": "2026-12-15",
+     "price": 55980,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/hp-victus-15-fa2013dx-laptop-with-15-6-inch-fhd-intel-core-i5-13420h-8-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3050-english-win11-mica-silver-english-mica-silver/N70250131V/p/?o=b05070aa7baa6ecb"
     }
    ],
    "spec": "Intel Core i5-13420H، رام 8GB، SSD 512GB، كارت RTX 3050 6GB، شاشة 15.6 بوصة FHD 144Hz",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 48,990 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "نون أرخص سعر حالي 55,980 جنيه — السعر طلع، استنى نزول"
   },
   {
    "category": "audio",
-   "drop": true,
+   "drop": false,
    "id": "anker-soundcore-r50i",
    "image": "https://najemstarcall.com/wp-content/uploads/2023/05/Anker-Soundcore-R50i-Earbuds-tws-earphone-true-wireless-earphone-768x768.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "سماعات أنكر ساوندكور R50i اللاسلكية",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/r50i-true-wireless-earbuds-10mm-drivers-with-big-bass-30h-playtime-ipx5-water-resistant-ai-clear-calls-with-2-mics-22-preset-eqs-via-app-black/N53409767A/p/?o=ceefd524f9606d4e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 1332,
-     "price": 599,
+     "price": 806.1,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/r50i-true-wireless-earbuds-10mm-drivers-with-big-bass-30h-playtime-ipx5-water-resistant-ai-clear-calls-with-2-mics-22-preset-eqs-via-app-black/N53409767A/p/?o=ceefd524f9606d4e"
@@ -1623,7 +1624,7 @@
      "affiliate_url": "https://jmia.io/teFiMWG",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 1245,
      "price": 855,
      "stale": false,
@@ -1632,22 +1633,22 @@
     }
    ],
    "spec": "بلوتوث 5.3، بطارية حتى 30 ساعة، مقاومة IPX5، درايفر 10 مم",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 599 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "نون أرخص سعر حالي 806.1 جنيه — السعر طلع، استنى نزول"
   },
   {
    "category": "audio",
    "drop": false,
    "id": "xiaomi-redmi-buds-6-active",
    "image": "https://microless.com/cdn/products/2d57698b83fe81964a87d488f7102dc9-hi.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "سماعات شاومي ريدمي بودز 6 أكتيف",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-buds-6-active-wireles-earbuds-black/N70161137V/p/?o=fb7fdc0eaa85376e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 1570.25,
      "stale": false,
      "store": "noon",
@@ -1657,11 +1658,12 @@
      "affiliate_url": "https://jmia.io/JAGKg1T",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 1667,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/redmi-buds-6-active-in-ear-earbuds-noise-cancellation-up-to-30-hours-blue-xiaomi-mpg3898417.html"
+     "url": "https://www.jumia.com.eg/redmi-buds-6-active-in-ear-earbuds-noise-cancellation-up-to-30-hours-blue-xiaomi-mpg3898417.html",
+     "old_price": 1932
     }
    ],
    "spec": "بلوتوث 5.3، إلغاء ضوضاء للمكالمات، بطارية حتى 30 ساعة",
@@ -1670,18 +1672,18 @@
   },
   {
    "category": "audio",
-   "drop": false,
+   "drop": true,
    "id": "anker-soundcore-r60i-nc",
    "image": "https://iq-mobiles.com/cdn/shop/files/anker_soundcore_r60i_nc_-_black_1__1.jpg?v=1786959410",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "سماعات أنكر ساوندكور R60i NC",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/soundcore-r60i-nc-by-anker-real-time-adaptive-noise-cancelling-hi-res-sound-wireless-bluetooth-earbuds-translation-earbuds-50h-playtime-wireless-earbuds-bluetooth-earbuds-bluetooth-headphones-black/N70304821V/p/?o=d68bba65c919e80e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 1698.43,
+     "last_checked": "2026-12-15",
+     "price": 1699,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/soundcore-r60i-nc-by-anker-real-time-adaptive-noise-cancelling-hi-res-sound-wireless-bluetooth-earbuds-translation-earbuds-50h-playtime-wireless-earbuds-bluetooth-earbuds-bluetooth-headphones-black/N70304821V/p/?o=d68bba65c919e80e"
@@ -1690,9 +1692,9 @@
      "affiliate_url": "https://jmia.io/ODFsRTh",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 1800,
-     "price": 1750,
+     "price": 1630,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/anker-soundcore-r60i-nc-wireless-earbudsadaptive-noise-cancellinghi-res-audioldacai-translation6-mics-real-time-anc-translation-earbuds-50h-playtimewhite-134706571.html"
@@ -1700,23 +1702,23 @@
    ],
    "spec": "إلغاء ضوضاء ANC، صوت Hi-Res LDAC، بطارية حتى 50 ساعة",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,698.43 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 1,630 جنيه — السعر نازل، اشتري دلوقتي"
   },
   {
    "category": "gaming",
-   "drop": false,
+   "drop": true,
    "id": "sony-dualsense-ps5-white",
    "image": "https://media.extra.com/s/aurora/100486154_800/Sony-PS5-Dual-Sense-Wireless-Controller%2C-White?locale=en-GB,en-*,*",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "يد تحكم سوني دوال سينس لبلايستيشن 5 (أبيض)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/dualsense-wireless-controller-for-playstation-5-white/N40633049A/p/?o=ae1603b6a8de4f9e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 4565,
-     "price": 4305.3,
+     "price": 3924.15,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/dualsense-wireless-controller-for-playstation-5-white/N40633049A/p/?o=ae1603b6a8de4f9e"
@@ -1725,16 +1727,16 @@
      "affiliate_url": "https://jmia.io/beny0Tk",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 5409.0,
+     "last_checked": "2026-12-15",
+     "price": 5409,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/sony-sony-dualsense-ps5-controller-white-45702866.html"
     }
    ],
    "spec": "لاسلكية، اهتزاز لمسي، أزرار تكيفية، ميكروفون مدمج",
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 4,305.3 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 3,924.15 جنيه — السعر نازل، اشتري دلوقتي"
   },
   {
    "category": "gaming",
