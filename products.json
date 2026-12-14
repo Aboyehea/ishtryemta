@@ -1961,7 +1961,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "price": 1899,
      "stale": false,
      "store": "jumia",
@@ -1970,7 +1970,8 @@
    ],
    "spec": "12 فولت، أسطوانتين، 120 PSI، عداد ضغط وخرطوم 5 متر",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,599 لـ 1,490 — وفّرت 109 جنيه"
+   "verdict_reason": "نزل من 1,599 لـ 1,490 — وفّرت 109 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "car",
@@ -1983,7 +1984,7 @@
      "affiliate_url": "https://jmia.io/bo0n7Wa",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "old_price": 6343,
      "price": 5050,
      "stale": false,
@@ -2003,7 +2004,8 @@
    ],
    "spec": "شفط 21kPa، بطارية 2400mAh، فلترة 5 مراحل، كوب غبار 150 مل",
    "verdict": "buy",
-   "verdict_reason": "نزل من 5,357.13 لـ 5,050 — وفّرت 307.13 جنيه"
+   "verdict_reason": "نزل من 5,357.13 لـ 5,050 — وفّرت 307.13 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "car",
@@ -2026,7 +2028,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 14409.95,
      "stale": false,
      "store": "jumia",
@@ -2035,7 +2037,8 @@
    ],
    "spec": "أمامية 4K + خلفية 1080P، GPS وADAS، رؤية ليلية، مستشعر Sony STARVIS 2",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 10,789 لـ 12,443 — استنى نزول"
+   "verdict_reason": "السعر طلع من 10,789 لـ 12,443 — استنى نزول",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "phones",
@@ -2048,7 +2051,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": false,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "price": 10899,
      "stale": false,
      "store": "jumia",
@@ -2058,7 +2061,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a16-4g-dual-sim-light-green-4gb-ram-128gb-middle-east-version/N70126885V/p/?o=be1f4a115337b09f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "old_price": 13199,
      "price": 11499,
      "stale": false,
@@ -2068,7 +2071,8 @@
    ],
    "spec": "شاشة Super AMOLED 6.7 بوصة 90Hz • بطارية 5000 • كاميرا 50MP",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 10,899 لـ 11,499 — استنى نزول"
+   "verdict_reason": "السعر طلع من 10,899 لـ 11,499 — استنى نزول",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "phones",
@@ -2081,7 +2085,7 @@
      "affiliate_url": "https://jmia.io/V8WE10i",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 17650,
      "stale": false,
      "store": "jumia",
@@ -2100,7 +2104,8 @@
    ],
    "spec": "شاشة Super AMOLED 6.7 بوصة 120Hz • بطارية 5000 • كاميرا 50MP • مقاومة IP67",
    "verdict": "buy",
-   "verdict_reason": "نزل من 17,650 لـ 16,500 — وفّرت 1,150 جنيه"
+   "verdict_reason": "نزل من 17,650 لـ 16,500 — وفّرت 1,150 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "phones",
