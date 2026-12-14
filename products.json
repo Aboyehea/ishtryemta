@@ -4363,7 +4363,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 5600,
      "stale": false,
      "store": "jumia",
@@ -4382,7 +4382,8 @@
    ],
    "spec": "حذاء تدريب حريمي • FV6343",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,282 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 3,282 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "shoes",
@@ -4396,7 +4397,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 4599,
      "stale": false,
      "store": "jumia",
@@ -4415,11 +4416,12 @@
    ],
    "spec": "حذاء جري حريمي • HM9593-002",
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,335 لـ 3,001 — وفّرت 334 جنيه"
+   "verdict_reason": "نزل من 3,335 لـ 3,001 — وفّرت 334 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "bags",
-   "drop": true,
+   "drop": false,
    "id": "adidas-classic-3-bar-logo-backpack",
    "image": "https://f.nooncdn.com/p/pzsku/Z0F52E85A3F01B7060839Z/45/_/1788861185/1bec0fb9-1240-4e37-a90b-faa5d950bc80.jpg?width=800",
    "name": "شنطة ظهر أديداس Classic 3 Bar Logo",
@@ -4429,8 +4431,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/classic-3-bar-logo-backpack/Z0F52E85A3F01B7060839Z/p/?o=b9b803b017a9ba8d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 1169,
+     "last_checked": "2026-12-14",
+     "price": 1210,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/classic-3-bar-logo-backpack/Z0F52E85A3F01B7060839Z/p/?o=b9b803b017a9ba8d"
@@ -4439,7 +4441,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 1539,
      "stale": false,
      "store": "jumia",
@@ -4448,7 +4450,8 @@
    ],
    "spec": "27.5 لتر • 15×31×44 سم • جيب أمامي بسوستة • كود KQ6739",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,210 لـ 1,169 — وفّرت 41 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 1,210 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "watches",
@@ -4461,7 +4464,7 @@
      "affiliate_url": "https://jmia.io/Z79CMrF",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 6840,
      "stale": false,
      "store": "jumia",
@@ -4471,7 +4474,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/stainless-steel-digital-wrist-watch-a700wevg-9adf/ZD04CB7345508A1104F6BZ/p/?o=f24d20e43ef044cf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 7190,
      "stale": false,
      "store": "noon",
@@ -4480,7 +4483,8 @@
    ],
    "spec": "ديجيتال • سوار ستانلس ستيل ذهبي • إضاءة LED • ستوب ووتش • 33.2 مم",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 6,840 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 6,840 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "watches",
@@ -4492,7 +4496,7 @@
     {
      "affiliate_url": "https://jmia.io/FCLWwZx",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 2549,
      "stale": false,
      "store": "jumia",
@@ -4510,7 +4514,8 @@
    ],
    "spec": "ديجيتال • وقت العالم 31 منطقة زمنية • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.2 مم",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 2,549 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 2,549 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "watches",
@@ -4522,7 +4527,7 @@
     {
      "affiliate_url": "https://jmia.io/skPqv7T",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 2750,
      "stale": false,
      "store": "jumia",
@@ -4540,7 +4545,8 @@
    ],
    "spec": "ديجيتال • وقت العالم 31 منطقة زمنية • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.1 مم",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 2,750 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 2,750 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "watches",
