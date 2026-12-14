@@ -3344,7 +3344,7 @@
      "affiliate_url": "https://jmia.io/t6djreL",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 24999,
      "stale": false,
      "store": "jumia",
@@ -3363,7 +3363,8 @@
    ],
    "spec": "شاشة 65 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
    "verdict": "buy",
-   "verdict_reason": "نزل من 25,499 لـ 24,999 — وفّرت 500 جنيه"
+   "verdict_reason": "نزل من 25,499 لـ 24,999 — وفّرت 500 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "screens",
@@ -3377,7 +3378,7 @@
      "affiliate_url": "https://jmia.io/leCUM6j",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 23508,
      "stale": false,
      "store": "jumia",
@@ -3396,7 +3397,8 @@
    ],
    "spec": "شاشة 55 بوصة 4K • أندرويد TV • مساعد جوجل • كروم كاست • ريسيفر داخلي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 23,399 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 23,399 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "laptops",
@@ -3409,7 +3411,7 @@
      "affiliate_url": "https://jmia.io/MgIzJdv",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 32399,
      "stale": false,
      "store": "jumia",
@@ -3428,11 +3430,12 @@
    ],
    "spec": "معالج Core 3-304 • رام 8GB • SSD 512GB • شاشة 15.6 بوصة FHD • ويندوز 11",
    "verdict": "buy",
-   "verdict_reason": "نزل من 32,399 لـ 31,804 — وفّرت 595 جنيه"
+   "verdict_reason": "نزل من 32,399 لـ 31,804 — وفّرت 595 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "laptops",
-   "drop": true,
+   "drop": false,
    "id": "asus-vivobook-15-x1504va-bq4615w",
    "image": "https://f.nooncdn.com/p/pzsku/Z3E12BC6246C4BB626072Z/45/_/1784038548/03cc8d8d-824d-4832-b76a-eea078980d6c.jpg?width=800",
    "name": "أسوس فيفوبوك 15 X1504VA-BQ4615W — Core 5-120U • 8GB • 512GB",
@@ -3442,7 +3445,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 35999,
      "stale": false,
      "store": "jumia",
@@ -3452,8 +3455,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/vivobook-15-x1504va-bq4615w-laptop-with-15-6-inch-display-core-5-120u-processor-8gb-ram-512gb-ssd-intel-graphics-windows-11-english-arabic-cool-silver/N70386351V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 34128,
+     "last_checked": "2026-12-14",
+     "price": 34350,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/vivobook-15-x1504va-bq4615w-laptop-with-15-6-inch-display-core-5-120u-processor-8gb-ram-512gb-ssd-intel-graphics-windows-11-english-arabic-cool-silver/N70386351V/p/"
@@ -3461,7 +3464,8 @@
    ],
    "spec": "معالج Core 5-120U • رام 8GB • SSD 512GB • شاشة 15.6 بوصة FHD • ويندوز 11",
    "verdict": "buy",
-   "verdict_reason": "نزل من 34,350 لـ 34,128 — وفّرت 222 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 34,350 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "laptops",
@@ -3474,7 +3478,7 @@
      "affiliate_url": "https://jmia.io/4fwTRJI",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 32599,
      "stale": false,
      "store": "jumia",
@@ -3493,7 +3497,8 @@
    ],
    "spec": "معالج Core i5-1334U • رام 8GB • SSD 512GB • شاشة 15.6 بوصة FHD 120Hz",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 33,332 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 33,332 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "laptops",
@@ -3507,7 +3512,7 @@
      "affiliate_url": "https://jmia.io/IXEg6Mc",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 37230,
      "stale": false,
      "store": "jumia",
@@ -3526,7 +3531,8 @@
    ],
    "spec": "معالج Core i7-1355U • رام 8GB • SSD 512GB • شاشة 15.6 بوصة FHD 120Hz",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 37,230 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 37,230 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "laptops",
