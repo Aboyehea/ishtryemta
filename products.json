@@ -4150,7 +4150,7 @@
   },
   {
    "category": "shoes",
-   "drop": true,
+   "drop": false,
    "id": "adidas-galaxy-8",
    "image": "https://www.cosmossport.gr/3277235-product_large/adidas-w-galaxy-8.jpg",
    "name": "حذاء أديداس جالاكسي 8 — IH9796",
@@ -4170,20 +4170,21 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-8-running-shoes/Z2CD24187C1865D183B27Z/p/?o=a4b54606d67e65bf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 2608,
+     "last_checked": "2026-12-14",
+     "price": 2898,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-8-running-shoes/Z2CD24187C1865D183B27Z/p/?o=a4b54606d67e65bf"
     }
    ],
    "spec": "حذاء جري • كلاود فوم • IH9796",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 2,735 لـ 2,608 — وفّرت 127 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 2,608 لـ 2,898 — استنى نزول",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "shoes",
-   "drop": true,
+   "drop": false,
    "id": "adidas-questar-3-ji4623",
    "image": "https://sporthink.sm.mncdn.com/mnresize/750/-/sporthink/uploads/products/original_158353_1.jpeg",
    "name": "حذاء أديداس كويستار 3 — JI4623",
@@ -4203,8 +4204,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/questar-3-running-shoes/Z14092FA03B364A5E2140Z/p/?o=c40509528d8b85fa&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 2907,
+     "last_checked": "2026-12-14",
+     "price": 2953,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/questar-3-running-shoes/Z14092FA03B364A5E2140Z/p/?o=c40509528d8b85fa"
@@ -4212,7 +4213,8 @@
    ],
    "spec": "حذاء جري • JI4623",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,953 لـ 2,907 — وفّرت 46 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 2,953 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "shoes",
@@ -4226,7 +4228,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 3079,
      "stale": false,
      "store": "jumia",
@@ -4245,7 +4247,8 @@
    ],
    "spec": "حذاء جري • كلاود فوم • KK4301",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,640 لـ 2,376 — وفّرت 264 جنيه"
+   "verdict_reason": "نزل من 2,640 لـ 2,376 — وفّرت 264 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "shoes",
@@ -4258,7 +4261,7 @@
     {
      "affiliate_url": "https://jmia.io/n6rbnGq",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 2559.2,
      "stale": false,
      "store": "jumia",
@@ -4277,7 +4280,8 @@
    ],
    "spec": "حذاء جري • IE8593",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,484 لـ 2,445 — وفّرت 39 جنيه"
+   "verdict_reason": "نزل من 2,484 لـ 2,445 — وفّرت 39 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "shoes",
@@ -4291,7 +4295,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 6799,
      "stale": false,
      "store": "jumia",
@@ -4310,11 +4314,12 @@
    ],
    "spec": "حذاء كاجوال حريمي • DH3158-003",
    "verdict": "buy",
-   "verdict_reason": "نزل من 4,675 لـ 4,207 — وفّرت 468 جنيه"
+   "verdict_reason": "نزل من 4,675 لـ 4,207 — وفّرت 468 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "shoes",
-   "drop": true,
+   "drop": false,
    "id": "nike-downshifter-13-women-fd6476",
    "image": "https://f.nooncdn.com/p/pzsku/Z798A1464E92CCF2A6432Z/45/1744312953/dbdea2c1-a2c2-4813-8a20-db4b277196c4.jpg?width=800",
    "name": "حذاء نايك داون شيفتر 13 حريمي — FD6476",
@@ -4324,7 +4329,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 4799.2,
      "stale": false,
      "store": "jumia",
@@ -4334,8 +4339,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/w-nike-downshifter-13/Z798A1464E92CCF2A6432Z/p/?o=z798a1464e92ccf2a6432z-6&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 3150,
+     "last_checked": "2026-12-14",
+     "price": 3151,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/w-nike-downshifter-13/Z798A1464E92CCF2A6432Z/p/?o=z798a1464e92ccf2a6432z-6"
@@ -4343,7 +4348,8 @@
    ],
    "spec": "حذاء جري حريمي • FD6476",
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,151 لـ 3,150 — وفّرت 1 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 3,151 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "shoes",
