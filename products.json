@@ -21303,7 +21303,7 @@
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 31499,
-     "price": 29538.8,
+     "price": 28770,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-orange-middle-east-version/N70350074V/p/?o=ece56f4dc1dce34d"
@@ -21315,7 +21315,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "infinix-note-60-pro-5g-12gb-256gb-mist-titanium",
    "image": "https://f.nooncdn.com/p/pzsku/ZDDE2EDE1D1361A0D0EE4Z/45/_/1779705194/31885119-40c9-4b28-84e6-bb148f4f1bdf.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -21327,7 +21327,7 @@
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 28600,
-     "price": 26099,
+     "price": 23999,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/infinix-note-60-pro-dual-sim-256gb-12gb-5g-mist-titanium-135037034.html"
@@ -21335,7 +21335,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/note-60-pro-dual-sim-5g-smartphone-12gb-ram-256gb-mist-titanium-middle-east-version/N70358135V/p/?o=ac2a0535b160f4ba&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-14",
      "price": 28400,
      "stale": false,
@@ -21344,8 +21344,8 @@
     }
    ],
    "spec": "شاشة 6.78 بوصة AMOLED 144Hz • معالج Snapdragon 7s Gen 4 • كاميرا 50 ميجابكسل OIS + 8 ميجابكسل • بطارية 6500 مللي أمبير شحن 90 وات • أندرويد 16",
-   "verdict": "wait",
-   "verdict_reason": "جوميا أرخص سعر حالي 26,099 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 26,099 لـ 23,999 جنيه على جوميا — أرخص سعر حالي"
   },
   {
    "category": "phones",
@@ -21416,7 +21416,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "samsung-galaxy-a27-5g-6gb-128gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZBAF734B2A12F4E5C3489Z/45/_/1781872538/808914b4-df44-4bc7-af05-4a2cbad9572b.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -21426,8 +21426,8 @@
      "affiliate_url": "https://jmia.io/7xRSx87",
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "old_price": 18859,
-     "price": 16660,
+     "old_price": 19358.4,
+     "price": 16300,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/samsung-galaxy-a27-dual-sim-5g-6gb-128gb-black-135241110.html"
@@ -21436,7 +21436,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-black-6gb-ram-128gb-middle-east-version/N70379502V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 17500,
      "stale": false,
      "store": "noon",
@@ -21445,7 +21445,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Snapdragon 6 Gen 3 • كاميرا 50+5+2 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 25 وات • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 16,660 جنيه"
+   "verdict_reason": "نزل من 16,660 لـ 16,300 جنيه على جوميا — أرخص سعر حالي"
   },
   {
    "category": "phones",
