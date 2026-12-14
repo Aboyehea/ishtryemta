@@ -15,7 +15,8 @@ check_prices.py — يفحص أسعار المتجر دوريًا ويحدّث p
    - ممنوع كتابة أي رقم من صفحة قسم/بحث/تحويل: لو الرابط النهائي مش صفحة
      منتج (جوميا من غير .html، نون من غير /p/، أو JSON-LD من نوع ItemList)
      النتيجة redirect_category -> stale=true فقط، من غير لمس السعر.
-   - old_price >= 1.8x price أو placeholder مدوّر (100,000) -> null.
+   - old_price > 2.5x price أو placeholder مدوّر ضخم (100,000) -> null
+     (أمر المالك 2026-12-14: حد 1.8x كان بيحذف مشطوبًا حقيقيًا).
    - أي تغيير >=40% أو سعر <300 لمنتج كان >1000 يترفض (anomaly) ويتعلم
      stale لحد تحقق حي تاني — ما يتكتبش.
    - غير المتوفر: in_stock=false من غير كتابة سعر. فشل القراءة: stale=true
@@ -120,8 +121,9 @@ def parse_price(text):
     .-old); JSON-LD Product offers / OG only as fallback — JSON-LD can carry
     a stale/struck figure (proven live 2026-12-14). A category page
     (JSON-LD ItemList, no Product) yields no price at all: never read a
-    number off a listing page. old_price >= 1.8x price is a placeholder
-    (e.g. 100,000) and becomes None."""
+    number off a listing page. old_price > 2.5x price, or an impossible
+    round placeholder (e.g. 100,000 against ~45k), becomes None
+    (owner order 2026-12-14; the old 1.8x cap deleted real struck prices)."""
     price = old_price = in_stock = None
     # Visible Jumia price block: .-prc is the selling price, .-old struck.
     m = re.search(r'class="[^"]*?-?prc[^"]*"[^>]*>([^<]+)<', text)
@@ -168,7 +170,13 @@ def parse_price(text):
     if price is not None and in_stock is None:
         in_stock = not re.search(r'out of stock|غير متوفر|نفدت الكمية', text, re.I)
     if old_price is not None and price is not None:
-        if old_price <= price or old_price >= 1.8 * price:
+        # Owner order 2026-12-14: allow a real struck price up to 2.5x the
+        # selling price; reject only above that, plus impossible round
+        # placeholders (a huge exactly-round figure, e.g. 100,000 against
+        # ~45k, stays rejected even though it is under 2.5x).
+        placeholder = (old_price >= 100000 and old_price % 10000 == 0
+                       and old_price >= 1.8 * price)
+        if old_price <= price or old_price > 2.5 * price or placeholder:
             old_price = None
     return price, old_price, in_stock
 
