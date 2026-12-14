@@ -306,8 +306,8 @@
     }
    ],
    "spec": "نسخة 4G • شاشة 120 هرتز",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 19,056 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "نون أرخص سعر حالي 19,056 جنيه — استنى نزول"
   },
   {
    "category": "phones",
@@ -426,8 +426,8 @@
     }
    ],
    "spec": "بطارية 5,000 • تحديثات نظام 6 سنين",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 20,999 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "نون أرخص سعر حالي 20,999 جنيه — استنى نزول"
   },
   {
    "category": "big",
@@ -628,7 +628,7 @@
   },
   {
    "category": "kitchen",
-   "drop": true,
+   "drop": false,
    "id": "philips-airfryer-hd9270",
    "image": "https://bizweb.dktcdn.net/100/038/351/files/philips-hd9270.jpg?v=1643078529506",
    "last_checked": "2026-12-14",
@@ -656,8 +656,8 @@
     }
    ],
    "spec": "2000 وات • شاشة ديجيتال • تقنية RapidAir",
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 8,011 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "جوميا أرخص سعر حالي 8,011 جنيه — استنى نزول"
   },
   {
    "category": "kitchen",
@@ -21721,7 +21721,7 @@
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "honor-x7e-4g-6gb-128gb-midnight-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z1C27312A6763D4D5AC5BZ/45/_/1784101265/bca3b3ef-4a2e-4280-a1b3-365997a0e506.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -21733,7 +21733,7 @@
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 14170,
-     "price": 11399,
+     "price": 12195,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/honor-x7e-6gb-128gb-4g-midnight-black-135063092.html"
@@ -21750,12 +21750,12 @@
     }
    ],
    "spec": "شاشة 6.61 بوصة TFT LCD 120Hz • معالج Helio G81 Ultra • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير شحن 45 وات • مقاومة IP64 • أندرويد 16",
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 11,399 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "جوميا أرخص سعر حالي 12,195 جنيه — السعر طلع، استنى نزول"
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "honor-600-pro-5g-12gb-512gb-orange",
    "image": "https://f.nooncdn.com/p/pzsku/Z039259271C3B6B366ED8Z/45/_/1790066542/58d905aa-664b-4152-995a-edcb3a8d5ecc.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -21767,7 +21767,7 @@
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 58340,
-     "price": 49999,
+     "price": 50485,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/honor-600-pro-dual-sim-5g-512gb12gb-orange-fit-active-free-135009290.html"
@@ -21777,7 +21777,7 @@
      "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "price": 53444,
+     "price": 52888,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/600-pro-5g-dual-sim-12gb-ram-512gb-orange-middle-east-version/N70350067V/p/?o=c00a60ee5fbc6bfd"
@@ -21785,11 +21785,11 @@
    ],
    "spec": "شاشة 6.57 بوصة AMOLED 120Hz • معالج Snapdragon 8 Elite • كاميرا 200+50+12 ميجابكسل OIS تقريب بصري 3.5x • بطارية 7000 مللي أمبير شحن 80 وات ولاسلكي 50 وات • مقاومة IP68/IP69K • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 49,999 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "جوميا أرخص سعر حالي 50,485 جنيه"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "xiaomi-redmi-note-15-pro-5g-12gb-512gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZC60D3BA1547345F70223Z/45/_/1780467090/9ede5fe0-0bf2-4966-9c51-7f43fa853dc0.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -21800,8 +21800,8 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "old_price": 42000,
-     "price": 26000,
+     "old_price": 30331.2,
+     "price": 25276,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/redmi-note-15-pro-dual-sim-5g-12gb-512gb-black-xiaomi-mpg3967982.html"
@@ -21819,11 +21819,11 @@
    ],
    "spec": "شاشة 6.83 بوصة AMOLED 120Hz • معالج Dimensity 7400 Ultra • كاميرا 200+8 ميجابكسل OIS • بطارية 6580 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 15",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 26,000 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 25,276 جنيه — السعر نازل، اشتري دلوقتي"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "xiaomi-redmi-note-15-pro-5g-12gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZCD840048FC768108C0ECZ/45/_/1780467361/f4a0c4f8-d34c-4d4f-83bf-e16c90ac69b7.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -21834,8 +21834,8 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "old_price": 24666,
-     "price": 24400,
+     "old_price": 27823.2,
+     "price": 23186,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/redmi-note-15-pro-dual-sim-5g-12gb-256gb-black-xiaomi-mpg3967951.html"
@@ -21852,12 +21852,12 @@
     }
    ],
    "spec": "شاشة 6.83 بوصة AMOLED 120Hz • معالج Dimensity 7400 Ultra • كاميرا 200+8 ميجابكسل OIS • بطارية 6580 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 15",
-   "verdict": "wait",
-   "verdict_reason": "جوميا أرخص سعر حالي 24,400 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 23,186 جنيه — السعر نازل، اشتري دلوقتي"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "samsung-galaxy-s25-fe-5g-8gb-512gb-navy",
    "image": "https://f.nooncdn.com/p/pzsku/Z15C5747E151FF8C5A391Z/45/_/1772091323/a3013754-8dc2-453b-92c0-fb439b904a2a.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -21868,8 +21868,8 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "old_price": 49500,
-     "price": 44999,
+     "old_price": 50090,
+     "price": 43118,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/samsung-galaxy-s25-fe-6.7-8gb-ram512gb-rom-android-16-5g-navy-134470435.html"
@@ -21888,7 +21888,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Dynamic AMOLED 2X 120Hz • معالج Exynos 2400 • كاميرا 50+8+12 ميجابكسل تقريب بصري 3x • بطارية 4900 مللي أمبير • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 44,999 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 43,118 جنيه — السعر نازل، اشتري دلوقتي"
   },
   {
    "category": "phones",
