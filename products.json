@@ -6837,14 +6837,14 @@
    "drop": false,
    "id": "iphone-17-pro-max-5g-256gb-silver-esim-only",
    "image": "https://f.nooncdn.com/p/pzsku/Z70429BD50D391C2CB0C1Z/45/_/1779094672/2c253ab7-e018-4bb7-a1cd-8ce1571839f6.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "آيفون 17 Pro Max (5G) — 256 جيجا — فضي — eSIM فقط",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-esim-only-silver-5g-with-facetime-international-version/N70211464V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 101868.5,
      "stale": false,
      "store": "noon",
@@ -6893,14 +6893,14 @@
    "drop": true,
    "id": "oppo-a6x-4g-4gb-64gb-purple",
    "image": "https://f.nooncdn.com/p/pzsku/ZF2D882BA41E4CCE575CDZ/45/_/1780306570/9fd5cf97-5966-4157-99e8-41818503591d.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "أوبو A6X (4G) — 4 جيجا رام + 64 جيجا — بنفسجي غامق",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/a6x-dual-sim-plum-purple-4gb-ram-64gb-4g-middle-east-version/N70275701V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 10500,
      "price": 9775,
      "stale": false,
@@ -6938,26 +6938,27 @@
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "oppo-a6x-4g-4gb-128gb-purple",
    "image": "https://f.nooncdn.com/p/pzsku/Z461648F12DE1D20C86A2Z/45/_/1780306355/63a45ecf-e362-4533-a100-760ba1e06b67.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "أوبو A6X (4G) — 4 جيجا رام + 128 جيجا — بنفسجي غامق",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/a6x-dual-sim-4g-plum-purple-4gb-ram-128gb-middle-east-version/N70267680V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 11699,
+     "last_checked": "2026-12-14",
+     "price": 11870,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/a6x-dual-sim-4g-plum-purple-4gb-ram-128gb-middle-east-version/N70267680V/p/"
+     "url": "https://www.noon.com/egypt-en/a6x-dual-sim-4g-plum-purple-4gb-ram-128gb-middle-east-version/N70267680V/p/",
+     "old_price": 13500
     }
    ],
    "spec": "شريحتين • 4G • بنفسجي غامق",
    "verdict": "buy",
-   "verdict_reason": "نزل من 11,895 لـ 11,699 — وفّرت 196 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 11,870 جنيه"
   },
   {
    "category": "phones",
