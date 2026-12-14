@@ -20082,7 +20082,7 @@
    "drop": false,
    "id": "ae-iphone-case-silicone",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sff356c9ca1fe4fe58bb37d92f8be74ccm.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "غطاء هاتف سيليكون سائل لآيفون 17/16 برو ماكس مقاوم للصدمات",
    "retailers": [
     {
@@ -20091,7 +20091,7 @@
      "delivery": "16-21 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "old_price": 675.37,
      "price": 61.89,
      "stale": false,
@@ -20108,7 +20108,7 @@
    "drop": false,
    "id": "ae-usbc-cable-240w",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S662a1b9fb4184ebdbc153459dbc275cdY.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "كابل شحن 240 واط نايلون USB-C بشاشة LED",
    "retailers": [
     {
@@ -20117,7 +20117,7 @@
      "delivery": "16-21 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "old_price": 656.22,
      "price": 60.39,
      "stale": false,
@@ -20131,10 +20131,10 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "ae-magsafe-charger",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0e978a218e0f4a79b037ef87cabcff88i.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "شاحن لاسلكي مغناطيسي صغير MagSafe لآيفون وآيربودز",
    "retailers": [
     {
@@ -20143,9 +20143,9 @@
      "delivery": "6 فبراير",
      "free_shipping_egypt": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "old_price": 397.83,
-     "price": 150.16,
+     "price": 60.39,
      "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005010373956403.html"
@@ -20153,14 +20153,14 @@
    ],
    "spec": "شحن لاسلكي مغناطيسي 15 واط • آيفون 12–17 برو ماكس وآيربودز • شهادة RoHS, CE",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 150.16 جنيه — متوفر"
+   "verdict_reason": "نزل من 150.16 لـ 60.39 — وفّرت 89.77 جنيه"
   },
   {
    "category": "kitchen",
    "drop": false,
    "id": "ae-mini-chopper",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S343cd173b03447bfb42f070118842737b.png",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "مفرمة كهربائية صغيرة قابلة لإعادة الشحن للثوم واللحوم",
    "retailers": [
     {
@@ -20168,8 +20168,8 @@
      "currency": "EGP",
      "delivery": "20 ديسمبر - 2 يناير",
      "free_shipping_egypt": true,
-     "in_stock": true,
-     "last_checked": "2026-12-12",
+     "in_stock": false,
+     "last_checked": "2026-12-14",
      "old_price": 2005.72,
      "price": 733.78,
      "stale": false,
@@ -20178,15 +20178,15 @@
     }
    ],
    "spec": "30 واط • شحن USB-C • قابلة لإعادة الشحن • للثوم واللحوم والبصل",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على علي إكسبريس 733.78 جنيه شامل الشحن لمصر — متوفر"
+   "verdict": "wait",
+   "verdict_reason": "غير متاح للشحن لمصر حاليًا على علي إكسبريس — استنى لما يرجع"
   },
   {
    "category": "kitchen",
    "drop": false,
    "id": "ae-kitchen-scale",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5b539cf65aac432a9d5a8b03980a5211a.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "ميزان مطبخ رقمي 10/5 كجم شاشة LED",
    "retailers": [
     {
@@ -20195,7 +20195,7 @@
      "delivery": "19 ديسمبر - 2 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "old_price": 1702.85,
      "price": 582.35,
      "stale": false,
@@ -20212,7 +20212,7 @@
    "drop": true,
    "id": "ae-led-strip-5m",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S88641965c03f4ec0b95b1f3d71a942caq.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "شريط إضاءة LED ملون 5 متر خلفية تلفزيون USB",
    "retailers": [
     {
@@ -20221,7 +20221,7 @@
      "delivery": "20 ديسمبر - 2 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "old_price": 736.06,
      "price": 98.95,
      "stale": false,
