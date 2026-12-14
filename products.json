@@ -3569,7 +3569,7 @@
   },
   {
    "category": "laptops",
-   "drop": false,
+   "drop": true,
    "id": "lenovo-ideapad-slim-3-15iru8",
    "image": "https://f.nooncdn.com/p/pzsku/ZA3C7179406584DA4B90DZ/45/_/1794834400/757dd840-3963-4db4-9d75-d72dc0450222.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -3599,7 +3599,7 @@
    ],
    "spec": "معالج Core i3-1315U • رام 8GB • SSD 256GB • شاشة 15.6 بوصة FHD",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 29,288 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 28,999 جنيه — السعر نازل، اشتري دلوقتي"
   },
   {
    "category": "audio",
@@ -9541,14 +9541,14 @@
    "drop": false,
    "id": "lg-85inch-85nu830b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/ZFBCFC57A0762BF31E16CZ/45/_/1792584486/ddc6af21-0f1f-4438-ad6f-537e9bda6fb5.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "إل جي 85 بوصة نانو سيل 4K — 85NU830B (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/85-nano-4k-uhd-ai-smart-tv-2026-nanocell-a7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-geforce-now-lg-shield-85nu830b6la-afu-black/N72642768V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 64999.0,
      "stale": false,
      "store": "noon",
@@ -9612,14 +9612,14 @@
    "drop": true,
    "id": "evolve-43inch-vld43sawor-fhd",
    "image": "https://f.nooncdn.com/p/pzsku/Z84331B4246D41EAA2474Z/45/_/1788960035/cb3dfb62-83b6-43e8-9a90-60bb30cfe55b.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "إيفولف 43 بوصة FHD — VLD43SAWOR",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/evolve-43-inch-fhd-smart-led-tv-frameless-google-tv-android-14-model-vld43sawor/Z84331B4246D41EAA2474Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 9999,
      "price": 9000,
      "stale": false,
@@ -9636,14 +9636,14 @@
    "drop": true,
    "id": "evolve-43inch-vld43sd-fhd",
    "image": "https://f.nooncdn.com/p/pzsku/Z4D344BE1F1135DD28400Z/45/_/1788955846/a213e413-6067-4fd8-b7f3-36683241b436.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "إيفولف 43 بوصة FHD — VLD43SD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/evolve-43-inch-fhd-smart-led-tv-frameless-with-built-in-receiver-vld43sd/Z4D344BE1F1135DD28400Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 10000,
      "price": 9100,
      "stale": false,
@@ -21595,7 +21595,7 @@
    ],
    "spec": "شاشة 6.61 بوصة TFT LCD 120Hz • معالج Helio G81 Ultra • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير شحن 45 وات • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 12,266 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 12,195 جنيه"
   },
   {
    "category": "phones",
