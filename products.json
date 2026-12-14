@@ -19691,8 +19691,8 @@
      "deep_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "old_price": 17680,
-     "price": 14140,
+     "old_price": 17430,
+     "price": 13770,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/samsung-galaxy-a18-dual-sim-128gb-4gb-ram-4g-lte-silver-135431993.html"
@@ -19770,7 +19770,7 @@
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 420,
-     "price": 333,
+     "price": 334.99,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/clary-hair-mask-with-procapil-300ml-130035297.html"
@@ -19815,12 +19815,12 @@
   },
   {
    "category": "beauty",
-   "drop": false,
+   "drop": true,
    "id": "favelin-miracle-revive-hijab-shampoo-300ml",
    "image": "https://f.nooncdn.com/p/pzsku/ZA70CE0EAD14004B8DEC0Z/45/_/1784030871/9831d8a0-c6d7-4114-bf6d-3bca572f01d6.jpg",
    "last_checked": "2026-12-14",
    "name": "شامبو فافلين ميراكل ريفايف للحجاب 300 مل",
-   "old_price": 359,
+   "old_price": 500,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/favelin-miracle-revive-hijab-essentials-shampoo-300-ml/ZA70CE0EAD14004B8DEC0Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -19837,15 +19837,16 @@
      "affiliate_url": "https://jmia.io/lcTcmsF",
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "price": 299,
+     "price": 249,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/favelin-miracle-revive-hijab-essentials-shampoo-300-ml-134784237.html"
+     "url": "https://www.jumia.com.eg/favelin-miracle-revive-hijab-essentials-shampoo-300-ml-134784237.html",
+     "old_price": 500
     }
    ],
    "spec": "Favelin Miracle Revive Hijab Essentials Shampoo 300ml • شامبو مكثف للشعر المغطى",
-   "verdict": "wait",
-   "verdict_reason": "جوميا أرخص سعر حالي 299 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 299 لـ 249 جنيه على جوميا — أرخص سعر حالي"
   },
   {
    "category": "beauty",
