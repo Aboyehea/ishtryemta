@@ -2351,7 +2351,7 @@
      "affiliate_url": "https://jmia.io/x6m1A6Q",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 28776,
      "stale": false,
      "store": "jumia",
@@ -2370,7 +2370,8 @@
    ],
    "spec": "شاشة AMOLED 6.57 بوصة 120Hz • بطارية 7000 • كاميرا 50MP ثلاثية • شحن 80W",
    "verdict": "buy",
-   "verdict_reason": "نزل من 29,500 لـ 28,776 — وفّرت 724 جنيه"
+   "verdict_reason": "نزل من 29,500 لـ 28,776 — وفّرت 724 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "phones",
@@ -2383,7 +2384,7 @@
      "affiliate_url": "https://jmia.io/WhzNLSV",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 11770,
      "stale": false,
      "store": "jumia",
@@ -2402,7 +2403,8 @@
    ],
    "spec": "شاشة 6.67 بوصة 120Hz • بطارية 6000 • كاميرا 50MP • شحن 45W",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 11,770 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 11,770 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "phones",
@@ -2416,7 +2418,7 @@
      "broken": true,
      "deep_link_todo": true,
      "in_stock": false,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 13990,
      "stale": false,
      "store": "jumia",
@@ -2435,11 +2437,12 @@
    ],
    "spec": "شاشة IPS 6.72 بوصة 90Hz • بطارية 5828 • كاميرا 50MP • مقاومة IP68/IP69",
    "verdict": "buy",
-   "verdict_reason": "نزل من 15,801 لـ 15,520 — وفّرت 281 جنيه"
+   "verdict_reason": "نزل من 15,801 لـ 15,520 — وفّرت 281 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "realme-c75x",
    "image": "https://king-tech-eg.com/cdn/shop/files/realme-c75x-coral-pink-1.webp?v=1786569238",
    "name": "ريلمي C75X — 6 جيجا رام + 128 جيجا",
@@ -2448,8 +2451,8 @@
     {
      "affiliate_url": "https://jmia.io/3oE4PDh",
      "deep_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-13",
+     "in_stock": true,
+     "last_checked": "2026-12-14",
      "old_price": 13500,
      "price": 12080,
      "stale": false,
@@ -2468,8 +2471,9 @@
     }
    ],
    "spec": "شاشة IPS 6.67 بوصة 120Hz • بطارية 5310 • كاميرا 50MP • مقاومة IP68/IP69",
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 12,966.35 جنيه — السعر طالع، استنى"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 12,966.35 لـ 12,080 — وفّرت 886.35 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "big",
@@ -2482,7 +2486,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": false,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 32400,
      "stale": false,
      "store": "jumia",
@@ -2502,7 +2506,8 @@
    ],
    "spec": "نوفروست • انفرتر • ديجيتال • 2 باب • فضي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 31,599 لـ 30,999 — وفّرت 600 جنيه"
+   "verdict_reason": "نزل من 31,599 لـ 30,999 — وفّرت 600 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "big",
@@ -2515,7 +2520,7 @@
      "affiliate_url": "https://jmia.io/9bUXQv7",
      "broken": true,
      "in_stock": false,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 27699,
      "stale": false,
      "store": "jumia",
@@ -2534,7 +2539,8 @@
    ],
    "spec": "تحميل أمامي • 1400 لفة • بخار • ThinQ واي فاي • انفرتر دايركت درايف • فضي بلاتينيوم",
    "verdict": "buy",
-   "verdict_reason": "نزل من 27,699 لـ 27,499 — وفّرت 200 جنيه"
+   "verdict_reason": "نزل من 27,699 لـ 27,499 — وفّرت 200 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "big",
