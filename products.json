@@ -12388,14 +12388,14 @@
    "drop": true,
    "id": "soundcore-select-4-go-bluetooth-speaker-by-anker-3",
    "image": "https://f.nooncdn.com/p/pzsku/Z8105311877E8C30BD0EAZ/45/_/1780466916/bbb52197-c6ca-426e-ade2-654c881071b9.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "سماعة أنكر ساوندكور سيليكت 4 جو بلوتوث — أزرق",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/soundcore-select-4-go-bluetooth-speaker-by-anker-ultra-portable-up-to-20-h-playtime-ip67-waterproof-and-dustproof-floatable-powerful-sound-ideal-for-indoors-and-outdoors-hiking-blue/N70126358V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 2099,
      "price": 1399,
      "stale": false,
@@ -12436,17 +12436,17 @@
    "drop": false,
    "id": "go4-portable-waterproof-speaker-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z6BF6626CE9EBFF428638Z/45/_/1779704253/095443f0-9d70-44ea-aab6-ac5a881ab93a.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "سماعة Go4 محمولة مقاومة للماء — أزرق",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/go4-portable-waterproof-speaker-blue/N70056565V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 3200,
      "price": 2000,
-     "stale": true,
+     "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/go4-portable-waterproof-speaker-blue/N70056565V/p/"
     }
@@ -12483,18 +12483,19 @@
    "drop": false,
    "id": "soundcore-boom-go-3i-portable-bluetooth-speaker",
    "image": "https://f.nooncdn.com/p/pzsku/ZDCF33A970D64ACCA1265Z/45/_/1780467304/68f2096e-c5d1-4ac9-a867-5193e2f7aecd.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "سماعة أنكر ساوندكور بوم جو 3i بلوتوث محمولة — أزرق",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/soundcore-boom-go-3i-portable-bluetooth-speaker-by-anker-24h-playtime-15w-punchy-sound-emergency-power-bank-powerful-bassup-2-0-bluetooth-6-0-ip68-waterproof-for-hiking-cycling-camping-blue/N70356816V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 3699,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/soundcore-boom-go-3i-portable-bluetooth-speaker-by-anker-24h-playtime-15w-punchy-sound-emergency-power-bank-powerful-bassup-2-0-bluetooth-6-0-ip68-waterproof-for-hiking-cycling-camping-blue/N70356816V/p/"
+     "url": "https://www.noon.com/egypt-en/soundcore-boom-go-3i-portable-bluetooth-speaker-by-anker-24h-playtime-15w-punchy-sound-emergency-power-bank-powerful-bassup-2-0-bluetooth-6-0-ip68-waterproof-for-hiking-cycling-camping-blue/N70356816V/p/",
+     "old_price": null
     }
    ],
    "spec": "سماعة بلوتوث محمولة • 24 ساعة تشغيل • 15 وات • IP68 • أزرق",

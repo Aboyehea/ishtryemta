@@ -13559,6 +13559,10 @@
   {
    "date": "2026-12-13",
    "lowest": 3699
+  },
+  {
+   "date": "2026-12-14",
+   "lowest": 3699
   }
  ],
  "soundcore-by-anker-q20i-hybrid-active-noise": [
@@ -13788,6 +13792,10 @@
   },
   {
    "date": "2026-12-13",
+   "lowest": 1399
+  },
+  {
+   "date": "2026-12-14",
    "lowest": 1399
   }
  ],
