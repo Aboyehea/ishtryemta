@@ -18756,16 +18756,16 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "price": 1799,
+     "price": 1999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/20000-mah-anker-zolo-power-bank-20-000mah-30w-max-fast-portable-charger-with-built-in-usb-c-and-mfi-certified-lightning-cables-1-usb-c-1-usb-a-battery-pack-for-iphone-18-17-16-15-14-13-series-galaxy-and-more-black-black/N70111970V/p/",
-     "old_price": 2399
+     "old_price": 2290
     }
    ],
    "spec": "كابل USB-C مدمج",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,799 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 1,799 لـ 1,999 على نون — استنى نزول"
   },
   {
    "category": "power-banks",
@@ -18880,7 +18880,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "price": 3000,
+     "price": 2099,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/20000-mah-power-bank-20-000-mah-87w-total-output-with-built-in-usb-c-cable-1-usb-c-and-1-usb-a-black/N70098969V/p/"
@@ -18888,7 +18888,7 @@
    ],
    "spec": "كابل USB-C مدمج",
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,059 لـ 3,000 — وفّرت 59 جنيه"
+   "verdict_reason": "نزل من 3,000 لـ 2,099 على نون — وفّرت 901 جنيه"
   },
   {
    "category": "power-banks",
