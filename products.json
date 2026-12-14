@@ -17026,7 +17026,7 @@
    "drop": true,
    "id": "bissell-bissell-featherweight-2-in-1-upright-vacuum-cleaner",
    "image": "https://f.nooncdn.com/p/pzsku/Z4D4B9C206E160701DE7CZ/45/_/1777375591/e129e71d-afab-4e70-8218-2889e8ffa524.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "مكنسة كهربائية بيسيل — أسود • 450 وات • 0.5 لتر",
    "retailers": [
     {
@@ -17049,14 +17049,14 @@
    "drop": false,
    "id": "high-quality-vacuum-cleaner-from-sokany-hand-vacuum-cleaner",
    "image": "https://f.nooncdn.com/p/pzsku/Z211911B1150930188AD4Z/45/_/1695248894/842556c5-6bc7-4d8f-8e54-f1bc3b7e8af8.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "مكنسة كهربائية سوكاني SK-3378",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/high-quality-vacuum-cleaner-from-sokany-hand-vacuum-cleaner-2000-watts-sk-3378/Z211911B1150930188AD4Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 3199,
      "stale": false,
      "store": "noon",
@@ -17072,38 +17072,38 @@
    "drop": false,
    "id": "karcher-cordless-vacuum-cleaner-for-carpets-hardwood-and-til",
    "image": "https://f.nooncdn.com/p/pzsku/Z3254D74A9A04ACB2DCD6Z/45/_/1779094291/31e8541b-7927-499a-b26f-0c336469b228.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "مكنسة كهربائية كارشر — أبيض • 7 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/karcher-cordless-vacuum-cleaner-for-carpets-hardwood-and-tile-floors-white-kb5-370-ml-7-w-kb5-white/N70262840V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-13",
+     "in_stock": false,
+     "last_checked": "2026-12-14",
      "old_price": 5999,
      "price": 5390,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/karcher-cordless-vacuum-cleaner-for-carpets-hardwood-and-tile-floors-white-kb5-370-ml-7-w-kb5-white/N70262840V/p/"
     }
    ],
    "spec": "لاسلكي",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 4,849 لـ 5,390 — استنى نزول"
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "home",
    "drop": false,
    "id": "compact-power-cyclonic-bagless-canister-vacuum-cleaner-1-5-l",
    "image": "https://f.nooncdn.com/p/pzsku/Z342E8CCD3EE38EE6F450Z/45/_/1795741373/1b06d974-bd21-437f-952f-14ae47e46d47.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "مكنسة كهربائية TW3751EG — أسود • 750 وات • 1.5 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/compact-power-cyclonic-bagless-canister-vacuum-cleaner-1-5-l-with-parquet-and-crevice-nozzles-750-w-tw3751eg-black-blue/N70014588V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 5299,
      "price": 4980,
      "stale": false,
@@ -17120,15 +17120,15 @@
    "drop": false,
    "id": "electric-canister-vacuum-1-3-l-2000-w-vc5420nntr-multicolour",
    "image": "https://f.nooncdn.com/p/pzsku/ZB1D20857D079A283ECC9Z/45/_/1780305999/f9bdea6a-05b3-4e5d-9946-3bd35daa98f5.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "مكنسة كهربائية VC5420NNTR — متعدد الألوان • 2000 وات • 1.3 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/electric-canister-vacuum-1-3-l-2000-w-vc5420nntr-multicolour/N52064457A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 6391.7,
+     "last_checked": "2026-12-14",
+     "price": 6391.65,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/electric-canister-vacuum-1-3-l-2000-w-vc5420nntr-multicolour/N52064457A/p/"
@@ -17136,21 +17136,21 @@
    ],
    "spec": "VC5420NNTR",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 6,391.7 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 6,391.65 جنيه."
   },
   {
    "category": "home",
    "drop": false,
    "id": "bagless-canister-vacuum-cleaner-2-2-l-2000-w-mc-cl605k747-bl",
    "image": "https://f.nooncdn.com/p/pzsku/Z9F1231E1ADD4D9F85DB5Z/45/_/1780307037/c2b7f8c0-d08e-4fa2-b7ac-c64fbed27142.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "مكنسة كهربائية MC-CL605K747 — أسود • 2000 وات • 2.2 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/bagless-canister-vacuum-cleaner-2-2-l-2000-w-mc-cl605k747-black/N53378958A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 8530,
      "stale": true,
      "store": "noon",
