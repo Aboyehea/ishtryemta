@@ -1358,7 +1358,7 @@
      "affiliate_url": "https://jmia.io/KD456Lw",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 405,
      "stale": false,
      "store": "jumia",
@@ -1377,7 +1377,8 @@
    ],
    "spec": "60 حفاضة",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 405 لـ 549.95 — استنى نزول"
+   "verdict_reason": "السعر طلع من 405 لـ 549.95 — استنى نزول",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "baby",
@@ -1391,7 +1392,7 @@
      "affiliate_url": "https://jmia.io/6FRhx5T",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 184.99,
      "stale": false,
      "store": "jumia",
@@ -1410,7 +1411,8 @@
    ],
    "spec": "500 مل",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 166.95 جنيه — طلع من 161.95"
+   "verdict_reason": "نون أرخص سعر حالي 166.95 جنيه — طلع من 161.95",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "baby",
@@ -1423,7 +1425,7 @@
      "affiliate_url": "https://jmia.io/jIFp6MT",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 141,
      "stale": false,
      "store": "jumia",
@@ -1442,7 +1444,8 @@
    ],
    "spec": "64 منديل",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 105 لـ 147 — استنى نزول"
+   "verdict_reason": "السعر طلع من 105 لـ 147 — استنى نزول",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "laptops",
@@ -1466,7 +1469,7 @@
      "affiliate_url": "https://jmia.io/sHjQy4H",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 47147,
      "stale": false,
      "store": "jumia",
@@ -1475,7 +1478,8 @@
    ],
    "spec": "Intel Core Ultra 5-225U، رام 16GB، SSD 512GB، شاشة 15.6 بوصة FHD",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 47,147 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 47,147 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "laptops",
@@ -1489,7 +1493,7 @@
      "affiliate_url": "https://jmia.io/vl3KYAK",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 40144,
      "stale": false,
      "store": "jumia",
@@ -1508,7 +1512,8 @@
    ],
    "spec": "Intel Core i7-13620H، رام 8GB DDR5، SSD 512GB، شاشة 15.3 بوصة WUXGA",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 34,899 لـ 37,940 — استنى نزول"
+   "verdict_reason": "السعر طلع من 34,899 لـ 37,940 — استنى نزول",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "laptops",
@@ -1522,7 +1527,7 @@
      "broken": true,
      "deep_link_todo": true,
      "in_stock": false,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 50199,
      "stale": false,
      "store": "jumia",
@@ -1541,7 +1546,8 @@
    ],
    "spec": "Intel Core i5-13420H، رام 8GB، SSD 512GB، كارت RTX 3050 6GB، شاشة 15.6 بوصة FHD 144Hz",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 48,990 لـ 55,980 — استنى نزول"
+   "verdict_reason": "السعر طلع من 48,990 لـ 55,980 — استنى نزول",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "audio",
