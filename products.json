@@ -127,14 +127,14 @@
    "drop": false,
    "id": "redmi-note-15",
    "image": "https://www.tgfone.com/img_master/product/medium/20260115170512_1.jpg?v=2026-01-15%2017:05:13",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "ريدمي نوت 15 (4G) — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/1hUzHuf",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-12",
+     "in_stock": false,
+     "last_checked": "2026-12-14",
      "price": 18250,
      "stale": false,
      "store": "jumia",
@@ -152,14 +152,14 @@
    ],
    "spec": "النسخة الـ 4G • الألوان المتاحة حسب البائع",
    "verdict": "wait",
-   "verdict_reason": "جوميا أرخص سعر حالي 18,250 جنيه"
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "phones",
    "drop": false,
    "id": "galaxy-a17",
    "image": "https://f.nooncdn.com/p/pzsku/ZDCCD849DD0EE53D33027Z/45/_/1774535657/e99b181e-6424-412c-9119-7a835125c506.jpg?width=800",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "سامسونج جالاكسي A17 (4G) — 8 جيجا رام + 256 جيجا",
    "old_price": 18888,
    "retailers": [
@@ -176,8 +176,8 @@
      "affiliate_url": "https://jmia.io/8qjyMLC",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 17188,
+     "last_checked": "2026-12-14",
+     "price": 17935,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/galaxy-a17-dual-sim-4g-8gb-256gb-black-samsung-mpg3968961.html"
@@ -200,10 +200,10 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "infinix-note-60",
    "image": "https://i00.eu/img/546/1600x1600/cfhxgeic/821056.jpg",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-14",
    "name": "إنفينكس نوت 60 (5G) — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
@@ -219,8 +219,8 @@
      "affiliate_url": "https://jmia.io/rqXbuYA",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
-     "price": 20416,
+     "last_checked": "2026-12-14",
+     "price": 19899,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/infinix-note-60-mobile-phone-with-charger-256gb8gb-mist-titanium-134515924.html"
@@ -228,22 +228,22 @@
    ],
    "spec": "موديل جديد — أُعلن رسميًا 3 ديسمبر 2026",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 20,416 جنيه"
+   "verdict_reason": "نزل من 20,416 لـ 19,899 — وفّرت 517 جنيه"
   },
   {
    "category": "phones",
    "drop": false,
    "id": "realme-c85-pro",
    "image": "https://f.nooncdn.com/p/pzsku/ZC74C24C6576B689F03CCZ/45/_/1779345616/b7f162ef-8e79-4b0b-9e1e-baead8212206.jpg?width=800",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "ريلمي C85 برو — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 18099,
+     "last_checked": "2026-12-14",
+     "price": 18499,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/realme-c85-pro-dual-sim-4g-256gb8gb-parrot-purple-134253797.html"
@@ -261,7 +261,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/?o=fe1244a5601ce9cb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 16949,
      "stale": false,
      "store": "noon",
@@ -274,17 +274,17 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "honor-x8d",
    "image": "https://img.cartimex.com/v2/upload/HONOR-X8D-512-BK%20gr.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "هونر X8d — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": false,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 13737,
      "stale": false,
      "store": "jumia",
@@ -294,16 +294,16 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?o=e0a7f856414fd16d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 19999,
+     "last_checked": "2026-12-14",
+     "price": 18779,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?o=e0a7f856414fd16d"
     }
    ],
    "spec": "نسخة 4G • شاشة 120 هرتز",
-   "verdict": "wait",
-   "verdict_reason": "طلع من 18,824 لـ 19,999 جنيه على نون — استنى"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 19,999 لـ 18,779 — وفّرت 1,220 جنيه"
   },
   {
    "category": "phones",
@@ -21375,13 +21375,13 @@
    "drop": false,
    "id": "honor-600-lite-5g-8gb-128gb-desert-gold",
    "image": "https://f.nooncdn.com/p/pzsku/Z91E8E14738B9B3301E3AZ/45/_/1780572625/709d19bd-0497-402b-b6b5-6d9c11ac3398.jpg?width=800",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "هونر 600 لايت (5G) — 8 جيجا رام + 128 جيجا — ذهبي صحراوي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/nemcTqM",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 24186,
      "price": 20155,
      "stale": false,
@@ -21392,7 +21392,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/600-lite-dual-sim-5g-desert-gold-8gb-ram-128gb-middle-east-version/N70314490V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 20200,
      "stale": false,
      "store": "noon",
