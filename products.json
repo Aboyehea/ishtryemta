@@ -1254,7 +1254,7 @@
    "image": "https://f.nooncdn.com/p/pzsku/ZE932B7D8B163E0EA1A48Z/45/_/1788026640/0749e0a0-bdc3-46a0-b1d0-a336f6fd284e.jpg?width=800",
    "last_checked": "2026-12-15",
    "name": "عطر لطافة يارا إليكسير أو دو بارفان للنساء",
-   "old_price": 3000,
+   "old_price": null,
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/Fo9mfyI",
@@ -1323,28 +1323,30 @@
    "drop": false,
    "id": "mora-perla-g18-blanket-220x240",
    "image": "https://f.nooncdn.com/p/pzsku/Z624007217B2FA2D22702Z/45/_/1707143947/525876be-0ae3-4829-945f-f56ea3f6c51c.jpg?format=jpg&width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "بطانية مورا بيرلا G18 إسباني",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/zsx6Qky",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 7260,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/mora-plain-perla-textile-drill-blanket-model-g18-size-220-240-country-of-origin-spain.-134292045.html"
+     "url": "https://www.jumia.com.eg/ar/mora-plain-perla-textile-drill-blanket-model-g18-size-220-240-country-of-origin-spain.-134292045.html",
+     "old_price": null
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/blanket-spainsh-off-white-color-size-king-220-240-model-perla-g18-from-mora/Z624007217B2FA2D22702Z/p/?o=z624007217b2fa2d22702z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 7260,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/blanket-spainsh-off-white-color-size-king-220-240-model-perla-g18-from-mora/Z624007217B2FA2D22702Z/p/?o=z624007217b2fa2d22702z-1"
+     "url": "https://www.noon.com/egypt-ar/blanket-spainsh-off-white-color-size-king-220-240-model-perla-g18-from-mora/Z624007217B2FA2D22702Z/p/?o=z624007217b2fa2d22702z-1",
+     "old_price": null
     }
    ],
    "spec": "220×240 سم",
@@ -1356,28 +1358,30 @@
    "drop": false,
    "id": "mora-engraved-f93-blanket-220x240",
    "image": "https://casaegypt.com/cdn/shop/files/sig_f93_61_copy_3f12ba66-7d2e-4a6b-8d44-bbf155f3456d.jpg?v=1721220013&width=1946",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "بطانية مورا إنجريفد F93 إسباني",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/chrhlbX",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 7260,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/mora-mora-plain-engraved-textile-drill-blanket-model-f93-size-220-240-country-of-origin-spain.-133608272.html"
+     "url": "https://www.jumia.com.eg/ar/mora-mora-plain-engraved-textile-drill-blanket-model-f93-size-220-240-country-of-origin-spain.-133608272.html",
+     "old_price": null
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/mora-blanket-model-engraved-f93-color-gray-size-220-240-fabric-from-85-acrylic-15-polyester-weight-4-45-kg-country-of-origin-spain/Z5D0DC18C816D68847E5FZ/p/?o=z5d0dc18c816d68847e5fz-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 7260,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/mora-blanket-model-engraved-f93-color-gray-size-220-240-fabric-from-85-acrylic-15-polyester-weight-4-45-kg-country-of-origin-spain/Z5D0DC18C816D68847E5FZ/p/?o=z5d0dc18c816d68847e5fz-1"
+     "url": "https://www.noon.com/egypt-ar/mora-blanket-model-engraved-f93-color-gray-size-220-240-fabric-from-85-acrylic-15-polyester-weight-4-45-kg-country-of-origin-spain/Z5D0DC18C816D68847E5FZ/p/?o=z5d0dc18c816d68847e5fz-1",
+     "old_price": null
     }
    ],
    "spec": "220×240 سم، رمادي",
@@ -1389,7 +1393,7 @@
    "drop": false,
    "id": "pampers-baby-dry-size-1-60",
    "image": "https://cdn.vatrin.app/alghzoly1/bambarz-mqas-1-0-1685283952175.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "حفاضات بامبرز بيبي دراي مقاس 1 حديثي الولادة 2-5 كجم",
    "retailers": [
     {
@@ -1399,7 +1403,7 @@
      "last_checked": "2026-12-14",
      "old_price": 591,
      "price": 405,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/pampers-baby-dry-diapers-60-pieces-130235562.html"
     },
@@ -1407,11 +1411,12 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/baby-dry-diapers-size-1-new-born-2-5-kg-60-diapers/N20676311A/p/?o=b907a8629ecd8a7b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 549.95,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/baby-dry-diapers-size-1-new-born-2-5-kg-60-diapers/N20676311A/p/?o=b907a8629ecd8a7b"
+     "url": "https://www.noon.com/egypt-ar/baby-dry-diapers-size-1-new-born-2-5-kg-60-diapers/N20676311A/p/?o=b907a8629ecd8a7b",
+     "old_price": null
     }
    ],
    "spec": "60 حفاضة",
@@ -1423,7 +1428,7 @@
    "drop": false,
    "id": "johnsons-baby-shampoo-500ml",
    "image": "https://shop.samirwilliam.com/wp-content/uploads/2026/07/61yX0K75YVL-2048x2048.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "شامبو جونسون للأطفال",
    "old_price": 186,
    "retailers": [
@@ -1431,9 +1436,9 @@
      "affiliate_url": "https://jmia.io/6FRhx5T",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 270,
-     "price": 195,
+     "price": 184.99,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/johnsons-shampoo-500ml-46125726.html"
@@ -1442,11 +1447,12 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/baby-hair-shampoo-for-new-born-500-ml/N50750640A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 166.95,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/baby-hair-shampoo-for-new-born-500-ml/N50750640A/p/"
+     "url": "https://www.noon.com/egypt-ar/baby-hair-shampoo-for-new-born-500-ml/N50750640A/p/",
+     "old_price": null
     }
    ],
    "spec": "500 مل",
@@ -1455,10 +1461,10 @@
   },
   {
    "category": "baby",
-   "drop": false,
+   "drop": true,
    "id": "pampers-complete-clean-wipes-64",
    "image": "https://magazine.ackermans.co.za/cdn/shop/files/PR27140BI61412_166582_PAMPERS_WET_WIPES_FRESH_64_NO_COLOUR_ONE_SIZE_SZ4_e4d6b401-631a-435b-a0a4-4eccd3d9c7a8.webp?v=1729362555&width=1100",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "مناديل بامبرز كومبليت كلين المبللة للأطفال بدون كحول",
    "retailers": [
     {
@@ -1468,7 +1474,7 @@
      "last_checked": "2026-12-14",
      "old_price": 300,
      "price": 220,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/pampers-complete-clean-baby-wipes-with-0-alcohol-64-wipes-pack-133953278.html"
     },
@@ -1476,50 +1482,53 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/baby-wet-wipes-complete-clean-64-wipes/N11583794A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 147,
+     "last_checked": "2026-12-15",
+     "price": 132.3,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/baby-wet-wipes-complete-clean-64-wipes/N11583794A/p/"
+     "url": "https://www.noon.com/egypt-ar/baby-wet-wipes-complete-clean-64-wipes/N11583794A/p/",
+     "old_price": null
     }
    ],
    "spec": "64 منديل",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 147 جنيه"
+   "verdict_reason": "نزل من 147 لـ 132.3 جنيه على نون — وفّرت 14.7 جنيه"
   },
   {
    "category": "laptops",
-   "drop": true,
+   "drop": false,
    "id": "hp-15-fd2003ne",
    "image": "https://inkgulf.com/wp-content/uploads/2026/11/HP-AI-15-fd2003ne-Clamshell-Sebastian-25C1-Intel-Core-Ultra-5-225U-16GB-RAM-512GB-SSD-15.6-Display-C5LS5EA-Core-Ultra-5-225U-16GB-RAM-512GB-SSD.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "لابتوب إتش بي 15-fd2003ne",
-   "old_price": 100000,
+   "old_price": null,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/hp-ai-15-fd2003ne-laptop-intel-core-ultra-5-225u-16gb-ram-512gb-ssd-15-6-fhd-natural-silver-english-silver/N70433963V/p/?o=bfeb9c82b73197eb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 47767,
+     "last_checked": "2026-12-15",
+     "price": 45450,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/hp-ai-15-fd2003ne-laptop-intel-core-ultra-5-225u-16gb-ram-512gb-ssd-15-6-fhd-natural-silver-english-silver/N70433963V/p/?o=bfeb9c82b73197eb"
+     "url": "https://www.noon.com/egypt-en/hp-ai-15-fd2003ne-laptop-intel-core-ultra-5-225u-16gb-ram-512gb-ssd-15-6-fhd-natural-silver-english-silver/N70433963V/p/?o=bfeb9c82b73197eb",
+     "old_price": null
     },
     {
      "affiliate_url": "https://jmia.io/sHjQy4H",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 45245,
+     "last_checked": "2026-12-15",
+     "price": 47147,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/hp-laptop-ai-15-fd2003ne-intel-core-ultra-5-225u16gb-ram-512-gb-ssd-intel-graphics-15.6-fhd-backlit-dos-natural-silver-135115067.html"
+     "url": "https://www.jumia.com.eg/ar/hp-laptop-ai-15-fd2003ne-intel-core-ultra-5-225u16gb-ram-512-gb-ssd-intel-graphics-15.6-fhd-backlit-dos-natural-silver-135115067.html",
+     "old_price": null
     }
    ],
    "spec": "Intel Core Ultra 5-225U، رام 16GB، SSD 512GB، شاشة 15.6 بوصة FHD",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 45,245 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "نون أرخص سعر حالي 45,450 جنيه"
   },
   {
    "category": "laptops",
@@ -3610,7 +3619,7 @@
    "image": "https://media.btech.com/catalogs/6/0/f/c/60fcc4aaa8c745b92640f1683ba8286dd689507f_25C1_HP_15.6_inch_Laptop_AI_PC_15_INTEL_OPP_NaturalSilver_Italian_7888001.jpg",
    "last_checked": "2026-12-14",
    "name": "إتش بي لابتوب AI 15-fd2040ne — Core Ultra 5-225U • 8GB • 512GB",
-   "old_price": 100000,
+   "old_price": null,
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/bXBR3aB",
@@ -8342,7 +8351,7 @@
    "image": "https://f.nooncdn.com/p/pzsku/ZA3C9AAD70BDCCB985E6DZ/45/_/1780306840/8ac0ecb5-ee84-47a9-bf1c-4664cc502058.jpg",
    "last_checked": "2026-12-14",
    "name": "إتش بي لابتوب برو بوك 460 G11 — Core Ultra 5-125U • 16GB • 1TB SSD",
-   "old_price": 69120,
+   "old_price": null,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/2024-newest-probook-460-g11-upgraded-version-laptop-with-16-inch-ips-display-intel-core-ultra-5-125u-processor-16gb-ram-1tb-ssd-integrated-graphics-windows-11-english-pike-silver/N70122103V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -14637,7 +14646,7 @@
    "image": "https://f.nooncdn.com/p/pzsku/Z5B1B70AB2849C222E560Z/45/_/1771830221/69abdf77-3e8e-4a44-9a98-f48a3f12e96a.jpg",
    "last_checked": "2026-12-13",
    "name": "حذاء دروب ست بيس للتدريب",
-   "old_price": 5499,
+   "old_price": null,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/dropset-base-training-shoes/Z5B1B70AB2849C222E560Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -15599,7 +15608,7 @@
    "image": "https://f.nooncdn.com/p/pzsku/ZEBBEC2534351F4A3E611Z/45/_/1791122733/983a6ec0-6ede-4022-85f7-100256a546eb.jpg",
    "last_checked": "2026-12-13",
    "name": "مشاية كهربائية — 2 حصان • 150 كجم",
-   "old_price": 14900,
+   "old_price": null,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/treadmill-multi-func-city-star-track-folding-fitness-5-years-warranty-dc-motor-max-user-weight-150kg-2hp-59cm-110-cm-with-semi-automatic-lubrication-lcd-display-home-use/ZEBBEC2534351F4A3E611Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -16613,7 +16622,7 @@
    "image": "https://f.nooncdn.com/p/pzsku/Z51641B757D8AC4A27A16Z/45/_/1777488447/9d46ced2-7ac9-452c-8942-560eb0f937ac.jpg",
    "last_checked": "2026-12-14",
    "name": "مكنسة سيارة أكان — 600 وات",
-   "old_price": 10000,
+   "old_price": null,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/akane-2-in-1-vacuum-cleaner-600w-with-14kpa-suction-power-a-80856/Z51641B757D8AC4A27A16Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -16708,7 +16717,7 @@
    "image": "https://f.nooncdn.com/p/pzsku/ZAF8BC639A24C5D9C6F7DZ/45/1755238880/e5f0b4ef-ab90-4502-918d-fad28eea82f3.jpg",
    "last_checked": "2026-12-14",
    "name": "مكنسة سيارة HPW1200 — 1200 وات • 24 لتر",
-   "old_price": 9664,
+   "old_price": null,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/car-upholstery-cleaning-machine-24l-1200w-wet-dry-vacuum-cleaner-model-hpw1200-24/ZAF8BC639A24C5D9C6F7DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -18944,7 +18953,7 @@
    "image": "https://f.nooncdn.com/p/pzsku/ZDC78A2A077C5246DFDF9Z/45/_/1790172178/889fa51f-e472-4867-bf56-0a6170c0bd1b.jpg",
    "last_checked": "2026-12-14",
    "name": "باور بانك كيجو — أسود • 10000 مللي أمبير",
-   "old_price": 999,
+   "old_price": null,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/10000-mah-kigo-power-bank-portable-charger-simultaneous-charging-for-smartphones-tablets-gaming-devices-bluetooth-more-compact-travel-friendly-design-for-on-the-go-power-anywhere-black/N43864680A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
