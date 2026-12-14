@@ -3577,7 +3577,6 @@
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/nXboVAL",
-     "broken": true,
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
@@ -9660,14 +9659,14 @@
    "drop": false,
    "id": "grouhy-43inch-gld43sdv2-fhd",
    "image": "https://f.nooncdn.com/p/pzsku/Z7C0998A19C8950D156B8Z/45/_/1787659140/019420ef-8635-4663-a14a-f4b65a8fd333.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "جروهي 43 بوصة FHD — GLD43SDV2",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/grouhy-43-inch-fhd-smart-led-tv-frameless-with-built-in-receiver-gld43sdv2/Z7C0998A19C8950D156B8Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 9999,
      "price": 9299.0,
      "stale": false,
@@ -9727,17 +9726,17 @@
   },
   {
    "category": "screens",
-   "drop": true,
+   "drop": false,
    "id": "toshiba-43inch-43v35rp",
    "image": "https://f.nooncdn.com/p/pzsku/Z52E2AC894FF603C4A457Z/45/_/1779705137/d89d9049-8cc8-474f-867f-b470ca3a18ab.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "توشيبا 43 بوصة HD — 43V35RP",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/43-inch-hd-ready-smart-led-tv-with-vidaa-os-regza-engine-dolby-audio-43v35rp-black/N70267283V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-13",
+     "in_stock": false,
+     "last_checked": "2026-12-14",
      "old_price": 18999,
      "price": 14099.0,
      "stale": false,
@@ -9746,8 +9745,8 @@
     }
    ],
    "spec": "سمارت • نظام VIDAA • دقة HD",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 14,099 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "screens",
