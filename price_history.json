@@ -1681,6 +1681,10 @@
   {
    "date": "2026-12-13",
    "lowest": 3998.95
+  },
+  {
+   "date": "2026-12-14",
+   "lowest": 3998.95
   }
  ],
  "ariston-electric-water-heater-35l-white-rubis-pro": [
@@ -4348,6 +4352,10 @@
   },
   {
    "date": "2026-12-13",
+   "lowest": 4699
+  },
+  {
+   "date": "2026-12-14",
    "lowest": 4699
   }
  ],
@@ -15268,7 +15276,7 @@
   },
   {
    "date": "2026-12-14",
-   "lowest": 3890
+   "lowest": 3850
   }
  ],
  "virtuo-30-steam-iron-with-ceramic-soleplate-and-anti-drip-24": [
