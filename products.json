@@ -17212,14 +17212,14 @@
    "drop": true,
    "id": "vacuum-cleaner-bagless-series-4-hepa-hygienic-filter-2000-w",
    "image": "https://f.nooncdn.com/p/pzsku/ZD0A37DFCC3FFB8B3057EZ/45/_/1779704106/69df8322-c770-4bc2-9d98-f9c467c60f31.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "مكنسة كهربائية BGS21WPOW — أسود • 2000 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/vacuum-cleaner-bagless-series-4-hepa-hygienic-filter-2000-w-bgs21wpow-black/N53412006A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 12500,
      "price": 10450,
      "stale": false,
@@ -17236,14 +17236,14 @@
    "drop": true,
    "id": "vacuum-cleaner-2000-watt-series-4-bagless-hepa-hygienic-filt",
    "image": "https://f.nooncdn.com/p/pzsku/ZDF58922ECDBBDC8E733FZ/45/_/1779705788/b0a1ce56-8de6-4734-b2ea-a4c6032a13b8.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "مكنسة كهربائية BGS21WPOW — أسود • 2000 وات • 2.4 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/vacuum-cleaner-2000-watt-series-4-bagless-hepa-hygienic-filter-black-bgs21wpow-2-4-l-2000-w-bgs21wpow-black/N70115986V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 11999,
      "price": 10999,
      "stale": false,
@@ -17281,10 +17281,10 @@
   },
   {
    "category": "home",
-   "drop": true,
+   "drop": false,
    "id": "virtuo-30-steam-iron-with-ceramic-soleplate-and-anti-drip-24",
    "image": "https://f.nooncdn.com/p/pzsku/Z350FC0A6267A9FF57728Z/45/_/1779708265/3c90a970-156a-4f2f-8e5c-fbfd63c71065.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "مكواة بخار فيرتو FV2C41G0 — أزرق • 2000 وات",
    "retailers": [
     {
@@ -17292,15 +17292,16 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "price": 1589,
+     "price": 1599,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/virtuo-30-steam-iron-with-ceramic-soleplate-and-anti-drip-240-ml-2000-w-fv2c41g0-fv2c41-blue/N70192969V/p/"
+     "url": "https://www.noon.com/egypt-en/virtuo-30-steam-iron-with-ceramic-soleplate-and-anti-drip-240-ml-2000-w-fv2c41g0-fv2c41-blue/N70192969V/p/",
+     "old_price": 2500
     }
    ],
    "spec": "سيراميك • FV2C41G0",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,589 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "نون أرخص سعر حالي 1,599 جنيه"
   },
   {
    "category": "home",
