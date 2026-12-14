@@ -5719,14 +5719,14 @@
    "drop": false,
    "id": "pampers-sensitive-protect-wipes-56",
    "image": "https://f.nooncdn.com/p/pzsku/Z4F9058A8490FE66C36F9Z/45/_/1772529596/b7a7c964-33b1-4c7f-b52e-d6c1fd052a2b.jpg?width=800",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "مناديل بامبرز سينسيتيف بروتكت للأطفال — 56 منديل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/EcLzm9O",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 188,
      "stale": false,
      "store": "jumia",
@@ -5736,7 +5736,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pampers-sensitive-protect-baby-wipes-56-wipes/N70064346V/p/?o=d42bfd6a013024ab&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 251,
      "stale": false,
      "store": "noon",
@@ -5752,13 +5752,13 @@
    "drop": true,
    "id": "half-finger-gym-gloves",
    "image": "https://f.nooncdn.com/p/pzsku/Z937CF0AD9B8DFA073DEDZ/45/_/1733317432/5c0628a5-70d7-4dec-a524-eaefe18a83d7.jpg?width=800",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "قفازات جيم نصف أصبع — مانعة للانزلاق، مقاس قابل للتعديل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/Zku3sAi",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 229,
      "stale": false,
      "store": "jumia",
@@ -5781,17 +5781,17 @@
   },
   {
    "category": "sports",
-   "drop": false,
+   "drop": true,
    "id": "hand-grip-strengthener-5-60kg-counter",
    "image": "https://f.nooncdn.com/p/pzsku/Z6FED7E20A02C97E44738Z/45/_/1777972268/462c9b4d-c045-4632-a3e0-0f5e513348a0.jpg?width=800",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "مقوّي قبضة يد قابل للتعديل 5–60 كجم مع عدّاد رقمي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/fWagfJe",
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 134,
+     "last_checked": "2026-12-14",
+     "price": 126,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-adjustable-hand-grip-strengthener-with-digital-counter-560-kg-resistance-hand-finger-wrist-and-forearm-exerciser-for-strength-training-and-fitness-135461656.html"
@@ -5809,20 +5809,20 @@
    ],
    "spec": "مقوّي قبضة يد • قابل للتعديل 5–60 كجم • عدّاد رقمي • لتقوية الأصابع والمعصم والساعد",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 134 جنيه"
+   "verdict_reason": "نزل من 134 لـ 126 — وفّرت 8 جنيه"
   },
   {
    "category": "sports",
    "drop": true,
    "id": "resistance-bands-5pcs-latex",
    "image": "https://f.nooncdn.com/p/pnsku/N24042924A/45/_/1766380609/f0152956-dd34-4948-b925-329fec6b2dc3.jpg?width=800",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "طقم حبال مقاومة لاتكس — 5 قطع بمستويات مختلفة",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/nx6pyNz",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 292,
      "stale": false,
      "store": "jumia",
@@ -5849,13 +5849,13 @@
    "drop": false,
    "id": "bosch-gst-650-jigsaw",
    "image": "https://www.egtrade.me/web/image/product.product/6840/image_1024/%5B06015A8000%5D%20Bosch%20Jigsaw%2065mm%20450w%20GST%20650%20Professional?unique=aa94555",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "أركت بوش GST 650 — 450 وات، قطع خشب 65 مم",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/cc4FqiQ",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 1937,
      "stale": false,
      "store": "jumia",
@@ -5879,16 +5879,16 @@
   },
   {
    "category": "tools",
-   "drop": true,
+   "drop": false,
    "id": "total-tacsd30326-precision-screwdriver-set",
    "image": "https://f.nooncdn.com/p/v1634469728/N51381262A_1.jpg?width=800",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "طقم مفكات دقيقة توتال 32 قطعة TACSD30326 — لإصلاح الإلكترونيات والموبايل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/Fz3EiB9",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 489,
      "stale": false,
      "store": "jumia",
@@ -5898,16 +5898,16 @@
      "affiliate_url": "https://www.noon.com/egypt-en/total-32-pcs-precision-screwdriver-bit-set-tacsd30326-silver-16-8-x-15-8-x-8-8cm/N51381262A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 288.8,
+     "last_checked": "2026-12-14",
+     "price": 304,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/total-32-pcs-precision-screwdriver-bit-set-tacsd30326-silver-16-8-x-15-8-x-8-8cm/N51381262A/p/"
     }
    ],
    "spec": "طقم مفكات دقيقة توتال TACSD30326 • 32 قطعة • 30 سن (SL/PH/Torx/Hex/U/Y/Star) • يد + حامل سنون • مناسب للآيفون والآيباد",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 304 لـ 288.8 — وفّرت 15.2 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 288.8 لـ 304 — استنى نزول"
   },
   {
    "category": "tools",
