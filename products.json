@@ -4559,7 +4559,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 3025,
      "stale": false,
      "store": "jumia",
@@ -4569,7 +4569,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-ae-1300wh-1a2vdf/Z5976ABFF17FB72EF8E88Z/p/?o=f59c6a7e0b03481d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 2620,
      "stale": false,
      "store": "noon",
@@ -4578,7 +4578,8 @@
    ],
    "spec": "ديجيتال • بطارية 10 سنوات • مقاومة للماء 100 متر • 42.1 مم",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,620 جنيه"
+   "verdict_reason": "أقل سعر متاح على نون 2,620 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "watches",
@@ -4591,7 +4592,7 @@
      "affiliate_url": "https://jmia.io/XlyZHB9",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 12409,
      "stale": false,
      "store": "jumia",
@@ -4610,7 +4611,8 @@
    ],
    "spec": "جي شوك G-LIDE • بلوتوث • رسم بياني للمد والجزر وبيانات القمر • مقاومة للماء 200 متر • 46 مم",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 12,409 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 12,409 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "watches",
@@ -4622,7 +4624,7 @@
     {
      "affiliate_url": "https://jmia.io/ZXpgqrE",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 4300,
      "stale": false,
      "store": "jumia",
@@ -4640,7 +4642,8 @@
    ],
    "spec": "أنالوج-ديجيتال • تيليميمو 30 • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.8 مم",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 4,300 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 4,300 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "watches",
@@ -4653,7 +4656,7 @@
      "affiliate_url": "https://jmia.io/MwDVr1v",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 1975,
      "stale": false,
      "store": "jumia",
@@ -4672,7 +4675,8 @@
    ],
    "spec": "ديجيتال • بطارية 7 سنوات • مقاومة للماء 50 متر • 41.2 مم",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,975 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 1,975 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "watches",
@@ -4715,7 +4719,7 @@
     {
      "affiliate_url": "https://jmia.io/Q4w1tG5",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 2175,
      "stale": false,
      "store": "jumia",
@@ -4725,7 +4729,7 @@
      "affiliate_url": "https://www.noon.com:443/egypt-en/men-s-watch/N44260489A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 2175,
      "stale": false,
      "store": "noon",
@@ -4734,7 +4738,8 @@
    ],
    "spec": "ديجيتال • بطارية 7 سنوات • مقاومة للماء 50 متر • 48 مم",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على جوميا 2,175 جنيه."
+   "verdict_reason": "أقل سعر متاح على جوميا 2,175 جنيه.",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "beauty",
