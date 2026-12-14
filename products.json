@@ -6093,7 +6093,7 @@
    "drop": true,
    "id": "bipow-2-power-bank-20000mah-20w",
    "image": "https://f.nooncdn.com/p/pzsku/Z855E5C21171AE0AF6B2CZ/45/_/1792433077/b74a2fe7-d9dd-4318-b7d9-8e194a38c89e.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "باور بانك بايبو 2 — 20000 مللي أمبير 20 وات بشاشة LED وكابل USB-C مدمج (أسود)",
    "old_price": 1700,
    "retailers": [
@@ -6117,7 +6117,7 @@
    "drop": false,
    "id": "samsung-galaxy-a17-4g-4gb-128gb-gray",
    "image": "https://f.nooncdn.com/p/pzsku/Z7101B8F305CC698C10C8Z/45/_/1772091394/d04c745d-d85d-497d-b61a-0809345e7c26.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "سامسونج جالاكسي A17 (4G) — 4 جيجا رام + 128 جيجا — رمادي",
    "retailers": [
     {
@@ -6140,7 +6140,7 @@
    "drop": false,
    "id": "samsung-galaxy-a17-4g-8gb-256gb-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z4E5E81E4C7642DCF7DB2Z/45/_/1772091394/55f601c7-2308-461c-b9ec-92e2330db756.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "سامسونج جالاكسي A17 (4G) — 8 جيجا رام + 256 جيجا — أزرق فاتح",
    "old_price": 18888,
    "retailers": [
@@ -6164,7 +6164,7 @@
    "drop": false,
    "id": "samsung-galaxy-a17-4g-8gb-256gb-gray",
    "image": "https://f.nooncdn.com/p/pzsku/ZDCCD849DD0EE53D33027Z/45/_/1774535657/e99b181e-6424-412c-9119-7a835125c506.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "سامسونج جالاكسي A17 (4G) — 8 جيجا رام + 256 جيجا — رمادي",
    "old_price": 18888,
    "retailers": [
@@ -6185,10 +6185,10 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "samsung-galaxy-a17-4g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZC23004F18866BE534A7CZ/45/_/1772091159/8bc2da34-2ffd-41e2-95d5-07bf76987f9b.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "سامسونج جالاكسي A17 (4G) — 8 جيجا رام + 256 جيجا — أسود",
    "old_price": 18888,
    "retailers": [
@@ -6196,8 +6196,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-black-8gb-ram-256gb-middle-east-version/N70214277V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 16699.0,
+     "last_checked": "2026-12-14",
+     "price": 16690,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-black-8gb-ram-256gb-middle-east-version/N70214277V/p/"
@@ -6205,14 +6205,14 @@
    ],
    "spec": "شريحتين • 4G • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 16,699 جنيه."
+   "verdict_reason": "نزل من 16,699 لـ 16,690 — وفّرت 9 جنيه"
   },
   {
    "category": "phones",
    "drop": false,
    "id": "samsung-galaxy-a17-5g-8gb-256gb-gray",
    "image": "https://f.nooncdn.com/p/pzsku/Z020A2AE6891C6407D3EAZ/45/_/1790066543/b772b854-497d-4d2c-8dd0-1ccddbc39244.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "سامسونج جالاكسي A17 (5G) — 8 جيجا رام + 256 جيجا — رمادي",
    "old_price": 20999,
    "retailers": [
