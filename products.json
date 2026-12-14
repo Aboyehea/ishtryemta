@@ -18024,33 +18024,34 @@
   },
   {
    "category": "kitchen",
-   "drop": true,
+   "drop": false,
    "id": "hmp30aowh-hand-mixer-450-w-hmp30-a0si-silver",
    "image": "https://f.nooncdn.com/p/pzsku/ZB949DCA1D08AD9851FABZ/45/_/1778748347/0004e1e3-0a95-4ab5-b6e8-442a7e9cb37f.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "مضرب يد كهربائي HMP30.A0SI — فضي • 450 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/hmp30aowh-hand-mixer-450-w-hmp30-a0si-silver/N50629741A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 2075.65,
+     "last_checked": "2026-12-14",
+     "price": 2099,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/hmp30aowh-hand-mixer-450-w-hmp30-a0si-silver/N50629741A/p/"
+     "url": "https://www.noon.com/egypt-en/hmp30aowh-hand-mixer-450-w-hmp30-a0si-silver/N50629741A/p/",
+     "old_price": 3000
     }
    ],
    "spec": "HMP30.A0SI",
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,076 لـ 2,075.65 — وفّرت 0.35 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 2,099 جنيه"
   },
   {
    "category": "kitchen",
    "drop": false,
    "id": "hand-mixer-electric-whisk-with-5-speeds-turbo-button-twin-st",
    "image": "https://f.nooncdn.com/p/pzsku/ZEDD22015DE3CE997374BZ/45/_/1778748209/ce358416-9bfd-44bb-aba1-28d794bf0555.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "مضرب يد كهربائي — أبيض • 450 وات • 5 سرعات",
    "old_price": 3843,
    "retailers": [
@@ -18075,14 +18076,14 @@
    "drop": false,
    "id": "genuine-blender-with-grinder-and-grater-1-5-l-400-w-lm2428eg",
    "image": "https://f.nooncdn.com/p/pzsku/ZBAE8396A876293F19F43Z/45/_/1778233240/775aa28e-cf90-4da3-9143-f961c38bb9ed.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "خلاط LM2428EG — أسود • 400 وات • 1.5 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/genuine-blender-with-grinder-and-grater-1-5-l-400-w-lm2428eg-black/N36625139A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 1499,
      "stale": false,
      "store": "noon",
@@ -18098,14 +18099,14 @@
    "drop": false,
    "id": "blender-with-mill-2-l-500-w-blp16-150bk-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZE19C5FBB79A44DB75836Z/45/_/1778747883/84716147-ce0e-46c7-bef4-488968123cd8.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "خلاط BLP16.150BK — أسود • 500 وات • 2 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/blender-with-mill-2-l-500-w-blp16-150bk-black/N70080654V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 1868.3,
      "stale": false,
      "store": "noon",
@@ -18121,7 +18122,7 @@
    "drop": false,
    "id": "kenwood-blp16-360bk-blender-500w-2l-blender-jar-grinder-mill",
    "image": "https://f.nooncdn.com/p/pzsku/ZD7FA8C81CBECEF42BB96Z/45/_/1778748302/547dd1e9-f9ab-40da-8e57-1bc3a8b0210a.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "خلاط كينوود BLP16.360BK — أسود • 500 وات • 2 لتر • 2 سرعات",
    "retailers": [
     {
@@ -18145,7 +18146,7 @@
    "drop": false,
    "id": "blender-ice-crush-function-multi-mill-grinder-chopper-2-spee",
    "image": "https://f.nooncdn.com/p/pzsku/Z4FC36AB1998E244993A4Z/45/_/1778748052/fc668db6-510f-43b0-9bd2-3bf7ef058dcf.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "خلاط BLP15.360WH — أبيض • 500 وات • 2 لتر • 2 سرعات",
    "old_price": 4299,
    "retailers": [
@@ -18153,7 +18154,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/blender-ice-crush-function-multi-mill-grinder-chopper-2-speeds-2-l-500-w-blp15-360wh-white/N41582174A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 4299,
      "price": 3249,
      "stale": false,
