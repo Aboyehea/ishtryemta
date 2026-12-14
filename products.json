@@ -698,85 +698,90 @@
   },
   {
    "category": "heaters",
-   "drop": false,
+   "drop": true,
    "id": "olympic-heater-mech",
    "image": "https://egy.homzmart.net/catalog/product/r/t/rt-175236.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "سخان أوليمبيك هيرو — كهرباء 50 لتر، OYE05061WN",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/2EjZ0dn",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 4899,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/olympic-electric-mechanical-water-heater-hero-50l-oye05061wn-39067424.html"
+     "url": "https://www.jumia.com.eg/ar/olympic-electric-mechanical-water-heater-hero-50l-oye05061wn-39067424.html",
+     "old_price": 5000
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/olympic-hero-50-l-electric-water-heater-oye05061wn-945105411/ZCB9158241D435AC328CCZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 4699,
+     "last_checked": "2026-12-15",
+     "price": 4241.35,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/olympic-hero-50-l-electric-water-heater-oye05061wn-945105411/ZCB9158241D435AC328CCZ/p/"
+     "url": "https://www.noon.com/egypt-en/olympic-hero-50-l-electric-water-heater-oye05061wn-945105411/ZCB9158241D435AC328CCZ/p/",
+     "old_price": 4699
     },
     {
      "affiliate_url": null,
-     "in_stock": false,
-     "last_checked": "2026-12-14",
-     "price": 4249,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "price": 3939,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/ar/el1094896wit-1"
+     "url": "https://www.raneen.com/ar/el1094896wit-1",
+     "old_price": 3999
     }
    ],
    "spec": "ميكانيكي • 1500 وات • أبيض",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 4,699 جنيه"
+   "verdict_reason": "نزل من 4,699 لـ 4,241.35 جنيه على نون — وفّرت 457.65 جنيه"
   },
   {
    "category": "heaters",
    "drop": false,
    "id": "olympic-heater-turbo",
    "image": "https://zanussiegypt.myshopify.com/cdn/shop/products/TURBO2_1.png?v=1655638928&width=1445",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "سخان أوليمبيك هيرو توربو — ديجيتال 50 لتر، 945105437",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/GGbYAes",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 4950,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/olympec-sakhan-miah-kahrabayiy-dijital-hiru-tirbu-50-38-5000-hero-turbo-50-digital-electric-water-heater-133915272.html"
+     "url": "https://www.jumia.com.eg/ar/olympec-sakhan-miah-kahrabayiy-dijital-hiru-tirbu-50-38-5000-hero-turbo-50-digital-electric-water-heater-133915272.html",
+     "old_price": null
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/olympic-electric-hero-turbo-digital-electric-water-heater-50-liters-white-945105437/Z431F3AB03709D9DE5B84Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 4799,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/olympic-electric-hero-turbo-digital-electric-water-heater-50-liters-white-945105437/Z431F3AB03709D9DE5B84Z/p/"
+     "url": "https://www.noon.com/egypt-en/olympic-electric-hero-turbo-digital-electric-water-heater-50-liters-white-945105437/Z431F3AB03709D9DE5B84Z/p/",
+     "old_price": null
     }
    ],
    "spec": "شاشة رقمية • 1500 وات • تسخين سريع",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر حالي 4,799 على نون"
+   "verdict_reason": "نون أرخص سعر حالي 4,799 جنيه"
   },
   {
    "category": "screens",
    "drop": false,
    "id": "samsung-tv-43",
    "image": "https://checkpriceof.co.ke/storage/products/R5WCuSdrBIGAOhM4tRm7wCsNTETjy1th.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "شاشة سامسونج 43 بوصة — Full HD سمارت، UA43F6000",
    "retailers": [
     {
@@ -792,7 +797,7 @@
      "affiliate_url": "https://jmia.io/HQUt4ju",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 14999.0,
      "stale": true,
      "store": "jumia",
@@ -802,7 +807,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/43-inch-smart-tv-fhd-ua43f6000-hdr-ots-lite-sound-wifi-60hz-tizen-os-adaptive-sound-knox-security-model-2025-ua43f6000f-ua43f6000fuxsa-black/N70166003V/p/?o=cc619f882866308b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 32500,
      "price": 15299,
      "stale": false,
@@ -816,19 +821,19 @@
   },
   {
    "category": "screens",
-   "drop": false,
+   "drop": true,
    "id": "panasonic-vacuum",
    "image": "https://api-rayashop.freetls.fastly.net/media/catalog/product/cache/4e49ac3a70c0b98a165f3fa6633ffee1/p/a/panasonic-vacuum-cleaner-canister-2000w_2_1.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "مكنسة باناسونيك — 2000 وات، MC-CG713",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/vacuum-cleaner-2000w-6-0-l-2000-0-w-mc-cg713-red-black-silver/N20710821A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "old_price": 13698,
-     "price": 9738,
+     "last_checked": "2026-12-15",
+     "old_price": null,
+     "price": 8960.35,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/vacuum-cleaner-2000w-6-0-l-2000-0-w-mc-cg713-red-black-silver/N20710821A/p/"
@@ -837,7 +842,7 @@
      "affiliate_url": "https://jmia.io/v9lq9fH",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 9999,
      "price": 9499,
      "stale": false,
@@ -855,41 +860,43 @@
     }
    ],
    "spec": "بكيس غبار 6 لتر • فلتر HEPA • أنبوب تلسكوبي",
-   "verdict": "wait",
-   "verdict_reason": "جوميا أرخص سعر حالي 9,499 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 9,499 لـ 8,960.35 جنيه على نون — وفّرت 538.65 جنيه"
   },
   {
    "category": "watches",
-   "drop": false,
+   "drop": true,
    "id": "casio-f-91w-1dg",
    "image": "https://cdn.shopify.com/s/files/1/0574/1992/3648/products/F91W-1_large_890092d6-dc00-436d-90bc-fa8446986e06.png?v=1650245019",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ساعة كاسيو F-91W-1DG — رقمية كلاسيكية مقاومة للماء",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/men-water-resistant-digital-watch-f-91w-1dg-black/N11816053A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 1595,
+     "last_checked": "2026-12-15",
+     "price": 1198.95,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/men-water-resistant-digital-watch-f-91w-1dg-black/N11816053A/p/"
+     "url": "https://www.noon.com/egypt-ar/men-water-resistant-digital-watch-f-91w-1dg-black/N11816053A/p/",
+     "old_price": null
     },
     {
      "affiliate_url": "https://jmia.io/RN58Hnx",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 1595,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/casio-vintage-unisex-watch-f-91w-1dg.-134057213.html"
+     "url": "https://www.jumia.com.eg/ar/casio-vintage-unisex-watch-f-91w-1dg.-134057213.html",
+     "old_price": null
     }
    ],
    "spec": "كوارتز • حزام راتنج • مقاومة للماء • كيس 38.2 مم",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 1,196.95 لـ 1,595 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,595 لـ 1,198.95 جنيه على نون — وفّرت 396.05 جنيه"
   },
   {
    "category": "watches",
