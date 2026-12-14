@@ -18453,33 +18453,33 @@
   },
   {
    "category": "kitchen",
-   "drop": true,
+   "drop": false,
    "id": "kettle-stainless-steel-auto-shut-off-removable-mesh-filter-1",
    "image": "https://f.nooncdn.com/p/pzsku/ZB11E1C06ADE6AE321D01Z/45/_/1778748094/aed4aba0-518c-4049-bf85-903c565951df.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "غلاية ZJM10.000SS — فضي • 2200 وات • 1.7 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/kettle-stainless-steel-auto-shut-off-removable-mesh-filter-1-7-l-2200-w-zjm10-000ss-silver/N41651499A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 1812.25,
+     "last_checked": "2026-12-14",
+     "price": 1963.3,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/kettle-stainless-steel-auto-shut-off-removable-mesh-filter-1-7-l-2200-w-zjm10-000ss-silver/N41651499A/p/"
     }
    ],
    "spec": "ستانلس ستيل • ZJM10.000SS",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 1,945.35 لـ 1,812.25 — وفّرت 133.1 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 1,812.25 لـ 1,963.30 — استنى نزول"
   },
   {
    "category": "kitchen",
    "drop": false,
    "id": "stainless-steel-cordless-electric-kettle-with-auto-shut-off",
    "image": "https://f.nooncdn.com/p/pzsku/ZC710D9C5C1E2651B3612Z/45/_/1778748323/a294c3cb-f53b-44d0-92c6-f27bd931cafa.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "غلاية ZJM10.000SS — أسود • 2200 وات • 1.7 لتر",
    "old_price": 1998.96,
    "retailers": [
@@ -18504,14 +18504,14 @@
    "drop": false,
    "id": "metal-kettle-1-7-l-2200-w-zjm10-silver-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZB5ECA05CB88057EAFE55Z/45/_/1778748162/6a892687-dcaf-436e-ae2a-86fa279300be.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "غلاية ZJM10 — أسود • 2200 وات • 1.7 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/metal-kettle-1-7-l-2200-w-zjm10-silver-black/N40874227A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 1969.4,
      "stale": false,
      "store": "noon",
@@ -18527,7 +18527,7 @@
    "drop": false,
    "id": "electric-kettle-1-7-l-2200-w-zjm01-a0bk-stainless-steel",
    "image": "https://f.nooncdn.com/p/pzsku/ZBB0C78B8D4A263B410B4Z/45/_/1778748090/a46157d8-568a-476d-95e2-c83af432c63a.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "غلاية ZJM01.A0BK — 2200 وات • 1.7 لتر",
    "old_price": 2858,
    "retailers": [
