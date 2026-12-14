@@ -942,14 +942,14 @@
    "drop": false,
    "id": "adidas-runfalcon-6",
    "image": "https://f.nooncdn.com/p/pzsku/ZDF613B613056458FC501Z/45/_/1791710294/11b8dc3b-9fee-4129-a120-5973f16b2011.jpg?width=800",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "حذاء أديداس Runfalcon 6 — جري",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/runfalcon-6-shoes/ZDF613B613056458FC501Z/p/?o=c8098c39c96aa83c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 5499,
      "price": 3730,
      "stale": false,
@@ -960,11 +960,12 @@
      "affiliate_url": "https://jmia.io/U882uO2",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 3459,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/adidas-runfalcon-6-shoes-135148900.html"
+     "url": "https://www.jumia.com.eg/ar/adidas-runfalcon-6-shoes-135148900.html",
+     "old_price": 5499
     }
    ],
    "spec": "Cloudfoam • خامة نسيج/صناعي • مقاس عادي",
@@ -976,14 +977,14 @@
    "drop": false,
    "id": "adidas-lite-racer-4-0",
    "image": "https://f.nooncdn.com/p/pzsku/ZEC60956632E567EDF845Z/45/_/1784137614/e1c964c0-6121-42a5-b9dd-68d34ee8edbc.jpg?width=800",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "حذاء أديداس Lite Racer 4.0 — جري",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/Z3B8PUR",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 2439,
      "stale": false,
      "store": "jumia",
@@ -993,9 +994,9 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/lite-racer-4-0/ZEC60956632E567EDF845Z/p/?o=d3bdf2efbbc3e06e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 4199,
-     "price": 2445,
+     "price": 2446,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/lite-racer-4-0/ZEC60956632E567EDF845Z/p/?o=d3bdf2efbbc3e06e"
@@ -1007,17 +1008,17 @@
   },
   {
    "category": "shoes",
-   "drop": true,
+   "drop": false,
    "id": "adidas-galaxy-7",
    "image": "https://f.nooncdn.com/p/pzsku/ZF74997778F5FE7452071Z/45/_/1771830040/e6e20421-4280-4250-8629-9bf313951317.jpg?width=800",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "حذاء أديداس Galaxy 7 — جري",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/8SUbIUW",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 4599,
      "price": 2833,
      "stale": false,
@@ -1028,31 +1029,31 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-7-running-shoes/ZF74997778F5FE7452071Z/p/?o=b4443d81d7a7e26b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 4199,
-     "price": 2232,
+     "price": 3324,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-7-running-shoes/ZF74997778F5FE7452071Z/p/?o=b4443d81d7a7e26b"
     }
    ],
    "spec": "Cloudfoam • خامة نسيج • وزن 319 جم • أكواد موديل مختلفة حسب المتجر (ID8757 على جوميا / JP6593 على نون)",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 3,324 لـ 2,232 — وفّرت 1,092 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 2,232 لـ 2,833 — استنى نزول"
   },
   {
    "category": "beauty",
    "drop": false,
    "id": "garnier-fast-bright-vitamin-c-serum-30ml",
    "image": "https://ckd.ae/cdn/shop/files/GarnierSkinActiveFastBright30xVitaminCFaceSerum-30ml1.png?v=1716987964&width=1946",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "سيروم غارنييه فاست برايت 30 ضعف فيتامين سي مضاد للبقع الداكنة",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/qUfgeyP",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 418,
      "stale": false,
      "store": "jumia",
@@ -1076,19 +1077,18 @@
   },
   {
    "category": "beauty",
-   "drop": true,
+   "drop": false,
    "id": "cerave-foaming-cleanser-236ml",
    "image": "https://welzo.com/cdn/shop/files/pk7a4bVHT8sEEaOZRXTaAAM0kOqL69RYiduNBjze.png?v=1767011966",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "غسول سيرافي الرغوي للبشرة العادية إلى الدهنية مع حمض الهيالورونيك",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/~cerave/foaming-cleanser-for-normal-to-oily-skin-with-hyaluronic-acid-236ml/N47570894A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "old_price": 620,
-     "price": 468.05,
+     "last_checked": "2026-12-14",
+     "price": 613.2,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/~cerave/foaming-cleanser-for-normal-to-oily-skin-with-hyaluronic-acid-236ml/N47570894A/p/"
@@ -1097,7 +1097,7 @@
      "affiliate_url": "https://jmia.io/SQwhgdv",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 600,
      "stale": false,
      "store": "jumia",
@@ -1105,22 +1105,22 @@
     }
    ],
    "spec": "236 مل",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 553.49 لـ 468.05 — وفّرت 85.44 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 468.05 لـ 600 — استنى نزول"
   },
   {
    "category": "beauty",
    "drop": false,
    "id": "maybelline-lash-sensational-sky-high-mascara",
    "image": "https://cdn.sanity.io/images/3mivngsc/production/08a21ebbd560a6281060d0ee08627fd10462fc5f-896x1052.png?w=896&auto=format",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "ماسكارا مايبلين نيويورك لاش سنسيشينال سكاي هاي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/N52474852A/p/?o=be0e7a261fa5623e&shareId=_removed_&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 588,
      "price": 505,
      "stale": false,
@@ -1131,7 +1131,7 @@
      "affiliate_url": "https://jmia.io/Qa3R5cD",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 500,
      "stale": false,
      "store": "jumia",
