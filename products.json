@@ -8985,14 +8985,14 @@
    "drop": true,
    "id": "asus-rog-strix-g16-g614pm-ryzen-9-8940hx-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z6E93B89A53EDBB0564BEZ/45/_/1788264877/014d1f0e-a1d9-49d2-92c7-5252de5db2c1.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "أسوس لابتوب جيمنج روج ستريكس G16 G614PM — Ryzen 9-8940HX • 16GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/laptop-asus-rog-strix-g16-g614pm-ts659w-cpu-r9-8940hx-ram-ddr5-16gb-hd-512gb-nvme-m-2-ssd-vga-rtx-5060-8gb-gddr7-16-inch-2-5k-2560-x-1600-wqxga-3ms-300hz-backlit-chiclet-keyboard-1-zone-rgb-with-copilot-key-rog-backpack-win-90nr0kw7-m00cz0-eclipse-gr/N70431674V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 113999,
      "stale": false,
      "store": "noon",
@@ -9028,26 +9028,26 @@
   },
   {
    "category": "screens",
-   "drop": false,
+   "drop": true,
    "id": "samsung-43inch-ua43f6000fuxeg-fhd",
    "image": "https://f.nooncdn.com/p/pzsku/ZA4D9FCED7C610FCBEE0CZ/45/_/1772180604/7bcd76e2-5db6-4a89-b7a6-7ed642d51f85.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "سامسونج 43 بوصة FHD — UA43F6000FUXEG (2025)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/43-full-hd-smart-led-tv-hdr-purcolor-ots-lite-sound-samsung-knox-security-tizen-os-2025-ua43f6000fuxeg-ua43f6000fuxeg-black/N70215105V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 15140,
+     "last_checked": "2026-12-14",
+     "price": 15090,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/43-full-hd-smart-led-tv-hdr-purcolor-ots-lite-sound-samsung-knox-security-tizen-os-2025-ua43f6000fuxeg-ua43f6000fuxeg-black/N70215105V/p/"
     }
    ],
    "spec": "سمارت • نظام Tizen • دقة FHD • HDR",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 14,575.75 لـ 15,140 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 15,140 لـ 15,090 — وفّرت 50 جنيه"
   },
   {
    "category": "screens",
@@ -9060,8 +9060,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/samsung-43-inch-crystal-uhd-u8000h-4k-smart-tv-2026-international-version-with-samsung-vision-ai-companion-crystal-processor-4k-hdr10-motion-xcelerator-tizen-os-43u8000h-black/N70431023V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 17684.0,
+     "last_checked": "2026-12-14",
+     "price": 17684,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/samsung-43-inch-crystal-uhd-u8000h-4k-smart-tv-2026-international-version-with-samsung-vision-ai-companion-crystal-processor-4k-hdr10-motion-xcelerator-tizen-os-43u8000h-black/N70431023V/p/"
@@ -9069,7 +9069,8 @@
    ],
    "spec": "سمارت • نظام Tizen • دقة 4K • HDR",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 17,684 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 17,684 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "screens",
@@ -9082,7 +9083,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/50-inch-u8000f-crystal-uhd-4k-smart-tv-2025-model-with-tizen-os-crystal-processor-4k-hdr-knox-security-metalstream-design-50u8000f-black/N72128632V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 20768.0,
      "stale": false,
      "store": "noon",
@@ -9091,7 +9092,8 @@
    ],
    "spec": "سمارت • نظام Tizen • دقة 4K • HDR",
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "screens",
