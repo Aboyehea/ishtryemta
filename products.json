@@ -21484,7 +21484,7 @@
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "xiaomi-redmi-17-5g-6gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z5492CE8F6E5DABFD0D9DZ/45/_/1789654807/82b0cebb-201a-44f0-b81c-26f8a521bae6.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -21495,7 +21495,7 @@
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 16500,
-     "price": 13999,
+     "price": 14388,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-17-dual-sim-5g-6gb-256gb-black-135175152.html"
@@ -21506,7 +21506,7 @@
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 17199,
-     "price": 14555,
+     "price": 15154,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-black-middle-east-version/N70437687V/p/?o=ac9190e4b6f14cec"
@@ -21514,7 +21514,7 @@
    ],
    "spec": "شاشة 6.9 بوصة IPS LCD 120Hz • معالج Snapdragon 4 Gen 5 • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير شحن 45 وات • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 13,999 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "جوميا أرخص سعر حالي 14,388 جنيه"
   },
   {
    "category": "phones",
@@ -21529,8 +21529,8 @@
      "deep_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "old_price": 14000,
-     "price": 12939,
+     "old_price": 15345.6,
+     "price": 12788,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/samsung-galaxy-a08-dual-sim-4g-6gb-128gb-silver-135410136.html?seller_product=1"
@@ -21541,7 +21541,7 @@
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 15199,
-     "price": 12730,
+     "price": 12900,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-a08-dual-sim-silver-6gb-ram-128gb-4g-middle-east-version/N70438870V/p/?o=c8b039f5b27dd60d"
@@ -21549,11 +21549,11 @@
    ],
    "spec": "شاشة 6.7 بوصة PLS LCD 90Hz • معالج Helio G99 • كاميرا 50 ميجابكسل • بطارية 6000 مللي أمبير شحن 25 وات • مقاومة IP64 • أندرويد 17",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 12,730 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 12,900 جنيه"
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "vivo-y31d-4g-8gb-128gb-gold",
    "image": "https://f.nooncdn.com/p/pzsku/ZF273D0FF06AC6FE9B175Z/45/_/1779094878/9a9f7f58-3ab0-4029-843c-1942ef38b4f9.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -21563,8 +21563,8 @@
      "affiliate_url": "https://jmia.io/zW5sKSG",
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "old_price": 18167,
-     "price": 15139,
+     "old_price": 18542.4,
+     "price": 15452,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/vivo-y31d-dual-sim-4g-8gb-128gb-gold-135241132.html"
@@ -21582,7 +21582,7 @@
    ],
    "spec": "شاشة 6.75 بوصة IPS LCD 120Hz • معالج Snapdragon 6s 4G Gen 2 • كاميرا 50 ميجابكسل • بطارية 7200 مللي أمبير شحن 44 وات • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 15,139 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "جوميا أرخص سعر حالي 15,452 جنيه"
   },
   {
    "category": "phones",
@@ -21607,7 +21607,7 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "price": 82499.95,
+     "price": 82315.15,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-s26-ultra-dual-sim-black-12gb-ram-512gb-5g-middle-east-version/N70283859V/p/?o=db68190f929f1a0b"
@@ -21619,7 +21619,7 @@
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "honor-600-lite-5g-8gb-128gb-desert-gold",
    "image": "https://f.nooncdn.com/p/pzsku/Z91E8E14738B9B3301E3AZ/45/_/1780572625/709d19bd-0497-402b-b6b5-6d9c11ac3398.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -21629,8 +21629,8 @@
      "affiliate_url": "https://jmia.io/nemcTqM",
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "old_price": 22807,
-     "price": 19006,
+     "old_price": 24186,
+     "price": 20155,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/600-lite-dual-sim-5g-8gb-128gb-desert-gold-honor-mpg3974937.html"
@@ -21640,19 +21640,19 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "price": 19699,
+     "price": 20200,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/600-lite-dual-sim-5g-desert-gold-8gb-ram-128gb-middle-east-version/N70314490V/p/?o=b61752d71dee4b0c"
     }
    ],
    "spec": "شاشة 6.6 بوصة AMOLED 120Hz • معالج Dimensity 7100 Elite • كاميرا 108+5 ميجابكسل • بطارية 6520 مللي أمبير شحن 45 وات • مقاومة IP66 • أندرويد 16",
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 19,006 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "جوميا أرخص سعر حالي 20,155 جنيه — السعر طلع، استنى نزول"
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "honor-600-5g-8gb-256gb-golden-white",
    "image": "https://f.nooncdn.com/p/pzsku/Z639B99F19D5079029B9AZ/45/_/1780572530/b4616452-0e16-43b8-a5ac-c6c0fbd657c6.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -21663,8 +21663,8 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "old_price": 28299,
-     "price": 27777,
+     "old_price": 34468.8,
+     "price": 28724,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/600-dual-sim-5g-8gb-256gb-golden-white-honor-mpg3968701.html"
@@ -21674,7 +21674,7 @@
      "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "price": 29699.95,
+     "price": 29821.55,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-golden-white-middle-east-version/N70350059V/p/?o=b5c16478dc80f73e"
@@ -21682,7 +21682,7 @@
    ],
    "spec": "شاشة 6.57 بوصة AMOLED 120Hz • معالج Snapdragon 7 Gen 4 • كاميرا 200+12 ميجابكسل OIS • بطارية 7000 مللي أمبير شحن 80 وات • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 27,777 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "جوميا أرخص سعر حالي 28,724 جنيه"
   },
   {
    "category": "phones",
