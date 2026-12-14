@@ -18622,7 +18622,7 @@
   },
   {
    "category": "power-banks",
-   "drop": true,
+   "drop": false,
    "id": "20000-mah-kigo-power-bank-portable-charger-simultaneous-char",
    "image": "https://f.nooncdn.com/p/pzsku/Z4A5F7432405D4F710C9EZ/45/_/1790172174/4e5ceb8a-3529-4096-8b76-13ce818452d6.jpg",
    "last_checked": "2026-12-14",
@@ -18634,19 +18634,20 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "price": 666,
+     "price": 899,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/20000-mah-kigo-power-bank-portable-charger-simultaneous-charging-for-smartphones-tablets-gaming-devices-bluetooth-more-compact-travel-friendly-design-for-on-the-go-power-anywhere-black/N43864681A/p/"
+     "url": "https://www.noon.com/egypt-en/20000-mah-kigo-power-bank-portable-charger-simultaneous-charging-for-smartphones-tablets-gaming-devices-bluetooth-more-compact-travel-friendly-design-for-on-the-go-power-anywhere-black/N43864681A/p/",
+     "old_price": 1999
     }
    ],
    "spec": "شحن محمول",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 666 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 666 لـ 899 على نون — استنى نزول"
   },
   {
    "category": "power-banks",
-   "drop": false,
+   "drop": true,
    "id": "20000-mah-ugreen-20000mah-20w-two-way-fast-charging-power-ba",
    "image": "https://f.nooncdn.com/p/pzsku/Z7649B4AB7D841D462C5EZ/45/1761032871/9a91e757-f210-408e-a91c-b157981c15c8.jpg",
    "last_checked": "2026-12-14",
@@ -18659,19 +18660,19 @@
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 1899,
-     "price": 1199,
+     "price": 1175,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/20000-mah-ugreen-20000mah-20w-two-way-fast-charging-power-bank-grey/N70133647V/p/"
     }
    ],
    "spec": "شحن محمول",
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 1,199 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,199 لـ 1,175 على نون — وفّرت 24 جنيه"
   },
   {
    "category": "power-banks",
-   "drop": true,
+   "drop": false,
    "id": "20000-mah-power-bank-30w-2type-c-1-usb-a-battery-pack-fast-c",
    "image": "https://f.nooncdn.com/p/pzsku/ZCB7DCC009CD86B7779E7Z/45/_/1787047523/71fbc8ca-de6d-40ac-a0ba-ffa68c9714df.jpg",
    "last_checked": "2026-12-14",
@@ -18682,15 +18683,15 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "price": 1299,
+     "price": 1599,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/20000-mah-power-bank-30w-2type-c-1-usb-a-battery-pack-fast-charging-portable-charger-safe-certificate-led-display-portable-size-compatible-with-iphone-18-pro-iphone-18-pro-max-iphone-duo-ipad-iphone-16-galaxy-s25-s24-ultra-airpods-20000mah-30w/N70193451V/p/"
     }
    ],
    "spec": "شحن محمول",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,299 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 1,299 لـ 1,599 على نون — استنى نزول"
   },
   {
    "category": "power-banks",
