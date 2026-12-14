@@ -3545,7 +3545,7 @@
     {
      "affiliate_url": "https://jmia.io/bXBR3aB",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 39199,
      "stale": false,
      "store": "jumia",
@@ -3564,7 +3564,8 @@
    ],
    "spec": "معالج Core Ultra 5-225U • رام 8GB • SSD 512GB • شاشة 15.6 بوصة FHD",
    "verdict": "buy",
-   "verdict_reason": "نزل من 40,140 لـ 39,199 — وفّرت 941 جنيه"
+   "verdict_reason": "نزل من 40,140 لـ 39,199 — وفّرت 941 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "laptops",
@@ -3578,7 +3579,7 @@
      "broken": true,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 28999,
      "stale": false,
      "store": "jumia",
@@ -3597,7 +3598,8 @@
    ],
    "spec": "معالج Core i3-1315U • رام 8GB • SSD 256GB • شاشة 15.6 بوصة FHD",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 29,288 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 29,288 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "audio",
@@ -3611,8 +3613,8 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 4229,
+     "last_checked": "2026-12-14",
+     "price": 4499,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/anker-soundcore-liberty-5-a3957h11-black-133604855.html"
@@ -3630,7 +3632,8 @@
    ],
    "spec": "إلغاء ضوضاء ANC تكيفي • صوت Dolby • 6 ميكروفونات • بطارية حتى 48 ساعة • بلوتوث 5.4",
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,450 لـ 3,325 — وفّرت 125 جنيه"
+   "verdict_reason": "نزل من 3,450 لـ 3,325 — وفّرت 125 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "audio",
@@ -3643,7 +3646,7 @@
     {
      "affiliate_url": "https://jmia.io/J7uHh4w",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 1049,
      "stale": false,
      "store": "jumia",
@@ -3662,7 +3665,8 @@
    ],
    "spec": "إلغاء ضوضاء ANC • بلوتوث 5.3 • بطارية حتى 35 ساعة • مقاومة IP54 • درايفر 13.4 مم",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,049 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 1,049 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "audio",
@@ -3675,7 +3679,7 @@
     {
      "affiliate_url": "https://jmia.io/FCQ6AFi",
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 1350,
      "stale": false,
      "store": "jumia",
@@ -3694,7 +3698,8 @@
    ],
    "spec": "إلغاء ضوضاء ANC • بطارية حتى 38 ساعة • بلوتوث 5.4 • مقاومة IP54",
    "verdict": "wait",
-   "verdict_reason": "طلع من 972 لـ 1,350 — استنى لحد ما ينزل تاني"
+   "verdict_reason": "طلع من 972 لـ 1,350 — استنى لحد ما ينزل تاني",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "audio",
@@ -3708,7 +3713,7 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 5115,
      "stale": false,
      "store": "jumia",
@@ -3727,7 +3732,8 @@
    ],
    "spec": "قدرة 30 واط • مقاومة IP67 • بطارية 12 ساعة • بلوتوث 5.1",
    "verdict": "wait",
-   "verdict_reason": "طلع من 4,222 لـ 4,472 — استنى لحد ما ينزل تاني"
+   "verdict_reason": "طلع من 4,222 لـ 4,472 — استنى لحد ما ينزل تاني",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "audio",
