@@ -1761,7 +1761,7 @@
      "affiliate_url": "https://jmia.io/fQLkp4n",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 2945,
      "stale": false,
      "store": "jumia",
@@ -1771,9 +1771,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/adjustable-chrome-dumbbell-weight-set-with-bar-link-for-weightlifting-exercises-with-carrying-bag-15kg/Z06BE7CF4AF00B26B292DZ/p/?o=fe6941bd184f5b3e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "old_price": 3700,
-     "price": 3404,
+     "last_checked": "2026-12-14",
+     "old_price": null,
+     "price": 3700,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/adjustable-chrome-dumbbell-weight-set-with-bar-link-for-weightlifting-exercises-with-carrying-bag-15kg/Z06BE7CF4AF00B26B292DZ/p/?o=fe6941bd184f5b3e"
@@ -1781,7 +1781,8 @@
    ],
    "spec": "كروم قابل للتعديل، يتحول إلى باربل، مع شنطة تخزين",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 2,945 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 2,945 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "sports",
@@ -1828,7 +1829,7 @@
      "affiliate_url": "https://jmia.io/zY8q44V",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 549.0,
      "stale": false,
      "store": "jumia",
@@ -1837,7 +1838,8 @@
    ],
    "spec": "173×61 سم، سمك 6 مم، مانعة للانزلاق، مع شنطة",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 549 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 549 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "tools",
@@ -1882,7 +1884,7 @@
     {
      "affiliate_url": "https://jmia.io/K0fGrJI",
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "price": 4400,
      "stale": false,
      "store": "jumia",
@@ -1892,7 +1894,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/bosch-gsb-16-re-13mm-chuck-drill-750w-standard-hammer-0-2600-rpm-with-carry-case/Z7F3E0EFCD9BE32ED76CFZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-12",
+     "last_checked": "2026-12-14",
      "price": 4150,
      "stale": false,
      "store": "noon",
@@ -1901,7 +1903,8 @@
    ],
    "spec": "750 واط، ظرف 13 مم، سرعة متغيرة، مع شنطة",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 4,150 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 4,150 جنيه.",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "tools",
