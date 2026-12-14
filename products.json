@@ -20035,7 +20035,7 @@
    "image": "https://eg-rv.homzmart.net/catalog/product/g/a/gasbrsa61756-2.jpg",
    "last_checked": "2026-12-14",
    "name": "قلاية بلاك أند ديكر الهوائية SAF80W-B5 — 8 لتر، 1700 وات",
-   "old_price": 7999,
+   "old_price": 6999,
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/zIuQX6q",
@@ -20045,7 +20045,8 @@
      "price": 5403,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-saf80w-b5-black-134006960.html"
+     "url": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-saf80w-b5-black-134006960.html",
+     "old_price": 6999
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/air-fryer-1700w-8l-large-capacity-digital-touch-control-7-preset-functions-adjustable-temperature-80-200-c-timer-rapid-air-convection-removable-crisper-plate-8-l-1700-w-saf80w-b5-black/N70125692V/p/?o=b460627adb77c89e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -20065,7 +20066,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "infinix-smart-20-4g-4gb-128gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZE6F099AB02861498595DZ/45/_/1779706152/1f00039e-c593-4df2-b577-1d238cbffabe.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -20076,10 +20077,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "price": 8350,
+     "price": 8299,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/infinix-smart-20-mobile-phone-with-charger-128gb4gb-shadow-black-134515918.html"
+     "url": "https://www.jumia.com.eg/infinix-smart-20-mobile-phone-with-charger-128gb4gb-shadow-black-134515918.html",
+     "old_price": 12210
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/smart-20-x6840b-smartphone-128gb-storage-4gb-ram-4g-lte-6-78-inch-hd-display-5200mah-battery-dual-camera-shadow-black/N70337021V/p/?o=e04d270365374f4d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -20094,11 +20096,12 @@
    ],
    "spec": "شاشة IPS LCD 6.78 بوصة 120Hz • معالج Helio G81 Ultimate • كاميرا 8 ميجابكسل • بطارية 5200 مللي أمبير • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 8,350 جنيه"
+   "verdict_reason": "نزل من 8,350 لـ 8,299 جنيه على جوميا — أرخص سعر حالي",
+   "old_price": 12210
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "samsung-galaxy-s25-fe-5g-8gb-512gb-white",
    "image": "https://f.nooncdn.com/p/pzsku/Z1575BB2733EF225F7ED5Z/45/_/1772091401/e00d8db0-b73b-4f16-a125-890c8981e48e.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -20122,7 +20125,7 @@
      "in_stock": true,
      "last_checked": "2026-12-14",
      "old_price": 50999,
-     "price": 43145,
+     "price": 43031,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-s25-fe-dual-sim-white-8gb-512gb-5g-middle-east-version/N70208801V/p/?o=c185c503fa9f56cb"
@@ -20130,7 +20133,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Dynamic AMOLED 2X 120Hz • معالج Exynos 2400 • كاميرا 50+8+12 ميجابكسل • بطارية 4900 مللي أمبير • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 43,118 جنيه"
+   "verdict_reason": "نزل من 43,118 لـ 43,031 جنيه على نون — أرخص سعر حالي"
   },
   {
    "category": "phones",
