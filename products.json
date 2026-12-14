@@ -8823,15 +8823,15 @@
    "drop": false,
    "id": "asus-tuf-gaming-f16-fx607vu-core-7-240h",
    "image": "https://f.nooncdn.com/p/pzsku/Z63035451ED850D6C15D0Z/45/_/1787659349/2d56da11-4543-4e88-adfb-01d5811cdf3b.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "أسوس لابتوب جيمنج تاف F16 FX607VU — Core 7-240H",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/asus-tuf-gaming-f16-fx607vu-rl167w-intel-core-7-processor-240h-2-5-ghz-nvidia-geforce-rtx-4050-laptop-gpu-16-inch-fhd-144hz-gaming-laptop-mecha-gray-mecha-gray/N70410533V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 73499.0,
+     "last_checked": "2026-12-14",
+     "price": 73499,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/asus-tuf-gaming-f16-fx607vu-rl167w-intel-core-7-processor-240h-2-5-ghz-nvidia-geforce-rtx-4050-laptop-gpu-16-inch-fhd-144hz-gaming-laptop-mecha-gray-mecha-gray/N70410533V/p/"
@@ -8915,14 +8915,14 @@
    "drop": false,
    "id": "asus-tuf-gaming-f16-fx608jmi-core-i7-14650hx-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZE5791DCDD29E2C0B9176Z/45/_/1782992374/a4fdb289-c71b-4ba0-9e88-b6cbdaf73bc2.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "أسوس لابتوب جيمنج تاف F16 FX608JMI — Core i7-14650HX • 16GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-tuf-gaming-f16-fx608jmi-tu657w-gaming-laptop-intel-core-i7-14650hx-512gb-ssd-16gb-ram-16-inch-nvidia-geforce-rtx-5060-8gb-gddr6-windows-11-english-arabic-jaeger-gray/N70384391V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 87888,
      "stale": false,
      "store": "noon",
@@ -8935,26 +8935,26 @@
   },
   {
    "category": "laptops",
-   "drop": true,
+   "drop": false,
    "id": "asus-tuf-gaming-f16-fx608jhi-core-i7-14650hx-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z38E646EE40A4EFFC21CCZ/45/_/1782992375/8421f539-7a55-4944-9010-2eb01ed03afa.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "أسوس لابتوب جيمنج تاف F16 FX608JHI — Core i7-14650HX • 16GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-tuf-gaming-f16-fx608jhi-tu657wgaming-laptop-intel-core-i7-14650hx-512gb-ssd-16gb-ram-16-inch-wuxga-ips-nvidia-geforce-rtx-5050-8gb-gddr6-windows-11-english-arabic-jaeger-gray/N70384390V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 79870,
+     "last_checked": "2026-12-14",
+     "price": 90098.94,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/upgraded-version-tuf-gaming-f16-fx608jhi-tu657wgaming-laptop-intel-core-i7-14650hx-512gb-ssd-16gb-ram-16-inch-wuxga-ips-nvidia-geforce-rtx-5050-8gb-gddr6-windows-11-english-arabic-jaeger-gray/N70384390V/p/"
     }
    ],
    "spec": "شاشة 16 بوصة • كارت RTX 5050 • 16GB رام • 512GB تخزين",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 88,000 لـ 79,870 — وفّرت 8,130 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 79,870 لـ 90,099 — استنى نزول"
   },
   {
    "category": "laptops",
