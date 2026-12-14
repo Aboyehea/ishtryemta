@@ -1571,8 +1571,8 @@
      "affiliate_url": "https://jmia.io/teFiMWG",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 855,
+     "last_checked": "2026-12-14",
+     "price": 850,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/soundcore-r50i-black-true-wireless-earbuds-with-10mm-drivers-big-bass-bluetooth-5.3-30h-playtime-ipx5-water-resistant-ai-clear-calls-2-mics-black-134548637.html"
@@ -1580,7 +1580,8 @@
    ],
    "spec": "بلوتوث 5.3، بطارية حتى 30 ساعة، مقاومة IPX5، درايفر 10 مم",
    "verdict": "buy",
-   "verdict_reason": "نزل من 814.2 لـ 803.75 — وفّرت 10.45 جنيه"
+   "verdict_reason": "نزل من 814.2 لـ 803.75 — وفّرت 10.45 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "audio",
@@ -1593,7 +1594,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-buds-6-active-wireles-earbuds-black/N70161137V/p/?o=fb7fdc0eaa85376e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 1570.25,
      "stale": false,
      "store": "noon",
@@ -1603,7 +1604,7 @@
      "affiliate_url": "https://jmia.io/JAGKg1T",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 1667,
      "stale": false,
      "store": "jumia",
@@ -1612,7 +1613,8 @@
    ],
    "spec": "بلوتوث 5.3، إلغاء ضوضاء للمكالمات، بطارية حتى 30 ساعة",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,570.25 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 1,570.25 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "audio",
@@ -1635,7 +1637,7 @@
      "affiliate_url": "https://jmia.io/ODFsRTh",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "old_price": 1800,
      "price": 1630,
      "stale": false,
@@ -1645,11 +1647,12 @@
    ],
    "spec": "إلغاء ضوضاء ANC، صوت Hi-Res LDAC، بطارية حتى 50 ساعة",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,650 لـ 1,630 — وفّرت 20 جنيه"
+   "verdict_reason": "نزل من 1,650 لـ 1,630 — وفّرت 20 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "gaming",
-   "drop": false,
+   "drop": true,
    "id": "sony-dualsense-ps5-white",
    "image": "https://media.extra.com/s/aurora/100486154_800/Sony-PS5-Dual-Sense-Wireless-Controller%2C-White?locale=en-GB,en-*,*",
    "name": "يد تحكم سوني دوال سينس لبلايستيشن 5 (أبيض)",
@@ -1658,8 +1661,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dualsense-wireless-controller-for-playstation-5-white/N40633049A/p/?o=ae1603b6a8de4f9e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 4333,
+     "last_checked": "2026-12-14",
+     "price": 4099,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/dualsense-wireless-controller-for-playstation-5-white/N40633049A/p/?o=ae1603b6a8de4f9e"
@@ -1668,7 +1671,7 @@
      "affiliate_url": "https://jmia.io/beny0Tk",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 5409.0,
      "stale": false,
      "store": "jumia",
@@ -1676,8 +1679,9 @@
     }
    ],
    "spec": "لاسلكية، اهتزاز لمسي، أزرار تكيفية، ميكروفون مدمج",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 3,935 لـ 4,333 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 4,333 لـ 4,099 — وفّرت 234 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "gaming",
@@ -1700,7 +1704,7 @@
      "affiliate_url": "https://jmia.io/rE6EyJ2",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 4354,
      "stale": false,
      "store": "jumia",
@@ -1709,7 +1713,8 @@
    ],
    "spec": "متوافقة مع Xbox Series X|S وOne وويندوز، بلوتوث",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 3,763.88 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 3,763.88 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "gaming",
@@ -1733,7 +1738,7 @@
      "broken": true,
      "deep_link_todo": true,
      "in_stock": false,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 48999,
      "stale": false,
      "store": "jumia",
@@ -1742,7 +1747,8 @@
    ],
    "spec": "تخزين 1TB، نسخة ديجيتال بدون مشغل أقراص، مع يد دوال سينس",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 50,500 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 50,500 جنيه",
+   "last_checked": "2026-12-14"
   },
   {
    "category": "sports",
