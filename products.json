@@ -7402,33 +7402,33 @@
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "realme-16-5g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z35BAA02D9CC27664584FZ/45/_/1781502890/05c65f05-e926-4dd1-96a7-dc9aedc3ceb0.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "ريلمي 16 (5G) — 8 جيجا رام + 256 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/16-dual-sim-8gb-256gb-air-black-5g-middle-east-version/N70377921V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 22475.98,
+     "last_checked": "2026-12-14",
+     "price": 23701,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/16-dual-sim-8gb-256gb-air-black-5g-middle-east-version/N70377921V/p/"
     }
    ],
    "spec": "شريحتين • 5G • أسود",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 22,826 لـ 22,475.98 — وفّرت 350.02 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 22,475.98 لـ 23,701 — استنى شوية"
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "infinix-smart-20-4g-8gb-64gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZEBAB13929B9663C33F8CZ/45/_/1779717530/b4234347-1cba-407b-b3b4-219393676196.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "إنفينكس سمارت 20 (4G) — 8 جيجا رام + 64 جيجا — أسود",
    "old_price": 10199,
    "retailers": [
@@ -7436,8 +7436,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-shadow-black-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70357054V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 7499,
+     "last_checked": "2026-12-14",
+     "price": 7775,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/smart-20-dual-sim-shadow-black-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70357054V/p/"
@@ -7445,7 +7445,7 @@
    ],
    "spec": "شريحتين • 4G • أسود",
    "verdict": "buy",
-   "verdict_reason": "نزل من 7,800 لـ 7,499 — وفّرت 301 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 7,775 جنيه"
   },
   {
    "category": "phones",
@@ -7500,7 +7500,7 @@
    "drop": false,
    "id": "infinix-smart-20-4g-8gb-128gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z729E7520951414CB94ABZ/45/_/1779722039/69451d2e-cfc0-4bc2-a7c6-267b8f460702.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "إنفينكس سمارت 20 (4G) — 8 جيجا رام + 128 جيجا — أسود",
    "old_price": 11399,
    "retailers": [
@@ -7508,8 +7508,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-shadow-black-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70357053V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 8499,
+     "last_checked": "2026-12-14",
+     "price": 8800,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/smart-20-dual-sim-shadow-black-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70357053V/p/"
@@ -7517,14 +7517,14 @@
    ],
    "spec": "شريحتين • 4G • أسود",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 8,499 جنيه."
+   "verdict_reason": "نون أرخص سعر حالي 8,800 جنيه"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "infinix-smart-20-4g-8gb-128gb-orange",
    "image": "https://f.nooncdn.com/p/pzsku/Z871F094775FDF226CC6FZ/45/_/1779714357/f21afcb5-0893-4ff9-aa63-98de5cdc73d3.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "إنفينكس سمارت 20 (4G) — 8 جيجا رام + 128 جيجا — برتقالي",
    "old_price": 11399,
    "retailers": [
@@ -7532,8 +7532,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-sunlike-orange-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70357052V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 8499,
+     "last_checked": "2026-12-14",
+     "price": 8445,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/smart-20-dual-sim-sunlike-orange-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70357052V/p/"
@@ -7541,7 +7541,7 @@
    ],
    "spec": "شريحتين • 4G • برتقالي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 8,499 جنيه."
+   "verdict_reason": "نزل من 8,499 لـ 8,445 — وفّرت 54 جنيه"
   },
   {
    "category": "phones",
