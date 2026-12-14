@@ -1743,14 +1743,14 @@
    "drop": false,
    "id": "microsoft-xbox-wireless-controller-carbon-black",
    "image": "https://media.gamestop.com/i/gamestop/11108954/Microsoft-Xbox-Series-X-Wireless-Controller-Carbon-Black",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "يد تحكم مايكروسوفت إكس بوكس اللاسلكية (أسود كربوني)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/xbox-wireless-controller-carbon-black-compatible-with-xbox-series-x-s-xbox-one-windows-pc-android-ios-carbon-black/N40754691A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 4223,
      "price": 3924.8,
      "stale": false,
@@ -1761,11 +1761,12 @@
      "affiliate_url": "https://jmia.io/rE6EyJ2",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 4354,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/xbox-series-x-s-controller-carbon-black-microsoft-mpg765612.html"
+     "url": "https://www.jumia.com.eg/xbox-series-x-s-controller-carbon-black-microsoft-mpg765612.html",
+     "old_price": null
     }
    ],
    "spec": "متوافقة مع Xbox Series X|S وOne وويندوز، بلوتوث",
@@ -1777,18 +1778,19 @@
    "drop": false,
    "id": "sony-playstation-5-slim-digital",
    "image": "https://api2.zoomit.ir/media/662f764738477a35277fc27f?w=1920&q=75",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "جهاز سوني بلايستيشن 5 سليم نسخة ديجيتال",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/?o=fef7fc20742203bb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
-     "price": 50500,
+     "last_checked": "2026-12-15",
+     "price": 50700,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/?o=fef7fc20742203bb"
+     "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/?o=fef7fc20742203bb",
+     "old_price": null
     },
     {
      "affiliate_url": null,
@@ -1797,38 +1799,39 @@
      "in_stock": false,
      "last_checked": "2026-12-14",
      "price": 48999,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/sony-playstation-5-slim-digital-edition-console-22899160.html?media_type=image"
     }
    ],
    "spec": "تخزين 1TB، نسخة ديجيتال بدون مشغل أقراص، مع يد دوال سينس",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 50,500 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 50,700 جنيه"
   },
   {
    "category": "sports",
    "drop": false,
    "id": "york-adjustable-dumbbell-15kg",
    "image": "https://m.media-amazon.com/images/I/714JiwaF0OL.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "طقم دامبل يورك قابل للتعديل 15 كجم",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/fQLkp4n",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 2945,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/york-15-kg-adjustable-chrome-dumbbell-set-with-storage-case-free-workout-gloves-ideal-for-home-strength-and-fitness-training-135204650.html"
+     "url": "https://www.jumia.com.eg/york-15-kg-adjustable-chrome-dumbbell-set-with-storage-case-free-workout-gloves-ideal-for-home-strength-and-fitness-training-135204650.html",
+     "old_price": 3300
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/adjustable-chrome-dumbbell-weight-set-with-bar-link-for-weightlifting-exercises-with-carrying-bag-15kg/Z06BE7CF4AF00B26B292DZ/p/?o=fe6941bd184f5b3e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": null,
      "price": 3700,
      "stale": false,
@@ -1852,7 +1855,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hulk-hex-dumbbell-set-solid-shiny-rubber-2-pieces-5-kg-each/Z8EFE96C2C3C039AB7224Z/p/?o=z8efe96c2c3c039ab7224z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 908,
      "price": 633,
      "stale": false,
@@ -1862,14 +1865,15 @@
    ],
    "spec": "طقم دامبل قطعتين للتمارين المنزلية وبناء العضلات",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 633 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 633 جنيه",
+   "last_checked": "2026-12-15"
   },
   {
    "category": "sports",
    "drop": false,
    "id": "yoga-mat-pvc-6mm",
    "image": "https://cdn.hypd.store/assets/img/2686premiumtpe6mmyogamatincludescarrybagpurplecatalog.jpg?height=350?height=450",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "سجادة يوغا PVC 6 مم مع شنطة حمل",
    "old_price": 800,
    "retailers": [
@@ -1877,7 +1881,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pvc-yoga-exercise-mat-with-carrying-bag-6mm-8mm-thick-x173cm-lx61cm-w-green/Z85749268B94E6A71F6DBZ/p/?o=z85749268b94e6a71f6dbz-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 800,
      "price": 549,
      "stale": false,
@@ -1888,7 +1892,7 @@
      "affiliate_url": "https://jmia.io/zY8q44V",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 800,
      "price": 549,
      "stale": false,
@@ -1898,7 +1902,7 @@
    ],
    "spec": "173×61 سم، سمك 6 مم، مانعة للانزلاق، مع شنطة",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 549 جنيه"
+   "verdict_reason": "السعر نفسه على جوميا ونون 549 جنيه."
   },
   {
    "category": "tools",
@@ -1912,17 +1916,18 @@
      "affiliate_url": "https://jmia.io/SNVjH7k",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 1870,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/bosch-gsb-570-impact-drill-570w-134338418.html"
+     "url": "https://www.jumia.com.eg/bosch-gsb-570-impact-drill-570w-134338418.html",
+     "old_price": 2300
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/bosch-gsb-570-professional-impact-drill-570-watt/Z173F3267D9DABE3C6866Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 2803,
      "price": 2634.82,
      "stale": false,
@@ -1932,7 +1937,8 @@
    ],
    "spec": "570 واط، ظرف 13 مم، وضع طرق للحفر في الخرسانة والخشب والمعدن",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,870 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 1,870 جنيه",
+   "last_checked": "2026-12-15"
   },
   {
    "category": "tools",
