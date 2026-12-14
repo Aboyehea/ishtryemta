@@ -9379,14 +9379,14 @@
    "drop": false,
    "id": "lg-55inch-55nu830b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z6A6AE43FFDBA680E8B23Z/45/_/1795760318/6c7cc488-4f33-4d71-91f5-87a7c9fe7c2f.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "إل جي 55 بوصة نانو سيل 4K — 55NU830B (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-nano-4k-uhd-ai-smart-tv-2026-nanocell-a7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-geforce-now-lg-shield-55nu830b6la-afu-black/N72642765V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 22499.0,
      "stale": false,
      "store": "noon",
@@ -9402,14 +9402,14 @@
    "drop": false,
    "id": "lg-55inch-55nu850b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/ZE420AF503D500893F812Z/45/_/1780306805/808116f7-b812-4936-ab20-b44a5644d712.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "إل جي 55 بوصة نانو سيل 4K — 55NU850B (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-nano-nu850-4k-uhd-smart-tv-2026-nano-detail-enhancer-alpha-7-ai-processor-gen9-hdr10-ai-magic-remote-55nu850b6la-black/N70370403V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 25275.0,
      "stale": false,
      "store": "noon",
@@ -9448,14 +9448,14 @@
    "drop": true,
    "id": "lg-65inch-65nu8e-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z7814254B058B254B9321Z/45/_/1791898105/f4c98c07-1575-498f-89b6-e14b428a4a90.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "إل جي 65 بوصة نانو سيل 4K — 65NU8E",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/65-inch-nano-4k-uhd-smart-tv-with-webos-65nu8e0b6la-black/N72138536V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 26750.0,
      "stale": false,
      "store": "noon",
@@ -9471,14 +9471,14 @@
    "drop": false,
    "id": "lg-75inch-75nu830b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/ZD1505C3EB96B5E8F4340Z/45/_/1792584486/81d9297b-5f8d-475b-bb11-97a158bb30c5.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "إل جي 75 بوصة نانو سيل 4K — 75NU830B (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/75-nano-4k-uhd-ai-smart-tv-2026-nanocell-a7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-geforce-now-lg-shield-75nu830b6la-afu-black/N72642767V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 36599.0,
      "stale": false,
      "store": "noon",
@@ -21159,7 +21159,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "infinix-note-60-pro-5g-12gb-256gb-mist-titanium",
    "image": "https://f.nooncdn.com/p/pzsku/ZDDE2EDE1D1361A0D0EE4Z/45/_/1779705194/31885119-40c9-4b28-84e6-bb148f4f1bdf.jpg?width=800",
    "last_checked": "2026-12-14",
@@ -21188,8 +21188,8 @@
     }
    ],
    "spec": "شاشة 6.78 بوصة AMOLED 144Hz • معالج Snapdragon 7s Gen 4 • كاميرا 50 ميجابكسل OIS + 8 ميجابكسل • بطارية 6500 مللي أمبير شحن 90 وات • أندرويد 16",
-   "verdict": "wait",
-   "verdict_reason": "طلع من 24,888 لـ 28,400 جنيه على نون — استنى"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 24,888 لـ 23,999 — وفّرت 889 جنيه"
   },
   {
    "category": "phones",
@@ -21526,7 +21526,7 @@
    ],
    "spec": "شاشة 6.57 بوصة AMOLED 120Hz • معالج Snapdragon 7 Gen 4 • كاميرا 200+12 ميجابكسل OIS • بطارية 7000 مللي أمبير شحن 80 وات • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 29,699.95 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 28,724 جنيه"
   },
   {
    "category": "phones",
@@ -21561,7 +21561,7 @@
    ],
    "spec": "شاشة 6.61 بوصة TFT LCD 120Hz • معالج Helio G81 Ultra • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير شحن 45 وات • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 14,075 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 13,199 جنيه"
   },
   {
    "category": "phones",
@@ -21629,7 +21629,7 @@
    ],
    "spec": "شاشة 6.57 بوصة AMOLED 120Hz • معالج Snapdragon 8 Elite • كاميرا 200+50+12 ميجابكسل OIS تقريب بصري 3.5x • بطارية 7000 مللي أمبير شحن 80 وات ولاسلكي 50 وات • مقاومة IP68/IP69K • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 53,444 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 50,485 جنيه"
   },
   {
    "category": "phones",
@@ -21663,7 +21663,7 @@
    ],
    "spec": "شاشة 6.83 بوصة AMOLED 120Hz • معالج Dimensity 7400 Ultra • كاميرا 200+8 ميجابكسل OIS • بطارية 6580 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 15",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 26,700 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 25,276 جنيه"
   },
   {
    "category": "phones",
@@ -21698,7 +21698,7 @@
    ],
    "spec": "شاشة 6.83 بوصة AMOLED 120Hz • معالج Dimensity 7400 Ultra • كاميرا 200+8 ميجابكسل OIS • بطارية 6580 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 15",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 23,500 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 23,186 جنيه"
   },
   {
    "category": "phones",
@@ -21733,7 +21733,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Dynamic AMOLED 2X 120Hz • معالج Exynos 2400 • كاميرا 50+8+12 ميجابكسل تقريب بصري 3x • بطارية 4900 مللي أمبير • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 46,900 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 43,118 جنيه"
   },
   {
    "category": "phones",
@@ -21767,7 +21767,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Snapdragon 6 Gen 3 • كاميرا 50+5+2 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 25 وات • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 18,000 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 16,300 جنيه"
   },
   {
    "category": "phones",
@@ -21801,7 +21801,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Exynos 1480 • كاميرا 50+8+5 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 24,900 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 24,230 جنيه"
   },
   {
    "category": "phones",
@@ -21835,7 +21835,7 @@
    ],
    "spec": "شاشة 6.9 بوصة IPS LCD 120Hz • معالج Snapdragon 4 Gen 5 • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير شحن 45 وات • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 13,776.95 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 13,190 جنيه"
   }
  ]
 }
