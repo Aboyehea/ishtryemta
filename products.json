@@ -14923,10 +14923,10 @@
   },
   {
    "category": "gaming",
-   "drop": true,
+   "drop": false,
    "id": "playstation-5-disc-version-slim-console-with",
    "image": "https://f.nooncdn.com/p/pzsku/ZD18189D7AC45F5C2EE54Z/45/_/1780466819/7b46575e-f66a-4147-bcd7-0dc9bf21df1a.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "بلايستيشن 5 سليم مع مشغل أقراص وذراع تحكم (نسخة الإمارات)",
    "retailers": [
     {
@@ -14934,16 +14934,15 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
-     "price": 47424,
+     "price": 55000,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/playstation-5-disc-version-slim-console-with-controller-uae-version/N70022611V/p/",
-     "old_price": 49999
+     "url": "https://www.noon.com/egypt-en/playstation-5-disc-version-slim-console-with-controller-uae-version/N70022611V/p/"
     }
    ],
    "spec": "جهاز بلايستيشن 5 سليم • مع مشغل أقراص • مع ذراع تحكم",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 47,424 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 47,424 لـ 55,000 — استنى نزول"
   },
   {
    "category": "gaming",
@@ -14996,7 +14995,7 @@
    "drop": false,
    "id": "playstation-5-slim-international-version-disc",
    "image": "https://f.nooncdn.com/p/pzsku/Z23CA4CE61D14C8844442Z/45/_/1780466927/d75b16e9-f433-4e7e-be64-a1a7ebc0633a.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "بلايستيشن 5 سليم (نسخة عالمية) مع مشغل أقراص وذراعين لاسلكيين",
    "retailers": [
     {
@@ -15042,14 +15041,14 @@
    "drop": false,
    "id": "playstation-5-pro-international-version-console",
    "image": "https://f.nooncdn.com/p/pzsku/Z48F8095089D167DCAC24Z/45/_/1780466791/62df573f-dabc-43e9-92d1-563e45abc86b.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-14",
    "name": "بلايستيشن 5 برو (نسخة عالمية) مع ذراع تحكم",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-pro-international-version-console-with-controller/N70126156V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-14",
      "price": 94000,
      "stale": false,
      "store": "noon",
