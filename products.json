@@ -2577,14 +2577,14 @@
    "drop": false,
    "id": "lg-fridge-gtf402svan-401",
    "image": "https://f.nooncdn.com/p/pzsku/Z8E3CD3C7542D575B3053Z/45/_/1780306620/5904a792-a29a-4f04-a1a0-bd871c2cadd0.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ثلاجة إل جي GTF402SVAN — 401 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/lg-nofrost-top-freezer-refrigerator-401-liter-inverter-motor-silver-gtf402svan-gtf402svan-silver/N70261164V/p/?o=aca4b9d22c8e2f6c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "old_price": 34000,
      "price": 30999,
      "stale": false,
@@ -2601,7 +2601,7 @@
    "drop": false,
    "id": "lg-washer-f4y2vygyp-9kg",
    "image": "https://www.lg.com/content/dam/channel/wcms/eg_ar/images/washing-machines/f4y2vygyp/350-8.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "غسالة إل جي F4Y2VYGYP — 9 كجم تحميل أمامي",
    "retailers": [
     {
@@ -2611,7 +2611,7 @@
      "last_checked": "2026-12-14",
      "old_price": 29999,
      "price": 27699,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lg-9-kg-front-load-washing-machine-with-1400-rpm-steamtm-thinqtm-wi-fi-platinum-silver-f4y2vygyp-134182296.html"
     },
@@ -2619,11 +2619,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/9-kg-front-load-washing-machine-with-1400-rpm-steam-thinq-wi-fi-platinum-silver-f4y2vygyp-f4y2vygyp-platinum-silver-9-kg-f4y2vygyp-platinum-silver/N70266612V/p/?o=b9801fd4dd9d0b7b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 27499,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/9-kg-front-load-washing-machine-with-1400-rpm-steam-thinq-wi-fi-platinum-silver-f4y2vygyp-f4y2vygyp-platinum-silver-9-kg-f4y2vygyp-platinum-silver/N70266612V/p/?o=b9801fd4dd9d0b7b"
+     "url": "https://www.noon.com/egypt-en/9-kg-front-load-washing-machine-with-1400-rpm-steam-thinq-wi-fi-platinum-silver-f4y2vygyp-f4y2vygyp-platinum-silver-9-kg-f4y2vygyp-platinum-silver/N70266612V/p/?o=b9801fd4dd9d0b7b",
+     "old_price": null
     }
    ],
    "spec": "تحميل أمامي • 1400 لفة • بخار • ThinQ واي فاي • انفرتر دايركت درايف • فضي بلاتينيوم",
@@ -2632,18 +2633,18 @@
   },
   {
    "category": "big",
-   "drop": true,
+   "drop": false,
    "id": "samsung-fridge-rt40a3010sa-396",
    "image": "https://aghezty.com/uploads/service1687688190.webp",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ثلاجة سامسونج RT40A3010SA-MR — 396 لتر",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/TRyMMe1",
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 30799,
-     "price": 27099,
+     "price": 28699,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/samsung-nofrost-top-freezer-refrigerator-396-liter-silver-rt40a3010sa-mr-134270679.html"
@@ -2659,24 +2660,24 @@
     }
    ],
    "spec": "نوفروست • انفرتر رقمي • Twin Cooling • 2 باب • فضي",
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 27,099 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 27,099 لـ 28,699 — استنى نزول"
   },
   {
    "category": "big",
    "drop": false,
    "id": "sharp-fridge-sj-58c-450",
    "image": "https://f.nooncdn.com/p/pzsku/ZF7CA77BB4DEFE7F968C7Z/45/_/1779344693/53a0032d-c446-47c5-8aee-0cb3bcb629da.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ثلاجة شارب SJ-58C(BE) — 450 لتر",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/CMHrBy3",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 57200,
-     "price": 36891,
+     "price": 36920,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/sharp-no-frost-refrigerator-450-liters-capacity-2-doors-beige-sj-58cbe-135302575.html"
@@ -2685,11 +2686,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/refrigerator-no-frost-450-liter-2-doors-sj-58c-be-beige/N43912991A/p/?o=b0f9a1b01e12a2ec&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 36350,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/refrigerator-no-frost-450-liter-2-doors-sj-58c-be-beige/N43912991A/p/?o=b0f9a1b01e12a2ec"
+     "url": "https://www.noon.com/egypt-en/refrigerator-no-frost-450-liter-2-doors-sj-58c-be-beige/N43912991A/p/?o=b0f9a1b01e12a2ec",
+     "old_price": null
     }
    ],
    "spec": "نوفروست • 450 لتر • فلتر Ag+ Nano • تبريد هجين • بيج",
@@ -2701,16 +2703,16 @@
    "drop": false,
    "id": "toshiba-fridge-gr-rt559we-411",
    "image": "https://f.nooncdn.com/p/pzsku/ZF0A780FB11931253BCE5Z/45/_/1779710084/20a031f8-4cc8-4440-b863-dbfe205a1791.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ثلاجة توشيبا GR-RT559WE-DMN(49) — 411 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/559-liters-no-frost-refrigerator-gr-rt559we-dmn-49-silver/N70257657V/p/?o=b6edbc05883e202b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 28895,
-     "stale": true,
+     "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/559-liters-no-frost-refrigerator-gr-rt559we-dmn-49-silver/N70257657V/p/?o=b6edbc05883e202b"
     }
@@ -2721,10 +2723,10 @@
   },
   {
    "category": "big",
-   "drop": true,
+   "drop": false,
    "id": "zanussi-cooker-zcg94396xb-90",
    "image": "https://f.nooncdn.com/p/pzsku/Z9255247278CC28A0D688Z/45/1748959024/af050230-3394-4523-b9eb-7094eaf80a38.jpg?width=1200",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "بوتاجاز زانوسي ZCG94396XB كول ماكس — 90 سم 5 شعلة",
    "old_price": 27847.8,
    "retailers": [
@@ -2732,9 +2734,9 @@
      "affiliate_url": "https://jmia.io/tpl5L3J",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 28000,
-     "price": 19598,
+     "price": 19787,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/zanussi-cool-max-gas-cooker-5-burner-stainless-90cm-zcg94396xb-134215663.html"
@@ -2743,7 +2745,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/zanussi-90cm-digital-gas-cooker-5-burners-stainless/Z0A4D53845F71881F659EZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "old_price": 27847.8,
      "price": 20000,
      "stale": false,
@@ -2753,7 +2755,7 @@
    ],
    "spec": "90 سم • 5 شعلة • كول ماكس • أمان كامل • إشعال ذاتي • ستانلس",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 19,598 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "جوميا أرخص سعر حالي 19,787 جنيه"
   },
   {
    "category": "kitchen",
