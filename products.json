@@ -3807,19 +3807,19 @@
   },
   {
    "category": "audio",
-   "drop": true,
+   "drop": false,
    "id": "honor-choice-earbuds-x7-lite",
    "image": "https://f.nooncdn.com/p/pzsku/Z411086B91516FBE9B106Z/45/_/1780572606/5db6f135-f092-4136-a742-6d8cfa1c3cb6.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "هونر تشويس إيربودز X7 لايت — ANC",
    "old_price": 1699,
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/FCQ6AFi",
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 2200,
-     "price": 1100,
+     "price": 1350,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/honor-honor.-.choice-earbuds-x7-lite-white-134007694.html"
@@ -3828,23 +3828,24 @@
      "affiliate_url": "https://www.noon.com/egypt-en/choice-earbuds-x7-lite-38-hour-long-battery-life-noise-cancelling-tws-earphones-white/N70152338V/p/?o=a86d3349113e86dc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 1699,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/choice-earbuds-x7-lite-38-hour-long-battery-life-noise-cancelling-tws-earphones-white/N70152338V/p/?o=a86d3349113e86dc"
+     "url": "https://www.noon.com/egypt-en/choice-earbuds-x7-lite-38-hour-long-battery-life-noise-cancelling-tws-earphones-white/N70152338V/p/?o=a86d3349113e86dc",
+     "old_price": null
     }
    ],
    "spec": "إلغاء ضوضاء ANC • بطارية حتى 38 ساعة • بلوتوث 5.4 • مقاومة IP54",
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,100 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 1,100 لـ 1,350 — استنى نزول"
   },
   {
    "category": "audio",
-   "drop": true,
+   "drop": false,
    "id": "jbl-flip-6",
    "image": "https://www.hites.com/dw/image/v2/BDPN_PRD/on/demandware.static/-/Sites-mastercatalog_HITES/default/dw1e1dcd5f/images/original/mkp/1040000139600/10400001396001_4.jpg?sw=1000&sh=1000",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "جي بي إل فليب 6 — سماعة بلوتوث محمولة",
    "old_price": 4503.75,
    "retailers": [
@@ -3852,9 +3853,9 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 5883,
-     "price": 4870,
+     "price": 5115,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/jbl-jb-flip-6-portable-bluetooth-speaker-squad-flip6squad-black-130966352.html"
@@ -3863,31 +3864,31 @@
      "affiliate_url": "https://www.noon.com/egypt-en/flip-6-portable-waterproof-speaker-black/N52103168A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "old_price": 4578.25,
-     "price": 4153.5,
+     "last_checked": "2026-12-15",
+     "old_price": null,
+     "price": 4472.35,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/flip-6-portable-waterproof-speaker-black/N52103168A/p/"
     }
    ],
    "spec": "قدرة 30 واط • مقاومة IP67 • بطارية 12 ساعة • بلوتوث 5.1",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 4,153.5 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 4,153.5 لـ 4,472.35 — استنى نزول"
   },
   {
    "category": "audio",
-   "drop": false,
+   "drop": true,
    "id": "jbl-flip-7",
    "image": "https://audioteceg.com/cdn/shop/files/Mid_Product_Pictures_01_25d64278-dc50-4ba4-8cfc-f135b291334a.png?v=1772662656&width=1200",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "جي بي إل فليب 7 — سماعة بلوتوث محمولة (أسود)",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/FhqrY8j",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 6990,
      "price": 6299,
      "stale": false,
@@ -3898,32 +3899,33 @@
      "affiliate_url": "https://www.noon.com/egypt-en/flip-7-pro-sound-with-ai-sound-boost-up-to-16-hours-of-playtime-multi-speaker-connection-via-auracast-and-waterproof-dustproof-drop-proof-design-for-all-adventures-black/N70158704V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 5922.05,
+     "last_checked": "2026-12-15",
+     "price": 5296.7,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/flip-7-pro-sound-with-ai-sound-boost-up-to-16-hours-of-playtime-multi-speaker-connection-via-auracast-and-waterproof-dustproof-drop-proof-design-for-all-adventures-black/N70158704V/p/"
+     "url": "https://www.noon.com/egypt-en/flip-7-pro-sound-with-ai-sound-boost-up-to-16-hours-of-playtime-multi-speaker-connection-via-auracast-and-waterproof-dustproof-drop-proof-design-for-all-adventures-black/N70158704V/p/",
+     "old_price": 6099
     }
    ],
    "spec": "صوت JBL Pro مع AI Sound Boost • بطارية 16 ساعة • مقاومة IP68 • بلوتوث 5.4 • Auracast",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 5,922.05 جنيه"
+   "verdict_reason": "نزل من 5,922.05 لـ 5,296.7 — وفّرت 625.35 جنيه"
   },
   {
    "category": "audio",
    "drop": false,
    "id": "jbl-go-4",
    "image": "https://id.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwded25b3e/JBL_GO_4_DETAIL_2_BLACK_48328_x1.png?sw=537&sfrm=png",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "جي بي إل جو 4 — سماعة بلوتوث محمولة",
    "old_price": 3200,
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/aQzoMZv",
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 2300,
-     "price": 1960,
+     "price": 1999,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/jbl-go-4-waterproof-wireless-speaker-red-133041935.html"
@@ -3932,57 +3934,59 @@
      "affiliate_url": "https://www.noon.com/egypt-en/go4-portable-waterproof-speaker-black/N70056564V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 3200,
-     "price": 1885.05,
+     "price": 1993.75,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/go4-portable-waterproof-speaker-black/N70056564V/p/"
     }
    ],
    "spec": "صوت JBL Pro • بطارية 7 ساعات • مقاومة IP67 • بلوتوث 5.3 • Auracast",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,885.05 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 1,885.05 لـ 1,993.75 — استنى نزول"
   },
   {
    "category": "audio",
-   "drop": false,
+   "drop": true,
    "id": "samsung-galaxy-buds-core",
    "image": "https://f.nooncdn.com/p/pzsku/Z5720D357505405E7096DZ/45/_/1772090600/33063e91-d445-4ece-9add-eb105d9a1719.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "سامسونج جالاكسي بودز كور — ANC",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/pk9LT0y",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 2680,
+     "last_checked": "2026-12-15",
+     "price": 2650,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/samsung-samsung-galaxy-buds-core-wireless-bluetooth-earbuds-with-active-noise-cancellation-and-a-secure-fit.-135248599.html"
+     "url": "https://www.jumia.com.eg/samsung-samsung-galaxy-buds-core-wireless-bluetooth-earbuds-with-active-noise-cancellation-and-a-secure-fit.-135248599.html",
+     "old_price": 4500
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-buds-core-true-wireless-bluetooth-earbuds-active-noise-cancellation-secure-fit-with-wingtip-easy-pairing-auto-switch-touch-control-black-black/N70187480V/p/?o=a472a8a94b56483d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 2981.2,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/galaxy-buds-core-true-wireless-bluetooth-earbuds-active-noise-cancellation-secure-fit-with-wingtip-easy-pairing-auto-switch-touch-control-black-black/N70187480V/p/?o=a472a8a94b56483d"
+     "url": "https://www.noon.com/egypt-en/galaxy-buds-core-true-wireless-bluetooth-earbuds-active-noise-cancellation-secure-fit-with-wingtip-easy-pairing-auto-switch-touch-control-black-black/N70187480V/p/?o=a472a8a94b56483d",
+     "old_price": null
     }
    ],
    "spec": "إلغاء ضوضاء ANC • بطارية حتى 35 ساعة • بلوتوث • ترجمة فورية Galaxy AI",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 2,680 جنيه"
+   "verdict_reason": "نزل من 2,680 لـ 2,650 — وفّرت 30 جنيه"
   },
   {
    "category": "gaming",
-   "drop": true,
+   "drop": false,
    "id": "logitech-g502-hero",
    "image": "https://f.nooncdn.com/p/pzsku/ZC828F28BBB2158AD1155Z/45/_/1779704343/7ad6add4-8892-4182-829f-97d019bebfde.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "لوجيتك G502 هيرو — ماوس جيمنج سلكي",
    "old_price": 3300,
    "retailers": [
@@ -3990,19 +3994,20 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 2432,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/logitech-g502-hero-high-performance-wired-gaming-mouse-hero-25k-sensor-25600-dpi-rgb-adjustable-weights-11-programmable-buttons-on-board-memory-pc-and-mac-134858631.html"
+     "url": "https://www.jumia.com.eg/logitech-g502-hero-high-performance-wired-gaming-mouse-hero-25k-sensor-25600-dpi-rgb-adjustable-weights-11-programmable-buttons-on-board-memory-pc-and-mac-134858631.html",
+     "old_price": null
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/g502-hero-high-performance-wired-gaming-mouse-hero-25k-sensor-25-600-dpi-rgb-adjustable-weights-11-programmable-buttons-on-board-memory-pc-and-mac/N21961435A/p/?o=aecd45b816be2e3f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 3300,
-     "price": 1756,
+     "price": 1990,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/g502-hero-high-performance-wired-gaming-mouse-hero-25k-sensor-25-600-dpi-rgb-adjustable-weights-11-programmable-buttons-on-board-memory-pc-and-mac/N21961435A/p/?o=aecd45b816be2e3f"
@@ -4021,8 +4026,8 @@
     }
    ],
    "spec": "حساس HERO 25K • 25,600 DPI • 11 زر قابل للبرمجة • إضاءة RGB • أوزان قابلة للتعديل",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,756 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 1,756 لـ 1,990 — استنى نزول"
   },
   {
    "category": "gaming",
