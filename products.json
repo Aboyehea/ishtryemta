@@ -2966,7 +2966,7 @@
    "drop": false,
    "id": "tefal-airfryer-ey2418eg-5l",
    "image": "https://f.nooncdn.com/products/pnsku/N70305334V/45/_/1772531619/0fb10480-d25a-45fa-bf9c-c84d71c4ff71.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "قلاية تيفال Easy Fry Max EY2418EG — 5 لتر",
    "old_price": 5899,
    "retailers": [
@@ -2974,7 +2974,7 @@
      "affiliate_url": "https://jmia.io/FZoUJpK",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 6499,
      "price": 5349,
      "stale": false,
@@ -2985,7 +2985,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/oil-less-fryer-easy-fry-max-mechanical-5-l-1550-w-ey2418eg-black/N70305334V/p/?o=fc1e9ce5c8c1d0ac&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 5899,
      "price": 5249,
      "stale": false,
@@ -3002,7 +3002,7 @@
    "drop": false,
    "id": "ariston-heater-rubis-pro-50",
    "image": "https://f.nooncdn.com/p/pzsku/Z8825D4D513D6EE2F3101Z/45/_/1779791802/af18b539-dd24-4f1e-bd33-96c72045bcf3.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "سخان أريستون RUBIS PRO 50 V EG — 50 لتر كهرباء",
    "old_price": 4899,
    "retailers": [
@@ -3010,9 +3010,9 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 4899,
-     "price": 4749.05,
+     "price": 4652,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/electric-water-heater-50-literswhite-rubis-pro-50-v-eg-ariston-mpg3966277.html"
@@ -3021,11 +3021,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-50-liters-rubis-pro-50-v-eg-1-white/N70154614V/p/?o=d38adddfd413169d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 3998.95,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-50-liters-rubis-pro-50-v-eg-1-white/N70154614V/p/?o=d38adddfd413169d"
+     "url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-50-liters-rubis-pro-50-v-eg-1-white/N70154614V/p/?o=d38adddfd413169d",
+     "old_price": null
     }
    ],
    "spec": "50 لتر • تيتانيوم • عنصر نحاس • 1500 وات • أبيض",
@@ -3034,19 +3035,19 @@
   },
   {
    "category": "heaters",
-   "drop": true,
+   "drop": false,
    "id": "ariston-heater-speed-evo-10ng-gas",
    "image": "https://f.nooncdn.com/p/pzsku/Z6D63F0B866CB0BE71443Z/45/_/1779791407/10035618-81c7-4c72-9c20-7c77e9fed7b8.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "سخان أريستون Speed EVO 10 NG — 10 لتر غاز",
    "old_price": 10000,
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/70nrGeQ",
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 10000,
-     "price": 6800,
+     "price": 6499,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ariston-speed-evo-10-ng-gas-water-heater-10-liters-white-133743842.html"
@@ -3055,30 +3056,31 @@
      "affiliate_url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-with-adaptor-speed-evo-10-l-ng-adpt-white/N70249482V/p/?o=ae49bd8e43f24bfe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 5909.9,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-with-adaptor-speed-evo-10-l-ng-adpt-white/N70249482V/p/?o=ae49bd8e43f24bfe"
+     "url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-with-adaptor-speed-evo-10-l-ng-adpt-white/N70249482V/p/?o=ae49bd8e43f24bfe",
+     "old_price": null
     }
    ],
    "spec": "10 لتر • غاز طبيعي • مع أدابتور • تصميم مدمج • أبيض",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 5,909.9 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "نون أرخص سعر حالي 5,909.9 جنيه"
   },
   {
    "category": "heaters",
    "drop": false,
    "id": "fresh-heater-gas-10l-500021925",
    "image": "https://tv-it.com/storage/shada/water-heaters/water-heater-fresh-gas-10-liters-1.webp",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "سخان فريش غاز — 10 لتر موديل 500021925",
    "old_price": 6999,
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/mHJ0J6l",
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 6999,
      "price": 6399,
      "stale": false,
@@ -3087,12 +3089,13 @@
     },
     {
      "affiliate_url": null,
-     "in_stock": false,
-     "last_checked": "2026-12-14",
-     "price": 5899,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "price": 6210,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/en/el1145627slv-conf"
+     "url": "https://www.raneen.com/en/el1145627slv-conf",
+     "old_price": 6830
     }
    ],
    "spec": "10 لتر • غاز طبيعي • شاشة ديجيتال • إشعال إلكتروني • ضمان 3 سنوات • رمادي",
@@ -3101,50 +3104,51 @@
   },
   {
    "category": "heaters",
-   "drop": false,
+   "drop": true,
    "id": "fresh-heater-relax-50",
    "image": "https://dwecxxryy5p59.cloudfront.net/catalogs/b/c/7/2/bc72025b60bb772f5a6fe9570cc18eac6858be22_fresh_electric_water_heater_relax_50_liters.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "سخان فريش Relax — 50 لتر كهرباء",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/CSkiQzh",
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "old_price": 4000,
-     "price": 3540,
+     "last_checked": "2026-12-15",
+     "old_price": null,
+     "price": 3299,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/electric-water-heater-relax-50-liters-fresh-mpg3966375.html"
     },
     {
      "affiliate_url": null,
-     "in_stock": false,
-     "last_checked": "2026-12-14",
+     "in_stock": true,
+     "last_checked": "2026-12-15",
      "price": 3369,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/en/fresh-relax-electric-water-heater-50-liters-white-2"
+     "url": "https://www.raneen.com/en/fresh-relax-electric-water-heater-50-liters-white-2",
+     "old_price": 3898
     }
    ],
    "spec": "50 لتر • 1500 وات • عزل بولي يوريثان • ترمومتر تناظري • أمان مزدوج • أبيض",
-   "verdict": "wait",
-   "verdict_reason": "جوميا أرخص سعر حالي 3,540 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,540 لـ 3,299 — وفّرت 241 جنيه"
   },
   {
    "category": "heaters",
-   "drop": true,
+   "drop": false,
    "id": "fresh-heater-relax-80",
    "image": "https://f.nooncdn.com/p/pzsku/Z643E75232F3585FDE846Z/45/_/1778747933/2f9480d7-e9eb-4833-a4c2-cb2798f758a8.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "سخان فريش Relax — 80 لتر كهرباء",
    "old_price": 4210.92,
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/Ec5VKWK",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-14",
+     "in_stock": false,
+     "last_checked": "2026-12-15",
      "old_price": 4292.87,
      "price": 3799,
      "stale": false,
@@ -3155,16 +3159,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/electric-water-heater-relax-80-liter-500008903-white/N46494506A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 3879,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/electric-water-heater-relax-80-liter-500008903-white/N46494506A/p/"
+     "url": "https://www.noon.com/egypt-en/electric-water-heater-relax-80-liter-500008903-white/N46494506A/p/",
+     "old_price": null
     }
    ],
    "spec": "80 لتر • 1500 وات • عزل بولي يوريثان • ترمومتر تناظري • أمان مزدوج • أبيض",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 3,799 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "نون أرخص سعر حالي 3,879 جنيه"
   },
   {
    "category": "heaters",
@@ -6980,7 +6985,7 @@
    ],
    "spec": "شريحة نانو + eSIM • 5G • أزرق داكن",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 99,000 لـ 111,999 — استنى نزول"
+   "verdict_reason": "السعر طلع من 99,000 لـ 111,998.95 — استنى نزول"
   },
   {
    "category": "phones",
@@ -9166,7 +9171,7 @@
    ],
    "spec": "شاشة 16 بوصة • كارت RTX 5050 • 16GB رام • 512GB تخزين",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 79,870 لـ 90,099 — استنى نزول"
+   "verdict_reason": "السعر طلع من 79,870 لـ 90,098.94 — استنى نزول"
   },
   {
    "category": "laptops",
@@ -17533,7 +17538,7 @@
    ],
    "spec": "DT7130G0",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 2,960 لـ 3,555 — استنى نزول"
+   "verdict_reason": "السعر طلع من 2,960 لـ 3,554.7 — استنى نزول"
   },
   {
    "category": "home",
