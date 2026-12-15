@@ -20486,13 +20486,13 @@
    "drop": false,
    "id": "infinix-gtwatch-5-pro-silver",
    "image": "https://f.nooncdn.com/p/pzsku/ZF989840C4F237B4162E5Z/45/_/1782992559/ea5a6de9-09f3-4f2b-8184-2eb43b0c0829.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ساعة إنفينكس GT Watch 5 Pro الذكية — فضي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/LF2lfCp",
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 4500,
      "price": 3100,
      "stale": false,
@@ -20503,11 +20503,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/gtwatch-5-pro-smartwatch-amoled-display-multi-gnss-bluetooth-calling-5atm-swim-proof-silver-silver/N70385886V/p/?o=c139865db50f0edc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 3306,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/gtwatch-5-pro-smartwatch-amoled-display-multi-gnss-bluetooth-calling-5atm-swim-proof-silver-silver/N70385886V/p/?o=c139865db50f0edc"
+     "url": "https://www.noon.com/egypt-en/gtwatch-5-pro-smartwatch-amoled-display-multi-gnss-bluetooth-calling-5atm-swim-proof-silver-silver/N70385886V/p/?o=c139865db50f0edc",
+     "old_price": null
     }
    ],
    "spec": "شاشة AMOLED 1.43 بوصة • مكالمات بلوتوث • تتبع GPS متعدد • مقاومة 5ATM • بطارية 460 مللي أمبير • حزام سيليكون + حزام نايلون إضافي",
