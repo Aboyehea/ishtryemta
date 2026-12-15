@@ -5488,13 +5488,13 @@
    "drop": false,
    "id": "rasasi-hawas-black-edp-100ml",
    "image": "https://f.nooncdn.com/p/pzsku/Z1D4A0C7D45EF60E39143Z/45/_/1780306597/87933fd3-54a9-4a4d-9cfd-f46c4ecc62a3.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "عطر رصاصي هواس بلاك أو دو بارفان — 100 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/XcuWE9l",
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 2700,
      "price": 1660,
      "stale": false,
@@ -5505,7 +5505,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hawas-black-eau-de-parfum-100ml/N70135581V/p/?o=c6f4b925a2dabc1b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "old_price": 1700,
      "price": 1500,
      "stale": false,
@@ -5519,19 +5519,19 @@
   },
   {
    "category": "perfumes",
-   "drop": true,
+   "drop": false,
    "id": "rasasi-hawas-elixir-edp-100ml",
    "image": "https://kosmeka.lt/174995-large_default/rasasi-hawas-elixir-edp-100-ml.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "عطر رصاصي هواس إليكسير أو دو بارفان — 100 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/bT7RkUv",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "old_price": 2650,
-     "price": 1624,
+     "last_checked": "2026-12-15",
+     "old_price": 2975,
+     "price": 1750,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/rasasi-hawas-elixir-men-edp-100ml-133948567.html"
@@ -5540,39 +5540,41 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hawas-elixir-for-men-100ml/N70152570V/p/?o=ecef272ec9eb66de&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 1850,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/hawas-elixir-for-men-100ml/N70152570V/p/?o=ecef272ec9eb66de"
+     "url": "https://www.noon.com/egypt-en/hawas-elixir-for-men-100ml/N70152570V/p/?o=ecef272ec9eb66de",
+     "old_price": null
     }
    ],
    "spec": "أو دو بارفان • رجالي • 100 مل",
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,624 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,750 جنيه — السعر طلع، استنى نزول"
   },
   {
    "category": "perfumes",
    "drop": true,
    "id": "rasasi-hawas-ice-edp-100ml",
    "image": "https://f.nooncdn.com/p/pnsku/N70071572V/45/_/1719823938/14a18581-b5c6-4011-bcea-d0120d7edb67.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "عطر رصاصي هواس آيس أو دو بارفان — 100 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/gk5Uwe5",
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 1980,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/rasasi-hawas-ice-edp-100ml-135243348.html"
+     "url": "https://www.jumia.com.eg/rasasi-hawas-ice-edp-100ml-135243348.html",
+     "old_price": null
     },
     {
      "affiliate_url": "https://www.noon.com:443/egypt-en/product/N70071572V/p/?o=bc7383349319591b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 1929,
      "price": 1829,
      "stale": false,
@@ -5589,16 +5591,16 @@
    "drop": false,
    "id": "jac-oil-heater-ngh-3211b-11",
    "image": "https://radiotalaat.com/media/catalog/product/cache/4aad0582fbcd6e9eaf685129803487ec/j/a/jac-oil-filled-radiator-2000-w-black-193573-1_fagio2m0i778zxq4.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "دفاية زيت جاك NGH-3211B — 11 ريشة 2000 وات",
    "retailers": [
     {
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": false,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 4999,
-     "stale": true,
+     "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/jac-oil-filled-radiator-heater-11-fins-2000w-powerful-safe-heating-black-model-ngh-3211b-134097102.html"
     },
@@ -5618,18 +5620,18 @@
   },
   {
    "category": "home",
-   "drop": false,
+   "drop": true,
    "id": "tefal-fan-vg4110ee-16",
    "image": "https://cdn.supercommerce.io/zahran/uploads/1-1726752206.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "مروحة تيفال Silence Force VG4110EE — 16 بوصة مكتب",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/mUU4AkD",
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 3000,
-     "price": 2199,
+     "price": 2085,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/tefal-vg4110ee-silence-force-desk-fan-16-inch-3-speeds-6-blades-plaes-black-3-years-warranty.-135073628.html"
@@ -5645,21 +5647,21 @@
     }
    ],
    "spec": "16 بوصة • 75 وات • 3 سرعات • 6 ريش • تدفق 100 م³/دقيقة • تذبذب تلقائي • أسود",
-   "verdict": "wait",
-   "verdict_reason": "جوميا أرخص سعر حالي 2,199 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,199 لـ 2,085 — وفّرت 114 جنيه"
   },
   {
    "category": "home",
-   "drop": false,
+   "drop": true,
    "id": "tefal-fan-vg4130ee-16",
    "image": "https://kimostore.net/cdn/shop/files/TefalStandFanWithRemoteSilenceForceVG4130EE16Inch-Black_4_3b11a31f-89b7-487f-ad96-5c9e237fac80.jpg?v=1776859028",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "مروحة تيفال Silence Force VG4130EE — 16 بوصة بريموت",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/PhkpGVb",
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 3499,
      "price": 2599,
      "stale": false,
@@ -5670,16 +5672,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/product/N70061018V/p/?o=eeeb43bf85275e7e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 2621.25,
+     "last_checked": "2026-12-15",
+     "price": 2400,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/product/N70061018V/p/?o=eeeb43bf85275e7e"
+     "url": "https://www.noon.com/egypt-en/product/N70061018V/p/?o=eeeb43bf85275e7e",
+     "old_price": null
     }
    ],
    "spec": "16 بوصة • 75 وات • 3 سرعات • ريموت كنترول • تايمر 8 ساعات • 6 ريش • أسود",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 2,599 جنيه"
+   "verdict_reason": "نزل من 2,599 لـ 2,400 — وفّرت 199 جنيه"
   },
   {
    "category": "home",
