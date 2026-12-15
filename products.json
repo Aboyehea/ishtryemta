@@ -15242,18 +15242,19 @@
    "drop": true,
    "id": "playstation-5-slim-console-international-version-2",
    "image": "https://f.nooncdn.com/p/pzsku/ZC16790565664993C16C6Z/45/_/1780467076/64f3c076-a87b-451e-8e59-6ac258f179cf.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-15",
    "name": "بلايستيشن 5 سليم (نسخة عالمية) مع مشغل أقراص وذراع تحكم — موديل 2023",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-disc-version-with-controller-new-model-2023/N70022609V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 53638.95,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-disc-version-with-controller-new-model-2023/N70022609V/p/"
+     "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-disc-version-with-controller-new-model-2023/N70022609V/p/",
+     "old_price": null
     }
    ],
    "spec": "جهاز بلايستيشن 5 سليم • مع مشغل أقراص • مع ذراع تحكم • موديل 2023",
@@ -15265,18 +15266,19 @@
    "drop": false,
    "id": "playstation-5-pro-international-version-console",
    "image": "https://f.nooncdn.com/p/pzsku/Z48F8095089D167DCAC24Z/45/_/1780466791/62df573f-dabc-43e9-92d1-563e45abc86b.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "بلايستيشن 5 برو (نسخة عالمية) مع ذراع تحكم",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-pro-international-version-console-with-controller/N70126156V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 94000,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/playstation-5-pro-international-version-console-with-controller/N70126156V/p/"
+     "url": "https://www.noon.com/egypt-en/playstation-5-pro-international-version-console-with-controller/N70126156V/p/",
+     "old_price": null
     }
    ],
    "spec": "جهاز بلايستيشن 5 برو • مع ذراع تحكم",
@@ -15285,42 +15287,43 @@
   },
   {
    "category": "gaming",
-   "drop": false,
+   "drop": true,
    "id": "gaming-controller-for-xbox-360",
    "image": "https://f.nooncdn.com/p/pzsku/Z5CFD5E0D9BAA1F4C15BFZ/45/_/1779704375/ffe14e67-205e-4a5a-8119-62f1d34cc8d8.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-15",
    "name": "ذراع تحكم ألعاب لجهاز إكس بوكس 360",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/gaming-controller-for-xbox-360/N36193967A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 447,
+     "last_checked": "2026-12-15",
+     "price": 406.05,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/gaming-controller-for-xbox-360/N36193967A/p/"
+     "url": "https://www.noon.com/egypt-en/gaming-controller-for-xbox-360/N36193967A/p/",
+     "old_price": null
     }
    ],
    "spec": "ذراع تحكم سلكي • إكس بوكس 360",
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 447 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 447 لـ 406.05 — وفّرت 40.95 جنيه"
   },
   {
    "category": "gaming",
-   "drop": false,
+   "drop": true,
    "id": "xbox-360-wired-controller-for-microsoft-xbox-360",
    "image": "https://f.nooncdn.com/p/pzsku/ZE2531BD7E6530FEED42FZ/45/_/1779704517/3ba00297-ab95-451c-87d3-363949c25dd0.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ذراع تحكم إكس بوكس 360 سلكي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/xbox-360-wired-controller-for-microsoft-xbox-360-game-controller-with-dual-vibration-turbo-for-xbox-360-360-slim-and-pc-windows-7-8-10/N14714573A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 1000,
-     "price": 435,
+     "price": 417.6,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/xbox-360-wired-controller-for-microsoft-xbox-360-game-controller-with-dual-vibration-turbo-for-xbox-360-360-slim-and-pc-windows-7-8-10/N14714573A/p/"
@@ -15328,7 +15331,7 @@
    ],
    "spec": "ذراع تحكم سلكي • اهتزاز مزدوج وتوربو • إكس بوكس 360 وPC",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 435 جنيه"
+   "verdict_reason": "نزل من 435 لـ 417.6 — وفّرت 17.4 جنيه"
   },
   {
    "category": "gaming",
@@ -22239,8 +22242,8 @@
      "url": "https://www.jumia.com.eg/ar/galaxy-a57-dual-sim-5g-12gb-512gb-awesome-gray-samsung-mpg3966526.html"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a57-dual-sim-awesome-gray-12gb-ram-512gb-5g-middle-east-version/N70320372V/p/?o=bf6be41b70c7341f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
      "old_price": 47999,
@@ -22274,8 +22277,8 @@
      "url": "https://www.jumia.com.eg/ar/infinix-hot-70-dual-sim-4g-6gb-128gb-dive-blue-135261441.html"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-dive-blue-12gb-6-6-ram-128gb-4g-lte-middle-east-version/N70380848V/p/?o=aa45a792970dcedd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
      "old_price": 16699,
@@ -22309,8 +22312,8 @@
      "url": "https://www.jumia.com.eg/ar/vivo-y500-6.83-6gb256gb-4g-mobile-phone-white-134869405.html"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/y500-dual-sim-white-6gb-ram-256gb-middle-east-version/N70401398V/p/?o=c830ef602335213d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
      "price": 17450,
@@ -22343,8 +22346,8 @@
      "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-17-dual-sim-5g-6gb-256gb-deep-blue-135175151.html"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-deep-blue-middle-east-version/N70437685V/p/?o=b448b7a1ea3a602e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
      "old_price": 17199,
@@ -22378,8 +22381,8 @@
      "url": "https://www.jumia.com.eg/ar/redmi-note-15-pro-dual-sim-5g-12gb-512gb-titanium-xiaomi-mpg3968000.html"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-titanium-12gb-ram-512-5g-middle-east-version/N70286290V/p/?o=f7c8afe300b12e7a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
      "price": 27537.95,
@@ -22412,8 +22415,8 @@
      "url": "https://www.jumia.com.eg/ar/oppo-reno-15-dual-sim-5g-8gb-256gb-twilight-blue-135188682.html"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/reno-15-dual-sim-twilight-blue-12gb-ram-256gb-5g-middle-east-version/N70275515V/p/?o=b03a9b55b85af3fb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
      "price": 35999,
@@ -22446,8 +22449,8 @@
      "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-note-17-dual-sim-4g-8gb-256gb-celestial-purple-135351386.html"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-17-dual-sim-celestial-purple-8gb-ram-256gb-4g-middle-east-version/N72642770V/p/?o=e533b07fde1c424b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
      "old_price": 18000,
@@ -22481,8 +22484,8 @@
      "url": "https://www.jumia.com.eg/ar/infinix-smart-20-dual-sim-4g-4gb-64gb-sunlike-orange-135261429.html"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-sunlike-orange-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70371795V/p/?o=b2a397bb8cdff5eb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
      "old_price": 10199,
@@ -22516,8 +22519,8 @@
      "url": "https://www.jumia.com.eg/ar/xiaomi-redmia7-pro-4g-ram-128g-rom-mobile-phone-sunset-orange-134447143.html"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/redmi-a7-pro-dual-sim-sunset-orange-4gb-ram-128gb-4g-middle-east-version/N70371829V/p/?o=cca316ab5463d39d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
      "price": 9799.95,
@@ -22550,8 +22553,8 @@
      "url": "https://www.jumia.com.eg/ar/honor-t10-ai-translator-phone-64gb-4gb-4g-dual-sim-silver-135133927.html"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/choice-t10-4g-dual-sim-silver-4gb-ram-64gb-middle-east-version/N70407683V/p/?o=dc239241066b6e8e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
      "old_price": 9199,
@@ -22585,8 +22588,8 @@
      "url": "https://www.jumia.com.eg/ar/infinix-smart-10-dual-sim-4g-128gb4gb-mobile-phone-twilight-gold-134038827.html"
     },
     {
-     "affiliate_url": null,
-     "custom_link_todo": true,
+     "affiliate_url": "https://www.noon.com/egypt-en/smart-10-dual-sim-4-4gb-128gb-twilight-gold-middle-east-version/N70182483V/p/?o=f15fe2d24970756d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
      "price": 9250,
