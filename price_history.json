@@ -3861,6 +3861,10 @@
   {
    "date": "2026-12-14",
    "lowest": 39499
+  },
+  {
+   "date": "2026-12-15",
+   "lowest": 39499
   }
  ],
  "dell-latitude-3450-core-i7-1335u-8gb-512gb": [
@@ -3882,6 +3886,10 @@
   },
   {
    "date": "2026-12-14",
+   "lowest": 49999
+  },
+  {
+   "date": "2026-12-15",
    "lowest": 49999
   }
  ],
@@ -4023,6 +4031,10 @@
   {
    "date": "2026-12-14",
    "lowest": 36999
+  },
+  {
+   "date": "2026-12-15",
+   "lowest": 36999
   }
  ],
  "dell-vostro-15-ryzen-7-3700u-8gb-512gb": [
@@ -4063,6 +4075,10 @@
   {
    "date": "2026-12-14",
    "lowest": 29664
+  },
+  {
+   "date": "2026-12-15",
+   "lowest": 27648
   }
  ],
  "dell-vostro-3530-core-i3-1305u-8gb-512gb": [
@@ -4085,6 +4101,10 @@
   {
    "date": "2026-12-14",
    "lowest": 33499
+  },
+  {
+   "date": "2026-12-15",
+   "lowest": 33499
   }
  ],
  "dell-vostro-3530-core-i7-1355u-8gb-512gb": [
@@ -4106,6 +4126,10 @@
   },
   {
    "date": "2026-12-14",
+   "lowest": 36666
+  },
+  {
+   "date": "2026-12-15",
    "lowest": 36666
   }
  ],
@@ -6573,6 +6597,12 @@
    "lowest": 7940
   }
  ],
+ "honor-t10-4g-4gb-64gb-silver": [
+  {
+   "date": "2026-12-15",
+   "lowest": 7035
+  }
+ ],
  "honor-x5c-plus": [
   {
    "date": "2026-12-04",
@@ -7493,6 +7523,12 @@
    "lowest": 11499
   }
  ],
+ "infinix-hot-70-4g-6gb-128gb-dive-blue": [
+  {
+   "date": "2026-12-15",
+   "lowest": 11474
+  }
+ ],
  "infinix-hot-70-4g-8gb-128gb-black": [
   {
    "date": "2026-12-05",
@@ -7643,6 +7679,12 @@
    "lowest": 15499
   }
  ],
+ "infinix-smart-10-4g-4gb-128gb-twilight-gold": [
+  {
+   "date": "2026-12-15",
+   "lowest": 8999
+  }
+ ],
  "infinix-smart-20-4g-4gb-128gb-black": [
   {
    "date": "2026-12-07",
@@ -7677,6 +7719,12 @@
   {
    "date": "2026-12-15",
    "lowest": 8800
+  }
+ ],
+ "infinix-smart-20-4g-4gb-64gb-sunlike-orange": [
+  {
+   "date": "2026-12-15",
+   "lowest": 7520
   }
  ],
  "infinix-smart-20-4g-8gb-128gb-black": [
@@ -10933,6 +10981,12 @@
    "lowest": 26999
   }
  ],
+ "oppo-reno-15-5g-12gb-256gb-twilight-blue": [
+  {
+   "date": "2026-12-15",
+   "lowest": 34262
+  }
+ ],
  "oppo-reno-15-5g-12gb-256gb-white": [
   {
    "date": "2026-12-05",
@@ -14117,6 +14171,12 @@
    "lowest": 28050
   }
  ],
+ "samsung-galaxy-a57-5g-12gb-512gb-awesome-gray": [
+  {
+   "date": "2026-12-15",
+   "lowest": 35098
+  }
+ ],
  "samsung-galaxy-buds-core": [
   {
    "date": "2026-12-09",
@@ -16643,6 +16703,12 @@
    "lowest": 15452
   }
  ],
+ "vivo-y500-4g-6gb-256gb-white": [
+  {
+   "date": "2026-12-15",
+   "lowest": 17450
+  }
+ ],
  "vl-court-3-0-shoes": [
   {
    "date": "2026-12-05",
@@ -17213,6 +17279,18 @@
    "lowest": 14388
   }
  ],
+ "xiaomi-redmi-17-5g-6gb-256gb-deep-blue": [
+  {
+   "date": "2026-12-15",
+   "lowest": 14388
+  }
+ ],
+ "xiaomi-redmi-a7-pro-4g-4gb-128gb-sunset-orange": [
+  {
+   "date": "2026-12-15",
+   "lowest": 9199
+  }
+ ],
  "xiaomi-redmi-buds-6-active": [
   {
    "date": "2026-12-04",
@@ -17251,6 +17329,12 @@
    "lowest": 25276
   }
  ],
+ "xiaomi-redmi-note-15-pro-5g-12gb-512gb-titanium": [
+  {
+   "date": "2026-12-15",
+   "lowest": 25276
+  }
+ ],
  "xiaomi-redmi-note-17-4g-8gb-256gb-black": [
   {
    "date": "2026-12-09",
@@ -17262,6 +17346,12 @@
   },
   {
    "date": "2026-12-14",
+   "lowest": 16180
+  }
+ ],
+ "xiaomi-redmi-note-17-4g-8gb-256gb-celestial-purple": [
+  {
+   "date": "2026-12-15",
    "lowest": 16180
   }
  ],

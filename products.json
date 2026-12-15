@@ -323,11 +323,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 16500,
      "price": 14388,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/xiaomi-redmi-17-dual-sim-5g-6gb-256gb-black-135175152.html",
-     "old_price": 16500
+     "url": "https://www.jumia.com.eg/xiaomi-redmi-17-dual-sim-5g-6gb-256gb-black-135175152.html"
     },
     {
      "affiliate_url": null,
@@ -420,11 +420,11 @@
      "deep_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 30000,
      "price": 22177,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/samsung-galaxy-a36-dual-sim-5g-8gb-256gb-awesome-black-135124284.html",
-     "old_price": 30000
+     "url": "https://www.jumia.com.eg/samsung-galaxy-a36-dual-sim-5g-8gb-256gb-awesome-black-135124284.html"
     }
    ],
    "spec": "بطارية 5,000 • تحديثات نظام 6 سنين",
@@ -452,11 +452,11 @@
      "affiliate_url": null,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 11249,
      "price": 10449,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/ar/el1145351bns-conf",
-     "old_price": 11249
+     "url": "https://www.raneen.com/ar/el1145351bns-conf"
     }
    ],
    "spec": "نصف أمان + مروحة • ستانلس ستيل",
@@ -476,11 +476,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 11086,
      "price": 10877,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/fresh-jumbo-star-gas-cooker-5-burners-90-cm-black-20798-134530951.html",
-     "old_price": 11086
+     "url": "https://www.jumia.com.eg/fresh-jumbo-star-gas-cooker-5-burners-90-cm-black-20798-134530951.html"
     },
     {
      "affiliate_url": "https://www.amazon.eg/dp/B0FF3MG52Y?tag=ishtryemta-20",
@@ -518,11 +518,11 @@
      "affiliate_url": null,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 23009,
      "price": 20999,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/ar/el1141268blk-conf",
-     "old_price": 23009
+     "url": "https://www.raneen.com/ar/el1141268blk-conf"
     }
    ],
    "spec": "ديجيتال • موتور انفرتر • 2 باب",
@@ -542,11 +542,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 23344,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/no-frost-refrigerator-369-liters-14-feet-fnt-br400kb-black/N52080791A/p/?o=ed7552fb20b6abcc",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/no-frost-refrigerator-369-liters-14-feet-fnt-br400kb-black/N52080791A/p/?o=ed7552fb20b6abcc"
     },
     {
      "affiliate_url": "https://jmia.io/ptx2kOG",
@@ -709,32 +709,32 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 5000,
      "price": 4899,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/olympic-electric-mechanical-water-heater-hero-50l-oye05061wn-39067424.html",
-     "old_price": 5000
+     "url": "https://www.jumia.com.eg/ar/olympic-electric-mechanical-water-heater-hero-50l-oye05061wn-39067424.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/olympic-hero-50-l-electric-water-heater-oye05061wn-945105411/ZCB9158241D435AC328CCZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 4699,
      "price": 4241.35,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/olympic-hero-50-l-electric-water-heater-oye05061wn-945105411/ZCB9158241D435AC328CCZ/p/",
-     "old_price": 4699
+     "url": "https://www.noon.com/egypt-en/olympic-hero-50-l-electric-water-heater-oye05061wn-945105411/ZCB9158241D435AC328CCZ/p/"
     },
     {
      "affiliate_url": null,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 3999,
      "price": 3939,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/ar/el1094896wit-1",
-     "old_price": 3999
+     "url": "https://www.raneen.com/ar/el1094896wit-1"
     }
    ],
    "spec": "ميكانيكي • 1500 وات • أبيض",
@@ -754,22 +754,22 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 4950,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/olympec-sakhan-miah-kahrabayiy-dijital-hiru-tirbu-50-38-5000-hero-turbo-50-digital-electric-water-heater-133915272.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/ar/olympec-sakhan-miah-kahrabayiy-dijital-hiru-tirbu-50-38-5000-hero-turbo-50-digital-electric-water-heater-133915272.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/olympic-electric-hero-turbo-digital-electric-water-heater-50-liters-white-945105437/Z431F3AB03709D9DE5B84Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 4799,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/olympic-electric-hero-turbo-digital-electric-water-heater-50-liters-white-945105437/Z431F3AB03709D9DE5B84Z/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/olympic-electric-hero-turbo-digital-electric-water-heater-50-liters-white-945105437/Z431F3AB03709D9DE5B84Z/p/"
     }
    ],
    "spec": "شاشة رقمية • 1500 وات • تسخين سريع",
@@ -876,22 +876,22 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 1198.95,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/men-water-resistant-digital-watch-f-91w-1dg-black/N11816053A/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-ar/men-water-resistant-digital-watch-f-91w-1dg-black/N11816053A/p/"
     },
     {
      "affiliate_url": "https://jmia.io/RN58Hnx",
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 1595,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/casio-vintage-unisex-watch-f-91w-1dg.-134057213.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/ar/casio-vintage-unisex-watch-f-91w-1dg.-134057213.html"
     }
    ],
    "spec": "كوارتز • حزام راتنج • مقاومة للماء • كيس 38.2 مم",
@@ -911,21 +911,21 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 3105,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/men-rubber-digital-watch-ae-1500wh-1avdf/N49497117A/p/?o=b5142b2eb42763ee",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-ar/men-rubber-digital-watch-ae-1500wh-1avdf/N49497117A/p/?o=b5142b2eb42763ee"
     },
     {
      "affiliate_url": null,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 3521,
      "price": 3149,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/ar/casio-ae-1500wh-1avdf-digital-watch-for-men-black-4549526296932blk",
-     "old_price": 3521
+     "url": "https://www.raneen.com/ar/casio-ae-1500wh-1avdf-digital-watch-for-men-black-4549526296932blk"
     }
    ],
    "spec": "كوارتز • حزام مطاطي • مقاومة للماء 100 متر • بطارية 10 سنوات • كيس 54 مم",
@@ -944,11 +944,11 @@
      "affiliate_url": null,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 2146,
      "price": 1919,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/ar/4971850082644brn-conf",
-     "old_price": 2146
+     "url": "https://www.raneen.com/ar/4971850082644brn-conf"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/leather-analog-wrist-watch-mtp-v001gl-9budf/Z96A16C1472ED0EB43991Z/p/?o=abf3465cd9aecabb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -1083,11 +1083,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 418,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/garnier-booster-serum-for-dark-spots-reduction-skin-brightening-with-30x-vitamin-c-30-ml-134739651.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/ar/garnier-booster-serum-for-dark-spots-reduction-skin-brightening-with-30x-vitamin-c-30-ml-134739651.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/fast-bright-booster-serum-30x-vitamin-c-30-ml/N45380432A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -1118,11 +1118,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 613.2,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/~cerave/foaming-cleanser-for-normal-to-oily-skin-with-hyaluronic-acid-236ml/N47570894A/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-ar/~cerave/foaming-cleanser-for-normal-to-oily-skin-with-hyaluronic-acid-236ml/N47570894A/p/"
     },
     {
      "affiliate_url": "https://jmia.io/SQwhgdv",
@@ -1153,22 +1153,22 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 588,
      "price": 505,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/N52474852A/p/?o=be0e7a261fa5623e&shareId=_removed_",
-     "old_price": 588
+     "url": "https://www.noon.com/egypt-ar/N52474852A/p/?o=be0e7a261fa5623e&shareId=_removed_"
     },
     {
      "affiliate_url": "https://jmia.io/Qa3R5cD",
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 600,
      "price": 500,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/maybelline-maybelline-new-york-lash-sensational-sky-high-mascara-30915897.html",
-     "old_price": 600
+     "url": "https://www.jumia.com.eg/ar/maybelline-maybelline-new-york-lash-sensational-sky-high-mascara-30915897.html"
     }
    ],
    "spec": "أسود",
@@ -1189,11 +1189,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 1599,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/khamra-perfume-eau-de-parfum-for-unisex-100-ml/ZA6AFD0680BB298ADC0A4Z/p/?o=aff5aef703349a6b",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-ar/khamra-perfume-eau-de-parfum-for-unisex-100-ml/ZA6AFD0680BB298ADC0A4Z/p/?o=aff5aef703349a6b"
     },
     {
      "affiliate_url": "https://jmia.io/AaTa1ls",
@@ -1296,22 +1296,22 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 7260,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/mora-textile-drill-blanket-model-l76-size-220-240-country-of-origin-spain.-133711734.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/ar/mora-textile-drill-blanket-model-l76-size-220-240-country-of-origin-spain.-133711734.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/blanket-spainsh-color-off-white-color-size-king-220-240-model-perla-l76-country-of-origin-spain/ZF2B362153861B1127B00Z/p/?o=c034afc33c111a2b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 7260,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/blanket-spainsh-color-off-white-color-size-king-220-240-model-perla-l76-country-of-origin-spain/ZF2B362153861B1127B00Z/p/?o=c034afc33c111a2b",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-ar/blanket-spainsh-color-off-white-color-size-king-220-240-model-perla-l76-country-of-origin-spain/ZF2B362153861B1127B00Z/p/?o=c034afc33c111a2b"
     }
    ],
    "spec": "220×240 سم",
@@ -1331,22 +1331,22 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 7260,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/mora-plain-perla-textile-drill-blanket-model-g18-size-220-240-country-of-origin-spain.-134292045.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/ar/mora-plain-perla-textile-drill-blanket-model-g18-size-220-240-country-of-origin-spain.-134292045.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/blanket-spainsh-off-white-color-size-king-220-240-model-perla-g18-from-mora/Z624007217B2FA2D22702Z/p/?o=z624007217b2fa2d22702z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 7260,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/blanket-spainsh-off-white-color-size-king-220-240-model-perla-g18-from-mora/Z624007217B2FA2D22702Z/p/?o=z624007217b2fa2d22702z-1",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-ar/blanket-spainsh-off-white-color-size-king-220-240-model-perla-g18-from-mora/Z624007217B2FA2D22702Z/p/?o=z624007217b2fa2d22702z-1"
     }
    ],
    "spec": "220×240 سم",
@@ -1366,22 +1366,22 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 7260,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/mora-mora-plain-engraved-textile-drill-blanket-model-f93-size-220-240-country-of-origin-spain.-133608272.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/ar/mora-mora-plain-engraved-textile-drill-blanket-model-f93-size-220-240-country-of-origin-spain.-133608272.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/mora-blanket-model-engraved-f93-color-gray-size-220-240-fabric-from-85-acrylic-15-polyester-weight-4-45-kg-country-of-origin-spain/Z5D0DC18C816D68847E5FZ/p/?o=z5d0dc18c816d68847e5fz-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 7260,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/mora-blanket-model-engraved-f93-color-gray-size-220-240-fabric-from-85-acrylic-15-polyester-weight-4-45-kg-country-of-origin-spain/Z5D0DC18C816D68847E5FZ/p/?o=z5d0dc18c816d68847e5fz-1",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-ar/mora-blanket-model-engraved-f93-color-gray-size-220-240-fabric-from-85-acrylic-15-polyester-weight-4-45-kg-country-of-origin-spain/Z5D0DC18C816D68847E5FZ/p/?o=z5d0dc18c816d68847e5fz-1"
     }
    ],
    "spec": "220×240 سم، رمادي",
@@ -1412,11 +1412,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 549.95,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/baby-dry-diapers-size-1-new-born-2-5-kg-60-diapers/N20676311A/p/?o=b907a8629ecd8a7b",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-ar/baby-dry-diapers-size-1-new-born-2-5-kg-60-diapers/N20676311A/p/?o=b907a8629ecd8a7b"
     }
    ],
    "spec": "60 حفاضة",
@@ -1448,11 +1448,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 166.95,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/baby-hair-shampoo-for-new-born-500-ml/N50750640A/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-ar/baby-hair-shampoo-for-new-born-500-ml/N50750640A/p/"
     }
    ],
    "spec": "500 مل",
@@ -1483,11 +1483,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 132.3,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/baby-wet-wipes-complete-clean-64-wipes/N11583794A/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-ar/baby-wet-wipes-complete-clean-64-wipes/N11583794A/p/"
     }
    ],
    "spec": "64 منديل",
@@ -1508,22 +1508,22 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 45450,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/hp-ai-15-fd2003ne-laptop-intel-core-ultra-5-225u-16gb-ram-512gb-ssd-15-6-fhd-natural-silver-english-silver/N70433963V/p/?o=bfeb9c82b73197eb",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/hp-ai-15-fd2003ne-laptop-intel-core-ultra-5-225u-16gb-ram-512gb-ssd-15-6-fhd-natural-silver-english-silver/N70433963V/p/?o=bfeb9c82b73197eb"
     },
     {
      "affiliate_url": "https://jmia.io/sHjQy4H",
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 47147,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/hp-laptop-ai-15-fd2003ne-intel-core-ultra-5-225u16gb-ram-512-gb-ssd-intel-graphics-15.6-fhd-backlit-dos-natural-silver-135115067.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/ar/hp-laptop-ai-15-fd2003ne-intel-core-ultra-5-225u16gb-ram-512-gb-ssd-intel-graphics-15.6-fhd-backlit-dos-natural-silver-135115067.html"
     }
    ],
    "spec": "Intel Core Ultra 5-225U، رام 16GB، SSD 512GB، شاشة 15.6 بوصة FHD",
@@ -1580,11 +1580,11 @@
      "deep_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 53599,
      "price": 48799,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/hp-victus-15-fa2013dx-intel-core-i5-13420h-512gb-ssd-8gb-ram-nvidia-geforce-rtx-3050-15.6-inch-fhd-win.11-mica-silver-b95whua-134071677.html",
-     "old_price": 53599
+     "url": "https://www.jumia.com.eg/hp-victus-15-fa2013dx-intel-core-i5-13420h-512gb-ssd-8gb-ram-nvidia-geforce-rtx-3050-15.6-inch-fhd-win.11-mica-silver-b95whua-134071677.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/hp-victus-15-fa2013dx-laptop-with-15-6-inch-fhd-intel-core-i5-13420h-8-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3050-english-win11-mica-silver-english-mica-silver/N70250131V/p/?o=b05070aa7baa6ecb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -1659,11 +1659,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 1932,
      "price": 1667,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/redmi-buds-6-active-in-ear-earbuds-noise-cancellation-up-to-30-hours-blue-xiaomi-mpg3898417.html",
-     "old_price": 1932
+     "url": "https://www.jumia.com.eg/redmi-buds-6-active-in-ear-earbuds-noise-cancellation-up-to-30-hours-blue-xiaomi-mpg3898417.html"
     }
    ],
    "spec": "بلوتوث 5.3، إلغاء ضوضاء للمكالمات، بطارية حتى 30 ساعة",
@@ -1762,11 +1762,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 4354,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/xbox-series-x-s-controller-carbon-black-microsoft-mpg765612.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/xbox-series-x-s-controller-carbon-black-microsoft-mpg765612.html"
     }
    ],
    "spec": "متوافقة مع Xbox Series X|S وOne وويندوز، بلوتوث",
@@ -1786,11 +1786,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 50700,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/?o=fef7fc20742203bb",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/?o=fef7fc20742203bb"
     },
     {
      "affiliate_url": null,
@@ -1821,11 +1821,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 3300,
      "price": 2945,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/york-15-kg-adjustable-chrome-dumbbell-set-with-storage-case-free-workout-gloves-ideal-for-home-strength-and-fitness-training-135204650.html",
-     "old_price": 3300
+     "url": "https://www.jumia.com.eg/york-15-kg-adjustable-chrome-dumbbell-set-with-storage-case-free-workout-gloves-ideal-for-home-strength-and-fitness-training-135204650.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/adjustable-chrome-dumbbell-weight-set-with-bar-link-for-weightlifting-exercises-with-carrying-bag-15kg/Z06BE7CF4AF00B26B292DZ/p/?o=fe6941bd184f5b3e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -1848,6 +1848,7 @@
    "drop": false,
    "id": "hulk-dumbbell-set-5kg",
    "image": "https://f.nooncdn.com/p/9e87df3e6e345927bc99908a6b5744df%7Cpzsku/Z8EFE96C2C3C039AB7224Z/45/1768915022/14659f43-3c62-4e05-bf4c-2514632cc23e.jpg?width=1200",
+   "last_checked": "2026-12-15",
    "name": "طقم دامبل هالك 5 كجم - قطعتين",
    "old_price": 908,
    "retailers": [
@@ -1865,8 +1866,7 @@
    ],
    "spec": "طقم دامبل قطعتين للتمارين المنزلية وبناء العضلات",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 633 جنيه",
-   "last_checked": "2026-12-15"
+   "verdict_reason": "نون أرخص سعر حالي 633 جنيه"
   },
   {
    "category": "sports",
@@ -1909,6 +1909,7 @@
    "drop": false,
    "id": "bosch-gsb-570",
    "image": "https://ahmediahardware.com/wp-content/uploads/2021/03/0016685_bosch-drill-impact-drill-gsb570-professional_635.jpeg",
+   "last_checked": "2026-12-15",
    "name": "شنيور بوش GSB 570",
    "old_price": 2803,
    "retailers": [
@@ -1917,11 +1918,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 2300,
      "price": 1870,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/bosch-gsb-570-impact-drill-570w-134338418.html",
-     "old_price": 2300
+     "url": "https://www.jumia.com.eg/bosch-gsb-570-impact-drill-570w-134338418.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/bosch-gsb-570-professional-impact-drill-570-watt/Z173F3267D9DABE3C6866Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -1937,8 +1938,7 @@
    ],
    "spec": "570 واط، ظرف 13 مم، وضع طرق للحفر في الخرسانة والخشب والمعدن",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,870 جنيه",
-   "last_checked": "2026-12-15"
+   "verdict_reason": "جوميا أرخص سعر حالي 1,870 جنيه"
   },
   {
    "category": "tools",
@@ -1952,22 +1952,22 @@
      "affiliate_url": "https://jmia.io/K0fGrJI",
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 4400,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/bosch-gsb-16-re-13mm-750w-professional-impact-drill-134437792.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/bosch-gsb-16-re-13mm-750w-professional-impact-drill-134437792.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/bosch-gsb-16-re-13mm-chuck-drill-750w-standard-hammer-0-2600-rpm-with-carry-case/Z7F3E0EFCD9BE32ED76CFZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 4150,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/bosch-gsb-16-re-13mm-chuck-drill-750w-standard-hammer-0-2600-rpm-with-carry-case/Z7F3E0EFCD9BE32ED76CFZ/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/bosch-gsb-16-re-13mm-chuck-drill-750w-standard-hammer-0-2600-rpm-with-carry-case/Z7F3E0EFCD9BE32ED76CFZ/p/"
     }
    ],
    "spec": "750 واط، ظرف 13 مم، سرعة متغيرة، مع شنطة",
@@ -1979,6 +1979,7 @@
    "drop": false,
    "id": "bosch-gws-700",
    "image": "https://suministrosgonzacar.es/cdn/shop/files/gws700.jpg?v=1739867776&width=1445",
+   "last_checked": "2026-12-15",
    "name": "صاروخ بوش GWS 700",
    "old_price": 2069,
    "retailers": [
@@ -1987,28 +1988,27 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 2069,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/bosch-gws700-4-5-115-mm-angle-grinder-710-w-professional-grinding-cutting-tool-with-ergonomic-design/ZE862B5E657D3DDA9003EZ/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/bosch-gws700-4-5-115-mm-angle-grinder-710-w-professional-grinding-cutting-tool-with-ergonomic-design/ZE862B5E657D3DDA9003EZ/p/"
     },
     {
      "affiliate_url": "https://jmia.io/qKA2XAJ",
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 2300,
      "price": 1870,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/bosch-gws-700-professional-angle-grinder-710-w-134338424.html",
-     "old_price": 2300
+     "url": "https://www.jumia.com.eg/bosch-gws-700-professional-angle-grinder-710-w-134338424.html"
     }
    ],
    "spec": "710 واط، قرص 115 مم (4.5 بوصة)، 12000 لفة في الدقيقة",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,870 جنيه",
-   "last_checked": "2026-12-15"
+   "verdict_reason": "جوميا أرخص سعر حالي 1,870 جنيه"
   },
   {
    "category": "car",
@@ -2070,11 +2070,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 5500,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large-dust-cup-5-stage-filtration-cyclonic-dust-collector-one-touch-dust-ejection-2400mah-battery-black/Z5EC113C2E02265B2145FZ/p/?o=e3a8de557c37069d",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large-dust-cup-5-stage-filtration-cyclonic-dust-collector-one-touch-dust-ejection-2400mah-battery-black/Z5EC113C2E02265B2145FZ/p/?o=e3a8de557c37069d"
     }
    ],
    "spec": "شفط 21kPa، بطارية 2400mAh، فلترة 5 مراحل، كوب غبار 150 مل",
@@ -2094,22 +2094,22 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 12443,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/a810-2-dash-cam-set-true-4k-hdr-dual-vision-built-in-gps-logger-adas-starvis-2-imx-678-150-wide-sensor-optional-parking-mode-with-motion-detection-time-lapse/N70071521V/p/?o=b688a4730a1d422d",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/a810-2-dash-cam-set-true-4k-hdr-dual-vision-built-in-gps-logger-adas-starvis-2-imx-678-150-wide-sensor-optional-parking-mode-with-motion-detection-time-lapse/N70071521V/p/?o=b688a4730a1d422d"
     },
     {
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 14409.95,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/generic-70mai-a810s-4k-dash-cam-front-and-rear-4k1080p-dual-starvis-2-car-dash-camera-for-cars-4g-lte-remote-access-ai-motion-detection-wifi-6-5-gps-24h-parking-mode-hdr-night-vision-voice-control-adas-135022603.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/generic-70mai-a810s-4k-dash-cam-front-and-rear-4k1080p-dual-starvis-2-car-dash-camera-for-cars-4g-lte-remote-access-ai-motion-detection-wifi-6-5-gps-24h-parking-mode-hdr-night-vision-voice-control-adas-135022603.html"
     }
    ],
    "spec": "أمامية 4K + خلفية 1080P، GPS وADAS، رؤية ليلية، مستشعر Sony STARVIS 2",
@@ -2175,11 +2175,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 16500,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/galaxy-a26-5g-dual-sim-black-6gb-ram-128gb-middle-east-version/N70158910V/p/?o=f4636c7a4095f0cf",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/galaxy-a26-5g-dual-sim-black-6gb-ram-128gb-middle-east-version/N70158910V/p/?o=f4636c7a4095f0cf"
     }
    ],
    "spec": "شاشة Super AMOLED 6.7 بوصة 120Hz • بطارية 5000 • كاميرا 50MP • مقاومة IP67",
@@ -2191,6 +2191,7 @@
    "drop": false,
    "id": "galaxy-a35",
    "image": "https://www.mhcworld.co.za/cdn/shop/files/samsung-smart-phones-samsung-galaxy-a35-5g-128gb-dual-sim-awesome-ice-blue-32306309824601.jpg?v=1778446451&width=1200",
+   "last_checked": "2026-12-15",
    "name": "سامسونج جالاكسي A35 (5G) — 8 جيجا رام + 128 جيجا",
    "retailers": [
     {
@@ -2210,17 +2211,16 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 23657,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/galaxy-a35-dual-sim-awesome-ice-blue-8gb-ram-128gb-5g-middle-east-version/N70049810V/p/?o=d5f865bc026657dd",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/galaxy-a35-dual-sim-awesome-ice-blue-8gb-ram-128gb-5g-middle-east-version/N70049810V/p/?o=d5f865bc026657dd"
     }
    ],
    "spec": "شاشة Super AMOLED 6.6 بوصة • بطارية 5000 • كاميرا 50MP • معالج Exynos 1380",
    "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 23,657 جنيه — السعر طلع، استنى نزول",
-   "last_checked": "2026-12-15"
+   "verdict_reason": "نون أرخص سعر حالي 23,657 جنيه — السعر طلع، استنى نزول"
   },
   {
    "category": "phones",
@@ -2234,11 +2234,11 @@
      "affiliate_url": "https://jmia.io/W9GJCWx",
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 9500,
      "price": 9260,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/honor-x5c-plus-dual-sim-4g-128gb4gb-midnight-black-134077036.html",
-     "old_price": 9500
+     "url": "https://www.jumia.com.eg/honor-x5c-plus-dual-sim-4g-128gb4gb-midnight-black-134077036.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x5c-plus-4g-dual-sim-4gb-ram-128gb-midnight-black-middle-east-version/N70221570V/p/?o=c3d0fcf39087500a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -2261,6 +2261,7 @@
    "drop": false,
    "id": "honor-x7d",
    "image": "https://mc-static.fast.eu/pics/30/30030481/30030481?993644534",
+   "last_checked": "2026-12-15",
    "name": "هونر X7d — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
@@ -2279,17 +2280,16 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 15199,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-velvet-black-middle-east-version/N70211444V/p/?o=e3abe6b13b3a34ae",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-velvet-black-middle-east-version/N70211444V/p/?o=e3abe6b13b3a34ae"
     }
    ],
    "spec": "شاشة 6.77 بوصة 120Hz • بطارية 6500 • كاميرا 108MP • مقاومة IP65",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 15,199 جنيه",
-   "last_checked": "2026-12-15"
+   "verdict_reason": "نون أرخص سعر حالي 15,199 جنيه"
   },
   {
    "category": "phones",
@@ -2338,11 +2338,11 @@
      "affiliate_url": "https://jmia.io/j9zLJjJ",
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 13220,
      "price": 9999,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/infinix-hot-60i-128-6gb-mobile-phone-meadow-green-134038835.html",
-     "old_price": 13220
+     "url": "https://www.jumia.com.eg/infinix-hot-60i-128-6gb-mobile-phone-meadow-green-134038835.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/hot-60i-dual-sim-sleek-black-6-6gb-ram-128gb-4g-middle-east-version/N70204489V/p/?o=c1323c26d47edd5f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -2365,6 +2365,7 @@
    "drop": true,
    "id": "infinix-hot-70",
    "image": "https://f.nooncdn.com/p/pzsku/Z28782675BDD88BD1AAE6Z/45/_/1783937284/fe56f39d-67f1-4f03-a457-78aaf8b9cc00.jpg?width=800",
+   "last_checked": "2026-12-15",
    "name": "إنفينكس هوت 70 — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
@@ -2392,8 +2393,7 @@
    ],
    "spec": "شاشة IPS 6.78 بوصة 120Hz • بطارية 6000 • كاميرا 50MP • شحن 45W",
    "verdict": "buy",
-   "verdict_reason": "نزل من 13,499 لـ 13,222 — وفّرت 277 جنيه",
-   "last_checked": "2026-12-15"
+   "verdict_reason": "نزل من 13,499 لـ 13,222 — وفّرت 277 جنيه"
   },
   {
    "category": "phones",
@@ -2419,11 +2419,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 19777,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/note-50-s-dual-sim-titanium-grey-8gb-ram-256gb-5g-middle-east-version/N70166624V/p/?o=ffeaed2b0512a9dd",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/note-50-s-dual-sim-titanium-grey-8gb-ram-256gb-5g-middle-east-version/N70166624V/p/?o=ffeaed2b0512a9dd"
     }
    ],
    "spec": "شاشة AMOLED 6.78 بوصة 144Hz • بطارية 5200 • كاميرا 64MP • شحن 45W",
@@ -2443,22 +2443,22 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 34531.2,
      "price": 28776,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/reno-16f-dual-sim-5g-8gb-256gb-pop-white-oppo-mpg3970089.html",
-     "old_price": 34531.2
+     "url": "https://www.jumia.com.eg/reno-16f-dual-sim-5g-8gb-256gb-pop-white-oppo-mpg3970089.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/oppo-reno16-f-dual-sim-pop-white-8gb-ram-256gb-5g-middle-east-version/N70406196V/p/?o=e6e3f101358cb22f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 32999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/oppo-reno16-f-dual-sim-pop-white-8gb-ram-256gb-5g-middle-east-version/N70406196V/p/?o=e6e3f101358cb22f",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/oppo-reno16-f-dual-sim-pop-white-8gb-ram-256gb-5g-middle-east-version/N70406196V/p/?o=e6e3f101358cb22f"
     }
    ],
    "spec": "شاشة AMOLED 6.57 بوصة 120Hz • بطارية 7000 • كاميرا 50MP ثلاثية • شحن 80W",
@@ -2489,11 +2489,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 13199,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/c71-dual-sim-forest-owl-4gb-ram-256gb-4g-middle-east-version/N70355975V/p/?o=cec63998425c335b",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/c71-dual-sim-forest-owl-4gb-ram-256gb-4g-middle-east-version/N70355975V/p/?o=cec63998425c335b"
     }
    ],
    "spec": "شاشة 6.67 بوصة 120Hz • بطارية 6000 • كاميرا 50MP • شحن 45W",
@@ -2525,11 +2525,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 15879.55,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/c75-dual-sim-storm-black-8gb-256gb-4g-middle-east-version/N70136361V/p/?o=eb766a2ec6da91da",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/c75-dual-sim-storm-black-8gb-256gb-4g-middle-east-version/N70136361V/p/?o=eb766a2ec6da91da"
     }
    ],
    "spec": "شاشة IPS 6.72 بوصة 90Hz • بطارية 5828 • كاميرا 50MP • مقاومة IP68/IP69",
@@ -2561,11 +2561,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 12800,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/c75x-dual-sim-coral-pink-6gb-ram-128gb-4g-middle-east-version/N70173706V/p/?o=b3f62271856c6efe",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/c75x-dual-sim-coral-pink-6gb-ram-128gb-4g-middle-east-version/N70173706V/p/?o=b3f62271856c6efe"
     }
    ],
    "spec": "شاشة IPS 6.67 بوصة 120Hz • بطارية 5310 • كاميرا 50MP • مقاومة IP68/IP69",
@@ -2620,11 +2620,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 27499,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/9-kg-front-load-washing-machine-with-1400-rpm-steam-thinq-wi-fi-platinum-silver-f4y2vygyp-f4y2vygyp-platinum-silver-9-kg-f4y2vygyp-platinum-silver/N70266612V/p/?o=b9801fd4dd9d0b7b",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/9-kg-front-load-washing-machine-with-1400-rpm-steam-thinq-wi-fi-platinum-silver-f4y2vygyp-f4y2vygyp-platinum-silver-9-kg-f4y2vygyp-platinum-silver/N70266612V/p/?o=b9801fd4dd9d0b7b"
     }
    ],
    "spec": "تحميل أمامي • 1400 لفة • بخار • ThinQ واي فاي • انفرتر دايركت درايف • فضي بلاتينيوم",
@@ -2687,11 +2687,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 36350,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/refrigerator-no-frost-450-liter-2-doors-sj-58c-be-beige/N43912991A/p/?o=b0f9a1b01e12a2ec",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/refrigerator-no-frost-450-liter-2-doors-sj-58c-be-beige/N43912991A/p/?o=b0f9a1b01e12a2ec"
     }
    ],
    "spec": "نوفروست • 450 لتر • فلتر Ag+ Nano • تبريد هجين • بيج",
@@ -2769,22 +2769,22 @@
      "affiliate_url": "https://jmia.io/xV1594E",
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 9500,
      "price": 3950,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/blackdecker-black-decker-4.5l-rapid-air-convection-manual-aerofry-airfryer-black-af350-b5international-warranty-220v-supply-voltage-and-50hz-134221494.html",
-     "old_price": 9500
+     "url": "https://www.jumia.com.eg/blackdecker-black-decker-4.5l-rapid-air-convection-manual-aerofry-airfryer-black-af350-b5international-warranty-220v-supply-voltage-and-50hz-134221494.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/xl-air-fryer-with-1-3kg-anti-stick-with-rapid-air-convection-technology-suitable-for-3-5-people-4-5-l-1500-w-af350-b5-black/N41216984A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 4411,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/xl-air-fryer-with-1-3kg-anti-stick-with-rapid-air-convection-technology-suitable-for-3-5-people-4-5-l-1500-w-af350-b5-black/N41216984A/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/xl-air-fryer-with-1-3kg-anti-stick-with-rapid-air-convection-technology-suitable-for-3-5-people-4-5-l-1500-w-af350-b5-black/N41216984A/p/"
     }
    ],
    "spec": "1500 وات • 4.5 لتر / سلة 1.3 كجم • تحكم ميكانيكي • حرارة 80-200° • تايمر 30 دقيقة • تقنية Rapid Air • أسود",
@@ -2915,11 +2915,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 8139.05,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/kenwood-homebake-khh01-000si-1400w-5l-silver-mixer-stand-5-2-l-1400-w-khh01-000si-silver/N70111910V/p/?o=e6e8c978699d61ab",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/kenwood-homebake-khh01-000si-1400w-5l-silver-mixer-stand-5-2-l-1400-w-khh01-000si-silver/N70111910V/p/?o=e6e8c978699d61ab"
     }
    ],
    "spec": "1000 وات • وعاء ستانلس • خلط كوكبي • مضرب + خفاقة + خطاف عجين • سرعات متعددة • فضي",
@@ -2950,11 +2950,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 6359,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com:443/egypt-en/essential-air-fryer-with-rapid-air-technology-4-1-l-1400-w-hd9200-91-90-black/N53270133A/p/?o=a5beb27ee81375eb",
-     "old_price": null
+     "url": "https://www.noon.com:443/egypt-en/essential-air-fryer-with-rapid-air-technology-4-1-l-1400-w-hd9200-91-90-black/N53270133A/p/?o=a5beb27ee81375eb"
     }
    ],
    "spec": "1400 وات • 4.1 لتر • تايمر 30 دقيقة • تحكم يدوي • تقنية Rapid Air",
@@ -3022,11 +3022,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 3998.95,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-50-liters-rubis-pro-50-v-eg-1-white/N70154614V/p/?o=d38adddfd413169d",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-50-liters-rubis-pro-50-v-eg-1-white/N70154614V/p/?o=d38adddfd413169d"
     }
    ],
    "spec": "50 لتر • تيتانيوم • عنصر نحاس • 1500 وات • أبيض",
@@ -3057,11 +3057,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 5909.9,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-with-adaptor-speed-evo-10-l-ng-adpt-white/N70249482V/p/?o=ae49bd8e43f24bfe",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-with-adaptor-speed-evo-10-l-ng-adpt-white/N70249482V/p/?o=ae49bd8e43f24bfe"
     }
    ],
    "spec": "10 لتر • غاز طبيعي • مع أدابتور • تصميم مدمج • أبيض",
@@ -3091,11 +3091,11 @@
      "affiliate_url": null,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 6830,
      "price": 6210,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/en/el1145627slv-conf",
-     "old_price": 6830
+     "url": "https://www.raneen.com/en/el1145627slv-conf"
     }
    ],
    "spec": "10 لتر • غاز طبيعي • شاشة ديجيتال • إشعال إلكتروني • ضمان 3 سنوات • رمادي",
@@ -3124,11 +3124,11 @@
      "affiliate_url": null,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 3898,
      "price": 3369,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/en/fresh-relax-electric-water-heater-50-liters-white-2",
-     "old_price": 3898
+     "url": "https://www.raneen.com/en/fresh-relax-electric-water-heater-50-liters-white-2"
     }
    ],
    "spec": "50 لتر • 1500 وات • عزل بولي يوريثان • ترمومتر تناظري • أمان مزدوج • أبيض",
@@ -3160,11 +3160,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 3879,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/electric-water-heater-relax-80-liter-500008903-white/N46494506A/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/electric-water-heater-relax-80-liter-500008903-white/N46494506A/p/"
     }
    ],
    "spec": "80 لتر • 1500 وات • عزل بولي يوريثان • ترمومتر تناظري • أمان مزدوج • أبيض",
@@ -3184,22 +3184,22 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 4318.92,
      "price": 3999,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/zanussi-zye05031wn-electric-termo-plus-water-heater-50-liter-power-1500-w-44388557.html",
-     "old_price": 4318.92
+     "url": "https://www.jumia.com.eg/zanussi-zye05031wn-electric-termo-plus-water-heater-50-liter-power-1500-w-44388557.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/zanussi-electric-water-heater-50-liter-digital-termo-plus-white-zye05031wn/ZA073032F83C77EA6D520Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 5089,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/zanussi-electric-water-heater-50-liter-digital-termo-plus-white-zye05031wn/ZA073032F83C77EA6D520Z/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/zanussi-electric-water-heater-50-liter-digital-termo-plus-white-zye05031wn/ZA073032F83C77EA6D520Z/p/"
     }
    ],
    "spec": "50 لتر • ديجيتال LED • 1500 وات • موفر للطاقة • مضاد للبكتيريا • أبيض",
@@ -3218,22 +3218,22 @@
      "affiliate_url": "https://jmia.io/aE3huJa",
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 13800,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/haier-43-inch-smart-fhd-qled-uhd-frameless-tv-with-built-in-receiver-h43s80gfx-134977355.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/haier-43-inch-smart-fhd-qled-uhd-frameless-tv-with-built-in-receiver-h43s80gfx-134977355.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/43-inch-full-hd-smart-google-tv-with-wide-color-gamut-hdr10-chromecast-bluetooth-5-1-built-in-satellite-receiver-h43s80gfx-black/N70379490V/p/?o=dceed6879e2f2dae&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 13490,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/43-inch-full-hd-smart-google-tv-with-wide-color-gamut-hdr10-chromecast-bluetooth-5-1-built-in-satellite-receiver-h43s80gfx-black/N70379490V/p/?o=dceed6879e2f2dae",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/43-inch-full-hd-smart-google-tv-with-wide-color-gamut-hdr10-chromecast-bluetooth-5-1-built-in-satellite-receiver-h43s80gfx-black/N70379490V/p/?o=dceed6879e2f2dae"
     }
    ],
    "spec": "شاشة 43 بوصة FHD QLED • جوجل TV • HDR10 • كروم كاست • ريسيفر داخلي",
@@ -3298,11 +3298,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 9298.95,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/32-hd-smart-tv-hyper-real-engine-hdr-ots-lite-tizen-os-2025-black-ua32h5000fuxeg-ua32h5000fuxeg-black/N70199666V/p/?o=d8b43ca34bade03a",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/32-hd-smart-tv-hyper-real-engine-hdr-ots-lite-tizen-os-2025-black-ua32h5000fuxeg-ua32h5000fuxeg-black/N70199666V/p/?o=d8b43ca34bade03a"
     }
    ],
    "spec": "شاشة 32 بوصة HD • نظام Tizen • ريسيفر داخلي • HDR",
@@ -3368,11 +3368,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 23999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/55-inch-mini-led-4k-smart-tv-advanced-ai-picture-engine-hdr10-smart-tizen-os-2026-black-ua55m70hauxeg-ua55m70hauxeg-black/N70373636V/p/?o=d3af9c40a1e58b5b",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/55-inch-mini-led-4k-smart-tv-advanced-ai-picture-engine-hdr10-smart-tizen-os-2026-black-ua55m70hauxeg-ua55m70hauxeg-black/N70373636V/p/?o=d3af9c40a1e58b5b"
     }
    ],
    "spec": "شاشة 55 بوصة Mini LED 4K • محرك AI للصورة • نظام Tizen • HDR10+ • ريسيفر داخلي",
@@ -3384,6 +3384,7 @@
    "drop": false,
    "id": "samsung-55-u8000h",
    "image": "https://www.samsungstoretunisie.tn/8126-large_default/samsung-smart-tv-55-crystal-uhd-4k-u8000h-prix-tunisie.jpg",
+   "last_checked": "2026-12-15",
    "name": "سامسونج 55 بوصة Crystal UHD U8000H (4K) — 2026",
    "old_price": 32500,
    "retailers": [
@@ -3403,23 +3404,23 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 32500,
      "price": 20990,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/55-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua55u8000huxeg-black/N70370908V/p/?o=f177a3e10d69282a",
-     "old_price": 32500
+     "url": "https://www.noon.com/egypt-en/55-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua55u8000huxeg-black/N70370908V/p/?o=f177a3e10d69282a"
     }
    ],
    "spec": "شاشة 55 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 20,499 جنيه",
-   "last_checked": "2026-12-15"
+   "verdict_reason": "جوميا أرخص سعر حالي 20,499 جنيه"
   },
   {
    "category": "screens",
    "drop": false,
    "id": "samsung-58-u8000f",
    "image": "https://f.nooncdn.com/p/pzsku/Z58A8E1E9B0E0E880843CZ/45/_/1772180692/3402e12c-a334-4afa-93d1-abd862c31941.jpg?width=800",
+   "last_checked": "2026-12-15",
    "name": "سامسونج 58 بوصة Crystal UHD U8000F (4K) — 2025",
    "old_price": 25000,
    "retailers": [
@@ -3448,8 +3449,7 @@
    ],
    "spec": "شاشة 58 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 21,499 جنيه",
-   "last_checked": "2026-12-15"
+   "verdict_reason": "جوميا أرخص سعر حالي 21,499 جنيه"
   },
   {
    "category": "screens",
@@ -3475,11 +3475,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 27999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/65-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua65u8000huxeg-black/N70369504V/p/?o=bc68d38c05924a3c",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/65-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua65u8000huxeg-black/N70369504V/p/?o=bc68d38c05924a3c"
     }
    ],
    "spec": "شاشة 65 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
@@ -3617,11 +3617,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 36999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/dell-pro-essentials-15-pv15250-i5-1334u-8gb-512gb-ssd-intel-uhd-15-6-fhd-eng-keyboard-dos-1yr-ps-black/N70385975V/p/?o=bff85e9987e5697b",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/dell-pro-essentials-15-pv15250-i5-1334u-8gb-512gb-ssd-intel-uhd-15-6-fhd-eng-keyboard-dos-1yr-ps-black/N70385975V/p/?o=bff85e9987e5697b"
     }
    ],
    "spec": "معالج Core i5-1334U • رام 8GB • SSD 512GB • شاشة 15.6 بوصة FHD 120Hz",
@@ -3677,22 +3677,22 @@
      "affiliate_url": "https://jmia.io/bXBR3aB",
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 39199,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/hp-laptop-ai-15-fd2040ne-intel-core-ultra-5-225u-8gb-ram-512-gb-ssd-intel-graphics-15.6-fhd-dos-natural-silver-135118305.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/hp-laptop-ai-15-fd2040ne-intel-core-ultra-5-225u-8gb-ram-512-gb-ssd-intel-graphics-15.6-fhd-dos-natural-silver-135118305.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/hp-laptop-ai-15-fd2040ne-intel-core-ultra-5-225u-8gb-ram-512gb-ssd-intel-graphics-15-6-fhd-dos-natural-silver-english-silver/N70433727V/p/?o=ae6ee863855982ed&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 39388,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/hp-laptop-ai-15-fd2040ne-intel-core-ultra-5-225u-8gb-ram-512gb-ssd-intel-graphics-15-6-fhd-dos-natural-silver-english-silver/N70433727V/p/?o=ae6ee863855982ed",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/hp-laptop-ai-15-fd2040ne-intel-core-ultra-5-225u-8gb-ram-512gb-ssd-intel-graphics-15-6-fhd-dos-natural-silver-english-silver/N70433727V/p/?o=ae6ee863855982ed"
     }
    ],
    "spec": "معالج Core Ultra 5-225U • رام 8GB • SSD 512GB • شاشة 15.6 بوصة FHD",
@@ -3712,11 +3712,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 28999,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/lenovo-laptop-ideapad-slim-3-15iru8-core-i3-1315u-8gb-256gb-ssd-intel-uhd-15.6-fhd-300nits-arabicenglish-keyboard-arctic-grey-135348830.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/lenovo-laptop-ideapad-slim-3-15iru8-core-i3-1315u-8gb-256gb-ssd-intel-uhd-15.6-fhd-300nits-arabicenglish-keyboard-arctic-grey-135348830.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/lenovo-ideapad-slim-3-15iru8-laptop-core-i3-1315u-8gb-ram-256gb-ssd-15-6-fhd-300nits-arabic-english-keyboard-arctic-grey-english-arabic-grey/N72921792V/p/?o=be4fb54bd1cc133a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -3829,11 +3829,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 1699,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/choice-earbuds-x7-lite-38-hour-long-battery-life-noise-cancelling-tws-earphones-white/N70152338V/p/?o=a86d3349113e86dc",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/choice-earbuds-x7-lite-38-hour-long-battery-life-noise-cancelling-tws-earphones-white/N70152338V/p/?o=a86d3349113e86dc"
     }
    ],
    "spec": "إلغاء ضوضاء ANC • بطارية حتى 38 ساعة • بلوتوث 5.4 • مقاومة IP54",
@@ -3900,11 +3900,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 6099,
      "price": 5296.7,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/flip-7-pro-sound-with-ai-sound-boost-up-to-16-hours-of-playtime-multi-speaker-connection-via-auracast-and-waterproof-dustproof-drop-proof-design-for-all-adventures-black/N70158704V/p/",
-     "old_price": 6099
+     "url": "https://www.noon.com/egypt-en/flip-7-pro-sound-with-ai-sound-boost-up-to-16-hours-of-playtime-multi-speaker-connection-via-auracast-and-waterproof-dustproof-drop-proof-design-for-all-adventures-black/N70158704V/p/"
     }
    ],
    "spec": "صوت JBL Pro مع AI Sound Boost • بطارية 16 ساعة • مقاومة IP68 • بلوتوث 5.4 • Auracast",
@@ -3959,22 +3959,22 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 4500,
      "price": 2650,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/samsung-samsung-galaxy-buds-core-wireless-bluetooth-earbuds-with-active-noise-cancellation-and-a-secure-fit.-135248599.html",
-     "old_price": 4500
+     "url": "https://www.jumia.com.eg/samsung-samsung-galaxy-buds-core-wireless-bluetooth-earbuds-with-active-noise-cancellation-and-a-secure-fit.-135248599.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-buds-core-true-wireless-bluetooth-earbuds-active-noise-cancellation-secure-fit-with-wingtip-easy-pairing-auto-switch-touch-control-black-black/N70187480V/p/?o=a472a8a94b56483d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 2981.2,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/galaxy-buds-core-true-wireless-bluetooth-earbuds-active-noise-cancellation-secure-fit-with-wingtip-easy-pairing-auto-switch-touch-control-black-black/N70187480V/p/?o=a472a8a94b56483d",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/galaxy-buds-core-true-wireless-bluetooth-earbuds-active-noise-cancellation-secure-fit-with-wingtip-easy-pairing-auto-switch-touch-control-black-black/N70187480V/p/?o=a472a8a94b56483d"
     }
    ],
    "spec": "إلغاء ضوضاء ANC • بطارية حتى 35 ساعة • بلوتوث • ترجمة فورية Galaxy AI",
@@ -3995,11 +3995,11 @@
      "deep_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 2432,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/logitech-g502-hero-high-performance-wired-gaming-mouse-hero-25k-sensor-25600-dpi-rgb-adjustable-weights-11-programmable-buttons-on-board-memory-pc-and-mac-134858631.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/logitech-g502-hero-high-performance-wired-gaming-mouse-hero-25k-sensor-25600-dpi-rgb-adjustable-weights-11-programmable-buttons-on-board-memory-pc-and-mac-134858631.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/g502-hero-high-performance-wired-gaming-mouse-hero-25k-sensor-25-600-dpi-rgb-adjustable-weights-11-programmable-buttons-on-board-memory-pc-and-mac/N21961435A/p/?o=aecd45b816be2e3f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -4043,11 +4043,11 @@
      "deep_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 23390,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/switch-oled-model-w-neon-red-neon-blue-joy-con-nintendo-mpg859870.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/switch-oled-model-w-neon-red-neon-blue-joy-con-nintendo-mpg859870.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/switch-oled-2021-model-joy-con/N51213202A/p/?o=de1fd7864e56871d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -4078,22 +4078,22 @@
      "deep_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 11629,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/sony-playstation-pulse-elite-wireless-headset-white-134993527.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/sony-playstation-pulse-elite-wireless-headset-white-134993527.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/pulse-elite-wireless-headset-white/N70051816V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 10555,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/pulse-elite-wireless-headset-white/N70051816V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/pulse-elite-wireless-headset-white/N70051816V/p/"
     }
    ],
    "spec": "صوت 3D • درايفرات Planar Magnetic • تقنية PlayStation Link • بلوتوث • مايك قابل للسحب",
@@ -4647,22 +4647,22 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 6840,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/casio-a700wevg-9adf-vintage-unisex-watch-131931982.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/casio-a700wevg-9adf-vintage-unisex-watch-131931982.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/stainless-steel-digital-wrist-watch-a700wevg-9adf/ZD04CB7345508A1104F6BZ/p/?o=f24d20e43ef044cf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 7190,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/stainless-steel-digital-wrist-watch-a700wevg-9adf/ZD04CB7345508A1104F6BZ/p/?o=f24d20e43ef044cf",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/stainless-steel-digital-wrist-watch-a700wevg-9adf/ZD04CB7345508A1104F6BZ/p/?o=f24d20e43ef044cf"
     }
    ],
    "spec": "ديجيتال • سوار ستانلس ستيل ذهبي • إضاءة LED • ستوب ووتش • 33.2 مم",
@@ -4691,11 +4691,11 @@
      "affiliate_url": null,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 3107,
      "price": 2779,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/en/casio-ae-1000w-4bvdf-digital-resin-band-sport-watch-for-men-orange",
-     "old_price": 3107
+     "url": "https://www.raneen.com/en/casio-ae-1000w-4bvdf-digital-resin-band-sport-watch-for-men-orange"
     }
    ],
    "spec": "ديجيتال • وقت العالم 31 منطقة زمنية • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.2 مم",
@@ -4714,21 +4714,21 @@
      "affiliate_url": "https://jmia.io/skPqv7T",
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 2750,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/casio-men-watch-digital-clear-dial-resin-band-ae-1100w-1avdf-134163219.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/casio-men-watch-digital-clear-dial-resin-band-ae-1100w-1avdf-134163219.html"
     },
     {
      "affiliate_url": null,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 3119,
      "price": 2789,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/en/casio-ae-1100w-1av-digital-sports-watch-for-men-resin-band-black-4971850934431blk",
-     "old_price": 3119
+     "url": "https://www.raneen.com/en/casio-ae-1100w-1av-digital-sports-watch-for-men-resin-band-black-4971850934431blk"
     }
    ],
    "spec": "ديجيتال • وقت العالم 31 منطقة زمنية • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.1 مم",
@@ -4748,22 +4748,22 @@
      "deep_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 3025,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/casio-resin-digital-watch-ae-1300wh-2avdf-134163244.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/casio-resin-digital-watch-ae-1300wh-2avdf-134163244.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-ae-1300wh-1a2vdf/Z5976ABFF17FB72EF8E88Z/p/?o=f59c6a7e0b03481d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 2620,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-ae-1300wh-1a2vdf/Z5976ABFF17FB72EF8E88Z/p/?o=f59c6a7e0b03481d",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-ae-1300wh-1a2vdf/Z5976ABFF17FB72EF8E88Z/p/?o=f59c6a7e0b03481d"
     }
    ],
    "spec": "ديجيتال • بطارية 10 سنوات • مقاومة للماء 100 متر • 42.1 مم",
@@ -4794,11 +4794,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 13910,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-gbx-100-8dr/Z430390A55E2F9A35BBF9Z/p/?o=abea58b16c11f74b",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-gbx-100-8dr/Z430390A55E2F9A35BBF9Z/p/?o=abea58b16c11f74b"
     }
    ],
    "spec": "جي شوك G-LIDE • بلوتوث • رسم بياني للمد والجزر وبيانات القمر • مقاومة للماء 200 متر • 46 مم",
@@ -4817,21 +4817,21 @@
      "affiliate_url": "https://jmia.io/ZXpgqrE",
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 4300,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/casio-mens-quartz-watch-analog-digital-display-and-resin-strap-hdc-700-1avdf-134070533.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/ar/casio-mens-quartz-watch-analog-digital-display-and-resin-strap-hdc-700-1avdf-134070533.html"
     },
     {
      "affiliate_url": null,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 4875,
      "price": 4359,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/en/casio-hdc-700-1avdf-casual-watch-for-men-resin-band-black-4549526176395blk",
-     "old_price": 4875
+     "url": "https://www.raneen.com/en/casio-hdc-700-1avdf-casual-watch-for-men-resin-band-black-4549526176395blk"
     }
    ],
    "spec": "أنالوج-ديجيتال • تيليميمو 30 • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.8 مم",
@@ -4851,22 +4851,22 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 1975,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/casio-w-217hm-5avdf-men-watch-133565087.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/casio-w-217hm-5avdf-men-watch-133565087.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-w-217hm-7bvdf/Z9011DDA449AA0E8B1FCFZ/p/?o=d0a3f700644acafd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 2070,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-w-217hm-7bvdf/Z9011DDA449AA0E8B1FCFZ/p/?o=d0a3f700644acafd",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-w-217hm-7bvdf/Z9011DDA449AA0E8B1FCFZ/p/?o=d0a3f700644acafd"
     }
    ],
    "spec": "ديجيتال • بطارية 7 سنوات • مقاومة للماء 50 متر • 41.2 مم",
@@ -4878,6 +4878,7 @@
    "drop": false,
    "id": "casio-w-218h-4bvdf",
    "image": "https://media.centrepointstores.com/i/centrepoint/163619927-W218H4BVDFCP18102021_01-2100.jpg",
+   "last_checked": "2026-12-15",
    "name": "ساعة كاسيو W-218H-4BVDF ديجيتال — مقاومة للماء 50 متر",
    "retailers": [
     {
@@ -4895,17 +4896,16 @@
      "affiliate_url": null,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 2325,
      "price": 2079,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/en/casio-w-218h-4bvdf-digital-resin-band-watch-for-unisex-red",
-     "old_price": 2325
+     "url": "https://www.raneen.com/en/casio-w-218h-4bvdf-digital-resin-band-watch-for-unisex-red"
     }
    ],
    "spec": "ديجيتال • بطارية 7 سنوات • مقاومة للماء 50 متر • 44.4 مم",
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
-   "last_checked": "2026-12-15"
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "watches",
@@ -4919,22 +4919,22 @@
      "affiliate_url": "https://jmia.io/Q4w1tG5",
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 2175,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/casio-men-analog-sports-watch-resin-diameter-blue-w-219h-2avdf-134258444.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/casio-men-analog-sports-watch-resin-diameter-blue-w-219h-2avdf-134258444.html"
     },
     {
      "affiliate_url": "https://www.noon.com:443/egypt-en/men-s-watch/N44260489A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 2175,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com:443/egypt-en/men-s-watch/N44260489A/p/",
-     "old_price": null
+     "url": "https://www.noon.com:443/egypt-en/men-s-watch/N44260489A/p/"
     }
    ],
    "spec": "ديجيتال • بطارية 7 سنوات • مقاومة للماء 50 متر • 48 مم",
@@ -4964,11 +4964,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 703.75,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/blemish-control-cleanser-for-acne-skin-and-blemish-prone-skin-236ml/N53417489A/p/?o=ada0a09cd7aadc6e",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/blemish-control-cleanser-for-acne-skin-and-blemish-prone-skin-236ml/N53417489A/p/?o=ada0a09cd7aadc6e"
     }
    ],
    "spec": "جل-رغوة • حمض الساليسيليك 2% + نياسيناميد • 3 سيراميدات أساسية • 236 مل",
@@ -5020,22 +5020,22 @@
      "affiliate_url": "https://jmia.io/R0n7bBW",
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 780,
      "price": 618,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/cerave-hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-236ml-133949061.html",
-     "old_price": 780
+     "url": "https://www.jumia.com.eg/cerave-hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-236ml-133949061.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/~cerave/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-236ml/N51065045A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 613.35,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/~cerave/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-236ml/N51065045A/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/~cerave/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-236ml/N51065045A/p/"
     }
    ],
    "spec": "غسول مرطب • سيراميدات + حمض الهيالورونيك • للبشرة العادية إلى الجافة • 236 مل",
@@ -5054,22 +5054,22 @@
      "affiliate_url": "https://jmia.io/KzmyG3D",
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 994,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/cerave-hydrating-cleanser-for-normal-to-dry-skin-473ml-25270728.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/cerave-hydrating-cleanser-for-normal-to-dry-skin-473ml-25270728.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-clear-473ml/N47570895A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 965.25,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-clear-473ml/N47570895A/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-clear-473ml/N47570895A/p/"
     }
    ],
    "spec": "غسول كريمي مرطب • 3 سيراميدات + حمض الهيالورونيك • للوجه والجسم • 473 مل",
@@ -5334,11 +5334,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 1299,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com:443/egypt-en/asad-for-men-by-lattafa-eau-de-parfum-100ml/Z396B1A4159D4F98F1B92Z/p/?o=z396b1a4159d4f98f1b92z-1",
-     "old_price": null
+     "url": "https://www.noon.com:443/egypt-en/asad-for-men-by-lattafa-eau-de-parfum-100ml/Z396B1A4159D4F98F1B92Z/p/?o=z396b1a4159d4f98f1b92z-1"
     }
    ],
    "spec": "أو دو بارفان • رجالي • 100 مل",
@@ -5369,11 +5369,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 1617,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/unisex-bade-e-al-oud-honor-glory-edp-spray-3-4-oz-fragrances/Z10143B91F64257E7A1BEZ/p/?o=z10143b91f64257e7a1bez-1",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/unisex-bade-e-al-oud-honor-glory-edp-spray-3-4-oz-fragrances/Z10143B91F64257E7A1BEZ/p/?o=z10143b91f64257e7a1bez-1"
     }
    ],
    "spec": "أو دو بارفان • يونيسكس • 100 مل",
@@ -5437,11 +5437,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 1059,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/daarej-pour-homme-verve-for-men-edp-100ml-100ml/N70305006V/p/?o=e4e4adee7748482f",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/daarej-pour-homme-verve-for-men-edp-100ml-100ml/N70305006V/p/?o=e4e4adee7748482f"
     }
    ],
    "spec": "أو دو بارفان • رجالي • 100 مل",
@@ -5472,11 +5472,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 1300,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/rasasi-daarej-by-al-rasasi-perfume-for-women-eau-de-parfum-100-ml-100-mlml/N70137423V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/rasasi-daarej-by-al-rasasi-perfume-for-women-eau-de-parfum-100-ml-100-mlml/N70137423V/p/"
     }
    ],
    "spec": "أو دو بارفان • حريمي • 100 مل",
@@ -5541,11 +5541,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 1850,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/hawas-elixir-for-men-100ml/N70152570V/p/?o=ecef272ec9eb66de",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/hawas-elixir-for-men-100ml/N70152570V/p/?o=ecef272ec9eb66de"
     }
    ],
    "spec": "أو دو بارفان • رجالي • 100 مل",
@@ -5564,11 +5564,11 @@
      "affiliate_url": "https://jmia.io/gk5Uwe5",
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 1980,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/rasasi-hawas-ice-edp-100ml-135243348.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/rasasi-hawas-ice-edp-100ml-135243348.html"
     },
     {
      "affiliate_url": "https://www.noon.com:443/egypt-en/product/N70071572V/p/?o=bc7383349319591b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -5673,11 +5673,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 2400,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/product/N70061018V/p/?o=eeeb43bf85275e7e",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/product/N70061018V/p/?o=eeeb43bf85275e7e"
     }
    ],
    "spec": "16 بوصة • 75 وات • 3 سرعات • ريموت كنترول • تايمر 8 ساعات • 6 ريش • أسود",
@@ -5731,11 +5731,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 3065,
      "price": 2554,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/tefal-easygliss-plus-steam-iron-2500w-durilium-airglide-soleplate-45gmin-continuous-steam-195gmin-steam-boost-anti-drip-made-in-france-fv5718e0-134961497.html",
-     "old_price": 3065
+     "url": "https://www.jumia.com.eg/tefal-easygliss-plus-steam-iron-2500w-durilium-airglide-soleplate-45gmin-continuous-steam-195gmin-steam-boost-anti-drip-made-in-france-fv5718e0-134961497.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/easygliss-steam-iron-270-0-ml-2500-0-w-fv5718-blue-and-white/N53412566A/p/?o=cfa11d7246a5088e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -5831,21 +5831,21 @@
      "affiliate_url": "https://jmia.io/lOv2XyW",
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 8335.04,
      "price": 7717.63,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/toshiba-liter-vacuum-cleaner-with-precise-and-adjustable-airflow-21-liter-capacity-2000-watts-blackaqua-blue-vc-dr200acmeb-134481323.html",
-     "old_price": 8335.04
+     "url": "https://www.jumia.com.eg/toshiba-liter-vacuum-cleaner-with-precise-and-adjustable-airflow-21-liter-capacity-2000-watts-blackaqua-blue-vc-dr200acmeb-134481323.html"
     },
     {
      "affiliate_url": null,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 9230,
      "price": 7029,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/en/vc-dr200acme-b-rofaeeltrade-conf",
-     "old_price": 9230
+     "url": "https://www.raneen.com/en/vc-dr200acme-b-rofaeeltrade-conf"
     }
    ],
    "spec": "2000 وات • سعة 21 لتر • شفط 21,000 باسكال • فلتر HEPA • كابل 6 م • أسود/أزرق مائي",
@@ -5944,11 +5944,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 495,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/58-piece-baby-dry-diapers-size-4-maxi-9-18-kg/N46218997A/p/?o=bc297b02c426c9ec",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/58-piece-baby-dry-diapers-size-4-maxi-9-18-kg/N46218997A/p/?o=bc297b02c426c9ec"
     }
    ],
    "spec": "حفاضات بيبي دراي • مقاس 4 كبير 9-18 كجم • 58 حفاضة",
@@ -5968,11 +5968,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 188,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/pampers-baby-wipes-sensitive-protect-56-wipes-135301093.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/pampers-baby-wipes-sensitive-protect-56-wipes-135301093.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/pampers-sensitive-protect-baby-wipes-56-wipes/N70064346V/p/?o=d42bfd6a013024ab&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -6013,11 +6013,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 249,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/workout-gloves-weight-lifting-gloves-for-men-and-women-breathable-half-finger-workout-gloves-for-weight-training-pull-up-gym-fitness-and-exercise-multicolor/Z937CF0AD9B8DFA073DEDZ/p/?o=z937cf0ad9b8dfa073dedz-1",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/workout-gloves-weight-lifting-gloves-for-men-and-women-breathable-half-finger-workout-gloves-for-weight-training-pull-up-gym-fitness-and-exercise-multicolor/Z937CF0AD9B8DFA073DEDZ/p/?o=z937cf0ad9b8dfa073dedz-1"
     }
    ],
    "spec": "قفازات جيم نصف أصبع • مانعة للانزلاق • قابلة للتعديل • لرفع الأثقال والتمارين وركوب الدراجات",
@@ -6047,11 +6047,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 168,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/55lb-hand-grip-strengthener-with-digital-counter-adjustable-forearm-exerciser-and-finger-trainer-for-home-workout/Z6FED7E20A02C97E44738Z/p/?o=f469a2e65215dc3d",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/55lb-hand-grip-strengthener-with-digital-counter-adjustable-forearm-exerciser-and-finger-trainer-for-home-workout/Z6FED7E20A02C97E44738Z/p/?o=f469a2e65215dc3d"
     }
    ],
    "spec": "مقوّي قبضة يد • قابل للتعديل 5–60 كجم • عدّاد رقمي • لتقوية الأصابع والمعصم والساعد",
@@ -6070,11 +6070,11 @@
      "affiliate_url": "https://jmia.io/nx6pyNz",
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 292,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/generic-resistance-band-set-5-levels-multi-colored-and-multi-colored-134485555.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/generic-resistance-band-set-5-levels-multi-colored-and-multi-colored-134485555.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/set-of-5-crossfit-latex-resistance-bands-0-37pound-0-37pound/N24042924A/p/?o=ed612f6aebde807d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -6104,11 +6104,11 @@
      "affiliate_url": "https://jmia.io/cc4FqiQ",
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 1937,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/bosch-jigsaw-450w-gst-650-65mm-cutting-depth-134635380.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/bosch-jigsaw-450w-gst-650-65mm-cutting-depth-134635380.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/bosch-gst-650-450w-65mm-wood-jigsaw-06015a8000/Z9FEE117AF77CB8E21936Z/p/?o=d34a677a1da1409f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -6138,22 +6138,22 @@
      "affiliate_url": "https://jmia.io/Fz3EiB9",
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 489,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/total-32-pcs-precision-screwdriver-134526497.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/total-32-pcs-precision-screwdriver-134526497.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/total-32-pcs-precision-screwdriver-bit-set-tacsd30326-silver-16-8-x-15-8-x-8-8cm/N51381262A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 304,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/total-32-pcs-precision-screwdriver-bit-set-tacsd30326-silver-16-8-x-15-8-x-8-8cm/N51381262A/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/total-32-pcs-precision-screwdriver-bit-set-tacsd30326-silver-16-8-x-15-8-x-8-8cm/N51381262A/p/"
     }
    ],
    "spec": "طقم مفكات دقيقة توتال TACSD30326 • 32 قطعة • 30 سن (SL/PH/Torx/Hex/U/Y/Star) • يد + حامل سنون • مناسب للآيفون والآيباد",
@@ -6173,22 +6173,22 @@
      "deep_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 8585,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/total-tckli20256-cordless-combo-kit-20v-brushless-impact-drill-66nm-4.5-angle-grinder-with-2-x-4.0ah-batteries-and-charger-134797012.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/total-tckli20256-cordless-combo-kit-20v-brushless-impact-drill-66nm-4.5-angle-grinder-with-2-x-4.0ah-batteries-and-charger-134797012.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/2-pcs-cordless-combo-kit-tckli20256/Z715EDB84F94C6960B2A0Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 5594.36,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/2-pcs-cordless-combo-kit-tckli20256/Z715EDB84F94C6960B2A0Z/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/2-pcs-cordless-combo-kit-tckli20256/Z715EDB84F94C6960B2A0Z/p/"
     }
    ],
    "spec": "طقم توتال TCKLI20256 • شنيور بروشلس 66 نيوتن + صاروخ 4.5 بوصة • 20 فولت • بطاريتين 4.0 أمبير + شاحن سريع • 47 إكسسوار",
@@ -6207,22 +6207,22 @@
      "affiliate_url": "https://jmia.io/saaBhOz",
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 3432,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/total-20v-cordless-drill-driver-50nm-with-2-2.0ah-batteries-charger-tdli205062-135233787.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/total-20v-cordless-drill-driver-50nm-with-2-2.0ah-batteries-charger-tdli205062-135233787.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/total-20v-cordless-drill-driver-50nm-with-2-2-0ah-batteries-charger-tdli205062/ZC7D46F07E428A68B6904Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 3432,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/total-20v-cordless-drill-driver-50nm-with-2-2-0ah-batteries-charger-tdli205062/ZC7D46F07E428A68B6904Z/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/total-20v-cordless-drill-driver-50nm-with-2-2-0ah-batteries-charger-tdli205062/ZC7D46F07E428A68B6904Z/p/"
     }
    ],
    "spec": "شنيور توتال TDLI205062 • 20 فولت • 50 نيوتن • ظرف 13 مم • سرعتين • بطاريتين 2.0 أمبير + شاحن",
@@ -6275,22 +6275,22 @@
      "deep_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 5412,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/xiaomi-portable-electric-air-compressor-2-pro-electric-air-compressor-inflatable-treasure-150psi-high-pressure-for-motorcycle-bike-car-scooter-football-basketball-135202650.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/xiaomi-portable-electric-air-compressor-2-pro-electric-air-compressor-inflatable-treasure-150psi-high-pressure-for-motorcycle-bike-car-scooter-football-basketball-135202650.html"
     },
     {
      "affiliate_url": "https://www.noon.com:443/egypt-en/xiaomi-portable-electric-air-compressor-2-pro/ZCA65E9A95DD90CBE7DC7Z/p/?gad_campaignid=23946618636&o=f3e452ce30cc750c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 3799,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com:443/egypt-en/xiaomi-portable-electric-air-compressor-2-pro/ZCA65E9A95DD90CBE7DC7Z/p/?gad_campaignid=23946618636&o=f3e452ce30cc750c",
-     "old_price": null
+     "url": "https://www.noon.com:443/egypt-en/xiaomi-portable-electric-air-compressor-2-pro/ZCA65E9A95DD90CBE7DC7Z/p/?gad_campaignid=23946618636&o=f3e452ce30cc750c"
     }
    ],
    "spec": "منفاخ شاومي 2 برو • 150 PSI • بطارية تكفي حتى 16 إطار • شاشة رقمية • موديل MJCQB07PQW",
@@ -6334,11 +6334,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 1150,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/jr-qp192-star-series-mini-power-bank-20000mah-22-5w-max-super-fast-charging-digital-display-compact-lightweight-dual-usb-c-in-out-usb-a-black/N70357331V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/jr-qp192-star-series-mini-power-bank-20000mah-22-5w-max-super-fast-charging-digital-display-compact-lightweight-dual-usb-c-in-out-usb-a-black/N70357331V/p/"
     }
    ],
    "spec": "سعة 20000 مللي أمبير • شحن فائق السرعة 22.5 وات • شاشة رقمية • USB-C مزدوج + USB-A",
@@ -6615,11 +6615,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 28050,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-light-gray-8gb-ram-256gb-middle-east-version/N70158928V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-light-gray-8gb-ram-256gb-middle-east-version/N70158928V/p/"
     }
    ],
    "spec": "شريحتين • 5G • رمادي فاتح",
@@ -6639,11 +6639,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 7647.7,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/redmi-a7-dual-sim-black-3gb-ram-64gb-4g-middle-east-version/N70399962V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/redmi-a7-dual-sim-black-3gb-ram-64gb-4g-middle-east-version/N70399962V/p/"
     }
    ],
    "spec": "شريحتين • 4G • أسود",
@@ -6663,22 +6663,22 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 9200,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/redmi-a7-pro-dual-sim-black-4gb-ram-128gb-4g-middle-east-version/N70371745V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/redmi-a7-pro-dual-sim-black-4gb-ram-128gb-4g-middle-east-version/N70371745V/p/"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-a7-pro-black-4gb-ram-128gb-rom-4g-global-version/N70312066V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 9884.05,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/redmi-a7-pro-black-4gb-ram-128gb-rom-4g-global-version/N70312066V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/redmi-a7-pro-black-4gb-ram-128gb-rom-4g-global-version/N70312066V/p/"
     }
    ],
    "spec": "شريحتين • 4G • أسود",
@@ -6733,11 +6733,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 12948.35,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/redmi-15c-dual-sim-moonlight-blue-8gb-ram-256gb-4g-middle-east-version/N70210287V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/redmi-15c-dual-sim-moonlight-blue-8gb-ram-256gb-4g-middle-east-version/N70210287V/p/"
     }
    ],
    "spec": "شريحتين • 4G • أزرق فاتح",
@@ -6853,11 +6853,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 17999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-black-8gb-ram-256gb-4g-middle-east-version/N70286265V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-black-8gb-ram-256gb-4g-middle-east-version/N70286265V/p/"
     }
    ],
    "spec": "شريحتين • 4G • أسود",
@@ -6901,11 +6901,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 73635.95,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-black-5g-with-facetime-international-version/N70211553V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-black-5g-with-facetime-international-version/N70211553V/p/"
     }
    ],
    "spec": "شريحة نانو + eSIM • 5G • أسود",
@@ -6925,11 +6925,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 71071.05,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-sage-5g-with-facetime-international-version/N70211552V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-sage-5g-with-facetime-international-version/N70211552V/p/"
     }
    ],
    "spec": "شريحة نانو + eSIM • 5G • أخضر مريمي",
@@ -6949,11 +6949,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 71071.05,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-white-5g-with-facetime-international-version/N70211556V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-white-5g-with-facetime-international-version/N70211556V/p/"
     }
    ],
    "spec": "شريحة نانو + eSIM • 5G • أبيض",
@@ -6973,11 +6973,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 73191.2,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/iphone-17-256gb-esim-only-lavender-5g-with-facetime-international-version/N70211669V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/iphone-17-256gb-esim-only-lavender-5g-with-facetime-international-version/N70211669V/p/"
     }
    ],
    "spec": "eSIM فقط • 5G • لافندر",
@@ -6997,11 +6997,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 73191.2,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/iphone-17-256gb-esim-only-black-5g-with-facetime-international-version/N70211665V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/iphone-17-256gb-esim-only-black-5g-with-facetime-international-version/N70211665V/p/"
     }
    ],
    "spec": "eSIM فقط • 5G • أسود",
@@ -7032,11 +7032,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 99888.65,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-deep-blue-5g-with-facetime-international-version/N70211580V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-deep-blue-5g-with-facetime-international-version/N70211580V/p/"
     }
    ],
    "spec": "شريحة نانو + eSIM • 5G • أزرق داكن",
@@ -7056,11 +7056,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 111998.95,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-deep-blue-256-gigabyte-nano-esim-5g-with-facetime-middle-east-version/N70386269V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-deep-blue-256-gigabyte-nano-esim-5g-with-facetime-middle-east-version/N70386269V/p/"
     }
    ],
    "spec": "شريحة نانو + eSIM • 5G • أزرق داكن",
@@ -7080,11 +7080,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 98721.8,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-esim-only-deep-blue-5g-with-facetime-international-version/N70211466V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-esim-only-deep-blue-5g-with-facetime-international-version/N70211466V/p/"
     }
    ],
    "spec": "eSIM فقط • 5G • أزرق داكن",
@@ -7104,11 +7104,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 111998.95,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-silver-5g-with-facetime-international-version/N70211578V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-silver-5g-with-facetime-international-version/N70211578V/p/"
     }
    ],
    "spec": "شريحة نانو + eSIM • 5G • فضي",
@@ -7128,22 +7128,22 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 101868.8,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-esim-only-silver-5g-with-facetime-international-version/N70211464V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-esim-only-silver-5g-with-facetime-international-version/N70211464V/p/"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-silver-5g-e-sim-only-middle-east-version/N70211544V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 101968.85,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-silver-5g-e-sim-only-middle-east-version/N70211544V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-silver-5g-e-sim-only-middle-east-version/N70211544V/p/"
     }
    ],
    "spec": "eSIM فقط • 5G • فضي",
@@ -7163,11 +7163,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 9829,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/a6x-dual-sim-ice-blue-4gb-ram-64gb-4g-middle-east-version/N70275924V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/a6x-dual-sim-ice-blue-4gb-ram-64gb-4g-middle-east-version/N70275924V/p/"
     }
    ],
    "spec": "شريحتين • 4G • أزرق ثلجي",
@@ -7259,11 +7259,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 18109.1,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/a6-dual-sim-sapphire-blue-8gb-ram-256gb-4g-middle-east-version/N70289979V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/a6-dual-sim-sapphire-blue-8gb-ram-256gb-4g-middle-east-version/N70289979V/p/"
     }
    ],
    "spec": "شريحتين • 4G • أزرق ياقوتي",
@@ -7283,11 +7283,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 17399,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/a6-dual-sim-aurora-gold-8gb-ram-256gb-4g-middle-east-version/N70289970V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/a6-dual-sim-aurora-gold-8gb-ram-256gb-4g-middle-east-version/N70289970V/p/"
     }
    ],
    "spec": "شريحتين • 4G • ذهبي",
@@ -7307,11 +7307,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 26800,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/reno-15f-dual-sim-aurora-blue-8gb-ram-256gb-5g-middle-east-version/N70338772V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/reno-15f-dual-sim-aurora-blue-8gb-ram-256gb-5g-middle-east-version/N70338772V/p/"
     }
    ],
    "spec": "شريحتين • 5G • أزرق",
@@ -7331,11 +7331,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 29500,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-twilight-violet-8gb-ram-256gb-middle-east-version/N70405059V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-twilight-violet-8gb-ram-256gb-middle-east-version/N70405059V/p/"
     }
    ],
    "spec": "شريحتين • 5G • بنفسجي",
@@ -7355,11 +7355,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 30282.2,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-pop-white-8gb-ram-256gb-middle-east-version/N70405058V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-pop-white-8gb-ram-256gb-middle-east-version/N70405058V/p/"
     }
    ],
    "spec": "شريحتين • 5G • أبيض",
@@ -7403,11 +7403,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 32700,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/reno16-f-ai-phone-dual-sim-5g-pop-white-12gb-ram-256gb-middle-east-version/N70405267V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/reno16-f-ai-phone-dual-sim-5g-pop-white-12gb-ram-256gb-middle-east-version/N70405267V/p/"
     }
    ],
    "spec": "شريحتين • 5G • أبيض",
@@ -7694,11 +7694,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 16520,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/c100-dual-sim-glory-white-8gb-256gb-4g-middle-east-version/N70543675V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/c100-dual-sim-glory-white-8gb-256gb-4g-middle-east-version/N70543675V/p/"
     }
    ],
    "spec": "شريحتين • 4G • أبيض",
@@ -7718,11 +7718,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": null,
      "price": 22400,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/16-dual-sim-8gb-256gb-air-black-5g-middle-east-version/N70377921V/p/",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/16-dual-sim-8gb-256gb-air-black-5g-middle-east-version/N70377921V/p/"
     }
    ],
    "spec": "شريحتين • 5G • أسود",
@@ -8366,11 +8366,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-15",
+     "old_price": 53300,
      "price": 49699,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/upgraded-version-victus-15-fa2013dx-gaming-laptop-15-6-fhd-144hz-display-intel-core-i5-13420h-8gb-ram-512gb-ssd-geforce-rtx-3050-6gb-gpu-keyboard-windows-11-home-english-mica-silver/N70190800V/p/",
-     "old_price": 53300
+     "url": "https://www.noon.com/egypt-en/upgraded-version-victus-15-fa2013dx-gaming-laptop-15-6-fhd-144hz-display-intel-core-i5-13420h-8gb-ram-512gb-ssd-geforce-rtx-3050-6gb-gpu-keyboard-windows-11-home-english-mica-silver/N70190800V/p/"
     }
    ],
    "spec": "شاشة 15.6 بوصة • كارت RTX 3050 • 8GB رام • 512GB تخزين",
@@ -8807,40 +8807,41 @@
   },
   {
    "category": "laptops",
-   "drop": false,
+   "drop": true,
    "id": "dell-vostro-3515-ryzen-7-3700u-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z36CAE8B4FD2C503BA6ECZ/45/_/1780572617/a47b4cbf-92c9-4ca3-b644-a0a6b9d7c77a.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ديل لابتوب فوسترو 3515 — Ryzen 7 3700U • 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/vostro-3515-laptop-with-14-inch-fhd-ryzen-7-3700u-8-gb-ram-512-gb-ssd-radeon-rx-vega-10-windows-11-home-english-arabic-grey-with-casual-leather-laptop-backpack-black-english-arabic-grey/N70118989V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 29664,
+     "last_checked": "2026-12-15",
+     "old_price": 29664,
+     "price": 27648,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/vostro-3515-laptop-with-14-inch-fhd-ryzen-7-3700u-8-gb-ram-512-gb-ssd-radeon-rx-vega-10-windows-11-home-english-arabic-grey-with-casual-leather-laptop-backpack-black-english-arabic-grey/N70118989V/p/"
     }
    ],
    "spec": "شاشة 14 بوصة • كارت Radeon Vega 10 • 8GB رام • 512GB تخزين",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 27,648 لـ 29,664 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 29,664 لـ 27,648 — وفّرت 2,016 جنيه"
   },
   {
    "category": "laptops",
    "drop": false,
    "id": "dell-vostro-3530-core-i3-1305u-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZF2262A0E395409CB3914Z/45/_/1780572608/a4479802-41d7-44f1-a7c5-e7da6d60ebda.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ديل لابتوب فوسترو 3530 — Core i3-1305U • 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/dell-vostro-3530-13th-intel-core-i3-1305u-8gb-ram-512gb-ssd-intel-uhd-graphics-15-6-inch-fhd-1920-x-1080-120hz-250-nits-anti-glare-carbon-black/N70214133V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 33499,
      "stale": false,
      "store": "noon",
@@ -8856,14 +8857,14 @@
    "drop": false,
    "id": "dell-pro-essentials-15-pv15250-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z4F2C24388F24527758A5Z/45/_/1785151981/2169c9ca-a5c4-4318-8786-65198492d559.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ديل لابتوب برو إسنشالز 15 PV15250 — 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-dell-pro-essentials-15-pv15250-i5-1334u-8gb-512gb-ssd-intel-uhd-15-6-fhd-eng-keyboard-dos-1yr-ps-black/N70385975V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 36999,
      "stale": false,
      "store": "noon",
@@ -8879,14 +8880,14 @@
    "drop": true,
    "id": "dell-vostro-3530-core-i7-1355u-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z3BA9477AD3739DC3B922Z/45/_/1780572478/b7f091b9-6ff2-48db-897a-c6ab5b986ef2.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ديل لابتوب فوسترو 3530 — Core i7-1355U • 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-vostro-3530-laptop-with-15-6-inch-display-core-i7-1355u-processor-8gb-ram-512gb-ssd-intel-hd-graphics-windows-11-english-arabic-black/N70167174V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 36666,
      "stale": false,
      "store": "noon",
@@ -8902,14 +8903,14 @@
    "drop": false,
    "id": "dell-latitude-3450-core-i5-1335u-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZDCBB223B03504ED6428BZ/45/_/1780572680/e45c820f-fbbd-48eb-8365-6caf26989cd3.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ديل لابتوب لاتيتيود 3450 — Core i5-1335U • 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-latitude-3450-laptop-with-14-inch-fhd-intel-core-i5-1335u-8-gb-ram-512-gb-ssd-intel-iris-xe-graphics-dos-english-silver/N70250574V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 39499,
      "stale": false,
      "store": "noon",
@@ -8925,14 +8926,14 @@
    "drop": false,
    "id": "dell-latitude-3450-core-i7-1335u-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZF25F30AF8F130BC17789Z/45/_/1785151981/bf48cac0-58e2-4237-b2a4-a1e5c14a160c.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-15",
    "name": "ديل لابتوب لاتيتيود 3450 — Core i7-1335U • 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/dell-latitude-3450-i7-1335u-8gb-ddr5-512gb-m-2-pcie-nvme-ssd-14-0-fhd-intel-iris-xe-finger-print-reader-fhd-cam-mic-wlan-bt-us-english-arabic-backlit-keyboard-3-cell-ubuntu-1-year-prosupport-black/N70385983V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 49999,
      "stale": false,
      "store": "noon",
@@ -20208,11 +20209,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
+     "old_price": 6999,
      "price": 5403,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-saf80w-b5-black-134006960.html",
-     "old_price": 6999
+     "url": "https://www.jumia.com.eg/blackdecker-8l-air-fryer-1700w-power-saf80w-b5-black-134006960.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/air-fryer-1700w-8l-large-capacity-digital-touch-control-7-preset-functions-adjustable-temperature-80-200-c-timer-rapid-air-convection-removable-crisper-plate-8-l-1700-w-saf80w-b5-black/N70125692V/p/?o=b460627adb77c89e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -20237,17 +20238,18 @@
    "image": "https://f.nooncdn.com/p/pzsku/ZE6F099AB02861498595DZ/45/_/1779706152/1f00039e-c593-4df2-b577-1d238cbffabe.jpg?width=800",
    "last_checked": "2026-12-14",
    "name": "إنفينكس سمارت 20 (4G) — 4 جيجا رام + 128 جيجا — أسود داكن",
+   "old_price": 12210,
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/mrI1D7D",
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
+     "old_price": 12210,
      "price": 8299,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/infinix-smart-20-mobile-phone-with-charger-128gb4gb-shadow-black-134515918.html",
-     "old_price": 12210
+     "url": "https://www.jumia.com.eg/infinix-smart-20-mobile-phone-with-charger-128gb4gb-shadow-black-134515918.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/smart-20-x6840b-smartphone-128gb-storage-4gb-ram-4g-lte-6-78-inch-hd-display-5200mah-battery-dual-camera-shadow-black/N70337021V/p/?o=e04d270365374f4d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -20262,8 +20264,7 @@
    ],
    "spec": "شاشة IPS LCD 6.78 بوصة 120Hz • معالج Helio G81 Ultimate • كاميرا 8 ميجابكسل • بطارية 5200 مللي أمبير • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نزل من 8,350 لـ 8,299 جنيه على جوميا — أرخص سعر حالي",
-   "old_price": 12210
+   "verdict_reason": "نزل من 8,350 لـ 8,299 جنيه على جوميا — أرخص سعر حالي"
   },
   {
    "category": "phones",
@@ -21189,22 +21190,22 @@
      "affiliate_url": "https://jmia.io/7pJ7B6D",
      "in_stock": true,
      "last_checked": "2026-12-14",
+     "old_price": 6606,
      "price": 6055,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/itel-a100c-64gb2gb-titanium-gold-134469342.html",
-     "old_price": 6606
+     "url": "https://www.jumia.com.eg/ar/itel-a100c-64gb2gb-titanium-gold-134469342.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/a100c-titanium-gold-2-4gb-ram-64gb-4g-middle-east-version/N70248113V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-14",
+     "old_price": 6399,
      "price": 6000,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/a100c-titanium-gold-2-4gb-ram-64gb-4g-middle-east-version/N70248113V/p/?o=b4a3f3eb5283bf0d",
-     "old_price": 6399
+     "url": "https://www.noon.com/egypt-en/a100c-titanium-gold-2-4gb-ram-64gb-4g-middle-east-version/N70248113V/p/?o=b4a3f3eb5283bf0d"
     }
    ],
    "spec": "شاشة 6.6 بوصة IPS LCD 90Hz • معالج Unisoc T7100 • كاميرا 8 ميجابكسل • بطارية 5000 مللي أمبير • بصمة جانبية • أندرويد 15 (Go)",
@@ -21332,11 +21333,11 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/a7-pro-dual-sim-6gb-ram-256gb-shine-titanium-5g-middle-east-version/N72965060V/p/?o=f312b912edeba41a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
      "last_checked": "2026-12-14",
+     "old_price": null,
      "price": 26999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/a7-pro-dual-sim-6gb-ram-256gb-shine-titanium-5g-middle-east-version/N72965060V/p/?o=f312b912edeba41a",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-ar/a7-pro-dual-sim-6gb-ram-256gb-shine-titanium-5g-middle-east-version/N72965060V/p/?o=f312b912edeba41a"
     }
    ],
    "spec": "شاشة 6.57 بوصة AMOLED 120Hz • معالج Dimensity 6360 Max • كاميرا 50 ميجابكسل OIS • بطارية 8000 مللي أمبير شحن سريع 45 وات • مقاومة IP68/IP69K • أندرويد 16",
@@ -21366,11 +21367,11 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/poco-c71-dual-sim-black-4gb-128gb-4g-global-version/N70170964V/p/?o=ac6949e9b0ea1e9f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
      "last_checked": "2026-12-14",
+     "old_price": null,
      "price": 9414.85,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/poco-c71-dual-sim-black-4gb-128gb-4g-global-version/N70170964V/p/?o=ac6949e9b0ea1e9f",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-ar/poco-c71-dual-sim-black-4gb-128gb-4g-global-version/N70170964V/p/?o=ac6949e9b0ea1e9f"
     }
    ],
    "spec": "شاشة 6.88 بوصة LCD 120Hz • معالج Unisoc T7250 • كاميرا 32 ميجابكسل • بطارية 5200 مللي أمبير شحن 15 وات • أندرويد 15 (Go)",
@@ -21389,22 +21390,22 @@
      "affiliate_url": "https://jmia.io/FIounSD",
      "in_stock": true,
      "last_checked": "2026-12-14",
+     "old_price": 30700,
      "price": 22500,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/samsung-a27-dual-sim-5g-8gb256gb-black-135259071.html",
-     "old_price": 30700
+     "url": "https://www.jumia.com.eg/samsung-a27-dual-sim-5g-8gb256gb-black-135259071.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-black-8gb-ram-256gb-middle-east-version/N70379503V/p/?o=e230f0df004fae5a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
+     "old_price": null,
      "price": 21499,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-black-8gb-ram-256gb-middle-east-version/N70379503V/p/?o=e230f0df004fae5a",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-black-8gb-ram-256gb-middle-east-version/N70379503V/p/?o=e230f0df004fae5a"
     }
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Snapdragon 6 Gen 3 • كاميرا 50+5+2 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 25 وات • مقاومة IP64 • أندرويد 16",
@@ -21434,11 +21435,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-14",
+     "old_price": null,
      "price": 41700,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/reno-16-5g-dual-sim-and-esim-pop-white-12gb-ram-256gb-middle-east-version/N70408747V/p/?o=c6c2f8f94a1bf5ec",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/reno-16-5g-dual-sim-and-esim-pop-white-12gb-ram-256gb-middle-east-version/N70408747V/p/?o=c6c2f8f94a1bf5ec"
     }
    ],
    "spec": "شاشة 6.32 بوصة AMOLED 120Hz • معالج Snapdragon 7 Gen 4 • كاميرا ثلاثية 50+50+50 ميجابكسل • بطارية 6700 مللي أمبير شحن 80 وات • أندرويد 16",
@@ -22157,6 +22158,386 @@
    "spec": "شاشة 6.9 بوصة IPS LCD 120Hz • معالج Snapdragon 4 Gen 5 • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير شحن 45 وات • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
    "verdict_reason": "جوميا أرخص سعر حالي 13,190 جنيه"
+  },
+  {
+   "category": "phones",
+   "drop": false,
+   "id": "samsung-galaxy-a57-5g-12gb-512gb-awesome-gray",
+   "image": "https://f.nooncdn.com/p/pzsku/Z03618C6685207F7190FFZ/45/_/1775549730/bf7cd794-d404-437e-88fb-06e510fe6eff.jpg?width=800",
+   "last_checked": "2026-12-15",
+   "name": "سامسونج جالاكسي A57 (5G) — 12 جيجا رام + 512 جيجا — رمادي",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "old_price": 42117.6,
+     "price": 35098,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/galaxy-a57-dual-sim-5g-12gb-512gb-awesome-gray-samsung-mpg3966526.html"
+    },
+    {
+     "affiliate_url": null,
+     "custom_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "old_price": 47999,
+     "price": 36741.9,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/galaxy-a57-dual-sim-awesome-gray-12gb-ram-512gb-5g-middle-east-version/N70320372V/p/?o=bf6be41b70c7341f"
+    }
+   ],
+   "spec": "شاشة 6.7 بوصة Super AMOLED+ 120Hz • معالج Exynos 1680 • كاميرا 50+12+5 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 16",
+   "verdict": "buy",
+   "verdict_reason": "أرخص سعر دلوقتي 35,098 جنيه على جوميا — أقل من سعره المشطوب 42,117.60 جنيه، ونون بتبيعه بـ 36,741.90 جنيه وباقي قطعة واحدة، فاشتري من جوميا دلوقتي."
+  },
+  {
+   "category": "phones",
+   "drop": false,
+   "id": "infinix-hot-70-4g-6gb-128gb-dive-blue",
+   "image": "https://f.nooncdn.com/p/pzsku/ZA173CCA2A2B27451F920Z/45/_/1783937285/ca81162a-6a20-484b-aac7-fcff66cbb93b.jpg?width=800",
+   "last_checked": "2026-12-15",
+   "name": "إنفينيكس هوت 70 (4G) — 6 جيجا رام + 128 جيجا — أزرق غوص",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "old_price": 17590,
+     "price": 11474,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/infinix-hot-70-dual-sim-4g-6gb-128gb-dive-blue-135261441.html"
+    },
+    {
+     "affiliate_url": null,
+     "custom_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "old_price": 16699,
+     "price": 11499,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-dive-blue-12gb-6-6-ram-128gb-4g-lte-middle-east-version/N70380848V/p/?o=aa45a792970dcedd"
+    }
+   ],
+   "spec": "شاشة 6.78 بوصة IPS LCD 120Hz • معالج Helio G100 Ultimate • كاميرا 50 ميجابكسل • بطارية 6000 مللي أمبير شحن 45 وات • مقاومة IP65 • أندرويد 16",
+   "verdict": "buy",
+   "verdict_reason": "أرخص سعر دلوقتي 11,474 جنيه على جوميا — أقل بكتير من سعره المشطوب 17,590 جنيه، ونون بتبيعه بـ 11,499 جنيه، فاشتري دلوقتي."
+  },
+  {
+   "category": "phones",
+   "drop": false,
+   "id": "vivo-y500-4g-6gb-256gb-white",
+   "image": "https://f.nooncdn.com/p/pzsku/ZE1E25C6F346C6278148DZ/45/_/1794155412/ed2e08dd-4677-410f-ae24-5ce33c7075ea.jpg?width=800",
+   "last_checked": "2026-12-15",
+   "name": "فيفو Y500 (4G) — 6 جيجا رام + 256 جيجا — أبيض",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "old_price": 18780,
+     "price": 17490,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/vivo-y500-6.83-6gb256gb-4g-mobile-phone-white-134869405.html"
+    },
+    {
+     "affiliate_url": null,
+     "custom_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "price": 17450,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/y500-dual-sim-white-6gb-ram-256gb-middle-east-version/N70401398V/p/?o=c830ef602335213d"
+    }
+   ],
+   "spec": "شاشة 6.83 بوصة AMOLED 120Hz • معالج Unisoc T7300 • كاميرا 50+2 ميجابكسل وسيلفي 32 • بطارية 8100 مللي أمبير شحن 44 وات",
+   "verdict": "buy",
+   "verdict_reason": "أرخص سعر دلوقتي 17,450 جنيه على نون وباقي قطعتين، وجوميا بتبيعه بـ 17,490 جنيه أقل من سعره المشطوب 18,780 جنيه، فاشتري دلوقتي."
+  },
+  {
+   "category": "phones",
+   "drop": false,
+   "id": "xiaomi-redmi-17-5g-6gb-256gb-deep-blue",
+   "image": "https://f.nooncdn.com/p/pzsku/Z02A8B8739F8CBC9E6A51Z/45/_/1789654808/cad01ffc-0127-4a14-9df8-ea7a98be2ff9.jpg?width=800",
+   "last_checked": "2026-12-15",
+   "name": "شاومي ريدمي 17 (5G) — 6 جيجا رام + 256 جيجا — أزرق غامق",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "old_price": 16500,
+     "price": 14388,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-17-dual-sim-5g-6gb-256gb-deep-blue-135175151.html"
+    },
+    {
+     "affiliate_url": null,
+     "custom_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "old_price": 17199,
+     "price": 15199,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-deep-blue-middle-east-version/N70437685V/p/?o=b448b7a1ea3a602e"
+    }
+   ],
+   "spec": "شاشة 6.9 بوصة IPS LCD 120Hz • معالج Snapdragon 4 Gen 5 • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير شحن 45 وات • مقاومة IP64 • أندرويد 16",
+   "verdict": "buy",
+   "verdict_reason": "أرخص سعر دلوقتي 14,388 جنيه على جوميا — أقل من سعره المشطوب 16,500 جنيه، ونون بتبيعه بـ 15,199 جنيه، فاشتري من جوميا دلوقتي."
+  },
+  {
+   "category": "phones",
+   "drop": false,
+   "id": "xiaomi-redmi-note-15-pro-5g-12gb-512gb-titanium",
+   "image": "https://f.nooncdn.com/p/pzsku/Z5BDA81AC8A6E0BFAE5C2Z/45/_/1780466960/16fccdb0-99ca-4246-8883-c5ddbe17322b.jpg?width=800",
+   "last_checked": "2026-12-15",
+   "name": "شاومي ريدمي نوت 15 برو (5G) — 12 جيجا رام + 512 جيجا — تيتانيوم",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "old_price": 30331.2,
+     "price": 25276,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/redmi-note-15-pro-dual-sim-5g-12gb-512gb-titanium-xiaomi-mpg3968000.html"
+    },
+    {
+     "affiliate_url": null,
+     "custom_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "price": 27537.95,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-titanium-12gb-ram-512-5g-middle-east-version/N70286290V/p/?o=f7c8afe300b12e7a"
+    }
+   ],
+   "spec": "شاشة 6.83 بوصة AMOLED 120Hz • معالج Dimensity 7400 Ultra • كاميرا 200+8 ميجابكسل OIS • بطارية 6580 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 15",
+   "verdict": "buy",
+   "verdict_reason": "أرخص سعر دلوقتي 25,276 جنيه على جوميا — أقل من سعره المشطوب 30,331.20 جنيه، ونون بتبيعه بـ 27,537.95 جنيه، فاشتري من جوميا دلوقتي."
+  },
+  {
+   "category": "phones",
+   "drop": false,
+   "id": "oppo-reno-15-5g-12gb-256gb-twilight-blue",
+   "image": "https://f.nooncdn.com/p/pzsku/Z45D040F9772B364B3AAFZ/45/_/1780306547/8105bcc8-c695-4000-9d40-08f383881672.jpg?width=800",
+   "last_checked": "2026-12-15",
+   "name": "أوبو رينو 15 (5G) — 12 جيجا رام + 256 جيجا — أزرق توايلايت",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "old_price": 41114.4,
+     "price": 34262,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/oppo-reno-15-dual-sim-5g-8gb-256gb-twilight-blue-135188682.html"
+    },
+    {
+     "affiliate_url": null,
+     "custom_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "price": 35999,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/reno-15-dual-sim-twilight-blue-12gb-ram-256gb-5g-middle-east-version/N70275515V/p/?o=b03a9b55b85af3fb"
+    }
+   ],
+   "spec": "شاشة 6.59 بوصة AMOLED 120Hz • معالج Snapdragon 7 Gen 4 • كاميرا 50+50+8 ميجابكسل تقريب بصري 3.5x • بطارية 6500 مللي أمبير شحن 80 وات • مقاومة IP68 • أندرويد 16",
+   "verdict": "buy",
+   "verdict_reason": "أرخص سعر دلوقتي 34,262 جنيه على جوميا — أقل من سعره المشطوب 41,114.40 جنيه، ونون بتبيعه بـ 35,999 جنيه، فاشتري من جوميا دلوقتي."
+  },
+  {
+   "category": "phones",
+   "drop": false,
+   "id": "xiaomi-redmi-note-17-4g-8gb-256gb-celestial-purple",
+   "image": "https://f.nooncdn.com/p/pzsku/Z1682D361D6022B3C85F1Z/45/_/1792584484/628e9a75-9ccc-4461-afc6-412f8eee04d7.jpg?width=800",
+   "last_checked": "2026-12-15",
+   "name": "شاومي ريدمي نوت 17 (4G) — 8 جيجا رام + 256 جيجا — بنفسجي سماوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "old_price": 19580,
+     "price": 16180,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-note-17-dual-sim-4g-8gb-256gb-celestial-purple-135351386.html"
+    },
+    {
+     "affiliate_url": null,
+     "custom_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "old_price": 18000,
+     "price": 16490,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/redmi-note-17-dual-sim-celestial-purple-8gb-ram-256gb-4g-middle-east-version/N72642770V/p/?o=e533b07fde1c424b"
+    }
+   ],
+   "spec": "شاشة 6.99 بوصة AMOLED 120Hz • معالج Snapdragon 6s 4G Gen 2 • كاميرا 50 ميجابكسل • بطارية 7700 مللي أمبير شحن 45 وات • مقاومة IP65 • أندرويد 16",
+   "verdict": "buy",
+   "verdict_reason": "أرخص سعر دلوقتي 16,180 جنيه على جوميا — أقل من سعره المشطوب 19,580 جنيه، ونون بتبيعه بـ 16,490 جنيه وباقي 3 قطع، فاشتري من جوميا دلوقتي."
+  },
+  {
+   "category": "phones",
+   "drop": false,
+   "id": "infinix-smart-20-4g-4gb-64gb-sunlike-orange",
+   "image": "https://f.nooncdn.com/p/pzsku/Z90897433C4AF28F4D167Z/45/_/1779705828/a7eec024-dea0-49d4-9305-bed2757214b8.jpg?width=800",
+   "last_checked": "2026-12-15",
+   "name": "إنفينيكس سمارت 20 (4G) — 4 جيجا رام + 64 جيجا — برتقالي مشرق",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "old_price": 10670,
+     "price": 7799,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/infinix-smart-20-dual-sim-4g-4gb-64gb-sunlike-orange-135261429.html"
+    },
+    {
+     "affiliate_url": null,
+     "custom_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "old_price": 10199,
+     "price": 7520,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/smart-20-dual-sim-sunlike-orange-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70371795V/p/?o=b2a397bb8cdff5eb"
+    }
+   ],
+   "spec": "شاشة 6.78 بوصة IPS LCD 120Hz • معالج Helio G81 Ultimate • كاميرا 8 ميجابكسل • بطارية 5200 مللي أمبير شحن 15 وات • مقاومة IP64 • أندرويد 16",
+   "verdict": "buy",
+   "verdict_reason": "أرخص سعر دلوقتي 7,520 جنيه على نون — أقل من سعره المشطوب 10,199 جنيه، وجوميا بتبيعه بـ 7,799 جنيه، فاشتري دلوقتي."
+  },
+  {
+   "category": "phones",
+   "drop": false,
+   "id": "xiaomi-redmi-a7-pro-4g-4gb-128gb-sunset-orange",
+   "image": "https://f.nooncdn.com/p/pzsku/ZE039070B69433CB3F2C4Z/45/_/1780466841/0dc6ddd3-5edc-4d3e-91eb-033927b0c109.jpg?width=800",
+   "last_checked": "2026-12-15",
+   "name": "شاومي ريدمي A7 برو (4G) — 4 جيجا رام + 128 جيجا — برتقالي غروب",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "old_price": 11660,
+     "price": 9199,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/xiaomi-redmia7-pro-4g-ram-128g-rom-mobile-phone-sunset-orange-134447143.html"
+    },
+    {
+     "affiliate_url": null,
+     "custom_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "price": 9799.95,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/redmi-a7-pro-dual-sim-sunset-orange-4gb-ram-128gb-4g-middle-east-version/N70371829V/p/?o=cca316ab5463d39d"
+    }
+   ],
+   "spec": "شاشة 6.9 بوصة IPS LCD 120Hz • معالج Unisoc T7250 • كاميرا 13 ميجابكسل • بطارية 6000 مللي أمبير شحن 15 وات • أندرويد 16",
+   "verdict": "buy",
+   "verdict_reason": "أرخص سعر دلوقتي 9,199 جنيه على جوميا — أقل من سعره المشطوب 11,660 جنيه، ونون بتبيعه بـ 9,799.95 جنيه، فاشتري من جوميا دلوقتي."
+  },
+  {
+   "category": "phones",
+   "drop": false,
+   "id": "honor-t10-4g-4gb-64gb-silver",
+   "image": "https://f.nooncdn.com/p/pzsku/Z62D31F251D552E1F99E5Z/45/_/1787218230/4f451272-ecc9-4e5a-acd2-7e35552e5f3f.jpg?width=800",
+   "last_checked": "2026-12-15",
+   "name": "هونر T10 مترجم ذكاء اصطناعي (4G) — 4 جيجا رام + 64 جيجا — فضي",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "old_price": 8190,
+     "price": 7170,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/honor-t10-ai-translator-phone-64gb-4gb-4g-dual-sim-silver-135133927.html"
+    },
+    {
+     "affiliate_url": null,
+     "custom_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "old_price": 9199,
+     "price": 7035,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/choice-t10-4g-dual-sim-silver-4gb-ram-64gb-middle-east-version/N70407683V/p/?o=dc239241066b6e8e"
+    }
+   ],
+   "spec": "شاشة 6.745 بوصة IPS HD • ترجمة فورية بالذكاء الاصطناعي 78 لغة • كاميرا 13 ميجابكسل • بطارية 5000 مللي أمبير • شريحتين 4G",
+   "verdict": "buy",
+   "verdict_reason": "أرخص سعر دلوقتي 7,035 جنيه على نون وباقي قطعة واحدة — أقل من سعره المشطوب 9,199 جنيه، وجوميا بتبيعه بـ 7,170 جنيه، فاشتري دلوقتي."
+  },
+  {
+   "category": "phones",
+   "drop": false,
+   "id": "infinix-smart-10-4g-4gb-128gb-twilight-gold",
+   "image": "https://f.nooncdn.com/p/pzsku/ZE49E795CBE36EE6D3082Z/45/_/1779704965/92b6254e-c31c-4626-98a2-013c4b1655cb.jpg?width=800",
+   "last_checked": "2026-12-15",
+   "name": "إنفينيكس سمارت 10 (4G) — 4 جيجا رام + 128 جيجا — ذهبي توايلايت",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "old_price": 10890,
+     "price": 8999,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/infinix-smart-10-dual-sim-4g-128gb4gb-mobile-phone-twilight-gold-134038827.html"
+    },
+    {
+     "affiliate_url": null,
+     "custom_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-15",
+     "price": 9250,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/smart-10-dual-sim-4-4gb-128gb-twilight-gold-middle-east-version/N70182483V/p/?o=f15fe2d24970756d"
+    }
+   ],
+   "spec": "شاشة 6.67 بوصة IPS LCD 120Hz • معالج Unisoc T7250 • كاميرا 8 ميجابكسل • بطارية 5000 مللي أمبير شحن 15 وات • مقاومة IP64 • أندرويد 15",
+   "verdict": "buy",
+   "verdict_reason": "أرخص سعر دلوقتي 8,999 جنيه على جوميا — أقل من سعره المشطوب 10,890 جنيه، ونون بتبيعه بـ 9,250 جنيه وباقي 4 قطع، فاشتري من جوميا دلوقتي."
   }
  ]
 }
