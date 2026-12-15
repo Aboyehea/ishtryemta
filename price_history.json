@@ -4829,6 +4829,10 @@
   {
    "date": "2026-12-14",
    "lowest": 1999
+  },
+  {
+   "date": "2026-12-15",
+   "lowest": 1999
   }
  ],
  "electric-canister-vacuum-1-3-l-2000-w-vc5420nntr-multicolour": [
@@ -5724,6 +5728,10 @@
   },
   {
    "date": "2026-12-14",
+   "lowest": 2049
+  },
+  {
+   "date": "2026-12-15",
    "lowest": 2049
   }
  ],
@@ -15333,6 +15341,10 @@
   {
    "date": "2026-12-13",
    "lowest": 2099
+  },
+  {
+   "date": "2026-12-15",
+   "lowest": 2099
   }
  ],
  "silence-force-stand-fan-16-inch-3-speeds-with-remote-control": [
@@ -15350,6 +15362,10 @@
   },
   {
    "date": "2026-12-13",
+   "lowest": 2407.5
+  },
+  {
+   "date": "2026-12-15",
    "lowest": 2407.5
   }
  ],
@@ -16237,6 +16253,10 @@
   {
    "date": "2026-12-13",
    "lowest": 2199
+  },
+  {
+   "date": "2026-12-15",
+   "lowest": 2199
   }
  ],
  "steam-iron-150-ml-1400-w-dt7130g0-dt7130e1-multicolour": [
@@ -16624,6 +16644,10 @@
   },
   {
    "date": "2026-12-14",
+   "lowest": 3834
+  },
+  {
+   "date": "2026-12-15",
    "lowest": 3834
   }
  ],
