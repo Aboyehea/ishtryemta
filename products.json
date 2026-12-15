@@ -5281,15 +5281,15 @@
    "drop": false,
    "id": "lattafa-asad-bourbon-edp-100ml",
    "image": "https://f.nooncdn.com/p/pzsku/Z85C3ED71E45B36E2C028Z/45/1767808064/6e986f0d-64ba-4925-937c-6a0b29a08dfd.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "عطر لطافة أسد بوربون أو دو بارفان — 100 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/hLkHKiN",
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 1400,
-     "price": 1295,
+     "price": 1350,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lattafa-asad-bourbon-eau-de-perfume-100ml-133902232.html"
@@ -5298,7 +5298,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/asad-bourbon-eau-de-parfum-unisex-100ml/Z85C3ED71E45B36E2C028Z/p/?nav_ctx=eyJucCI6dHJ1ZX0.5wTMu7Sb0awi3zjKOnxxoA&o=dbb6dedc40fc00af&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 1600,
      "price": 1286.01,
      "stale": false,
@@ -5308,21 +5308,21 @@
    ],
    "spec": "أو دو بارفان • يونيسكس • 100 مل",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,295 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 1,350 جنيه"
   },
   {
    "category": "perfumes",
    "drop": false,
    "id": "lattafa-asad-edp-100ml",
    "image": "https://f.nooncdn.com/p/pzsku/Z396B1A4159D4F98F1B92Z/45/1761189548/17647f9c-7a8d-45a0-908e-80e055d79716.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "عطر لطافة أسد أو دو بارفان — 100 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/Cxopd8P",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 1650,
      "price": 1200,
      "stale": false,
@@ -5333,11 +5333,12 @@
      "affiliate_url": "https://www.noon.com:443/egypt-en/asad-for-men-by-lattafa-eau-de-parfum-100ml/Z396B1A4159D4F98F1B92Z/p/?o=z396b1a4159d4f98f1b92z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 1299,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com:443/egypt-en/asad-for-men-by-lattafa-eau-de-parfum-100ml/Z396B1A4159D4F98F1B92Z/p/?o=z396b1a4159d4f98f1b92z-1"
+     "url": "https://www.noon.com:443/egypt-en/asad-for-men-by-lattafa-eau-de-parfum-100ml/Z396B1A4159D4F98F1B92Z/p/?o=z396b1a4159d4f98f1b92z-1",
+     "old_price": null
     }
    ],
    "spec": "أو دو بارفان • رجالي • 100 مل",
@@ -5346,19 +5347,19 @@
   },
   {
    "category": "perfumes",
-   "drop": false,
+   "drop": true,
    "id": "lattafa-badee-al-oud-honor-glory-edp-100ml",
    "image": "https://f.nooncdn.com/p/pzsku/Z10143B91F64257E7A1BEZ/45/_/1739890599/97d2b716-24c3-42b3-bd47-336c1ec1915b.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "عطر لطافة بديع العود أونر آند جلوري أو دو بارفان — 100 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/EXqcQBF",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 1600,
-     "price": 1510,
+     "price": 1340,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lattafa-badee-al-oud-honor-glory-eau-de-perfume-100ml-130603668.html"
@@ -5367,31 +5368,32 @@
      "affiliate_url": "https://www.noon.com/egypt-en/unisex-bade-e-al-oud-honor-glory-edp-spray-3-4-oz-fragrances/Z10143B91F64257E7A1BEZ/p/?o=z10143b91f64257e7a1bez-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 1617,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/unisex-bade-e-al-oud-honor-glory-edp-spray-3-4-oz-fragrances/Z10143B91F64257E7A1BEZ/p/?o=z10143b91f64257e7a1bez-1"
+     "url": "https://www.noon.com/egypt-en/unisex-bade-e-al-oud-honor-glory-edp-spray-3-4-oz-fragrances/Z10143B91F64257E7A1BEZ/p/?o=z10143b91f64257e7a1bez-1",
+     "old_price": null
     }
    ],
    "spec": "أو دو بارفان • يونيسكس • 100 مل",
-   "verdict": "wait",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,510 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,510 لـ 1,340 — وفّرت 170 جنيه"
   },
   {
    "category": "perfumes",
-   "drop": true,
+   "drop": false,
    "id": "lattafa-fakhar-edp-100ml",
    "image": "https://f.nooncdn.com/p/pzsku/ZA55D6A15B047781C890BZ/45/1751351568/0f4e1043-a662-4e96-95e6-31ab34e2ba42.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "عطر لطافة فخر أو دو بارفان — 100 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/9G5vvA0",
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 1500,
-     "price": 1090,
+     "price": 1290,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/fakhar-lattafa-edp-for-men-100ml-lattafa-mpg1154126.html"
@@ -5400,7 +5402,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/fakhar-edp-100ml/N34887817A/p/?o=ab96af9fd069d4ad&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 1600,
      "price": 1361,
      "stale": false,
@@ -5409,21 +5411,21 @@
     }
    ],
    "spec": "أو دو بارفان • رجالي • 100 مل",
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,090 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,290 جنيه — السعر طلع، استنى نزول"
   },
   {
    "category": "perfumes",
    "drop": false,
    "id": "rasasi-daarej-pour-homme-verve-edp-100ml",
    "image": "https://f.nooncdn.com/p/pzsku/ZAA37A3F3BAFBB4469752Z/45/_/1784093492/4830ba26-4120-4718-a8f7-d5b7017de95b.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "عطر رصاصي دارج بور أوم فيرف أو دو بارفان — 100 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/Ey646Xw",
      "in_stock": false,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 2000,
      "price": 999,
      "stale": false,
@@ -5434,11 +5436,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/daarej-pour-homme-verve-for-men-edp-100ml-100ml/N70305006V/p/?o=e4e4adee7748482f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 1059,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/daarej-pour-homme-verve-for-men-edp-100ml-100ml/N70305006V/p/?o=e4e4adee7748482f"
+     "url": "https://www.noon.com/egypt-en/daarej-pour-homme-verve-for-men-edp-100ml-100ml/N70305006V/p/?o=e4e4adee7748482f",
+     "old_price": null
     }
    ],
    "spec": "أو دو بارفان • رجالي • 100 مل",
@@ -5450,14 +5453,14 @@
    "drop": false,
    "id": "rasasi-daarej-women-edp-100ml",
    "image": "https://f.nooncdn.com/p/pzsku/Z38F69BB9DB975C0BA846Z/45/_/1780306863/66f26b55-5af4-4992-b194-7866ab7171bf.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "عطر رصاصي دارج حريمي أو دو بارفان — 100 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/YSTNf7k",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 1200,
      "price": 1140,
      "stale": false,
@@ -5468,11 +5471,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/rasasi-daarej-by-al-rasasi-perfume-for-women-eau-de-parfum-100-ml-100-mlml/N70137423V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 1300,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/rasasi-daarej-by-al-rasasi-perfume-for-women-eau-de-parfum-100-ml-100-mlml/N70137423V/p/"
+     "url": "https://www.noon.com/egypt-en/rasasi-daarej-by-al-rasasi-perfume-for-women-eau-de-parfum-100-ml-100-mlml/N70137423V/p/",
+     "old_price": null
     }
    ],
    "spec": "أو دو بارفان • حريمي • 100 مل",
