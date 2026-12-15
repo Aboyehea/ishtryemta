@@ -3391,7 +3391,7 @@
      "affiliate_url": "https://jmia.io/enx5IJu",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 29999,
      "price": 20499,
      "stale": false,
@@ -3402,16 +3402,18 @@
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua55u8000huxeg-black/N70370908V/p/?o=f177a3e10d69282a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 21583.8,
+     "last_checked": "2026-12-15",
+     "price": 20990,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/55-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua55u8000huxeg-black/N70370908V/p/?o=f177a3e10d69282a"
+     "url": "https://www.noon.com/egypt-en/55-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua55u8000huxeg-black/N70370908V/p/?o=f177a3e10d69282a",
+     "old_price": 32500
     }
    ],
    "spec": "شاشة 55 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 20,499 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 20,499 جنيه",
+   "last_checked": "2026-12-15"
   },
   {
    "category": "screens",
@@ -3425,7 +3427,7 @@
      "affiliate_url": "https://jmia.io/PvnZm7w",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 24393,
      "price": 21499,
      "stale": false,
@@ -3436,7 +3438,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/58-crystal-uhd-4k-smart-tv-crystal-processor-4k-hdr-10-ots-lite-tizen-os-2025-black-ua58u8000fuxeg-ua58u8000fuxeg-black/N70182548V/p/?o=d4c66541dc52dd9f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 25000,
      "price": 22999,
      "stale": false,
@@ -3446,21 +3448,22 @@
    ],
    "spec": "شاشة 58 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 21,499 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 21,499 جنيه",
+   "last_checked": "2026-12-15"
   },
   {
    "category": "screens",
    "drop": false,
    "id": "samsung-65-u8000h",
    "image": "https://eliraqi.com.eg/images/thumbs/0059392_samsung-65-inch-4k-uhd-smart-led-tv-with-built-in-receiver-ua65u8000h_415.jpeg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "سامسونج 65 بوصة Crystal UHD U8000H (4K) — 2026",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/t6djreL",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 37999,
      "price": 24999,
      "stale": false,
@@ -3471,11 +3474,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/65-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua65u8000huxeg-black/N70369504V/p/?o=bc68d38c05924a3c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 27999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/65-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua65u8000huxeg-black/N70369504V/p/?o=bc68d38c05924a3c"
+     "url": "https://www.noon.com/egypt-en/65-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua65u8000huxeg-black/N70369504V/p/?o=bc68d38c05924a3c",
+     "old_price": null
     }
    ],
    "spec": "شاشة 65 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
@@ -3484,10 +3488,10 @@
   },
   {
    "category": "screens",
-   "drop": true,
+   "drop": false,
    "id": "tornado-55ua5300e",
    "image": "https://f.nooncdn.com/p/pnsku/N70212322V/45/_/1757939910/b95bd11a-fbbc-4839-be5c-0094e24312be.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "تورنيدو 55 بوصة 55UA5300E — سمارت 4K أندرويد",
    "old_price": 29848,
    "retailers": [
@@ -3495,9 +3499,9 @@
      "affiliate_url": "https://jmia.io/leCUM6j",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 39000,
-     "price": 23283,
+     "price": 23508,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/tornado-55-inch-smart-4k-uhd-android-10-tv-model-55ua5300e-134450541.html"
@@ -3506,7 +3510,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/4k-frameless-smart-tv-55-inch-android-built-in-receiver-55ua5300e-55ua5300e-grey/N70212322V/p/?o=f5a5df8fd543213d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 29848,
      "price": 23705,
      "stale": false,
@@ -3516,23 +3520,23 @@
    ],
    "spec": "شاشة 55 بوصة 4K • أندرويد TV • مساعد جوجل • كروم كاست • ريسيفر داخلي",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 23,283 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "جوميا أرخص سعر حالي 23,508 جنيه"
   },
   {
    "category": "laptops",
-   "drop": false,
+   "drop": true,
    "id": "asus-vivobook-15-x1504ma-bq853w",
    "image": "https://f.nooncdn.com/p/pzsku/Z8DA341BBF884BE3C4DE1Z/45/_/1788267879/a7dd0528-500b-480a-ab3c-0a6bee5722e4.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "أسوس فيفوبوك 15 X1504MA-BQ853W — Core 3-304 • 8GB • 512GB",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/MgIzJdv",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "old_price": 33999,
-     "price": 32299,
+     "last_checked": "2026-12-15",
+     "old_price": 37999,
+     "price": 32399,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/asus-vivobook-15-x1504ma-bq853w-intel-core-3-304-512gb-m.2-nvme-pcie-4.0-ssd-8gb-ddr5-ram-intel-graphics-15.6-inch-fhd-1920-x-1080-169-aspect-ratio-led-backlit-ips-level-panel-non-oled-60hz-refresh-rate-windows-11-home-cool-silver-90nb17i2-m00h70-135403905.html"
@@ -3541,9 +3545,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/laptop-asus-vivobook-x1504ma-bq853w-core-3-304-ram-8gb-hd-512gb-ssd-intel-graphics-15-6-fhd-1920x1080-wide-view-chiclet-keyboard-with-num-key-win-90nb17i2-m00h70-cool-silver/N70431713V/p/?o=f80393da120982ed&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 33850,
-     "price": 31999,
+     "price": 30999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/laptop-asus-vivobook-x1504ma-bq853w-core-3-304-ram-8gb-hd-512gb-ssd-intel-graphics-15-6-fhd-1920x1080-wide-view-chiclet-keyboard-with-num-key-win-90nb17i2-m00h70-cool-silver/N70431713V/p/?o=f80393da120982ed"
@@ -3551,14 +3555,14 @@
    ],
    "spec": "معالج Core 3-304 • رام 8GB • SSD 512GB • شاشة 15.6 بوصة FHD • ويندوز 11",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 31,999 جنيه"
+   "verdict_reason": "نزل من 31,999 لـ 30,999 — وفّرت 1,000 جنيه"
   },
   {
    "category": "laptops",
    "drop": false,
    "id": "asus-vivobook-15-x1504va-bq4615w",
    "image": "https://f.nooncdn.com/p/pzsku/Z3E12BC6246C4BB626072Z/45/_/1784038548/03cc8d8d-824d-4832-b76a-eea078980d6c.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "أسوس فيفوبوك 15 X1504VA-BQ4615W — Core 5-120U • 8GB • 512GB",
    "old_price": 39900,
    "retailers": [
@@ -3566,9 +3570,9 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "old_price": 30999,
-     "price": 30499,
+     "last_checked": "2026-12-15",
+     "old_price": 43349,
+     "price": 35999,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/asus-vivobook-15-x1504va-bq4615w-laptop-intel-core-5-120u-8gb-512gb-ssd-intel-graphics-15.6-fhd-win11-cool-silver-135383311.html"
@@ -3577,7 +3581,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/vivobook-15-x1504va-bq4615w-laptop-with-15-6-inch-display-core-5-120u-processor-8gb-ram-512gb-ssd-intel-graphics-windows-11-english-arabic-cool-silver/N70386351V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 39900,
      "price": 34350,
      "stale": false,
