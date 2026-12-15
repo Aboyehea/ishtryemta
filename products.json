@@ -205,7 +205,7 @@
    "drop": true,
    "id": "infinix-note-60",
    "image": "https://i00.eu/img/546/1600x1600/cfhxgeic/821056.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-16",
    "name": "إنفينكس نوت 60 (5G) — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
@@ -221,7 +221,7 @@
      "affiliate_url": "https://jmia.io/rqXbuYA",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-16",
      "old_price": 24090,
      "price": 19899,
      "stale": false,
@@ -238,14 +238,14 @@
    "drop": true,
    "id": "realme-c85-pro",
    "image": "https://f.nooncdn.com/p/pzsku/ZC74C24C6576B689F03CCZ/45/_/1779345616/b7f162ef-8e79-4b0b-9e1e-baead8212206.jpg?width=800",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "ريلمي C85 برو — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/36RtXmQ",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": 25549,
      "price": 18499,
      "stale": false,
@@ -265,7 +265,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/?o=fe1244a5601ce9cb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": 17795,
      "price": 16490,
      "stale": false,
@@ -282,14 +282,14 @@
    "drop": false,
    "id": "honor-x8d",
    "image": "https://img.cartimex.com/v2/upload/HONOR-X8D-512-BK%20gr.jpg",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "هونر X8d — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": false,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "price": 13737,
      "stale": true,
      "store": "jumia",
@@ -299,23 +299,24 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?o=e0a7f856414fd16d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
-     "price": 19056,
+     "last_checked": "2026-12-16",
+     "price": 19999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?o=e0a7f856414fd16d"
+     "url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?o=e0a7f856414fd16d",
+     "old_price": null
     }
    ],
    "spec": "نسخة 4G • شاشة 120 هرتز",
    "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 19,056 جنيه — استنى نزول"
+   "verdict_reason": "نون أرخص سعر حالي 19,999 جنيه وباقي قطعة واحدة — استنى نزول"
   },
   {
    "category": "phones",
    "drop": false,
    "id": "redmi-17-5g",
    "image": "https://i05.appmifile.com/120_item_it/05/08/2026/96bd0fe82a2f1eed06470c1dbfb523d0.png?thumb=1&q=85",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "ريدمي 17 (5G) — 6 جيجا رام + 256 جيجا",
    "old_price": 17199,
    "retailers": [
@@ -323,7 +324,7 @@
      "affiliate_url": "https://jmia.io/nEtIgGC",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": 16500,
      "price": 14388,
      "stale": false,
@@ -342,7 +343,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-black-middle-east-version/N70437687V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": 17199,
      "price": 15098.95,
      "stale": false,
@@ -359,7 +360,7 @@
    "drop": false,
    "id": "redmi-note-14-pro",
    "image": "https://mobilesdetail.com/wp-content/uploads/2025/02/Redmi-Note-14-Pro-5G-India-Ivy-Green.jpg",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "ريدمي نوت 14 برو (4G) — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
@@ -375,7 +376,7 @@
      "affiliate_url": "https://jmia.io/ggnaPN3",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": 30000,
      "price": 22000,
      "stale": false,
@@ -392,7 +393,7 @@
    "drop": false,
    "id": "galaxy-a36",
    "image": "https://f.nooncdn.com/p/pzsku/ZF8497F284E09C47F72EEZ/45/_/1772091241/70e46c9f-e3d1-45c4-a722-6fe7a29d8da2.jpg?width=800",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "سامسونج جالاكسي A36 (5G) — 8 جيجا رام + 256 جيجا",
    "old_price": 27999,
    "retailers": [
@@ -400,7 +401,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a36-5g-dual-sim-awesome-black-8gb-ram-256gb-middle-east-version/N70158922V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": 27999,
      "price": 20999,
      "stale": false,
@@ -420,9 +421,9 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-15",
-     "old_price": 30000,
-     "price": 22177,
+     "last_checked": "2026-12-16",
+     "old_price": null,
+     "price": 30000,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/samsung-galaxy-a36-dual-sim-5g-8gb-256gb-awesome-black-135124284.html"
