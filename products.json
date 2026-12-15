@@ -4674,13 +4674,13 @@
    "drop": false,
    "id": "casio-ae-1000w-4bvdf",
    "image": "https://dominowatches.om/cdn/shop/files/AE-1000W-4BV.png?v=1748027462&width=1600",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ساعة كاسيو AE-1000W-4BVDF ديجيتال — وقت العالم • برتقالي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/FCLWwZx",
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 2740,
      "price": 2549,
      "stale": false,
@@ -4690,11 +4690,12 @@
     {
      "affiliate_url": null,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 2779,
-     "stale": true,
+     "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/en/casio-ae-1000w-4bvdf-digital-resin-band-sport-watch-for-men-orange"
+     "url": "https://www.raneen.com/en/casio-ae-1000w-4bvdf-digital-resin-band-sport-watch-for-men-orange",
+     "old_price": 3107
     }
    ],
    "spec": "ديجيتال • وقت العالم 31 منطقة زمنية • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.2 مم",
@@ -4706,26 +4707,28 @@
    "drop": false,
    "id": "casio-ae-1100w-1avdf",
    "image": "https://newworld.co.za/cdn/shop/files/AE-1100W-1AV_01.png?v=1744339616",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ساعة كاسيو AE-1100W-1AVDF ديجيتال — وقت العالم • أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/skPqv7T",
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 2750,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/casio-men-watch-digital-clear-dial-resin-band-ae-1100w-1avdf-134163219.html"
+     "url": "https://www.jumia.com.eg/casio-men-watch-digital-clear-dial-resin-band-ae-1100w-1avdf-134163219.html",
+     "old_price": null
     },
     {
      "affiliate_url": null,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 3122,
+     "last_checked": "2026-12-15",
+     "price": 2789,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/en/casio-ae-1100w-1av-digital-sports-watch-for-men-resin-band-black-4971850934431blk"
+     "url": "https://www.raneen.com/en/casio-ae-1100w-1av-digital-sports-watch-for-men-resin-band-black-4971850934431blk",
+     "old_price": 3119
     }
    ],
    "spec": "ديجيتال • وقت العالم 31 منطقة زمنية • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.1 مم",
@@ -4737,28 +4740,30 @@
    "drop": false,
    "id": "casio-ae-1300wh-1a2vdf",
    "image": "https://f.nooncdn.com/p/pzsku/Z5976ABFF17FB72EF8E88Z/45/_/1787569555/09a3c76b-60e2-4ffd-b2bc-37e1e75fce74.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ساعة كاسيو AE-1300WH ديجيتال — مقاومة للماء 100 متر",
    "retailers": [
     {
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 3025,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/casio-resin-digital-watch-ae-1300wh-2avdf-134163244.html"
+     "url": "https://www.jumia.com.eg/casio-resin-digital-watch-ae-1300wh-2avdf-134163244.html",
+     "old_price": null
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-ae-1300wh-1a2vdf/Z5976ABFF17FB72EF8E88Z/p/?o=f59c6a7e0b03481d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 2620,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-ae-1300wh-1a2vdf/Z5976ABFF17FB72EF8E88Z/p/?o=f59c6a7e0b03481d"
+     "url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-ae-1300wh-1a2vdf/Z5976ABFF17FB72EF8E88Z/p/?o=f59c6a7e0b03481d",
+     "old_price": null
     }
    ],
    "spec": "ديجيتال • بطارية 10 سنوات • مقاومة للماء 100 متر • 42.1 مم",
@@ -4770,14 +4775,14 @@
    "drop": false,
    "id": "casio-gbx-100-8dr",
    "image": "https://f.nooncdn.com/p/pzsku/Z430390A55E2F9A35BBF9Z/45/_/1773668181/1e027332-6322-49bc-88c5-3f65ca0293b9.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ساعة كاسيو جي شوك GBX-100-8DR ديجيتال — بلوتوث وبيانات المد والجزر",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/XlyZHB9",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 14095,
      "price": 12409,
      "stale": false,
@@ -4788,11 +4793,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-gbx-100-8dr/Z430390A55E2F9A35BBF9Z/p/?o=abea58b16c11f74b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 13910,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-gbx-100-8dr/Z430390A55E2F9A35BBF9Z/p/?o=abea58b16c11f74b"
+     "url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-gbx-100-8dr/Z430390A55E2F9A35BBF9Z/p/?o=abea58b16c11f74b",
+     "old_price": null
     }
    ],
    "spec": "جي شوك G-LIDE • بلوتوث • رسم بياني للمد والجزر وبيانات القمر • مقاومة للماء 200 متر • 46 مم",
@@ -4804,26 +4810,28 @@
    "drop": false,
    "id": "casio-hdc-700-1avdf",
    "image": "https://media.falabella.com/falabellaCO/72891589_1/w=1200,h=1200,fit=cover",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ساعة كاسيو HDC-700-1AVDF أنالوج-ديجيتال — بطارية 10 سنوات",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/ZXpgqrE",
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 4300,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/casio-mens-quartz-watch-analog-digital-display-and-resin-strap-hdc-700-1avdf-134070533.html"
+     "url": "https://www.jumia.com.eg/ar/casio-mens-quartz-watch-analog-digital-display-and-resin-strap-hdc-700-1avdf-134070533.html",
+     "old_price": null
     },
     {
      "affiliate_url": null,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 4875,
+     "last_checked": "2026-12-15",
+     "price": 4359,
      "stale": false,
      "store": "raneen",
-     "url": "https://www.raneen.com/en/casio-hdc-700-1avdf-casual-watch-for-men-resin-band-black-4549526176395blk"
+     "url": "https://www.raneen.com/en/casio-hdc-700-1avdf-casual-watch-for-men-resin-band-black-4549526176395blk",
+     "old_price": 4875
     }
    ],
    "spec": "أنالوج-ديجيتال • تيليميمو 30 • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.8 مم",
@@ -4835,28 +4843,30 @@
    "drop": false,
    "id": "casio-w-217hm-5avdf",
    "image": "https://f.nooncdn.com/p/pzsku/Z9011DDA449AA0E8B1FCFZ/45/_/1787569555/10fae81a-8468-413e-88a7-35ed2ea888b6.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ساعة كاسيو W-217HM ديجيتال — مقاومة للماء 50 متر",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/MwDVr1v",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 1975,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/casio-w-217hm-5avdf-men-watch-133565087.html"
+     "url": "https://www.jumia.com.eg/casio-w-217hm-5avdf-men-watch-133565087.html",
+     "old_price": null
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-w-217hm-7bvdf/Z9011DDA449AA0E8B1FCFZ/p/?o=d0a3f700644acafd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 2070,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-w-217hm-7bvdf/Z9011DDA449AA0E8B1FCFZ/p/?o=d0a3f700644acafd"
+     "url": "https://www.noon.com/egypt-en/resin-digital-wrist-watch-w-217hm-7bvdf/Z9011DDA449AA0E8B1FCFZ/p/?o=d0a3f700644acafd",
+     "old_price": null
     }
    ],
    "spec": "ديجيتال • بطارية 7 سنوات • مقاومة للماء 50 متر • 41.2 مم",
