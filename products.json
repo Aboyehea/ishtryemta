@@ -2156,14 +2156,14 @@
    "drop": false,
    "id": "galaxy-a26",
    "image": "https://f.nooncdn.com/p/pzsku/ZCB9A79C824FDAE90162FZ/45/_/1772091259/18ebe3c7-d2ab-4d51-8aeb-79b28f06e7d0.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "سامسونج جالاكسي A26 (5G) — 6 جيجا رام + 128 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/V8WE10i",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 18888,
      "price": 17650,
      "stale": false,
@@ -2174,11 +2174,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a26-5g-dual-sim-black-6gb-ram-128gb-middle-east-version/N70158910V/p/?o=f4636c7a4095f0cf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 16500,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/galaxy-a26-5g-dual-sim-black-6gb-ram-128gb-middle-east-version/N70158910V/p/?o=f4636c7a4095f0cf"
+     "url": "https://www.noon.com/egypt-en/galaxy-a26-5g-dual-sim-black-6gb-ram-128gb-middle-east-version/N70158910V/p/?o=f4636c7a4095f0cf",
+     "old_price": null
     }
    ],
    "spec": "شاشة Super AMOLED 6.7 بوصة 120Hz • بطارية 5000 • كاميرا 50MP • مقاومة IP67",
@@ -2200,7 +2201,7 @@
      "last_checked": "2026-12-14",
      "old_price": 23650,
      "price": 21650,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/samsung-galaxy-a35-5g-128gb8gb-awesome-lemon-130598786.html"
     },
@@ -2208,49 +2209,52 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a35-dual-sim-awesome-ice-blue-8gb-ram-128gb-5g-middle-east-version/N70049810V/p/?o=d5f865bc026657dd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 23657,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/galaxy-a35-dual-sim-awesome-ice-blue-8gb-ram-128gb-5g-middle-east-version/N70049810V/p/?o=d5f865bc026657dd"
+     "url": "https://www.noon.com/egypt-en/galaxy-a35-dual-sim-awesome-ice-blue-8gb-ram-128gb-5g-middle-east-version/N70049810V/p/?o=d5f865bc026657dd",
+     "old_price": null
     }
    ],
    "spec": "شاشة Super AMOLED 6.6 بوصة • بطارية 5000 • كاميرا 50MP • معالج Exynos 1380",
    "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 23,657 جنيه — السعر طلع، استنى نزول"
+   "verdict_reason": "نون أرخص سعر حالي 23,657 جنيه — السعر طلع، استنى نزول",
+   "last_checked": "2026-12-15"
   },
   {
    "category": "phones",
    "drop": false,
    "id": "honor-x5c-plus",
    "image": "https://www.reichhalter.it/media/c0/76/0a/1758936793/16b3c1fa-7a65-4686-aee5-7c1b55f46966.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "هونر X5c بلس — 4 جيجا رام + 128 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/W9GJCWx",
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 9155,
+     "last_checked": "2026-12-15",
+     "price": 9260,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/honor-x5c-plus-dual-sim-4g-128gb4gb-midnight-black-134077036.html"
+     "url": "https://www.jumia.com.eg/honor-x5c-plus-dual-sim-4g-128gb4gb-midnight-black-134077036.html",
+     "old_price": 9500
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x5c-plus-4g-dual-sim-4gb-ram-128gb-midnight-black-middle-east-version/N70221570V/p/?o=c3d0fcf39087500a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 10499,
-     "price": 8799,
+     "price": 9300,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x5c-plus-4g-dual-sim-4gb-ram-128gb-midnight-black-middle-east-version/N70221570V/p/?o=c3d0fcf39087500a"
     }
    ],
    "spec": "شاشة 6.74 بوصة 90Hz • بطارية 5260 • كاميرا 50MP",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 8,799 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 8,799 لـ 9,260 — استنى نزول"
   },
   {
    "category": "phones",
@@ -2263,9 +2267,9 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "old_price": 16000,
-     "price": 14930,
+     "last_checked": "2026-12-15",
+     "old_price": 16666,
+     "price": 16539,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/x7d-dual-sim-4g-8gb-256gb-desert-gold-honor-mpg3970101.html"
@@ -2274,23 +2278,25 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-velvet-black-middle-east-version/N70211444V/p/?o=e3abe6b13b3a34ae&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 15199,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-velvet-black-middle-east-version/N70211444V/p/?o=e3abe6b13b3a34ae"
+     "url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-velvet-black-middle-east-version/N70211444V/p/?o=e3abe6b13b3a34ae",
+     "old_price": null
     }
    ],
    "spec": "شاشة 6.77 بوصة 120Hz • بطارية 6500 • كاميرا 108MP • مقاومة IP65",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 15,199 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 15,199 جنيه",
+   "last_checked": "2026-12-15"
   },
   {
    "category": "phones",
    "drop": false,
    "id": "infinix-hot-60-pro",
    "image": "https://f.nooncdn.com/p/pzsku/ZE288AA7BACCFE6A34667Z/45/_/1779709339/6241683d-8ee6-43d2-ac73-d127b8cc8311.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "إنفينكس هوت 60 برو — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
@@ -2300,7 +2306,7 @@
      "last_checked": "2026-12-14",
      "old_price": 16222,
      "price": 14999,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/infinix-hot-60-pro-dual-sim-4g-8gb-256gb-titanium-silver-135124357.html"
     },
@@ -2308,7 +2314,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hot-60-pro-dual-sim-titanium-silver-8-8gb-ram-256gb-4g-middle-east-version/N70204531V/p/?o=a69712d8757dde3c&shareId=d5e6a3e2-ec4f-4494-96c9-c885664af662&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "old_price": 19799,
      "price": 14299,
      "stale": false,
@@ -2325,23 +2331,24 @@
    "drop": false,
    "id": "infinix-hot-60i",
    "image": "https://f.nooncdn.com/p/pzsku/Z70E5D58C717BF47C7B94Z/45/_/1779705967/fbaae614-c487-4e90-a658-1e2c43e4d50e.jpg?width=800",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "إنفينكس هوت 60i — 6 جيجا رام + 128 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/j9zLJjJ",
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 9999,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/infinix-hot-60i-128-6gb-mobile-phone-meadow-green-134038835.html"
+     "url": "https://www.jumia.com.eg/infinix-hot-60i-128-6gb-mobile-phone-meadow-green-134038835.html",
+     "old_price": 13220
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/hot-60i-dual-sim-sleek-black-6-6gb-ram-128gb-4g-middle-east-version/N70204489V/p/?o=c1323c26d47edd5f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 13999,
      "price": 12999,
      "stale": false,
