@@ -16822,10 +16822,10 @@
   },
   {
    "category": "car",
-   "drop": false,
+   "drop": true,
    "id": "yesido-vc15-3-in-1-mini-portable-car-vacuum-cleaner-air-dust",
    "image": "https://f.nooncdn.com/p/pzsku/Z3B37C957D258133945FEZ/45/_/1773595402/b7a0caf7-8770-4063-a5ce-b07ec8377f29.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "مكنسة سيارة يسيدو VC15 — أسود",
    "old_price": 4999,
    "retailers": [
@@ -16833,24 +16833,24 @@
      "affiliate_url": "https://www.noon.com/egypt-en/yesido-vc15-3-in-1-mini-portable-car-vacuum-cleaner-air-duster-10000pa-strong-suction-100-level-speed-with-led-display-type-c-charging-black/Z3B37C957D258133945FEZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 4999,
-     "price": 2999,
+     "price": 2789.07,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/yesido-vc15-3-in-1-mini-portable-car-vacuum-cleaner-air-duster-10000pa-strong-suction-100-level-speed-with-led-display-type-c-charging-black/Z3B37C957D258133945FEZ/p/"
     }
    ],
    "spec": "VC15",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 2,370 لـ 2,999 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,999 لـ 2,789.07 — وفّرت 209.93 جنيه"
   },
   {
    "category": "car",
    "drop": false,
    "id": "akane-2-in-1-vacuum-cleaner-600w-with-14kpa-suction-power-a",
    "image": "https://f.nooncdn.com/p/pzsku/Z51641B757D8AC4A27A16Z/45/_/1777488447/9d46ced2-7ac9-452c-8942-560eb0f937ac.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "مكنسة سيارة أكان — 600 وات",
    "old_price": null,
    "retailers": [
@@ -16858,23 +16858,24 @@
      "affiliate_url": "https://www.noon.com/egypt-en/akane-2-in-1-vacuum-cleaner-600w-with-14kpa-suction-power-a-80856/Z51641B757D8AC4A27A16Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 2998,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/akane-2-in-1-vacuum-cleaner-600w-with-14kpa-suction-power-a-80856/Z51641B757D8AC4A27A16Z/p/"
+     "url": "https://www.noon.com/egypt-en/akane-2-in-1-vacuum-cleaner-600w-with-14kpa-suction-power-a-80856/Z51641B757D8AC4A27A16Z/p/",
+     "old_price": null
     }
    ],
    "spec": "إكسسوارات سيارات",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,998 جنيه."
+   "verdict_reason": "نون أرخص سعر حالي 2,998 جنيه"
   },
   {
    "category": "car",
    "drop": false,
    "id": "wiwu-air-compressor-vacuum-cleaner-wi-ai002-multifunction-5",
    "image": "https://f.nooncdn.com/p/pzsku/Z248D3129F0EC1ED11DB5Z/45/_/1740408071/28a665da-4268-4d54-960c-18f39faaa8a3.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "مكنسة سيارة ويوو WI-AI002 — أسود",
    "old_price": 4500,
    "retailers": [
@@ -16882,7 +16883,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/wiwu-air-compressor-vacuum-cleaner-wi-ai002-multifunction-5-in-1-black/Z248D3129F0EC1ED11DB5Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 4500,
      "price": 3214,
      "stale": false,
@@ -16892,53 +16893,55 @@
    ],
    "spec": "WI-AI002",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,214 جنيه."
+   "verdict_reason": "نون أرخص سعر حالي 3,214 جنيه"
   },
   {
    "category": "car",
    "drop": false,
    "id": "orca-1600w-turkish-made-cylinder-vacuum-cleaner-with-a-21-li",
    "image": "https://f.nooncdn.com/p/pzsku/Z6BCFDA68D7A4CE128F53Z/45/1762300152/a920b299-e25b-4bf2-9e45-cf9108b2534b.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "مكنسة سيارة أوركا OR-DVC602 — 1600 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/orca-1600w-turkish-made-cylinder-vacuum-cleaner-with-a-21-liter-tank-long-power-cord-removable-and-washable-fabric-filter-multi-colored-or-dvc602/Z6BCFDA68D7A4CE128F53Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 3499,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/orca-1600w-turkish-made-cylinder-vacuum-cleaner-with-a-21-liter-tank-long-power-cord-removable-and-washable-fabric-filter-multi-colored-or-dvc602/Z6BCFDA68D7A4CE128F53Z/p/"
+     "url": "https://www.noon.com/egypt-en/orca-1600w-turkish-made-cylinder-vacuum-cleaner-with-a-21-liter-tank-long-power-cord-removable-and-washable-fabric-filter-multi-colored-or-dvc602/Z6BCFDA68D7A4CE128F53Z/p/",
+     "old_price": null
     }
    ],
    "spec": "OR-DVC602",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,499 جنيه."
+   "verdict_reason": "نون أرخص سعر حالي 3,499 جنيه"
   },
   {
    "category": "car",
    "drop": false,
    "id": "mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large",
    "image": "https://f.nooncdn.com/p/pzsku/Z5EC113C2E02265B2145FZ/45/1766912572/456d029b-d1ba-4aa3-8ff8-904f7b444485.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "مكنسة سيارة ميجيا — أسود • 2400 مللي أمبير",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large-dust-cup-5-stage-filtration-cyclonic-dust-collector-one-touch-dust-ejection-2400mah-battery-black/Z5EC113C2E02265B2145FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 5500,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large-dust-cup-5-stage-filtration-cyclonic-dust-collector-one-touch-dust-ejection-2400mah-battery-black/Z5EC113C2E02265B2145FZ/p/"
+     "url": "https://www.noon.com/egypt-en/mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large-dust-cup-5-stage-filtration-cyclonic-dust-collector-one-touch-dust-ejection-2400mah-battery-black/Z5EC113C2E02265B2145FZ/p/",
+     "old_price": null
     }
    ],
    "spec": "إكسسوارات سيارات",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 5,500 جنيه."
+   "verdict_reason": "نون أرخص سعر حالي 5,500 جنيه"
   },
   {
    "category": "car",
