@@ -10222,18 +10222,19 @@
    "drop": false,
    "id": "haier-55inch-h55s80fux-4k",
    "image": "https://f.nooncdn.com/p/pzsku/ZAA3DF53F105155C0BB9FZ/45/_/1779199159/3acba183-c6d6-473a-990e-0f373435e4e3.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "هاير 55 بوصة QLED 4K — H55S80FUX",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-4k-uhd-qled-smart-tv-with-built-in-receiver-h55s80fux-black/N70211219V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 22999.0,
+     "last_checked": "2026-12-15",
+     "price": 22999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/55-inch-4k-uhd-qled-smart-tv-with-built-in-receiver-h55s80fux-black/N70211219V/p/"
+     "url": "https://www.noon.com/egypt-en/55-inch-4k-uhd-qled-smart-tv-with-built-in-receiver-h55s80fux-black/N70211219V/p/",
+     "old_price": null
     }
    ],
    "spec": "سمارت • نظام Google TV • دقة 4K • HDR • 120 هرتز",
@@ -10245,14 +10246,14 @@
    "drop": false,
    "id": "haier-55inch-h55s90eu-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z29E6F398B5E5E3981363Z/45/_/1779199524/6bfee2bf-eda8-4f96-9d63-2f4e1029f709.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-15",
    "name": "هاير 55 بوصة QLED 4K — H55S90EU",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/haier-55-inch-4k-uhd-smart-qled-tv-with-built-in-receiver-h55s90eu-black/N70125696V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "price": 29999.0,
      "stale": true,
      "store": "noon",
@@ -10268,18 +10269,19 @@
    "drop": false,
    "id": "toshiba-fridge-gr-rt468we-pmn-57-338l",
    "image": "https://f.nooncdn.com/p/pzsku/Z47DB9D585B7B2E6C2FFBZ/45/_/1779706688/be3255d9-f632-4a83-9a5b-a7ee1908d000.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ثلاجة توشيبا 338 لتر — GR-RT468WE-PMN(57) — إنفرتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/toshiba-refrigerator-gr-rt468we-pmn-57-origin-inverter-tropical-cooling-zone-temperature-control-pure-bio-filter-humidity-control-338-liter-stray-silver-stainless-1000-kw-gr-rt468we-pmn-57-silver/N70222016V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 19899.0,
+     "last_checked": "2026-12-15",
+     "price": 19899,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/toshiba-refrigerator-gr-rt468we-pmn-57-origin-inverter-tropical-cooling-zone-temperature-control-pure-bio-filter-humidity-control-338-liter-stray-silver-stainless-1000-kw-gr-rt468we-pmn-57-silver/N70222016V/p/"
+     "url": "https://www.noon.com/egypt-en/toshiba-refrigerator-gr-rt468we-pmn-57-origin-inverter-tropical-cooling-zone-temperature-control-pure-bio-filter-humidity-control-338-liter-stray-silver-stainless-1000-kw-gr-rt468we-pmn-57-silver/N70222016V/p/",
+     "old_price": null
     }
    ],
    "spec": "نو فروست • إنفرتر • فلتر بيو • كمبروسر استوائي",
@@ -10291,16 +10293,16 @@
    "drop": false,
    "id": "toshiba-fridge-gr-rt468we-dmn49-338l",
    "image": "https://f.nooncdn.com/p/pzsku/Z8E43449C85364E572DC9Z/45/_/1779705522/adfcb376-5e26-4a26-9f47-1ac4b61340d6.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-15",
    "name": "ثلاجة توشيبا 338 لتر — GR-RT468WE-DMN49 — عادي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/no-frost-refrigerator-338-liters-lixiue-gr-rt468we-dmn49-grey/N70019807V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-15",
      "old_price": 25990,
-     "price": 19999.0,
+     "price": 19999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/no-frost-refrigerator-338-liters-lixiue-gr-rt468we-dmn49-grey/N70019807V/p/"
@@ -10312,50 +10314,52 @@
   },
   {
    "category": "big",
-   "drop": false,
+   "drop": true,
    "id": "toshiba-fridge-gr-rt468we-pmn-49-338l",
    "image": "https://f.nooncdn.com/p/pzsku/Z6A4FC9707AF2D281DA17Z/45/_/1783944017/6104f343-b4c4-42fb-9abd-7958490dce02.jpg",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-15",
    "name": "ثلاجة توشيبا 338 لتر — GR-RT468WE-PMN(49) — إنفرتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/refrigerator-gr-rt468we-pmn-49-pro-inverter-cooling-zone-pure-bio-filter-tropical-compressor-electronic-temperature-control-338l-lixiue-grey-gr-rt468we-pmn-49-pro-silver/N70395037V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 19865.35,
+     "last_checked": "2026-12-15",
+     "price": 19699,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/refrigerator-gr-rt468we-pmn-49-pro-inverter-cooling-zone-pure-bio-filter-tropical-compressor-electronic-temperature-control-338l-lixiue-grey-gr-rt468we-pmn-49-pro-silver/N70395037V/p/"
+     "url": "https://www.noon.com/egypt-en/refrigerator-gr-rt468we-pmn-49-pro-inverter-cooling-zone-pure-bio-filter-tropical-compressor-electronic-temperature-control-338l-lixiue-grey-gr-rt468we-pmn-49-pro-silver/N70395037V/p/",
+     "old_price": 20999
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/toshiba-refrigerator-gr-rt468we-pmn-49-pro-inverter-cooling-zone-pure-bio-filter-tropical-compressor-electronic-temperature-control-338l-lixiue-grey-220-kw-6221284016806-grey/N70376149V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "price": 19899,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/toshiba-refrigerator-gr-rt468we-pmn-49-pro-inverter-cooling-zone-pure-bio-filter-tropical-compressor-electronic-temperature-control-338l-lixiue-grey-220-kw-6221284016806-grey/N70376149V/p/"
+     "url": "https://www.noon.com/egypt-en/toshiba-refrigerator-gr-rt468we-pmn-49-pro-inverter-cooling-zone-pure-bio-filter-tropical-compressor-electronic-temperature-control-338l-lixiue-grey-220-kw-6221284016806-grey/N70376149V/p/",
+     "old_price": null
     }
    ],
    "spec": "نو فروست • إنفرتر • فلتر بيو • كمبروسر استوائي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 19,865.35 جنيه"
+   "verdict_reason": "نزل من 19,865.35 لـ 19,699 — وفّرت 166.35 جنيه"
   },
   {
    "category": "big",
    "drop": false,
    "id": "toshiba-fridge-gr-rt468we-dmn-49-338l",
    "image": "https://f.nooncdn.com/p/pzsku/Z0D123217722BE56C6052Z/45/_/1779704795/1be5600f-81a2-4097-9e4e-9bb58b39c0e6.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "name": "ثلاجة توشيبا 338 لتر — GR-RT468WE-DMN(49) — إنفرتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/refrigerator-inverter-motor-338l-gr-rt468we-dmn-49-silver/N70035996V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-15",
      "old_price": 29883,
      "price": 22203,
      "stale": false,
