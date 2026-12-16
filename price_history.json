@@ -1819,6 +1819,10 @@
   {
    "date": "2026-12-15",
    "lowest": 950
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 950
   }
  ],
  "anker-soundcore-liberty-5": [
@@ -14473,6 +14477,10 @@
   {
    "date": "2026-12-15",
    "lowest": 1148.75
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 1148.75
   }
  ],
  "r50i-nc-by-anker-noise-cancelling-earbuds-strong-2": [
@@ -17703,6 +17711,10 @@
   {
    "date": "2026-12-15",
    "lowest": 806.1
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 805.1
   }
  ],
  "soundcore-by-anker-r50i-true-wireless-earbuds": [
@@ -17732,6 +17744,10 @@
   },
   {
    "date": "2026-12-15",
+   "lowest": 899
+  },
+  {
+   "date": "2026-12-16",
    "lowest": 899
   }
  ],
@@ -17785,6 +17801,10 @@
   {
    "date": "2026-12-15",
    "lowest": 812.25
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 812.25
   }
  ],
  "soundcore-k20i-by-anker-semi-in-ear-earbuds-2": [
@@ -17806,6 +17826,10 @@
   },
   {
    "date": "2026-12-15",
+   "lowest": 817.7
+  },
+  {
+   "date": "2026-12-16",
    "lowest": 817.7
   }
  ],
