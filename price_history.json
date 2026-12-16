@@ -8481,6 +8481,10 @@
   {
    "date": "2026-12-16",
    "lowest": 7035
+  },
+  {
+   "date": "2026-12-17",
+   "lowest": 7025
   }
  ],
  "honor-x5c-plus": [
@@ -9797,6 +9801,10 @@
   {
    "date": "2026-12-16",
    "lowest": 8999
+  },
+  {
+   "date": "2026-12-17",
+   "lowest": 8999
   }
  ],
  "infinix-smart-20-4g-4gb-128gb-black": [
@@ -9854,6 +9862,10 @@
   },
   {
    "date": "2026-12-16",
+   "lowest": 7520
+  },
+  {
+   "date": "2026-12-17",
    "lowest": 7520
   }
  ],
@@ -21949,6 +21961,10 @@
   {
    "date": "2026-12-16",
    "lowest": 9199
+  },
+  {
+   "date": "2026-12-17",
+   "lowest": 9199
   }
  ],
  "xiaomi-redmi-buds-6-active": [
@@ -22053,12 +22069,20 @@
   {
    "date": "2026-12-16",
    "lowest": 16180
+  },
+  {
+   "date": "2026-12-17",
+   "lowest": 16180
   }
  ],
  "xiaomi-redmi-note-17-5g-8gb-256gb-sky-teal": [
   {
    "date": "2026-12-16",
    "lowest": 17768.15
+  },
+  {
+   "date": "2026-12-17",
+   "lowest": 17804
   }
  ],
  "xiaomi-redmi-note-17-pro-5g-8gb-256gb-black": [
