@@ -12705,7 +12705,7 @@
      "last_checked": "2026-12-16",
      "old_price": 3200,
      "price": 2000,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/go4-portable-waterproof-speaker-blue/N70056565V/p/"
     }
