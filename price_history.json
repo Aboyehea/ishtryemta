@@ -15,6 +15,10 @@
   {
    "date": "2026-12-15",
    "lowest": 3549
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 3549
   }
  ],
  "10000-mah-22-5w-led-display-battery-status-monitoring-power": [
@@ -331,6 +335,10 @@
   {
    "date": "2026-12-15",
    "lowest": 1999
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 1950
   }
  ],
  "20000-mah-anker-zolo-power-bank-20-000mah-30w-max-fast-porta-2": [
@@ -352,6 +360,10 @@
   },
   {
    "date": "2026-12-15",
+   "lowest": 1957.11
+  },
+  {
+   "date": "2026-12-16",
    "lowest": 1957.11
   }
  ],
@@ -379,6 +391,10 @@
   {
    "date": "2026-12-15",
    "lowest": 1866
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 1866
   }
  ],
  "20000-mah-kigo-power-bank-portable-charger-simultaneous-char": [
@@ -400,6 +416,10 @@
   },
   {
    "date": "2026-12-15",
+   "lowest": 899
+  },
+  {
+   "date": "2026-12-16",
    "lowest": 899
   }
  ],
@@ -459,6 +479,10 @@
   {
    "date": "2026-12-15",
    "lowest": 1599
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 1599
   }
  ],
  "20000-mah-premium-power-bank-65-w-ultra-fast-charging-with-u": [
@@ -480,6 +504,10 @@
   },
   {
    "date": "2026-12-15",
+   "lowest": 1934
+  },
+  {
+   "date": "2026-12-16",
    "lowest": 1934
   }
  ],
@@ -506,6 +534,10 @@
   },
   {
    "date": "2026-12-15",
+   "lowest": 1175
+  },
+  {
+   "date": "2026-12-16",
    "lowest": 1175
   }
  ],
@@ -537,6 +569,10 @@
   {
    "date": "2026-12-15",
    "lowest": 1638.8
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 1362.9
   }
  ],
  "20000-mah-zolo-power-bank-20-000mah-30w-max-fast-portable-ch": [
@@ -5671,6 +5707,10 @@
   {
    "date": "2026-12-15",
    "lowest": 3600
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 3600
   }
  ],
  "electric-kettle-1-7-l-2200-w-zjm01-a0bk-stainless-steel": [
@@ -5701,6 +5741,10 @@
   {
    "date": "2026-12-15",
    "lowest": 2074
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 1938.6
   }
  ],
  "electric-water-heater-50l-white": [
@@ -7150,6 +7194,10 @@
   },
   {
    "date": "2026-12-15",
+   "lowest": 2249
+  },
+  {
+   "date": "2026-12-16",
    "lowest": 2249
   }
  ],
