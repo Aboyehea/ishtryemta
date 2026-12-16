@@ -135,11 +135,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": 19000,
      "price": 18250,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/redmi-note-15-dual-sim-4g-8gb-256gb-glacier-blue-xiaomi-mpg3968142.html",
-     "old_price": 19000
+     "url": "https://www.jumia.com.eg/ar/redmi-note-15-dual-sim-4g-8gb-256gb-glacier-blue-xiaomi-mpg3968142.html"
     },
     {
      "affiliate_url": null,
@@ -300,11 +300,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 19999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?o=e0a7f856414fd16d",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?o=e0a7f856414fd16d"
     }
    ],
    "spec": "نسخة 4G • شاشة 120 هرتز",
@@ -1593,11 +1593,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 55980,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/hp-victus-15-fa2013dx-laptop-with-15-6-inch-fhd-intel-core-i5-13420h-8-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3050-english-win11-mica-silver-english-mica-silver/N70250131V/p/?o=b05070aa7baa6ecb",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/hp-victus-15-fa2013dx-laptop-with-15-6-inch-fhd-intel-core-i5-13420h-8-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3050-english-win11-mica-silver-english-mica-silver/N70250131V/p/?o=b05070aa7baa6ecb"
     }
    ],
    "spec": "Intel Core i5-13420H، رام 8GB، SSD 512GB، كارت RTX 3050 6GB، شاشة 15.6 بوصة FHD 144Hz",
@@ -1652,11 +1652,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 1570.25,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/redmi-buds-6-active-wireles-earbuds-black/N70161137V/p/?o=fb7fdc0eaa85376e",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/redmi-buds-6-active-wireles-earbuds-black/N70161137V/p/?o=fb7fdc0eaa85376e"
     },
     {
      "affiliate_url": "https://jmia.io/JAGKg1T",
@@ -1687,11 +1687,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 1688,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/soundcore-r60i-nc-by-anker-real-time-adaptive-noise-cancelling-hi-res-sound-wireless-bluetooth-earbuds-translation-earbuds-50h-playtime-wireless-earbuds-bluetooth-earbuds-bluetooth-headphones-black/N70304821V/p/?o=d68bba65c919e80e",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/soundcore-r60i-nc-by-anker-real-time-adaptive-noise-cancelling-hi-res-sound-wireless-bluetooth-earbuds-translation-earbuds-50h-playtime-wireless-earbuds-bluetooth-earbuds-bluetooth-headphones-black/N70304821V/p/?o=d68bba65c919e80e"
     },
     {
      "affiliate_url": "https://jmia.io/ODFsRTh",
@@ -1733,11 +1733,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 5409,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/sony-sony-dualsense-ps5-controller-white-45702866.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/sony-sony-dualsense-ps5-controller-white-45702866.html"
     }
    ],
    "spec": "لاسلكية، اهتزاز لمسي، أزرار تكيفية، ميكروفون مدمج",
@@ -3780,14 +3780,14 @@
    "drop": false,
    "id": "honor-choice-earbuds-x5-anc",
    "image": "https://m.media-amazon.com/images/I/4188-nYvqUL._UF894,1000_QL80_.jpg",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "هونر تشويس إيربودز X5 ANC — سماعات بلوتوث بيضاء",
    "old_price": 1666,
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/J7uHh4w",
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": 1149,
      "price": 1049,
      "stale": false,
@@ -3798,7 +3798,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/choice-earbuds-x5-anc-active-noise-cancellation-white/N53433696A/p/?o=ab02b19e844f27ae&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": 1666,
      "price": 1099,
      "stale": false,
@@ -3815,14 +3815,14 @@
    "drop": false,
    "id": "honor-choice-earbuds-x7-lite",
    "image": "https://f.nooncdn.com/p/pzsku/Z411086B91516FBE9B106Z/45/_/1780572606/5db6f135-f092-4136-a742-6d8cfa1c3cb6.jpg?width=800",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "هونر تشويس إيربودز X7 لايت — ANC",
    "old_price": 1699,
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/FCQ6AFi",
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": 2200,
      "price": 1350,
      "stale": false,
@@ -3833,7 +3833,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/choice-earbuds-x7-lite-38-hour-long-battery-life-noise-cancelling-tws-earphones-white/N70152338V/p/?o=a86d3349113e86dc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": null,
      "price": 1699,
      "stale": false,
@@ -3850,7 +3850,7 @@
    "drop": false,
    "id": "jbl-flip-6",
    "image": "https://www.hites.com/dw/image/v2/BDPN_PRD/on/demandware.static/-/Sites-mastercatalog_HITES/default/dw1e1dcd5f/images/original/mkp/1040000139600/10400001396001_4.jpg?sw=1000&sh=1000",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "جي بي إل فليب 6 — سماعة بلوتوث محمولة",
    "old_price": 4503.75,
    "retailers": [
@@ -3858,7 +3858,7 @@
      "affiliate_url": "https://jmia.io/w3XjkrZ",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": 5883,
      "price": 5115,
      "stale": false,
@@ -3869,7 +3869,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/flip-6-portable-waterproof-speaker-black/N52103168A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": null,
      "price": 4472.35,
      "stale": false,
@@ -3883,17 +3883,17 @@
   },
   {
    "category": "audio",
-   "drop": true,
+   "drop": false,
    "id": "jbl-flip-7",
    "image": "https://audioteceg.com/cdn/shop/files/Mid_Product_Pictures_01_25d64278-dc50-4ba4-8cfc-f135b291334a.png?v=1772662656&width=1200",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "جي بي إل فليب 7 — سماعة بلوتوث محمولة (أسود)",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/FhqrY8j",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": 6990,
      "price": 6299,
      "stale": false,
@@ -3904,24 +3904,24 @@
      "affiliate_url": "https://www.noon.com/egypt-en/flip-7-pro-sound-with-ai-sound-boost-up-to-16-hours-of-playtime-multi-speaker-connection-via-auracast-and-waterproof-dustproof-drop-proof-design-for-all-adventures-black/N70158704V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
-     "old_price": 6099,
-     "price": 5296.7,
+     "last_checked": "2026-12-16",
+     "old_price": null,
+     "price": 5877.15,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/flip-7-pro-sound-with-ai-sound-boost-up-to-16-hours-of-playtime-multi-speaker-connection-via-auracast-and-waterproof-dustproof-drop-proof-design-for-all-adventures-black/N70158704V/p/"
     }
    ],
    "spec": "صوت JBL Pro مع AI Sound Boost • بطارية 16 ساعة • مقاومة IP68 • بلوتوث 5.4 • Auracast",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 5,922.05 لـ 5,296.7 — وفّرت 625.35 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 5,296.7 لـ 5,877.15 — استنى نزول"
   },
   {
    "category": "audio",
    "drop": false,
    "id": "jbl-go-4",
    "image": "https://id.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwded25b3e/JBL_GO_4_DETAIL_2_BLACK_48328_x1.png?sw=537&sfrm=png",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "جي بي إل جو 4 — سماعة بلوتوث محمولة",
    "old_price": 3200,
    "retailers": [
@@ -3931,7 +3931,7 @@
      "last_checked": "2026-12-15",
      "old_price": 2300,
      "price": 1999,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/jbl-go-4-waterproof-wireless-speaker-red-133041935.html"
     },
@@ -3939,7 +3939,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/go4-portable-waterproof-speaker-black/N70056564V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": 3200,
      "price": 1993.75,
      "stale": false,
@@ -3956,14 +3956,14 @@
    "drop": true,
    "id": "samsung-galaxy-buds-core",
    "image": "https://f.nooncdn.com/p/pzsku/Z5720D357505405E7096DZ/45/_/1772090600/33063e91-d445-4ece-9add-eb105d9a1719.jpg?width=800",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "سامسونج جالاكسي بودز كور — ANC",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/pk9LT0y",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": 4500,
      "price": 2650,
      "stale": false,
@@ -3974,9 +3974,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-buds-core-true-wireless-bluetooth-earbuds-active-noise-cancellation-secure-fit-with-wingtip-easy-pairing-auto-switch-touch-control-black-black/N70187480V/p/?o=a472a8a94b56483d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": null,
-     "price": 2981.2,
+     "price": 2839.3,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-buds-core-true-wireless-bluetooth-earbuds-active-noise-cancellation-secure-fit-with-wingtip-easy-pairing-auto-switch-touch-control-black-black/N70187480V/p/?o=a472a8a94b56483d"
@@ -21922,11 +21922,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": 84999,
      "price": 79999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/galaxy-s26-ultra-dual-sim-black-12gb-ram-512gb-5g-middle-east-version/N70283859V/p/?o=db68190f929f1a0b",
-     "old_price": 84999
+     "url": "https://www.noon.com/egypt-en/galaxy-s26-ultra-dual-sim-black-12gb-ram-512gb-5g-middle-east-version/N70283859V/p/?o=db68190f929f1a0b"
     }
    ],
    "spec": "شاشة 6.9 بوصة Dynamic AMOLED 2X QHD+ 120Hz • معالج Snapdragon 8 Elite Gen 5 • كاميرا 200+50+50+10 ميجابكسل • بطارية 5000 مللي أمبير • قلم S Pen • مقاومة IP68 • أندرويد 16",
@@ -21956,11 +21956,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 20200,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/600-lite-dual-sim-5g-desert-gold-8gb-ram-128gb-middle-east-version/N70314490V/p/?o=b61752d71dee4b0c",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/600-lite-dual-sim-5g-desert-gold-8gb-ram-128gb-middle-east-version/N70314490V/p/?o=b61752d71dee4b0c"
     }
    ],
    "spec": "شاشة 6.6 بوصة AMOLED 120Hz • معالج Dimensity 7100 Elite • كاميرا 108+5 ميجابكسل • بطارية 6520 مللي أمبير شحن 45 وات • مقاومة IP66 • أندرويد 16",
@@ -21991,11 +21991,11 @@
      "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 29821.3,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-golden-white-middle-east-version/N70350059V/p/?o=b5c16478dc80f73e",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-golden-white-middle-east-version/N70350059V/p/?o=b5c16478dc80f73e"
     }
    ],
    "spec": "شاشة 6.57 بوصة AMOLED 120Hz • معالج Snapdragon 7 Gen 4 • كاميرا 200+12 ميجابكسل OIS • بطارية 7000 مللي أمبير شحن 80 وات • مقاومة IP68 • أندرويد 16",
@@ -22061,11 +22061,11 @@
      "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 12481.3,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/x7e-dual-sim-4g-midnight-black-6gb-ram-128gb-middle-east-version/N70372355V/p/?o=e6499260fe7d2d2c",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/x7e-dual-sim-4g-midnight-black-6gb-ram-128gb-middle-east-version/N70372355V/p/?o=e6499260fe7d2d2c"
     }
    ],
    "spec": "شاشة 6.61 بوصة TFT LCD 120Hz • معالج Helio G81 Ultra • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير شحن 45 وات • مقاومة IP64 • أندرويد 16",
@@ -22096,11 +22096,11 @@
      "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 52888,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/600-pro-5g-dual-sim-12gb-ram-512gb-orange-middle-east-version/N70350067V/p/?o=c00a60ee5fbc6bfd",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/600-pro-5g-dual-sim-12gb-ram-512gb-orange-middle-east-version/N70350067V/p/?o=c00a60ee5fbc6bfd"
     }
    ],
    "spec": "شاشة 6.57 بوصة AMOLED 120Hz • معالج Snapdragon 8 Elite • كاميرا 200+50+12 ميجابكسل OIS تقريب بصري 3.5x • بطارية 7000 مللي أمبير شحن 80 وات ولاسلكي 50 وات • مقاومة IP68/IP69K • أندرويد 16",
@@ -22131,11 +22131,11 @@
      "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 26700,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-black-12gb-ram-512-5g-middle-east-version/N70286286V/p/?o=da3f84da08d243cb",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-black-12gb-ram-512-5g-middle-east-version/N70286286V/p/?o=da3f84da08d243cb"
     }
    ],
    "spec": "شاشة 6.83 بوصة AMOLED 120Hz • معالج Dimensity 7400 Ultra • كاميرا 200+8 ميجابكسل OIS • بطارية 6580 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 15",
@@ -22166,11 +22166,11 @@
      "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 25100,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-black-12gb-ram-256-5g-middle-east-version/N70286285V/p/?o=e03417c77ac8ebcc",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-black-12gb-ram-256-5g-middle-east-version/N70286285V/p/?o=e03417c77ac8ebcc"
     }
    ],
    "spec": "شاشة 6.83 بوصة AMOLED 120Hz • معالج Dimensity 7400 Ultra • كاميرا 200+8 ميجابكسل OIS • بطارية 6580 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 15",
@@ -22236,11 +22236,11 @@
      "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 17000,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-light-pink-6gb-ram-128gb-middle-east-version/N70379498V/p/?o=ebebea38bd86428b",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-light-pink-6gb-ram-128gb-middle-east-version/N70379498V/p/?o=ebebea38bd86428b"
     }
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Snapdragon 6 Gen 3 • كاميرا 50+5+2 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 25 وات • مقاومة IP64 • أندرويد 16",
@@ -22271,11 +22271,11 @@
      "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 24900,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/galaxy-a37-dual-sim-awesome-lavender-8gb-ram-256gb-5g-middle-east-version/N70320355V/p/?o=b62bbd1de188562e",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/galaxy-a37-dual-sim-awesome-lavender-8gb-ram-256gb-5g-middle-east-version/N70320355V/p/?o=b62bbd1de188562e"
     }
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Exynos 1480 • كاميرا 50+8+5 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 16",
@@ -22306,11 +22306,11 @@
      "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 13444,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-4gb-ram-256gb-deep-blue-middle-east-version/N70437684V/p/?o=a313bf679bdd572d",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-4gb-ram-256gb-deep-blue-middle-east-version/N70437684V/p/?o=a313bf679bdd572d"
     }
    ],
    "spec": "شاشة 6.9 بوصة IPS LCD 120Hz • معالج Snapdragon 4 Gen 5 • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير شحن 45 وات • مقاومة IP64 • أندرويد 16",
@@ -22411,11 +22411,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 17450,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/y500-dual-sim-white-6gb-ram-256gb-middle-east-version/N70401398V/p/?o=c830ef602335213d",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/y500-dual-sim-white-6gb-ram-256gb-middle-east-version/N70401398V/p/?o=c830ef602335213d"
     }
    ],
    "spec": "شاشة 6.83 بوصة AMOLED 120Hz • معالج Unisoc T7300 • كاميرا 50+2 ميجابكسل وسيلفي 32 • بطارية 8100 مللي أمبير شحن 44 وات",
@@ -22481,11 +22481,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 27537.95,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-titanium-12gb-ram-512-5g-middle-east-version/N70286290V/p/?o=f7c8afe300b12e7a",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-titanium-12gb-ram-512-5g-middle-east-version/N70286290V/p/?o=f7c8afe300b12e7a"
     }
    ],
    "spec": "شاشة 6.83 بوصة AMOLED 120Hz • معالج Dimensity 7400 Ultra • كاميرا 200+8 ميجابكسل OIS • بطارية 6580 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 15",
@@ -22516,11 +22516,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 35999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/reno-15-dual-sim-twilight-blue-12gb-ram-256gb-5g-middle-east-version/N70275515V/p/?o=b03a9b55b85af3fb",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/reno-15-dual-sim-twilight-blue-12gb-ram-256gb-5g-middle-east-version/N70275515V/p/?o=b03a9b55b85af3fb"
     }
    ],
    "spec": "شاشة 6.59 بوصة AMOLED 120Hz • معالج Snapdragon 7 Gen 4 • كاميرا 50+50+8 ميجابكسل تقريب بصري 3.5x • بطارية 6500 مللي أمبير شحن 80 وات • مقاومة IP68 • أندرويد 16",
@@ -22621,11 +22621,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 9799.95,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/redmi-a7-pro-dual-sim-sunset-orange-4gb-ram-128gb-4g-middle-east-version/N70371829V/p/?o=cca316ab5463d39d",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/redmi-a7-pro-dual-sim-sunset-orange-4gb-ram-128gb-4g-middle-east-version/N70371829V/p/?o=cca316ab5463d39d"
     }
    ],
    "spec": "شاشة 6.9 بوصة IPS LCD 120Hz • معالج Unisoc T7250 • كاميرا 13 ميجابكسل • بطارية 6000 مللي أمبير شحن 15 وات • أندرويد 16",
@@ -22691,11 +22691,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-16",
+     "old_price": null,
      "price": 9250,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/smart-10-dual-sim-4-4gb-128gb-twilight-gold-middle-east-version/N70182483V/p/?o=f15fe2d24970756d",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/smart-10-dual-sim-4-4gb-128gb-twilight-gold-middle-east-version/N70182483V/p/?o=f15fe2d24970756d"
     }
    ],
    "spec": "شاشة 6.67 بوصة IPS LCD 120Hz • معالج Unisoc T7250 • كاميرا 8 ميجابكسل • بطارية 5000 مللي أمبير شحن 15 وات • مقاومة IP64 • أندرويد 15",
