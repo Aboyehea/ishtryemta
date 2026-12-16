@@ -8229,65 +8229,67 @@
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "honor-x8d-4g-8gb-256gb-gray",
    "image": "https://f.nooncdn.com/p/pzsku/Z7B7A6DB8EB5CA6EAC737Z/45/_/1780572394/78a503a3-fa7f-47dd-861c-29cb05de046a.jpg",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "هونر X8d (4G) — 8 جيجا رام + 256 جيجا — رمادي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
-     "price": 19056,
+     "last_checked": "2026-12-16",
+     "price": 19999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/"
+     "url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/",
+     "old_price": null
     }
    ],
    "spec": "شريحتين • 4G • رمادي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 19,056 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "نون أرخص سعر حالي 19,999 جنيه"
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "honor-x9d-5g-12gb-256gb-gold",
    "image": "https://f.nooncdn.com/p/pzsku/Z610166C49F5CF4E1CF2EZ/45/_/1780572524/2ac468b3-6977-4b78-b632-7ed59fad74da.jpg",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "هونر X9d (5G) — 12 جيجا رام + 256 جيجا — ذهبي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x9d-5g-dual-sim-12gb-ram-256gb-sunrise-gold-middle-east-version/N70245191V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
-     "price": 25151.5,
+     "last_checked": "2026-12-16",
+     "price": 25151.7,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/x9d-5g-dual-sim-12gb-ram-256gb-sunrise-gold-middle-east-version/N70245191V/p/"
+     "url": "https://www.noon.com/egypt-en/x9d-5g-dual-sim-12gb-ram-256gb-sunrise-gold-middle-east-version/N70245191V/p/",
+     "old_price": null
     }
    ],
    "spec": "شريحتين • 5G • ذهبي",
    "verdict": "buy",
-   "verdict_reason": "نزل من 25,399.15 لـ 25,151.50 — وفّرت 247.65 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 25,151.7 جنيه"
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "honor-x9e-pro-5g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z67E491FE8EBC43FBD713Z/45/_/1792509135/f623dd04-087c-4d81-9a7c-b82666eceb93.jpg",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "هونر X9e برو (5G) — 8 جيجا رام + 256 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8gb-ram-256gb-midnight-black-with-free-honor-earbuds-e6i-color-of-gift-may-vary-middle-east-version/N72566365V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": 29999,
-     "price": 26600.8,
+     "price": 27000,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8gb-ram-256gb-midnight-black-with-free-honor-earbuds-e6i-color-of-gift-may-vary-middle-east-version/N72566365V/p/"
@@ -8295,48 +8297,50 @@
    ],
    "spec": "شريحتين • 5G • أسود",
    "verdict": "buy",
-   "verdict_reason": "نزل من 26,896.45 لـ 26,600.80 — وفّرت 295.65 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 27,000 جنيه"
   },
   {
    "category": "phones",
    "drop": false,
    "id": "honor-600-5g-12gb-256gb-white",
    "image": "https://f.nooncdn.com/p/pzsku/Z1E4C28CD479D9C25E8C0Z/45/_/1780572885/d5484da1-f109-41aa-962e-f696b5592e98.jpg",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "هونر 600 (5G) — 12 جيجا رام + 256 جيجا — أبيض ذهبي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/600-5g-dual-sim-12gb-ram-256gb-golden-white-middle-east-version/N70350066V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
-     "price": 34674.9,
+     "last_checked": "2026-12-16",
+     "price": 34675.1,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-12gb-ram-256gb-golden-white-middle-east-version/N70350066V/p/"
+     "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-12gb-ram-256gb-golden-white-middle-east-version/N70350066V/p/",
+     "old_price": null
     }
    ],
    "spec": "شريحتين • 5G • أبيض ذهبي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 34,674.9 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 34,675.1 جنيه"
   },
   {
    "category": "laptops",
    "drop": true,
    "id": "hp-15-fd1062ne-core-ultra-7-155h-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z746DC7937827529BBD62Z/45/_/1788264878/15ba5c1f-7968-4ea6-8545-a92a2c2b0c33.jpg",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "إتش بي لابتوب 15-fd1062ne — Core Ultra 7-155H • 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/hp-15-fd1062ne-laptop-intel-core-ultra-7-155h-processor-15-6-inch-fhd-display-512-gb-ssd-8-gb-ram-ddr5-intel-arc-graphics-dos-natural-silver-d41p1ea-silver/N70431673V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "price": 43999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/hp-15-fd1062ne-laptop-intel-core-ultra-7-155h-processor-15-6-inch-fhd-display-512-gb-ssd-8-gb-ram-ddr5-intel-arc-graphics-dos-natural-silver-d41p1ea-silver/N70431673V/p/"
+     "url": "https://www.noon.com/egypt-en/hp-15-fd1062ne-laptop-intel-core-ultra-7-155h-processor-15-6-inch-fhd-display-512-gb-ssd-8-gb-ram-ddr5-intel-arc-graphics-dos-natural-silver-d41p1ea-silver/N70431673V/p/",
+     "old_price": null
     }
    ],
    "spec": "شاشة 15.6 بوصة • كارت Intel Arc • 8GB رام • 512GB تخزين",
@@ -8348,18 +8352,19 @@
    "drop": false,
    "id": "hp-victus-15-fa2013dx-core-i5-13420h-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZE552C39BB2B18514FCBEZ/45/_/1780306557/e980e221-d1e0-4139-9aff-99b861b45efa.jpg",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "إتش بي لابتوب جيمنج فيكتوس 15-fa2013DX — Core i5-13420H • 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/hp-victus-15-fa2013dx-laptop-with-15-6-inch-fhd-intel-core-i5-13420h-8-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3050-english-win11-mica-silver-english-mica-silver/N70250131V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "price": 48990,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/hp-victus-15-fa2013dx-laptop-with-15-6-inch-fhd-intel-core-i5-13420h-8-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3050-english-win11-mica-silver-english-mica-silver/N70250131V/p/"
+     "url": "https://www.noon.com/egypt-en/hp-victus-15-fa2013dx-laptop-with-15-6-inch-fhd-intel-core-i5-13420h-8-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3050-english-win11-mica-silver-english-mica-silver/N70250131V/p/",
+     "old_price": null
     }
    ],
    "spec": "شاشة 15.6 بوصة • كارت RTX 3050 • 8GB رام • 512GB تخزين",
