@@ -2037,6 +2037,10 @@
   {
    "date": "2026-12-15",
    "lowest": 3998.95
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 3998.95
   }
  ],
  "ariston-electric-water-heater-35l-white-rubis-pro": [
@@ -2191,6 +2195,10 @@
   {
    "date": "2026-12-15",
    "lowest": 5899
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 5899
   }
  ],
  "ariston-water-heater-10-liter-natural-gas-with": [
@@ -2225,6 +2233,10 @@
   {
    "date": "2026-12-15",
    "lowest": 5909.85
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 5909.9
   }
  ],
  "asus-rog-strix-g16-g614ph-ryzen-9-8940hx-16gb-512gb": [
@@ -5464,6 +5476,10 @@
   },
   {
    "date": "2026-12-15",
+   "lowest": 4699
+  },
+  {
+   "date": "2026-12-16",
    "lowest": 4699
   }
  ],
