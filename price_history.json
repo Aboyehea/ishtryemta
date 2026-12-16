@@ -7345,6 +7345,12 @@
    "lowest": 2100
   }
  ],
+ "honor-600-5g-12gb-256gb-black": [
+  {
+   "date": "2026-12-16",
+   "lowest": 34675.05
+  }
+ ],
  "honor-600-5g-12gb-256gb-white": [
   {
    "date": "2026-12-05",
@@ -7381,6 +7387,12 @@
   {
    "date": "2026-12-15",
    "lowest": 34674.9
+  }
+ ],
+ "honor-600-5g-8gb-256gb-black": [
+  {
+   "date": "2026-12-16",
+   "lowest": 28424
   }
  ],
  "honor-600-5g-8gb-256gb-golden-white": [
@@ -7545,6 +7557,10 @@
   {
    "date": "2026-12-15",
    "lowest": 9888
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 9888
   }
  ],
  "honor-play-20a-4g-4gb-128gb-blue": [
@@ -7566,6 +7582,10 @@
   },
   {
    "date": "2026-12-15",
+   "lowest": 9686
+  },
+  {
+   "date": "2026-12-16",
    "lowest": 9686
   }
  ],
@@ -7705,6 +7725,10 @@
   {
    "date": "2026-12-15",
    "lowest": 9199
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 9199
   }
  ],
  "honor-x5c-plus-4g-4gb-128gb-cyan": [
@@ -7743,6 +7767,10 @@
   {
    "date": "2026-12-15",
    "lowest": 8799
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 8666
   }
  ],
  "honor-x7d": [
@@ -7791,6 +7819,10 @@
   {
    "date": "2026-12-15",
    "lowest": 14699
+  },
+  {
+   "date": "2026-12-16",
+   "lowest": 15199
   }
  ],
  "honor-x7e-4g-6gb-128gb-midnight-black": [
@@ -7842,6 +7874,10 @@
   },
   {
    "date": "2026-12-15",
+   "lowest": 12174
+  },
+  {
+   "date": "2026-12-16",
    "lowest": 12174
   }
  ],
@@ -8015,6 +8051,18 @@
   {
    "date": "2026-12-15",
    "lowest": 26600.8
+  }
+ ],
+ "honor-x9e-pro-5g-8gb-256gb-deep-purple": [
+  {
+   "date": "2026-12-16",
+   "lowest": 26157.25
+  }
+ ],
+ "honor-x9e-pro-5g-8gb-256gb-reddish-brown": [
+  {
+   "date": "2026-12-16",
+   "lowest": 26000
   }
  ],
  "horizontal-water-heater-rubis-pro-50-h-white": [
@@ -8335,6 +8383,12 @@
   {
    "date": "2026-12-15",
    "lowest": 39000
+  }
+ ],
+ "huawei-nova-16s-pro-12gb-256gb-black": [
+  {
+   "date": "2026-12-16",
+   "lowest": 42999
   }
  ],
  "hulk-dumbbell-set-5kg": [
@@ -12347,6 +12401,12 @@
    "lowest": 4799
   }
  ],
+ "oppo-a6-4g-6gb-128gb-sapphire-blue": [
+  {
+   "date": "2026-12-16",
+   "lowest": 14999
+  }
+ ],
  "oppo-a6-4g-8gb-256gb-blue": [
   {
    "date": "2026-12-05",
@@ -12639,6 +12699,18 @@
   {
    "date": "2026-12-16",
    "lowest": 35999
+  }
+ ],
+ "oppo-reno-15-5g-12gb-512gb-aurora-white": [
+  {
+   "date": "2026-12-16",
+   "lowest": 39412.5
+  }
+ ],
+ "oppo-reno-15f-5g-12gb-256gb-twilight-blue": [
+  {
+   "date": "2026-12-16",
+   "lowest": 29030
   }
  ],
  "oppo-reno-15f-5g-8gb-256gb-blue": [
@@ -15881,6 +15953,24 @@
    "lowest": 28999
   }
  ],
+ "samsung-galaxy-a07s-4g-4gb-64gb-black": [
+  {
+   "date": "2026-12-16",
+   "lowest": 8599
+  }
+ ],
+ "samsung-galaxy-a07s-4g-4gb-64gb-green": [
+  {
+   "date": "2026-12-16",
+   "lowest": 8599
+  }
+ ],
+ "samsung-galaxy-a07s-4g-4gb-64gb-light-violet": [
+  {
+   "date": "2026-12-16",
+   "lowest": 8599
+  }
+ ],
  "samsung-galaxy-a08-4g-4gb-128gb-green": [
   {
    "date": "2026-12-11",
@@ -16407,6 +16497,12 @@
   {
    "date": "2026-12-14",
    "lowest": 71500
+  }
+ ],
+ "samsung-galaxy-s26-ultra-5g-12gb-256gb-white": [
+  {
+   "date": "2026-12-16",
+   "lowest": 70315
   }
  ],
  "samsung-galaxy-s26-ultra-5g-12gb-512gb-black": [
@@ -20045,6 +20141,12 @@
   {
    "date": "2026-12-16",
    "lowest": 16180
+  }
+ ],
+ "xiaomi-redmi-note-17-5g-8gb-256gb-sky-teal": [
+  {
+   "date": "2026-12-16",
+   "lowest": 17768.15
   }
  ],
  "xiaomi-redmi-note-17-pro-5g-8gb-256gb-black": [
