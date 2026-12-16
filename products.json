@@ -15259,7 +15259,7 @@
    ],
    "spec": "جهاز بلايستيشن 5 سليم • مع مشغل أقراص • مع ذراع تحكم • موديل 2023",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 59,999 لـ 64,999 — استنى نزول"
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "gaming",
@@ -15283,7 +15283,7 @@
    ],
    "spec": "جهاز بلايستيشن 5 سليم • مع مشغل أقراص • مع ذراع تحكم أسود إضافي",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 64,999 لـ 69,999 — استنى نزول"
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "gaming",
@@ -17303,18 +17303,19 @@
    "drop": false,
    "id": "dash-cam-lite-vehicle-1080p-camera-midrive-d08-with-70mai-ha",
    "image": "https://f.nooncdn.com/p/pzsku/ZDC41C393D796B2D7FB84Z/45/_/1780466883/d69f1edc-37ce-409a-8e44-4a24d439e6ab.jpg",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "داش كام 70mai D08",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/dash-cam-lite-vehicle-1080p-camera-midrive-d08-with-70mai-hardware-kit/N50824519A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "price": 6999,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/dash-cam-lite-vehicle-1080p-camera-midrive-d08-with-70mai-hardware-kit/N50824519A/p/"
+     "url": "https://www.noon.com/egypt-en/dash-cam-lite-vehicle-1080p-camera-midrive-d08-with-70mai-hardware-kit/N50824519A/p/",
+     "old_price": null
     }
    ],
    "spec": "D08",
@@ -17326,14 +17327,14 @@
    "drop": false,
    "id": "sokany-4-in-1-vertical-stick-vacuum-cleaner-sk-3378n-convert",
    "image": "https://f.nooncdn.com/p/pzsku/Z2F9DF65B0313B5E7A757Z/45/_/1793898606/b3df57f4-643e-45eb-ab06-7429787b62fa.jpg",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "مكنسة كهربائية سوكاني SK-3378N — فضي • 2000 وات • 1.2 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/sokany-4-in-1-vertical-stick-vacuum-cleaner-sk-3378n-converts-to-handheld-and-car-vacuum-cleaner-2000w-powerful-suction-1-2l-dust-capacity-telescopic-aluminum-tube-insect-killing-function-silver-upgraded-version-1-year-warranty/Z2F9DF65B0313B5E7A757Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": 2499,
      "price": 2251.3,
      "stale": false,
@@ -17350,14 +17351,14 @@
    "drop": false,
    "id": "sokany-3-in-1-vacuum-cleaner-with-a-5-meter-cord-700ml-capac",
    "image": "https://f.nooncdn.com/p/cb6a47a2873858f4a8859f1cfff96e9d|pzsku/Z20AB4D7C1FC931D6FA4EZ/45/1769284739/4b73a556-6a7e-4e85-9a75-ba05ecbb8622.jpg",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "مكنسة كهربائية سوكاني — 2000 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/sokany-3-in-1-vacuum-cleaner-with-a-5-meter-cord-700ml-capacity-and-2000w-power-it-can-be-used-as-an-upright-vacuum-handheld-vacuum-or-for-cleaning-corners-and-tight-spaces-sk-13044/Z20AB4D7C1FC931D6FA4EZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": null,
      "price": 2799,
      "stale": false,
@@ -17374,16 +17375,16 @@
    "drop": true,
    "id": "bissell-bissell-featherweight-2-in-1-upright-vacuum-cleaner",
    "image": "https://f.nooncdn.com/p/pzsku/Z4D4B9C206E160701DE7CZ/45/_/1777375591/e129e71d-afab-4e70-8218-2889e8ffa524.jpg",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "مكنسة كهربائية بيسيل — أسود • 450 وات • 0.5 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/bissell-bissell-featherweight-2-in-1-upright-vacuum-cleaner-lightweight-0-5l-capacity-450w-power-converts-to-handheld-ideal-for-hard-floors-0-5-l-450-w-2024e-black-titanium-blue-0-5-l-450-w-2024e-black-titanium-blue/N14453328A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": null,
-     "price": 3196.2,
+     "price": 3100.3,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/bissell-bissell-featherweight-2-in-1-upright-vacuum-cleaner-lightweight-0-5l-capacity-450w-power-converts-to-handheld-ideal-for-hard-floors-0-5-l-450-w-2024e-black-titanium-blue-0-5-l-450-w-2024e-black-titanium-blue/N14453328A/p/"
@@ -17391,21 +17392,21 @@
    ],
    "spec": "للبيت",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 3,196.2 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "نزل من 3,196.2 لـ 3,100.3 — وفّرت 95.9 جنيه"
   },
   {
    "category": "home",
    "drop": false,
    "id": "high-quality-vacuum-cleaner-from-sokany-hand-vacuum-cleaner",
    "image": "https://f.nooncdn.com/p/pzsku/Z211911B1150930188AD4Z/45/_/1695248894/842556c5-6bc7-4d8f-8e54-f1bc3b7e8af8.jpg",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "name": "مكنسة كهربائية سوكاني SK-3378",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/high-quality-vacuum-cleaner-from-sokany-hand-vacuum-cleaner-2000-watts-sk-3378/Z211911B1150930188AD4Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-16",
      "old_price": null,
      "price": 3199,
      "stale": false,
@@ -17422,7 +17423,7 @@
    "drop": false,
    "id": "karcher-cordless-vacuum-cleaner-for-carpets-hardwood-and-til",
    "image": "https://f.nooncdn.com/p/pzsku/Z3254D74A9A04ACB2DCD6Z/45/_/1779094291/31e8541b-7927-499a-b26f-0c336469b228.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-16",
    "name": "مكنسة كهربائية كارشر — أبيض • 7 وات",
    "retailers": [
     {
