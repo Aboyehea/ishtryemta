@@ -1854,7 +1854,7 @@
    "drop": false,
    "id": "hulk-dumbbell-set-5kg",
    "image": "https://f.nooncdn.com/p/9e87df3e6e345927bc99908a6b5744df%7Cpzsku/Z8EFE96C2C3C039AB7224Z/45/1768915022/14659f43-3c62-4e05-bf4c-2514632cc23e.jpg?width=1200",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "طقم دامبل هالك 5 كجم - قطعتين",
    "old_price": 908,
    "retailers": [
@@ -1862,7 +1862,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hulk-hex-dumbbell-set-solid-shiny-rubber-2-pieces-5-kg-each/Z8EFE96C2C3C039AB7224Z/p/?o=z8efe96c2c3c039ab7224z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 908,
      "price": 633,
      "stale": false,
@@ -1879,7 +1879,7 @@
    "drop": false,
    "id": "yoga-mat-pvc-6mm",
    "image": "https://cdn.hypd.store/assets/img/2686premiumtpe6mmyogamatincludescarrybagpurplecatalog.jpg?height=350?height=450",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "سجادة يوغا PVC 6 مم مع شنطة حمل",
    "old_price": 800,
    "retailers": [
@@ -1887,7 +1887,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/pvc-yoga-exercise-mat-with-carrying-bag-6mm-8mm-thick-x173cm-lx61cm-w-green/Z85749268B94E6A71F6DBZ/p/?o=z85749268b94e6a71f6dbz-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 800,
      "price": 549,
      "stale": false,
@@ -1898,7 +1898,7 @@
      "affiliate_url": "https://jmia.io/zY8q44V",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 800,
      "price": 549,
      "stale": false,
@@ -1915,7 +1915,7 @@
    "drop": false,
    "id": "bosch-gsb-570",
    "image": "https://ahmediahardware.com/wp-content/uploads/2021/03/0016685_bosch-drill-impact-drill-gsb570-professional_635.jpeg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "شنيور بوش GSB 570",
    "old_price": 2803,
    "retailers": [
@@ -1923,9 +1923,9 @@
      "affiliate_url": "https://jmia.io/SNVjH7k",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
-     "old_price": 2300,
-     "price": 1870,
+     "last_checked": "2026-12-17",
+     "old_price": 2600,
+     "price": 2070,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/bosch-gsb-570-impact-drill-570w-134338418.html"
@@ -1934,7 +1934,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/bosch-gsb-570-professional-impact-drill-570-watt/Z173F3267D9DABE3C6866Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 2803,
      "price": 2634.82,
      "stale": false,
@@ -1943,21 +1943,21 @@
     }
    ],
    "spec": "570 واط، ظرف 13 مم، وضع طرق للحفر في الخرسانة والخشب والمعدن",
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,870 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 1,870 لـ 2,070 — استنى نزول"
   },
   {
    "category": "tools",
    "drop": false,
    "id": "bosch-gsb-16-re",
    "image": "https://product-cdn.foerch.com/cdncontent/d190002/derivates/42/263/048/web_c4_product_512_53322161_HB1_SU.png",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "شنيور بوش GSB 16 RE",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/K0fGrJI",
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
      "price": 4400,
      "stale": false,
@@ -1982,10 +1982,10 @@
   },
   {
    "category": "tools",
-   "drop": false,
+   "drop": true,
    "id": "bosch-gws-700",
    "image": "https://suministrosgonzacar.es/cdn/shop/files/gws700.jpg?v=1739867776&width=1445",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "صاروخ بوش GWS 700",
    "old_price": 2069,
    "retailers": [
@@ -1993,9 +1993,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/bosch-gws700-4-5-115-mm-angle-grinder-710-w-professional-grinding-cutting-tool-with-ergonomic-design/ZE862B5E657D3DDA9003EZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
-     "old_price": null,
-     "price": 2069,
+     "last_checked": "2026-12-17",
+     "old_price": 2069,
+     "price": 1799,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/bosch-gws700-4-5-115-mm-angle-grinder-710-w-professional-grinding-cutting-tool-with-ergonomic-design/ZE862B5E657D3DDA9003EZ/p/"
@@ -2004,9 +2004,9 @@
      "affiliate_url": "https://jmia.io/qKA2XAJ",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
-     "old_price": 2300,
-     "price": 1870,
+     "last_checked": "2026-12-17",
+     "old_price": 2600,
+     "price": 2070,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/bosch-gws-700-professional-angle-grinder-710-w-134338424.html"
@@ -2014,14 +2014,14 @@
    ],
    "spec": "710 واط، قرص 115 مم (4.5 بوصة)، 12000 لفة في الدقيقة",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,870 جنيه"
+   "verdict_reason": "نزل من 1,870 لـ 1,799 — وفّرت 71 جنيه"
   },
   {
    "category": "car",
-   "drop": false,
+   "drop": true,
    "id": "total-ttac2506",
    "image": "https://elcolonizador.com/wp-content/uploads/2026/02/TTAC2506_2_700x700.webp",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "كومبروسر توتال TTAC2506 لنفخ إطارات السيارة",
    "old_price": 2000,
    "retailers": [
@@ -2029,9 +2029,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/heavy-duty-12v-portable-air-compressor-tire-inflator-120-psi-double-cylinder-with-pressure-gauge-led-light-5m-air-hose/N53299270A/p/?o=b70dccc24baf755e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 2000,
-     "price": 1490,
+     "price": 1470,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/heavy-duty-12v-portable-air-compressor-tire-inflator-120-psi-double-cylinder-with-pressure-gauge-led-light-5m-air-hose/N53299270A/p/?o=b70dccc24baf755e"
@@ -2040,9 +2040,9 @@
      "affiliate_url": "https://jmia.io/JlFNXpF",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 2299,
-     "price": 1899,
+     "price": 1999,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/total-ttac2506-dual-cylinder-car-air-compressor-134500361.html"
@@ -2050,7 +2050,7 @@
    ],
    "spec": "12 فولت، أسطوانتين، 120 PSI، عداد ضغط وخرطوم 5 متر",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,490 جنيه"
+   "verdict_reason": "نزل من 1,490 لـ 1,470 — وفّرت 20 جنيه"
   },
   {
    "category": "car",
