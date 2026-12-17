@@ -1553,7 +1553,7 @@ def main():
             ld_product["image"] = p["image"]
         ld_offers = []
         for r in tracked_fresh(p):
-            ld_offers.append({
+            offer = {
                 "@type": "Offer",
                 "priceCurrency": "EGP",
                 "price": str(norm_price(r["price"])),
@@ -1561,7 +1561,21 @@ def main():
                 "url": buy_url(r) or canonical,
                 "seller": {"@type": "Organization",
                            "name": STORE_LABELS.get(r["store"], r["store"])},
-            })
+            }
+            # USER RULE 2026-12-17 16:10: only what the data actually states.
+            # free_shipping_egypt=true is the one shipping fact products.json
+            # carries, so it becomes a 0 EGP shippingRate for that offer.
+            # Nothing is claimed where the flag is absent, and no return
+            # policy, condition or GTIN is invented.
+            if r.get("free_shipping_egypt"):
+                offer["shippingDetails"] = {
+                    "@type": "OfferShippingDetails",
+                    "shippingRate": {"@type": "MonetaryAmount",
+                                     "value": "0", "currency": "EGP"},
+                    "shippingDestination": {"@type": "DefinedRegion",
+                                            "addressCountry": "EG"},
+                }
+            ld_offers.append(offer)
         if ld_offers:
             vals = [float(o["price"]) for o in ld_offers]
             ld_product["offers"] = ld_offers[0] if len(ld_offers) == 1 else {
