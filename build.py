@@ -1816,6 +1816,12 @@ def main():
              + '</sitemapindex>\n')
     with open(OUT_SITEMAP, "w", encoding="utf-8") as f:
         f.write(index)
+    # A second, never-before-used path for the same index. Search Console has
+    # reported "couldn't fetch" on /sitemap.xml since 5 Dec with no fetch
+    # attempt logged, so this copy tests whether that path is what Google
+    # chokes on; if it reads, robots.txt moves to this one.
+    with open(os.path.join(HERE, "sitemap-index.xml"), "w", encoding="utf-8") as f:
+        f.write(index)
 
     # ---- robots.txt (build.py only ever writes these files; it never deletes
     # unknown root files such as google*.html Search Console verification files).
