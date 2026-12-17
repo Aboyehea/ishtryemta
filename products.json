@@ -1430,7 +1430,7 @@
    "drop": false,
    "id": "johnsons-baby-shampoo-500ml",
    "image": "https://shop.samirwilliam.com/wp-content/uploads/2026/07/61yX0K75YVL-2048x2048.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "شامبو جونسون للأطفال",
    "old_price": 186,
    "retailers": [
@@ -1438,9 +1438,9 @@
      "affiliate_url": "https://jmia.io/6FRhx5T",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 270,
-     "price": 177.99,
+     "price": 184.99,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/johnsons-shampoo-500ml-46125726.html"
@@ -1449,7 +1449,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/baby-hair-shampoo-for-new-born-500-ml/N50750640A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
      "price": 166.95,
      "stale": false,
@@ -1463,10 +1463,10 @@
   },
   {
    "category": "baby",
-   "drop": true,
+   "drop": false,
    "id": "pampers-complete-clean-wipes-64",
    "image": "https://magazine.ackermans.co.za/cdn/shop/files/PR27140BI61412_166582_PAMPERS_WET_WIPES_FRESH_64_NO_COLOUR_ONE_SIZE_SZ4_e4d6b401-631a-435b-a0a4-4eccd3d9c7a8.webp?v=1729362555&width=1100",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "مناديل بامبرز كومبليت كلين المبللة للأطفال بدون كحول",
    "retailers": [
     {
@@ -1484,24 +1484,24 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/baby-wet-wipes-complete-clean-64-wipes/N11583794A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
-     "price": 132.3,
+     "price": 147,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/baby-wet-wipes-complete-clean-64-wipes/N11583794A/p/"
     }
    ],
    "spec": "64 منديل",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 147 لـ 132.3 جنيه على نون — وفّرت 14.7 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "نون أرخص سعر حالي 147 جنيه — السعر طلع، استنى نزول"
   },
   {
    "category": "laptops",
    "drop": false,
    "id": "hp-15-fd2003ne",
    "image": "https://inkgulf.com/wp-content/uploads/2026/11/HP-AI-15-fd2003ne-Clamshell-Sebastian-25C1-Intel-Core-Ultra-5-225U-16GB-RAM-512GB-SSD-15.6-Display-C5LS5EA-Core-Ultra-5-225U-16GB-RAM-512GB-SSD.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "لابتوب إتش بي 15-fd2003ne",
    "old_price": null,
    "retailers": [
@@ -1509,9 +1509,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hp-ai-15-fd2003ne-laptop-intel-core-ultra-5-225u-16gb-ram-512gb-ssd-15-6-fhd-natural-silver-english-silver/N70433963V/p/?o=bfeb9c82b73197eb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
-     "price": 45450,
+     "price": 44535.09,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/hp-ai-15-fd2003ne-laptop-intel-core-ultra-5-225u-16gb-ram-512gb-ssd-15-6-fhd-natural-silver-english-silver/N70433963V/p/?o=bfeb9c82b73197eb"
@@ -1520,7 +1520,7 @@
      "affiliate_url": "https://jmia.io/sHjQy4H",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
      "price": 47147,
      "stale": false,
@@ -1530,14 +1530,14 @@
    ],
    "spec": "Intel Core Ultra 5-225U، رام 16GB، SSD 512GB، شاشة 15.6 بوصة FHD",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 45,450 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 44,535.09 جنيه"
   },
   {
    "category": "laptops",
    "drop": false,
    "id": "lenovo-ideapad-slim-3-15irh10-i7",
    "image": "https://interlink-static1.tsbohemia.cz/lenovo-ideapad-slim-3-15irh10-luna-grey-83k100dlck-big_ies93697573.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "لابتوب لينوفو أيدياباد سليم 3 15IRH10",
    "old_price": 39999,
    "retailers": [
@@ -1545,7 +1545,7 @@
      "affiliate_url": "https://jmia.io/vl3KYAK",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 40777,
      "price": 40144,
      "stale": false,
@@ -1556,7 +1556,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/ideapad-slim-3-15irh10-laptop-with-15-3-inch-wuxga-1920x1200-ips-display-core-i7-13620h-processor-8gb-ram-ddr5-512gb-ssd-intel-uhd-graphics-dos-without-windows-english-arabic-luna-grey/N70284918V/p/?o=f9e05b27c01c0cbf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 39999,
      "price": 37940,
      "stale": false,
@@ -1573,7 +1573,7 @@
    "drop": false,
    "id": "hp-victus-15-fa2013dx",
    "image": "https://www.laptopstore.lk/public/dbimages/product/1689940456_pdt_2.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "لابتوب إتش بي فيكتوس 15-fa2013dx للألعاب",
    "retailers": [
     {
@@ -1581,7 +1581,7 @@
      "broken": true,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 53599,
      "price": 48799,
      "stale": false,
@@ -1592,7 +1592,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hp-victus-15-fa2013dx-laptop-with-15-6-inch-fhd-intel-core-i5-13420h-8-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3050-english-win11-mica-silver-english-mica-silver/N70250131V/p/?o=b05070aa7baa6ecb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
      "price": 55980,
      "stale": false,
@@ -1606,19 +1606,19 @@
   },
   {
    "category": "audio",
-   "drop": false,
+   "drop": true,
    "id": "anker-soundcore-r50i",
    "image": "https://najemstarcall.com/wp-content/uploads/2023/05/Anker-Soundcore-R50i-Earbuds-tws-earphone-true-wireless-earphone-768x768.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "سماعات أنكر ساوندكور R50i اللاسلكية",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/r50i-true-wireless-earbuds-10mm-drivers-with-big-bass-30h-playtime-ipx5-water-resistant-ai-clear-calls-with-2-mics-22-preset-eqs-via-app-black/N53409767A/p/?o=ceefd524f9606d4e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 1332,
-     "price": 877.1,
+     "price": 599,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/r50i-true-wireless-earbuds-10mm-drivers-with-big-bass-30h-playtime-ipx5-water-resistant-ai-clear-calls-with-2-mics-22-preset-eqs-via-app-black/N53409767A/p/?o=ceefd524f9606d4e"
@@ -1627,7 +1627,7 @@
      "affiliate_url": "https://jmia.io/teFiMWG",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 1245,
      "price": 855,
      "stale": false,
@@ -1636,8 +1636,8 @@
     }
    ],
    "spec": "بلوتوث 5.3، بطارية حتى 30 ساعة، مقاومة IPX5، درايفر 10 مم",
-   "verdict": "wait",
-   "verdict_reason": "جوميا أرخص سعر حالي 855 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 855 لـ 599 جنيه على نون — وفّرت 256 جنيه"
   },
   {
    "category": "audio",
