@@ -16953,7 +16953,7 @@
    "drop": false,
    "id": "wiwu-air-compressor-vacuum-cleaner-wi-ai002-multifunction-5",
    "image": "https://f.nooncdn.com/p/pzsku/Z248D3129F0EC1ED11DB5Z/45/_/1740408071/28a665da-4268-4d54-960c-18f39faaa8a3.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-18",
    "name": "مكنسة سيارة ويوو WI-AI002 — أسود",
    "old_price": 4500,
    "retailers": [
@@ -16961,7 +16961,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/wiwu-air-compressor-vacuum-cleaner-wi-ai002-multifunction-5-in-1-black/Z248D3129F0EC1ED11DB5Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-18",
      "old_price": 4500,
      "price": 3214,
      "stale": false,
@@ -16978,14 +16978,14 @@
    "drop": false,
    "id": "orca-1600w-turkish-made-cylinder-vacuum-cleaner-with-a-21-li",
    "image": "https://f.nooncdn.com/p/pzsku/Z6BCFDA68D7A4CE128F53Z/45/1762300152/a920b299-e25b-4bf2-9e45-cf9108b2534b.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-18",
    "name": "مكنسة سيارة أوركا OR-DVC602 — 1600 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/orca-1600w-turkish-made-cylinder-vacuum-cleaner-with-a-21-liter-tank-long-power-cord-removable-and-washable-fabric-filter-multi-colored-or-dvc602/Z6BCFDA68D7A4CE128F53Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-18",
      "old_price": null,
      "price": 3499,
      "stale": false,
@@ -17002,14 +17002,14 @@
    "drop": false,
    "id": "mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large",
    "image": "https://f.nooncdn.com/p/pzsku/Z5EC113C2E02265B2145FZ/45/1766912572/456d029b-d1ba-4aa3-8ff8-904f7b444485.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-18",
    "name": "مكنسة سيارة ميجيا — أسود • 2400 مللي أمبير",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large-dust-cup-5-stage-filtration-cyclonic-dust-collector-one-touch-dust-ejection-2400mah-battery-black/Z5EC113C2E02265B2145FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-18",
      "old_price": null,
      "price": 5500,
      "stale": false,
@@ -17023,35 +17023,35 @@
   },
   {
    "category": "car",
-   "drop": false,
+   "drop": true,
    "id": "car-upholstery-cleaning-machine-24l-1200w-wet-dry-vacuum-cle",
    "image": "https://f.nooncdn.com/p/pzsku/ZAF8BC639A24C5D9C6F7DZ/45/1755238880/e5f0b4ef-ab90-4502-918d-fad28eea82f3.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-18",
    "name": "مكنسة سيارة HPW1200 — 1200 وات • 24 لتر",
-   "old_price": null,
+   "old_price": 9664,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/car-upholstery-cleaning-machine-24l-1200w-wet-dry-vacuum-cleaner-model-hpw1200-24/ZAF8BC639A24C5D9C6F7DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
-     "old_price": null,
-     "price": 9664,
+     "last_checked": "2026-12-18",
+     "old_price": 9664,
+     "price": 8403,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/car-upholstery-cleaning-machine-24l-1200w-wet-dry-vacuum-cleaner-model-hpw1200-24/ZAF8BC639A24C5D9C6F7DZ/p/"
     }
    ],
    "spec": "HPW1200",
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 9,664 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 9,664 لـ 8,403 — وفّرت 1,261 جنيه"
   },
   {
    "category": "car",
    "drop": false,
    "id": "rear-mirror-camera-1080p-full-hd-smart-rearview-mirror-for-c",
    "image": "https://f.nooncdn.com/p/pzsku/Z3481DF5B31E2504995D4Z/45/_/1695818966/ff188fc4-0250-401a-9e48-60230acc3cac.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-18",
    "name": "داش كام — رؤية ليلية",
    "old_price": null,
    "retailers": [
@@ -17059,7 +17059,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/rear-mirror-camera-1080p-full-hd-smart-rearview-mirror-for-cars-trucks-front-and-rear-view-dual-cameras-night-vision-parking-assistance/Z3481DF5B31E2504995D4Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-18",
      "old_price": null,
      "price": 1197,
      "stale": false,
@@ -17070,7 +17070,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/oka-dash-cam-car-recorder-1080-hd-night-vision-infrared-sensor/ZB6059188FD6C02174675Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-18",
      "old_price": 6000,
      "price": 5700,
      "stale": false,
@@ -17087,24 +17087,24 @@
    "drop": false,
    "id": "dash-cam-vehicle-dvr-video-recorder-4-cameras-for-cars-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZB7882EC45805CD7DABD8Z/45/_/1795647180/4966494c-c9af-441a-9f78-55f373b44baf.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-18",
    "name": "داش كام — أسود • رؤية ليلية",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/dash-cam-vehicle-dvr-video-recorder-4-cameras-for-cars-black-box-front-rear-internal-night-vision-loop-recording/ZB7882EC45805CD7DABD8Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-16",
      "old_price": 3000,
      "price": 1999,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/dash-cam-vehicle-dvr-video-recorder-4-cameras-for-cars-black-box-front-rear-internal-night-vision-loop-recording/ZB7882EC45805CD7DABD8Z/p/"
     }
    ],
    "spec": "إكسسوارات سيارات",
    "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 1,999 جنيه — السعر طلع، استنى نزول"
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "car",
