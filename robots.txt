@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
 
+# Source files and app binaries are not pages: keep the crawl on
+# real pages so the product URLs get crawled instead.
+Disallow: /worker/
+Disallow: /*.apk$
+
 Sitemap: https://aboyehea.github.io/ishtryemta/sitemap.xml

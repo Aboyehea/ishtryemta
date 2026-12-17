@@ -67,21 +67,46 @@ def brand_of(name):
             return brand
     return None
 
+# ---- SEO 2026-12-17: titles/descriptions follow the words Egyptians actually
+# type into Google, checked against Google autocomplete (hl=ar, gl=eg):
+# «سعر <منتج> في مصر», «سعر <منتج> اليوم», «سعر <منتج> في مصر النهاردة».
+# The searched phrase goes FIRST so a truncated title still matches the query;
+# the price and the brand ride along only while they fit.
+BRAND_SUFFIX = " | اشتري إمتى"
+TITLE_MAX = 60
+
 def product_seo_title(p, low):
+    base = f"سعر {p['name']} في مصر"
     if low is not None:
-        return f"{p['name']} | أقل سعر {low:,} جنيه — اشتري إمتى"
-    return f"{p['name']} — اشتري إمتى"
+        for tail in (f" | أقل سعر {low:,} جنيه", f" | {low:,} جنيه"):
+            if len(base) + len(tail) <= TITLE_MAX:
+                base += tail
+                break
+    if len(base) + len(BRAND_SUFFIX) <= TITLE_MAX:
+        base += BRAND_SUFFIX
+    return base
 
 def product_seo_desc(p, low, low_store_label):
+    """Answer-first description. Built from priority parts and dropped from the
+    bottom up, so a long product name never cuts the sentence in half."""
+    spec = (p.get("spec") or "").strip()
+    latest = product_latest_check(p)
+    checked = (f"آخر فحص {latest.day} {AR_MONTHS[f'{latest.month:02d}']}."
+               if latest else "")
+    cta = "قارن الأسعار قبل ما تدفع واعرف تشتري دلوقتي ولا تستنى."
     if low is not None:
-        desc = (f"{p['name']} — {p.get('spec', '')}. أقل سعر {low:,} جنيه على {low_store_label}. "
-                f"قارن الأسعار قبل ما تدفع واعرف تشتري دلوقتي ولا تستنى.")
+        head = f"سعر {p['name']} في مصر {low:,} جنيه"
+        if low_store_label:
+            head += f" على {low_store_label}"
+        head += "."
     else:
-        desc = (f"{p['name']} — {p.get('spec', '')}. "
-                f"قارن الأسعار قبل ما تدفع واعرف تشتري دلوقتي ولا تستنى.")
-    if len(desc) > 160:
-        desc = desc[:157].rsplit(" ", 1)[0] + "…"
-    return desc
+        head = f"سعر {p['name']} في مصر."
+    for parts in ((head, checked, spec, cta), (head, checked, spec),
+                  (head, spec), (head,)):
+        desc = " ".join(x for x in parts if x)
+        if len(desc) <= 160:
+            return desc
+    return desc[:157].rsplit(" ", 1)[0] + "…"
 
 def validate(data):
     """AUTO-SEO guard: a product without title/description/price/URL must never ship.
@@ -215,14 +240,18 @@ def _checked_dt(value):
         return dt.replace(tzinfo=CAIRO_TZ)
     return dt.astimezone(CAIRO_TZ)
 
-def product_checked_ar(p):
-    """«اتفحص يوم ...» line for ONE product page, from that product's own
-    real check times: the latest of the product-level last_checked and every
-    retailer's last_checked. No recorded check time -> explicit unknown,
-    never a borrowed/global date."""
+def product_latest_check(p):
+    """Latest real check time for ONE product: the product-level last_checked
+    or any retailer's, whichever is newer. Never a borrowed/global date."""
     candidates = [_checked_dt(p.get("last_checked"))]
     candidates += [_checked_dt(r.get("last_checked")) for r in p.get("retailers", [])]
-    latest = max((c for c in candidates if c is not None), default=None)
+    return max((c for c in candidates if c is not None), default=None)
+
+def product_checked_ar(p):
+    """«اتفحص يوم ...» line for ONE product page, from that product's own
+    real check times. No recorded check time -> explicit unknown, never a
+    borrowed/global date."""
+    latest = product_latest_check(p)
     if latest is None:
         return "آخر تحديث غير معروف"
     return f"اتفحص يوم {latest.day} {AR_MONTHS[f'{latest.month:02d}']} {latest.year}"
@@ -334,6 +363,105 @@ def json_ld(products):
     return {"@context": "https://schema.org", "@type": "ItemList",
             "name": "اشتري إمتى — منتجات بأسعار متفحصة في مصر",
             "itemListElement": items}
+
+CATEGORY_DIR = os.path.join(HERE, "category")
+
+# Proper Arabic heading per category, matching what people actually search
+# («اسعار الموبايلات في مصر», «اسعار اجهزة المطبخ فى مصر», «اسعار الثلاجات في
+# مصر», «اسعار الباور بانك في مصر» — Google autocomplete, hl=ar gl=eg). The
+# raw category label («موبايلات») reads wrong after «أسعار», so each category
+# gets a heading it can sit in front of. Unknown category -> its own label.
+CATEGORY_SEO = {
+    "phones": "الموبايلات",
+    "big": "الأجهزة الكبيرة",
+    "kitchen": "أجهزة المطبخ",
+    "heaters": "السخانات",
+    "screens": "الشاشات",
+    "laptops": "اللابتوبات والكمبيوتر",
+    "audio": "السماعات والصوتيات",
+    "gaming": "أجهزة الألعاب",
+    "fashion-men": "الملابس الرجالي",
+    "fashion-women": "الملابس الحريمي",
+    "shoes": "الأحذية",
+    "bags": "الشنط والإكسسوارات",
+    "watches": "الساعات",
+    "beauty": "مستحضرات التجميل والعناية",
+    "perfumes": "العطور",
+    "home": "مستلزمات البيت والديكور",
+    "baby": "مستلزمات الأطفال والمواليد",
+    "sports": "مستلزمات الرياضة واللياقة",
+    "tools": "العدد والأدوات",
+    "car": "إكسسوارات السيارات",
+    "power-banks": "الباور بانك",
+}
+
+CATEGORY_TEMPLATE = """<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="manifest" href="/ishtryemta/manifest.json" />
+<meta name="theme-color" content="#0a2540" />
+<link rel="apple-touch-icon" href="/ishtryemta/apple-touch-icon.png" />
+<meta name="description" content="__DESC__" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="__CANONICAL__" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ar_EG" />
+<meta property="og:site_name" content="اشتري إمتى" />
+<meta property="og:title" content="__TITLE__" />
+<meta property="og:description" content="__DESC__" />
+<meta property="og:url" content="__CANONICAL__" />
+<meta name="twitter:card" content="summary" />
+<title>__TITLE__</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+__JSONLD__
+</script>
+<script type="application/ld+json">
+__JSONLD2__
+</script>
+__GA4__
+__CSS__
+<style>
+.cat-list{list-style:none;padding:0;margin:16px 0;display:grid;gap:8px;max-width:820px}
+.cat-list li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.cat-list a{font-weight:700;text-decoration:none}
+.cat-list a:hover{text-decoration:underline}
+.cat-list .p{color:var(--muted);font-size:.92rem;white-space:nowrap}
+.cat-list .p b{color:var(--ink);font-weight:800}
+.cat-intro{max-width:720px}
+.catnav a{margin-inline-end:12px;white-space:nowrap;font-weight:700}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">٪</span>
+      <span class="brand-name">اشتري إمتى<small>دليلك لأسعار مصر — قارن قبل ما تدفع</small></span>
+    </a>
+  </div>
+</header>
+<main class="wrap prod-page">
+  <p class="crumb"><a href="../index.html">الرئيسية</a> / __LABEL__</p>
+  <h1>أسعار __LABEL__ في مصر</h1>
+  <p class="cat-intro">__INTRO__</p>
+  <ul class="cat-list">__ITEMS__</ul>
+  <p class="catnav"><b>تصنيفات تانية:</b> __OTHERS__</p>
+  <p><a href="../index.html">← رجوع للمتجر</a></p>
+</main>
+<footer>
+  <div class="wrap">
+    <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
+  </div>
+</footer>
+</body>
+</html>
+"""
 
 CSS = """<style>
 :root{
@@ -1174,9 +1302,13 @@ __CSS__
 
 <footer>
   <div class="wrap">
+    <nav class="catnav" aria-label="تصنيفات الأسعار">
+      <p><b>أسعار التصنيفات في مصر:</b> __CAT_NAV__</p>
+    </nav>
     <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
   </div>
 </footer>
+<style>.catnav a{display:inline-block;margin:0 0 6px 10px;font-weight:700}</style>
 
 <script src="link-search.js" defer></script>
 <script src="ref-partner.js" defer></script>
@@ -1215,8 +1347,15 @@ __OG_IMAGE__
 <script type="application/ld+json">
 __JSONLD__
 </script>
+<script type="application/ld+json">
+__JSONLD2__
+</script>
 __GA4__
 __CSS__
+<style>
+.ask{font-family:"Cairo",sans-serif;font-size:1.35rem;line-height:1.35;margin:22px 0 6px}
+.answer{margin:0 0 4px;max-width:640px;font-size:1.02rem}
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -1228,18 +1367,19 @@ __CSS__
   </div>
 </header>
 <main class="wrap prod-page">
-  <p class="crumb"><a href="../index.html">الرئيسية</a> / <a href="../index.html?cat=__CAT__">__CAT_LABEL__</a> / __NAME__</p>
+  <p class="crumb"><a href="../index.html">الرئيسية</a> / <a href="../category/__CAT__.html">__CAT_LABEL__</a> / __NAME__</p>
   <h1>__NAME__</h1>
   <p class="spec">__SPEC__</p>
   __IMG__
   <div class="prices" style="max-width:640px">__PRICE_ROWS__</div>
+  __ANSWER__
   __VERDICT__
   <p class="checked">__CHECKED_AR__ • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>
   <section class="related">
     <h2>منتجات مشابهة</h2>
     __RELATED__
   </section>
-  <p><a href="../index.html?cat=__CAT__">← شوف كل __CAT_LABEL__</a> | <a href="../index.html">← رجوع للمتجر</a></p>
+  <p><a href="../category/__CAT__.html">← شوف كل __CAT_LABEL__</a> | <a href="../index.html">← رجوع للمتجر</a></p>
 </main>
 <footer>
   <div class="wrap">
@@ -1301,6 +1441,12 @@ def main():
         kw_parts.append("سعر " + p["name"].split("—")[0].strip())
     keywords = ", ".join(kw_parts)
 
+    # Static links to the category pages: the store grid below is rendered by
+    # JS, so without these the homepage hands Googlebot no crawl path down to
+    # the product pages.
+    cat_nav = " ".join(f'<a href="category/{c["id"]}.html">{html.escape(c["label"])}</a>'
+                       for c in cats if c["id"] != "all")
+
     js = (JS.replace("__PRODUCTS_JSON__", json.dumps(js_products(products, history), ensure_ascii=False))
             .replace("__CATS_JSON__", json.dumps(cats, ensure_ascii=False))
             .replace("__VAPID_PUBLIC_KEY__", VAPID_PUBLIC_KEY))
@@ -1308,6 +1454,7 @@ def main():
     html_out = (HTML_TEMPLATE
                 .replace("__DESC__", html.escape(desc, quote=True))
                 .replace("__KEYWORDS__", html.escape(keywords, quote=True))
+                .replace("__CAT_NAV__", cat_nav)
                 .replace("__SITE__", SITE)
                 .replace("__JSONLD__", json.dumps(json_ld(products), ensure_ascii=False, indent=2))
                 .replace("__GA4__", ga4)
@@ -1347,19 +1494,60 @@ def main():
         title = product_seo_title(p, low)
         pdesc = product_seo_desc(p, low, low_store_label)
         canonical = SITE + f"products/{p['id']}.html"
-        # Product JSON-LD: offers only when a fresh in-stock price exists.
+        cat_url = SITE + f"category/{p['category']}.html"
+        # Product JSON-LD (SEO 2026-12-17): sku/url/brand + one Offer per
+        # verified store, so Google can show the comparison instead of one
+        # anonymous price. Only tracked, fresh, in-stock rows — the same rows
+        # a customer may buy through. Never an unverified price.
         ld_product = {"@context": "https://schema.org", "@type": "Product",
-                      "name": p["name"], "description": p.get("spec", "")}
+                      "name": p["name"], "description": p.get("spec", ""),
+                      "sku": p["id"], "url": canonical}
         brand = brand_of(p["name"])
         if brand:
             ld_product["brand"] = {"@type": "Brand", "name": brand}
         if p.get("image"):
             ld_product["image"] = p["image"]
+        ld_offers = []
+        for r in tracked_fresh(p):
+            ld_offers.append({
+                "@type": "Offer",
+                "priceCurrency": "EGP",
+                "price": str(norm_price(r["price"])),
+                "availability": "https://schema.org/InStock",
+                "url": r.get("affiliate_url") or r.get("url") or canonical,
+                "seller": {"@type": "Organization",
+                           "name": STORE_LABELS.get(r["store"], r["store"])},
+            })
+        if ld_offers:
+            vals = [float(o["price"]) for o in ld_offers]
+            ld_product["offers"] = ld_offers[0] if len(ld_offers) == 1 else {
+                "@type": "AggregateOffer", "priceCurrency": "EGP",
+                "lowPrice": str(norm_price(min(vals))),
+                "highPrice": str(norm_price(max(vals))),
+                "offerCount": len(ld_offers), "offers": ld_offers}
+        ld_crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList",
+                    "itemListElement": [
+                        {"@type": "ListItem", "position": 1, "name": "الرئيسية",
+                         "item": SITE},
+                        {"@type": "ListItem", "position": 2,
+                         "name": cat_label.get(p["category"], ""), "item": cat_url},
+                        {"@type": "ListItem", "position": 3, "name": p["name"],
+                         "item": canonical},
+                    ]}
+        # Answer block: the plain answer to «سعر <name> في مصر», built only
+        # from a price we actually verified (low) and its real check date.
         if low is not None:
-            ld_product["offers"] = {"@type": "Offer", "priceCurrency": "EGP",
-                                    "price": str(low),
-                                    "availability": "https://schema.org/InStock",
-                                    "url": low_buy or canonical}
+            latest = product_latest_check(p)
+            when = ("آخر فحص للسعر يوم "
+                    f"{latest.day} {AR_MONTHS[f'{latest.month:02d}']} {latest.year}."
+                    if latest else "وقت آخر فحص للسعر غير معروف.")
+            on_store = f" على {html.escape(low_store_label)}" if low_store_label else ""
+            answer = ('<h2 class="ask">سعر ' + html.escape(p["name"]) + ' في مصر</h2>'
+                      '<p class="answer">أرخص سعر مؤكد دلوقتي ' + fmt_price(low)
+                      + ' جنيه' + on_store + '. ' + when
+                      + ' الأسعار بتختلف من متجر لمتجر، فقارن قبل ما تدفع.</p>')
+        else:
+            answer = ""
         price_rows = []
         for r in p["retailers"]:
             label = STORE_LABELS.get(r["store"], r["store"])
@@ -1403,7 +1591,7 @@ def main():
                 f'<span>{html.escape(q.get("spec", ""))}</span></li>' for q in related) + "</ul>"
         else:
             rel_html = f'<p>شوف كل <a href="../index.html?cat={p["category"]}">{html.escape(cat_label.get(p["category"], ""))}</a>.</p>'
-        img_html = (f'<img class="card-img" style="max-width:480px" src="{html.escape(p["image"], quote=True)}" alt="" loading="lazy" />'
+        img_html = (f'<img class="card-img" style="max-width:480px" src="{html.escape(p["image"], quote=True)}" alt="{html.escape(p["name"], quote=True)}" loading="lazy" />'
                     if p.get("image") else "")
         og_image = (f'<meta property="og:image" content="{html.escape(p["image"], quote=True)}" />'
                     if p.get("image") else "")
@@ -1413,6 +1601,8 @@ def main():
                 .replace("__CANONICAL__", canonical)
                 .replace("__OG_IMAGE__", og_image)
                 .replace("__JSONLD__", json.dumps(ld_product, ensure_ascii=False, indent=2))
+                .replace("__JSONLD2__", json.dumps(ld_crumb, ensure_ascii=False, indent=2))
+                .replace("__ANSWER__", answer)
                 .replace("__GA4__", ga4)
                 .replace("__CSS__", CSS)
                 .replace("__CAT__", p["category"])
@@ -1428,10 +1618,80 @@ def main():
         with open(os.path.join(PRODUCTS_DIR, p["id"] + ".html"), "w", encoding="utf-8") as f:
             f.write(page)
 
-    # ---- Sitemap: homepage + every product page (regenerated every build).
-    sitemap_urls = [(SITE, updated, "daily", "1.0")]
+    # ---- Category landing pages (SEO 2026-12-17): a real URL per category so
+    # «أسعار الموبايلات في مصر» has somewhere to land, and every product page
+    # gets a static crawl path (the store grid itself is JS-rendered).
+    os.makedirs(CATEGORY_DIR, exist_ok=True)
+    for fn in os.listdir(CATEGORY_DIR):
+        if fn.endswith(".html") and fn[:-5] not in by_cat:
+            os.remove(os.path.join(CATEGORY_DIR, fn))
+    cat_pages = []
+    for cid, plist in by_cat.items():
+        label = cat_label.get(cid, cid)
+        plist = sorted(plist, key=lambda x: (lowest_fresh(x) is None, x["name"]))
+        items = []
+        for q in plist:
+            qlow = lowest_fresh(q)
+            price = (f'<span class="p">أقل سعر <b>{fmt_price(qlow)}</b> جنيه</span>'
+                     if qlow is not None else '<span class="p">قارن الأسعار</span>')
+            items.append(f'<li><a href="../products/{q["id"]}.html">{html.escape(q["name"])}</a>{price}</li>')
+        cat_url = SITE + f"category/{cid}.html"
+        hlabel = CATEGORY_SEO.get(cid, label)
+        ctitle = f"أسعار {hlabel} في مصر | اشتري إمتى"
+        if len(ctitle) > 60:
+            ctitle = f"أسعار {hlabel} في مصر"
+        latest = max((c for c in (product_latest_check(q) for q in plist) if c), default=None)
+        when = (f"آخر فحص للأسعار يوم {latest.day} {AR_MONTHS[f'{latest.month:02d}']} {latest.year}."
+                if latest else "")
+        cdesc = (f"أسعار {hlabel} في مصر: {len(plist)} منتج بنقارن سعرهم من المتاجر اللي "
+                 f"بنتابعها، وأرخص سعر لكل واحد. {when}")
+        if len(cdesc) > 160:
+            cdesc = cdesc[:157].rsplit(" ", 1)[0] + "…"
+        intro = (f"دي كل {hlabel} اللي بنتابع أسعارهم في مصر: {len(plist)} منتج، ولكل واحد "
+                 f"أرخص سعر بنقدر نأكده من متجر بنتابعه. {when} السعر بيتغير بسرعة، "
+                 f"فافتح المنتج عشان تشوف مقارنة المتاجر قبل ما تدفع.")
+        ld_list = {"@context": "https://schema.org", "@type": "ItemList",
+                   "name": f"أسعار {label} في مصر",
+                   "itemListElement": [
+                       {"@type": "ListItem", "position": i, "name": q["name"],
+                        "url": SITE + f"products/{q['id']}.html"}
+                       for i, q in enumerate(plist, 1)]}
+        ld_crumb_cat = {"@context": "https://schema.org", "@type": "BreadcrumbList",
+                        "itemListElement": [
+                            {"@type": "ListItem", "position": 1, "name": "الرئيسية",
+                             "item": SITE},
+                            {"@type": "ListItem", "position": 2, "name": label,
+                             "item": cat_url}]}
+        others = " ".join(f'<a href="{o["id"]}.html">{html.escape(o["label"])}</a>'
+                          for o in cats if o["id"] not in ("all", cid))
+        page = (CATEGORY_TEMPLATE
+                .replace("__TITLE__", html.escape(ctitle, quote=True))
+                .replace("__DESC__", html.escape(cdesc, quote=True))
+                .replace("__CANONICAL__", cat_url)
+                .replace("__JSONLD__", json.dumps(ld_list, ensure_ascii=False, indent=2))
+                .replace("__JSONLD2__", json.dumps(ld_crumb_cat, ensure_ascii=False, indent=2))
+                .replace("__GA4__", ga4)
+                .replace("__CSS__", CSS)
+                .replace("__LABEL__", html.escape(hlabel))
+                .replace("__INTRO__", intro)
+                .replace("__ITEMS__", "".join(items))
+                .replace("__OTHERS__", others))
+        with open(os.path.join(CATEGORY_DIR, cid + ".html"), "w", encoding="utf-8") as f:
+            f.write(page)
+        cat_pages.append((cat_url, latest.date().isoformat() if latest else updated))
+
+    # ---- Sitemap: homepage + category pages + every product page. lastmod is
+    # the real last check date per URL (a frozen lastmod stops Google
+    # recrawling, which is fatal for a price site).
+    site_lm = max((lm for _, lm in cat_pages), default=updated)
+    sitemap_urls = [(SITE, site_lm, "daily", "1.0")]
+    for cat_url, lm in cat_pages:
+        sitemap_urls.append((cat_url, lm, "daily", "0.9"))
     for p in products:
-        sitemap_urls.append((SITE + f"products/{p['id']}.html", updated, "weekly", "0.8"))
+        latest = product_latest_check(p)
+        sitemap_urls.append((SITE + f"products/{p['id']}.html",
+                             latest.date().isoformat() if latest else updated,
+                             "daily", "0.8"))
     sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                + "".join(
@@ -1445,6 +1705,10 @@ def main():
     # ---- robots.txt (build.py only ever writes these files; it never deletes
     # unknown root files such as google*.html Search Console verification files).
     robots = ("User-agent: *\nAllow: /\n\n"
+              "# Source files and app binaries are not pages: keep the crawl on\n"
+              "# real pages so the product URLs get crawled instead.\n"
+              "Disallow: /worker/\n"
+              "Disallow: /*.apk$\n\n"
               f"Sitemap: {SITE}sitemap.xml\n")
     with open(OUT_ROBOTS, "w", encoding="utf-8") as f:
         f.write(robots)
