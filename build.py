@@ -18,7 +18,10 @@ OUT_SITEMAP = os.path.join(HERE, "sitemap.xml")
 OUT_ROBOTS = os.path.join(HERE, "robots.txt")
 OUT_SW = os.path.join(HERE, "sw.js")
 PRODUCTS_DIR = os.path.join(HERE, "products")
-SITE = "https://aboyehea.github.io/ishtryemta/"
+# Host the site is published on. Default is the current GitHub Pages URL;
+# a Cloudflare Pages build passes SITE_URL so canonicals, the sitemap and
+# the service-worker fallbacks point at the new host.
+SITE = (os.environ.get("SITE_URL") or "https://aboyehea.github.io/ishtryemta/").rstrip("/") + "/"
 
 # Web Push (VAPID) public key — PUBLIC by design, safe to embed in the site JS
 # and in the Worker source. The matching private key lives ONLY as a Cloudflare
@@ -1159,7 +1162,7 @@ self.addEventListener("push", (event) => {
   try { data = event.data ? event.data.json() : {}; } catch (e) { data = {}; }
   const title = data.title || "اشتري إمتى";
   const body = data.body || "في تحديث سعر على منتج بتتابعه";
-  const url = data.url || "https://aboyehea.github.io/ishtryemta/";
+  const url = data.url || "__SITE__";
   event.waitUntil(
     self.registration.showNotification(title, {
       body: body,
@@ -1171,7 +1174,7 @@ self.addEventListener("push", (event) => {
 
 self.addEventListener("notificationclick", (event) => {
   event.notification.close();
-  const url = (event.notification.data && event.notification.data.url) || "https://aboyehea.github.io/ishtryemta/";
+  const url = (event.notification.data && event.notification.data.url) || "__SITE__";
   event.waitUntil(
     clients.matchAll({ type: "window", includeUncontrolled: true }).then((list) => {
       for (const client of list) {
@@ -1224,7 +1227,7 @@ __CSS__
       <span class="brand-mark">٪</span>
       <span class="brand-name">اشتري إمتى<small>دليلك لأسعار مصر — قارن قبل ما تدفع</small></span>
     </a>
-    <a class="app-btn" href="https://github.com/Aboyehea/ishtryemta/raw/main/Ishtryemta_App_v9.apk" download>نزّل التطبيق</a>
+    <a class="app-btn" href="Ishtryemta_App_v9.apk" download>نزّل التطبيق</a>
     <div class="bell-wrap">
       <button class="bell-top" id="bellBtn" title="تنبيهات الأسعار" aria-label="تنبيهات الأسعار"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z"/></svg><span class="bell-count hide" id="bellCount">0</span></button>
       <div class="alerts-panel" id="alertsPanel">
@@ -1510,7 +1513,7 @@ def main():
 
     # ---- Service worker (sw.js) at the site root — push notifications.
     with open(OUT_SW, "w", encoding="utf-8") as f:
-        f.write(SW_TEMPLATE)
+        f.write(SW_TEMPLATE.replace("__SITE__", SITE))
 
     # ---- Per-product pages: unique SEO title/description + Product JSON-LD each.
     # Internal linking: card -> product page; product page -> category (?cat=) + related.
