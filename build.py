@@ -156,6 +156,18 @@ STORE_LABELS = {
 # customers until verification succeeds (see is_tracked). Data is kept.
 UNVERIFIED_STORES = {"amazon"}
 
+# Jumia's jforce programme hands out one generic shortlink per account, not a
+# per-product deep link. A buy path built on it must fall back to the row's own
+# product URL or the buyer lands on Jumia's front page instead of the product.
+JFORCE_PREFIX = "https://jforce.jumia.com.eg/s/"
+
+def buy_url(r):
+    """The URL a customer should actually land on when they click buy."""
+    aff = r.get("affiliate_url") or ""
+    if aff.startswith(JFORCE_PREFIX):
+        return r.get("url") or aff
+    return aff or r.get("url")
+
 def is_tracked(r):
     """USER RULE 2026-12-05: a retailer row may only be shown to customers
     when its buy link is tracked. Jumia: jmia.io deep link. Noon: UTM
@@ -175,6 +187,14 @@ def is_tracked(r):
         return False
     aff = r.get("affiliate_url") or ""
     if s == "jumia":
+        # USER DECISION 2026-12-17 15:19: jforce.jumia.com.eg is a real Jumia
+        # affiliate link (Mohammed's code XvpExpZ) — the old rule only knew
+        # jmia.io and threw it away. One caveat: the jforce shortlink is the
+        # SAME generic link for every product, so it can only be used when the
+        # row also carries its own product URL to send the buyer to (see
+        # buy_url). Without a product URL it lands on a generic Jumia page.
+        if aff.startswith(JFORCE_PREFIX):
+            return bool(r.get("url"))
         return aff.startswith("https://jmia.io/")
     if s == "noon":
         return "utm_medium=AFF5ba6fa48ec76" in aff
@@ -328,7 +348,7 @@ def js_products(products, history):
                 "store": STORE_LABELS.get(r["store"], r["store"]),
                 "price": r["price"],
                 "url": r.get("url"),
-                "buy": (r.get("affiliate_url") or r.get("url")) if tracked else None,
+                "buy": buy_url(r) if tracked else None,
                 "stale": bool(r.get("stale")),
                 "inStock": bool(r.get("in_stock", True)),
                 "shipIncl": bool(r.get("free_shipping_egypt")),
@@ -1514,7 +1534,7 @@ def main():
                        and r["price"] == low), None)
             if lr is not None:
                 low_store_label = STORE_LABELS.get(lr["store"], lr["store"])
-                low_buy = lr.get("affiliate_url") or lr.get("url")
+                low_buy = buy_url(lr)
         title = product_seo_title(p, low)
         pdesc = product_seo_desc(p, low, low_store_label)
         canonical = SITE + f"products/{p['id']}.html"
@@ -1538,7 +1558,7 @@ def main():
                 "priceCurrency": "EGP",
                 "price": str(norm_price(r["price"])),
                 "availability": "https://schema.org/InStock",
-                "url": r.get("affiliate_url") or r.get("url") or canonical,
+                "url": buy_url(r) or canonical,
                 "seller": {"@type": "Organization",
                            "name": STORE_LABELS.get(r["store"], r["store"])},
             })
@@ -1596,14 +1616,14 @@ def main():
                     f'{stale}{oos}</span>'
                     f'<span class="val">{fmt_price(r["price"])} <small>جنيه</small></span></div>')
                 continue
-            buy_url = r.get("affiliate_url") or r.get("url")
-            store_html = (f'<a href="{html.escape(buy_url, quote=True)}" target="_blank" rel="noopener nofollow sponsored">{html.escape(label)}</a>'
-                          if buy_url else html.escape(label))
+            row_buy = buy_url(r)
+            store_html = (f'<a href="{html.escape(row_buy, quote=True)}" target="_blank" rel="noopener nofollow sponsored">{html.escape(label)}</a>'
+                          if row_buy else html.escape(label))
             ship = ' <span class="tag-ship">شامل الشحن لمصر</span>' if r.get("free_shipping_egypt") else ""
             is_low = (low is not None and not r.get("stale") and r.get("in_stock", True)
                       and r["price"] == low)
             badge = '<span class="badge-lowest">أقل سعر</span>' if is_low else ""
-            buy = r.get("affiliate_url") or r.get("url")
+            buy = buy_url(r)
             buy_btn = (f'<a class="buy-btn" href="{html.escape(buy, quote=True)}" target="_blank" rel="noopener nofollow sponsored">اشتري</a>'
                        if is_low and buy else "")
             price_rows.append(
