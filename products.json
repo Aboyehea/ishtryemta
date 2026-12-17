@@ -9634,14 +9634,14 @@
    "drop": false,
    "id": "samsung-75inch-ua75m80hauxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/ZBCD20AB345864405B81AZ/45/_/1779616938/998a9fce-a4fb-4c67-afd3-755cb8a879c1.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "سامسونج 75 بوصة Mini LED 4K — UA75M80HAUXEG (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/vision-ai-2026-75-inch-4k-smart-tv-with-mini-led-technology-model-m80h-ua75m80hauxeg-black/N70373661V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 70000,
      "price": 64999,
      "stale": false,
@@ -9658,14 +9658,14 @@
    "drop": true,
    "id": "lg-43inch-43nu850b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/ZB64C906A61E752319E08Z/45/_/1780395390/0985e830-91aa-43fe-97a5-1694b37447c0.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "إل جي 43 بوصة نانو سيل 4K — 43NU850B (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/lg-43-nano-4k-uhd-ai-smart-tv-2026-nanocell-7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-lg-shield-43nu850b6la-43nu850b6la-black/N70373648V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 19999,
      "price": 16159,
      "stale": false,
@@ -9682,14 +9682,14 @@
    "drop": true,
    "id": "lg-43inch-43nu850b-4k-2",
    "image": "https://f.nooncdn.com/p/pzsku/Z79B8BB18DCD94F8B4A80Z/45/_/1791528243/bfe374a0-6a5a-47f8-afc4-495759dc81fa.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "إل جي 43 بوصة نانو سيل 4K — 43NU850B",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/43-inch-nano-4k-ai-nu85-smart-tv-4k-ultra-hd-alpha-7-ai-processor-4k-gen9-hdr10-pro-60hz-refresh-rate-webos-26-ai-magic-remote-43nu850b6la-43nu850b6la-black/N71393398V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 18232,
      "price": 16169,
      "stale": false,
@@ -9703,19 +9703,19 @@
   },
   {
    "category": "screens",
-   "drop": false,
+   "drop": true,
    "id": "lg-43inch-43nu85cb-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z8EA103CAFBEE1E2AC235Z/45/_/1788179564/db0a6ac0-b4c7-4382-93e8-4bbc2045525c.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "إل جي 43 بوصة نانو سيل 4K — 43NU85CB (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/43-nano-4k-uhd-ai-smart-tv-2026-nanocell-7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-lg-shield-43nu85cb6la-black/N70431094V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
-     "price": 17625,
+     "price": 17599,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/43-nano-4k-uhd-ai-smart-tv-2026-nanocell-7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-lg-shield-43nu85cb6la-black/N70431094V/p/"
@@ -9723,22 +9723,22 @@
    ],
    "spec": "سمارت • نظام webOS • دقة 4K • HDR",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 17,625 جنيه."
+   "verdict_reason": "نزل من 17,625 لـ 17,599 — وفّرت 26 جنيه"
   },
   {
    "category": "screens",
    "drop": false,
    "id": "lg-50inch-50nu830b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z73040FA009B4134449A4Z/45/_/1792584486/4753af46-027a-4ff1-b373-c804a589a2f8.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "إل جي 50 بوصة نانو سيل 4K — 50NU830B (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/50-nano-4k-uhd-ai-smart-tv-2026-nanocell-a7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-geforce-now-lg-shield-50nu830b6la-afu-black/N72642764V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
-     "old_price": 22000,
+     "last_checked": "2026-12-17",
+     "old_price": null,
      "price": 20390,
      "stale": false,
      "store": "noon",
@@ -9754,14 +9754,14 @@
    "drop": false,
    "id": "lg-55inch-55nu830b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z6A6AE43FFDBA680E8B23Z/45/_/1795760318/6c7cc488-4f33-4d71-91f5-87a7c9fe7c2f.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "إل جي 55 بوصة نانو سيل 4K — 55NU830B (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-nano-4k-uhd-ai-smart-tv-2026-nanocell-a7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-geforce-now-lg-shield-55nu830b6la-afu-black/N72642765V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 24000,
      "price": 22499,
      "stale": false,
