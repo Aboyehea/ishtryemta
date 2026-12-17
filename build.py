@@ -155,9 +155,15 @@ STORE_LABELS = {
     "aliexpress": "علي إكسبريس",
 }
 
-# Stores whose prices are not live-verified yet — their rows are hidden from
-# customers until verification succeeds (see is_tracked). Data is kept.
+# AMAZON POLICY (owner order 2026-12-17, Amazon.eg Associates ishtryemta-21):
+# we must NOT display Amazon prices ourselves, and Amazon must NEVER enter
+# cheapest-price, verdict, badge, price-history or price-alert calculations.
+# Amazon therefore stays in UNVERIFIED_STORES forever as the price-eligibility
+# guard (is_tracked -> False, tracked_fresh/lowest_fresh exclude it); the
+# seller ROW still renders below with a tracked buy button and the text
+# «شوف السعر على أمازون» instead of a price. Do not remove "amazon" here.
 UNVERIFIED_STORES = {"amazon"}
+AMAZON_TAG = "ishtryemta-21"
 
 # Jumia's jforce programme hands out one generic shortlink per account, not a
 # per-product deep link. A buy path built on it must fall back to the row's own
@@ -179,12 +185,11 @@ def is_tracked(r):
     affiliate programme — untracked, display-only («للعلم فقط»), never
     a buy link, never the lowest price (fixed 2026-12-14: the old
     bool(url) fallback gave them the lowest badge + buy button live).
-    USER DECISION 2026-12-05 03:13: Amazon prices are UNVERIFIED — Amazon
-    blocks every live check (bot wall / generic error page on all 13 entries,
-    verified 03:11) — so Amazon rows are hidden from customers until a price
-    is verified live. The data stays in products.json; remove "amazon" from
-    UNVERIFIED_STORES the moment a live verification succeeds and it
-    reappears automatically everywhere."""
+    AMAZON POLICY 2026-12-17: Amazon prices are never displayed and never
+    count toward lowest/verdict/badge/history/alerts, so is_tracked stays
+    False for Amazon via UNVERIFIED_STORES. The row itself renders with a
+    tracked buy button (tag=ishtryemta-21) and «شوف السعر على أمازون»
+    instead of a price — see js_products and the product-page price rows."""
     s = r.get("store")
     if s in UNVERIFIED_STORES:
         return False
@@ -204,7 +209,7 @@ def is_tracked(r):
     if s == "aliexpress":
         return aff.startswith("https://rzekl.com/")
     if s == "amazon":
-        return "tag=ishtryemta-20" in aff
+        return f"tag={AMAZON_TAG}" in aff
     return False
 
 def tracked_fresh(p):
@@ -338,10 +343,22 @@ def js_products(products, history):
     for p in products:
         prices = []
         for r in p["retailers"]:
-            if r.get("store") in UNVERIFIED_STORES:
-                continue  # USER DECISION 2026-12-05 03:13 (still standing):
-                # Amazon prices are UNVERIFIED (bot wall) — hidden entirely
-                # until a live verification succeeds, info-only or not.
+            if r.get("store") == "amazon":
+                # AMAZON POLICY 2026-12-17: row shows with a tracked buy
+                # button and «شوف السعر على أمازون», never a price. Only
+                # rows carrying our tag render; price is null and infoOnly
+                # keeps it out of lowest/verdict/badge/alert math in JS.
+                aff = r.get("affiliate_url") or ""
+                if f"tag={AMAZON_TAG}" in aff and not r.get("broken"):
+                    prices.append({
+                        "store": STORE_LABELS["amazon"], "price": None,
+                        "url": None, "buy": aff, "amazon": True,
+                        "stale": bool(r.get("stale")),
+                        "inStock": bool(r.get("in_stock", True)),
+                        "shipIncl": False, "infoOnly": True,
+                        "noonCode": None,
+                    })
+                continue
             # USER ORDER 2026-12-05 16:21: an untracked price is still SHOWN
             # to customers — as display-only info ("للعلم فقط"), never as a
             # buy link and never as the lowest price. The buy path, the
@@ -705,7 +722,7 @@ function cmpRowsHtml(p, excludeStore){
   const ex = excludeStore || "نون";
   const fresh = p.prices.filter(x => !x.stale && x.inStock !== false && x.store !== ex);
   const tracked = fresh.filter(x => !x.infoOnly).sort((a, b) => a.price - b.price);
-  const info = fresh.filter(x => x.infoOnly).sort((a, b) => a.price - b.price);
+  const info = fresh.filter(x => x.infoOnly && !x.amazon).sort((a, b) => a.price - b.price);
   const trackedHtml = tracked.map((r, i) => {
     const storeHtml = r.buy
       ? '<a href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">' + esc(r.store) + '</a>'
@@ -714,10 +731,16 @@ function cmpRowsHtml(p, excludeStore){
     const shipTag = r.shipIncl ? ' <span class="tag-ship">شامل الشحن لمصر</span>' : "";
     return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>';
   }).join("");
-  const infoHtml = info.map(r =>
+  const infoHtml = info.filter(r => !r.amazon).map(r =>
     '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
   ).join("");
-  return trackedHtml + infoHtml;
+  /* Amazon (policy 2026-12-17): tracked button, «شوف السعر على أمازون», no
+     price, never in lowest/badge/verdict. Shown even when its stored price
+     is stale, because no price is displayed at all. */
+  const amzHtml = (ex === "أمازون") ? "" : p.prices.filter(x => x.amazon && x.buy).map(r =>
+    '<div class="price-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">شوف السعر على أمازون</a></span></div>'
+  ).join("");
+  return trackedHtml + infoHtml + amzHtml;
 }
 
 /* Arabic-normalized search: أ/إ/آ/ٱ→ا، ة→ه، ى→ي، ٠-٩→0-9، strip diacritics + tatweel, collapse spaces. */
@@ -865,13 +888,13 @@ function render(){
     // badge, never counted in the lowest price or the saving.
     const freshRows = p.prices.filter(x => !x.stale && x.inStock !== false);
     const trackedRows = freshRows.filter(x => !x.infoOnly).sort((a, b) => a.price - b.price);
-    const infoRows = freshRows.filter(x => x.infoOnly).sort((a, b) => a.price - b.price);
+    const infoRows = freshRows.filter(x => x.infoOnly && !x.amazon).sort((a, b) => a.price - b.price);
     const sortedRows = trackedRows;
     const lowRow = sortedRows.length ? sortedRows[0] : null;
     /* No tracked price (2026-12-17): show the best recorded store price as the
        headline instead of a dash, marked «آخر ظهور» when it is a stale one.
        The badge and the buy button still only ever follow a tracked price. */
-    const anyRow = p.prices.filter(x => x.inStock !== false).sort((a, b) => a.price - b.price);
+    const anyRow = p.prices.filter(x => x.inStock !== false && x.price).sort((a, b) => a.price - b.price);
     const headline = lowRow || anyRow[0] || p.prices.filter(x => x.price).sort((a, b) => a.price - b.price)[0] || null;
     const lowTxt = isFinite(low) ? fmt(low) : (headline ? fmt(headline.price) : "—");
     const headlineStore = lowRow ? lowRow.store
@@ -889,6 +912,9 @@ function render(){
       return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>';
     }).join("") + infoRows.map(r =>
       '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
+    ).join("") + p.prices.filter(x => x.amazon && x.buy).map(r =>
+      /* Amazon policy 2026-12-17: tracked button, no price, no badge. */
+      '<div class="price-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">شوف السعر على أمازون</a></span></div>'
     ).join("");
     const saveLine = sortedRows.length > 1
       ? '<div class="save-line">وفّر ' + fmt(sortedRows[sortedRows.length - 1].price - sortedRows[0].price) + ' جنيه عن أغلى سعر (' + esc(sortedRows[sortedRows.length - 1].store) + ')</div>'
@@ -1589,11 +1615,19 @@ def main():
             label = STORE_LABELS.get(r["store"], r["store"])
             stale = ' <span class="tag-stale">(آخر ظهور)</span>' if r.get("stale") else ""
             oos = ' <span class="tag-stale">(غير متوفر)</span>' if r.get("in_stock") is False else ""
+            if r.get("store") == "amazon":
+                # AMAZON POLICY 2026-12-17: seller row with tracked buy
+                # button and «شوف السعر على أمازون» instead of a price;
+                # never lowest/badge/verdict/JSON-LD. Rows without our
+                # tag stay hidden (no untracked click).
+                aff = r.get("affiliate_url") or ""
+                if f"tag={AMAZON_TAG}" in aff and not r.get("broken"):
+                    price_rows.append(
+                        f'<div class="price-row"><span class="store">{html.escape(label)}{oos}</span>'
+                        f'<span class="val"><a class="buy-btn" href="{html.escape(aff, quote=True)}" '
+                        f'target="_blank" rel="noopener nofollow sponsored">شوف السعر على أمازون</a></span></div>')
+                continue
             if not is_tracked(r):
-                # USER DECISION 2026-12-05 03:13 (still standing): Amazon
-                # prices are UNVERIFIED — hidden entirely, info-only or not.
-                if r.get("store") in UNVERIFIED_STORES:
-                    continue
                 # USER DECISION 2026-12-17: an untracked price is shown as a
                 # plain store link — no affiliate tag, no rel=sponsored, no
                 # «للعلم فقط» badge. Still never the lowest price, never a
