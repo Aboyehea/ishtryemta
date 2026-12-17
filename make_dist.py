@@ -30,7 +30,6 @@ ROOT_FILES = [
     "manifest.json",
     "sw.js",
     "share.js",
-    "link-search.js",
     "ref-partner.js",
     "config.json",
     "icon-192.png",

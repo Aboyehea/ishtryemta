@@ -1279,39 +1279,6 @@ __CSS__
 .share-btn.done{border-color:var(--gold);background:var(--gold-soft);color:var(--green)}
 </style>
 
-<!-- «ابحث بالرابط» — ADD-ON (2026-12-05): its own box, homepage only. Nothing
-     else on the page was changed for it. Scoped .linksearch-* classes + a
-     <style> block inside the box; the logic lives in link-search.js. -->
-<section class="linksearch-wrap" id="linksearch-box">
-  <div class="wrap">
-    <div class="linksearch-box">
-      <h2 class="linksearch-title">مش عارف اسم المنتج؟ الزق رابطه</h2>
-      <p class="linksearch-sub">الزق لينك أي منتج من نون أو جوميا أو أمازون، وهنقولك أرخص سعر ليه في ثواني — حتى لو المنتج مش موجود عندنا في المتجر.</p>
-      <div class="linksearch-row">
-        <input type="url" id="linksearch-input" class="linksearch-input" placeholder="الزق رابط المنتج هنا…" dir="ltr" aria-label="رابط المنتج" />
-        <button id="linksearch-btn" class="linksearch-btn" type="button">اعرف أرخص سعر</button>
-      </div>
-      <div id="linksearch-result" class="linksearch-result" aria-live="polite"></div>
-    </div>
-  </div>
-  <style>
-  .linksearch-wrap{background:var(--bg);padding:18px 0 4px}
-  .linksearch-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:var(--shadow)}
-  .linksearch-title{font-family:"Cairo",sans-serif;font-size:1.25rem;margin:0 0 4px}
-  .linksearch-sub{margin:0 0 12px;color:var(--muted);font-size:.92rem}
-  .linksearch-row{display:flex;gap:8px}
-  .linksearch-input{flex:1;border-radius:12px;border:1.5px solid var(--line);padding:10px 14px;background:var(--surface);color:var(--ink);min-height:2.75rem;text-align:left}
-  .linksearch-input:focus{outline:2px solid var(--gold)}
-  .linksearch-btn{border:0;border-radius:12px;background:var(--gold);color:#1a1206;font-weight:800;padding:10px 20px;cursor:pointer;min-height:2.75rem;white-space:nowrap}
-  .linksearch-btn:hover{background:#cf9207}
-  .linksearch-btn:disabled{opacity:.6;cursor:default}
-  .linksearch-result{margin-top:14px}
-  .linksearch-result:empty{display:none}
-  .linksearch-err{color:var(--amber);background:var(--amber-soft);border-radius:12px;padding:10px 14px;font-weight:600}
-  .linksearch-note{color:var(--muted);font-size:.88rem;margin:0 0 8px}
-  @media (max-width:640px){.linksearch-row{flex-direction:column}.linksearch-btn{width:100%}}
-  </style>
-</section>
 
 <main class="wrap">
   <div class="filters cat-strip" id="catFilters" role="group" aria-label="التصنيفات"></div>
@@ -1356,7 +1323,6 @@ __CSS__
 </footer>
 <style>.catnav a{display:inline-block;margin:0 0 6px 10px;font-weight:700}</style>
 
-<script src="link-search.js" defer></script>
 <script src="ref-partner.js" defer></script>
 <script src="share.js" defer></script>
 __JS__
