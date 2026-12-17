@@ -14,6 +14,7 @@ internal data stay out of it:
 
 Run: python3 make_dist.py     (writes dist/ from the repo working tree)
 """
+import glob
 import os
 import shutil
 import sys
@@ -39,6 +40,11 @@ ROOT_FILES = [
     "products.json",
     "Ishtryemta_App_v9.apk",
 ]
+# Every sitemap file (the index plus its core and product chunks).
+ROOT_FILES += sorted(
+    os.path.basename(p) for p in glob.glob(os.path.join(ROOT, "sitemap*.xml"))
+)
+ROOT_FILES = sorted(set(ROOT_FILES))
 # Folders copied whole.
 DIRS = ["products", "category"]
 # Anything with these names must never end up in dist/.

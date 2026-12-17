@@ -1770,15 +1770,52 @@ def main():
         sitemap_urls.append((SITE + f"products/{p['id']}.html",
                              latest.date().isoformat() if latest else updated,
                              "daily", "0.8"))
-    sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
-               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-               + "".join(
-                   f'  <url>\n    <loc>{loc}</loc>\n    <lastmod>{lm}</lastmod>\n'
-                   f'    <changefreq>{cf}</changefreq>\n    <priority>{pr}</priority>\n  </url>\n'
-                   for loc, lm, cf, pr in sitemap_urls)
-               + '</urlset>\n')
+    # SEO 2026-12-17: one 859-URL file that Search Console never fetched is
+    # replaced by a sitemap index plus small files: a core file with the
+    # homepage and the 21 category pages (the pages that carry the internal
+    # links), and the product pages in four chunks. Small files are cheaper for
+    # Googlebot to fetch and a single bad fetch no longer hides the whole site.
+    def urlset(rows):
+        return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                + "".join(
+                    f'  <url>\n    <loc>{loc}</loc>\n    <lastmod>{lm}</lastmod>\n'
+                    f'    <changefreq>{cf}</changefreq>\n    <priority>{pr}</priority>\n  </url>\n'
+                    for loc, lm, cf, pr in rows)
+                + '</urlset>\n')
+
+    core_rows = sitemap_urls[:1 + len(cat_pages)]
+    product_rows = sitemap_urls[1 + len(cat_pages):]
+    CHUNKS = 4
+    size = max(1, -(-len(product_rows) // CHUNKS))
+    chunks = [product_rows[i:i + size] for i in range(0, len(product_rows), size)] or [[]]
+
+    parts = []
+    with open(os.path.join(HERE, "sitemap-core.xml"), "w", encoding="utf-8") as f:
+        f.write(urlset(core_rows))
+    parts.append((SITE + "sitemap-core.xml", max((lm for _, lm, _, _ in core_rows), default=updated)))
+    for n, rows in enumerate(chunks, 1):
+        name = f"sitemap-products-{n}.xml"
+        with open(os.path.join(HERE, name), "w", encoding="utf-8") as f:
+            f.write(urlset(rows))
+        parts.append((SITE + name, max((lm for _, lm, _, _ in rows), default=updated)))
+    # Drop chunk files left over from a previous build with more chunks.
+    for fn in os.listdir(HERE):
+        if fn.startswith("sitemap-products-") and fn.endswith(".xml"):
+            try:
+                n = int(fn[len("sitemap-products-"):-4])
+            except ValueError:
+                continue
+            if n > len(chunks):
+                os.remove(os.path.join(HERE, fn))
+
+    index = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+             '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+             + "".join(f'  <sitemap>\n    <loc>{loc}</loc>\n    <lastmod>{lm}</lastmod>\n  </sitemap>\n'
+                       for loc, lm in parts)
+             + '</sitemapindex>\n')
     with open(OUT_SITEMAP, "w", encoding="utf-8") as f:
-        f.write(sitemap)
+        f.write(index)
 
     # ---- robots.txt (build.py only ever writes these files; it never deletes
     # unknown root files such as google*.html Search Console verification files).
