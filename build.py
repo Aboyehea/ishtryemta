@@ -1587,9 +1587,8 @@ def main():
                     if latest else "وقت آخر فحص للسعر غير معروف.")
             on_store = f" على {html.escape(low_store_label)}" if low_store_label else ""
             # Category link inside the answer paragraph itself (owner order
-            # 2026-12-17 15:22, kept from his build.py): a natural closing
-            # sentence whose anchor text is the sentence, href identical to
-            # the breadcrumb category link.
+            # 2026-12-17): a natural closing sentence whose anchor text is
+            # the sentence, href identical to the breadcrumb category link.
             cat_sentence = ('شوف باقي '
                             + CATEGORY_SEO.get(p["category"],
                                                cat_label.get(p["category"], ""))
