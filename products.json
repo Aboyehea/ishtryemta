@@ -2482,7 +2482,7 @@
      "affiliate_url": "https://jmia.io/WhzNLSV",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 15500,
      "price": 11690,
      "stale": false,
@@ -2493,9 +2493,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c71-dual-sim-forest-owl-4gb-ram-256gb-4g-middle-east-version/N70355975V/p/?o=cec63998425c335b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
-     "price": 13187,
+     "price": 13182,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c71-dual-sim-forest-owl-4gb-ram-256gb-4g-middle-east-version/N70355975V/p/?o=cec63998425c335b"
@@ -2507,7 +2507,7 @@
   },
   {
    "category": "phones",
-   "drop": true,
+   "drop": false,
    "id": "realme-c75",
    "image": "https://www.eo.cz/data/pic_large/PR95REA32-2f.jpg",
    "last_checked": "2026-12-16",
@@ -2517,11 +2517,11 @@
      "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
      "broken": true,
      "deep_link_todo": true,
-     "in_stock": false,
-     "last_checked": "2026-12-14",
+     "in_stock": true,
+     "last_checked": "2026-12-17",
      "old_price": 17490,
      "price": 13990,
-     "stale": true,
+     "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/realme-c75-dual-sim-4g-256gb8gb-mobile-phone-6.7-inches-storm-black-130977992.html"
     },
@@ -2529,9 +2529,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c75-dual-sim-storm-black-8gb-256gb-4g-middle-east-version/N70136361V/p/?o=eb766a2ec6da91da&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
-     "price": 15873.6,
+     "price": 15879.8,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c75-dual-sim-storm-black-8gb-256gb-4g-middle-east-version/N70136361V/p/?o=eb766a2ec6da91da"
@@ -2539,11 +2539,11 @@
    ],
    "spec": "شاشة IPS 6.72 بوصة 90Hz • بطارية 5828 • كاميرا 50MP • مقاومة IP68/IP69",
    "verdict": "buy",
-   "verdict_reason": "نزل من 15,879.55 لـ 15,873.6 جنيه على نون — وفّرت 5.95 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 15,879.8 جنيه"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "realme-c75x",
    "image": "https://king-tech-eg.com/cdn/shop/files/realme-c75x-coral-pink-1.webp?v=1786569238",
    "last_checked": "2026-12-16",
@@ -2565,9 +2565,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c75x-dual-sim-coral-pink-6gb-ram-128gb-4g-middle-east-version/N70173706V/p/?o=b3f62271856c6efe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
-     "price": 12978,
+     "price": 12965,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c75x-dual-sim-coral-pink-6gb-ram-128gb-4g-middle-east-version/N70173706V/p/?o=b3f62271856c6efe"
@@ -2575,11 +2575,11 @@
    ],
    "spec": "شاشة IPS 6.67 بوصة 120Hz • بطارية 5310 • كاميرا 50MP • مقاومة IP68/IP69",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 12,978 جنيه"
+   "verdict_reason": "نزل من 12,978 لـ 12,965 — وفّرت 13 جنيه"
   },
   {
    "category": "big",
-   "drop": false,
+   "drop": true,
    "id": "lg-fridge-gtf402svan-401",
    "image": "https://f.nooncdn.com/p/pzsku/Z8E3CD3C7542D575B3053Z/45/_/1780306620/5904a792-a29a-4f04-a1a0-bd871c2cadd0.jpg?width=800",
    "last_checked": "2026-12-16",
@@ -2589,9 +2589,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/lg-nofrost-top-freezer-refrigerator-401-liter-inverter-motor-silver-gtf402svan-gtf402svan-silver/N70261164V/p/?o=aca4b9d22c8e2f6c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
-     "old_price": 34000,
-     "price": 30999,
+     "last_checked": "2026-12-17",
+     "old_price": null,
+     "price": 30720,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/lg-nofrost-top-freezer-refrigerator-401-liter-inverter-motor-silver-gtf402svan-gtf402svan-silver/N70261164V/p/?o=aca4b9d22c8e2f6c"
@@ -2599,7 +2599,7 @@
    ],
    "spec": "نوفروست • انفرتر • ديجيتال • 2 باب • فضي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 30,999 جنيه"
+   "verdict_reason": "نزل من 30,999 لـ 30,720 — وفّرت 279 جنيه"
   },
   {
    "category": "big",
@@ -2624,9 +2624,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/9-kg-front-load-washing-machine-with-1400-rpm-steam-thinq-wi-fi-platinum-silver-f4y2vygyp-f4y2vygyp-platinum-silver-9-kg-f4y2vygyp-platinum-silver/N70266612V/p/?o=b9801fd4dd9d0b7b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
-     "price": 27499,
+     "price": 27599,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/9-kg-front-load-washing-machine-with-1400-rpm-steam-thinq-wi-fi-platinum-silver-f4y2vygyp-f4y2vygyp-platinum-silver-9-kg-f4y2vygyp-platinum-silver/N70266612V/p/?o=b9801fd4dd9d0b7b"
@@ -2634,7 +2634,7 @@
    ],
    "spec": "تحميل أمامي • 1400 لفة • بخار • ThinQ واي فاي • انفرتر دايركت درايف • فضي بلاتينيوم",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 27,499 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 27,599 جنيه"
   },
   {
    "category": "big",
@@ -2647,7 +2647,7 @@
     {
      "affiliate_url": "https://jmia.io/TRyMMe1",
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 30799,
      "price": 28999,
      "stale": false,
