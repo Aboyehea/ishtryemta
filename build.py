@@ -1608,7 +1608,11 @@ def main():
                 # buy button: that path stays tracked-only.
                 if r.get("broken"):
                     continue
-                plain = r.get("url") or r.get("affiliate_url")
+                # The jforce shortlink is one generic Jumia page for every
+                # product: with no product URL of its own there is nothing to
+                # send the visitor to, so the store shows as plain text.
+                plain = r.get("url") or ("" if (r.get("affiliate_url") or "").startswith(JFORCE_PREFIX)
+                                         else r.get("affiliate_url"))
                 plain_html = (f'<a href="{html.escape(plain, quote=True)}" target="_blank" rel="noopener nofollow">{html.escape(label)}</a>'
                               if plain else html.escape(label))
                 price_rows.append(
