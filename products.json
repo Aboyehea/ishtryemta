@@ -10208,14 +10208,14 @@
    "drop": true,
    "id": "toshiba-55inch-55c350rp-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z30287332EA712131F722Z/45/_/1783519858/3056dc8f-9690-4659-b0ca-7645dfd5f6f9.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "توشيبا 55 بوصة 4K UHD — 55C350RP",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-c350rp-4k-uhd-smart-led-tv-with-vidaa-u9-os-dolby-vision-dolby-atmos-regza-engine-55c350rp-black/N70267274V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 22000,
      "price": 18949,
      "stale": false,
@@ -10229,19 +10229,19 @@
   },
   {
    "category": "screens",
-   "drop": true,
+   "drop": false,
    "id": "haier-55inch-h55s80gux-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z2ED259A6AC218AE88554Z/45/_/1785288153/ae224de1-0d5f-4767-8faa-4b4449b44e9c.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "هاير 55 بوصة QLED 4K — H55S80GUX",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-4k-uhd-qled-smart-tv-with-built-in-receiver-h55s80gux-black/N70379494V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
-     "price": 20900,
+     "price": 20999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/55-inch-4k-uhd-qled-smart-tv-with-built-in-receiver-h55s80gux-black/N70379494V/p/"
@@ -10249,23 +10249,23 @@
    ],
    "spec": "سمارت • دقة 4K",
    "verdict": "buy",
-   "verdict_reason": "نزل من 20,999 لـ 20,900 — وفّرت 99 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 20,999 جنيه وباقي قطعة واحدة"
   },
   {
    "category": "screens",
-   "drop": false,
+   "drop": true,
    "id": "haier-55inch-h55k85gux-4k-2",
    "image": "https://f.nooncdn.com/p/pzsku/Z41DAD66B6A0113FC4B40Z/45/_/1791382383/332d0ff6-bf0c-4940-bec5-68df4f661f68.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "هاير 55 بوصة 4K UHD — H55K85GUX (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/haier-55-inch-4k-uhd-smart-google-tv-dolby-audio-hdr-10-gaming-memc-processor-2-32gb-ram-rom-variable-refresh-rate-auto-low-latency-mode-premium-bezel-less-design-h55k85gux-black-2026-new-launch-h55k85gux-black/N71695500V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
-     "old_price": 23000,
-     "price": 20421,
+     "last_checked": "2026-12-17",
+     "old_price": null,
+     "price": 20399,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/haier-55-inch-4k-uhd-smart-google-tv-dolby-audio-hdr-10-gaming-memc-processor-2-32gb-ram-rom-variable-refresh-rate-auto-low-latency-mode-premium-bezel-less-design-h55k85gux-black-2026-new-launch-h55k85gux-black/N71695500V/p/"
@@ -10273,21 +10273,21 @@
    ],
    "spec": "سمارت • نظام Google TV • دقة 4K • HDR",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 20,421 جنيه."
+   "verdict_reason": "نزل من 20,421 لـ 20,399 — وفّرت 22 جنيه"
   },
   {
    "category": "screens",
    "drop": false,
    "id": "haier-55inch-h55s80fux-4k",
    "image": "https://f.nooncdn.com/p/pzsku/ZAA3DF53F105155C0BB9FZ/45/_/1779199159/3acba183-c6d6-473a-990e-0f373435e4e3.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "هاير 55 بوصة QLED 4K — H55S80FUX",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-4k-uhd-qled-smart-tv-with-built-in-receiver-h55s80fux-black/N70211219V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
      "price": 22999,
      "stale": false,
@@ -10304,14 +10304,14 @@
    "drop": false,
    "id": "haier-55inch-h55s90eu-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z29E6F398B5E5E3981363Z/45/_/1779199524/6bfee2bf-eda8-4f96-9d63-2f4e1029f709.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "هاير 55 بوصة QLED 4K — H55S90EU",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/haier-55-inch-4k-uhd-smart-qled-tv-with-built-in-receiver-h55s90eu-black/N70125696V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "price": 29999.0,
      "stale": true,
      "store": "noon",
@@ -10327,14 +10327,14 @@
    "drop": false,
    "id": "toshiba-fridge-gr-rt468we-pmn-57-338l",
    "image": "https://f.nooncdn.com/p/pzsku/Z47DB9D585B7B2E6C2FFBZ/45/_/1779706688/be3255d9-f632-4a83-9a5b-a7ee1908d000.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "ثلاجة توشيبا 338 لتر — GR-RT468WE-PMN(57) — إنفرتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/toshiba-refrigerator-gr-rt468we-pmn-57-origin-inverter-tropical-cooling-zone-temperature-control-pure-bio-filter-humidity-control-338-liter-stray-silver-stainless-1000-kw-gr-rt468we-pmn-57-silver/N70222016V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
      "price": 19899,
      "stale": false,
