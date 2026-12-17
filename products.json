@@ -8185,14 +8185,14 @@
    "drop": true,
    "id": "honor-x7e-4g-6gb-128gb-orange",
    "image": "https://f.nooncdn.com/p/pzsku/Z2C6F892E907FFC0BE474Z/45/_/1784101266/26e39960-6947-4aad-b0de-dc9a93803e20.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "هونر X7e (4G) — 6 جيجا رام + 128 جيجا — برتقالي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x7e-dual-sim-4g-sunrise-orange-6gb-ram-128gb-middle-east-version/N70372357V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 14499,
      "price": 12174,
      "stale": false,
@@ -8209,14 +8209,14 @@
    "drop": false,
    "id": "honor-x7d-4g-8gb-256gb-gold",
    "image": "https://f.nooncdn.com/p/pzsku/Z8B22971D8EAECA21FA66Z/45/_/1780572344/a87d83ab-47c0-4307-b105-8349381696e1.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "هونر X7d (4G) — 8 جيجا رام + 256 جيجا — ذهبي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-dessert-gold-middle-east-version/N70211445V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
      "price": 15199,
      "stale": false,
@@ -8230,19 +8230,19 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "honor-x8d-4g-8gb-256gb-gray",
    "image": "https://f.nooncdn.com/p/pzsku/Z7B7A6DB8EB5CA6EAC737Z/45/_/1780572394/78a503a3-fa7f-47dd-861c-29cb05de046a.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "هونر X8d (4G) — 8 جيجا رام + 256 جيجا — رمادي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
-     "price": 19999,
+     "price": 19056,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/"
@@ -8250,23 +8250,23 @@
    ],
    "spec": "شريحتين • 4G • رمادي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 19,999 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 19,056 جنيه — السعر نازل، اشتري دلوقتي"
   },
   {
    "category": "phones",
    "drop": false,
    "id": "honor-x9d-5g-12gb-256gb-gold",
    "image": "https://f.nooncdn.com/p/pzsku/Z610166C49F5CF4E1CF2EZ/45/_/1780572524/2ac468b3-6977-4b78-b632-7ed59fad74da.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "هونر X9d (5G) — 12 جيجا رام + 256 جيجا — ذهبي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x9d-5g-dual-sim-12gb-ram-256gb-sunrise-gold-middle-east-version/N70245191V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
-     "price": 25151.7,
+     "price": 25151.75,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x9d-5g-dual-sim-12gb-ram-256gb-sunrise-gold-middle-east-version/N70245191V/p/"
@@ -8274,23 +8274,23 @@
    ],
    "spec": "شريحتين • 5G • ذهبي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 25,151.7 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 25,151.75 جنيه"
   },
   {
    "category": "phones",
    "drop": false,
    "id": "honor-x9e-pro-5g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z67E491FE8EBC43FBD713Z/45/_/1792509135/f623dd04-087c-4d81-9a7c-b82666eceb93.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "هونر X9e برو (5G) — 8 جيجا رام + 256 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8gb-ram-256gb-midnight-black-with-free-honor-earbuds-e6i-color-of-gift-may-vary-middle-east-version/N72566365V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 29999,
-     "price": 27000,
+     "price": 27067.55,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8gb-ram-256gb-midnight-black-with-free-honor-earbuds-e6i-color-of-gift-may-vary-middle-east-version/N72566365V/p/"
@@ -8298,21 +8298,21 @@
    ],
    "spec": "شريحتين • 5G • أسود",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 27,000 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 27,067.55 جنيه"
   },
   {
    "category": "phones",
    "drop": false,
    "id": "honor-600-5g-12gb-256gb-white",
    "image": "https://f.nooncdn.com/p/pzsku/Z1E4C28CD479D9C25E8C0Z/45/_/1780572885/d5484da1-f109-41aa-962e-f696b5592e98.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "هونر 600 (5G) — 12 جيجا رام + 256 جيجا — أبيض ذهبي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/600-5g-dual-sim-12gb-ram-256gb-golden-white-middle-east-version/N70350066V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
      "price": 34675.1,
      "stale": false,
