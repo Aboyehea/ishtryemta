@@ -2909,7 +2909,7 @@
      "affiliate_url": "https://jmia.io/7nx6iyx",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 15000,
      "price": 9445,
      "stale": false,
@@ -2920,9 +2920,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/kenwood-homebake-khh01-000si-1400w-5l-silver-mixer-stand-5-2-l-1400-w-khh01-000si-silver/N70111910V/p/?o=e6e8c978699d61ab&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
-     "price": 8139.05,
+     "price": 8139.1,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/kenwood-homebake-khh01-000si-1400w-5l-silver-mixer-stand-5-2-l-1400-w-khh01-000si-silver/N70111910V/p/?o=e6e8c978699d61ab"
@@ -2930,7 +2930,7 @@
    ],
    "spec": "1000 وات • وعاء ستانلس • خلط كوكبي • مضرب + خفاقة + خطاف عجين • سرعات متعددة • فضي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 8,139.05 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 8,139.1 جنيه"
   },
   {
    "category": "kitchen",
@@ -2955,7 +2955,7 @@
      "affiliate_url": "https://www.noon.com:443/egypt-en/essential-air-fryer-with-rapid-air-technology-4-1-l-1400-w-hd9200-91-90-black/N53270133A/p/?o=a5beb27ee81375eb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
      "price": 6359,
      "stale": false,
@@ -2980,7 +2980,7 @@
      "affiliate_url": "https://jmia.io/FZoUJpK",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 6499,
      "price": 5349,
      "stale": false,
@@ -2991,7 +2991,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/oil-less-fryer-easy-fry-max-mechanical-5-l-1550-w-ey2418eg-black/N70305334V/p/?o=fc1e9ce5c8c1d0ac&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 5899,
      "price": 5249,
      "stale": false,
@@ -3016,7 +3016,7 @@
      "affiliate_url": "https://jmia.io/VUgC2Kv",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 4899,
      "price": 4653.56,
      "stale": false,
@@ -3027,7 +3027,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-50-liters-rubis-pro-50-v-eg-1-white/N70154614V/p/?o=d38adddfd413169d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
      "price": 3998.95,
      "stale": false,
@@ -3041,7 +3041,7 @@
   },
   {
    "category": "heaters",
-   "drop": true,
+   "drop": false,
    "id": "ariston-heater-speed-evo-10ng-gas",
    "image": "https://f.nooncdn.com/p/pzsku/Z6D63F0B866CB0BE71443Z/45/_/1779791407/10035618-81c7-4c72-9c20-7c77e9fed7b8.jpg?width=800",
    "last_checked": "2026-12-16",
@@ -3051,7 +3051,7 @@
     {
      "affiliate_url": "https://jmia.io/70nrGeQ",
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 10000,
      "price": 6499,
      "stale": false,
@@ -3062,9 +3062,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-with-adaptor-speed-evo-10-l-ng-adpt-white/N70249482V/p/?o=ae49bd8e43f24bfe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
-     "price": 5900,
+     "price": 5909.9,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-with-adaptor-speed-evo-10-l-ng-adpt-white/N70249482V/p/?o=ae49bd8e43f24bfe"
@@ -3072,7 +3072,7 @@
    ],
    "spec": "10 لتر • غاز طبيعي • مع أدابتور • تصميم مدمج • أبيض",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 5,900 جنيه — نزل من 5,909.9، وفّرت 9.9 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 5,909.9 جنيه"
   },
   {
    "category": "heaters",
