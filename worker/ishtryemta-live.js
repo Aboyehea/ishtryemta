@@ -35,7 +35,7 @@ function withNoonUtm(url) {
 // secret (never in this file); the public key is public by design and is
 // embedded in the site JS too.
 const VAPID_PUBLIC_KEY = 'BMnbDJLpxGorD4jcATEuzUU92Ijes1KIDuwKvs7KHdfVg2jlh4R5LPnBut7MfGmGhIU1YsS9XNXuIF3Xd2rw_QM';
-const VAPID_SUBJECT = 'mailto:pubgtrawry123@gmail.com';
+const VAPID_SUBJECT = 'https://aboyehea.github.io/ishtryemta/';
 
 function b64urlEncode(buf) {
   const bytes = buf instanceof Uint8Array ? buf : new Uint8Array(buf);
@@ -999,8 +999,13 @@ export default {
       return json({ ok: true, stored: productIds.length + interests.length });
     }
 
-    // GET /subs — debug listing: counts + hosts only, never endpoints/keys.
+    // GET /subs — owner-only listing: counts + hosts only, never endpoints or
+    // keys. Requires the same bearer token as /notify, so subscriber metadata
+    // is not readable by anyone who finds the worker URL. Signups are not
+    // affected: they go through POST /subscribe below.
     if (u.pathname === '/subs' && request.method === 'GET') {
+      const subsAuth = (request.headers.get('Authorization') || '').replace(/^Bearer\s+/i, '');
+      if (!env.NOTIFY_TOKEN || subsAuth !== env.NOTIFY_TOKEN) return json({ error: 'unauthorized' }, 401);
       if (!env.PUSH_SUBS) return json({ error: 'PUSH_SUBS KV not bound' }, 500);
       const listed = await env.PUSH_SUBS.list({ prefix: 'sub:', limit: 1000 });
       const subs = [];
