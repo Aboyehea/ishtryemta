@@ -15383,7 +15383,7 @@
   },
   {
    "category": "gaming",
-   "drop": true,
+   "drop": false,
    "id": "xbox-360-wired-controller-for-microsoft-xbox-360",
    "image": "https://f.nooncdn.com/p/pzsku/ZE2531BD7E6530FEED42FZ/45/_/1779704517/3ba00297-ab95-451c-87d3-363949c25dd0.jpg",
    "last_checked": "2026-12-16",
@@ -15393,9 +15393,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/xbox-360-wired-controller-for-microsoft-xbox-360-game-controller-with-dual-vibration-turbo-for-xbox-360-360-slim-and-pc-windows-7-8-10/N14714573A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 1000,
-     "price": 417.6,
+     "price": 435,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/xbox-360-wired-controller-for-microsoft-xbox-360-game-controller-with-dual-vibration-turbo-for-xbox-360-360-slim-and-pc-windows-7-8-10/N14714573A/p/"
@@ -15403,7 +15403,7 @@
    ],
    "spec": "ذراع تحكم سلكي • اهتزاز مزدوج وتوربو • إكس بوكس 360 وPC",
    "verdict": "buy",
-   "verdict_reason": "نزل من 435 لـ 417.6 — وفّرت 17.4 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 435 جنيه"
   },
   {
    "category": "gaming",
@@ -15440,7 +15440,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/k1-kaleid-wired-controller-for-xbox-series-x-s-xbox-one-windows-10-11-steam-plug-and-play-gaming-gamepad-transparent-video-game-controller-with-hall-effect-joysticks-hall-trigger/N70097965V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
      "price": 2190,
      "stale": false,
@@ -15454,7 +15454,7 @@
   },
   {
    "category": "gaming",
-   "drop": true,
+   "drop": false,
    "id": "k1-kaleid-flux-enhanced-wired-controller-for-xbox",
    "image": "https://f.nooncdn.com/p/pzsku/ZACCF052CDDA81038BDF8Z/45/_/1777376161/098bd913-02e4-4d06-bc49-20047b6a0c7e.jpg",
    "last_checked": "2026-12-16",
@@ -15464,17 +15464,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/k1-kaleid-flux-enhanced-wired-controller-for-xbox-rgb-lighting-and-hall-effect-joystick-compatible-with-xbox-series-x-s-xbox-one-windows-10-11-pc/N70098161V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
-     "old_price": 2399,
-     "price": 2190,
+     "last_checked": "2026-12-17",
+     "old_price": null,
+     "price": 2399,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/k1-kaleid-flux-enhanced-wired-controller-for-xbox-rgb-lighting-and-hall-effect-joystick-compatible-with-xbox-series-x-s-xbox-one-windows-10-11-pc/N70098161V/p/"
     }
    ],
    "spec": "ذراع تحكم سلكي • إضاءة RGB • عصا هول إفكت • إكس بوكس وPC",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 2,199 لـ 2,190 — وفّرت 9 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 2,190 لـ 2,399 — استنى نزول"
   },
   {
    "category": "gaming",
@@ -15488,7 +15488,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/g7-se-wired-controller-for-xbox-series-x-s-xbox-one-windows-10-11-plug-and-play-gaming-gamepad-with-hall-effect-joysticks-hall-trigger-3-5-mm-audio-jack/N70063316V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 3200,
      "price": 2176.09,
      "stale": false,
@@ -15499,7 +15499,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/g7-se-wired-controller-for-xbox-series-x-s-xbox-one-windows-10-11-plug-and-play-gaming-gamepad-with-hall-effect-joysticks-hall-trigger-3-5mm-audio-jack/N70136389V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
      "price": 2389,
      "stale": false,
@@ -15523,7 +15523,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/xbox-wireless-controller-for-xbox-series-x-s-xbox-one-windows10-android-and-ios-velocity-green/N53399907A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
      "price": 4605,
      "stale": false,
@@ -21875,7 +21875,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Exynos 1480 • كاميرا 50+8+5 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 24,900 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 24,230 جنيه"
   },
   {
    "category": "phones",
