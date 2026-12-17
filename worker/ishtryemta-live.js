@@ -711,7 +711,7 @@ async function searchAmazon(q, debug) {
       url: 'https://www.amazon.eg/dp/' + asin,
       image: srcM ? srcM[1] : null,
       inStock: true,
-      buyUrl: 'https://www.amazon.eg/dp/' + asin + '?tag=ishtryemta-20',
+      buyUrl: 'https://www.amazon.eg/dp/' + asin + '?tag=ishtryemta-21',
     });
     if (results.length >= 12) break;
   }
