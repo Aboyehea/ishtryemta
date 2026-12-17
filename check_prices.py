@@ -15,6 +15,16 @@ check_prices.py — يفحص أسعار المتجر دوريًا ويحدّث p
    - ممنوع كتابة أي رقم من صفحة قسم/بحث/تحويل: لو الرابط النهائي مش صفحة
      منتج (جوميا من غير .html، نون من غير /p/، أو JSON-LD من نوع ItemList)
      النتيجة redirect_category -> stale=true فقط، من غير لمس السعر.
+   - مطابقة هوية المنتج (إصلاح تدقيق 2026-12-17): السعر لا يُعلَّم طازجًا
+     (stale=false + last_checked) إلا لو الرابط النهائي هو صفحة نفس المنتج:
+     معرّف المنتج في آخر رابط جوميا (الرقم أو mpgXXXX) لازم يطابق المطلوب،
+     وأي تحويل لصفحة قسم/بحث/منتج تاني = stale=true فقط من غير كتابة سعر
+     ولا last_checked. السعر المرئي الرئيسي فقط (جوميا: عنصر -fs24،
+     والمشطوب -lthr) — JSON-LD/OG لا يُكتب منهما سعر أبدًا (تأكيد توفر فقط).
+   - رقم placeholder متكرر: نفس السعر بالضبط لخمسة منتجات مختلفة أو أكتر
+     في نفس التشغيلة (مثال 8,350 لثمانية منتجات 2026-12-17) يُرفض كله
+     ويتعلّم stale فقط، لأنه رقم صفحة عامة مش أسعار منتجات.
+   - لا كتابة فوق الأحدث: صف last_checked بتاعه بعد تاريخ النهاردة لا يُلمس.
    - old_price > 2.5x price أو placeholder مدوّر ضخم (100,000) -> null
      (أمر المالك 2026-12-14: حد 1.8x كان بيحذف مشطوبًا حقيقيًا).
    - أي تغيير >=40% أو سعر <300 لمنتج كان >1000 يترفض (anomaly) ويتعلم
@@ -55,6 +65,9 @@ HISTORY = os.path.join(HERE, "price_history.json")
 REPORT = os.path.join(HERE, "check_report.json")
 
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"}
+# Jumia allows its self-identifying bot UA (robots.txt, <200 req/min) and
+# 403s browser UAs from datacenter IPs — verified live 2026-12-17.
+JUMIA_UA = {"User-Agent": "IshtryemtaBot/1.0"}
 TIMEOUT = 10
 MAX_WORKERS = 8
 TODAY = date.today().isoformat()
@@ -79,21 +92,54 @@ def is_product_url(url):
         return "/dp/" in u
     return True
 
+def _product_token(url):
+    """Identity token of a product URL: Jumia trailing numeric/mpg id,
+    Noon /p/ code, Amazon ASIN. None when the URL carries no identity."""
+    u = (url or "").split("?")[0].rstrip("/").lower()
+    if "jumia." in u:
+        m = re.search(r"-(mpg\d+|\d{6,})\.html$", u)
+        return m.group(1) if m else None
+    if "noon.com" in u:
+        m = re.search(r"/([a-z0-9]+)/p$", u)
+        return m.group(1) if m else None
+    if "amazon." in u:
+        m = re.search(r"/dp/([a-z0-9]{10})", u)
+        return m.group(1) if m else None
+    return None
+
+def identity_matches(requested_url, final_url):
+    """True only when the final URL is the SAME product's page.
+    A category/search/generic redirect, or a different product, is False.
+    When neither URL carries a token, fall back to the product-page shape."""
+    if not is_product_url(final_url):
+        return False
+    want, got = _product_token(requested_url), _product_token(final_url)
+    if want is None or got is None:
+        # Jumia/Noon/Amazon product pages always carry a token; a final
+        # page without one is a generic page, never the product.
+        if any(d in (final_url or "") for d in ("jumia.", "noon.com", "amazon.")):
+            return want is not None and got == want
+        return True
+    return want == got
+
 def fetch_price(url):
     """Returns (status, price, old_price, in_stock).
-    status: ok | blocked | error | no_price | redirect_category"""
-    req = urllib.request.Request(url, headers=UA)
+    status: ok | blocked | error | no_price | redirect_category
+    'ok' means the read matched the destination product page itself;
+    every other status may only mark stale, never write price/date."""
+    headers = JUMIA_UA if "jumia." in (url or "") else UA
+    req = urllib.request.Request(url, headers=headers)
     try:
         with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
             if resp.status != 200:
                 return ("blocked", None, None, None)
             final_url = resp.geturl()
             raw = resp.read()
-    except urllib.error.HTTPError as e:
+    except urllib.error.HTTPError:
         return ("blocked", None, None, None)
     except Exception:
         return ("blocked", None, None, None)
-    if not is_product_url(final_url):
+    if not identity_matches(url, final_url):
         return ("redirect_category", None, None, None)
     try:
         text = raw.decode("utf-8", errors="ignore")
@@ -117,23 +163,29 @@ def _num(v):
 def parse_price(text):
     """Extract (selling price, struck old price or None, in_stock).
 
-    Selling price first from the VISIBLE price block (Jumia .-prc, struck
-    .-old); JSON-LD Product offers / OG only as fallback — JSON-LD can carry
-    a stale/struck figure (proven live 2026-12-14). A category page
-    (JSON-LD ItemList, no Product) yields no price at all: never read a
-    number off a listing page. old_price > 2.5x price, or an impossible
-    round placeholder (e.g. 100,000 against ~45k), becomes None
-    (owner order 2026-12-14; the old 1.8x cap deleted real struck prices)."""
+    VISIBLE selling price only (audit fix 2026-12-17): Jumia main price
+    span (-fs24), struck price (-lthr -fs16). The old .-prc selector only
+    matched empty recommendation cards, so reads silently fell through to
+    JSON-LD, which can carry a stale/struck figure (proven 2026-12-14:
+    JSON-LD 47,147 vs visible 45,245) — JSON-LD/OG now NEVER supply the
+    price, only availability. A category page (JSON-LD ItemList, no
+    Product) yields no price at all. old_price > 2.5x price, or an
+    impossible round placeholder (e.g. 100,000 against ~45k), becomes
+    None (owner order 2026-12-14)."""
     price = old_price = in_stock = None
-    # Visible Jumia price block: .-prc is the selling price, .-old struck.
-    m = re.search(r'class="[^"]*?-?prc[^"]*"[^>]*>([^<]+)<', text)
+    m = re.search(r'class="[^"]*-fs24[^"]*"[^>]*>\s*(?:EGP|جنيه)?\s*([\d,]+(?:\.\d+)?)', text)
     if m:
-        price = _num(re.sub(r"[^\d.,]", "", m.group(1)))
-    m = re.search(r'class="[^"]*?-?old[^"]*"[^>]*>([^<]+)<', text)
+        price = _num(m.group(1))
+    m = re.search(r'class="[^"]*-lthr[^"]*-fs16[^"]*"[^>]*>\s*(?:EGP|جنيه)?\s*([\d,]+(?:\.\d+)?)', text)
     if m:
-        old_price = _num(re.sub(r"[^\d.,]", "", m.group(1)))
-    # JSON-LD: Product only. ItemList = category/search page -> reject.
-    saw_itemlist = False
+        old_price = _num(m.group(1))
+    if price is None:
+        # Non-Jumia visible price blocks (legacy .-prc with real text).
+        m = re.search(r'class="[^"]*?-?prc[^"]*"[^>]*>([^<]+)<', text)
+        if m and re.search(r"\d", m.group(1)):
+            price = _num(re.sub(r"[^\d.,]", "", m.group(1)))
+    # JSON-LD: availability only. ItemList = category/search page.
+    saw_itemlist = saw_product = False
     for m in re.finditer(r'<script[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
                          text, re.S | re.I):
         try:
@@ -144,36 +196,27 @@ def parse_price(text):
         for it in items:
             if not isinstance(it, dict):
                 continue
-            if it.get("@type") == "ItemList":
-                saw_itemlist = True
-            if it.get("@type") == "Product":
-                offers = it.get("offers") or {}
-                if isinstance(offers, list):
-                    offers = offers[0] if offers else {}
-                if price is None and offers.get("price") is not None:
-                    price = _num(offers.get("price"))
-                av = str(offers.get("availability", ""))
-                if "InStock" in av or "instock" in av.lower():
-                    in_stock = True
-                elif "OutOfStock" in av:
-                    in_stock = False
-    if price is None and saw_itemlist:
+            graph = it.get("@graph") if isinstance(it.get("@graph"), list) else [it]
+            for node in graph:
+                if not isinstance(node, dict):
+                    continue
+                if node.get("@type") == "ItemList":
+                    saw_itemlist = True
+                if node.get("@type") == "Product":
+                    saw_product = True
+                    offers = node.get("offers") or {}
+                    if isinstance(offers, list):
+                        offers = offers[0] if offers else {}
+                    av = str(offers.get("availability", ""))
+                    if "InStock" in av:
+                        in_stock = True
+                    elif "OutOfStock" in av:
+                        in_stock = False
+    if saw_itemlist and not saw_product:
         return None, None, None  # category page: no number may be read
-    if price is None:
-        m = re.search(r'<meta[^>]*property=["\']product:price:amount["\'][^>]*content=["\']([\d.,]+)["\']',
-                      text, re.I)
-        if not m:
-            m = re.search(r'<meta[^>]*content=["\']([\d.,]+)["\'][^>]*property=["\']product:price:amount["\']',
-                          text, re.I)
-        if m:
-            price = _num(m.group(1))
     if price is not None and in_stock is None:
         in_stock = not re.search(r'out of stock|غير متوفر|نفدت الكمية', text, re.I)
     if old_price is not None and price is not None:
-        # Owner order 2026-12-14: allow a real struck price up to 2.5x the
-        # selling price; reject only above that, plus impossible round
-        # placeholders (a huge exactly-round figure, e.g. 100,000 against
-        # ~45k, stays rejected even though it is under 2.5x).
         placeholder = (old_price >= 100000 and old_price % 10000 == 0
                        and old_price >= 1.8 * price)
         if old_price <= price or old_price > 2.5 * price or placeholder:
@@ -191,7 +234,8 @@ def anomaly(old, new):
 def is_tracked(r):
     s_ = r.get("store"); aff = r.get("affiliate_url") or ""
     if s_ == "amazon":
-        return False  # unverified until a live check succeeds
+        return False  # tag=ishtryemta-21 button only; Amazon price never
+        # enters lowest/verdict/badge/alerts (owner rule 2026-12-17)
     if s_ == "jumia":
         return aff.startswith("https://jmia.io/")
     if s_ == "noon":
@@ -263,8 +307,31 @@ def main():
                 jobs.append((p, r))
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
         fetched = list(pool.map(lambda jr: (jr[0], jr[1], fetch_price(jr[1]["url"])), jobs))
+    # Repeated-placeholder guard (2026-12-17 audit: 8,350 read for eight
+    # unrelated products off generic pages). The same exact price for >=5
+    # distinct products in one run, differing from the stored price for
+    # most of them, is a generic-page figure, not five real prices:
+    # reject those reads (stale only, no price/date written).
+    from collections import Counter, defaultdict
+    ok_prices = Counter(price for _, _, (st, price, _, _) in fetched
+                        if st == "ok" and price is not None)
+    placeholder_prices = set()
+    for price, count in ok_prices.items():
+        if count >= 5:
+            rows = [(p, r) for p, r, (st, pr, _, _) in fetched
+                    if st == "ok" and pr == price]
+            if len({p["id"] for p, _ in rows}) >= 5 and \
+                    sum(1 for _, r in rows if r.get("price") != price) >= 3:
+                placeholder_prices.add(price)
+    if placeholder_prices:
+        fetched = [(p, r, ("placeholder_repeat", None, None, None)
+                    if st == "ok" and price in placeholder_prices
+                    else (st, price, old_price, in_stock))
+                   for p, r, (st, price, old_price, in_stock) in fetched]
     for p, r, (status, price, old_price, in_stock) in fetched:
         report["checked"] += 1
+        if (r.get("last_checked") or "") > TODAY:
+            continue  # never overwrite a newer check with an older run
         detail = {"product": p["id"], "store": r["store"], "status": status}
         if status == "ok" and in_stock is False:
             # Out of stock: flag it, never write a price for it.
@@ -295,7 +362,8 @@ def main():
             if in_stock is not None:
                 r["in_stock"] = in_stock
             changed_ids.add(p["id"])
-        elif status in ("blocked", "no_price", "redirect_category", "error"):
+        elif status in ("blocked", "no_price", "redirect_category", "error",
+                        "placeholder_repeat"):
             # Failed read: stale=true only — price and last_checked untouched,
             # so the old number never poses as a current price.
             r["stale"] = True
