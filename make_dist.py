@@ -5,7 +5,7 @@ Everything a visitor is allowed to see is copied into dist/. Source files and
 internal data stay out of it:
 
   served      index.html, products/, category/, sitemap.xml, robots.txt,
-              manifest.json, sw.js, share.js, link-search.js, ref-partner.js,
+              manifest.json, sw.js, share.js, ref-partner.js,
               config.json, icons, the Google verification file, products.json
               (the price-alert worker reads it at runtime), the APK the site
               links to.
