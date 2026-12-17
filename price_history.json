@@ -2243,6 +2243,10 @@
   {
    "date": "2026-12-16",
    "lowest": 9700
+  },
+  {
+   "date": "2026-12-17",
+   "lowest": 9700
   }
  ],
  "ariston-andris-electric-water-heater-50-liters": [
@@ -7875,6 +7879,10 @@
   {
    "date": "2026-12-16",
    "lowest": 12900
+  },
+  {
+   "date": "2026-12-17",
+   "lowest": 12900
   }
  ],
  "haier-55inch-h55k85gux-4k": [
@@ -7900,6 +7908,10 @@
   },
   {
    "date": "2026-12-16",
+   "lowest": 18300
+  },
+  {
+   "date": "2026-12-17",
    "lowest": 18300
   }
  ],
@@ -8444,6 +8456,10 @@
   },
   {
    "date": "2026-12-16",
+   "lowest": 19999
+  },
+  {
+   "date": "2026-12-17",
    "lowest": 19999
   }
  ],
@@ -9744,7 +9760,7 @@
  "huawei-nova-y74-4g-8gb-256gb-black": [
   {
    "date": "2026-12-17",
-   "lowest": 12000
+   "lowest": 12990
   }
  ],
  "hulk-dumbbell-set-5kg": [
@@ -11240,7 +11256,7 @@
  "joyroom-jr-w050-magnetic-power-bank-10000mah-ring-holder-black": [
   {
    "date": "2026-12-17",
-   "lowest": 1044
+   "lowest": 1265
   }
  ],
  "joyroom-qp192-star-power-bank-20000mah": [
@@ -12344,6 +12360,10 @@
   },
   {
    "date": "2026-12-16",
+   "lowest": 15777
+  },
+  {
+   "date": "2026-12-17",
    "lowest": 15777
   }
  ],
@@ -18962,7 +18982,7 @@
  "samsung-galaxy-a57-5g-12gb-512gb-awesome-lilac": [
   {
    "date": "2026-12-17",
-   "lowest": 36660
+   "lowest": 40990
   }
  ],
  "samsung-galaxy-buds-core": [
@@ -23326,7 +23346,7 @@
  "xiaomi-redmi-note-17-5g-8gb-256gb-celestial-purple": [
   {
    "date": "2026-12-17",
-   "lowest": 17690
+   "lowest": 17804
   }
  ],
  "xiaomi-redmi-note-17-5g-8gb-256gb-sky-teal": [
