@@ -8149,6 +8149,10 @@
   {
    "date": "2026-12-16",
    "lowest": 34675.05
+  },
+  {
+   "date": "2026-12-17",
+   "lowest": 35355
   }
  ],
  "honor-600-5g-12gb-256gb-white": [
@@ -8197,6 +8201,10 @@
   {
    "date": "2026-12-16",
    "lowest": 28424
+  },
+  {
+   "date": "2026-12-17",
+   "lowest": 27799
   }
  ],
  "honor-600-5g-8gb-256gb-golden-white": [
@@ -8909,12 +8917,20 @@
   {
    "date": "2026-12-16",
    "lowest": 26157.25
+  },
+  {
+   "date": "2026-12-17",
+   "lowest": 26430
   }
  ],
  "honor-x9e-pro-5g-8gb-256gb-reddish-brown": [
   {
    "date": "2026-12-16",
    "lowest": 26000
+  },
+  {
+   "date": "2026-12-17",
+   "lowest": 26430
   }
  ],
  "horizontal-water-heater-rubis-pro-50-h-white": [
@@ -9272,6 +9288,10 @@
  "huawei-nova-16s-pro-12gb-256gb-black": [
   {
    "date": "2026-12-16",
+   "lowest": 42999
+  },
+  {
+   "date": "2026-12-17",
    "lowest": 42999
   }
  ],
@@ -13613,6 +13633,10 @@
   {
    "date": "2026-12-16",
    "lowest": 14999
+  },
+  {
+   "date": "2026-12-17",
+   "lowest": 15999
   }
  ],
  "oppo-a6-4g-8gb-256gb-blue": [
@@ -13921,12 +13945,20 @@
   {
    "date": "2026-12-16",
    "lowest": 39412.5
+  },
+  {
+   "date": "2026-12-17",
+   "lowest": 39999
   }
  ],
  "oppo-reno-15f-5g-12gb-256gb-twilight-blue": [
   {
    "date": "2026-12-16",
    "lowest": 29030
+  },
+  {
+   "date": "2026-12-17",
+   "lowest": 33999
   }
  ],
  "oppo-reno-15f-5g-8gb-256gb-blue": [
@@ -17357,18 +17389,30 @@
   {
    "date": "2026-12-16",
    "lowest": 8599
+  },
+  {
+   "date": "2026-12-17",
+   "lowest": 8740
   }
  ],
  "samsung-galaxy-a07s-4g-4gb-64gb-green": [
   {
    "date": "2026-12-16",
    "lowest": 8599
+  },
+  {
+   "date": "2026-12-17",
+   "lowest": 9078
   }
  ],
  "samsung-galaxy-a07s-4g-4gb-64gb-light-violet": [
   {
    "date": "2026-12-16",
    "lowest": 8599
+  },
+  {
+   "date": "2026-12-17",
+   "lowest": 8740
   }
  ],
  "samsung-galaxy-a08-4g-4gb-128gb-green": [
@@ -17966,6 +18010,10 @@
  "samsung-galaxy-s26-ultra-5g-12gb-256gb-white": [
   {
    "date": "2026-12-16",
+   "lowest": 70315
+  },
+  {
+   "date": "2026-12-17",
    "lowest": 70315
   }
  ],
