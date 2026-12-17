@@ -15098,14 +15098,14 @@
    "drop": false,
    "id": "playstation-portal-remote-player-for-ps5-console",
    "image": "https://f.nooncdn.com/p/pzsku/Z1B8E47D4AB7A5C919F0FZ/45/_/1780466607/9cb590b5-177f-4699-9669-e569632bdfbc.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "جهاز بلايستيشن بورتال ريموت بلاير لجهاز PS5",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-portal-remote-player-for-ps5-console/N53377140A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
      "price": 18999,
      "stale": false,
@@ -15122,14 +15122,14 @@
    "drop": true,
    "id": "playstation-portal-remote-player-playstation-5",
    "image": "https://f.nooncdn.com/p/pzsku/Z381955D66A549CCEA1FDZ/45/_/1780466894/94e3dd0c-de21-4c04-855e-b66367a0a5c3.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "جهاز بلايستيشن بورتال ريموت بلاير — بلايستيشن 5",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-portal-remote-player-playstation-5/N70027754V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 17999,
      "price": 17000,
      "stale": false,
@@ -15143,19 +15143,19 @@
   },
   {
    "category": "gaming",
-   "drop": true,
+   "drop": false,
    "id": "playstation-5-uae-version-console-digital-version",
    "image": "https://f.nooncdn.com/p/pzsku/ZDD017CE798E657838B0AZ/45/_/1780467353/beb024fa-6b15-4202-9ad3-be919286ea44.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "بلايستيشن 5 (نسخة الإمارات) ديجيتال مع ذراع تحكم — موديل 2023",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-digital-version-with-controller-new-model-2023/N70023443V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
-     "price": 51808,
+     "price": 51957.05,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-digital-version-with-controller-new-model-2023/N70023443V/p/"
@@ -15163,23 +15163,23 @@
    ],
    "spec": "جهاز بلايستيشن 5 • نسخة رقمية • مع ذراع تحكم • موديل 2023",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 51,808 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "نون أرخص سعر حالي 51,957 جنيه"
   },
   {
    "category": "gaming",
-   "drop": true,
+   "drop": false,
    "id": "playstation-5-slim-console-international-version",
    "image": "https://f.nooncdn.com/p/pzsku/ZBD978A7CA7F6ADCFD83DZ/45/_/1784203569/cc82c090-636a-4d34-a7b7-b21352110432.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "بلايستيشن 5 سليم (نسخة عالمية) إصدار ديجيتال مع ذراع تحكم",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
-     "price": 50500,
+     "price": 50700,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/"
@@ -15187,21 +15187,21 @@
    ],
    "spec": "جهاز بلايستيشن 5 سليم • إصدار ديجيتال • مع ذراع تحكم",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 50,500 جنيه — نزل من 50,700 جنيه، اشتري دلوقتي"
+   "verdict_reason": "نون أرخص سعر حالي 50,700 جنيه"
   },
   {
    "category": "gaming",
    "drop": false,
    "id": "playstation-5-uae-version-console-disc-version",
    "image": "https://f.nooncdn.com/p/pzsku/ZC5A84B518509B7D5726CZ/45/_/1780466889/b8f0a7ef-8fb7-4820-8e21-1bdb00b959fb.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "بلايستيشن 5 (نسخة الإمارات) مع مشغل أقراص وذراع تحكم — موديل 2023",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-disc-version-with-controller-new-model-2023/N70023437V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
      "price": 55000,
      "stale": false,
@@ -15218,14 +15218,14 @@
    "drop": false,
    "id": "playstation-5-disc-version-slim-console-with",
    "image": "https://f.nooncdn.com/p/pzsku/ZD18189D7AC45F5C2EE54Z/45/_/1780466819/7b46575e-f66a-4147-bcd7-0dc9bf21df1a.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "بلايستيشن 5 سليم مع مشغل أقراص وذراع تحكم (نسخة الإمارات)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-disc-version-slim-console-with-controller-uae-version/N70022611V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
      "price": 55000,
      "stale": false,
