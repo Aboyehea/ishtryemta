@@ -1,7 +1,3 @@
 dist/
-# Internal files: they stay on the machine that generates them and must never
-# be published from a public repo. affiliate-data.json is written by the
-# affiliate pipeline (it used to carry the owner's personal email);
-# team-status.json is the internal team sheet.
-affiliate-data.json
+# Internal team sheet: nothing reads it, so it stays off the public repo.
 team-status.json
