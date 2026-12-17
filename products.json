@@ -10650,38 +10650,38 @@
    "drop": false,
    "id": "fresh-washer-7kg",
    "image": "https://f.nooncdn.com/p/pzsku/ZB44EEDB88A8B2ADD848FZ/45/_/1787760627/7c20c29a-1f36-4220-aec7-829a78d412a8.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "غسالة فريش 7 كجم — 1200 لفة",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/fresh-fully-automatic-front-loading-washing-machine-7-kg-capacity-1200-rpm-inverter-silver/ZB44EEDB88A8B2ADD848FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-16",
+     "in_stock": false,
+     "last_checked": "2026-12-17",
      "old_price": 18000,
      "price": 15499,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/fresh-fully-automatic-front-loading-washing-machine-7-kg-capacity-1200-rpm-inverter-silver/ZB44EEDB88A8B2ADD848FZ/p/"
     }
    ],
    "spec": "7 كجم • 1200 لفة/دقيقة • إنفرتر",
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 15,499 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "big",
    "drop": false,
    "id": "fresh-washer-8kg",
    "image": "https://f.nooncdn.com/p/pzsku/Z7E1478AB3315069EFE1BZ/45/_/1777998897/93a92c79-fe91-4003-8a6f-9944d4040bd3.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "غسالة فريش 8 كجم — 1200 لفة",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/fresh-fully-automatic-washing-machine-8-kg-1200-rpm-inverter-motor-digital-display-steam-wash-dark-silver/Z7E1478AB3315069EFE1BZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 22000,
      "price": 16999,
      "stale": false,
@@ -10698,16 +10698,16 @@
    "drop": false,
    "id": "toshiba-washer-tw-t21bu95uweg-8-5kg",
    "image": "https://f.nooncdn.com/p/pzsku/ZE60EC8D2462562B14950Z/45/_/1779706161/81f0ede6-6cca-44cc-9605-b76d52e96643.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "غسالة توشيبا تحميل أمامي 8.5 كجم — TW-T21BU95UWEG",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/toshiba-front-load-washing-machine-great-waves-ufb-steam-origin-inverter-aroma-wifi-drum-clean-anti-bacterial-gasket-8-5-kg-10-8-kw-tw-t21bu95uweg-mg-morandy-grey/N70182501V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
-     "price": 19142.7,
+     "price": 19128.6,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/toshiba-front-load-washing-machine-great-waves-ufb-steam-origin-inverter-aroma-wifi-drum-clean-anti-bacterial-gasket-8-5-kg-10-8-kw-tw-t21bu95uweg-mg-morandy-grey/N70182501V/p/"
@@ -10715,21 +10715,21 @@
    ],
    "spec": "تحميل أمامي • 8.5 كجم • إنفرتر • بخار • واي فاي",
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 18,099 لـ 19,142.70 جنيه على نون — استنى نزول."
+   "verdict_reason": "السعر طلع من 18,099 لـ 19,128.60 جنيه على نون — استنى نزول."
   },
   {
    "category": "big",
    "drop": false,
    "id": "toshiba-washer-tw-bk90gf4eg-8kg",
    "image": "https://f.nooncdn.com/p/pzsku/ZF0ED1AF8E21D9E733564Z/45/_/1779704391/e6cfff6d-695c-4ece-b2d0-9925ad8da12d.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "غسالة توشيبا تحميل أمامي 8 كجم — TW-BK90GF4EG",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/front-load-automatic-washing-machine-inverter-motor-morandi-8-kg-tw-bk90gf4eg-mk-morandy-grey/N70024375V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": 22599,
      "price": 19819,
      "stale": false,
@@ -10746,14 +10746,14 @@
    "drop": false,
    "id": "toshiba-washer-tw-bk100gf4eg-9kg",
    "image": "https://f.nooncdn.com/p/pzsku/ZC41AFAD4C7A484B7C45AZ/45/_/1779704366/6c9886df-ac62-4948-bdec-e418a3a87eaf.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "غسالة توشيبا 9 كجم — TW-BK100GF4EG",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/toshiba-washing-machine-ultra-fine-bubbles-inverter-steam-smart-control-wifi-automatic-9-kg-tw-bk100gf4eg-mk-morandy-grey/N70018234V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-17",
      "old_price": null,
      "price": 22899,
      "stale": false,
@@ -10770,16 +10770,16 @@
    "drop": false,
    "id": "lg-washer-f4y2tyg6x-8kg",
    "image": "https://f.nooncdn.com/p/pzsku/Z9976C9329852147A6DA2Z/45/_/1780306570/7713a534-e659-4872-9f2c-6d1790f3ccf8.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "name": "غسالة إل جي تحميل أمامي 8 كجم — F4Y2TYG6X",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/lg-front-loading-wifi-inverter-washing-machine-8kg-onyx-black-f4y2tyg6x-8-kg-f4y2tyg6x-black/N70251510V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
-     "old_price": 25000,
-     "price": 21999,
+     "last_checked": "2026-12-17",
+     "old_price": null,
+     "price": 22199,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/lg-front-loading-wifi-inverter-washing-machine-8kg-onyx-black-f4y2tyg6x-8-kg-f4y2tyg6x-black/N70251510V/p/"
@@ -10787,7 +10787,7 @@
    ],
    "spec": "تحميل أمامي • 8 كجم • إنفرتر • واي فاي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 21,999 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 22,199 جنيه وباقي قطعة واحدة"
   },
   {
    "category": "big",
@@ -22799,7 +22799,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-note-dual-sim-sky-teal-8gb-ram-256gb-5g-middle-east-version/N72965092V/p/?o=db10fd6b5e80674b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "old_price": null,
@@ -22811,7 +22810,7 @@
    ],
    "spec": "شاشة 6.99 بوصة AMOLED 120Hz • معالج Snapdragon 4 Gen 4 • كاميرا 50 ميجابكسل • بطارية 7700 مللي أمبير شحن 45 وات • مقاومة IP65 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي متتبَّع 17,804 جنيه — أقل من سعره المشطوب 21,364.8 جنيه، فاشتري دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 17,748.2 جنيه"
   },
   {
    "category": "phones",
@@ -22834,7 +22833,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-s26-ultra-dual-sim-white-12gb-ram-256gb-5g-middle-east-version/N70283857V/p/?o=cee26c731e93ac3e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "old_price": null,
@@ -22869,7 +22867,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a07s-dual-sim-black-4gb-ram-64gb-4g-middle-east-version/N72162753V/p/?o=bbb9d40b30ec263c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "old_price": 10749,
@@ -22881,7 +22878,7 @@
    ],
    "spec": "شاشة 6.7 بوصة PLS LCD 90Hz • معالج Helio G99+ • كاميرا 50 ميجابكسل • بطارية 5000 مللي أمبير شحن 25 وات • مقاومة IP54 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي متتبَّع 8,740 جنيه — أقل من سعره المشطوب 12,000 جنيه، فاشتري دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 8,599 جنيه"
   },
   {
    "category": "phones",
@@ -22904,7 +22901,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a07s-dual-sim-green-4gb-ram-64gb-4g-middle-east-version/N71466756V/p/?o=c2352f4efec9ffcb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "old_price": 10749,
@@ -22916,7 +22912,7 @@
    ],
    "spec": "شاشة 6.7 بوصة PLS LCD 90Hz • معالج Helio G99+ • كاميرا 50 ميجابكسل • بطارية 5000 مللي أمبير شحن 25 وات • مقاومة IP54 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي متتبَّع 9,078 جنيه — أقل من سعره المشطوب 10,893.6 جنيه، فاشتري دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 8,599 جنيه"
   },
   {
    "category": "phones",
@@ -22939,7 +22935,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a07s-dual-sim-light-violet-4gb-ram-64gb-4g-middle-east-version/N71466755V/p/?o=aa0139537def8f8a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "old_price": 10749,
@@ -22951,7 +22946,7 @@
    ],
    "spec": "شاشة 6.7 بوصة PLS LCD 90Hz • معالج Helio G99+ • كاميرا 50 ميجابكسل • بطارية 5000 مللي أمبير شحن 25 وات • مقاومة IP54 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي متتبَّع 8,740 جنيه — أقل من سعره المشطوب 12,000 جنيه، فاشتري دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 8,599 جنيه"
   },
   {
    "category": "phones",
@@ -22974,7 +22969,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8-gb-ram-256gb-deep-purple-middle-east-version/N70861360V/p/?o=c63c1f3f8b1fb3b0&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "old_price": null,
@@ -22986,7 +22980,7 @@
    ],
    "spec": "شاشة 6.8 بوصة AMOLED 120Hz • معالج Snapdragon 6 Gen 5 • كاميرا 108 ميجابكسل OIS • بطارية 11000 مللي أمبير شحن 80 وات • مقاومة IP68/IP69K • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي متتبَّع 26,430 جنيه — أقل من سعره المشطوب 30,000 جنيه، فاشتري دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 26,033.85 جنيه"
   },
   {
    "category": "phones",
@@ -23009,7 +23003,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8-gb-ram-256gb-reddish-brown-middle-east-version/N70861362V/p/?o=d3a721d51177dcbb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "old_price": null,
@@ -23021,7 +23014,7 @@
    ],
    "spec": "شاشة 6.8 بوصة AMOLED 120Hz • معالج Snapdragon 6 Gen 5 • كاميرا 108 ميجابكسل OIS • بطارية 11000 مللي أمبير شحن 80 وات • مقاومة IP68/IP69K • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي متتبَّع 26,430 جنيه — أقل من سعره المشطوب 30,000 جنيه، فاشتري دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 26,000 جنيه"
   },
   {
    "category": "phones",
@@ -23044,7 +23037,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/a6-dual-sim-6gb-ram-128gb-sapphire-blue-4g-middle-east-version/N70289971V/p/?o=d57e9ebe1c28b86a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "old_price": null,
@@ -23056,7 +23048,7 @@
    ],
    "spec": "شاشة 6.75 بوصة IPS LCD 120Hz • معالج Snapdragon 685 • كاميرا 50+2 ميجابكسل • بطارية 7000 مللي أمبير شحن 45 وات • مقاومة IP69 • أندرويد 15",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي متتبَّع 15,999 جنيه، فاشتري دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 14,999 جنيه"
   },
   {
    "category": "phones",
@@ -23079,7 +23071,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-black-middle-east-version/N70350080V/p/?o=a54aaf12ed05d36a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "old_price": 31499,
@@ -23114,7 +23105,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/600-5g-dual-sim-12gb-ram-256gb-black-middle-east-version/N70350070V/p/?o=bab31cbf9f33fffe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "old_price": null,
@@ -23126,7 +23116,7 @@
    ],
    "spec": "شاشة 6.57 بوصة AMOLED 120Hz • معالج Snapdragon 7 Gen 4 • كاميرا 200+12 ميجابكسل OIS • بطارية 7000 مللي أمبير شحن 80 وات • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نزل سعر جوميا من 36,000 لـ 35,355 جنيه — أرخص سعر حالي متتبَّع، فاشتري دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 34,288.2 جنيه"
   },
   {
    "category": "phones",
@@ -23149,7 +23139,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/nova-16s-pro-dual-sim-smartphone-black-12gb-ram-256gb-middle-east-version/N70652283V/p/?o=f6bb74ce8e4219ce&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "old_price": 60699,
@@ -23184,7 +23173,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/reno-15-dual-sim-aurora-white-12gb-ram-512gb-5g-middle-east-version/N70275517V/p/?o=d84d363a20d3b19d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "old_price": null,
@@ -23196,7 +23184,7 @@
    ],
    "spec": "شاشة 6.59 بوصة AMOLED 120Hz • معالج Snapdragon 7 Gen 4 • كاميرا 50+50+8 ميجابكسل تقريب بصري 3.5x • بطارية 6500 مللي أمبير شحن 80 وات • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي متتبَّع 39,999 جنيه — أقل من سعره المشطوب 42,999 جنيه، فاشتري دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 39,412.75 جنيه"
   },
   {
    "category": "phones",
@@ -23219,7 +23207,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/reno-15f-dual-sim-twilight-blue-12gb-ram-256gb-5g-middle-east-version/N70277519V/p/?o=ef5b315c6db86e5d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "old_price": null,
@@ -23231,7 +23218,7 @@
    ],
    "spec": "شاشة 6.57 بوصة AMOLED 120Hz • معالج Snapdragon 6 Gen 1 • كاميرا 50+8+2 ميجابكسل OIS • بطارية 7000 مللي أمبير شحن 80 وات • مقاومة IP68/IP69 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي متتبَّع 33,999 جنيه — أقل من سعره المشطوب 35,999 جنيه، فاشتري دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 29,030 جنيه"
   },
   {
    "category": "phones",
@@ -23253,7 +23240,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-midnight-black-4gb-ram-64gb-middle-east-version/N70407561V/p/?o=c9ca039632eb9e2d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "old_price": 10499,
@@ -23287,7 +23273,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a57-dual-sim-awesome-lilac-12gb-ram-512gb-5g-middle-east-version/N70320373V/p/?o=ee36aa0fa458959c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "price": 36660,
@@ -23298,7 +23283,7 @@
    ],
    "spec": "شاشة 6.7 بوصة AMOLED • معالج Exynos 1680 • كاميرا 50+13+5 ميجابكسل • بطارية 5000 مللي أمبير • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 40,990 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 36,660 جنيه"
   },
   {
    "category": "phones",
@@ -23320,7 +23305,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-17-dual-sim-celestial-purple-8gb-ram-256gb-5g-middle-east-version/N72965323V/p/?o=bd611ba42e5b295e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "old_price": 21000,
@@ -23332,7 +23316,7 @@
    ],
    "spec": "شاشة 6.99 بوصة AMOLED 120Hz • معالج Snapdragon 4 Gen 4 • كاميرا 50 ميجابكسل • بطارية 7700 مللي أمبير شحن 45 وات • مقاومة IP65 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 17,804 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 17,690 جنيه"
   },
   {
    "category": "phones",
@@ -23354,7 +23338,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a18-dual-sim-4g-black-6gb-ram-128gb-middle-east-version/N72469334V/p/?o=dd8a0b6547dd383a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "old_price": 17099,
@@ -23388,7 +23371,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/spark-50-dual-sim-ink-black-6gb-ram-128gb-4g-middle-east-version/N70384426V/p/?o=ea5f6ca2bfef4a2b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "price": 10350,
@@ -23421,7 +23403,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/nova-y74-dual-sim-smartphone-black-8gb-256gb-middle-east-version/N70400543V/p/?o=dacbe74f1a72077a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "old_price": 14444,
@@ -23433,7 +23414,7 @@
    ],
    "spec": "شاشة 6.67 بوصة • كاميرا 50 ميجابكسل • بطارية 6620 مللي أمبير شحن 40 وات • حماية سقوط SGS",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 12,990 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 12,000 جنيه"
   },
   {
    "category": "power-banks",
@@ -23455,7 +23436,6 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/10000-mah-magnetic-wireless-10000mah-fast-charging-power-bank-20w-pd-fast-charging-15w-wireless-strong-ring-grip-kickstand-feature-3-device-charging-at-once-smart-temp-control-certified-safe-black/N53411591A/p/?o=a43ec2902d40a8cc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "custom_link_todo": true,
      "in_stock": true,
      "last_checked": "2026-12-17",
      "price": 1044,
@@ -23466,7 +23446,7 @@
    ],
    "spec": "سعة 10000 مللي أمبير • شحن مغناطيسي لاسلكي 15 وات وسلكي PD 20 وات • حلقة تثبيت وستاند • شحن 3 أجهزة معًا",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,265 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 1,044 جنيه"
   }
  ]
 }
