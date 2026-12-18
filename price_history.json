@@ -2445,6 +2445,12 @@
    "lowest": 699
   }
  ],
+ "apple-iphone-18-pro-5g-12gb-256gb-glacier": [
+  {
+   "date": "2026-12-18",
+   "lowest": 112999
+  }
+ ],
  "areon-dry-smile-new-car-air-freshener": [
   {
    "date": "2026-12-04",
@@ -7425,6 +7431,10 @@
   {
    "date": "2026-12-05",
    "lowest": 5999
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 5999
   }
  ],
  "fresh-25l-microwave-oven-with-grill-black-model": [
@@ -7791,6 +7801,10 @@
   {
    "date": "2026-12-17",
    "lowest": 4999
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 4999
   }
  ],
  "fresh-microwave-25-digital-silver-fmw-25kc-sw": [
@@ -7824,6 +7838,10 @@
   },
   {
    "date": "2026-12-17",
+   "lowest": 5699
+  },
+  {
+   "date": "2026-12-19",
    "lowest": 5699
   }
  ],
@@ -9961,6 +9979,12 @@
    "lowest": 7960
   }
  ],
+ "honor-play20a-4g-4gb-64gb-light-blue": [
+  {
+   "date": "2026-12-18",
+   "lowest": 7960
+  }
+ ],
  "honor-play20a-4g-4gb-64gb-midnight-black": [
   {
    "date": "2026-12-17",
@@ -10981,6 +11005,12 @@
   {
    "date": "2026-12-18",
    "lowest": 38999
+  }
+ ],
+ "huawei-nova-16s-5g-12gb-256gb-starry-black": [
+  {
+   "date": "2026-12-18",
+   "lowest": 30899
   }
  ],
  "huawei-nova-16s-pro-12gb-256gb-black": [
@@ -15431,6 +15461,10 @@
   {
    "date": "2026-12-17",
    "lowest": 3870.4
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 3799
   }
  ],
  "microwave-mechanical-25l-solo-silver-fmw-25": [
@@ -22241,6 +22275,10 @@
   {
    "date": "2026-12-17",
    "lowest": 4099
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 4099
   }
  ],
  "sony-dualsense-ps5-white": [
@@ -23391,6 +23429,12 @@
   {
    "date": "2026-12-16",
    "lowest": 7135
+  }
+ ],
+ "tecno-spark-slim-4g-8gb-256gb-cool-black": [
+  {
+   "date": "2026-12-18",
+   "lowest": 14250
   }
  ],
  "tefal-airfryer-ey2418eg-5l": [
@@ -25317,6 +25361,18 @@
    "lowest": 1523
   }
  ],
+ "vivo-y05-4g-4gb-128gb-black": [
+  {
+   "date": "2026-12-18",
+   "lowest": 10450
+  }
+ ],
+ "vivo-y21-5g-4gb-128gb-black": [
+  {
+   "date": "2026-12-18",
+   "lowest": 12980
+  }
+ ],
  "vivo-y31d-4g-8gb-128gb-gold": [
   {
    "date": "2026-12-13",
@@ -26181,6 +26237,18 @@
    "lowest": 5500
   }
  ],
+ "xiaomi-poco-c95-pro-4g-8gb-256gb-blue": [
+  {
+   "date": "2026-12-18",
+   "lowest": 14569.35
+  }
+ ],
+ "xiaomi-redmi-17-4g-6gb-256gb-oak-green": [
+  {
+   "date": "2026-12-18",
+   "lowest": 13360
+  }
+ ],
  "xiaomi-redmi-17-5g-4gb-256gb-black": [
   {
    "date": "2026-12-10",
@@ -26947,54 +27015,6 @@
   {
    "date": "2026-12-15",
    "lowest": 17549
-  }
- ],
- "xiaomi-poco-c95-pro-4g-8gb-256gb-blue": [
-  {
-   "date": "2026-12-18",
-   "lowest": 14569.35
-  }
- ],
- "vivo-y21-5g-4gb-128gb-black": [
-  {
-   "date": "2026-12-18",
-   "lowest": 12980
-  }
- ],
- "huawei-nova-16s-5g-12gb-256gb-starry-black": [
-  {
-   "date": "2026-12-18",
-   "lowest": 30899
-  }
- ],
- "vivo-y05-4g-4gb-128gb-black": [
-  {
-   "date": "2026-12-18",
-   "lowest": 10450
-  }
- ],
- "honor-play20a-4g-4gb-64gb-light-blue": [
-  {
-   "date": "2026-12-18",
-   "lowest": 7960
-  }
- ],
- "xiaomi-redmi-17-4g-6gb-256gb-oak-green": [
-  {
-   "date": "2026-12-18",
-   "lowest": 13360
-  }
- ],
- "tecno-spark-slim-4g-8gb-256gb-cool-black": [
-  {
-   "date": "2026-12-18",
-   "lowest": 14250
-  }
- ],
- "apple-iphone-18-pro-5g-12gb-256gb-glacier": [
-  {
-   "date": "2026-12-18",
-   "lowest": 112999
   }
  ]
 }

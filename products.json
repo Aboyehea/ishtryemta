@@ -12028,40 +12028,41 @@
   },
   {
    "category": "kitchen",
-   "drop": false,
+   "drop": true,
    "id": "microwave-20-l-1200-w-mw20-ja11a-black",
    "image": "https://f.nooncdn.com/p/pnsku/N46938459A/45/_/1766380488/59c797b0-1919-4b20-a572-9b603465f4c3.jpg",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-19",
    "name": "ميكروويف 20 لتر 1200 وات MW20-JA11A — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/microwave-20-l-1200-w-mw20-ja11a-black/N46938459A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-17",
-     "price": 3870.4,
+     "last_checked": "2026-12-19",
+     "price": 3799,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/microwave-20-l-1200-w-mw20-ja11a-black/N46938459A/p/"
+     "url": "https://www.noon.com/egypt-en/microwave-20-l-1200-w-mw20-ja11a-black/N46938459A/p/",
+     "old_price": 5500
     }
    ],
    "spec": "ميكروويف • 20 لتر • 1200 وات • أسود",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 3,870.40 جنيه"
+   "verdict_reason": "نزل من 3,870.40 لـ 3,799 على نون — أرخص سعر حالي، اشتري دلوقتي"
   },
   {
    "category": "kitchen",
    "drop": true,
    "id": "solo-microwave-oven-with-mechanical-dial-controls",
    "image": "https://f.nooncdn.com/p/pzsku/Z19270842B77E4CEBE4D2Z/45/_/1778748095/88930e83-0f0e-4cee-bbbe-63e3c73355ee.jpg",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-19",
    "name": "ميكروويف فريش سولو 20 لتر 700 وات FMW-20MC-B — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/solo-microwave-oven-with-mechanical-dial-controls-and-glass-turntable-20-l-700-w-fmw-20mc-b-black/N46456893A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-17",
+     "last_checked": "2026-12-19",
      "price": 4099,
      "stale": false,
      "store": "noon",
@@ -12077,14 +12078,14 @@
    "drop": false,
    "id": "fresh-mechanical-microwave-25-liter-solo-silver",
    "image": "https://f.nooncdn.com/p/pzsku/ZCC54A0D9EEA2A463B1B3Z/45/_/1786626974/c6ddc682-b10f-40bd-a472-9d5af1ba1c87.jpg",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-19",
    "name": "ميكروويف فريش ميكانيكي 25 لتر سولو FMW-25MC-S — فضي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/fresh-mechanical-microwave-25-liter-solo-silver-fmw-25mc-s/ZCC54A0D9EEA2A463B1B3Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-17",
+     "last_checked": "2026-12-19",
      "old_price": 8150,
      "price": 4999,
      "stale": false,
@@ -12125,14 +12126,14 @@
    "drop": true,
    "id": "fresh-microwave-25-digital-silver-fmw-25kc-sw",
    "image": "https://f.nooncdn.com/p/pzsku/Z080F2F1444B8E6FFD7BCZ/45/1761638638/44a5a44f-8066-41b6-8dc0-f4afd1f55167.jpg",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-19",
    "name": "ميكروويف فريش ديجيتال 25 لتر FMW-25KC-SW — فضي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/fresh-microwave-25-digital-silver-fmw-25kc-sw/Z080F2F1444B8E6FFD7BCZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-17",
+     "last_checked": "2026-12-19",
      "old_price": 6040,
      "price": 5699,
      "stale": false,
@@ -12149,24 +12150,24 @@
    "drop": false,
    "id": "fresh-25l-digital-microwave-with-black-fmw-25kc",
    "image": "https://f.nooncdn.com/p/bdad23d12b615cfc9fc49afc3cb4a4ba|pzsku/ZF45DD9E5ABA2C160ACF4Z/45/1769455769/31e04cab-4233-40ba-8d4a-2aa10da26c44.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-19",
    "name": "ميكروويف فريش ديجيتال 25 لتر FMW-25KC — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/fresh-25l-digital-microwave-with-black-fmw-25kc/ZF45DD9E5ABA2C160ACF4Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-16",
+     "in_stock": true,
+     "last_checked": "2026-12-19",
      "old_price": 9000,
      "price": 5999,
-     "stale": true,
+     "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/fresh-25l-digital-microwave-with-black-fmw-25kc/ZF45DD9E5ABA2C160ACF4Z/p/"
     }
    ],
    "spec": "ميكروويف ديجيتال • 25 لتر • أسود",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "رجع للتوفر على نون — أرخص سعر حالي 5,999 جنيه"
   },
   {
    "category": "kitchen",
