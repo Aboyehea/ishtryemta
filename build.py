@@ -1894,6 +1894,18 @@ __HEADER_JS__
 # the affiliate dashboards report; nothing here is estimated.
 # ---------------------------------------------------------------------------
 def build_partners_page():
+    """Private partner page.
+
+    The maths the owner specified: a partner's share is a percentage of the
+    commission WE earn from that partner's clicks, never a percentage of the
+    product price. A 10,000 EGP product at a 10% commission earns 1,000; a
+    partner on 2% gets 20.
+
+    The commission figure is only ever what the affiliate dashboards report
+    for that partner's subid. When nothing has been reported it stays null and
+    the page says «لسه ما اتبلّغش» instead of showing a zero that would read as
+    "you are owed nothing".
+    """
     try:
         with open(PARTNERS_FILE, encoding="utf-8") as f:
             data = json.load(f)
@@ -1909,25 +1921,50 @@ def build_partners_page():
     updated = data.get("updated") or ""
 
     rows = []
-    tot = {"visits": 0, "clicks": 0, "sales": 0, "commission": 0.0, "due": 0.0}
+    tot = {"visits": 0, "clicks": 0, "sales": 0, "value": 0.0,
+           "commission": 0.0, "due": 0.0, "unreported": 0}
     for p in partners:
         visits = int(p.get("visits") or 0)
         clicks = int(p.get("clicks") or 0)
         sales = int(p.get("sales") or 0)
-        commission = float(p.get("commission_egp") or 0)
+        value = float(p.get("sale_value") or 0)
         share = float(p.get("share_pct") or 0)
+        raw_comm = p.get("commission_egp")
+        reported = isinstance(raw_comm, (int, float))
+        commission = float(raw_comm) if reported else 0.0
         due = commission * share / 100.0
+        source = str(p.get("commission_source") or "")
+
         tot["visits"] += visits
         tot["clicks"] += clicks
         tot["sales"] += sales
+        tot["value"] += value
         tot["commission"] += commission
-        tot["due"] += due
+        if reported:
+            tot["due"] += due
+        else:
+            tot["unreported"] += 1
+
+        if reported:
+            comm_cell = f"{commission:,.0f}"
+            due_cell = f"<b>{due:,.0f}</b>"
+            working = (f"{value:,.0f} جنيه مبيعات ← {commission:,.0f} جنيه عمولتنا "
+                       f"← {share:g}% للشريك = {due:,.0f} جنيه") if value else (
+                       f"{commission:,.0f} جنيه عمولتنا ← {share:g}% للشريك = {due:,.0f} جنيه")
+        else:
+            comm_cell = '<span class="muted">لسه ما اتبلّغش</span>'
+            due_cell = '<span class="muted">—</span>'
+            working = "العمولة لسه ما وصلتش من داشبورد الأفلييت، فمفيش مبلغ مستحق محسوب."
+
         rows.append(
-            "<tr><td><b>%s</b><br><code>%s</code></td><td>%s</td><td>%s</td><td>%s</td>"
-            "<td>%s</td><td>%s%%</td><td><b>%s</b></td></tr>" % (
+            "<tr><td><b>%s</b><br><code>%s</code>%s<br><span class=\"muted\">%s</span></td>"
+            "<td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s%%</td><td>%s</td></tr>" % (
                 html.escape(str(p.get("name") or "")), html.escape(str(p.get("slug") or "")),
-                f"{visits:,}", f"{clicks:,}", f"{sales:,}", f"{commission:,.0f}",
-                (f"{share:g}" if share else "—"), f"{due:,.0f}"))
+                ("<br><span class=\"muted\">" + html.escape(source) + "</span>") if source else "",
+                working,
+                f"{visits:,}", f"{clicks:,}", f"{sales:,}",
+                (f"{value:,.0f}" if value else "—"),
+                comm_cell, (f"{share:g}" if share else "—"), due_cell))
 
     aff_rows = []
     for name, pl in sorted((aff.get("platforms") or {}).items()):
@@ -1940,18 +1977,23 @@ def build_partners_page():
 
     empty = "" if rows else (
         '<p class="muted">مفيش شركاء مسجّلين لحد دلوقتي. ضيف الشريك في '
-        '<code>partners.json</code> (slug + name + share_pct) والأرقام هتظهر هنا.</p>')
+        '<code>partners.json</code> بالحقول: slug, name, share_pct، وبعدها '
+        'sale_value و commission_egp لما الداشبورد يبلّغ عنهم.</p>')
 
     table = ""
     if rows:
         table = (
             '<table><thead><tr><th>الشريك</th><th>زيارات</th><th>نقرات شراء</th>'
-            '<th>مبيعات</th><th>عمولة (جنيه)</th><th>نسبته</th><th>مستحق (جنيه)</th></tr></thead>'
+            '<th>عدد المبيعات</th><th>قيمة المبيعات (جنيه)</th><th>عمولة اشتري إمتى (جنيه)</th>'
+            '<th>نصيب الشريك</th><th>مستحق للشريك (جنيه)</th></tr></thead>'
             '<tbody>' + "".join(rows) +
             '</tbody><tfoot><tr><th>الإجمالي</th><th>%s</th><th>%s</th><th>%s</th>'
-            '<th>%s</th><th></th><th>%s</th></tr></tfoot></table>' % (
+            '<th>%s</th><th>%s</th><th></th><th>%s</th></tr></tfoot></table>' % (
                 f'{tot["visits"]:,}', f'{tot["clicks"]:,}', f'{tot["sales"]:,}',
-                f'{tot["commission"]:,.0f}', f'{tot["due"]:,.0f}'))
+                f'{tot["value"]:,.0f}', f'{tot["commission"]:,.0f}', f'{tot["due"]:,.0f}'))
+        if tot["unreported"]:
+            table += ('<p class="muted">%d شريك لسه العمولة بتاعتهم ما وصلتش من الداشبورد، '
+                      'فمش داخلين في إجمالي المستحق.</p>' % tot["unreported"])
 
     aff_table = ""
     if aff_rows:
@@ -1969,16 +2011,17 @@ def build_partners_page():
 <title>الشركاء | اشتري إمتى</title>
 <style>
 body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;background:#f4f6f9;color:#0a2540;margin:0;padding:24px}
-.wrap{max-width:900px;margin:0 auto}
+.wrap{max-width:1000px;margin:0 auto}
 h1{font-size:1.5rem;margin:0 0 4px}
 h2{font-size:1.1rem;margin:26px 0 8px}
 .muted{color:#54687c;font-size:.9rem}
-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:.92rem}
-th,td{padding:9px 10px;text-align:right;border-bottom:1px solid #d7dee8}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:.9rem}
+th,td{padding:9px 10px;text-align:right;border-bottom:1px solid #d7dee8;vertical-align:top}
 thead th{background:#e9edf3;font-weight:800}
 tfoot th{background:#fdf3d7;font-weight:800}
 code{background:#e9edf3;border-radius:6px;padding:1px 5px;font-size:.85rem;direction:ltr;display:inline-block}
 a{color:#a8740a;font-weight:700}
+.rule{background:#fff;border:1px solid #d7dee8;border-radius:12px;padding:12px 14px;margin:16px 0}
 #gate{max-width:420px;margin:80px auto;text-align:center}
 input{font:inherit;padding:9px 12px;border:1px solid #d7dee8;border-radius:10px;width:100%;box-sizing:border-box}
 button{font:inherit;font-weight:800;margin-top:8px;padding:10px 16px;border:0;border-radius:10px;background:#e8a90c;color:#1a1206;cursor:pointer}
@@ -1996,12 +2039,20 @@ button{font:inherit;font-weight:800;margin-top:8px;padding:10px 16px;border:0;bo
 <div id="content" hidden>
 <h1>شركاء اشتري إمتى</h1>
 <p class="muted">آخر تحديث للأرقام: __UPDATED__</p>
-<p class="muted">الزيارات والنقرات من أحداث Google Analytics: <code>ref_visit</code> لما حد يفتح الموقع من لينك فيه <code>?ref=</code>، و<code>ref_outbound</code> مع كل ضغطة على زرار شراء من لينك بتاعنا (نون أو جوميا). الأحداث دي بتفضل محفوظة في GA4، فمش بتضيع مع الكوكي ولا لما الزائر يغيّر جهاز. المبيعات والعمولة من داشبوردات الأفلييت بس، ومفيش رقم متقدّر هنا.</p>
+
+<div class="rule">
+<p><b>إزاي بنحسب نصيب الشريك:</b> النسبة دايمًا من <b>عمولة اشتري إمتى</b>، مش من سعر المنتج.
+مثال: منتج بـ10,000 جنيه، عمولتنا 10% يعني 1,000 جنيه، وشريك على 2% ياخد 20 جنيه.</p>
+<p class="muted">قيمة المبيعات ← عمولة اشتري إمتى (اللي الداشبورد بيقولها) ← نصيب الشريك = العمولة × النسبة.
+العمولة مصدرها داشبوردات الأفلييت (نون وجوميا) عن طريق معرّف الشريك، ولو ما وصلتش بنكتب «لسه ما اتبلّغش» بدل ما نحسبها تقديري.</p>
+</div>
+
 __EMPTY__
 __TABLE__
 __AFF__
-<h2>من فين تجيب الأرقام</h2>
-<p class="muted">في Google Analytics: Reports &gt; Engagement &gt; Events، دوّر على <code>ref_visit</code> و<code>ref_outbound</code>، واعمل breakdown على الـ parameter <code>ref</code>. صفحة <a href="https://analytics.google.com/" target="_blank" rel="noopener">Google Analytics</a>.</p>
+
+<h2>من فين تجيب الزيارات والنقرات</h2>
+<p class="muted">في Google Analytics: Reports &gt; Engagement &gt; Events، دوّر على <code>ref_visit</code> و<code>ref_outbound</code>، واعمل breakdown على الـ parameter <code>ref</code> (لازم تسجّله Custom dimension الأول من Admin &gt; Custom definitions). صفحة <a href="https://analytics.google.com/" target="_blank" rel="noopener">Google Analytics</a>.</p>
 </div>
 </div>
 <script>

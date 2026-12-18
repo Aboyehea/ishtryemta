@@ -7,16 +7,17 @@
 <title>الشركاء | اشتري إمتى</title>
 <style>
 body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;background:#f4f6f9;color:#0a2540;margin:0;padding:24px}
-.wrap{max-width:900px;margin:0 auto}
+.wrap{max-width:1000px;margin:0 auto}
 h1{font-size:1.5rem;margin:0 0 4px}
 h2{font-size:1.1rem;margin:26px 0 8px}
 .muted{color:#54687c;font-size:.9rem}
-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:.92rem}
-th,td{padding:9px 10px;text-align:right;border-bottom:1px solid #d7dee8}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:.9rem}
+th,td{padding:9px 10px;text-align:right;border-bottom:1px solid #d7dee8;vertical-align:top}
 thead th{background:#e9edf3;font-weight:800}
 tfoot th{background:#fdf3d7;font-weight:800}
 code{background:#e9edf3;border-radius:6px;padding:1px 5px;font-size:.85rem;direction:ltr;display:inline-block}
 a{color:#a8740a;font-weight:700}
+.rule{background:#fff;border:1px solid #d7dee8;border-radius:12px;padding:12px 14px;margin:16px 0}
 #gate{max-width:420px;margin:80px auto;text-align:center}
 input{font:inherit;padding:9px 12px;border:1px solid #d7dee8;border-radius:10px;width:100%;box-sizing:border-box}
 button{font:inherit;font-weight:800;margin-top:8px;padding:10px 16px;border:0;border-radius:10px;background:#e8a90c;color:#1a1206;cursor:pointer}
@@ -34,12 +35,20 @@ button{font:inherit;font-weight:800;margin-top:8px;padding:10px 16px;border:0;bo
 <div id="content" hidden>
 <h1>شركاء اشتري إمتى</h1>
 <p class="muted">آخر تحديث للأرقام: 2026-12-19</p>
-<p class="muted">الزيارات والنقرات من أحداث Google Analytics: <code>ref_visit</code> لما حد يفتح الموقع من لينك فيه <code>?ref=</code>، و<code>ref_outbound</code> مع كل ضغطة على زرار شراء من لينك بتاعنا (نون أو جوميا). الأحداث دي بتفضل محفوظة في GA4، فمش بتضيع مع الكوكي ولا لما الزائر يغيّر جهاز. المبيعات والعمولة من داشبوردات الأفلييت بس، ومفيش رقم متقدّر هنا.</p>
-<p class="muted">مفيش شركاء مسجّلين لحد دلوقتي. ضيف الشريك في <code>partners.json</code> (slug + name + share_pct) والأرقام هتظهر هنا.</p>
+
+<div class="rule">
+<p><b>إزاي بنحسب نصيب الشريك:</b> النسبة دايمًا من <b>عمولة اشتري إمتى</b>، مش من سعر المنتج.
+مثال: منتج بـ10,000 جنيه، عمولتنا 10% يعني 1,000 جنيه، وشريك على 2% ياخد 20 جنيه.</p>
+<p class="muted">قيمة المبيعات ← عمولة اشتري إمتى (اللي الداشبورد بيقولها) ← نصيب الشريك = العمولة × النسبة.
+العمولة مصدرها داشبوردات الأفلييت (نون وجوميا) عن طريق معرّف الشريك، ولو ما وصلتش بنكتب «لسه ما اتبلّغش» بدل ما نحسبها تقديري.</p>
+</div>
+
+<p class="muted">مفيش شركاء مسجّلين لحد دلوقتي. ضيف الشريك في <code>partners.json</code> بالحقول: slug, name, share_pct، وبعدها sale_value و commission_egp لما الداشبورد يبلّغ عنهم.</p>
 
 <h2>أرقام المنصات (من داشبوردات الأفلييت)</h2><table><thead><tr><th>المنصة</th><th>مبيعات</th><th>عمولة (جنيه)</th><th>الحالة</th></tr></thead><tbody><tr><td>Admitad / علي إكسبريس</td><td>0</td><td>0</td><td>متصل</td></tr><tr><td>أمازون</td><td>0</td><td>0</td><td>غير متصل</td></tr><tr><td>جوميا — JForce</td><td>0</td><td>0</td><td>غير متصل</td></tr><tr><td>نون</td><td>0</td><td>0</td><td>غير متصل</td></tr></tbody></table>
-<h2>من فين تجيب الأرقام</h2>
-<p class="muted">في Google Analytics: Reports &gt; Engagement &gt; Events، دوّر على <code>ref_visit</code> و<code>ref_outbound</code>، واعمل breakdown على الـ parameter <code>ref</code>. صفحة <a href="https://analytics.google.com/" target="_blank" rel="noopener">Google Analytics</a>.</p>
+
+<h2>من فين تجيب الزيارات والنقرات</h2>
+<p class="muted">في Google Analytics: Reports &gt; Engagement &gt; Events، دوّر على <code>ref_visit</code> و<code>ref_outbound</code>، واعمل breakdown على الـ parameter <code>ref</code> (لازم تسجّله Custom dimension الأول من Admin &gt; Custom definitions). صفحة <a href="https://analytics.google.com/" target="_blank" rel="noopener">Google Analytics</a>.</p>
 </div>
 </div>
 <script>
