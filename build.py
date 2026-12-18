@@ -2098,6 +2098,137 @@ __AFF__
    .replace("__KEY_HASH__", key_hash)
 
 
+
+# ---------------------------------------------------------------------------
+# Partner-facing page (2026-12-19). One page, one key per partner. It shows a
+# partner ONLY their own numbers: visits, buy clicks, how many sales were
+# attributed to them, their share, and what is due. It never shows our
+# commission or our commission rate.
+#
+# Deliberate: the sale VALUE is not shown either. With sale value and amount
+# due a partner could divide one by the other, multiply by their own share and
+# recover our commission rate - the exact number the owner does not want them
+# to have. Count of sales reveals nothing.
+# ---------------------------------------------------------------------------
+def build_partner_view():
+    try:
+        with open(PARTNERS_FILE, encoding="utf-8") as f:
+            data = json.load(f)
+    except Exception:
+        return None
+    rows = []
+    for p in (data.get("partners") or []):
+        h = p.get("key_sha256")
+        if not h:
+            continue
+        share = float(p.get("share_pct") or 0)
+        raw = p.get("commission_egp")
+        reported = isinstance(raw, (int, float))
+        due = (float(raw) * share / 100.0) if reported else None
+        rows.append({
+            "h": h,
+            "name": str(p.get("name") or ""),
+            "visits": int(p.get("visits") or 0),
+            "clicks": int(p.get("clicks") or 0),
+            "sales": int(p.get("sales") or 0),
+            "share": share,
+            "due": (round(due, 2) if due is not None else None),
+            "reported": reported,
+        })
+    payload = json.dumps(rows, ensure_ascii=False).replace("</", "<\\/")
+
+    return """<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>حساب الشريك | اشتري إمتى</title>
+<style>
+body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;background:#f4f6f9;color:#0a2540;margin:0;padding:24px}
+.wrap{max-width:560px;margin:0 auto}
+h1{font-size:1.35rem;margin:0 0 4px}
+.muted{color:#54687c;font-size:.9rem}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:.95rem;margin:14px 0}
+th,td{padding:11px 12px;text-align:right;border-bottom:1px solid #d7dee8}
+th{background:#e9edf3;font-weight:800;width:60%}
+.big{font-size:1.5rem;font-weight:900}
+#gate{max-width:420px;margin:70px auto;text-align:center}
+input{font:inherit;padding:9px 12px;border:1px solid #d7dee8;border-radius:10px;width:100%;box-sizing:border-box}
+button{font:inherit;font-weight:800;margin-top:8px;padding:10px 16px;border:0;border-radius:10px;background:#e8a90c;color:#1a1206;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div id="gate" hidden>
+  <h1>حساب الشريك</h1>
+  <p class="muted">اكتب المفتاح اللي وصلك من اشتري إمتى.</p>
+  <input id="k" type="password" placeholder="المفتاح" autocomplete="off" />
+  <button id="go" type="button">افتح</button>
+  <p class="muted" id="err"></p>
+</div>
+<div id="view" hidden>
+  <h1 id="pname">حسابك مع اشتري إمتى</h1>
+  <p class="muted">الأرقام بتتحدّث من إحصاءات الموقع وداشبوردات الأفلييت.</p>
+  <table>
+    <tr><th>زيارات من لينكك</th><td id="v"></td></tr>
+    <tr><th>نقرات على زرار الشراء</th><td id="c"></td></tr>
+    <tr><th>مبيعات منسوبة لك</th><td id="s"></td></tr>
+    <tr><th>نصيبك من عمولة الموقع</th><td id="sh"></td></tr>
+    <tr><th>مستحق لك</th><td id="d" class="big"></td></tr>
+  </table>
+  <p class="muted">«مستحق لك» بيتحسب من عمولة الموقع اللي الداشبورد بيأكدها، بنسبة نصيبك. لو مكتوب «لسه ما اتبلّغش» يعني المبيعات لسه ما اتأكدتش من المتجر.</p>
+</div>
+</div>
+<script>
+(function(){
+  var ROWS = __PAYLOAD__;
+  function digest(s){
+    if (!window.crypto || !crypto.subtle) return Promise.resolve("");
+    return crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)).then(function(h){
+      return Array.prototype.map.call(new Uint8Array(h), function(b){ return ("0"+b.toString(16)).slice(-2); }).join("");
+    });
+  }
+  function show(row){
+    document.getElementById("gate").hidden = true;
+    document.getElementById("view").hidden = false;
+    if (row.name) document.getElementById("pname").textContent = "حساب " + row.name + " مع اشتري إمتى";
+    document.getElementById("v").textContent = row.visits.toLocaleString("en-US");
+    document.getElementById("c").textContent = row.clicks.toLocaleString("en-US");
+    document.getElementById("s").textContent = row.sales.toLocaleString("en-US");
+    document.getElementById("sh").textContent = row.share ? (row.share + "%") : "—";
+    document.getElementById("d").textContent = row.reported
+      ? (Math.round(row.due).toLocaleString("en-US") + " جنيه")
+      : "لسه ما اتبلّغش";
+  }
+  function open_(k){
+    if (!k) return Promise.resolve(false);
+    return digest(k).then(function(h){
+      for (var i = 0; i < ROWS.length; i++){ if (ROWS[i].h === h){ show(ROWS[i]); return true; } }
+      return false;
+    });
+  }
+  var k = "";
+  try { k = new URLSearchParams(location.search).get("k") || ""; } catch(e){}
+  if (k){
+    open_(k).then(function(ok){
+      if (!ok){ document.getElementById("gate").hidden = false; document.getElementById("err").textContent = "المفتاح مش مظبوط."; }
+    });
+  } else {
+    document.getElementById("gate").hidden = false;
+    document.getElementById("go").onclick = function(){
+      open_(document.getElementById("k").value).then(function(ok){
+        if (!ok) document.getElementById("err").textContent = "المفتاح مش مظبوط.";
+      });
+    };
+  }
+})();
+</script>
+</body>
+</html>
+""".replace("__PAYLOAD__", payload)
+
+
 def main():
     with open(DATA, encoding="utf-8") as f:
         data = json.load(f)
@@ -2539,6 +2670,10 @@ def main():
     if page:
         with open(OUT_PARTNERS, "w", encoding="utf-8") as f:
             f.write(page)
+    view = build_partner_view()
+    if view:
+        with open(os.path.join(HERE, "partner.html"), "w", encoding="utf-8") as f:
+            f.write(view)
 
     print(f"OK: {len(products)} products, {len(cats)-1} categories with products, "
           f"{len(products)} product pages -> {OUT_HTML} ({len(html_out)} bytes)"

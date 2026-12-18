@@ -42,6 +42,9 @@ ROOT_FILES = [
     "privacy.html",
     "terms.html",
     "404.html",
+    "partners.html",
+    "partner.html",
+    "partners.json",
 ]
 # Every sitemap file (the index plus its core and product chunks).
 ROOT_FILES += sorted(
