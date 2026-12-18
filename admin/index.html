@@ -384,13 +384,9 @@ td.num{font-weight:800;white-space:nowrap}
       else if (diff < 0) { line.className = "big-line down"; line.textContent = "النهاردة أقل من امبارح بـ " + nf(-diff) + " زائر."; }
       else { line.className = "big-line flat"; line.textContent = "النهاردة زي امبارح بالظبط."; }
     } else {
-      cards.push(card("زوار النهاردة", "—", "الأرقام لسه مش موصولة"));
-      cards.push(card("زوار امبارح", "—", ""));
-      cards.push(card("آخر ٧ أيام", "—", ""));
-      cards.push(card("آخر ٣٠ يوم", "—", ""));
       var l2 = $("ov-line");
       l2.className = "big-line flat";
-      l2.textContent = "أرقام الزوار لسه مش موصولة بلوحة التحكم.";
+      l2.textContent = "زوار الموقع: الأرقام لسه مش موصولة — واللي تحت ده أرقام الموقع الحقيقية.";
       $("ov-notice").innerHTML = '<div class="notice"><b>زوار الموقع لسه مش موصولين</b>' +
         'الزيارات بتتسجل في Google Analytics، واللوحة محتاجة إذن قراءة واحد عشان تجيبها. لحد ما الإذن يتظبط، الأرقام دي بتفضل فاضية — مش صفر.</div>';
     }
