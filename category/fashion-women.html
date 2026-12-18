@@ -210,6 +210,9 @@ a{color:var(--gold-strong)}
 .related li span{display:block;color:var(--muted);font-size:.85rem}
 .prod-page{padding:22px 0 10px}
 .prod-page h1{font-family:"Cairo",sans-serif;font-size:1.6rem;line-height:1.4;margin:0 0 6px}
+/* Long Arabic headings were getting cut off at both ends on phone width on
+   the category pages: the rule lived only in the product template. */
+.prod-page h1,.prod-page .crumb,.prod-page .ask,.cat-intro,.legal h1{overflow-wrap:anywhere;word-break:break-word;max-width:100%}
 .how{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:28px}
 .how h2{font-family:"Cairo",sans-serif;margin:0 0 12px;font-size:1.25rem}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
@@ -223,7 +226,11 @@ footer p{margin:0}
 </style>
 <style>
 .cat-list{list-style:none;padding:0;margin:16px 0;display:grid;gap:8px;max-width:820px}
-.cat-list li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.cat-list li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.cat-list .cat-thumb{width:56px;height:56px;flex:none;object-fit:contain;border-radius:8px;background:var(--surface-2)}
+.cat-list .cat-thumb.ph{display:block}
+.cat-list .cat-main{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:4px}
+.cat-list .cat-main a{font-weight:700;text-decoration:none}
 .cat-list a{font-weight:700;text-decoration:none}
 .cat-list a:hover{text-decoration:underline}
 .cat-list .p{color:var(--muted);font-size:.92rem;white-space:nowrap}
@@ -257,7 +264,7 @@ footer p{margin:0}
   <p class="crumb"><a href="../index.html">الرئيسية</a> / الملابس الحريمي</p>
   <h1>أسعار الملابس الحريمي في مصر</h1>
   <p class="cat-intro">دي كل الملابس الحريمي اللي بنتابع أسعارهم في مصر: 3 منتج، ولكل واحد أرخص سعر بنقدر نأكده من متجر بنتابعه. آخر فحص للأسعار يوم 18 ديسمبر 2026. السعر بيتغير بسرعة، فافتح المنتج عشان تشوف مقارنة المتاجر قبل ما تدفع.</p>
-  <ul class="cat-list"><li><a href="../products/adidas-duramo-sl-2-women.html">حذاء أديداس Duramo SL 2 حريمي — جري</a><span class="p">أقل سعر <b>2,457</b> جنيه</span></li><li><a href="../products/nike-court-vision-low-next-nature-women.html">حذاء نايك Court Vision Low Next Nature حريمي — سنيكرز</a><span class="p">أقل سعر <b>4,675</b> جنيه</span></li><li><a href="../products/nike-downshifter-13-women.html">حذاء نايك Downshifter 13 حريمي — جري</a><span class="p">أقل سعر <b>3,151</b> جنيه</span></li></ul>
+  <ul class="cat-list"><li><img class="cat-thumb" src="https://f.nooncdn.com/p/pzsku/Z429BA0B884BB9DE82015Z/45/_/1771830204/8ba28271-e62c-4fd3-8037-e32fa380afaa.jpg?width=800" alt="" loading="lazy" /><div class="cat-main"><a href="../products/adidas-duramo-sl-2-women.html">حذاء أديداس Duramo SL 2 حريمي — جري</a><span class="p">أقل سعر <b>2,457</b> جنيه</span></div></li><li><img class="cat-thumb" src="https://f.nooncdn.com/p/pzsku/Z8CC0D1C71C5944D67E83Z/45/_/1781163546/d4353672-132a-4a6a-ba19-c067f599c931.jpg?width=800" alt="" loading="lazy" /><div class="cat-main"><a href="../products/nike-court-vision-low-next-nature-women.html">حذاء نايك Court Vision Low Next Nature حريمي — سنيكرز</a><span class="p">أقل سعر <b>4,675</b> جنيه</span></div></li><li><img class="cat-thumb" src="https://f.nooncdn.com/p/pzsku/Z798A1464E92CCF2A6432Z/45/1744312953/dbdea2c1-a2c2-4813-8a20-db4b277196c4.jpg?width=800" alt="" loading="lazy" /><div class="cat-main"><a href="../products/nike-downshifter-13-women.html">حذاء نايك Downshifter 13 حريمي — جري</a><span class="p">أقل سعر <b>3,151</b> جنيه</span></div></li></ul>
   <p class="catnav"><b>تصنيفات تانية:</b> <a href="phones.html">موبايلات</a> <a href="big.html">أجهزة كبيرة</a> <a href="kitchen.html">أجهزة مطبخ</a> <a href="heaters.html">سخانات</a> <a href="screens.html">شاشات وتنظيف</a> <a href="laptops.html">لابتوبات وكمبيوتر</a> <a href="audio.html">سماعات وصوتيات</a> <a href="gaming.html">ألعاب إلكترونية</a> <a href="fashion-men.html">ملابس رجالي</a> <a href="shoes.html">أحذية</a> <a href="bags.html">شنط وإكسسوارات</a> <a href="watches.html">ساعات</a> <a href="beauty.html">تجميل وعناية شخصية</a> <a href="perfumes.html">عطور</a> <a href="home.html">البيت والديكور</a> <a href="baby.html">أطفال ومواليد</a> <a href="sports.html">رياضة ولياقة</a> <a href="tools.html">عدد وأدوات</a> <a href="car.html">إكسسوارات سيارات</a> <a href="power-banks.html">باور بانك</a></p>
   <p><a href="../index.html">← رجوع للمتجر</a></p>
 </main>

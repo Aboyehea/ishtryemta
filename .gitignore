@@ -1,3 +1,4 @@
 dist/
 # Internal team sheet: nothing reads it, so it stays off the public repo.
 team-status.json
+__pycache__/

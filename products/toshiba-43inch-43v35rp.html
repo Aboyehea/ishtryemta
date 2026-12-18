@@ -203,6 +203,9 @@ a{color:var(--gold-strong)}
 .related li span{display:block;color:var(--muted);font-size:.85rem}
 .prod-page{padding:22px 0 10px}
 .prod-page h1{font-family:"Cairo",sans-serif;font-size:1.6rem;line-height:1.4;margin:0 0 6px}
+/* Long Arabic headings were getting cut off at both ends on phone width on
+   the category pages: the rule lived only in the product template. */
+.prod-page h1,.prod-page .crumb,.prod-page .ask,.cat-intro,.legal h1{overflow-wrap:anywhere;word-break:break-word;max-width:100%}
 .how{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:28px}
 .how h2{font-family:"Cairo",sans-serif;margin:0 0 12px;font-size:1.25rem}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}

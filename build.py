@@ -271,7 +271,9 @@ def norm_price(v):
 
 
 def fmt_price(v):
-    return f"{norm_price(v):,}"
+    """Display price: whole pounds. The data keeps the exact value; a shopper
+    never sees a price with a fraction of a pound."""
+    return f"{int(round(float(norm_price(v)))):,}"
 
 
 AR_MONTHS = {
@@ -342,17 +344,20 @@ def load_history():
         return {}
 
 def drop_pct_for(pid, current_low, history):
-    """% drop of the current fresh lowest vs the OLDEST November baseline.
-    No November baseline, no fresh price, or no drop -> 0. Never invented:
-    the baseline is the earliest November point only (a later stale crawl
-    point must never be used as the baseline)."""
-    entries = history.get(pid) or []
-    nov = sorted((e for e in entries
-                  if isinstance(e.get("date"), str) and e["date"].startswith("2026-11")),
-                 key=lambda e: e["date"])
-    if not nov or current_low is None:
+    """% drop of the current fresh lowest vs the earliest price we recorded for
+    this product. No history, no fresh price, or no drop -> 0. Never invented:
+    the baseline is a real recorded low from price_history.json.
+
+    2026-12-19: the old rule only accepted a November baseline, and the history
+    holds six November points against thousands of December ones, so 844 of 845
+    products scored 0 and the «أكبر نزول في السعر» sort came out empty. The
+    baseline is now the earliest recorded point whatever its month."""
+    entries = sorted((e for e in (history.get(pid) or [])
+                      if isinstance(e.get("date"), str)),
+                     key=lambda e: e["date"])
+    if not entries or current_low is None:
         return 0
-    base = nov[0].get("lowest")
+    base = entries[0].get("lowest")
     if not isinstance(base, (int, float)) or base <= 0 or current_low >= base:
         return 0
     return round((base - current_low) / base * 100, 1)
@@ -512,7 +517,11 @@ __ADSENSE__
 __CSS__
 <style>
 .cat-list{list-style:none;padding:0;margin:16px 0;display:grid;gap:8px;max-width:820px}
-.cat-list li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.cat-list li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.cat-list .cat-thumb{width:56px;height:56px;flex:none;object-fit:contain;border-radius:8px;background:var(--surface-2)}
+.cat-list .cat-thumb.ph{display:block}
+.cat-list .cat-main{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:4px}
+.cat-list .cat-main a{font-weight:700;text-decoration:none}
 .cat-list a{font-weight:700;text-decoration:none}
 .cat-list a:hover{text-decoration:underline}
 .cat-list .p{color:var(--muted);font-size:.92rem;white-space:nowrap}
@@ -700,6 +709,9 @@ a{color:var(--gold-strong)}
 .related li span{display:block;color:var(--muted);font-size:.85rem}
 .prod-page{padding:22px 0 10px}
 .prod-page h1{font-family:"Cairo",sans-serif;font-size:1.6rem;line-height:1.4;margin:0 0 6px}
+/* Long Arabic headings were getting cut off at both ends on phone width on
+   the category pages: the rule lived only in the product template. */
+.prod-page h1,.prod-page .crumb,.prod-page .ask,.cat-intro,.legal h1{overflow-wrap:anywhere;word-break:break-word;max-width:100%}
 .how{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:28px}
 .how h2{font-family:"Cairo",sans-serif;margin:0 0 12px;font-size:1.25rem}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
@@ -733,7 +745,7 @@ const WORKER_URL = "https://ishtryemta-live.ishtryemta.workers.dev";
    every generated Noon affiliate link (custom product link + UAE/KSA homepages). */
 const NOON_UTM = "utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L";
 
-const fmt = n => n.toLocaleString("en-US");
+const fmt = n => Math.round(n).toLocaleString("en-US");
 /* Bell icon (inline SVG — no emoji as UI icons). */
 const BELL_SVG = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z"/></svg>';
 /* Share icon (inline SVG — no emoji as UI icons). The button itself lives in
@@ -809,6 +821,20 @@ PRODUCTS.forEach(p => { p._hay = searchHay(p); p._tokens = p._hay.split(/[\\s\\-
 function splitNum(t){ return t.replace(/([a-zا-ي])(\d)/g, "$1 $2").replace(/(\d)([a-zا-ي])/g, "$1 $2").split(" "); }
 function stem(w){ const s = w.replace(/ات$/, "").replace(/ه$/, ""); return s.length >= 3 ? s : w; }
 PRODUCTS.forEach(p => { const sp = p._tokens.flatMap(t => splitNum(t)); p._tokens = sp.concat(sp.map(stem)).filter(Boolean); });
+/* Search scoring (2026-12-19). The old rule was "every query word is a prefix
+   of some token", so «آيفون 15» returned a 15W MagSafe case: the accessory's
+   title carries both words and the phones did not outrank it. Now the product
+   NAME weighs more than the spec/id tokens, an exact number in the name beats
+   a number glued into a model code (15 vs 15W), a contiguous phrase match gets
+   a bonus, and accessory words are pushed down unless the shopper asked for an
+   accessory. */
+const ACC_WORDS = ["كفر","جراب","غطاء","حمايه","حماية","سكرين","فيلم","كابل","محول","ادابتر","حامل","ستاند","لاصق","قلم","ريموت","حافظة","شاحن","شنطة"];
+PRODUCTS.forEach(p => {
+  p._nameNorm = normAr(p.name);
+  p._rawToks = p._nameNorm.split(/[\s\-–—\/().,،:؛]+/).filter(Boolean);
+  const nsp = p._rawToks.flatMap(t => splitNum(t));
+  p._nameToks = nsp.concat(nsp.map(stem)).filter(Boolean);
+});
 let activeCat = "all", activeVerdict = "all", query = "";
 const ALERT_KEY = "ishtryemta_alerts_v1";
 const getAlerts = () => { try { return JSON.parse(localStorage.getItem(ALERT_KEY) || "[]"); } catch(e){ return []; } };
@@ -889,26 +915,61 @@ function render(){
   const grid = document.getElementById("grid");
   const alerts = getAlerts();
   const qWords = normAr(query).split(" ").filter(Boolean).flatMap(w => splitNum(w)).map(stem).filter(Boolean);
-  const list = PRODUCTS.filter(p => {
+  const qNorm = normAr(query).replace(/\s+/g, " ").trim();
+  const qAcc = qWords.some(w => ACC_WORDS.some(a => a.startsWith(w) || w.startsWith(a)));
+  let list = PRODUCTS.filter(p => {
     if (activeCat !== "all" && p.cat !== activeCat) return false;
     if (activeVerdict === "buy" && p.verdict !== "buy") return false;
     if (activeVerdict === "wait" && p.verdict !== "wait") return false;
-    /* Flexible search: EVERY query word must be a PREFIX of some token in the
-       normalized searchable text (name + spec + Arabic category + brand + id words + stores —
-       id words make English queries like "redmi" match Arabic-named products).
-       Prefix-of-token (not substring) so "1500 وات" finds the heaters but not a
-       watch whose model merely contains "1500" and "سنوات". */
-    if (qWords.length && !qWords.every(w => p._tokens.some(t => t.startsWith(w)))) return false;
+    /* Search: every query word must still match somewhere (prefix of a token,
+       so "1500 وات" finds the heaters but not a watch whose model merely
+       contains "1500"), but the result is now SCORED instead of pass/fail:
+       a name match (6 exact / 4 prefix) beats a spec, category, id or store
+       match (2 / 1); an exact number in the name (+2) beats "15W"; the whole
+       query as a contiguous phrase in the name (+5) beats a scattered match;
+       all words in the name (+3) beats all words scattered. An accessory word
+       in the name quarters the score unless the query is itself about an
+       accessory. */
+    if (!qWords.length) { p._score = 0; return true; }
+    let score = 0;
+    for (const w of qWords) {
+      let hit = 0;
+      if (p._nameToks.some(t => t === w)) hit = 6;
+      else if (p._nameToks.some(t => t.startsWith(w))) hit = 4;
+      else if (p._tokens.some(t => t === w)) hit = 2;
+      else if (p._tokens.some(t => t.startsWith(w))) hit = 1;
+      if (!hit) { p._score = 0; return false; }
+      score += hit;
+      if (/^\d+$/.test(w) && p._rawToks.includes(w)) score += 2;
+    }
+    if (qWords.every(w => p._nameToks.some(t => t.startsWith(w)))) score += 3;
+    if (qNorm && p._nameNorm.includes(qNorm)) score += 5;
+    if (!qAcc && ACC_WORDS.some(a => p._nameToks.includes(a))) score = score * 0.25;
+    p._score = score;
     return true;
   });
+  /* A model query must never be answered with an accessory: if every local hit
+     is a case, charger, cable or holder, drop them and let the live Noon search
+     answer instead (a query that asks for an accessory, such as «كفر ايفون»,
+     keeps its hits). */
+  if (qWords.length && !qAcc) {
+    const keep = list.filter(p => !ACC_WORDS.some(a => p._nameToks.includes(a)));
+    list = keep.length ? keep : [];
+  }
   /* Sort NEVER hides products — it only reorders the filtered list. */
   const lowVal = p => { const v = lowestFresh(p); return isFinite(v) ? v : null; };
   const nullsLast = (x, y, cmp) => {
     if (x === null && y === null) return 0; if (x === null) return 1; if (y === null) return -1; return cmp(x, y);
   };
-  if (sortMode === "drop") list.sort((a, b) => (b.dropPct || 0) - (a.dropPct || 0));
-  else if (sortMode === "low") list.sort((a, b) => nullsLast(lowVal(a), lowVal(b), (x, y) => x - y));
-  else if (sortMode === "high") list.sort((a, b) => nullsLast(lowVal(a), lowVal(b), (x, y) => y - x));
+  const sortCmp = (a, b) => {
+    if (sortMode === "drop") return (b.dropPct || 0) - (a.dropPct || 0);
+    if (sortMode === "low") return nullsLast(lowVal(a), lowVal(b), (x, y) => x - y);
+    if (sortMode === "high") return nullsLast(lowVal(a), lowVal(b), (x, y) => y - x);
+    return 0;
+  };
+  /* With a query the match score leads, so the phone comes before its case;
+     the chosen sort only breaks ties and never buries the best match. */
+  list.sort((a, b) => ((qWords.length ? (b._score || 0) - (a._score || 0) : 0) || sortCmp(a, b)));
   /* The count shows only when there are results — never "لقيت 0 منتج"
      (owner order 2026-12-13: the customer is never told there are no
      results). The empty state promises nothing below: while the live
@@ -918,7 +979,13 @@ function render(){
     : list.length === PRODUCTS.length
     ? "عرض " + list.length + " منتج — كل الأسعار بالجنيه المصري"
     : "لقيت " + list.length + " منتج من أصل " + PRODUCTS.length;
-  updateLive(list.length);
+  /* Live Noon search used to fire only when the catalog returned NOTHING, so
+     a query that returned accessories never reached it. It now also fires when
+     no catalog product has the whole query in its NAME (strong === 0), and the
+     live cards merge in below the local ones instead of replacing them. */
+  const strong = qWords.length
+    ? list.filter(p => qWords.every(w => p._nameToks.some(t => t.startsWith(w)))).length : 0;
+  updateLive(list.length, strong);
   if (!list.length){ grid.innerHTML = query.trim() ? "" : '<div class="empty">جرّب كلمة مختلفة أو غيّر الفلتر.</div>'; return; }
   grid.innerHTML = "";
   list.forEach(p => {
@@ -1051,12 +1118,12 @@ function showSuggestions(q){
 let liveSeq = 0; // guards against stale responses while the user keeps typing
 let liveTimer = null;
 let liveDoneQ = ""; // query already loading/shown — re-renders never refetch it
-function updateLive(localCount){
+function updateLive(localCount, strongCount){
   const wrap = document.getElementById("liveWrap");
   const liveGrid = document.getElementById("liveGrid");
   const title = document.getElementById("liveTitle");
   const q = query.trim();
-  if (!q || localCount > 0){
+  if (!q || (localCount > 0 && strongCount > 0)){
     liveSeq++; liveDoneQ = "";
     if (liveTimer) clearTimeout(liveTimer);
     title.textContent = "نتائج مباشرة من نون وجوميا";
@@ -1506,14 +1573,8 @@ __CSS__
 .refchip[hidden]{display:none}
 </style>
 
-<!-- «كوبون نون» — ADD-ON (2026-12-05): code HITER, 10% (max 75 EGP), valid
-     to Dec 31, 2026 — verified live in the Noon affiliates portal 21:49 EET.
-     Homepage only, visible to all visitors. -->
-<div class="coupon-line">اشتري من نون واستخدم كود <b>HITER</b> عند الدفع — خصم 10% (بحد أقصى 75 جنيه)</div>
-<style>
-.coupon-line{background:linear-gradient(90deg,#ff5e00,#ff8a00);color:#fff;text-align:center;padding:10px 16px;font-weight:800;font-size:.95rem}
-.coupon-line b{letter-spacing:1px}
-</style>
+<!-- 2026-12-19: the Noon discount-code strip (code HITER) was removed on the
+     owner's order. It was hard-coded here and nowhere else. -->
 
 <!-- «مشاركة المنتج» — المرحلة 1 (2026-12-06): تنسيق زر المشاركة، الرئيسية
      فقط — هنا وليس في CSS المشترك، حتى لا تتغير أي صفحة منتج. -->
@@ -1966,7 +2027,9 @@ def main():
             qlow = lowest_fresh(q)
             price = (f'<span class="p">أقل سعر <b>{fmt_price(qlow)}</b> جنيه</span>'
                      if qlow is not None else '<span class="p">قارن الأسعار</span>')
-            items.append(f'<li><a href="../products/{q["id"]}.html">{html.escape(q["name"])}</a>{price}</li>')
+            thumb = (f'<img class="cat-thumb" src="{html.escape(q["image"], quote=True)}" alt="" loading="lazy" />'
+                     if q.get("image") else '<span class="cat-thumb ph" aria-hidden="true"></span>')
+            items.append(f'<li>{thumb}<div class="cat-main"><a href="../products/{q["id"]}.html">{html.escape(q["name"])}</a>{price}</div></li>')
         cat_url = SITE + f"category/{cid}.html"
         hlabel = CATEGORY_SEO.get(cid, label)
         ctitle = f"أسعار {hlabel} في مصر | اشتري إمتى"
