@@ -3,7 +3,7 @@
 #
 # Everything in the repo is published EXCEPT the source and tooling listed
 # below, so the repo can be private while the site stays public: build.py,
-# check_prices.py, make_dist.py, publish_site.sh, config.json, worker/ and
+# check_prices.py, make_dist.py, _publish_site.sh, config.json, worker/ and
 # attic/ never reach the web host. New site files (ads.txt, sitemaps, icons,
 # verification files) are published automatically.
 set -euo pipefail
@@ -18,7 +18,7 @@ tar -cf - \
   --exclude=./.git --exclude=./.github --exclude=./.wrangler --exclude=./dist \
   --exclude=./__pycache__ --exclude=./attic --exclude=./worker \
   --exclude=./build.py --exclude=./check_prices.py --exclude=./make_dist.py \
-  --exclude=./publish_site.sh --exclude=./config.json --exclude=./PRICES.md \
+  --exclude=./_publish_site.sh --exclude=./config.json --exclude=./PRICES.md \
   --exclude=./team-status.json --exclude=./CNAME --exclude=./.gitignore \
   --exclude='*.pyc' \
   . | tar -xf - -C dist
