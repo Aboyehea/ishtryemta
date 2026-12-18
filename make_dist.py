@@ -27,6 +27,7 @@ ROOT_FILES = [
     "index.html",
     "sitemap.xml",
     "robots.txt",
+    "ads.txt",
     "manifest.json",
     "sw.js",
     "share.js",

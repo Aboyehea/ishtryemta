@@ -48,6 +48,26 @@ def ga4_snippet(ga4_id):
             f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}'
             f'gtag("js",new Date());gtag("config","{ga4_id}");</script>')
 
+# Google AdSense: publisher client ID comes ONLY from config.json
+# (adsense_client_id). Empty/missing = no-op (no tag injected). The ID is public:
+# it is the same ca-pub- value the AdSense code snippet shows in the account.
+def load_adsense_id():
+    try:
+        with open(CONFIG, encoding="utf-8") as f:
+            cfg = json.load(f)
+        return (cfg.get("adsense_client_id") or "").strip()
+    except (FileNotFoundError, json.JSONDecodeError):
+        return ""
+
+def adsense_snippet(client_id):
+    if not client_id:
+        return ""
+    if not re.fullmatch(r"ca-pub-\d{16}", client_id):
+        print(f"WARNING: config adsense_client_id {client_id!r} is not a valid AdSense client ID — tag skipped")
+        return ""
+    return (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={client_id}"\n'
+            f'        crossorigin="anonymous"></script>')
+
 # Brand detection for JSON-LD: keyword in the Arabic product name -> schema.org brand.
 # First match wins. No match = brand omitted (never invented).
 BRANDS = [
@@ -488,6 +508,7 @@ __JSONLD__
 __JSONLD2__
 </script>
 __GA4__
+__ADSENSE__
 __CSS__
 <style>
 .cat-list{list-style:none;padding:0;margin:16px 0;display:grid;gap:8px;max-width:820px}
@@ -1440,6 +1461,7 @@ HTML_TEMPLATE = """<!doctype html>
 __JSONLD__
 </script>
 __GA4__
+__ADSENSE__
 __CSS__
 </head>
 <body>
@@ -1589,6 +1611,7 @@ __JSONLD__
 __JSONLD2__
 </script>
 __GA4__
+__ADSENSE__
 __CSS__
 <style>
 .ask{font-family:"Cairo",sans-serif;font-size:1.35rem;line-height:1.35;margin:22px 0 6px}
@@ -1673,6 +1696,7 @@ def main():
     updated_ar = ar_date(updated)
     ga4_id = load_ga4_id()
     ga4 = ga4_snippet(ga4_id)
+    adsense = adsense_snippet(load_adsense_id())
 
     # Header widget for the non-homepage page types (see HEADER_JS). Both sit
     # one directory deep, so the service worker and product links are "../".
@@ -1724,6 +1748,7 @@ def main():
                 .replace("__SITE__", SITE)
                 .replace("__JSONLD__", json.dumps(json_ld(products), ensure_ascii=False, indent=2))
                 .replace("__GA4__", ga4)
+                .replace("__ADSENSE__", adsense)
                 .replace("__CSS__", CSS)
                 .replace("__UPDATED_AR__", updated_ar)
                 .replace("__JS__", js))
@@ -1909,6 +1934,7 @@ def main():
                 .replace("__JSONLD2__", json.dumps(ld_crumb, ensure_ascii=False, indent=2))
                 .replace("__ANSWER__", answer)
                 .replace("__GA4__", ga4)
+                .replace("__ADSENSE__", adsense)
                 .replace("__CSS__", CSS)
                 .replace("__CAT__", p["category"])
                 .replace("__CAT_LABEL__", html.escape(cat_label.get(p["category"], "")))
@@ -1977,6 +2003,7 @@ def main():
                 .replace("__JSONLD__", json.dumps(ld_list, ensure_ascii=False, indent=2))
                 .replace("__JSONLD2__", json.dumps(ld_crumb_cat, ensure_ascii=False, indent=2))
                 .replace("__GA4__", ga4)
+                .replace("__ADSENSE__", adsense)
                 .replace("__CSS__", CSS)
                 .replace("__LABEL__", html.escape(hlabel))
                 .replace("__INTRO__", intro)
