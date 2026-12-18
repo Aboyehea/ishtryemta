@@ -9469,6 +9469,10 @@
     {
       "date": "2026-12-17",
       "lowest": 7645
+    },
+    {
+      "date": "2026-12-18",
+      "lowest": 7645
     }
   ],
   "honor-t10-4g-4gb-64gb-silver": [
@@ -15691,6 +15695,10 @@
     {
       "date": "2026-12-17",
       "lowest": 39412.75
+    },
+    {
+      "date": "2026-12-18",
+      "lowest": 39412.75
     }
   ],
   "oppo-reno-15f-5g-12gb-256gb-twilight-blue": [
@@ -15700,6 +15708,10 @@
     },
     {
       "date": "2026-12-17",
+      "lowest": 29030
+    },
+    {
+      "date": "2026-12-18",
       "lowest": 29030
     }
   ],
@@ -19767,6 +19779,10 @@
     {
       "date": "2026-12-17",
       "lowest": 13869
+    },
+    {
+      "date": "2026-12-18",
+      "lowest": 13869
     }
   ],
   "samsung-galaxy-a18-4g-6gb-128gb-silver": [
@@ -20090,6 +20106,10 @@
   "samsung-galaxy-a57-5g-12gb-512gb-awesome-lilac": [
     {
       "date": "2026-12-17",
+      "lowest": 36660
+    },
+    {
+      "date": "2026-12-18",
       "lowest": 36660
     }
   ],
@@ -24942,6 +24962,10 @@
   "xiaomi-redmi-note-17-5g-8gb-256gb-celestial-purple": [
     {
       "date": "2026-12-17",
+      "lowest": 17690
+    },
+    {
+      "date": "2026-12-18",
       "lowest": 17690
     }
   ],
