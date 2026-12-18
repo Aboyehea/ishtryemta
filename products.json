@@ -23458,6 +23458,278 @@
    "spec": "سعة 10000 مللي أمبير • شحن مغناطيسي لاسلكي 15 وات وسلكي PD 20 وات • حلقة تثبيت وستاند • شحن 3 أجهزة معًا",
    "verdict": "buy",
    "verdict_reason": "نون أرخص سعر حالي 1,044 جنيه"
+  },
+  {
+   "id": "xiaomi-poco-c95-pro-4g-8gb-256gb-blue",
+   "name": "شاومي بوكو C95 برو (4G) — 8 جيجا رام + 256 جيجا — أزرق",
+   "category": "phones",
+   "spec": "شاشة 6.9 بوصة AMOLED 120Hz • كاميرا 50+8 ميجابكسل • بطارية 7500 مللي أمبير",
+   "image": "https://f.nooncdn.com/p/pzsku/Z31ABB3B50D1AB9A01701Z/45/_/1790851133/8c970bd2-d907-4c25-bd7e-bb6610a674bd.jpg?width=800",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 14,569.35 جنيه وباقي قطعتين، وجوميا بتبيعه بـ 14,949 جنيه (مشطوب 20,000)، فاشتري دلوقتي.",
+   "drop": false,
+   "last_checked": "2026-12-18",
+   "retailers": [
+    {
+     "store": "jumia",
+     "price": 14949,
+     "old_price": 20000,
+     "in_stock": true,
+     "stale": false,
+     "last_checked": "2026-12-18",
+     "url": "https://www.jumia.com.eg/ar/poco-c95-pro-dual-sim-blue-8gb-256g-4g-135561458.html",
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true
+    },
+    {
+     "store": "noon",
+     "price": 14569.35,
+     "old_price": null,
+     "in_stock": true,
+     "stale": false,
+     "last_checked": "2026-12-18",
+     "url": "https://www.noon.com/egypt-en/poco-c95-pro-dual-sim-blue-8gb-256g-4g-global-version/N70434118V/p/?o=b00a7bd88985e96a",
+     "affiliate_url": "https://www.noon.com/egypt-en/poco-c95-pro-dual-sim-blue-8gb-256g-4g-global-version/N70434118V/p/?o=b00a7bd88985e96a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L"
+    }
+   ]
+  },
+  {
+   "id": "vivo-y21-5g-4gb-128gb-black",
+   "name": "فيفو Y21 (5G) — 4 جيجا رام + 128 جيجا — أسود",
+   "category": "phones",
+   "spec": "شاشة 6.74 بوصة 120Hz • كاميرا 50 ميجابكسل • بطارية 6500 مللي أمبير شحن 44 وات",
+   "image": "https://f.nooncdn.com/p/pzsku/ZBDB7B2ACB2FAD9CFFC1EZ/45/_/1770639363/5ef0cb8a-dc34-4854-b7a7-7d5dfb9ef6d8.jpg?width=800",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 12,980 جنيه وباقي 5 قطع، وجوميا بتبيعه بـ 13,500 جنيه، فاشتري دلوقتي.",
+   "drop": false,
+   "last_checked": "2026-12-18",
+   "retailers": [
+    {
+     "store": "jumia",
+     "price": 13500,
+     "old_price": 13995,
+     "in_stock": true,
+     "stale": false,
+     "last_checked": "2026-12-18",
+     "url": "https://www.jumia.com.eg/vivo-y21-dual-sim-128gb-4gb-ram-5g-black-135426270.html",
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true
+    },
+    {
+     "store": "noon",
+     "price": 12980,
+     "old_price": null,
+     "in_stock": true,
+     "stale": false,
+     "last_checked": "2026-12-18",
+     "url": "https://www.noon.com/egypt-en/y21-ai-5g-dual-sim-black-4gb-ram-128gb-middle-east-version/N70405323V/p/?o=b9e8559beff6161c",
+     "affiliate_url": "https://www.noon.com/egypt-en/y21-ai-5g-dual-sim-black-4gb-ram-128gb-middle-east-version/N70405323V/p/?o=b9e8559beff6161c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L"
+    }
+   ]
+  },
+  {
+   "id": "huawei-nova-16s-5g-12gb-256gb-starry-black",
+   "name": "هواوي نوفا 16s (5G) — 12 جيجا رام + 256 جيجا — أسود نجمي",
+   "category": "phones",
+   "spec": "شاشة 6.68 بوصة OLED 120Hz • كاميرا 50+50 ميجابكسل • بطارية 7000 مللي أمبير",
+   "image": "https://f.nooncdn.com/p/pzsku/ZB634532B9EB38C047208Z/45/_/1790775531/bacf67da-7484-4901-bd68-074e4ebb4717.jpg?width=800",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 30,899 جنيه وباقي 5 قطع، وجوميا بتبيعه بـ 33,353 جنيه (مشطوب 40,000)، فاشتري دلوقتي.",
+   "drop": false,
+   "last_checked": "2026-12-18",
+   "retailers": [
+    {
+     "store": "jumia",
+     "price": 33353,
+     "old_price": 40000,
+     "in_stock": true,
+     "stale": false,
+     "last_checked": "2026-12-18",
+     "url": "https://www.jumia.com.eg/huawei-nova-16s-256-gb-12-gb-5g-dual-sim-starry-black-135394532.html",
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true
+    },
+    {
+     "store": "noon",
+     "price": 30899,
+     "old_price": null,
+     "in_stock": true,
+     "stale": false,
+     "last_checked": "2026-12-18",
+     "url": "https://www.noon.com/egypt-en/nova-16s-dual-sim-smartphone-black-12gb-ram-256gb-middle-east-version/N70652273V/p/?o=b86d8e94dd22ecaa",
+     "affiliate_url": "https://www.noon.com/egypt-en/nova-16s-dual-sim-smartphone-black-12gb-ram-256gb-middle-east-version/N70652273V/p/?o=b86d8e94dd22ecaa&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L"
+    }
+   ]
+  },
+  {
+   "id": "vivo-y05-4g-4gb-128gb-black",
+   "name": "فيفو Y05 (4G) — 4 جيجا رام + 128 جيجا — أسود",
+   "category": "phones",
+   "spec": "شاشة 6.74 بوصة 120Hz • كاميرا 8 ميجابكسل • بطارية 6500 مللي أمبير",
+   "image": "https://f.nooncdn.com/p/pzsku/ZEBA9A9EA78BE0451AE0AZ/45/_/1779094465/c40039f8-5636-4166-b9b8-ba8d0a0655b5.jpg?width=800",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 10,450 جنيه وباقي 5 قطع، وجوميا بتبيعه بـ 10,999 جنيه (مشطوب 14,080)، فاشتري دلوقتي.",
+   "drop": false,
+   "last_checked": "2026-12-18",
+   "retailers": [
+    {
+     "store": "jumia",
+     "price": 10999,
+     "old_price": 14080,
+     "in_stock": true,
+     "stale": false,
+     "last_checked": "2026-12-18",
+     "url": "https://www.jumia.com.eg/vivo-y05-dual-sim-128gb-4gb-ram-4g-lte-black-134419989.html",
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true
+    },
+    {
+     "store": "noon",
+     "price": 10450,
+     "old_price": null,
+     "in_stock": true,
+     "stale": false,
+     "last_checked": "2026-12-18",
+     "url": "https://www.noon.com/egypt-en/y05-dual-sim-black-4gb-ram-128gb-4g-middle-east-version/N70292093V/p/?o=ce4abb66921b62ef",
+     "affiliate_url": "https://www.noon.com/egypt-en/y05-dual-sim-black-4gb-ram-128gb-4g-middle-east-version/N70292093V/p/?o=ce4abb66921b62ef&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L"
+    }
+   ]
+  },
+  {
+   "id": "honor-play20a-4g-4gb-64gb-light-blue",
+   "name": "هونر Play20A (4G) — 4 جيجا رام + 64 جيجا — أزرق فاتح",
+   "category": "phones",
+   "spec": "شاشة 6.9 بوصة TFT 90Hz + شاشة خلفية ذكية 2 بوصة • كاميرا 13 ميجابكسل • بطارية 6000 مللي أمبير",
+   "image": "https://f.nooncdn.com/p/pzsku/Z5CEDD6301F2A62B1C7C3Z/45/_/1787571631/3f98d3de-e600-463d-93ed-b512359e10ed.jpg?width=800",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 7,960 جنيه (مشطوب 10,499)، وجوميا بتبيعه بـ 8,077 جنيه وباقي قطعة واحدة، فاشتري دلوقتي.",
+   "drop": false,
+   "last_checked": "2026-12-18",
+   "retailers": [
+    {
+     "store": "jumia",
+     "price": 8077,
+     "old_price": 8777,
+     "in_stock": true,
+     "stale": false,
+     "last_checked": "2026-12-18",
+     "url": "https://www.jumia.com.eg/play-20a-dual-sim-4g-4gb-64gb-light-blue-honor-mpg3968173.html",
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true
+    },
+    {
+     "store": "noon",
+     "price": 7960,
+     "old_price": 10499,
+     "in_stock": true,
+     "stale": false,
+     "last_checked": "2026-12-18",
+     "url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-64gb-light-blue-middle-east-version/N70407562V/p/?o=f6c1a2fac54148ee",
+     "affiliate_url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-64gb-light-blue-middle-east-version/N70407562V/p/?o=f6c1a2fac54148ee&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L"
+    }
+   ]
+  },
+  {
+   "id": "xiaomi-redmi-17-4g-6gb-256gb-oak-green",
+   "name": "شاومي ريدمي 17 (4G) — 6 جيجا رام + 256 جيجا — أخضر Oak",
+   "category": "phones",
+   "spec": "شاشة 6.9 بوصة • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير",
+   "image": "https://f.nooncdn.com/p/pzsku/ZFF22E40542E06B2D28A1Z/45/_/1788179564/ace51c35-0ea6-4d81-b0da-6862bc9f80df.jpg?width=800",
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 13,360 جنيه وباقي 8 قطع، ونون بتبيعه بـ 13,379.65 جنيه، فاشتري دلوقتي.",
+   "drop": false,
+   "last_checked": "2026-12-18",
+   "retailers": [
+    {
+     "store": "jumia",
+     "price": 13360,
+     "old_price": 15038,
+     "in_stock": true,
+     "stale": false,
+     "last_checked": "2026-12-18",
+     "url": "https://www.jumia.com.eg/xiaomi-redmi-17-256gb-6gb-ram-oak-green-4g-135142218.html",
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true
+    },
+    {
+     "store": "noon",
+     "price": 13379.65,
+     "old_price": 14499,
+     "in_stock": true,
+     "stale": false,
+     "last_checked": "2026-12-18",
+     "url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-oak-green-6gb-ram-256gb-4g-middle-east-version/N70431091V/p/?o=f140f9c200e8e7da",
+     "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-oak-green-6gb-ram-256gb-4g-middle-east-version/N70431091V/p/?o=f140f9c200e8e7da&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L"
+    }
+   ]
+  },
+  {
+   "id": "tecno-spark-slim-4g-8gb-256gb-cool-black",
+   "name": "تكنو سبارك سليم (4G) — 8 جيجا رام + 256 جيجا — أسود Cool",
+   "category": "phones",
+   "spec": "شاشة 6.78 بوصة AMOLED 144Hz • كاميرا 50 ميجابكسل • بطارية 5160 مللي أمبير",
+   "image": "https://f.nooncdn.com/p/pzsku/ZF4BDD22D1AA3F27D35F9Z/45/_/1779095117/01c8dd49-3db1-4ab4-b349-282cd3bbcfd7.jpg?width=800",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 14,250 جنيه، وجوميا بتبيعه بـ 14,547 جنيه (مشطوب 15,877)، فاشتري دلوقتي.",
+   "drop": false,
+   "last_checked": "2026-12-18",
+   "retailers": [
+    {
+     "store": "jumia",
+     "price": 14547,
+     "old_price": 15877,
+     "in_stock": true,
+     "stale": false,
+     "last_checked": "2026-12-18",
+     "url": "https://www.jumia.com.eg/tecno-spark-slim-256gb8gb-cool-black-134224994.html",
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true
+    },
+    {
+     "store": "noon",
+     "price": 14250,
+     "old_price": null,
+     "in_stock": true,
+     "stale": false,
+     "last_checked": "2026-12-18",
+     "url": "https://www.noon.com/egypt-en/spark-slim-dual-sim-8gb-ram-256gb-cool-black-4g-middle-east-version/N70284908V/p/?o=fe13e507ad6f1eaa",
+     "affiliate_url": "https://www.noon.com/egypt-en/spark-slim-dual-sim-8gb-ram-256gb-cool-black-4g-middle-east-version/N70284908V/p/?o=fe13e507ad6f1eaa&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L"
+    }
+   ]
+  },
+  {
+   "id": "apple-iphone-18-pro-5g-12gb-256gb-glacier",
+   "name": "آبل آيفون 18 برو (5G) — 12 جيجا رام + 256 جيجا — Glacier",
+   "category": "phones",
+   "spec": "شاشة 6.3 بوصة 120Hz • كاميرات 48+48+48 ميجابكسل • بطارية 4056 مللي أمبير • Nano SIM + eSIM",
+   "image": "https://f.nooncdn.com/p/pzsku/Z12C174B42178B784B00BZ/45/_/1790095350/186e28cb-a5eb-4e2f-881a-d3431096b764.jpg?width=800",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 112,999 جنيه (مشطوب 124,999) وباقي قطعتين، وجوميا بتبيعه بـ 116,110.80 جنيه، فاشتري دلوقتي.",
+   "drop": false,
+   "last_checked": "2026-12-18",
+   "retailers": [
+    {
+     "store": "jumia",
+     "price": 116110.8,
+     "old_price": 133528,
+     "in_stock": true,
+     "stale": false,
+     "last_checked": "2026-12-18",
+     "url": "https://www.jumia.com.eg/apple-iphone-18-pro-256gb-nano-sim-esim-5g-with-facetime-glacier-135235595.html",
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true
+    },
+    {
+     "store": "noon",
+     "price": 112999,
+     "old_price": 124999,
+     "in_stock": true,
+     "stale": false,
+     "last_checked": "2026-12-18",
+     "url": "https://www.noon.com/egypt-en/iphone-18-pro-256gb-nano-sim-esim-glacier-5g-with-facetime-middle-east-version/N70439566V/p/?o=fda17ec20b017a6e",
+     "affiliate_url": "https://www.noon.com/egypt-en/iphone-18-pro-256gb-nano-sim-esim-glacier-5g-with-facetime-middle-east-version/N70439566V/p/?o=fda17ec20b017a6e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L"
+    }
+   ]
   }
  ]
 }

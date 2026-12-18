@@ -25512,5 +25512,53 @@
    "date": "2026-12-15",
    "lowest": 17549
   }
+ ],
+ "xiaomi-poco-c95-pro-4g-8gb-256gb-blue": [
+  {
+   "date": "2026-12-18",
+   "lowest": 14569.35
+  }
+ ],
+ "vivo-y21-5g-4gb-128gb-black": [
+  {
+   "date": "2026-12-18",
+   "lowest": 12980
+  }
+ ],
+ "huawei-nova-16s-5g-12gb-256gb-starry-black": [
+  {
+   "date": "2026-12-18",
+   "lowest": 30899
+  }
+ ],
+ "vivo-y05-4g-4gb-128gb-black": [
+  {
+   "date": "2026-12-18",
+   "lowest": 10450
+  }
+ ],
+ "honor-play20a-4g-4gb-64gb-light-blue": [
+  {
+   "date": "2026-12-18",
+   "lowest": 7960
+  }
+ ],
+ "xiaomi-redmi-17-4g-6gb-256gb-oak-green": [
+  {
+   "date": "2026-12-18",
+   "lowest": 13360
+  }
+ ],
+ "tecno-spark-slim-4g-8gb-256gb-cool-black": [
+  {
+   "date": "2026-12-18",
+   "lowest": 14250
+  }
+ ],
+ "apple-iphone-18-pro-5g-12gb-256gb-glacier": [
+  {
+   "date": "2026-12-18",
+   "lowest": 112999
+  }
  ]
 }
