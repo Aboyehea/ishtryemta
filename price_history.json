@@ -2545,6 +2545,10 @@
   {
    "date": "2026-12-17",
    "lowest": 3998.95
+  },
+  {
+   "date": "2026-12-18",
+   "lowest": 3949
   }
  ],
  "ariston-electric-water-heater-35l-white-rubis-pro": [
@@ -2570,6 +2574,10 @@
   },
   {
    "date": "2026-12-17",
+   "lowest": 3798.95
+  },
+  {
+   "date": "2026-12-18",
    "lowest": 3798.95
   }
  ],
@@ -6775,6 +6783,10 @@
   {
    "date": "2026-12-17",
    "lowest": 3375
+  },
+  {
+   "date": "2026-12-18",
+   "lowest": 3375
   }
  ],
  "electric-water-heater-55l-white-rubis-pro-55-veg": [
@@ -6859,6 +6871,10 @@
   {
    "date": "2026-12-17",
    "lowest": 2980
+  },
+  {
+   "date": "2026-12-18",
+   "lowest": 2999
   }
  ],
  "electric-water-heater-relax-40-liter-white": [
@@ -25196,6 +25212,10 @@
   },
   {
    "date": "2026-12-17",
+   "lowest": 3940
+  },
+  {
+   "date": "2026-12-18",
    "lowest": 3940
   }
  ],
