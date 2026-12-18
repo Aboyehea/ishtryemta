@@ -1,4 +1,8 @@
-// ishtryemta service worker — price-alert push notifications.
+// ishtryemta service worker — price-alert push notifications + PWA install.
+self.addEventListener("fetch", () => {
+  /* No caching by design: prices must always come live from the network.
+     This handler only satisfies Chrome's installability criteria. */
+});
 self.addEventListener("push", (event) => {
   let data = {};
   try { data = event.data ? event.data.json() : {}; } catch (e) { data = {}; }
@@ -8,6 +12,8 @@ self.addEventListener("push", (event) => {
   event.waitUntil(
     self.registration.showNotification(title, {
       body: body,
+      icon: new URL("icon-192.png", self.registration.scope).href,
+      badge: new URL("icon-192.png", self.registration.scope).href,
       tag: "ishtryemta-" + (data.productId || "price"),
       data: { url: url },
     })

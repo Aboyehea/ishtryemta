@@ -536,6 +536,7 @@ __CSS__
   </div>
 </footer>
 __HEADER_JS__
+<script src="../pwa-prompt.js" defer></script>
 </body>
 </html>
 """
@@ -1368,9 +1369,14 @@ HEADER_JS = """<script>
 
 # Service worker — served from the site root (sw.js). Handles push
 # notifications (title = product name, body = new price) and opens the product
-# page on tap. No icon: the store repo has no logo asset (add one later if
-# wanted — the notification works without it).
-SW_TEMPLATE = """// ishtryemta service worker — price-alert push notifications.
+# page on tap. The fetch handler exists only so Chrome treats the site as
+# installable (PWA install bar, owner order 2026-12-18): it caches NOTHING,
+# prices must always load live from the network.
+SW_TEMPLATE = """// ishtryemta service worker — price-alert push notifications + PWA install.
+self.addEventListener("fetch", () => {
+  /* No caching by design: prices must always come live from the network.
+     This handler only satisfies Chrome's installability criteria. */
+});
 self.addEventListener("push", (event) => {
   let data = {};
   try { data = event.data ? event.data.json() : {}; } catch (e) { data = {}; }
@@ -1380,6 +1386,8 @@ self.addEventListener("push", (event) => {
   event.waitUntil(
     self.registration.showNotification(title, {
       body: body,
+      icon: new URL("icon-192.png", self.registration.scope).href,
+      badge: new URL("icon-192.png", self.registration.scope).href,
       tag: "ishtryemta-" + (data.productId || "price"),
       data: { url: url },
     })
@@ -1541,6 +1549,8 @@ __CSS__
 
 <script src="ref-partner.js" defer></script>
 <script src="share.js" defer></script>
+<!-- «تثبيت الموقع والإشعارات» (2026-12-18): كارت تنبيهات الأسعار + بار التثبيت، منطقهم في pwa-prompt.js -->
+<script src="pwa-prompt.js" defer></script>
 __JS__
 </body>
 </html>
@@ -1642,6 +1652,7 @@ __CSS__
 })();
 </script>
 __HEADER_JS__
+<script src="../pwa-prompt.js" defer></script>
 </body>
 </html>
 """

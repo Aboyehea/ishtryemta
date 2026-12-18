@@ -1,1 +1,30 @@
-{"background_color":"#0a2540","display":"standalone","icons":[{"sizes":"192x192","src":"/icon-192.png","type":"image/png"},{"sizes":"512x512","src":"/icon-512.png","type":"image/png"}],"name":"اشتري إمتى","scope":"/","short_name":"اشتري إمتى","start_url":"/","theme_color":"#0a2540"}
+{
+  "name": "اشتري إمتى",
+  "short_name": "اشتري إمتى",
+  "id": "/",
+  "description": "قارن أسعار كل حاجة في مصر واعرف تشتري إمتى — تنبيهات فورية لما السعر ينزل.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a2540",
+  "theme_color": "#0a2540",
+  "categories": [
+    "shopping"
+  ],
+  "icons": [
+    {
+      "sizes": "192x192",
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "sizes": "512x512",
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
