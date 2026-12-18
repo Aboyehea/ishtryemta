@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="robots" content="noindex, nofollow, noarchive" />
+<meta name="theme-color" content="#0a2540" />
+<title>لوحة التحكم | اشتري إمتى</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --navy:#0a2540; --ink:#0a2540; --muted:#5b6b7c; --line:#dfe6ee;
+  --bg:#f2f5f9; --card:#ffffff; --gold:#e8a90c; --green:#0f8a4a; --green-soft:#e6f6ed;
+  --red:#c0392b; --red-soft:#fdeceb; --amber-soft:#fff6e0;
+  --shadow:0 1px 2px rgba(10,37,64,.06),0 8px 24px rgba(10,37,64,.07);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:"Cairo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg); color:var(--ink); font-size:17px; line-height:1.65;
+  -webkit-text-size-adjust:100%;
+}
+a{color:#0b5cad}
+button{font-family:inherit}
+.wrap{max-width:1020px;margin:0 auto;padding:0 16px}
+
+/* ---------- login ---------- */
+#login{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px 16px}
+.login-card{background:var(--card);border-radius:22px;box-shadow:var(--shadow);padding:28px 22px;width:100%;max-width:430px}
+.login-card h1{font-size:1.6rem;margin:0 0 4px;font-weight:900}
+.login-card p.sub{margin:0 0 22px;color:var(--muted);font-size:1rem}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:700;margin-bottom:7px;font-size:1rem}
+.field input{
+  width:100%;padding:14px 14px;border:2px solid var(--line);border-radius:14px;
+  font-size:1.05rem;font-family:inherit;background:#fbfcfe;color:var(--ink);
+}
+.field input:focus{outline:none;border-color:var(--gold);background:#fff}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border:0;border-radius:14px;padding:15px 20px;font-size:1.05rem;font-weight:800;
+  background:var(--gold);color:#1a1206;cursor:pointer;width:100%;
+}
+.btn:disabled{opacity:.6;cursor:default}
+.btn.ghost{background:#eef2f7;color:var(--ink);width:auto;padding:10px 16px;font-size:.95rem}
+.btn.danger{background:var(--red-soft);color:var(--red)}
+.err{color:var(--red);font-weight:700;margin-top:14px;min-height:1.4em;font-size:.98rem}
+
+/* ---------- app shell ---------- */
+header.top{background:var(--navy);color:#fff;padding:14px 0;position:sticky;top:0;z-index:20}
+header.top .wrap{display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.12rem}
+.brand .mark{width:34px;height:34px;border-radius:11px;background:var(--gold);color:#1a1206;display:grid;place-items:center;font-size:1.1rem;font-weight:900}
+header.top .spacer{flex:1}
+header.top .who{font-size:.82rem;opacity:.75;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+nav.tabs{display:flex;gap:8px;overflow-x:auto;padding:14px 0 4px;scrollbar-width:none}
+nav.tabs::-webkit-scrollbar{display:none}
+nav.tabs button{
+  border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;
+  padding:10px 16px;font-size:.98rem;font-weight:700;white-space:nowrap;cursor:pointer
+}
+nav.tabs button[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+main{padding:10px 0 60px}
+section.panel{display:none}
+section.panel.active{display:block}
+h2.section-title{font-size:1.35rem;margin:18px 0 4px;font-weight:900}
+p.section-sub{margin:0 0 16px;color:var(--muted);font-size:.95rem}
+
+/* ---------- cards ---------- */
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.card{background:var(--card);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+.card .k{color:var(--muted);font-size:.95rem;font-weight:700;margin:0 0 6px}
+.card .v{font-size:2.1rem;font-weight:900;line-height:1.1;margin:0}
+.card .n{color:var(--muted);font-size:.85rem;margin:6px 0 0}
+.card.gold{background:linear-gradient(180deg,#fffaf0,#fff)}
+.big-line{background:#fff;border-radius:18px;padding:18px;box-shadow:var(--shadow);font-size:1.08rem;font-weight:700;margin:14px 0}
+.big-line.up{border-inline-start:6px solid var(--green)}
+.big-line.down{border-inline-start:6px solid var(--red)}
+.big-line.flat{border-inline-start:6px solid var(--gold)}
+.notice{background:var(--amber-soft);border-radius:16px;padding:16px 18px;margin:14px 0;font-size:.98rem}
+.notice b{display:block;margin-bottom:4px}
+.pill{display:inline-block;border-radius:999px;padding:3px 10px;font-size:.82rem;font-weight:800}
+.pill.ok{background:var(--green-soft);color:var(--green)}
+.pill.bad{background:var(--red-soft);color:var(--red)}
+.pill.warn{background:var(--amber-soft);color:#8a5a00}
+.pill.neutral{background:#eef2f7;color:var(--muted)}
+
+/* ---------- tables ---------- */
+.table-wrap{background:#fff;border-radius:18px;box-shadow:var(--shadow);overflow:hidden;margin-top:12px}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+thead th{background:#eef2f7;text-align:right;padding:12px 12px;font-weight:800;font-size:.9rem;color:#274059;white-space:nowrap}
+tbody td{padding:12px;border-top:1px solid var(--line);vertical-align:middle}
+tbody tr:hover{background:#fafcff}
+td.num{font-weight:800;white-space:nowrap}
+.muted{color:var(--muted)}
+.small{font-size:.85rem}
+.search{width:100%;padding:14px;border:2px solid var(--line);border-radius:14px;font-size:1rem;font-family:inherit;background:#fff;margin:12px 0}
+.search:focus{outline:none;border-color:var(--gold)}
+.row-flex{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:.88rem;font-weight:700}
+.chip b{font-weight:900}
+.bar{height:10px;border-radius:999px;background:#eef2f7;overflow:hidden;min-width:60px}
+.bar > i{display:block;height:100%;background:var(--gold);border-radius:999px}
+.foot{margin-top:26px;color:var(--muted);font-size:.85rem;text-align:center}
+.spin{display:inline-block;width:16px;height:16px;border:3px solid #fff6;border-top-color:#1a1206;border-radius:50%;animation:s .8s linear infinite}
+@keyframes s{to{transform:rotate(360deg)}}
+.hidden{display:none !important}
+@media (max-width:560px){
+  body{font-size:16px}
+  .card .v{font-size:1.75rem}
+  thead th,tbody td{padding:10px 8px;font-size:.88rem}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ LOGIN ============ -->
+<div id="login" class="hidden">
+  <form class="login-card" id="login-form" autocomplete="on">
+    <h1>لوحة التحكم</h1>
+    <p class="sub">اشتري إمتى — الدخول لصاحب الموقع بس.</p>
+    <div class="field">
+      <label for="email">الإيميل</label>
+      <input id="email" name="email" type="email" inputmode="email" autocomplete="username" required />
+    </div>
+    <div class="field">
+      <label for="password">الباسورد</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required />
+    </div>
+    <button class="btn" id="login-btn" type="submit">دخول</button>
+    <div class="err" id="login-err" role="alert"></div>
+  </form>
+</div>
+
+<!-- ============ APP ============ -->
+<div id="app" class="hidden">
+  <header class="top">
+    <div class="wrap">
+      <span class="brand"><span class="mark">٪</span> لوحة التحكم</span>
+      <span class="spacer"></span>
+      <span class="who" id="who"></span>
+      <button class="btn ghost" id="logout" type="button">خروج</button>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <nav class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-tab="overview">نظرة عامة</button>
+      <button role="tab" aria-selected="false" data-tab="traffic">الزيارات</button>
+      <button role="tab" aria-selected="false" data-tab="products">المنتجات</button>
+      <button role="tab" aria-selected="false" data-tab="partners">الشركاء</button>
+      <button role="tab" aria-selected="false" data-tab="seo">السيو</button>
+      <button role="tab" aria-selected="false" data-tab="app">التطبيق</button>
+      <button role="tab" aria-selected="false" data-tab="log">السجل</button>
+    </nav>
+
+    <main>
+      <!-- OVERVIEW -->
+      <section class="panel active" id="panel-overview">
+        <h2 class="section-title">النهاردة</h2>
+        <p class="section-sub">أرقام آخر تحديث: <span id="stamp">—</span></p>
+        <div class="grid" id="ov-cards"></div>
+        <div class="big-line flat" id="ov-line">بنحمّل الأرقام…</div>
+        <div id="ov-notice"></div>
+        <div class="card" style="margin-top:14px">
+          <p class="k">تحديث الأسعار</p>
+          <p class="small muted" id="refresh-state">آخر تحديث للأسعار: —</p>
+          <button class="btn" id="refresh-btn" type="button" style="margin-top:10px">اطلب تحديث الأسعار</button>
+          <p class="small muted" style="margin:10px 0 0">الزرار بيسجّل طلبك. الجولة اللي بتحط الأسعار الجديدة بتشوف الطلب وتنفّذه — الزرار نفسه مش بيغيّر الأسعار.</p>
+        </div>
+      </section>
+
+      <!-- TRAFFIC -->
+      <section class="panel" id="panel-traffic">
+        <h2 class="section-title">الزيارات</h2>
+        <p class="section-sub">الزوار والمشاهدات ومن فين جايين.</p>
+        <div id="traffic-body"></div>
+      </section>
+
+      <!-- PRODUCTS -->
+      <section class="panel" id="panel-products">
+        <h2 class="section-title">المنتجات</h2>
+        <p class="section-sub">كل منتج في الموقع، بأرخص سعر، وآخر مرة السعر اتفحص، وهل له لينك أفلييت.</p>
+        <div class="row-flex" id="prod-chips"></div>
+        <input class="search" id="prod-search" type="search" placeholder="دوّر باسم المنتج… مثال: آيفون 15" />
+        <div id="prod-gap"></div>
+        <div class="table-wrap">
+          <table id="prod-table">
+            <thead>
+              <tr>
+                <th>المنتج</th>
+                <th>أرخص سعر</th>
+                <th>المتجر</th>
+                <th>آخر فحص</th>
+                <th>لينك الأفلييت</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="small muted" id="prod-count"></p>
+      </section>
+
+      <!-- PARTNERS -->
+      <section class="panel" id="panel-partners">
+        <h2 class="section-title">الشركاء</h2>
+        <p class="section-sub">كل شريك وعدد الزيارات والضغطات اللي جابها من لينك <code>?ref=</code>.</p>
+        <div id="partners-body"></div>
+      </section>
+
+      <!-- SEO -->
+      <section class="panel" id="panel-seo">
+        <h2 class="section-title">السيو</h2>
+        <p class="section-sub">الصفحات اللي الموقع بيقول لجوجل عليها، وحالة الخريطة.</p>
+        <div id="seo-body"></div>
+      </section>
+
+      <!-- APP -->
+      <section class="panel" id="panel-app">
+        <h2 class="section-title">التطبيق</h2>
+        <div id="app-body"></div>
+      </section>
+
+      <!-- LOG -->
+      <section class="panel" id="panel-log">
+        <h2 class="section-title">السجل</h2>
+        <p class="section-sub">كل دخول وكل طلب تحديث اتعمل من اللوحة.</p>
+        <div id="log-body"></div>
+      </section>
+    </main>
+    <p class="foot">اشتري إمتى — لوحة خاصة بصاحب الموقع.</p>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var API = "https://ishtryemta-live.ishtryemta.workers.dev";
+  var TOKEN_KEY = "ishtryemta_admin_token";
+  var state = { data: null, products: null, traffic: null };
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c];
+    });
+  }
+  function nf(n) {
+    if (n == null || isNaN(n)) return "—";
+    return Number(n).toLocaleString("ar-EG");
+  }
+  function money(n) {
+    if (n == null || isNaN(n)) return "—";
+    return Number(n).toLocaleString("ar-EG") + " ج";
+  }
+  function getToken() {
+    try { return sessionStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return ""; }
+  }
+  function setToken(t) {
+    try { if (t) sessionStorage.setItem(TOKEN_KEY, t); else sessionStorage.removeItem(TOKEN_KEY); } catch (e) {}
+  }
+  function api(path, opts) {
+    opts = opts || {};
+    opts.headers = opts.headers || {};
+    var t = getToken();
+    if (t) opts.headers.Authorization = "Bearer " + t;
+    return fetch(API + path, opts).then(function (r) {
+      if (r.status === 401) { throw { code: "unauthorized" }; }
+      return r.json().then(function (j) { return { status: r.status, body: j }; });
+    });
+  }
+
+  /* ---------------- login ---------------- */
+  function showLogin(msg) {
+    $("app").classList.add("hidden");
+    $("login").classList.remove("hidden");
+    if (msg) $("login-err").textContent = msg;
+    setTimeout(function () { try { $("email").focus(); } catch (e) {} }, 60);
+  }
+  function showApp() {
+    $("login").classList.add("hidden");
+    $("app").classList.remove("hidden");
+  }
+
+  $("login-form").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var btn = $("login-btn"), err = $("login-err");
+    var email = $("email").value.trim(), password = $("password").value;
+    if (!email || !password) { err.textContent = "اكتب الإيميل والباسورد."; return; }
+    btn.disabled = true; btn.innerHTML = '<span class="spin"></span> بيدخل…'; err.textContent = "";
+    fetch(API + "/admin/login", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ email: email, password: password })
+    }).then(function (r) {
+      return r.json().then(function (j) { return { s: r.status, j: j }; });
+    }).then(function (res) {
+      btn.disabled = false; btn.textContent = "دخول";
+      if (res.s === 200 && res.j && res.j.token) {
+        setToken(res.j.token);
+        $("password").value = "";
+        start();
+        return;
+      }
+      if (res.s === 429) { err.textContent = "محاولات كتير غلط. استنى ربع ساعة وجرب تاني."; return; }
+      err.textContent = "الإيميل أو الباسورد مش مظبوط.";
+    }).catch(function () {
+      btn.disabled = false; btn.textContent = "دخول";
+      err.textContent = "النت قطع. جرب تاني.";
+    });
+  });
+
+  $("logout").addEventListener("click", function () {
+    setToken("");
+    state.data = null;
+    showLogin("خرجت. تقدر تدخل تاني في أي وقت.");
+  });
+
+  /* ---------------- tabs ---------------- */
+  var tabs = document.querySelectorAll("nav.tabs button");
+  Array.prototype.forEach.call(tabs, function (b) {
+    b.addEventListener("click", function () {
+      Array.prototype.forEach.call(tabs, function (x) { x.setAttribute("aria-selected", "false"); });
+      b.setAttribute("aria-selected", "true");
+      var name = b.getAttribute("data-tab");
+      Array.prototype.forEach.call(document.querySelectorAll("section.panel"), function (p) {
+        p.classList.toggle("active", p.id === "panel-" + name);
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  });
+
+  /* ---------------- boot ---------------- */
+  function start() {
+    showApp();
+    $("who").textContent = "…";
+    Promise.all([loadData(), loadProducts()]).catch(function (e) {
+      if (e && e.code === "unauthorized") { setToken(""); showLogin("الجلسة انتهت. ادخل تاني."); }
+    });
+  }
+
+  function loadData() {
+    return api("/admin/data").then(function (res) {
+      if (res.status !== 200) throw { code: "unauthorized" };
+      state.data = res.body;
+      $("who").textContent = state.data.email || "";
+      renderOverview();
+      renderTraffic();
+      renderPartners();
+      renderSeo();
+      renderApp();
+      renderLog();
+    });
+  }
+
+  function loadProducts() {
+    return fetch("/products.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (data) {
+      state.products = data;
+      renderProducts();
+      renderRefreshState();
+    });
+  }
+
+  /* ---------------- overview ---------------- */
+  function renderOverview() {
+    var d = state.data || {};
+    var t = d.traffic || {};
+    $("stamp").textContent = new Date().toLocaleString("ar-EG", { hour: "2-digit", minute: "2-digit", day: "numeric", month: "long" });
+
+    var cards = [];
+    if (t.connected && t.ranges) {
+      var today = t.ranges.today || {}, yest = t.ranges.yesterday || {};
+      var diff = (today.users || 0) - (yest.users || 0);
+      cards.push(card("زوار النهاردة", nf(today.users), "مشاهدات: " + nf(today.views)));
+      cards.push(card("زوار امبارح", nf(yest.users), "للمقارنة"));
+      cards.push(card("آخر ٧ أيام", nf((t.ranges.d7 || {}).users), "زائر"));
+      cards.push(card("آخر ٣٠ يوم", nf((t.ranges.d30 || {}).users), "زائر"));
+      var line = $("ov-line");
+      if (diff > 0) { line.className = "big-line up"; line.textContent = "النهاردة أحسن من امبارح بـ " + nf(diff) + " زائر."; }
+      else if (diff < 0) { line.className = "big-line down"; line.textContent = "النهاردة أقل من امبارح بـ " + nf(-diff) + " زائر."; }
+      else { line.className = "big-line flat"; line.textContent = "النهاردة زي امبارح بالظبط."; }
+    } else {
+      cards.push(card("زوار النهاردة", "—", "الأرقام لسه مش موصولة"));
+      cards.push(card("زوار امبارح", "—", ""));
+      cards.push(card("آخر ٧ أيام", "—", ""));
+      cards.push(card("آخر ٣٠ يوم", "—", ""));
+      var l2 = $("ov-line");
+      l2.className = "big-line flat";
+      l2.textContent = "أرقام الزوار لسه مش موصولة بلوحة التحكم.";
+      $("ov-notice").innerHTML = '<div class="notice"><b>ليه الأرقام فاضية؟</b>' +
+        'الزيارات بتتسجل في Google Analytics، واللوحة محتاجة إذن قراءة عشان تجيبها. لحد ما الإذن يتظبط، القسم ده بيفضل فاضي — مش صفر.</div>';
+    }
+    $("ov-cards").innerHTML = cards.join("");
+  }
+
+  function card(k, v, n) {
+    return '<div class="card"><p class="k">' + esc(k) + '</p><p class="v">' + esc(v) + '</p><p class="n">' + esc(n || "") + "</p></div>";
+  }
+
+  /* ---------------- traffic ---------------- */
+  function renderTraffic() {
+    var t = (state.data || {}).traffic || {};
+    if (!t.connected) {
+      $("traffic-body").innerHTML = '<div class="notice"><b>الزيارات مش موصولة</b>' +
+        'عشان اللوحة تعرض الزوار ومن فين جايين، لازم إذن قراءة على Google Analytics بتاع الموقع. لحد ما يتظبط، القسم ده فاضي.</div>';
+      return;
+    }
+    var r = t.ranges || {};
+    var html = '<div class="grid">' +
+      card("النهاردة", nf((r.today || {}).users), "زائر · " + nf((r.today || {}).views) + " مشاهدة") +
+      card("٧ أيام", nf((r.d7 || {}).users), "زائر") +
+      card("٣٠ يوم", nf((r.d30 || {}).users), "زائر") +
+      "</div>";
+
+    html += '<h2 class="section-title">من فين بيجو</h2>' + barTable(t.sources, "المصدر", "زيارة", "sessions");
+    html += '<h2 class="section-title">الأجهزة</h2>' + barTable(t.devices, "الجهاز", "زيارة", "sessions");
+    if (t.pages && t.pages.length) {
+      html += '<h2 class="section-title">أكتر الصفحات</h2><div class="table-wrap"><table><thead><tr><th>الصفحة</th><th>مشاهدات</th><th>زوار</th></tr></thead><tbody>';
+      t.pages.forEach(function (p) {
+        html += "<tr><td>" + esc(p.path) + "</td><td class='num'>" + nf(p.views) + "</td><td class='num'>" + nf(p.users) + "</td></tr>";
+      });
+      html += "</tbody></table></div>";
+    }
+    $("traffic-body").innerHTML = html;
+  }
+
+  function barTable(rows, label, unit, key) {
+    if (!rows || !rows.length) return '<p class="muted small">مفيش بيانات كفاية لحد دلوقتي.</p>';
+    var max = Math.max.apply(null, rows.map(function (r) { return r[key] || 0; })) || 1;
+    var h = '<div class="table-wrap"><table><thead><tr><th>' + esc(label) + "</th><th>" + esc(unit) + "</th><th></th></tr></thead><tbody>";
+    rows.forEach(function (r) {
+      var v = r[key] || 0;
+      h += "<tr><td>" + esc(r.name) + "</td><td class='num'>" + nf(v) + '</td><td style="width:34%"><div class="bar"><i style="width:' + Math.round((v / max) * 100) + '%"></i></div></td></tr>';
+    });
+    return h + "</tbody></table></div>";
+  }
+
+  /* ---------------- products ---------------- */
+  function renderProducts() {
+    var data = state.products;
+    if (!data || !data.products) return;
+    var ps = data.products;
+    var offers = 0, noAff = {}, checked = {};
+    ps.forEach(function (p) {
+      (p.retailers || []).forEach(function (r) {
+        offers++;
+        if (!r.affiliate_url) { noAff[r.store] = (noAff[r.store] || 0) + 1; }
+        if (r.last_checked) checked[r.last_checked] = (checked[r.last_checked] || 0) + 1;
+      });
+    });
+    var gapTotal = Object.keys(noAff).reduce(function (s, k) { return s + noAff[k]; }, 0);
+    var dates = Object.keys(checked).sort();
+    var newest = dates.length ? dates[dates.length - 1] : "—";
+
+    var chips = [
+      '<span class="chip">منتجات: <b>' + nf(ps.length) + "</b></span>",
+      '<span class="chip">عروض أسعار: <b>' + nf(offers) + "</b></span>",
+      '<span class="chip">أحدث فحص سعر: <b>' + esc(newest) + "</b></span>"
+    ];
+    $("prod-chips").innerHTML = chips.join("");
+
+    if (gapTotal) {
+      var names = Object.keys(noAff).sort(function (a, b) { return noAff[b] - noAff[a]; });
+      var list = names.map(function (k) { return '<span class="pill bad">' + esc(storeName(k)) + ": " + nf(noAff[k]) + "</span>"; }).join(" ");
+      $("prod-gap").innerHTML = '<div class="notice"><b>عروض من غير لينك أفلييت (' + nf(gapTotal) + ')</b>' +
+        'العروض دي بتظهر للزائر بس مش بتجيب عمولة لحد ما اللينك يتظبط: <div class="row-flex" style="margin-top:8px">' + list + "</div></div>";
+    } else {
+      $("prod-gap").innerHTML = '<div class="notice" style="background:var(--green-soft)"><b>كل العروض ليها لينك أفلييت ✓</b></div>';
+    }
+
+    drawProductRows(ps.slice(0, 60), ps.length);
+  }
+
+  function storeName(s) {
+    return ({ noon: "نون", jumia: "جوميا", amazon: "أمازون", aliexpress: "علي إكسبريس", raneen: "رنين", sharafdg: "شرف دي جي", carrefour: "كارفور", btech: "بي تك", elaraby: "العربي" })[s] || s;
+  }
+
+  function cheapest(p) {
+    var best = null;
+    (p.retailers || []).forEach(function (r) {
+      if (r.price == null) return;
+      if (!best || r.price < best.price) best = r;
+    });
+    return best;
+  }
+
+  function drawProductRows(list, total) {
+    var tb = document.querySelector("#prod-table tbody");
+    var html = "";
+    list.forEach(function (p) {
+      var c = cheapest(p);
+      var hasAff = (p.retailers || []).some(function (r) { return r.affiliate_url; });
+      var stale = c && c.stale;
+      html += "<tr>" +
+        '<td><a href="/products/' + encodeURIComponent(p.id) + '.html" target="_blank" rel="noopener">' + esc(p.name) + "</a>" +
+        '<div class="small muted">' + esc(p.id) + "</div></td>" +
+        "<td class='num'>" + money(c && c.price) + (stale ? ' <span class="pill warn">قديم</span>' : "") + "</td>" +
+        "<td>" + esc(c ? storeName(c.store) : "—") + "</td>" +
+        "<td class='small muted'>" + esc((c && c.last_checked) || "—") + "</td>" +
+        "<td>" + (hasAff ? '<span class="pill ok">موجود</span>' : '<span class="pill bad">ناقص</span>') + "</td>" +
+        "</tr>";
+    });
+    tb.innerHTML = html || '<tr><td colspan="5" class="muted">مفيش نتايج.</td></tr>';
+    $("prod-count").textContent = "بتبيّن " + nf(Math.min(list.length, total)) + " من " + nf(total) + " منتج. اكتب في البحث عشان توصل لمنتج معيّن.";
+  }
+
+  var searchTimer = null;
+  $("prod-search").addEventListener("input", function (ev) {
+    var q = ev.target.value.trim().toLowerCase();
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function () {
+      if (!state.products) return;
+      var ps = state.products.products;
+      if (!q) { drawProductRows(ps.slice(0, 60), ps.length); return; }
+      var hits = ps.filter(function (p) {
+        return (p.name || "").toLowerCase().indexOf(q) !== -1 || (p.id || "").toLowerCase().indexOf(q) !== -1;
+      });
+      drawProductRows(hits.slice(0, 60), hits.length);
+    }, 180);
+  });
+
+  /* ---------------- partners ---------------- */
+  function renderPartners() {
+    var t = (state.data || {}).traffic || {};
+    var html = "";
+    if (t.connected && t.events && t.events.length) {
+      var visits = 0, clicks = 0;
+      t.events.forEach(function (e) {
+        if (e.name === "ref_visit") visits += e.count;
+        if (e.name === "ref_outbound") clicks += e.count;
+      });
+      html += '<div class="grid">' + card("زيارات من لينك شريك (٣٠ يوم)", nf(visits), "فتح الموقع من ?ref=") + card("ضغطات شراء من لينك شريك", nf(clicks), "٣٠ يوم") + "</div>";
+      html += '<div class="notice">التفصيل لكل شريك لوحده محتاج تعريف الباراميتر <code>ref</code> كـ custom dimension في Google Analytics. لما يتعرّف، كل شريك هيظهر هنا بأرقامه.</div>';
+    } else {
+      html += '<div class="notice"><b>أرقام الشركاء لسه مش موصولة</b>الأرقام دي بتتجمع في Google Analytics من أحداث <code>ref_visit</code> و<code>ref_outbound</code>. لحد ما إذن القراءة يتظبط، القسم فاضي.</div>';
+    }
+    html += '<h2 class="section-title">الشركاء المسجّلين</h2><div id="partner-list" class="muted small">بنجيب القائمة…</div>';
+    $("partners-body").innerHTML = html;
+    fetch("/partners.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (p) {
+      var list = (p && p.partners) || [];
+      var el = $("partner-list");
+      if (!el) return;
+      if (!list.length) { el.innerHTML = '<div class="card"><p class="k">مفيش شركاء مسجّلين لحد دلوقتي</p><p class="small muted">لما تضيف شريك، هيتكتب هنا بلينكه وأرقامه.</p></div>'; return; }
+      var h = '<div class="table-wrap"><table><thead><tr><th>الشريك</th><th>اللينك</th><th>نسبة المشاركة</th></tr></thead><tbody>';
+      list.forEach(function (p2) {
+        h += "<tr><td>" + esc(p2.name || p2.slug) + '</td><td><code>?ref=' + esc(p2.slug) + "</code></td><td>" + (p2.share_pct != null ? esc(p2.share_pct) + "%" : "—") + "</td></tr>";
+      });
+      el.innerHTML = h + "</tbody></table></div>";
+    }).catch(function () { var el = $("partner-list"); if (el) el.textContent = "مش قادر أجيب قائمة الشركاء."; });
+  }
+
+  /* ---------------- seo ---------------- */
+  function renderSeo() {
+    var s = (state.data || {}).seo || {};
+    var html = '<div class="grid">' +
+      card("صفحات في خريطة الموقع", nf(s.urls), "لينك جوه " + nf((s.sitemaps || []).length) + " خريطة") +
+      "</div>";
+    html += '<div class="notice"><b>كام صفحة متسجلة في جوجل؟</b>الرقم ده مفيش طريقة نجيبه من غير إذن على Google Search Console. اللي بنعرفه من غير إذن: عدد الصفحات اللي إحنا بنقول لجوجل عليها، وهو اللي فوق.</div>';
+    if (s.sitemaps && s.sitemaps.length) {
+      html += '<h2 class="section-title">خرايط الموقع</h2><div class="table-wrap"><table><thead><tr><th>الخريطة</th></tr></thead><tbody>';
+      s.sitemaps.forEach(function (m) { html += '<tr><td><a href="' + esc(m) + '" target="_blank" rel="noopener">' + esc(m.replace("https://ishtryemta.com/", "")) + "</a></td></tr>"; });
+      html += "</tbody></table></div>";
+    }
+    $("seo-body").innerHTML = html;
+  }
+
+  /* ---------------- app ---------------- */
+  function renderApp() {
+    var a = (state.data || {}).app || {};
+    var html = '<div class="card"><p class="k">آخر نسخة من التطبيق</p><p class="v">' + esc(a.version || "—") + "</p>";
+    if (a.link) html += '<p style="margin:14px 0 0"><a class="btn" style="text-decoration:none" href="' + esc(a.link) + '" download>نزّل التطبيق</a></p>';
+    html += '<p class="small muted" style="margin:12px 0 0">ده اللينك اللي الزائر بيشوفه على الموقع دلوقتي.</p></div>';
+    $("app-body").innerHTML = html;
+  }
+
+  /* ---------------- log ---------------- */
+  function renderLog() {
+    var rows = (state.data || {}).activity || [];
+    if (!rows.length) { $("log-body").innerHTML = '<p class="muted small">مفيش حركة لسه.</p>'; return; }
+    var h = '<div class="table-wrap"><table><thead><tr><th>الوقت</th><th>الحاجة</th></tr></thead><tbody>';
+    rows.forEach(function (r) {
+      var when = new Date(r.ts).toLocaleString("ar-EG", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+      h += "<tr><td class='small muted'>" + esc(when) + "</td><td>" + esc(r.text || r.kind) + "</td></tr>";
+    });
+    $("log-body").innerHTML = h + "</tbody></table></div>";
+  }
+
+  /* ---------------- refresh ---------------- */
+  function renderRefreshState() {
+    var data = state.products;
+    var r = (state.data || {}).refresh || {};
+    var line = "";
+    if (data && data.meta && data.meta.updated) {
+      line = "آخر تحديث للأسعار في الملف: " + data.meta.updated;
+    }
+    if (r.last) line += " · آخر طلب تحديث من اللوحة: " + new Date(r.last).toLocaleString("ar-EG", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+    $("refresh-state").textContent = line || "—";
+  }
+
+  $("refresh-btn").addEventListener("click", function () {
+    var b = this;
+    b.disabled = true; b.innerHTML = '<span class="spin"></span> بيسجّل…';
+    api("/admin/refresh", { method: "POST" }).then(function (res) {
+      b.disabled = false; b.textContent = "اطلب تحديث الأسعار";
+      if (res.status === 200 && res.body.ok) {
+        var r = res.body;
+        $("refresh-state").textContent = "تم تسجيل الطلب (" + r.count + " طلب). آخر طلب: " +
+          new Date(r.last).toLocaleString("ar-EG", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+        loadData();
+      } else { alert("مش قادر أسجّل الطلب. جرب تاني."); }
+    }).catch(function (e) {
+      b.disabled = false; b.textContent = "اطلب تحديث الأسعار";
+      if (e && e.code === "unauthorized") { setToken(""); showLogin("الجلسة انتهت. ادخل تاني."); }
+      else alert("النت قطع. جرب تاني.");
+    });
+  });
+
+  /* ---------------- start ---------------- */
+  if (getToken()) { start(); } else { showLogin(""); }
+})();
+</script>
+</body>
+</html>
