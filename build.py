@@ -21,7 +21,7 @@ PRODUCTS_DIR = os.path.join(HERE, "products")
 # Host the site is published on. Default is the current GitHub Pages URL;
 # a Cloudflare Pages build passes SITE_URL so canonicals, the sitemap and
 # the service-worker fallbacks point at the new host.
-SITE = (os.environ.get("SITE_URL") or "https://aboyehea.github.io/ishtryemta/").rstrip("/") + "/"
+SITE = (os.environ.get("SITE_URL") or "https://ishtryemta.com/").rstrip("/") + "/"
 
 # Web Push (VAPID) public key — PUBLIC by design, safe to embed in the site JS
 # and in the Worker source. The matching private key lives ONLY as a Cloudflare
@@ -464,9 +464,9 @@ CATEGORY_TEMPLATE = """<!doctype html>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<link rel="manifest" href="/ishtryemta/manifest.json" />
+<link rel="manifest" href="/manifest.json" />
 <meta name="theme-color" content="#0a2540" />
-<link rel="apple-touch-icon" href="/ishtryemta/apple-touch-icon.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <meta name="description" content="__DESC__" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="__CANONICAL__" />
@@ -507,6 +507,18 @@ __CSS__
       <span class="brand-mark">٪</span>
       <span class="brand-name">اشتري إمتى<small>دليلك لأسعار مصر — قارن قبل ما تدفع</small></span>
     </a>
+    <a class="app-btn" href="../Ishtryemta_App_v9.apk" download>نزّل التطبيق</a>
+    <div class="bell-wrap">
+      <button class="bell-top" id="bellBtn" title="تنبيهات الأسعار" aria-label="تنبيهات الأسعار"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z"/></svg><span class="bell-count hide" id="bellCount">0</span></button>
+      <div class="alerts-panel" id="alertsPanel">
+        <h3>تنبيهات الأسعار بتاعتك</h3>
+        <p>هننبهك هنا لما سعر منتج من اللي بتتابعهم ينزل. التنبيهات بتتحفظ على جهازك.</p>
+        <div class="watch-row"><button class="watch-btn" id="pageWatch" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z"/></svg><span>نبّهني لو سعره نزل</span></button></div>
+        <button class="push-btn" id="pushBtn" type="button">فعّل الإشعارات</button>
+        <p class="push-msg" id="pushMsg"></p>
+        <div id="alertsList"></div>
+      </div>
+    </div>
   </div>
 </header>
 <main class="wrap prod-page">
@@ -522,6 +534,7 @@ __CSS__
     <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
   </div>
 </footer>
+__HEADER_JS__
 </body>
 </html>
 """
@@ -573,6 +586,10 @@ a{color:var(--gold-strong)}
 .alert-item{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-top:1px solid var(--line);font-size:.9rem}
 .alert-item b{font-weight:700}
 .alert-item .rm{background:none;border:0;color:var(--muted);cursor:pointer;font-size:1rem;line-height:1}
+.alert-item a{color:inherit;text-decoration:none;font-weight:700}
+.alert-item a:hover{text-decoration:underline}
+.watch-row{margin:0 0 8px}
+.watch-row .watch-btn{width:100%;height:auto;padding:9px 12px;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-size:.9rem;font-weight:800}
 .hero{background:var(--hero-bg);color:var(--hero-ink);padding:30px 0 26px}
 .hero h1{font-family:"Cairo",sans-serif;font-weight:900;font-size:2rem;line-height:1.25;margin:0 0 6px}
 .hero h1 .gold{color:var(--gold)}
@@ -1185,6 +1202,169 @@ render();
 updateBell();
 </script>"""
 
+# Shared header widget (bell + «نبّهني لو سعره نزل» + push) for the pages that
+# do not load the homepage app script: product pages and category pages. It uses
+# the same localStorage keys and the same Worker payload as the homepage, so a
+# price followed on a product page shows up in the homepage list and in push.
+# __SW_PATH__ / __PRODUCT_HREF_PREFIX__ are per-page (both page types sit one
+# directory deep); __PAGE_PRODUCT__ is the product the page is about, or null.
+HEADER_JS = """<script>
+(function(){
+  var ALERT_KEY = "ishtryemta_alerts_v1";
+  var NAME_KEY = "ishtryemta_alert_names_v1";
+  var VIEWED_KEY = "ishtryemta_viewed_v1";
+  var WORKER_URL = "https://ishtryemta-live.ishtryemta.workers.dev";
+  var VAPID_PUBLIC_KEY = "__VAPID_PUBLIC_KEY__";
+  var SW_PATH = "__SW_PATH__";
+  var PRODUCT_HREF = "__PRODUCT_HREF_PREFIX__";
+  var PAGE = __PAGE_PRODUCT__;
+  var BELL_SVG = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z"/></svg>';
+
+  function read(key, fallback){
+    try { var v = JSON.parse(localStorage.getItem(key) || "null"); return v === null ? fallback : v; }
+    catch(e){ return fallback; }
+  }
+  function getAlerts(){ var a = read(ALERT_KEY, []); return Array.isArray(a) ? a : []; }
+  function getNames(){ var m = read(NAME_KEY, {}); return (m && typeof m === "object") ? m : {}; }
+  function saveAlerts(a){
+    try { localStorage.setItem(ALERT_KEY, JSON.stringify(a)); } catch(e){}
+    try {
+      var m = getNames();
+      if (PAGE && PAGE.id && PAGE.name && a.indexOf(PAGE.id) !== -1) m[PAGE.id] = PAGE.name;
+      localStorage.setItem(NAME_KEY, JSON.stringify(m));
+    } catch(e){}
+  }
+  function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+  function urlBase64ToUint8Array(b64){
+    var pad = "=".repeat((4 - b64.length % 4) % 4);
+    var raw = atob((b64 + pad).replace(/-/g, "+").replace(/_/g, "/"));
+    var out = new Uint8Array(raw.length);
+    for (var i = 0; i < raw.length; i++) out[i] = raw.charCodeAt(i);
+    return out;
+  }
+  var pushReg = null;
+  function getPushReg(){
+    if (!("serviceWorker" in navigator) || !("PushManager" in window)) return Promise.resolve(null);
+    if (pushReg) return Promise.resolve(pushReg);
+    return navigator.serviceWorker.register(SW_PATH).then(function(r){ pushReg = r; return r; }).catch(function(){ return null; });
+  }
+  function syncPush(){
+    return getPushReg().then(function(reg){
+      if (!reg) return false;
+      return reg.pushManager.getSubscription().then(function(sub){
+        if (!sub) return false;
+        return fetch(WORKER_URL + "/subscribe", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ subscription: sub.toJSON(), productIds: getAlerts(), interests: read(VIEWED_KEY, []) })
+        }).then(function(r){ return r.ok; }).catch(function(){ return false; });
+      }).catch(function(){ return false; });
+    }).catch(function(){ return false; });
+  }
+
+  var bellBtn = document.getElementById("bellBtn");
+  var panel = document.getElementById("alertsPanel");
+  var count = document.getElementById("bellCount");
+  var list = document.getElementById("alertsList");
+  var pushBtn = document.getElementById("pushBtn");
+  var pushMsg = document.getElementById("pushMsg");
+  var watchBtn = document.getElementById("pageWatch");
+  var watchRow = watchBtn ? watchBtn.parentNode : null;
+  /* Category pages carry no single product: drop the per-product row. */
+  if (!PAGE && watchRow && watchRow.parentNode) watchRow.parentNode.removeChild(watchRow);
+
+  function productHref(id){ return PRODUCT_HREF + id + ".html"; }
+
+  function paintWatch(){
+    if (!watchBtn || !PAGE) return;
+    var on = getAlerts().indexOf(PAGE.id) !== -1;
+    watchBtn.classList.toggle("on", on);
+    watchBtn.setAttribute("aria-pressed", on ? "true" : "false");
+    watchBtn.innerHTML = BELL_SVG + "<span>" + (on ? "✓ بتتابع سعره" : "نبّهني لو سعره نزل") + "</span>";
+  }
+
+  function updateBell(){
+    if (!count || !list) return;
+    var a = getAlerts();
+    count.textContent = a.length;
+    count.classList.toggle("hide", a.length === 0);
+    if (!a.length){ list.innerHTML = "<p>لسه مفيش منتجات متتابعة — دوس على «نبّهني لو سعره نزل» في أي منتج عشان نتابع سعره.</p>"; return; }
+    var names = getNames();
+    list.innerHTML = a.map(function(id){
+      var nm = names[id] || "منتج متابَع";
+      return '<div class="alert-item"><span><a href="' + esc(productHref(id)) + '">' + esc(nm) + '</a></span>' +
+             '<button class="rm" data-id="' + esc(id) + '" aria-label="إزالة">✕</button></div>';
+    }).join("");
+    list.querySelectorAll(".rm").forEach(function(b){
+      b.onclick = function(){
+        saveAlerts(getAlerts().filter(function(x){ return x !== b.dataset.id; }));
+        updateBell(); paintWatch(); syncPush();
+      };
+    });
+  }
+
+  if (bellBtn && panel) bellBtn.onclick = function(){ panel.classList.toggle("open"); };
+  document.addEventListener("click", function(e){
+    if (panel && !e.target.closest(".bell-wrap")) panel.classList.remove("open");
+  });
+
+  if (watchBtn && PAGE) watchBtn.onclick = function(){
+    var a = getAlerts();
+    var on = a.indexOf(PAGE.id) !== -1;
+    a = on ? a.filter(function(x){ return x !== PAGE.id; }) : a.concat([PAGE.id]);
+    saveAlerts(a); paintWatch(); updateBell(); syncPush();
+    if (panel && !on) panel.classList.add("open");
+  };
+
+  function refreshPushUI(){
+    if (!pushBtn) return;
+    if (!("serviceWorker" in navigator) || !("PushManager" in window) || !("Notification" in window)){
+      pushBtn.disabled = true;
+      pushMsg.textContent = "متصفحك مش بيدعم الإشعارات — جرّب كروم على أندرويد.";
+      return;
+    }
+    getPushReg().then(function(reg){
+      if (!reg){
+        pushBtn.disabled = true;
+        pushMsg.textContent = "متصفحك مش بيدعم الإشعارات — جرّب كروم على أندرويد.";
+        return;
+      }
+      return reg.pushManager.getSubscription().then(function(sub){
+        if (sub){
+          pushBtn.textContent = "✓ الإشعارات شغالة";
+          pushBtn.disabled = true;
+          pushMsg.textContent = "هتوصلك إشعارات لما سعر منتج من اللي بتتابعهم ينزل، حتى لو قفلت الموقع.";
+        }
+      });
+    }).catch(function(){});
+  }
+  if (pushBtn) pushBtn.onclick = function(){
+    pushMsg.textContent = "… مستني إذنك";
+    Notification.requestPermission().then(function(perm){
+      if (perm !== "granted"){ pushMsg.textContent = "الإشعارات مقفولة — فعّلها من إعدادات المتصفح لو حابب."; return; }
+      return getPushReg().then(function(reg){
+        if (!reg){ pushMsg.textContent = "متصفحك مش بيدعم الإشعارات."; return; }
+        return reg.pushManager.getSubscription().then(function(sub){
+          return sub || reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: urlBase64ToUint8Array(VAPID_PUBLIC_KEY) });
+        }).then(function(){ return syncPush(); }).then(function(ok){
+          if (ok){
+            pushBtn.textContent = "✓ الإشعارات شغالة";
+            pushBtn.disabled = true;
+            pushMsg.textContent = "تمام — هتوصلك إشعارات لما سعر منتج من اللي بتتابعهم ينزل.";
+          } else {
+            pushMsg.textContent = "اتسجلت على جهازك بس مقدرناش نحفظها على السيرفر — جرّب تاني.";
+          }
+        });
+      });
+    }).catch(function(){ pushMsg.textContent = "حصلت مشكلة — تأكد إنك موافق على الإشعارات وجرّب تاني."; });
+  };
+
+  paintWatch();
+  updateBell();
+  refreshPushUI();
+})();
+</script>"""
+
 # Service worker — served from the site root (sw.js). Handles push
 # notifications (title = product name, body = new price) and opens the product
 # page on tap. No icon: the store repo has no logo asset (add one later if
@@ -1225,9 +1405,9 @@ HTML_TEMPLATE = """<!doctype html>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<link rel="manifest" href="/ishtryemta/manifest.json" />
+<link rel="manifest" href="/manifest.json" />
 <meta name="theme-color" content="#0a2540" />
-<link rel="apple-touch-icon" href="/ishtryemta/apple-touch-icon.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <meta name="description" content="__DESC__" />
 <meta name="keywords" content="__KEYWORDS__" />
 <meta name="robots" content="index, follow" />
@@ -1256,7 +1436,7 @@ __CSS__
 
 <header class="topbar">
   <div class="wrap topbar-in">
-    <a class="brand" href="#">
+    <a class="brand" href="./">
       <span class="brand-mark">٪</span>
       <span class="brand-name">اشتري إمتى<small>دليلك لأسعار مصر — قارن قبل ما تدفع</small></span>
     </a>
@@ -1369,9 +1549,9 @@ PRODUCT_TEMPLATE = """<!doctype html>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<link rel="manifest" href="/ishtryemta/manifest.json" />
+<link rel="manifest" href="/manifest.json" />
 <meta name="theme-color" content="#0a2540" />
-<link rel="apple-touch-icon" href="/ishtryemta/apple-touch-icon.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <meta name="description" content="__DESC__" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="__CANONICAL__" />
@@ -1410,6 +1590,18 @@ __CSS__
       <span class="brand-mark">٪</span>
       <span class="brand-name">اشتري إمتى<small>دليلك لأسعار مصر — قارن قبل ما تدفع</small></span>
     </a>
+    <a class="app-btn" href="../Ishtryemta_App_v9.apk" download>نزّل التطبيق</a>
+    <div class="bell-wrap">
+      <button class="bell-top" id="bellBtn" title="تنبيهات الأسعار" aria-label="تنبيهات الأسعار"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z"/></svg><span class="bell-count hide" id="bellCount">0</span></button>
+      <div class="alerts-panel" id="alertsPanel">
+        <h3>تنبيهات الأسعار بتاعتك</h3>
+        <p>هننبهك هنا لما سعر منتج من اللي بتتابعهم ينزل. التنبيهات بتتحفظ على جهازك.</p>
+        <div class="watch-row"><button class="watch-btn" id="pageWatch" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z"/></svg><span>نبّهني لو سعره نزل</span></button></div>
+        <button class="push-btn" id="pushBtn" type="button">فعّل الإشعارات</button>
+        <p class="push-msg" id="pushMsg"></p>
+        <div id="alertsList"></div>
+      </div>
+    </div>
   </div>
 </header>
 <main class="wrap prod-page">
@@ -1445,6 +1637,7 @@ __CSS__
   if ("serviceWorker" in navigator) { navigator.serviceWorker.register("../sw.js").catch(function(){}); }
 })();
 </script>
+__HEADER_JS__
 </body>
 </html>
 """
@@ -1465,6 +1658,17 @@ def main():
     updated_ar = ar_date(updated)
     ga4_id = load_ga4_id()
     ga4 = ga4_snippet(ga4_id)
+
+    # Header widget for the non-homepage page types (see HEADER_JS). Both sit
+    # one directory deep, so the service worker and product links are "../".
+    def header_js(page_product):
+        return (HEADER_JS
+                .replace("__VAPID_PUBLIC_KEY__", VAPID_PUBLIC_KEY)
+                .replace("__SW_PATH__", "../sw.js")
+                .replace("__PRODUCT_HREF_PREFIX__", "../products/")
+                .replace("__PAGE_PRODUCT__",
+                         "null" if page_product is None else
+                         json.dumps(page_product, ensure_ascii=False).replace("</", "<\\/")))
 
     # AUTO-SEO GUARD: fail loudly on missing title/description/price/URL.
     errors, warnings = validate(data)
@@ -1700,7 +1904,8 @@ def main():
                 .replace("__VERDICT__", verdict)
                 .replace("__RELATED__", rel_html)
                 .replace("__PID__", p["id"])
-                .replace("__CHECKED_AR__", product_checked_ar(p)))
+                .replace("__CHECKED_AR__", product_checked_ar(p))
+                .replace("__HEADER_JS__", header_js({"id": p["id"], "name": p["name"]})))
         with open(os.path.join(PRODUCTS_DIR, p["id"] + ".html"), "w", encoding="utf-8") as f:
             f.write(page)
 
@@ -1761,7 +1966,8 @@ def main():
                 .replace("__LABEL__", html.escape(hlabel))
                 .replace("__INTRO__", intro)
                 .replace("__ITEMS__", "".join(items))
-                .replace("__OTHERS__", others))
+                .replace("__OTHERS__", others)
+                .replace("__HEADER_JS__", header_js(None)))
         with open(os.path.join(CATEGORY_DIR, cid + ".html"), "w", encoding="utf-8") as f:
             f.write(page)
         cat_pages.append((cat_url, latest.date().isoformat() if latest else updated))

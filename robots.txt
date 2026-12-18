@@ -6,4 +6,4 @@ Allow: /
 Disallow: /worker/
 Disallow: /*.apk$
 
-Sitemap: https://aboyehea.github.io/ishtryemta/sitemap.xml
+Sitemap: https://ishtryemta.com/sitemap.xml

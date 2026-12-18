@@ -4,7 +4,7 @@ self.addEventListener("push", (event) => {
   try { data = event.data ? event.data.json() : {}; } catch (e) { data = {}; }
   const title = data.title || "اشتري إمتى";
   const body = data.body || "في تحديث سعر على منتج بتتابعه";
-  const url = data.url || "https://aboyehea.github.io/ishtryemta/";
+  const url = data.url || "https://ishtryemta.com/";
   event.waitUntil(
     self.registration.showNotification(title, {
       body: body,
@@ -16,7 +16,7 @@ self.addEventListener("push", (event) => {
 
 self.addEventListener("notificationclick", (event) => {
   event.notification.close();
-  const url = (event.notification.data && event.notification.data.url) || "https://aboyehea.github.io/ishtryemta/";
+  const url = (event.notification.data && event.notification.data.url) || "https://ishtryemta.com/";
   event.waitUntil(
     clients.matchAll({ type: "window", includeUncontrolled: true }).then((list) => {
       for (const client of list) {

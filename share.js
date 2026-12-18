@@ -16,7 +16,7 @@
     try {
       return new URL("products/" + id + ".html", window.location.href).href;
     } catch (e) {
-      return window.location.origin + "/ishtryemta/products/" + id + ".html";
+      return window.location.origin + "/products/" + id + ".html";
     }
   }
 
