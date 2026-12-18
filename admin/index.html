@@ -551,6 +551,10 @@ td.num{font-weight:800;white-space:nowrap}
   });
 
   /* ---------------- partners ---------------- */
+  function copyBtn(text) {
+    return '<button class="btn ghost copy" type="button" data-copy="' + esc(text) + '">نسخ</button>';
+  }
+
   function renderPartners() {
     var t = (state.data || {}).traffic || {};
     var html = "";
@@ -561,23 +565,51 @@ td.num{font-weight:800;white-space:nowrap}
         if (e.name === "ref_outbound") clicks += e.count;
       });
       html += '<div class="grid">' + card("زيارات من لينك شريك (٣٠ يوم)", nf(visits), "فتح الموقع من ?ref=") + card("ضغطات شراء من لينك شريك", nf(clicks), "٣٠ يوم") + "</div>";
-      html += '<div class="notice">التفصيل لكل شريك لوحده محتاج تعريف الباراميتر <code>ref</code> كـ custom dimension في Google Analytics. لما يتعرّف، كل شريك هيظهر هنا بأرقامه.</div>';
     } else {
-      html += '<div class="notice"><b>أرقام الشركاء لسه مش موصولة</b>الأرقام دي بتتجمع في Google Analytics من أحداث <code>ref_visit</code> و<code>ref_outbound</code>. لحد ما إذن القراءة يتظبط، القسم فاضي.</div>';
+      html += '<div class="notice"><b>أرقام الزيارات والضغطات لسه مش موصولة</b>' +
+        'بتتجمع في Google Analytics من <code>ref_visit</code> و<code>ref_outbound</code>، ومحتاجة إذن قراءة واحد عشان تظهر هنا.</div>';
     }
-    html += '<h2 class="section-title">الشركاء المسجّلين</h2><div id="partner-list" class="muted small">بنجيب القائمة…</div>';
+    html += '<h2 class="section-title">الشركاء</h2><div id="partner-list" class="muted small">بنجيب القائمة…</div>';
+    html += '<div class="card" style="margin-top:14px"><p class="k">حد عايز يبقى شريك؟</p>' +
+      '<p class="small muted" style="margin:6px 0 0">مفيش صفحة تسجيل للشركاء على الموقع لحد دلوقتي. الطريقة الحالية: هو يبعتلك، وانت تضيفه في <code>partners.json</code> بالاسم والـ slug ونسبة مشاركته، وبعد كده لينكه الكامل يظهر هنا جاهز للنسخ.</p></div>';
     $("partners-body").innerHTML = html;
-    fetch("/partners.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (p) {
-      var list = (p && p.partners) || [];
+
+    Promise.all([
+      fetch("/partners.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).catch(function () { return null; }),
+      fetch("/affiliate-data.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).catch(function () { return null; })
+    ]).then(function (res) {
+      var p = res[0] || {}, aff = res[1] || {};
+      var list = p.partners || [];
+      var commission = (aff.totals && aff.totals.commission_egp_total) || 0;
       var el = $("partner-list");
       if (!el) return;
-      if (!list.length) { el.innerHTML = '<div class="card"><p class="k">مفيش شركاء مسجّلين لحد دلوقتي</p><p class="small muted">لما تضيف شريك، هيتكتب هنا بلينكه وأرقامه.</p></div>'; return; }
-      var h = '<div class="table-wrap"><table><thead><tr><th>الشريك</th><th>اللينك</th><th>نسبة المشاركة</th></tr></thead><tbody>';
+      if (!list.length) {
+        el.innerHTML = '<div class="card"><p class="k">مفيش شركاء مسجّلين لحد دلوقتي</p>' +
+          '<p class="small muted" style="margin:6px 0 0">أول ما تضيف شريك، هتلاقي هنا لينكه الكامل جاهز للنسخ، وأرقامه، والمستحق له.</p></div>';
+        return;
+      }
+      var h = '<div class="table-wrap"><table><thead><tr><th>الشريك</th><th>لينك المشاركة</th><th>الزيارات / الضغطات</th><th>المستحق</th><th>صفحته</th></tr></thead><tbody>';
       list.forEach(function (p2) {
-        h += "<tr><td>" + esc(p2.name || p2.slug) + '</td><td><code>?ref=' + esc(p2.slug) + "</code></td><td>" + (p2.share_pct != null ? esc(p2.share_pct) + "%" : "—") + "</td></tr>";
+        var refUrl = "https://ishtryemta.com/?ref=" + encodeURIComponent(p2.slug);
+        var due = (p2.share_pct != null && commission) ? (commission * p2.share_pct / 100) : null;
+        h += "<tr><td><b>" + esc(p2.name || p2.slug) + '</b><div class="small muted">' + esc(p2.slug) + "</div></td>" +
+          '<td><div class="small" style="direction:ltr;word-break:break-all"><a href="' + esc(refUrl) + '" target="_blank" rel="noopener">' + esc(refUrl) + "</a></div>" + copyBtn(refUrl) + "</td>" +
+          '<td class="num">— <span class="small muted">لسه</span></td>' +
+          '<td class="num">' + (due != null ? money(due) : (p2.share_pct != null ? esc(p2.share_pct) + "% من العمولة" : "—")) + "</td>" +
+          '<td><a href="/partners.html" target="_blank" rel="noopener">افتح صفحة الشركاء</a></td></tr>';
       });
-      el.innerHTML = h + "</tbody></table></div>";
-    }).catch(function () { var el = $("partner-list"); if (el) el.textContent = "مش قادر أجيب قائمة الشركاء."; });
+      h += "</tbody></table></div>";
+      h += '<p class="small muted" style="margin-top:10px">صفحة الشركاء بتتفتح بمفتاح واحد دلوقتي، مش مفتاح لكل شريك. عشان تبقى صفحة خاصة لكل شريك، لازم يتعمل لكل واحد مفتاح لوحده.</p>';
+      el.innerHTML = h;
+      Array.prototype.forEach.call(document.querySelectorAll(".copy"), function (b) {
+        b.addEventListener("click", function () {
+          var v = b.getAttribute("data-copy");
+          var done = function () { b.textContent = "اتنسخ ✓"; setTimeout(function () { b.textContent = "نسخ"; }, 1500); };
+          if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(v).then(done, done); }
+          else { done(); }
+        });
+      });
+    });
   }
 
   /* ---------------- seo ---------------- */
