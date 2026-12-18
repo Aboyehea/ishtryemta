@@ -2125,6 +2125,7 @@ def build_partner_view():
         rows.append({
             "h": h,
             "name": str(p.get("name") or ""),
+            "slug": str(p.get("slug") or ""),
             "visits": int(p.get("visits") or 0),
             "clicks": int(p.get("clicks") or 0),
             "sales": int(p.get("sales") or 0),
@@ -2220,7 +2221,7 @@ footer{color:var(--muted);font-size:.78rem;text-align:center;padding:8px 0 0}
   <section class="card hero">
     <p class="eyebrow">حساب الشريك</p>
     <h1 id="pname">أهلاً</h1>
-    <p>ده لينكك الخاص. أي حد يفتح اشتري إمتى من اللينك ده بيتحسب ليك.</p>
+    <p>ده لينكك اللي تشاركه. أي حد يفتح اشتري إمتى منه بيتحسب ليك — انسخه وابعته للمتابعين.</p>
     <div class="linkbox">
       <input id="mylink" readonly dir="ltr" />
       <button id="copy" type="button">انسخ اللينك</button>
@@ -2265,7 +2266,11 @@ footer{color:var(--muted);font-size:.78rem;text-align:center;padding:8px 0 0}
     document.getElementById("c").textContent = row.clicks.toLocaleString("en-US");
     document.getElementById("s").textContent = row.sales.toLocaleString("en-US");
     document.getElementById("sh").textContent = row.share ? (row.share + "%") : "—";
-    var link = location.origin + location.pathname + "?k=" + encodeURIComponent(key);
+    /* The link a partner shares is the referral link (?ref=slug), which
+       ref-partner.js reads. The dashboard link they are already on is never
+       printed anywhere: sharing it would send their followers to their own
+       earnings page and count nothing. */
+    var link = location.origin + "/?ref=" + encodeURIComponent(row.slug || "");
     document.getElementById("mylink").value = link;
     if (row.reported){
       document.getElementById("d").innerHTML = money(row.due) + '<span class="unit">جنيه</span>';
