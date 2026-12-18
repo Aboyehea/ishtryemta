@@ -1080,12 +1080,30 @@ function showSuggestions(q){
   const title = document.getElementById("liveTitle");
   const qWords = normAr(q).split(" ").filter(Boolean).flatMap(w => splitNum(w)).map(stem).filter(Boolean);
   const usable = p => isFinite(lowestFresh(p));
+  /* Suggestions are the last chance to answer the query, so they use the same
+     weighting as the grid (name beats spec, accessories down) and they must
+     answer the NOUN the shopper typed: if anything carries the main word in
+     its name, only those are offered. «آيفون 15» used to suggest a 15-inch
+     laptop and a 15 kg dumbbell set. */
+  const qAcc = qWords.some(w => ACC_WORDS.some(a => a.startsWith(w) || w.startsWith(a)));
+  const noun = qWords[0] || "";
   const scored = PRODUCTS.filter(usable).map(p => {
     let score = 0;
-    qWords.forEach(w => { if (p._tokens.some(t => t.startsWith(w) || (t.length >= 3 && w.startsWith(t)))) score++; });
-    return {p: p, score: score};
-  }).filter(x => x.score > 0).sort((a, b) => b.score - a.score || (b.p.dropPct || 0) - (a.p.dropPct || 0));
-  const picks = scored.map(x => x.p);
+    for (const w of qWords) {
+      let hit = 0;
+      if (p._nameToks.some(t => t === w)) hit = 6;
+      else if (p._nameToks.some(t => t.startsWith(w))) hit = 4;
+      else if (p._tokens.some(t => t === w)) hit = 2;
+      else if (p._tokens.some(t => t.startsWith(w))) hit = 1;
+      score += hit;
+    }
+    if (!qAcc && ACC_WORDS.some(a => p._nameToks.includes(a))) score = score * 0.25;
+    return {p: p, score: score, noun: !!noun && p._nameToks.some(t => t.startsWith(noun))};
+  }).filter(x => x.score > 0);
+  const withNoun = scored.filter(x => x.noun);
+  const picks = (withNoun.length ? withNoun : scored)
+    .sort((a, b) => b.score - a.score || (b.p.dropPct || 0) - (a.p.dropPct || 0))
+    .map(x => x.p);
   const deals = PRODUCTS.filter(p => usable(p) && p.verdict === "buy" && !picks.includes(p))
     .sort((a, b) => (b.dropPct || 0) - (a.dropPct || 0));
   const list = picks.concat(deals).slice(0, 8);
