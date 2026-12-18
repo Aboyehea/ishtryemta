@@ -38,7 +38,10 @@ ROOT_FILES = [
     "apple-touch-icon.png",
     "googlee50685d5da6845b1.html",
     "products.json",
-    "Ishtryemta_App_v9.apk",
+    "Ishtryemta_App_v10.apk",
+    "privacy.html",
+    "terms.html",
+    "404.html",
 ]
 # Every sitemap file (the index plus its core and product chunks).
 ROOT_FILES += sorted(
