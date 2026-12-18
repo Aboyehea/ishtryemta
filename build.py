@@ -532,6 +532,7 @@ __CSS__
 <footer>
   <div class="wrap">
     <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
+    <p><a href="../privacy.html">سياسة الخصوصية</a></p>
   </div>
 </footer>
 __HEADER_JS__
@@ -1533,6 +1534,7 @@ __CSS__
       <p><b>أسعار التصنيفات في مصر:</b> __CAT_NAV__</p>
     </nav>
     <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
+    <p><a href="privacy.html">سياسة الخصوصية</a></p>
   </div>
 </footer>
 <style>.catnav a{display:inline-block;margin:0 0 6px 10px;font-weight:700}</style>
@@ -1623,6 +1625,7 @@ __CSS__
 <footer>
   <div class="wrap">
     <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
+    <p><a href="../privacy.html">سياسة الخصوصية</a></p>
   </div>
 </footer>
 <script>
