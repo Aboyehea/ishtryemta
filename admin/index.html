@@ -361,6 +361,7 @@ td.num{font-weight:800;white-space:nowrap}
       state.products = data;
       renderProducts();
       renderRefreshState();
+      if (state.data) renderOverview();
     });
   }
 
@@ -390,10 +391,36 @@ td.num{font-weight:800;white-space:nowrap}
       var l2 = $("ov-line");
       l2.className = "big-line flat";
       l2.textContent = "أرقام الزوار لسه مش موصولة بلوحة التحكم.";
-      $("ov-notice").innerHTML = '<div class="notice"><b>ليه الأرقام فاضية؟</b>' +
-        'الزيارات بتتسجل في Google Analytics، واللوحة محتاجة إذن قراءة عشان تجيبها. لحد ما الإذن يتظبط، القسم ده بيفضل فاضي — مش صفر.</div>';
+      $("ov-notice").innerHTML = '<div class="notice"><b>زوار الموقع لسه مش موصولين</b>' +
+        'الزيارات بتتسجل في Google Analytics، واللوحة محتاجة إذن قراءة واحد عشان تجيبها. لحد ما الإذن يتظبط، الأرقام دي بتفضل فاضية — مش صفر.</div>';
     }
+    cards = cards.concat(catalogCards());
     $("ov-cards").innerHTML = cards.join("");
+  }
+
+  /* Numbers that need no analytics at all: they come from the catalogue the
+     site is actually serving. The first screen stays useful even when the
+     visitor numbers are not connected yet. */
+  function catalogCards() {
+    var d = state.products;
+    if (!d || !d.products) return [];
+    var offers = 0, noAff = 0, stores = {}, checked = {};
+    d.products.forEach(function (p) {
+      (p.retailers || []).forEach(function (r) {
+        offers++;
+        if (!r.affiliate_url) noAff++;
+        if (r.store) stores[r.store] = 1;
+        if (r.last_checked) checked[r.last_checked] = 1;
+      });
+    });
+    var dates = Object.keys(checked).sort();
+    var newest = dates.length ? dates[dates.length - 1] : "—";
+    return [
+      card("منتجات على الموقع", nf(d.products.length), "صفحة منتج"),
+      card("عروض أسعار", nf(offers), "من " + nf(Object.keys(stores).length) + " متجر"),
+      card("عروض من غير لينك أفلييت", nf(noAff), noAff ? "محتاجة تظبيط" : "كله متظبط"),
+      card("آخر فحص سعر", newest, "أحدث تاريخ في الملف")
+    ];
   }
 
   function card(k, v, n) {

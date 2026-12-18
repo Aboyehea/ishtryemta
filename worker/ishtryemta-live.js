@@ -35,7 +35,7 @@ function withNoonUtm(url) {
 // secret (never in this file); the public key is public by design and is
 // embedded in the site JS too.
 const VAPID_PUBLIC_KEY = 'BMnbDJLpxGorD4jcATEuzUU92Ijes1KIDuwKvs7KHdfVg2jlh4R5LPnBut7MfGmGhIU1YsS9XNXuIF3Xd2rw_QM';
-const VAPID_SUBJECT = 'https://aboyehea.github.io/ishtryemta/';
+const VAPID_SUBJECT = 'https://ishtryemta.com/';
 
 function b64urlEncode(buf) {
   const bytes = buf instanceof Uint8Array ? buf : new Uint8Array(buf);
@@ -571,9 +571,32 @@ function imageNear(html, code) {
   return m ? m[0] : null;
 }
 
-async function searchNoonAt(q, debug, url, extraHeaders) {
-  const res = await fetchHtml(url, 5000, UA, 'ar-EG,ar;q=0.9,en;q=0.8', 1, extraHeaders || null);
+async function searchNoonAt(q, debug, url, extraHeaders, ua) {
+  const res = await fetchHtml(url, 5000, ua || UA, 'ar-EG,ar;q=0.9,en;q=0.8', 1, extraHeaders || null);
   if (!res.ok) return { store: 'noon', ok: false, status: res.status, error: res.error || null, attempts: res.attempts, searchUrl: url, results: [] };
+  // Catalog-API variant returns JSON, not HTML: parse hits defensively.
+  const trimmed = res.html.trim();
+  if (trimmed.startsWith('{')) {
+    try {
+      const data = JSON.parse(trimmed);
+      const hits = data.hits || data.items || data.products || (data.data && (data.data.hits || data.data.items)) || [];
+      const results = [];
+      for (const h of hits) {
+        const name = (h.name || h.title || '').trim();
+        const price = Number(h.sale_price || h.price || h.salePrice || 0);
+        const sku = h.sku || h.code || h.id || null;
+        let url2 = h.url || h.product_url || null;
+        if (url2 && url2.startsWith('/')) url2 = 'https://www.noon.com' + url2;
+        if (!url2 && sku && h.slug) url2 = 'https://www.noon.com/egypt-en/' + h.slug + '/' + sku + '/p/';
+        if (!name || !price || !url2 || !url2.includes('noon.com')) continue;
+        results.push({ store: 'noon', name, price, oldPrice: Number(h.price) > price ? Number(h.price) : null, currency: 'EGP', url: url2, image: (typeof h.image === 'string' && h.image.startsWith('http')) ? h.image : null, inStock: h.is_buyable !== false && h.isBuyable !== false, buyUrl: withNoonUtm(url2) });
+        if (results.length >= 12) break;
+      }
+      const outJ = { store: 'noon', ok: true, status: 200, attempts: res.attempts, searchUrl: url, results, html_len: res.html.length };
+      if (debug) outJ.diag = { html_len: res.html.length, json_hits: hits.length, head: trimmed.slice(0, 400) };
+      return outJ;
+    } catch (e) { /* fall through to HTML parsing */ }
+  }
   const blocks = jsonLdBlocks(res.html);
   const items = itemsFromJsonLd(blocks);
   const results = [];
@@ -595,7 +618,7 @@ async function searchNoonAt(q, debug, url, extraHeaders) {
     });
     if (results.length >= 12) break;
   }
-  const out = { store: 'noon', ok: true, status: 200, attempts: res.attempts, searchUrl: url, results };
+  const out = { store: 'noon', ok: true, status: 200, attempts: res.attempts, searchUrl: url, results, html_len: res.html.length };
   if (debug) {
     const il = blocks.find((b) => b && b['@type'] === 'ItemList');
     const sample = il && Array.isArray(il.itemListElement) ? JSON.stringify(il.itemListElement.slice(0, 2)).slice(0, 600) : null;
@@ -655,23 +678,51 @@ const NOON_BROWSER_HEADERS = {
 };
 async function searchNoon(q, debug) {
   const enc = encodeURIComponent(q);
+  const MOBILE_UA = 'Mozilla/5.0 (Linux; Android 14; SM-S928B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.6778.39 Mobile Safari/537.36';
+  const CHROME131 = { ...NOON_BROWSER_HEADERS, 'sec-ch-ua': '"Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"' };
+  const API_HEADERS = { ...NOON_BROWSER_HEADERS, 'Accept': 'application/json', 'x-locale': 'en-eg', 'x-platform': 'web', 'x-country': 'eg' };
+  // Session warmup: fetch the Egypt homepage first and carry its cookies
+  // into the search request (some WAFs 520 cookieless edge requests).
+  let cookie = null;
+  let warmStatus = null;
+  try {
+    const ctrl = new AbortController();
+    const t = setTimeout(() => ctrl.abort(), 4000);
+    const wr = await fetch('https://www.noon.com/egypt-en/', { signal: ctrl.signal, headers: { 'User-Agent': UA, ...NOON_BROWSER_HEADERS }, redirect: 'follow' });
+    clearTimeout(t);
+    warmStatus = wr.status;
+    const sc = (typeof wr.headers.getSetCookie === 'function' ? wr.headers.getSetCookie() : [wr.headers.get('set-cookie') || '']).filter(Boolean);
+    if (sc.length) cookie = sc.map((c) => c.split(';')[0]).join('; ');
+    try { await wr.text(); } catch (e) { /* drain */ }
+  } catch (e) { warmStatus = 0; }
+  const withCookie = cookie ? { ...CHROME131, Cookie: cookie } : CHROME131;
   const variants = [
-    ['https://www.noon.com/egypt-en/search/?q=' + enc, null],
-    ['https://www.noon.com/egypt-ar/search/?q=' + enc, null],
-    ['https://www.noon.com/egypt-en/search/?q=' + enc, NOON_BROWSER_HEADERS],
-    ['https://www.noon.com/egypt-ar/search/?q=' + enc, NOON_BROWSER_HEADERS],
-    ['https://www.noon.com/egypt-en/search?q=' + enc, NOON_BROWSER_HEADERS],
-    ['https://www.noon.com/_svc/catalog/api/v3/u/search?q=' + enc, { ...NOON_BROWSER_HEADERS, 'Accept': 'application/json', 'x-locale': 'en-eg' }],
+    ['en', 'https://www.noon.com/egypt-en/search/?q=' + enc, null, null],
+    ['ar', 'https://www.noon.com/egypt-ar/search/?q=' + enc, null, null],
+    ['en-browser', 'https://www.noon.com/egypt-en/search/?q=' + enc, CHROME131, null],
+    ['en-warm-cookie', 'https://www.noon.com/egypt-en/search/?q=' + enc, withCookie, null],
+    ['no-www', 'https://noon.com/egypt-en/search/?q=' + enc, CHROME131, null],
+    ['com-eg', 'https://www.noon.com.eg/egypt-en/search/?q=' + enc, CHROME131, null],
+    ['en-params', 'https://www.noon.com/egypt-en/search/?q=' + enc + '&page=1&limit=24', CHROME131, null],
+    ['en-mobile', 'https://www.noon.com/egypt-en/search/?q=' + enc, CHROME131, MOBILE_UA],
+    ['api-www', 'https://www.noon.com/_svc/catalog/api/v3/u/search?q=' + enc + '&limit=24', API_HEADERS, null],
+    ['api-svc', 'https://svc.noon.com/catalog/api/v3/u/search?q=' + enc + '&limit=24', API_HEADERS, null],
+    ['api-cookie', 'https://www.noon.com/_svc/catalog/api/v3/u/search?q=' + enc + '&limit=24', cookie ? { ...API_HEADERS, Cookie: cookie } : API_HEADERS, null],
   ];
+  const attemptsLog = [{ variant: 'warmup-home', status: warmStatus, cookie: !!cookie }];
   let lastOkEmpty = null;
   let last = null;
-  for (const [url, headers] of variants) {
-    const r = await searchNoonAt(q, debug, url, headers);
+  for (const [label, url, headers, ua] of variants) {
+    const r = await searchNoonAt(q, debug, url, headers, ua);
+    attemptsLog.push({ variant: label, status: r.status, html_len: r.html_len || null, count: r.results ? r.results.length : 0 });
+    r.attemptsLog = attemptsLog;
     last = r;
     if (r.ok && r.results.length) return r;
     if (r.ok && !lastOkEmpty) lastOkEmpty = r;
   }
-  return lastOkEmpty || last;
+  const out = lastOkEmpty || last;
+  out.attemptsLog = attemptsLog;
+  return out;
 }
 
 // Amazon: results are <div data-asin="B0..."> blocks; the price lives in the
@@ -711,7 +762,7 @@ async function searchAmazon(q, debug) {
       url: 'https://www.amazon.eg/dp/' + asin,
       image: srcM ? srcM[1] : null,
       inStock: true,
-      buyUrl: 'https://www.amazon.eg/dp/' + asin + '?tag=ishtryemta-21',
+      buyUrl: 'https://www.amazon.eg/dp/' + asin + '?tag=ishtryemta-20',
     });
     if (results.length >= 12) break;
   }
@@ -740,11 +791,620 @@ async function searchAmazon(q, debug) {
   return out;
 }
 
+// --- RESOLVE-LINK BEGIN ---
+// GET /resolve-link?url=<product URL> — "ابحث بالرابط" (2026-12-05): a customer
+// pastes a product link (Noon/Jumia/Amazon), we fetch the page server-side
+// and return the product's store, name, price and image. Only known store
+// hosts are allowed — this is NOT an open proxy. The homepage matches the
+// result against the catalog and attaches the right affiliate link.
+const RESOLVE_HOSTS = {
+  'noon.com': 'noon',
+  'jumia.com.eg': 'jumia',
+  'jumia.com': 'jumia',
+  'jmia.io': 'jumia',
+  'amazon.eg': 'amazon',
+  'amazon.com': 'amazon',
+  'amzn.to': 'amazon',
+};
+function resolveStore(host) {
+  host = (host || '').toLowerCase().replace(/^www\./, '');
+  for (const [h, s] of Object.entries(RESOLVE_HOSTS)) {
+    if (host === h || host.endsWith('.' + h)) return s;
+  }
+  return null;
+}
+function metaContent(html, prop) {
+  const re1 = new RegExp('<meta[^>]*(?:property|name)=["\']' + prop + '["\'][^>]*content=["\']([^"\']+)["\']', 'i');
+  const m1 = html.match(re1);
+  if (m1) return m1[1];
+  const re2 = new RegExp('<meta[^>]*content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\']' + prop + '["\']', 'i');
+  const m2 = html.match(re2);
+  return m2 ? m2[1] : null;
+}
+function cleanTitle(t) {
+  if (!t) return null;
+  const out = t.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'")
+    .replace(/\s*[|\-–—:]\s*(Noon|Jumia|Amazon|جوميا|أمازون|نون|Buy\s+Online)[^|\-–—]*$/i, '')
+    .replace(/\s+/g, ' ').trim();
+  return out || null;
+}
+function priceFromText(s) {
+  if (s == null) return null;
+  const m = String(s).match(/([\d,]+(?:\.\d{1,2})?)/);
+  if (!m) return null;
+  const v = Number(m[1].replace(/,/g, ''));
+  return v > 0 ? v : null;
+}
+
+// Noon product code from a Noon product/search URL (worker-side copy of the
+// code extraction searchNoon uses inline).
+function noonCodeFromUrl(url) {
+  const m = String(url || '').match(/\/([A-Za-z0-9]{8,})\/p\//);
+  return m ? m[1] : null;
+}
+// Amazon sometimes serves a stub/bot-check page whose title is just the
+// store name ("Amazon.eg") — that is not a product. Treat it as a failed
+// fetch so the client shows the honest "couldn't read the link" message.
+function isStubName(name) {
+  const n = String(name || '').trim().toLowerCase();
+  return !n || n.length < 8 || /^(amazon(\.eg|\.com)?|noon(\.com)?|jumia(\.com(\.eg)?)?)$/.test(n);
+}
+function titleCaseSlug(s) {
+  return String(s || '').split(/\s+/).map((w) => (/[0-9]/.test(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
+}
+// Product name from the URL slug (Noon/Jumia slugs carry the full name).
+// Noon: the segment before /<CODE>/p/. Jumia: the .html segment minus the tail.
+function slugToName(u, store) {
+  const parts = u.pathname.split('/').filter(Boolean);
+  if (store === 'noon') {
+    const ci = parts.findIndex((p) => /^[A-Z0-9]{10,}$/.test(p));
+    if (ci > 0) return titleCaseSlug(parts[ci - 1].replace(/[-_]+/g, ' '));
+    return null;
+  }
+  if (store === 'jumia') {
+    const last = parts[parts.length - 1] || '';
+    const m = last.match(/^(.+?)(?:-(mpg\d+|\d{6,}))?\.html$/);
+    if (!m) return null;
+    return titleCaseSlug(m[1].replace(/[-_]+/g, ' '));
+  }
+  return null; // Amazon /dp/ASIN URLs carry no name in the slug.
+}
+function slugQuery(name) {
+  return String(name || '').split(/\s+/).slice(0, 8).join(' ');
+}
+// Pick the Noon search result for a pasted link: same product code first,
+// else the best name-token overlap (>= 0.5).
+function pickNoonResult(results, code, slugName) {
+  if (code) {
+    const same = results.find((r) => noonCodeFromUrl(r.buyUrl) === code);
+    if (same) return same;
+  }
+  if (!slugName) return null;
+  const toks = slugName.toLowerCase().split(/[\s\-–—\/().,]+/).filter((t) => t.length > 1);
+  if (toks.length < 2) return null;
+  let best = null, bestScore = 0;
+  for (const r of results) {
+    const hay = String(r.name || '').toLowerCase().split(/[\s\-–—\/().,]+/).filter(Boolean);
+    let hit = 0;
+    for (const t of toks) if (hay.some((h) => h.indexOf(t) === 0 || t.indexOf(h) === 0)) hit++;
+    const score = hit / toks.length;
+    if (score > bestScore) { bestScore = score; best = r; }
+  }
+  return bestScore >= 0.5 ? best : null;
+}
+// Parse a fetched product page (JSON-LD Product -> Open Graph -> <title>,
+// with Noon card-price and Amazon offscreen-price fallbacks).
+function parseProductPage(html, finalUrl, pastedUrl, store) {
+  let name = null, price = null, image = null;
+  // Jumia product pages nest the Product node inside an @graph array
+  // ([Product, ItemPage, BreadcrumbList, Organization]) — flatten @graph
+  // members so the Product node is found (verified 2026-12-06).
+  const flatNodes = [];
+  for (const b of jsonLdBlocks(html)) {
+    const arr = Array.isArray(b) ? b : [b];
+    for (const node of arr) {
+      if (node && Array.isArray(node['@graph'])) flatNodes.push(...node['@graph']);
+      else flatNodes.push(node);
+    }
+  }
+  for (const node of flatNodes) {
+      if (!node || typeof node !== 'object') continue;
+      const type = node['@type'];
+      if (type !== 'Product' && !(Array.isArray(type) && type.includes('Product'))) continue;
+      if (!name && node.name) name = String(node.name).trim();
+      const off = node.offers;
+      const off0 = Array.isArray(off) ? off[0] : off;
+      if (!price && off0 && off0.price != null) price = Number(off0.price) || null;
+      // Jumia's Product.image is an ImageObject ({contentUrl: [...]}) — the
+      // client expects a URL string, so unwrap it (verified 2026-12-06).
+      if (!image && node.image) {
+        const im = node.image;
+        if (typeof im === 'string') image = im;
+        else if (Array.isArray(im)) image = typeof im[0] === 'string' ? im[0] : (im[0] && (im[0].contentUrl || im[0].url)) || null;
+        else if (im && typeof im === 'object') image = (Array.isArray(im.contentUrl) ? im.contentUrl[0] : im.contentUrl) || im.url || null;
+      }
+  }
+  if (!name) name = cleanTitle(metaContent(html, 'og:title'));
+  if (!image) image = metaContent(html, 'og:image');
+  if (!price) price = priceFromText(metaContent(html, 'og:price:amount') || metaContent(html, 'product:price:amount'));
+  if (!name) {
+    const tm = html.match(/<title[^>]*>([^<]+)<\/title>/i);
+    if (tm) name = cleanTitle(tm[1]);
+  }
+  let code = null;
+  if (store === 'noon') {
+    const cm = finalUrl.match(/\/([A-Z0-9]{10,})\/p\//) || pastedUrl.match(/\/([A-Z0-9]{10,})\/p\//);
+    code = cm ? cm[1] : null;
+    if (!price && code) price = priceNear(html, code);
+  }
+  if (store === 'amazon' && !price) {
+    // Arabic Amazon pages show the price with جنيه, not EGP.
+    const am = html.match(/<span class="a-offscreen">([^<]*(?:EGP|جنيه)[^<]*)<\/span>/);
+    if (am) price = priceFromText(am[1]);
+  }
+  let tail = null;
+  if (store === 'jumia') {
+    const tm2 = finalUrl.match(/\/([^\/]+)\.html(?:[?#]|$)/) || pastedUrl.match(/\/([^\/]+)\.html(?:[?#]|$)/);
+    if (tm2) {
+      const mm = tm2[1].match(/(mpg\d+|\d{6,})$/);
+      tail = mm ? mm[1] : null;
+    }
+  }
+  return { name, price: price || null, image: image || null, code, tail };
+}
+
+async function resolveLink(rawUrl) {
+  let u;
+  try { u = new URL(rawUrl); } catch (e) { return { ok: false, error: 'bad_url' }; }
+  if (u.protocol !== 'http:' && u.protocol !== 'https:') return { ok: false, error: 'bad_url' };
+  let store = resolveStore(u.hostname);
+  if (!store) return { ok: false, error: 'unsupported_store' };
+  // Product-URL shape guard: a category/search/homepage link is not a
+  // product, no matter the store — fail fast without fetching anything.
+  let code = null, tail = null;
+  if (store === 'noon') {
+    const cm = u.href.match(/\/([A-Z0-9]{10,})\/p\//);
+    if (!cm) return { ok: false, error: 'not_a_product' };
+    code = cm[1];
+  } else if (store === 'jumia') {
+    const tm = u.pathname.match(/\/([^\/]+)\.html(?:[?#]|$)/);
+    const mm = tm ? tm[1].match(/(mpg\d+|\d{6,})$/) : null;
+    if (!tm || !mm) return { ok: false, error: 'not_a_product' };
+    tail = mm[1];
+  } else if (store === 'amazon') {
+    const am = u.href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})(?:[\/?#]|$)/);
+    if (!am) return { ok: false, error: 'not_a_product' };
+  }
+  const slugName = slugToName(u, store);
+  // Noon product pages hang from datacenter IPs (verified: a plain fetch
+  // never returns, while the Noon SEARCH page answers in <2s) — so for Noon
+  // go straight to the slug + live-search path and pick by product code.
+  if (store === 'noon' && slugName) {
+    const n = await searchNoon(slugQuery(slugName), false);
+    if (n.ok && n.results.length) {
+      const best = pickNoonResult(n.results, code, slugName);
+      if (best && noonCodeFromUrl(best.buyUrl) === code) {
+        return { ok: true, store, name: best.name, price: best.price, currency: 'EGP', image: best.image, url: best.url, code, tail: null };
+      }
+      if (best) {
+        return { ok: true, store, name: slugName, price: null, currency: 'EGP', image: null, url: u.href, code, tail: null, noonMatch: best };
+      }
+    }
+    // Search found nothing usable: the slug still identifies the product.
+    return { ok: true, store, name: slugName, price: null, currency: 'EGP', image: null, url: u.href, code, tail: null };
+  }
+  // Jumia / Amazon: try the product page first (fails fast on 403/503).
+  // Jumia fetches use the bot UA + English language (see BOT_UA) so the
+  // page stays on the English version (Arabic headers redirect to /ar/,
+  // whose names don't match the catalog); Amazon keeps the browser UA.
+  const res = await fetchHtml(u.href, 8000, store === 'jumia' ? BOT_UA : UA, store === 'jumia' ? 'en-US,en;q=0.9' : 'ar-EG,ar;q=0.9,en;q=0.8');
+  if (res.ok) {
+    const finalUrl = res.url || u.href;
+    let finalHost = null;
+    try { finalHost = new URL(finalUrl).hostname; } catch (e) { /* keep original */ }
+    store = resolveStore(finalHost) || store;
+    const parsed = parseProductPage(res.html, finalUrl, u.href, store);
+    if (parsed.name && !isStubName(parsed.name)) {
+      return { ok: true, store, name: parsed.name, price: parsed.price, currency: 'EGP', image: parsed.image, url: finalUrl, code: parsed.code || code, tail: parsed.tail || tail };
+    }
+  }
+  // Page fetch failed (Jumia 403s datacenter IPs) or had no name: fall back
+  // to the slug name + a live Noon search for a buyable alternative.
+  if (slugName) {
+    const n = await searchNoon(slugQuery(slugName), false);
+    let noonMatch = null;
+    if (n.ok && n.results.length) noonMatch = pickNoonResult(n.results, null, slugName);
+    const out = { ok: true, store, name: slugName, price: null, currency: 'EGP', image: null, url: u.href, code, tail };
+    if (noonMatch) out.noonMatch = noonMatch;
+    return out;
+  }
+  return { ok: false, error: 'fetch_failed', status: res.status };
+}
+// --- RESOLVE-LINK END ---
+
+// ===================== ADMIN PANEL (added 2026-12-19) =====================
+// One page on the site (/admin) that the owner alone can open, with the
+// numbers he asked for. Everything secret lives in Worker secrets:
+//   ADMIN_EMAIL            his login email (not secret, but kept out of code)
+//   ADMIN_PASS_HASH/SALT   PBKDF2-SHA256 of the password he chose in the vault
+//   ADMIN_ITER             PBKDF2 iteration count
+//   ADMIN_SESSION_SECRET   HMAC key for the session token
+//   GA4_SA_EMAIL/GA4_SA_KEY/GA4_PROPERTY   optional Google Analytics reader
+// The page holds no secret: it only ever sees a short-lived signed token.
+// Auth rules: constant-time compares, generic failure (never says which half
+// was wrong), per-IP rate limit in KV, a small delay on failure, and
+// no-store on every admin response.
+
+const ADMIN_SESSION_HOURS = 12;
+const ADMIN_MAX_FAILS = 8;
+const ADMIN_WINDOW_SEC = 900;
+const ADMIN_ORIGINS = ['https://ishtryemta.com', 'https://www.ishtryemta.com'];
+
+function adminCors(request) {
+  const origin = request.headers.get('Origin') || '';
+  return {
+    'Access-Control-Allow-Origin': ADMIN_ORIGINS.includes(origin) ? origin : ADMIN_ORIGINS[0],
+    'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
+    'Access-Control-Allow-Headers': 'Content-Type, Authorization',
+    'Access-Control-Max-Age': '600',
+    'Vary': 'Origin',
+    'Cache-Control': 'no-store',
+  };
+}
+
+function adminJson(request, data, status = 200) {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: { 'Content-Type': 'application/json; charset=utf-8', ...adminCors(request) },
+  });
+}
+
+function hexToBytes(hex) {
+  const out = new Uint8Array(hex.length / 2);
+  for (let i = 0; i < out.length; i++) out[i] = parseInt(hex.substr(i * 2, 2), 16);
+  return out;
+}
+
+function bytesToHex(buf) {
+  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
+}
+
+function b64urlStr(str) {
+  const bytes = new TextEncoder().encode(str);
+  let s = '';
+  for (let i = 0; i < bytes.length; i++) s += String.fromCharCode(bytes[i]);
+  return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+
+function b64urlBuf(buf) {
+  const bytes = buf instanceof Uint8Array ? buf : new Uint8Array(buf);
+  let s = '';
+  for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+  return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+
+function b64ToBytes(b64) {
+  const bin = atob(b64);
+  const out = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+  return out;
+}
+
+function b64urlDecodeStr(s) {
+  const b64 = s.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((s.length + 3) % 4);
+  return new TextDecoder().decode(b64ToBytes(b64));
+}
+
+// Length-safe comparison: same cost whatever the input, never short-circuits.
+function ctEqual(a, b) {
+  if (typeof a !== 'string' || typeof b !== 'string') return false;
+  let diff = a.length ^ b.length;
+  const n = Math.max(a.length, b.length);
+  for (let i = 0; i < n; i++) {
+    diff |= (a.charCodeAt(i) || 0) ^ (b.charCodeAt(i) || 0);
+  }
+  return diff === 0;
+}
+
+async function pbkdf2Hex(password, saltHex, iterations) {
+  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveBits']);
+  const bits = await crypto.subtle.deriveBits(
+    { name: 'PBKDF2', salt: hexToBytes(saltHex), iterations, hash: 'SHA-256' },
+    key,
+    256
+  );
+  return bytesToHex(bits);
+}
+
+async function adminHmac(secret, msg) {
+  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  return b64urlBuf(await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(msg)));
+}
+
+async function adminSession(env, email) {
+  const payload = b64urlStr(JSON.stringify({ sub: email, exp: Math.floor(Date.now() / 1000) + ADMIN_SESSION_HOURS * 3600 }));
+  const sig = await adminHmac(env.ADMIN_SESSION_SECRET, payload);
+  return { token: payload + '.' + sig, exp: Math.floor(Date.now() / 1000) + ADMIN_SESSION_HOURS * 3600 };
+}
+
+async function adminVerify(env, request) {
+  const auth = request.headers.get('Authorization') || '';
+  const token = auth.replace(/^Bearer\s+/i, '').trim();
+  if (!token || !env.ADMIN_SESSION_SECRET) return null;
+  const dot = token.lastIndexOf('.');
+  if (dot < 1) return null;
+  const payload = token.slice(0, dot);
+  const sig = token.slice(dot + 1);
+  const expect = await adminHmac(env.ADMIN_SESSION_SECRET, payload);
+  if (!ctEqual(sig, expect)) return null;
+  let claims;
+  try { claims = JSON.parse(b64urlDecodeStr(payload)); } catch (e) { return null; }
+  if (!claims || typeof claims.exp !== 'number' || claims.exp * 1000 < Date.now()) return null;
+  return claims;
+}
+
+async function adminLog(env, kind, text) {
+  if (!env.PUSH_SUBS) return;
+  const ts = new Date().toISOString();
+  const key = 'adm:log:' + ts + ':' + Math.random().toString(36).slice(2, 8);
+  try { await env.PUSH_SUBS.put(key, JSON.stringify({ ts, kind, text }), { expirationTtl: 60 * 60 * 24 * 120 }); } catch (e) { /* logging must never break a request */ }
+}
+
+async function adminRate(env, ip) {
+  if (!env.PUSH_SUBS) return { blocked: false };
+  try {
+    const cur = parseInt((await env.PUSH_SUBS.get('admrl:' + ip)) || '0', 10) || 0;
+    return { blocked: cur >= ADMIN_MAX_FAILS, fails: cur };
+  } catch (e) { return { blocked: false }; }
+}
+
+async function adminNoteFail(env, ip) {
+  if (!env.PUSH_SUBS) return;
+  try {
+    const cur = parseInt((await env.PUSH_SUBS.get('admrl:' + ip)) || '0', 10) || 0;
+    await env.PUSH_SUBS.put('admrl:' + ip, String(cur + 1), { expirationTtl: ADMIN_WINDOW_SEC });
+  } catch (e) { /* ignore */ }
+}
+
+// ---- Google Analytics 4 reader (service account, JWT bearer) ----
+let GA4_TOKEN_CACHE = { token: null, exp: 0 };
+
+async function ga4AccessToken(env) {
+  if (!env.GA4_SA_EMAIL || !env.GA4_SA_KEY || !env.GA4_PROPERTY) return null;
+  const now = Math.floor(Date.now() / 1000);
+  if (GA4_TOKEN_CACHE.token && GA4_TOKEN_CACHE.exp > now + 60) return GA4_TOKEN_CACHE.token;
+  const header = b64urlStr(JSON.stringify({ alg: 'RS256', typ: 'JWT' }));
+  const claim = b64urlStr(JSON.stringify({
+    iss: env.GA4_SA_EMAIL,
+    scope: 'https://www.googleapis.com/auth/analytics.readonly',
+    aud: 'https://oauth2.googleapis.com/token',
+    exp: now + 3600,
+    iat: now,
+  }));
+  const unsigned = header + '.' + claim;
+  const pem = env.GA4_SA_KEY.replace(/\\n/g, '\n').replace(/-----[^-]+-----/g, '').replace(/\s+/g, '');
+  const der = b64ToBytes(pem);
+  const key = await crypto.subtle.importKey('pkcs8', der, { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['sign']);
+  const sig = await crypto.subtle.sign({ name: 'RSASSA-PKCS1-v1_5' }, key, new TextEncoder().encode(unsigned));
+  const jwt = unsigned + '.' + b64urlBuf(sig);
+  const res = await fetch('https://oauth2.googleapis.com/token', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: 'grant_type=' + encodeURIComponent('urn:ietf:params:oauth:grant-type:jwt-bearer') + '&assertion=' + jwt,
+  });
+  const data = await res.json();
+  if (!data.access_token) return null;
+  GA4_TOKEN_CACHE = { token: data.access_token, exp: now + (data.expires_in || 3600) };
+  return data.access_token;
+}
+
+async function ga4Run(env, token, body) {
+  const res = await fetch('https://analyticsdata.googleapis.com/v1beta/properties/' + env.GA4_PROPERTY + ':runReport', {
+    method: 'POST',
+    headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  });
+  if (!res.ok) throw new Error('ga4 ' + res.status);
+  return res.json();
+}
+
+function ga4Rows(report) {
+  if (!report || !report.rows) return [];
+  const dims = (report.dimensionHeaders || []).map((h) => h.name);
+  const mets = (report.metricHeaders || []).map((h) => h.name);
+  return report.rows.map((row) => {
+    const o = {};
+    (row.dimensionValues || []).forEach((v, i) => { o[dims[i] || 'd' + i] = v.value; });
+    (row.metricValues || []).forEach((v, i) => { o[mets[i] || 'm' + i] = Number(v.value); });
+    return o;
+  });
+}
+
+async function ga4Summary(env) {
+  const token = await ga4AccessToken(env);
+  if (!token) return { connected: false, reason: 'no_credentials' };
+  try {
+    const range = (start, end) => [{ startDate: start, endDate: end }];
+    const totals = await ga4Run(env, token, {
+      dateRanges: [
+        { startDate: 'today', endDate: 'today', name: 'today' },
+        { startDate: 'yesterday', endDate: 'yesterday', name: 'yesterday' },
+        { startDate: '7daysAgo', endDate: 'today', name: 'd7' },
+        { startDate: '30daysAgo', endDate: 'today', name: 'd30' },
+      ],
+      metrics: [{ name: 'totalUsers' }, { name: 'sessions' }, { name: 'screenPageViews' }],
+    });
+    const out = { connected: true, ranges: {} };
+    (totals.rows || []).forEach((row, i) => {
+      const name = ['today', 'yesterday', 'd7', 'd30'][i];
+      out.ranges[name] = {
+        users: Number(row.metricValues[0].value),
+        sessions: Number(row.metricValues[1].value),
+        views: Number(row.metricValues[2].value),
+      };
+    });
+    // where visitors came from, 30 days
+    const src = await ga4Run(env, token, {
+      dateRanges: range('30daysAgo', 'today'),
+      dimensions: [{ name: 'sessionDefaultChannelGroup' }],
+      metrics: [{ name: 'sessions' }],
+      orderBys: [{ metric: { metricName: 'sessions' }, desc: true }],
+      limit: 8,
+    });
+    out.sources = ga4Rows(src).map((r) => ({ name: r.sessionDefaultChannelGroup || '(not set)', sessions: r.sessions }));
+    // devices
+    const dev = await ga4Run(env, token, {
+      dateRanges: range('30daysAgo', 'today'),
+      dimensions: [{ name: 'deviceCategory' }],
+      metrics: [{ name: 'sessions' }],
+      orderBys: [{ metric: { metricName: 'sessions' }, desc: true }],
+      limit: 5,
+    });
+    out.devices = ga4Rows(dev).map((r) => ({ name: r.deviceCategory || '(not set)', sessions: r.sessions }));
+    // top pages, 30 days
+    const pages = await ga4Run(env, token, {
+      dateRanges: range('30daysAgo', 'today'),
+      dimensions: [{ name: 'pagePath' }],
+      metrics: [{ name: 'screenPageViews' }, { name: 'totalUsers' }],
+      orderBys: [{ metric: { metricName: 'screenPageViews' }, desc: true }],
+      limit: 12,
+    });
+    out.pages = ga4Rows(pages).map((r) => ({ path: r.pagePath, views: r.screenPageViews, users: r.totalUsers }));
+    // outbound clicks recorded by ref-partner.js (only on ?ref= visits)
+    const clicks = await ga4Run(env, token, {
+      dateRanges: range('30daysAgo', 'today'),
+      dimensions: [{ name: 'eventName' }],
+      metrics: [{ name: 'eventCount' }],
+      dimensionFilter: { filter: { fieldName: 'eventName', inListFilter: { values: ['ref_outbound', 'ref_visit'] } } },
+      limit: 10,
+    });
+    out.events = ga4Rows(clicks).map((r) => ({ name: r.eventName, count: r.eventCount }));
+    return out;
+  } catch (e) {
+    return { connected: false, reason: 'ga4_error', detail: String(e && e.message || e) };
+  }
+}
+
+async function adminData(request, env, ctx) {
+  const claims = await adminVerify(env, request);
+  if (!claims) return adminJson(request, { error: 'unauthorized' }, 401);
+  const out = { ok: true, email: claims.sub, now: new Date().toISOString() };
+
+  // Analytics (GA4). Honest about not being connected rather than showing 0s.
+  out.traffic = await ga4Summary(env);
+
+  // Activity log, newest first.
+  out.activity = [];
+  if (env.PUSH_SUBS) {
+    try {
+      const listed = await env.PUSH_SUBS.list({ prefix: 'adm:log:', limit: 40 });
+      const rows = await Promise.all(listed.keys.map((k) => env.PUSH_SUBS.get(k.name, 'json')));
+      out.activity = rows.filter(Boolean).sort((a, b) => (a.ts < b.ts ? 1 : -1));
+    } catch (e) { /* ignore */ }
+  }
+
+  // App version: read from the live homepage, so it is what visitors get.
+  out.app = { version: null, link: null };
+  try {
+    const res = await fetch('https://ishtryemta.com/', { cf: { cacheTtl: 600 } });
+    const html = await res.text();
+    const m = html.match(/Ishtryemta_App_v(\d+)\.apk/);
+    if (m) {
+      out.app = { version: 'v' + m[1], link: 'https://ishtryemta.com/Ishtryemta_App_v' + m[1] + '.apk' };
+    }
+  } catch (e) { /* ignore */ }
+
+  // Sitemap: how many URLs the site actually declares.
+  out.seo = { sitemaps: [], urls: 0 };
+  try {
+    const idx = await (await fetch('https://ishtryemta.com/sitemap-index.xml', { cf: { cacheTtl: 3600 } })).text();
+    const maps = [...idx.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]).filter((u) => u.endsWith('.xml'));
+    out.seo.sitemaps = maps;
+    let total = 0;
+    for (const url of maps.slice(0, 10)) {
+      const body = await (await fetch(url, { cf: { cacheTtl: 3600 } })).text();
+      total += (body.match(/<loc>/g) || []).length;
+    }
+    out.seo.urls = total;
+  } catch (e) { /* ignore */ }
+
+  // Price refresh requests queued from the panel.
+  out.refresh = { requests: 0, last: null };
+  if (env.PUSH_SUBS) {
+    try {
+      const v = await env.PUSH_SUBS.get('adm:refresh', 'json');
+      if (v) out.refresh = { requests: v.count || 1, last: v.last || null };
+    } catch (e) { /* ignore */ }
+  }
+  return adminJson(request, out);
+}
+
+async function handleAdmin(request, env, ctx, u) {
+  const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
+
+  if (request.method === 'OPTIONS') return new Response(null, { headers: adminCors(request) });
+
+  if (u.pathname === '/admin/login' && request.method === 'POST') {
+    if (!env.ADMIN_EMAIL || !env.ADMIN_PASS_HASH || !env.ADMIN_PASS_SALT || !env.ADMIN_SESSION_SECRET) {
+      return adminJson(request, { error: 'not_configured' }, 500);
+    }
+    const rl = await adminRate(env, ip);
+    if (rl.blocked) return adminJson(request, { error: 'rate_limited', retry_after: ADMIN_WINDOW_SEC }, 429);
+    let body = null;
+    try { body = await request.json(); } catch (e) { body = null; }
+    const email = String((body && body.email) || '').trim().toLowerCase();
+    const password = String((body && body.password) || '');
+    if (!email || !password) return adminJson(request, { error: 'bad_credentials' }, 401);
+    const iter = parseInt(env.ADMIN_ITER || '10000', 10) || 10000;
+    const hash = await pbkdf2Hex(password, env.ADMIN_PASS_SALT, iter);
+    const emailOk = ctEqual(email, String(env.ADMIN_EMAIL).trim().toLowerCase());
+    const passOk = ctEqual(hash, env.ADMIN_PASS_HASH);
+    if (!emailOk || !passOk) {
+      await adminNoteFail(env, ip);
+      await new Promise((r) => setTimeout(r, 500));
+      await adminLog(env, 'login_fail', 'محاولة دخول فاشلة من ' + ip);
+      return adminJson(request, { error: 'bad_credentials' }, 401);
+    }
+    if (env.PUSH_SUBS) { try { await env.PUSH_SUBS.delete('admrl:' + ip); } catch (e) { /* ignore */ } }
+    const s = await adminSession(env, email);
+    await adminLog(env, 'login_ok', 'دخول ناجح');
+    return adminJson(request, { ok: true, token: s.token, exp: s.exp, email });
+  }
+
+  if (u.pathname === '/admin/data' && request.method === 'GET') {
+    return adminData(request, env, ctx);
+  }
+
+  if (u.pathname === '/admin/refresh' && request.method === 'POST') {
+    const claims = await adminVerify(env, request);
+    if (!claims) return adminJson(request, { error: 'unauthorized' }, 401);
+    let rec = { count: 0, last: null };
+    if (env.PUSH_SUBS) {
+      try {
+        const prev = await env.PUSH_SUBS.get('adm:refresh', 'json');
+        rec = { count: ((prev && prev.count) || 0) + 1, last: new Date().toISOString() };
+        await env.PUSH_SUBS.put('adm:refresh', JSON.stringify(rec));
+      } catch (e) { return adminJson(request, { error: 'kv_error' }, 500); }
+    }
+    await adminLog(env, 'refresh_request', 'طلب تحديث أسعار من اللوحة');
+    return adminJson(request, { ok: true, ...rec });
+  }
+
+  return adminJson(request, { error: 'not_found' }, 404);
+}
+// =================== END ADMIN PANEL ===================
 
 export default {
   async fetch(request, env, ctx) {
     const u = new URL(request.url);
     if (request.method === 'OPTIONS') return new Response(null, { headers: CORS });
+
+    // ---- admin panel routes (see handleAdmin) ----
+    if (u.pathname === '/admin' || u.pathname.startsWith('/admin/')) {
+      if (u.pathname === '/admin') return Response.redirect('https://ishtryemta.com/admin/', 302);
+      return handleAdmin(request, env, ctx, u);
+    }
+
 
     // POST /subscribe — save/replace a push subscription.
     // Body: {subscription: {endpoint, keys: {p256dh, auth}}, productIds: [...], interests: [...]}
@@ -769,10 +1429,7 @@ export default {
       return json({ ok: true, stored: productIds.length + interests.length });
     }
 
-    // GET /subs — owner-only listing: counts + hosts only, never endpoints or
-    // keys. Requires the same bearer token as /notify, so subscriber metadata
-    // is not readable by anyone who finds the worker URL. Signups are not
-    // affected: they go through POST /subscribe below.
+    // GET /subs — debug listing: counts + hosts only, never endpoints/keys.
     if (u.pathname === '/subs' && request.method === 'GET') {
       const subsAuth = (request.headers.get('Authorization') || '').replace(/^Bearer\s+/i, '');
       if (!env.NOTIFY_TOKEN || subsAuth !== env.NOTIFY_TOKEN) return json({ error: 'unauthorized' }, 401);
@@ -848,6 +1505,15 @@ export default {
       return Response.redirect(dest, 302);
     }
 
+    // GET /resolve-link?url=<product URL> — "ابحث بالرابط": identify a
+    // pasted product link (store, name, price, image). ok:false + error
+    // (bad_url | unsupported_store | fetch_failed | not_a_product) on failure.
+    if (u.pathname === '/resolve-link') {
+      const target = (u.searchParams.get('url') || '').trim();
+      if (!target) return json({ error: 'missing url' }, 400);
+      return json(await resolveLink(target));
+    }
+
     if (u.pathname === '/search') {
       const q = (u.searchParams.get('q') || '').trim();
       if (!q) return json({ error: 'missing q' }, 400);
@@ -875,18 +1541,59 @@ export default {
           const cached = await env.PUSH_SUBS.get(qKey, 'json');
           const fresh = cached && cached.at && (Date.now() - Date.parse(cached.at) < 600000);
           const cachedResults = fresh ? trackedOnly(cached.results) : [];
-          if (cachedResults.length) {
+          // A cached entry with no Noon (written while Noon 520'd) must not
+          // hide warm-cache Noon cards: fall through to live + warm merge.
+          if (cachedResults.length && cachedResults.some((r) => r.store === 'noon')) {
             return json({ query: q, at: new Date().toISOString(), results: cachedResults, cached: true, cached_at: cached.at, sources: { cache: { ok: true, count: cachedResults.length, status: 200, cached: true } } });
           }
         } catch { /* cache read must never break search */ }
       }
       const deepMap = await getJumiaDeep();
       const [n, j] = await Promise.all([searchNoon(q, dbg), searchJumia(q, dbg, deepMap)]);
-      const noonResults = trackedOnly(n.results);
+      let noonResults = trackedOnly(n.results);
+      // NOON WARM CACHE (2026-12-13): Noon 520s every direct worker request
+      // (WAF on Cloudflare Workers egress; worked until ~2026-12-06). A
+      // scheduled warmer fetches real Noon results from an accepted
+      // environment every 30 min into KV 'noonwarm:<query>'; when live
+      // Noon returns nothing, serve that (max 4.5h old, flagged cached with
+      // its fetch time) instead of zero Noon cards. Exact query first,
+      // then the longest warmed query whose tokens are a subset of (or
+      // superset containing) the visitor query.
+      let noonCache = null;
+      if (!noonResults.length && env.PUSH_SUBS) {
+        try {
+          const norm = (x) => x.toLowerCase().replace(/\s+/g, ' ').trim();
+          const nq = norm(q);
+          let entry = await env.PUSH_SUBS.get('noonwarm:' + nq.slice(0, 100), 'json');
+          if (!entry || !entry.results || !entry.results.length) {
+            const listed = await env.PUSH_SUBS.list({ prefix: 'noonwarm:', limit: 100 });
+            const qTokens = new Set(nq.split(' '));
+            let bestKey = null;
+            let bestScore = 0;
+            for (const k of listed.keys) {
+              const wq = k.name.slice('noonwarm:'.length);
+              const wTokens = wq.split(' ');
+              const subset = wTokens.every((t) => qTokens.has(t));
+              const superset = [...qTokens].every((t) => wTokens.includes(t));
+              const score = subset ? wTokens.length * 2 : (superset ? wTokens.length : 0);
+              if (score > bestScore) { bestScore = score; bestKey = k.name; }
+            }
+            if (bestKey) entry = await env.PUSH_SUBS.get(bestKey, 'json');
+          }
+          const ageMs = entry && entry.at ? Date.now() - Date.parse(entry.at) : Infinity;
+          if (entry && entry.results && ageMs < 4.5 * 3600000) {
+            const cachedNoon = trackedOnly(entry.results);
+            if (cachedNoon.length) {
+              noonResults = cachedNoon;
+              noonCache = { cached: true, cached_at: entry.at, query: entry.query || null };
+            }
+          }
+        } catch { /* warm-cache read must never break search */ }
+      }
       const jumiaResults = trackedOnly(j.results);
       const results = [...noonResults, ...jumiaResults].sort((a, b) => a.price - b.price);
       const sources = {
-        noon: { ok: n.ok, count: noonResults.length, status: n.status, error: n.error, attempts: n.attempts, searchUrl: n.searchUrl, diag: n.diag },
+        noon: { ok: n.ok || !!noonCache, count: noonResults.length, status: n.status, error: n.error, attempts: n.attempts, attemptsLog: dbg ? n.attemptsLog : undefined, searchUrl: n.searchUrl, diag: n.diag, ...(noonCache || {}) },
         jumia: { ok: j.ok, count: jumiaResults.length, status: j.status, error: j.error, attempts: j.attempts, searchUrl: j.searchUrl, diag: j.diag },
       };
       // STALE CACHE FALLBACK: when both sources fail (e.g. Noon 520),
@@ -908,7 +1615,8 @@ export default {
         ctx.waitUntil((async () => {
           try {
             const prev = await env.PUSH_SUBS.get(qKey, 'json');
-            if (!prev || !prev.at || Date.now() - Date.parse(prev.at) > 3000000) {
+            const prevHasNoon = prev && Array.isArray(prev.results) && prev.results.some((r) => r.store === 'noon');
+            if (!prev || !prev.at || Date.now() - Date.parse(prev.at) > 3000000 || (!prevHasNoon && results.some((r) => r.store === 'noon'))) {
               await env.PUSH_SUBS.put(qKey, JSON.stringify(payload), { expirationTtl: 3600 });
             }
           } catch { /* cache write must never break search */ }
@@ -922,6 +1630,7 @@ export default {
       });
     }
 
-    return json({ service: 'ishtryemta-live', ok: true, endpoints: ['/search?q=...', '/go?store=jumia&url=...', 'POST /subscribe', 'POST /notify', 'GET /subs'] });
+    return json({ service: 'ishtryemta-live', ok: true, endpoints: ['/search?q=...', '/resolve-link?url=...', '/go?store=jumia&url=...', 'POST /subscribe', 'POST /notify', 'GET /subs'] });
   },
 };
+
