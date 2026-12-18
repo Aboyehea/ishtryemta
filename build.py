@@ -165,6 +165,13 @@ STORE_LABELS = {
 UNVERIFIED_STORES = {"amazon"}
 AMAZON_TAG = "ishtryemta-21"
 
+# AMAZON VISIBILITY SWITCH (owner order 2026-12-18 18:04 EET: «اخفى اللينكات
+# بس متمسهاش علشان نقدر نرجعها بسرعة»): False hides every Amazon row,
+# button and link from the whole site (cards, product pages, search) while
+# products.json keeps all Amazon rows and the ishtryemta-21 tag untouched.
+# Flip back to True and rebuild to restore exactly what was there.
+SHOW_AMAZON = False
+
 # Jumia's jforce programme hands out one generic shortlink per account, not a
 # per-product deep link. A buy path built on it must fall back to the row's own
 # product URL or the buyer lands on Jumia's front page instead of the product.
@@ -349,7 +356,7 @@ def js_products(products, history):
                 # rows carrying our tag render; price is null and infoOnly
                 # keeps it out of lowest/verdict/badge/alert math in JS.
                 aff = r.get("affiliate_url") or ""
-                if f"tag={AMAZON_TAG}" in aff and not r.get("broken"):
+                if SHOW_AMAZON and f"tag={AMAZON_TAG}" in aff and not r.get("broken"):
                     prices.append({
                         "store": STORE_LABELS["amazon"], "price": None,
                         "url": None, "buy": aff, "amazon": True,
@@ -1469,7 +1476,8 @@ def main():
             print(f"  ERROR: {e}")
         sys.exit(1)
 
-    desc = ("قارن أسعار كل حاجة في مصر بين أمازون وجوميا ونون ورنين — موبايلات، أجهزة كهربائية، "
+    stores_txt = "أمازون وجوميا ونون ورنين" if SHOW_AMAZON else "جوميا ونون ورنين"
+    desc = (f"قارن أسعار كل حاجة في مصر بين {stores_txt} — موبايلات، أجهزة كهربائية، "
             "ملابس، أحذية، ساعات، تجميل، عطور، لابتوبات — واعرف أرخص سعر قبل ما تدفع، "
             "وحكم صريح: اشتري دلوقتي ولا استنى.")
     kw_parts = ["اشتري إمتى", "مقارنة أسعار", "أرخص سعر في مصر"]
@@ -1621,7 +1629,7 @@ def main():
                 # never lowest/badge/verdict/JSON-LD. Rows without our
                 # tag stay hidden (no untracked click).
                 aff = r.get("affiliate_url") or ""
-                if f"tag={AMAZON_TAG}" in aff and not r.get("broken"):
+                if SHOW_AMAZON and f"tag={AMAZON_TAG}" in aff and not r.get("broken"):
                     price_rows.append(
                         f'<div class="price-row"><span class="store">{html.escape(label)}{oos}</span>'
                         f'<span class="val"><a class="buy-btn" href="{html.escape(aff, quote=True)}" '
