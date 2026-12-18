@@ -1,18 +1,26 @@
-/* «نظام الشراكة» — ref links (2026-12-05). HOMEPAGE ONLY, pure add-on: it
-   reads ?ref=<slug> from the URL, remembers it for 30 days, shows a small
-   chip, and tags Noon outbound affiliate links with utm_content=ref-<slug>
-   so sales from that partner are attributable. It never touches the catalog,
-   the grid, the search box, the link-search box, or any existing behavior.
-   Loaded with <script defer> AFTER the inline script.
+/* «نظام الشراكة» — ref links (2026-12-05, extended 2026-12-19).
+   Loaded on EVERY page type (homepage, product, category) with <script defer>.
+   It reads ?ref=<slug>, remembers it for 30 days, shows a small chip when the
+   page has one, tags outbound buy links so the store sees the partner, and
+   sends a GA4 event so the partner's numbers survive the 30-day cookie and a
+   different device.
+
+   It never touches the catalog, the grid, the search box or any existing
+   behavior.
 
    Rules (firm):
    - Slug = lowercase latin letters/digits/dash only, 1-30 chars. Anything
-     else is rejected silently — no DOM injection, no storage, no tagging.
-   - Only Noon tracked links (href contains utm_medium=AFF5ba6fa48ec76) are
-     tagged, on click (delegated — the grid is rendered dynamically). Jumia
-     jmia.io links and every other link are NEVER modified.
+     else is rejected silently: no DOM injection, no storage, no tagging.
+   - Two outbound families are tagged, and only on click (delegated, because
+     the grid renders after load):
+       noon  href carries utm_medium=AFF5ba6fa48ec76  -> utm_content=ref-<slug>
+       jumia href on jmia.io or jumia.com.eg          -> utm_content=ref-<slug>
+     Every other link is NEVER modified.
+   - Every tagged click also fires the GA4 event ref_outbound with the ref,
+     the store, the product id and the page path, whether or not the store
+     keeps our parameter.
    - The slug is inserted via textContent only, never innerHTML.
-   - gtag event fires only if window.gtag exists, inside try/catch. */
+   - gtag fires only if window.gtag exists, inside try/catch. */
 (function () {
   "use strict";
 
@@ -20,6 +28,7 @@
   var TTL_MS = 30 * 24 * 60 * 60 * 1000; /* 30 days */
   var SLUG_RE = /^[a-z0-9-]{1,30}$/;
   var NOON_MARK = "utm_medium=AFF5ba6fa48ec76";
+  var JUMIA_HOSTS = ["jmia.io", "www.jumia.com.eg", "jumia.com.eg"];
 
   function validSlug(s) {
     return typeof s === "string" && SLUG_RE.test(s);
@@ -55,12 +64,26 @@
     chip.hidden = false;
   }
 
-  function fireVisit(ref) {
+  function fire(name, params) {
     try {
-      if (window.gtag) window.gtag("event", "ref_visit", { ref: ref });
+      if (window.gtag) window.gtag("event", name, params);
     } catch (e) {
       /* analytics absent/blocked — ignore */
     }
+  }
+
+  /* Which store does this link belong to? null = not ours to touch. */
+  function storeOf(a) {
+    var href = a && a.href;
+    if (!href) return null;
+    if (href.indexOf(NOON_MARK) !== -1) return "noon";
+    try {
+      var u = new URL(href);
+      if (JUMIA_HOSTS.indexOf(u.hostname) !== -1) return "jumia";
+    } catch (e) {
+      /* malformed href — not ours */
+    }
+    return null;
   }
 
   /* 1. Fresh ?ref= wins over a stored one. */
@@ -80,14 +103,15 @@
   if (!ref) return; /* no partner active — site behaves exactly as before */
 
   showChip(ref);
-  fireVisit(ref);
+  fire("ref_visit", { ref: ref, page: window.location.pathname });
 
-  /* 2. Tag Noon tracked outbound links on click (delegated). */
+  /* 2. Tag our outbound buy links on click (delegated), and report the click. */
   document.addEventListener("click", function (ev) {
     var t = ev.target;
     var a = t && t.closest ? t.closest("a") : null;
-    if (!a || !a.href) return;
-    if (a.href.indexOf(NOON_MARK) === -1) return;
+    if (!a) return;
+    var store = storeOf(a);
+    if (!store) return;
     try {
       var u = new URL(a.href);
       u.searchParams.set("utm_content", "ref-" + ref);
@@ -95,5 +119,12 @@
     } catch (e) {
       /* malformed href — leave the link untouched */
     }
+    fire("ref_outbound", {
+      ref: ref,
+      store: store,
+      page: window.location.pathname,
+      /* the product page or card this click came from, when we can name it */
+      product: (a.closest("[data-pid]") && a.closest("[data-pid]").getAttribute("data-pid")) || ""
+    });
   }, false);
 })();

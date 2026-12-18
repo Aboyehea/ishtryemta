@@ -101,6 +101,10 @@ a{color:var(--gold-strong)}
 .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
 .topbar{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 2px 16px rgba(10,37,64,.06)}
 .topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+/* partner chip — shown on any page when a ?ref= partner is active */
+.refchip{background:#0a2540;color:#fff;border-bottom:3px solid #e8a90c;text-align:center;padding:10px 16px;font-weight:700;font-size:.95rem}
+.refchip #ref-name{color:#e8a90c}
+.refchip[hidden]{display:none}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
 .brand-mark{width:42px;height:42px;border-radius:12px;flex:none;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-family:"Cairo",sans-serif;font-weight:900;font-size:1.4rem}
 .brand-name{font-family:"Cairo",sans-serif;font-weight:800;font-size:1.3rem;line-height:1.15}
@@ -241,7 +245,7 @@ footer p{margin:0}
       <span class="brand-mark">٪</span>
       <span class="brand-name">اشتري إمتى<small>دليلك لأسعار مصر — قارن قبل ما تدفع</small></span>
     </a>
-    <a class="app-btn" href="../Ishtryemta_App_v10.apk" download>نزّل التطبيق</a>
+    <a class="app-btn" href="../Ishtryemta_App_v11.apk" download>نزّل التطبيق</a>
     <div class="bell-wrap">
       <button class="bell-top" id="bellBtn" title="تنبيهات الأسعار" aria-label="تنبيهات الأسعار"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z"/></svg><span class="bell-count hide" id="bellCount">0</span></button>
       <div class="alerts-panel" id="alertsPanel">
@@ -255,7 +259,8 @@ footer p{margin:0}
     </div>
   </div>
 </header>
-<main class="wrap prod-page">
+<div id="ref-chip" class="refchip" hidden>وصلت من عند <span id="ref-name"></span> — الأسعار هنا بتوفّر لك فلوس</div>
+<main class="wrap prod-page" data-pid="q11i-wireless-over-ear-bluetooth-headphones-by">
   <p class="crumb"><a href="../index.html">الرئيسية</a> / <a href="../category/audio.html">سماعات وصوتيات</a> / سماعات أنكر Q11i بلوتوث فوق الأذن — أبيض</p>
   <h1>سماعات أنكر Q11i بلوتوث فوق الأذن — أبيض</h1>
   <p class="spec">سماعات رأس لاسلكية • فوق الأذن • باس عميق • 60 ساعة تشغيل • أبيض</p>
@@ -446,5 +451,6 @@ footer p{margin:0}
 })();
 </script>
 <script src="../pwa-prompt.js" defer></script>
+<script src="../ref-partner.js" defer></script>
 </body>
 </html>

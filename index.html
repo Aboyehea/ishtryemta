@@ -11704,6 +11704,10 @@ a{color:var(--gold-strong)}
 .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
 .topbar{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 2px 16px rgba(10,37,64,.06)}
 .topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+/* partner chip — shown on any page when a ?ref= partner is active */
+.refchip{background:#0a2540;color:#fff;border-bottom:3px solid #e8a90c;text-align:center;padding:10px 16px;font-weight:700;font-size:.95rem}
+.refchip #ref-name{color:#e8a90c}
+.refchip[hidden]{display:none}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
 .brand-mark{width:42px;height:42px;border-radius:12px;flex:none;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-family:"Cairo",sans-serif;font-weight:900;font-size:1.4rem}
 .brand-name{font-family:"Cairo",sans-serif;font-weight:800;font-size:1.3rem;line-height:1.15}
@@ -11869,9 +11873,6 @@ footer p{margin:0}
      unless a valid ?ref= partner link is active; logic in ref-partner.js. -->
 <div id="ref-chip" class="refchip" hidden>وصلت من عند <span id="ref-name"></span> — الأسعار هنا بتوفّر لك فلوس</div>
 <style>
-.refchip{background:#0a2540;color:#fff;border-bottom:3px solid #e8a90c;text-align:center;padding:10px 16px;font-weight:700;font-size:.95rem}
-.refchip #ref-name{color:#e8a90c}
-.refchip[hidden]{display:none}
 </style>
 
 
@@ -12201,6 +12202,7 @@ function render(){
     const low = lowestFresh(p);
     const card = document.createElement("article");
     card.className = "card";
+    card.dataset.pid = p.id;
     const catLabel = (CATS.find(c => c.id === p.cat) || {label:""}).label;
     const watched = alerts.includes(p.id);
     const imgHtml = p.image ? '<a href="products/' + esc(p.id) + '.html"><img class="card-img" src="' + esc(p.image) + '" alt="" loading="lazy" /></a>' : "";
@@ -12333,6 +12335,7 @@ function showSuggestions(q){
     const cmp = cmpRowsHtml(p, "__none__");
     const card = document.createElement("article");
     card.className = "card";
+    card.dataset.pid = p.id;
     card.innerHTML = imgHtml +
       '<div class="card-top"><span class="cat">' + esc(catLabel) + '</span></div>' +
       '<h2><a class="card-name" href="products/' + esc(p.id) + '.html">' + esc(p.name) + '</a></h2>' +

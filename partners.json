@@ -1,0 +1,9 @@
+{
+  "updated": "2026-12-19",
+  "key_sha256": "7ea2b78149555ab0922abf838965a84b8d7345f6a98efbf7ce3e80ee58819ba8",
+  "ga4_events": [
+    "ref_visit",
+    "ref_outbound"
+  ],
+  "partners": []
+}

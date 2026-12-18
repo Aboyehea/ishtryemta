@@ -13,6 +13,9 @@ from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "products.json")
 CONFIG = os.path.join(HERE, "config.json")
+PARTNERS_FILE = os.path.join(HERE, "partners.json")
+AFFILIATE_FILE = os.path.join(HERE, "affiliate-data.json")
+OUT_PARTNERS = os.path.join(HERE, "partners.html")
 OUT_HTML = os.path.join(HERE, "index.html")
 OUT_SITEMAP = os.path.join(HERE, "sitemap.xml")
 OUT_ROBOTS = os.path.join(HERE, "robots.txt")
@@ -551,6 +554,7 @@ __CSS__
     </div>
   </div>
 </header>
+<div id="ref-chip" class="refchip" hidden>وصلت من عند <span id="ref-name"></span> — الأسعار هنا بتوفّر لك فلوس</div>
 <main class="wrap prod-page">
   <p class="crumb"><a href="../index.html">الرئيسية</a> / __LABEL__</p>
   <h1>أسعار __LABEL__ في مصر</h1>
@@ -567,6 +571,7 @@ __CSS__
 </footer>
 __HEADER_JS__
 <script src="../pwa-prompt.js" defer></script>
+<script src="../ref-partner.js" defer></script>
 </body>
 </html>
 """
@@ -596,6 +601,10 @@ a{color:var(--gold-strong)}
 .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
 .topbar{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 2px 16px rgba(10,37,64,.06)}
 .topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+/* partner chip — shown on any page when a ?ref= partner is active */
+.refchip{background:#0a2540;color:#fff;border-bottom:3px solid #e8a90c;text-align:center;padding:10px 16px;font-weight:700;font-size:.95rem}
+.refchip #ref-name{color:#e8a90c}
+.refchip[hidden]{display:none}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
 .brand-mark{width:42px;height:42px;border-radius:12px;flex:none;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-family:"Cairo",sans-serif;font-weight:900;font-size:1.4rem}
 .brand-name{font-family:"Cairo",sans-serif;font-weight:800;font-size:1.3rem;line-height:1.15}
@@ -992,6 +1001,7 @@ function render(){
     const low = lowestFresh(p);
     const card = document.createElement("article");
     card.className = "card";
+    card.dataset.pid = p.id;
     const catLabel = (CATS.find(c => c.id === p.cat) || {label:""}).label;
     const watched = alerts.includes(p.id);
     const imgHtml = p.image ? '<a href="products/' + esc(p.id) + '.html"><img class="card-img" src="' + esc(p.image) + '" alt="" loading="lazy" /></a>' : "";
@@ -1124,6 +1134,7 @@ function showSuggestions(q){
     const cmp = cmpRowsHtml(p, "__none__");
     const card = document.createElement("article");
     card.className = "card";
+    card.dataset.pid = p.id;
     card.innerHTML = imgHtml +
       '<div class="card-top"><span class="cat">' + esc(catLabel) + '</span></div>' +
       '<h2><a class="card-name" href="products/' + esc(p.id) + '.html">' + esc(p.name) + '</a></h2>' +
@@ -1586,9 +1597,6 @@ __CSS__
      unless a valid ?ref= partner link is active; logic in ref-partner.js. -->
 <div id="ref-chip" class="refchip" hidden>وصلت من عند <span id="ref-name"></span> — الأسعار هنا بتوفّر لك فلوس</div>
 <style>
-.refchip{background:#0a2540;color:#fff;border-bottom:3px solid #e8a90c;text-align:center;padding:10px 16px;font-weight:700;font-size:.95rem}
-.refchip #ref-name{color:#e8a90c}
-.refchip[hidden]{display:none}
 </style>
 
 
@@ -1717,7 +1725,8 @@ __CSS__
     </div>
   </div>
 </header>
-<main class="wrap prod-page">
+<div id="ref-chip" class="refchip" hidden>وصلت من عند <span id="ref-name"></span> — الأسعار هنا بتوفّر لك فلوس</div>
+<main class="wrap prod-page" data-pid="__PID__">
   <p class="crumb"><a href="../index.html">الرئيسية</a> / <a href="../category/__CAT__.html">__CAT_LABEL__</a> / __NAME__</p>
   <h1>__NAME__</h1>
   <p class="spec">__SPEC__</p>
@@ -1753,9 +1762,174 @@ __CSS__
 </script>
 __HEADER_JS__
 <script src="../pwa-prompt.js" defer></script>
+<script src="../ref-partner.js" defer></script>
 </body>
 </html>
 """
+
+
+# ---------------------------------------------------------------------------
+# Partner page (2026-12-19). Not linked from the site, noindex, and it only
+# renders its content when the URL carries ?k=<key>. Numbers come from two
+# places: the GA4 events ref-partner.js fires (ref_visit on arrival,
+# ref_outbound on every tagged Noon/Jumia buy click, both carrying the ref,
+# so a partner's numbers survive the 30-day cookie and a different device),
+# and the per-platform totals in affiliate-data.json. Sales are only ever what
+# the affiliate dashboards report; nothing here is estimated.
+# ---------------------------------------------------------------------------
+def build_partners_page():
+    try:
+        with open(PARTNERS_FILE, encoding="utf-8") as f:
+            data = json.load(f)
+    except Exception:
+        return None
+    try:
+        with open(AFFILIATE_FILE, encoding="utf-8") as f:
+            aff = json.load(f)
+    except Exception:
+        aff = {}
+    partners = data.get("partners") or []
+    key_hash = data.get("key_sha256") or ""
+    updated = data.get("updated") or ""
+
+    rows = []
+    tot = {"visits": 0, "clicks": 0, "sales": 0, "commission": 0.0, "due": 0.0}
+    for p in partners:
+        visits = int(p.get("visits") or 0)
+        clicks = int(p.get("clicks") or 0)
+        sales = int(p.get("sales") or 0)
+        commission = float(p.get("commission_egp") or 0)
+        share = float(p.get("share_pct") or 0)
+        due = commission * share / 100.0
+        tot["visits"] += visits
+        tot["clicks"] += clicks
+        tot["sales"] += sales
+        tot["commission"] += commission
+        tot["due"] += due
+        rows.append(
+            "<tr><td><b>%s</b><br><code>%s</code></td><td>%s</td><td>%s</td><td>%s</td>"
+            "<td>%s</td><td>%s%%</td><td><b>%s</b></td></tr>" % (
+                html.escape(str(p.get("name") or "")), html.escape(str(p.get("slug") or "")),
+                f"{visits:,}", f"{clicks:,}", f"{sales:,}", f"{commission:,.0f}",
+                (f"{share:g}" if share else "—"), f"{due:,.0f}"))
+
+    aff_rows = []
+    for name, pl in sorted((aff.get("platforms") or {}).items()):
+        aff_rows.append(
+            "<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>" % (
+                html.escape(str(pl.get("name") or name)),
+                f"{int(pl.get('sales_total') or 0):,}",
+                f"{float(pl.get('commission_egp_total') or 0):,.0f}",
+                "متصل" if pl.get("connected") else "غير متصل"))
+
+    empty = "" if rows else (
+        '<p class="muted">مفيش شركاء مسجّلين لحد دلوقتي. ضيف الشريك في '
+        '<code>partners.json</code> (slug + name + share_pct) والأرقام هتظهر هنا.</p>')
+
+    table = ""
+    if rows:
+        table = (
+            '<table><thead><tr><th>الشريك</th><th>زيارات</th><th>نقرات شراء</th>'
+            '<th>مبيعات</th><th>عمولة (جنيه)</th><th>نسبته</th><th>مستحق (جنيه)</th></tr></thead>'
+            '<tbody>' + "".join(rows) +
+            '</tbody><tfoot><tr><th>الإجمالي</th><th>%s</th><th>%s</th><th>%s</th>'
+            '<th>%s</th><th></th><th>%s</th></tr></tfoot></table>' % (
+                f'{tot["visits"]:,}', f'{tot["clicks"]:,}', f'{tot["sales"]:,}',
+                f'{tot["commission"]:,.0f}', f'{tot["due"]:,.0f}'))
+
+    aff_table = ""
+    if aff_rows:
+        aff_table = (
+            '<h2>أرقام المنصات (من داشبوردات الأفلييت)</h2>'
+            '<table><thead><tr><th>المنصة</th><th>مبيعات</th><th>عمولة (جنيه)</th><th>الحالة</th></tr></thead>'
+            '<tbody>' + "".join(aff_rows) + '</tbody></table>')
+
+    return """<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>الشركاء | اشتري إمتى</title>
+<style>
+body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;background:#f4f6f9;color:#0a2540;margin:0;padding:24px}
+.wrap{max-width:900px;margin:0 auto}
+h1{font-size:1.5rem;margin:0 0 4px}
+h2{font-size:1.1rem;margin:26px 0 8px}
+.muted{color:#54687c;font-size:.9rem}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:.92rem}
+th,td{padding:9px 10px;text-align:right;border-bottom:1px solid #d7dee8}
+thead th{background:#e9edf3;font-weight:800}
+tfoot th{background:#fdf3d7;font-weight:800}
+code{background:#e9edf3;border-radius:6px;padding:1px 5px;font-size:.85rem;direction:ltr;display:inline-block}
+a{color:#a8740a;font-weight:700}
+#gate{max-width:420px;margin:80px auto;text-align:center}
+input{font:inherit;padding:9px 12px;border:1px solid #d7dee8;border-radius:10px;width:100%;box-sizing:border-box}
+button{font:inherit;font-weight:800;margin-top:8px;padding:10px 16px;border:0;border-radius:10px;background:#e8a90c;color:#1a1206;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div id="gate" hidden>
+  <h1>صفحة خاصة</h1>
+  <p class="muted">دي صفحة شركاء اشتري إمتى. اكتب المفتاح اللي معاك.</p>
+  <input id="k" type="password" placeholder="المفتاح" autocomplete="off" />
+  <button id="go" type="button">افتح</button>
+  <p class="muted" id="err"></p>
+</div>
+<div id="content" hidden>
+<h1>شركاء اشتري إمتى</h1>
+<p class="muted">آخر تحديث للأرقام: __UPDATED__</p>
+<p class="muted">الزيارات والنقرات من أحداث Google Analytics: <code>ref_visit</code> لما حد يفتح الموقع من لينك فيه <code>?ref=</code>، و<code>ref_outbound</code> مع كل ضغطة على زرار شراء من لينك بتاعنا (نون أو جوميا). الأحداث دي بتفضل محفوظة في GA4، فمش بتضيع مع الكوكي ولا لما الزائر يغيّر جهاز. المبيعات والعمولة من داشبوردات الأفلييت بس، ومفيش رقم متقدّر هنا.</p>
+__EMPTY__
+__TABLE__
+__AFF__
+<h2>من فين تجيب الأرقام</h2>
+<p class="muted">في Google Analytics: Reports &gt; Engagement &gt; Events، دوّر على <code>ref_visit</code> و<code>ref_outbound</code>، واعمل breakdown على الـ parameter <code>ref</code>. صفحة <a href="https://analytics.google.com/" target="_blank" rel="noopener">Google Analytics</a>.</p>
+</div>
+</div>
+<script>
+(function(){
+  var HASH = "__KEY_HASH__";
+  function show(){ document.getElementById("gate").hidden = true; document.getElementById("content").hidden = false; }
+  function digest(s){
+    if (!window.crypto || !crypto.subtle) return Promise.resolve("");
+    var buf = new TextEncoder().encode(s);
+    return crypto.subtle.digest("SHA-256", buf).then(function(h){
+      return Array.prototype.map.call(new Uint8Array(h), function(b){ return ("0"+b.toString(16)).slice(-2); }).join("");
+    });
+  }
+  function tryKey(k){
+    if (!k) return Promise.resolve(false);
+    return digest(k).then(function(h){ return h === HASH; });
+  }
+  var k = "";
+  try { k = new URLSearchParams(location.search).get("k") || ""; } catch(e){}
+  if (k){
+    tryKey(k).then(function(ok){
+      if (ok){ show(); return; }
+      document.getElementById("gate").hidden = false;
+      document.getElementById("err").textContent = "المفتاح مش مظبوط.";
+    });
+  } else {
+    document.getElementById("gate").hidden = false;
+    document.getElementById("go").onclick = function(){
+      var v = document.getElementById("k").value;
+      tryKey(v).then(function(ok){
+        if (ok){ show(); } else { document.getElementById("err").textContent = "المفتاح مش مظبوط."; }
+      });
+    };
+  }
+})();
+</script>
+</body>
+</html>
+""".replace("__UPDATED__", html.escape(updated)) \
+   .replace("__EMPTY__", empty) \
+   .replace("__TABLE__", table) \
+   .replace("__AFF__", aff_table) \
+   .replace("__KEY_HASH__", key_hash)
+
 
 def main():
     with open(DATA, encoding="utf-8") as f:
@@ -2168,6 +2342,11 @@ def main():
               f"Sitemap: {SITE}sitemap.xml\n")
     with open(OUT_ROBOTS, "w", encoding="utf-8") as f:
         f.write(robots)
+
+    page = build_partners_page()
+    if page:
+        with open(OUT_PARTNERS, "w", encoding="utf-8") as f:
+            f.write(page)
 
     print(f"OK: {len(products)} products, {len(cats)-1} categories with products, "
           f"{len(products)} product pages -> {OUT_HTML} ({len(html_out)} bytes)"
