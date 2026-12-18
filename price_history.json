@@ -61,6 +61,10 @@
   {
    "date": "2026-12-16",
    "lowest": 664.05
+  },
+  {
+   "date": "2026-12-18",
+   "lowest": 692.35
   }
  ],
  "10000-mah-anker-zolo-power-bank-10-000mah-22-5w-max-portable": [
@@ -121,6 +125,10 @@
   {
    "date": "2026-12-16",
    "lowest": 1099.95
+  },
+  {
+   "date": "2026-12-18",
+   "lowest": 999.95
   }
  ],
  "10000-mah-jr-pbf12-led-power-bank-12-w-usb-c-pd-dual-2-4-a-u": [
@@ -158,6 +166,10 @@
   },
   {
    "date": "2026-12-16",
+   "lowest": 590
+  },
+  {
+   "date": "2026-12-18",
    "lowest": 590
   }
  ],
@@ -203,6 +215,10 @@
   {
    "date": "2026-12-16",
    "lowest": 599
+  },
+  {
+   "date": "2026-12-18",
+   "lowest": 599
   }
  ],
  "10000-mah-pbf12-pro-led-fast-charging-power-bank-10000mah-22": [
@@ -237,6 +253,10 @@
   {
    "date": "2026-12-16",
    "lowest": 699
+  },
+  {
+   "date": "2026-12-18",
+   "lowest": 699
   }
  ],
  "10000-mah-power-bank-10-000mah-20w-pd-usb-c-22-5w-usb-a-port": [
@@ -266,6 +286,10 @@
   },
   {
    "date": "2026-12-16",
+   "lowest": 849
+  },
+  {
+   "date": "2026-12-18",
    "lowest": 849
   }
  ],
