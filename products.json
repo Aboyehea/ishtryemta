@@ -19150,7 +19150,7 @@
    "drop": false,
    "id": "20000-mah-anker-zolo-power-bank-20-000mah-30w-max-fast-porta-2",
    "image": "https://f.nooncdn.com/p/pzsku/ZB7E53A36F482CCE063B4Z/45/_/1794917334/eb12ac84-5da1-4ccc-9b17-b754bb7e0f38.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-18",
    "name": "باور بانك أنكر — أبيض • 20000 مللي أمبير • 30 وات",
    "old_price": 2213.81,
    "retailers": [
@@ -19158,7 +19158,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-anker-zolo-power-bank-20-000mah-30w-max-fast-portable-charger-with-built-in-usb-c-and-mfi-certified-lightning-cables-1-usb-c-1-usb-a-battery-pack-for-iphone-18-17-16-15-14-13-series-galaxy-and-more-white-white/N70246488V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-18",
      "old_price": 2390,
      "price": 1957.11,
      "stale": false,
@@ -19175,7 +19175,7 @@
    "drop": false,
    "id": "20000-mah-premium-power-bank-65-w-ultra-fast-charging-with-u",
    "image": "https://f.nooncdn.com/p/pzsku/Z1AAD5E93DE5151DF61C0Z/45/_/1792062453/dc0e98f9-9fe9-4882-9050-8d3d28768028.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-18",
    "name": "باور بانك — أسود • 20000 مللي أمبير • 65 وات",
    "old_price": 2200,
    "retailers": [
@@ -19183,7 +19183,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-premium-power-bank-65-w-ultra-fast-charging-with-usb-c-usb-a-multi-device-ports-portable-charger-for-simultaneous-device-charging-fast-charging-for-iphones-samsung-galaxy-ipad-pro-airpods-huawei-tablets-gps-devices-mp3-mp4-players-and-more-/N53439626A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-18",
      "old_price": 2200,
      "price": 1934,
      "stale": false,
@@ -19197,10 +19197,10 @@
   },
   {
    "category": "power-banks",
-   "drop": false,
+   "drop": true,
    "id": "20000-mah-zolo-power-bank-20-000mah-30w-max-fast-portable-ch",
    "image": "https://f.nooncdn.com/p/pzsku/Z798EB94D1C4CF155EBF6Z/45/1759222730/cc4b74bb-c2f1-44e8-9db3-20fb41bdd286.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-18",
    "name": "باور بانك زولو — 20000 مللي أمبير • 30 وات",
    "old_price": 2199,
    "retailers": [
@@ -19208,24 +19208,24 @@
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-zolo-power-bank-20-000mah-30w-max-fast-portable-charger-with-built-in-usb-c-and-mfi-certified-lightning-cables-1-usb-c-1-usb-a-battery-pack-for-iphone-16-15-14-series-galaxy-and-more/N70223062V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-18",
      "old_price": 2199,
-     "price": 1948,
+     "price": 1899,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/20000-mah-zolo-power-bank-20-000mah-30w-max-fast-portable-charger-with-built-in-usb-c-and-mfi-certified-lightning-cables-1-usb-c-1-usb-a-battery-pack-for-iphone-16-15-14-series-galaxy-and-more/N70223062V/p/"
     }
    ],
    "spec": "كابل USB-C مدمج",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 1,928 لـ 1,948 جنيه على نون، وأعلى من أقل سعر سابق 1,799 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,948 لـ 1,899 جنيه على نون — وفّرت 49 جنيه"
   },
   {
    "category": "power-banks",
    "drop": false,
    "id": "20000-mah-nexode-20000mah-130w-power-bank-fast-charger-porta",
    "image": "https://f.nooncdn.com/p/pzsku/ZB070130A685A5F52777CZ/45/_/1787040288/c1a765ec-d633-415d-ac50-1b279a27ec52.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-18",
    "name": "باور بانك نيكسود PD3.1 — 20000 مللي أمبير • 130 وات",
    "old_price": null,
    "retailers": [
@@ -19233,7 +19233,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-nexode-20000mah-130w-power-bank-fast-charger-portable-powerbank-with-2-usb-c-and-1-usb-a-ports-100w-laptop-power-bank-pd3-1-fast-charging-65w-fast-input-tft-smart-digital-display-3-device-charging-72wh-battery-pack-for-iphone-18-pro-iphone-/N70098036V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
+     "last_checked": "2026-12-18",
      "old_price": 3340,
      "price": 2899,
      "stale": false,
@@ -19247,7 +19247,7 @@
   },
   {
    "category": "power-banks",
-   "drop": true,
+   "drop": false,
    "id": "20000-mah-power-bank-20-000-mah-87w-total-output-with-built",
    "image": "https://f.nooncdn.com/p/pzsku/Z9C5AE19788D203A31794Z/45/1759222920/8728e29c-cdc9-448b-ba08-bfe91f5b8906.jpg",
    "last_checked": "2026-12-16",
@@ -19260,21 +19260,21 @@
      "last_checked": "2026-12-16",
      "old_price": null,
      "price": 2099,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/20000-mah-power-bank-20-000-mah-87w-total-output-with-built-in-usb-c-cable-1-usb-c-and-1-usb-a-black/N70098969V/p/"
     }
    ],
    "spec": "كابل USB-C مدمج",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 3,000 لـ 2,099 على نون — وفّرت 901 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "power-banks",
-   "drop": false,
+   "drop": true,
    "id": "20000-mah-20000mah-100w-power-bank-fast-charger-portable-pow",
    "image": "https://f.nooncdn.com/p/pzsku/Z4CA097343B8A7F4F6271Z/45/_/1787040675/eb074e27-0f14-4d39-a1cc-e47ddb594093.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-18",
    "name": "باور بانك — 20000 مللي أمبير • 100 وات",
    "old_price": null,
    "retailers": [
@@ -19282,17 +19282,17 @@
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-20000mah-100w-power-bank-fast-charger-portable-powerbank-with-2-usb-c-and-1-usb-a-ports-100w-laptop-charger-65w-fast-input-3-device-simultaneous-charging-battery-pack-compatible-with-iphone-18-pro-iphone-18-pro-max-iphone-duo-iphone-17-16-1/N70031186V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-16",
-     "old_price": null,
-     "price": 3445.95,
+     "last_checked": "2026-12-18",
+     "old_price": 3499,
+     "price": 2999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/20000-mah-20000mah-100w-power-bank-fast-charger-portable-powerbank-with-2-usb-c-and-1-usb-a-ports-100w-laptop-charger-65w-fast-input-3-device-simultaneous-charging-battery-pack-compatible-with-iphone-18-pro-iphone-18-pro-max-iphone-duo-iphone-17-16-1/N70031186V/p/"
     }
    ],
    "spec": "شحن محمول",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 3,199 لـ 3,445.95 على نون — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,445.95 لـ 2,999 جنيه على نون — وفّرت 446.95 جنيه"
   },
   {
    "category": "power-banks",
