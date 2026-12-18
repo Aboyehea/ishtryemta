@@ -25,6 +25,8 @@
   "use strict";
 
   var KEY = "ishtryemta_ref";
+  var VID_KEY = "ishtryemta_vid";
+  var API = "https://ishtryemta-partners.ishtryemta.workers.dev";
   var TTL_MS = 30 * 24 * 60 * 60 * 1000; /* 30 days */
   var SLUG_RE = /^[a-z0-9-]{1,30}$/;
   var NOON_MARK = "utm_medium=AFF5ba6fa48ec76";
@@ -62,6 +64,46 @@
     if (!chip || !name) return;
     name.textContent = ref; /* textContent only — never innerHTML with input */
     chip.hidden = false;
+  }
+
+  /* A random, anonymous browser id. It exists only so a partner's dashboard can
+     say "how many people" instead of "how many page opens". No name, no email,
+     nothing that identifies anyone, and it never leaves this browser except to
+     be counted. */
+  function visitorId() {
+    try {
+      var v = window.localStorage.getItem(VID_KEY);
+      if (v && /^[A-Za-z0-9_-]{8,40}$/.test(v)) return v;
+      var bytes = new Uint8Array(12);
+      if (window.crypto && window.crypto.getRandomValues) {
+        window.crypto.getRandomValues(bytes);
+      } else {
+        for (var i = 0; i < bytes.length; i++) bytes[i] = Math.floor(Math.random() * 256);
+      }
+      var s = "";
+      for (var j = 0; j < bytes.length; j++) s += ("0" + bytes[j].toString(16)).slice(-2);
+      window.localStorage.setItem(VID_KEY, s);
+      return s;
+    } catch (e) {
+      return "";
+    }
+  }
+
+  /* Count the visit / the store click for the partner's own dashboard.
+     Fire-and-forget: a blocked beacon must never affect the page. */
+  function hit(type) {
+    try {
+      var u = API + "/p/hit?ref=" + encodeURIComponent(ref) + "&t=" + type +
+        "&v=" + encodeURIComponent(visitorId());
+      if (navigator.sendBeacon) {
+        navigator.sendBeacon(u);
+      } else {
+        var img = new Image();
+        img.src = u;
+      }
+    } catch (e) {
+      /* counting is best-effort; the page never depends on it */
+    }
   }
 
   function fire(name, params) {
@@ -104,6 +146,7 @@
 
   showChip(ref);
   fire("ref_visit", { ref: ref, page: window.location.pathname });
+  hit("v");
 
   /* 2. Tag our outbound buy links on click (delegated), and report the click. */
   document.addEventListener("click", function (ev) {
@@ -119,6 +162,7 @@
     } catch (e) {
       /* malformed href — leave the link untouched */
     }
+    hit("c");
     fire("ref_outbound", {
       ref: ref,
       store: store,

@@ -1,0 +1,751 @@
+/* بوابة شركاء اشتري إمتى — Cloudflare Worker (script: ishtryemta-partners)
+ *
+ * Why a separate Worker from ishtryemta-live: that script is deployed by other
+ * work on the site, and a deploy from an older copy would silently delete these
+ * routes. This one only changes when the partner portal changes.
+ *
+ * Storage: KV namespace bound as PARTNERS.
+ *   acct:<email>            partner account (hash only, never a password)
+ *   slug:<slug>             email that owns a slug (uniqueness)
+ *   sess:<sha256(token)>    session, with TTL (partner or admin)
+ *   ev:<slug>:<ts>:<rand>   one key per visit ("v") or store click ("c")
+ *   uv:<slug>:<vid>         one key per distinct browser that arrived via slug
+ *   rep:<slug>:<period>:<id>  one commission report, entered by the owner
+ *   log:<ts>:<rand>         activity log
+ *   rl:<scope>:<key>:<win>  rate-limit counter
+ *
+ * Money rule: a partner's share is a percentage of OUR commission, never of the
+ * product price. The partner API never returns our commission, our rate, or the
+ * sale value — only their share %, the order count and the amount due.
+ */
+
+const ORIGINS = ["https://ishtryemta.com", "https://www.ishtryemta.com"];
+const PBKDF2_ITER = 100000;
+const SESSION_DAYS = 30;
+const ADMIN_SESSION_HOURS = 12;
+const EMAIL_RE = /^[^\s@]{1,64}@[^\s@.]+(\.[^\s@.]+)+$/;
+const SLUG_RE = /^[a-z0-9-]{1,30}$/;
+const MAX_LIST_PAGES = 8;
+
+/* ---------- small helpers ---------- */
+
+function cors(request) {
+  const origin = request.headers.get("Origin") || "";
+  return {
+    "Access-Control-Allow-Origin": ORIGINS.includes(origin) ? origin : ORIGINS[0],
+    "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+    "Access-Control-Allow-Headers": "Content-Type, Authorization",
+    "Access-Control-Max-Age": "600",
+    "Vary": "Origin",
+    "Cache-Control": "no-store",
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "no-referrer",
+  };
+}
+
+function out(request, data, status = 200) {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: { "Content-Type": "application/json; charset=utf-8", ...cors(request) },
+  });
+}
+
+function nowSec() {
+  return Math.floor(Date.now() / 1000);
+}
+
+function bytesToHex(buf) {
+  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+function hexToBytes(hex) {
+  const out2 = new Uint8Array(hex.length / 2);
+  for (let i = 0; i < out2.length; i++) out2[i] = parseInt(hex.substr(i * 2, 2), 16);
+  return out2;
+}
+
+function b64url(bytes) {
+  let s = "";
+  for (let i = 0; i < bytes.length; i += 32768) {
+    s += String.fromCharCode.apply(null, bytes.subarray(i, i + 32768));
+  }
+  return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+
+function randToken(nBytes) {
+  return b64url(crypto.getRandomValues(new Uint8Array(nBytes)));
+}
+
+async function sha256hex(str) {
+  const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(str));
+  return bytesToHex(d);
+}
+
+async function pbkdf2hex(password, saltHex, iterations) {
+  const key = await crypto.subtle.importKey(
+    "raw",
+    new TextEncoder().encode(password),
+    "PBKDF2",
+    false,
+    ["deriveBits"]
+  );
+  const bits = await crypto.subtle.deriveBits(
+    { name: "PBKDF2", salt: hexToBytes(saltHex), iterations, hash: "SHA-256" },
+    key,
+    256
+  );
+  return bytesToHex(bits);
+}
+
+/* constant-time-ish compare for equal-length hex strings */
+function sameHex(a, b) {
+  if (typeof a !== "string" || typeof b !== "string" || a.length !== b.length) return false;
+  let diff = 0;
+  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return diff === 0;
+}
+
+async function hashPassword(password) {
+  const salt = bytesToHex(crypto.getRandomValues(new Uint8Array(16)));
+  const hash = await pbkdf2hex(password, salt, PBKDF2_ITER);
+  return { salt, hash, iter: PBKDF2_ITER };
+}
+
+async function verifyPassword(password, acct) {
+  if (!acct || !acct.salt || !acct.hash) {
+    /* burn the same work on a missing account so timing does not reveal it */
+    await pbkdf2hex(password, "00112233445566778899aabbccddeeff", PBKDF2_ITER);
+    return false;
+  }
+  const got = await pbkdf2hex(password, acct.salt, acct.iter || PBKDF2_ITER);
+  return sameHex(got, acct.hash);
+}
+
+/* ---------- rate limiting (KV counter per window) ---------- */
+
+async function rateLimit(env, scope, key, limit, windowSec) {
+  const win = Math.floor(nowSec() / windowSec);
+  const k = `rl:${scope}:${key}:${win}`;
+  const cur = parseInt((await env.PARTNERS.get(k)) || "0", 10) || 0;
+  if (cur >= limit) return false;
+  await env.PARTNERS.put(k, String(cur + 1), { expirationTtl: windowSec + 60 });
+  return true;
+}
+
+function clientIp(request) {
+  return request.headers.get("CF-Connecting-IP") || "0.0.0.0";
+}
+
+/* ---------- accounts ---------- */
+
+const acctKey = (email) => `acct:${email.toLowerCase()}`;
+
+async function getAcct(env, email) {
+  if (!email) return null;
+  const raw = await env.PARTNERS.get(acctKey(email));
+  if (!raw) return null;
+  try {
+    return JSON.parse(raw);
+  } catch (e) {
+    return null;
+  }
+}
+
+async function putAcct(env, acct) {
+  await env.PARTNERS.put(acctKey(acct.email), JSON.stringify(acct));
+}
+
+function publicPartner(acct) {
+  return {
+    email: acct.email,
+    name: acct.name,
+    slug: acct.slug || null,
+    status: acct.status,
+    share_pct: acct.share_pct == null ? null : acct.share_pct,
+    created_at: acct.created_at,
+    approved_at: acct.approved_at || null,
+    link: acct.slug ? `https://ishtryemta.com/?ref=${acct.slug}` : null,
+  };
+}
+
+/* ---------- sessions ----------
+ * Sessions are signed tokens, not KV rows: KV is eventually consistent, so a
+ * session written a second ago could still read as missing and bounce the user
+ * straight back to the login screen. The signature carries the expiry and a
+ * fingerprint of the current password hash, so changing the password ends every
+ * older session. No server-side state to go stale.
+ */
+
+function b64urlStr(str) {
+  return b64url(new TextEncoder().encode(str));
+}
+
+async function hmacSign(secret, msg) {
+  const key = await crypto.subtle.importKey(
+    "raw",
+    new TextEncoder().encode(secret),
+    { name: "HMAC", hash: "SHA-256" },
+    false,
+    ["sign"]
+  );
+  const sig = await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(msg));
+  return b64url(sig);
+}
+
+function fingerprint(hash) {
+  return String(hash || "").slice(0, 16);
+}
+
+async function newSession(env, kind, subject, seconds, extra) {
+  const exp = nowSec() + seconds;
+  const payload = b64urlStr(JSON.stringify({ k: kind, s: subject, e: exp, x: extra || "" }));
+  const sig = await hmacSign(env.ADMIN_SESSION_SECRET || "unset", payload);
+  return { token: payload + "." + sig, exp };
+}
+
+async function verifyToken(env, token, kind) {
+  if (!token || typeof token !== "string") return null;
+  const parts = token.split(".");
+  if (parts.length !== 2) return null;
+  const want = await hmacSign(env.ADMIN_SESSION_SECRET || "unset", parts[0]);
+  if (!sameHex(want, parts[1])) return null;
+  let p;
+  try {
+    let b = parts[0].replace(/-/g, "+").replace(/_/g, "/");
+    while (b.length % 4) b += "=";
+    p = JSON.parse(atob(b));
+  } catch (e) {
+    return null;
+  }
+  if (!p || p.k !== kind || !p.e || p.e < nowSec()) return null;
+  return p;
+}
+
+function bearer(request) {
+  const h = request.headers.get("Authorization") || "";
+  const m = h.match(/^Bearer\s+(.+)$/);
+  return m ? m[1].trim() : "";
+}
+
+async function readSession(env, request, kind) {
+  return verifyToken(env, bearer(request), kind);
+}
+
+/* ---------- activity log ---------- */
+
+async function addLog(env, who, what) {
+  const ts = nowSec();
+  await env.PARTNERS.put(`log:${String(ts).padStart(11, "0")}:${randToken(6)}`, JSON.stringify({ at: ts, who, what }));
+}
+
+async function readLog(env, limit = 60) {
+  const res = await env.PARTNERS.list({ prefix: "log:", limit: 1000 });
+  const keys = res.keys.map((k) => k.name).sort().reverse().slice(0, limit);
+  const rows = [];
+  for (const k of keys) {
+    const raw = await env.PARTNERS.get(k);
+    if (raw) {
+      try {
+        rows.push(JSON.parse(raw));
+      } catch (e) {}
+    }
+  }
+  return rows;
+}
+
+/* ---------- slugs ---------- */
+
+function slugBase(name, email) {
+  const clean = (s) =>
+    String(s || "")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+  let base = clean(name);
+  if (base.length < 3) base = clean(String(email || "").split("@")[0]);
+  if (base.length < 3) base = "partner";
+  return base.slice(0, 24).replace(/-+$/g, "") || "partner";
+}
+
+async function uniqueSlug(env, wanted) {
+  let base = slugBase(wanted, wanted);
+  let candidate = base;
+  for (let i = 2; i < 50; i++) {
+    const owner = await env.PARTNERS.get(`slug:${candidate}`, );
+    if (!owner) return candidate;
+    candidate = `${base}-${i}`.slice(0, 30);
+  }
+  return `p-${randToken(5).toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 8)}`;
+}
+
+/* ---------- traffic counters ---------- */
+
+async function recordHit(env, slug, type, vid) {
+  const ts = String(nowSec()).padStart(11, "0");
+  await env.PARTNERS.put(`ev:${slug}:${ts}:${randToken(4)}`, type === "c" ? "c" : "v", {
+    metadata: { t: type === "c" ? "c" : "v" },
+  });
+  if (vid && /^[A-Za-z0-9_-]{8,40}$/.test(vid)) {
+    const uvKey = `uv:${slug}:${vid}`;
+    const seen = await env.PARTNERS.get(uvKey);
+    if (!seen) await env.PARTNERS.put(uvKey, "1");
+  }
+}
+
+async function countTraffic(env, slug) {
+  let cursor = undefined;
+  let visits = 0;
+  let clicks = 0;
+  let pages = 0;
+  do {
+    const res = await env.PARTNERS.list({ prefix: `ev:${slug}:`, cursor, limit: 1000 });
+    for (const k of res.keys) {
+      if (k.metadata && k.metadata.t) {
+        if (k.metadata.t === "c") clicks++;
+        else visits++;
+      }
+    }
+    cursor = res.list_complete ? undefined : res.cursor;
+    pages++;
+  } while (cursor && pages < MAX_LIST_PAGES);
+
+  /* values are not in list results, so read the small tail if metadata is absent */
+  if (visits === 0 && clicks === 0) {
+    const res = await env.PARTNERS.list({ prefix: `ev:${slug}:`, limit: 1000 });
+    for (const k of res.keys) {
+      const v = await env.PARTNERS.get(k.name);
+      if (v === "c") clicks++;
+      else visits++;
+    }
+  }
+
+  let people = 0;
+  let pcursor = undefined;
+  let ppages = 0;
+  do {
+    const res = await env.PARTNERS.list({ prefix: `uv:${slug}:`, cursor: pcursor, limit: 1000 });
+    people += res.keys.length;
+    pcursor = res.list_complete ? undefined : res.cursor;
+    ppages++;
+  } while (pcursor && ppages < MAX_LIST_PAGES);
+
+  return { visits, clicks, people };
+}
+
+/* ---------- commission reports (entered by the owner) ---------- */
+
+async function listReports(env, slug) {
+  const res = await env.PARTNERS.list({ prefix: `rep:${slug}:`, limit: 1000 });
+  const rows = [];
+  for (const k of res.keys) {
+    const raw = await env.PARTNERS.get(k.name);
+    if (!raw) continue;
+    try {
+      rows.push(JSON.parse(raw));
+    } catch (e) {}
+  }
+  rows.sort((a, b) => String(a.period).localeCompare(String(b.period)));
+  return rows;
+}
+
+function money(n) {
+  return Math.round(Number(n || 0) * 100) / 100;
+}
+
+function totalsFor(reports, sharePct) {
+  let orders = 0;
+  let sale = 0;
+  let commission = 0;
+  for (const r of reports) {
+    orders += Number(r.orders || 0);
+    sale += Number(r.sale_value || 0);
+    commission += Number(r.commission_egp || 0);
+  }
+  const share = Number(sharePct || 0);
+  return {
+    orders,
+    sale_value: money(sale),
+    commission_egp: money(commission),
+    share_pct: share,
+    due_egp: money((commission * share) / 100),
+    reported: reports.length > 0,
+    last_report_at: reports.length ? reports[reports.length - 1].at : null,
+  };
+}
+
+/* ---------- partner endpoints ---------- */
+
+async function handleRegister(env, request) {
+  const ip = clientIp(request);
+  if (!(await rateLimit(env, "reg", ip, 5, 3600))) {
+    return out(request, { ok: false, error: "too_many", message: "محاولات كتير. جرب بعد شوية." }, 429);
+  }
+  let body;
+  try {
+    body = await request.json();
+  } catch (e) {
+    return out(request, { ok: false, error: "bad_request" }, 400);
+  }
+  const name = String(body.name || "").trim().slice(0, 80);
+  const email = String(body.email || "").trim().toLowerCase();
+  const phone = String(body.phone || "").trim().slice(0, 30);
+  const password = String(body.password || "");
+
+  if (name.length < 2) return out(request, { ok: false, error: "name", message: "اكتب اسمك." }, 400);
+  if (!EMAIL_RE.test(email)) return out(request, { ok: false, error: "email", message: "الإيميل مش مظبوط." }, 400);
+  if (password.length < 10) {
+    return out(request, { ok: false, error: "password", message: "الباسورد لازم 10 حروف أو أكتر." }, 400);
+  }
+  if (password.length > 200) return out(request, { ok: false, error: "password" }, 400);
+
+  const existing = await getAcct(env, email);
+  if (existing) {
+    return out(
+      request,
+      { ok: false, error: "exists", message: "الإيميل ده متسجل قبل كده. لو ده انت، سجّل دخول." },
+      409
+    );
+  }
+
+  const { salt, hash, iter } = await hashPassword(password);
+  const acct = {
+    email,
+    name,
+    phone,
+    salt,
+    hash,
+    iter,
+    status: "pending",
+    slug: null,
+    share_pct: null,
+    created_at: nowSec(),
+  };
+  await putAcct(env, acct);
+  await addLog(env, email, "تسجيل طلب شريك جديد");
+  return out(request, {
+    ok: true,
+    status: "pending",
+    message: "طلبك وصل. هنراجعه ونفعّل حسابك، وبعدها تقدر تسجل دخول وتشوف لينكك.",
+  });
+}
+
+async function handlePartnerLogin(env, request) {
+  const ip = clientIp(request);
+  let body;
+  try {
+    body = await request.json();
+  } catch (e) {
+    return out(request, { ok: false, error: "bad_request" }, 400);
+  }
+  const email = String(body.email || "").trim().toLowerCase();
+  const password = String(body.password || "");
+
+  const ipOk = await rateLimit(env, "plin", ip, 12, 900);
+  const emailOk = await rateLimit(env, "plin2", email || "-", 8, 900);
+  if (!ipOk || !emailOk) {
+    return out(request, { ok: false, error: "too_many", message: "محاولات كتير. استنى ربع ساعة وجرب تاني." }, 429);
+  }
+
+  const acct = EMAIL_RE.test(email) ? await getAcct(env, email) : null;
+  const ok = await verifyPassword(password, acct);
+  if (!ok || !acct) {
+    return out(request, { ok: false, error: "bad_credentials", message: "الإيميل أو الباسورد مش مظبوط." }, 401);
+  }
+  if (acct.status !== "active") {
+    return out(
+      request,
+      {
+        ok: false,
+        error: "not_active",
+        status: acct.status,
+        message:
+          acct.status === "pending"
+            ? "حسابك لسه مستني موافقة. هيتفعّل قريب."
+            : "الحساب ده مش مفعّل.",
+      },
+      403
+    );
+  }
+  const s = await newSession(env, "partner", acct.email, SESSION_DAYS * 86400, fingerprint(acct.hash));
+  return out(request, { ok: true, token: s.token, exp: s.exp, partner: publicPartner(acct) });
+}
+
+async function handleMe(env, request) {
+  const s = await readSession(env, request, "partner");
+  if (!s) return out(request, { ok: false, error: "auth" }, 401);
+  const acct = await getAcct(env, s.s);
+  if (!acct || acct.status !== "active") return out(request, { ok: false, error: "auth" }, 401);
+  if (s.x !== fingerprint(acct.hash)) return out(request, { ok: false, error: "auth" }, 401);
+
+  const traffic = await countTraffic(env, acct.slug);
+  const reports = await listReports(env, acct.slug);
+  const t = totalsFor(reports, acct.share_pct);
+
+  /* what a partner may see: visits, people, clicks, order count, their own
+     share %, amount due. Never our commission, never our rate, never the sale
+     value (with due + share it would give our rate away). */
+  return out(request, {
+    ok: true,
+    partner: publicPartner(acct),
+    traffic: { visits: traffic.visits, people: traffic.people, clicks: traffic.clicks },
+    money: {
+      orders: t.orders,
+      share_pct: t.share_pct,
+      due_egp: t.reported ? t.due_egp : null,
+      reported: t.reported,
+      last_report_at: t.last_report_at,
+    },
+  });
+}
+
+async function handleLogout(env, request) {
+  /* sessions are signed tokens; dropping it on the client is the logout */
+  return out(request, { ok: true });
+}
+
+async function handleHit(env, request, url) {
+  const ip = clientIp(request);
+  if (!(await rateLimit(env, "hit", ip, 600, 3600))) {
+    return new Response(null, { status: 204, headers: cors(request) });
+  }
+  const slug = String(url.searchParams.get("ref") || "");
+  const type = url.searchParams.get("t") === "c" ? "c" : "v";
+  const vid = String(url.searchParams.get("v") || "");
+  if (!SLUG_RE.test(slug)) return new Response(null, { status: 204, headers: cors(request) });
+
+  const owner = await env.PARTNERS.get(`slug:${slug}`, );
+  if (!owner) return new Response(null, { status: 204, headers: cors(request) });
+  const acct = await getAcct(env, owner);
+  if (!acct || acct.status !== "active") return new Response(null, { status: 204, headers: cors(request) });
+
+  await recordHit(env, slug, type, vid);
+  return new Response(null, { status: 204, headers: cors(request) });
+}
+
+/* ---------- owner (admin) endpoints ---------- */
+
+async function handleAdminLogin(env, request) {
+  const ip = clientIp(request);
+  let body;
+  try {
+    body = await request.json();
+  } catch (e) {
+    return out(request, { ok: false, error: "bad_request" }, 400);
+  }
+  const email = String(body.email || "").trim().toLowerCase();
+  const password = String(body.password || "");
+
+  if (!(await rateLimit(env, "alin", ip, 8, 900))) {
+    return out(request, { ok: false, error: "too_many", message: "محاولات كتير. استنى ربع ساعة." }, 429);
+  }
+  const wantEmail = (env.ADMIN_EMAIL || "").toLowerCase();
+  const okEmail = email === wantEmail;
+  const hash = await pbkdf2hex(password, env.ADMIN_PASS_SALT || "00", Number(env.ADMIN_ITER || PBKDF2_ITER));
+  const okPass = sameHex(hash, env.ADMIN_PASS_HASH || "");
+  if (!okEmail || !okPass) {
+    await new Promise((r) => setTimeout(r, 400));
+    return out(request, { ok: false, error: "bad_credentials", message: "الإيميل أو الباسورد مش مظبوط." }, 401);
+  }
+  const s = await newSession(env, "admin", email, ADMIN_SESSION_HOURS * 3600);
+  return out(request, { ok: true, token: s.token, exp: s.exp });
+}
+
+async function requireAdmin(env, request) {
+  const s = await readSession(env, request, "admin");
+  return s ? s : null;
+}
+
+async function listAccounts(env) {
+  const res = await env.PARTNERS.list({ prefix: "acct:", limit: 1000 });
+  const rows = [];
+  for (const k of res.keys) {
+    const raw = await env.PARTNERS.get(k.name);
+    if (!raw) continue;
+    try {
+      rows.push(JSON.parse(raw));
+    } catch (e) {}
+  }
+  rows.sort((a, b) => (b.created_at || 0) - (a.created_at || 0));
+  return rows;
+}
+
+async function handleAdminPending(env, request) {
+  const s = await requireAdmin(env, request);
+  if (!s) return out(request, { ok: false, error: "auth" }, 401);
+  const all = await listAccounts(env);
+  const pending = all.filter((a) => a.status === "pending").map(publicPartner);
+  return out(request, { ok: true, pending });
+}
+
+async function handleAdminApprove(env, request) {
+  const s = await requireAdmin(env, request);
+  if (!s) return out(request, { ok: false, error: "auth" }, 401);
+  let body;
+  try {
+    body = await request.json();
+  } catch (e) {
+    return out(request, { ok: false, error: "bad_request" }, 400);
+  }
+  const email = String(body.email || "").trim().toLowerCase();
+  const share = Number(body.share_pct);
+  const acct = await getAcct(env, email);
+  if (!acct) return out(request, { ok: false, error: "not_found" }, 404);
+  if (!(share > 0 && share <= 50)) {
+    return out(request, { ok: false, error: "share", message: "النسبة لازم تكون بين 0 و50." }, 400);
+  }
+  let slug = acct.slug;
+  if (!slug) {
+    const wanted = String(body.slug || "").trim().toLowerCase();
+    slug = SLUG_RE.test(wanted) ? wanted : await uniqueSlug(env, acct.name || email.split("@")[0]);
+    const taken = await env.PARTNERS.get(`slug:${slug}`, );
+    if (taken && taken !== email) {
+      slug = await uniqueSlug(env, slug);
+    }
+    await env.PARTNERS.put(`slug:${slug}`, email);
+  }
+  acct.slug = slug;
+  acct.share_pct = Math.round(share * 100) / 100;
+  acct.status = "active";
+  acct.approved_at = nowSec();
+  await putAcct(env, acct);
+  await addLog(env, s.s, `تفعيل الشريك ${email} على ${acct.share_pct}% ولينك ${slug}`);
+  return out(request, { ok: true, partner: publicPartner(acct) });
+}
+
+async function handleAdminReject(env, request) {
+  const s = await requireAdmin(env, request);
+  if (!s) return out(request, { ok: false, error: "auth" }, 401);
+  let body;
+  try {
+    body = await request.json();
+  } catch (e) {
+    return out(request, { ok: false, error: "bad_request" }, 400);
+  }
+  const email = String(body.email || "").trim().toLowerCase();
+  const acct = await getAcct(env, email);
+  if (!acct) return out(request, { ok: false, error: "not_found" }, 404);
+  acct.status = "rejected";
+  await putAcct(env, acct);
+  await addLog(env, s.s, `رفض طلب الشريك ${email}`);
+  return out(request, { ok: true });
+}
+
+async function handleAdminPartners(env, request) {
+  const s = await requireAdmin(env, request);
+  if (!s) return out(request, { ok: false, error: "auth" }, 401);
+  const all = await listAccounts(env);
+  const rows = [];
+  for (const a of all) {
+    const traffic = a.slug ? await countTraffic(env, a.slug) : { visits: 0, clicks: 0, people: 0 };
+    const reports = a.slug ? await listReports(env, a.slug) : [];
+    const t = totalsFor(reports, a.share_pct);
+    rows.push({
+      ...publicPartner(a),
+      traffic,
+      money: {
+        orders: t.orders,
+        sale_value: t.sale_value,
+        commission_egp: t.commission_egp,
+        share_pct: t.share_pct,
+        due_egp: t.reported ? t.due_egp : null,
+        reported: t.reported,
+        last_report_at: t.last_report_at,
+      },
+      reports,
+    });
+  }
+  return out(request, { ok: true, partners: rows });
+}
+
+async function handleAdminReport(env, request) {
+  const s = await requireAdmin(env, request);
+  if (!s) return out(request, { ok: false, error: "auth" }, 401);
+  let body;
+  try {
+    body = await request.json();
+  } catch (e) {
+    return out(request, { ok: false, error: "bad_request" }, 400);
+  }
+  const slug = String(body.slug || "").trim().toLowerCase();
+  const period = String(body.period || "").trim().slice(0, 20);
+  const orders = Number(body.orders);
+  const sale = Number(body.sale_value);
+  const commission = Number(body.commission_egp);
+  const source = String(body.source || "").trim().slice(0, 160);
+
+  if (!SLUG_RE.test(slug)) return out(request, { ok: false, error: "slug" }, 400);
+  if (!/^\d{4}-\d{2}(-\d{2})?$/.test(period)) {
+    return out(request, { ok: false, error: "period", message: "الشهر بصيغة 2026-12." }, 400);
+  }
+  if (!(orders >= 0) || !(sale >= 0) || !(commission >= 0)) {
+    return out(request, { ok: false, error: "numbers", message: "الأرقام لازم تكون صفر أو أكتر." }, 400);
+  }
+  if (commission > sale) {
+    return out(request, { ok: false, error: "numbers", message: "العمولة مش ممكن تكون أكبر من قيمة المبيعات." }, 400);
+  }
+  const owner = await env.PARTNERS.get(`slug:${slug}`, );
+  if (!owner) return out(request, { ok: false, error: "not_found" }, 404);
+
+  const rec = {
+    period,
+    orders: Math.round(orders),
+    sale_value: money(sale),
+    commission_egp: money(commission),
+    source,
+    at: nowSec(),
+  };
+  await env.PARTNERS.put(`rep:${slug}:${period}:${randToken(4)}`, JSON.stringify(rec));
+  await addLog(env, s.s, `أرقام ${period} للشريك ${slug}: ${rec.orders} طلب، مبيعات ${rec.sale_value}، عمولتنا ${rec.commission_egp}`);
+  return out(request, { ok: true, report: rec });
+}
+
+async function handleAdminLogout(env, request) {
+  return out(request, { ok: true });
+}
+
+async function handleAdminLog(env, request) {
+  const s = await requireAdmin(env, request);
+  if (!s) return out(request, { ok: false, error: "auth" }, 401);
+  return out(request, { ok: true, rows: await readLog(env) });
+}
+
+/* ---------- router ---------- */
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+
+    if (request.method === "OPTIONS") {
+      return new Response(null, { status: 204, headers: cors(request) });
+    }
+
+    try {
+      if (url.pathname === "/" || url.pathname === "") {
+        return out(request, {
+          service: "ishtryemta-partners",
+          ok: true,
+          endpoints: ["POST /p/register", "POST /p/login", "GET /p/me", "POST /p/logout", "GET|POST /p/hit"],
+        });
+      }
+
+      if (url.pathname === "/p/register" && request.method === "POST") return handleRegister(env, request);
+      if (url.pathname === "/p/login" && request.method === "POST") return handlePartnerLogin(env, request);
+      if (url.pathname === "/p/logout" && request.method === "POST") return handleLogout(env, request);
+      if (url.pathname === "/p/me" && request.method === "GET") return handleMe(env, request);
+      if (url.pathname === "/p/hit") return handleHit(env, request, url);
+
+      if (url.pathname === "/a/login" && request.method === "POST") return handleAdminLogin(env, request);
+      if (url.pathname === "/a/pending" && request.method === "GET") return handleAdminPending(env, request);
+      if (url.pathname === "/a/approve" && request.method === "POST") return handleAdminApprove(env, request);
+      if (url.pathname === "/a/reject" && request.method === "POST") return handleAdminReject(env, request);
+      if (url.pathname === "/a/partners" && request.method === "GET") return handleAdminPartners(env, request);
+      if (url.pathname === "/a/report" && request.method === "POST") return handleAdminReport(env, request);
+      if (url.pathname === "/a/log" && request.method === "GET") return handleAdminLog(env, request);
+      if (url.pathname === "/a/logout" && request.method === "POST") return handleAdminLogout(env, request);
+
+      return out(request, { ok: false, error: "not_found" }, 404);
+    } catch (e) {
+      return out(request, { ok: false, error: "server" }, 500);
+    }
+  },
+};

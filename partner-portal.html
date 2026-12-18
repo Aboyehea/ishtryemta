@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="robots" content="noindex, nofollow, noarchive" />
+<meta name="theme-color" content="#0a2540" />
+<title>بوابة الشركاء | اشتري إمتى</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --navy:#0a2540; --ink:#0a2540; --muted:#5b6b7c; --line:#dfe6ee;
+  --bg:#f2f5f9; --card:#fff; --gold:#e8a90c; --green:#0f8a4a; --green-soft:#e6f6ed;
+  --red:#c0392b; --red-soft:#fdeceb; --amber-soft:#fff6e0;
+  --shadow:0 1px 2px rgba(10,37,64,.06),0 8px 24px rgba(10,37,64,.07);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Cairo",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.65;-webkit-text-size-adjust:100%}
+a{color:#0b5cad}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+header.top{background:var(--navy);color:#fff;padding:14px 0}
+header.top .wrap{display:flex;align-items:center;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.1rem}
+.brand .mark{width:34px;height:34px;border-radius:11px;background:var(--gold);color:#1a1206;display:grid;place-items:center;font-weight:900}
+header .spacer{flex:1}
+header .who{font-size:.85rem;opacity:.8;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.btn{border:0;border-radius:14px;padding:14px 20px;font-size:1.02rem;font-weight:800;font-family:inherit;background:var(--gold);color:#1a1206;cursor:pointer}
+.btn.block{width:100%;display:block}
+.btn.ghost{background:#eef2f7;color:var(--ink);padding:10px 16px;font-size:.92rem;width:auto}
+.btn:disabled{opacity:.6;cursor:default}
+main{padding:22px 0 60px}
+.card{background:var(--card);border-radius:20px;box-shadow:var(--shadow);padding:22px}
+.narrow{max-width:440px;margin:0 auto}
+h1{font-size:1.5rem;font-weight:900;margin:0 0 4px}
+h2{font-size:1.2rem;font-weight:900;margin:22px 0 10px}
+p.sub{color:var(--muted);margin:0 0 20px}
+.field{margin-bottom:14px}
+.field label{display:block;font-weight:700;margin-bottom:6px}
+.field input{width:100%;padding:13px 14px;border:2px solid var(--line);border-radius:14px;font:inherit;background:#fbfcfe;color:var(--ink)}
+.field input:focus{outline:none;border-color:var(--gold);background:#fff}
+.field .hint{color:var(--muted);font-size:.85rem;margin-top:5px}
+.err{color:var(--red);font-weight:700;margin-top:12px;min-height:1.4em;font-size:.95rem}
+.ok{color:var(--green);font-weight:700;margin-top:12px;min-height:1.4em;font-size:.95rem}
+.switch{margin-top:16px;font-size:.95rem;color:var(--muted);text-align:center}
+.switch a{font-weight:700;cursor:pointer}
+.view{display:none}
+.view.on{display:block}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin-top:8px}
+.stat{background:#fff;border-radius:18px;padding:16px;box-shadow:var(--shadow)}
+.stat .k{color:var(--muted);font-size:.92rem;font-weight:700;margin:0 0 4px}
+.stat .v{font-size:1.9rem;font-weight:900;line-height:1.15;margin:0}
+.stat .n{color:var(--muted);font-size:.82rem;margin:5px 0 0}
+.stat.money{background:linear-gradient(180deg,#fffaf0,#fff);border:1px solid #f0dcae}
+.stat.money .v{color:#8a5a00}
+.linkbox{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.linkbox input{flex:1;min-width:220px;padding:12px 14px;border:2px solid var(--line);border-radius:12px;font:inherit;direction:ltr;background:#fbfcfe}
+.notice{background:var(--amber-soft);border-radius:16px;padding:16px 18px;margin:18px 0 0;font-size:.96rem}
+.notice b{display:block;margin-bottom:5px}
+.pill{display:inline-block;border-radius:999px;padding:3px 10px;font-size:.82rem;font-weight:800}
+.pill.ok{background:var(--green-soft);color:var(--green)}
+.pill.warn{background:var(--amber-soft);color:#8a5a00}
+.pill.neutral{background:#eef2f7;color:var(--muted)}
+.rule{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:18px;font-size:.95rem;color:#24384d}
+.rule ul{margin:8px 0 0;padding-inline-start:20px}
+footer{color:var(--muted);font-size:.85rem;text-align:center;padding:26px 0}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand"><span class="mark">٪</span><span>بوابة الشركاء — اشتري إمتى</span></div>
+  <span class="spacer"></span>
+  <span class="who" id="whoami"></span>
+  <button class="btn ghost" id="logout" type="button" hidden>خروج</button>
+</div></header>
+
+<main class="wrap">
+
+  <!-- تسجيل الدخول -->
+  <section class="view on" id="v-login">
+    <div class="card narrow">
+      <h1>تسجيل الدخول</h1>
+      <p class="sub">ادخل بإيميلك والباسورد اللي سجلت بيهم.</p>
+      <form id="f-login" autocomplete="on">
+        <div class="field"><label for="l-email">الإيميل</label>
+          <input id="l-email" type="email" dir="ltr" autocomplete="username" required /></div>
+        <div class="field"><label for="l-pass">الباسورد</label>
+          <input id="l-pass" type="password" dir="ltr" autocomplete="current-password" required /></div>
+        <button class="btn block" type="submit" id="l-go">دخول</button>
+      </form>
+      <p class="err" id="l-err"></p>
+      <p class="switch">لسه ماعندكش حساب؟ <a id="to-register">اطلب الانضمام</a></p>
+    </div>
+  </section>
+
+  <!-- طلب انضمام -->
+  <section class="view" id="v-register">
+    <div class="card narrow">
+      <h1>طلب انضمام كشريك</h1>
+      <p class="sub">املا البيانات، وهنراجع الطلب ونفعّل حسابك.</p>
+      <form id="f-reg" autocomplete="on">
+        <div class="field"><label for="r-name">الاسم</label>
+          <input id="r-name" type="text" required maxlength="80" /></div>
+        <div class="field"><label for="r-email">الإيميل</label>
+          <input id="r-email" type="email" dir="ltr" autocomplete="username" required /></div>
+        <div class="field"><label for="r-phone">رقم الموبايل (اختياري)</label>
+          <input id="r-phone" type="tel" dir="ltr" maxlength="30" /></div>
+        <div class="field"><label for="r-pass">الباسورد</label>
+          <input id="r-pass" type="password" dir="ltr" autocomplete="new-password" required />
+          <div class="hint">10 حروف أو أكتر، ومش كلمة بتستخدمها في حاجة تانية.</div></div>
+        <button class="btn block" type="submit" id="r-go">ابعت الطلب</button>
+      </form>
+      <p class="err" id="r-err"></p>
+      <p class="ok" id="r-ok"></p>
+      <p class="switch">عندك حساب؟ <a id="to-login">سجّل دخول</a></p>
+    </div>
+  </section>
+
+  <!-- الحساب -->
+  <section class="view" id="v-dash">
+    <h1 id="d-name">أهلاً</h1>
+    <p class="sub" id="d-status"></p>
+
+    <div class="card">
+      <h2 style="margin-top:0">لينكك</h2>
+      <p class="sub" style="margin-bottom:6px">ده اللينك اللي تشاركه. كل واحد يدخل منه بيتحسب لك.</p>
+      <div class="linkbox">
+        <input id="d-link" type="text" dir="ltr" readonly />
+        <button class="btn" id="d-copy" type="button">انسخ</button>
+      </div>
+      <p class="ok" id="d-copied" style="min-height:0"></p>
+    </div>
+
+    <h2>أرقامك</h2>
+    <div class="grid">
+      <div class="stat"><p class="k">زيارات</p><p class="v" id="s-visits">0</p><p class="n">مرات فتح صفحات من لينكك</p></div>
+      <div class="stat"><p class="k">أشخاص</p><p class="v" id="s-people">0</p><p class="n">عدد الأجهزة المختلفة</p></div>
+      <div class="stat"><p class="k">نقرات على المتجر</p><p class="v" id="s-clicks">0</p><p class="n">ضغطات «اشتري» اللي خرجت للمتجر</p></div>
+      <div class="stat"><p class="k">طلبات</p><p class="v" id="s-orders">0</p><p class="n">اللي المتجر بلّغ عنه على كودك</p></div>
+    </div>
+
+    <div class="grid" style="margin-top:14px">
+      <div class="stat money"><p class="k">نصيبك</p><p class="v" id="s-due">—</p><p class="n" id="s-due-note">—</p></div>
+      <div class="stat"><p class="k">نسبتك</p><p class="v" id="s-share">—</p><p class="n">من أرباح برنامج الشراكة على مبيعاتك</p></div>
+    </div>
+
+    <div class="notice">
+      <b>إيه اللي بنقدر نشوفه وإيه اللي لأ</b>
+      المتاجر (نون وجوميا) مش بتدينا اسم ولا بيانات أي مشتري، فمفيش حد يقدر يقولك مين اللي اشترى — لا إحنا ولا غيرنا.
+      اللي بنعرفه ونقدر نقوله: عدد الزيارات، عدد النقرات اللي خرجت للمتجر، وعدد الطلبات والعمولة اللي داشبورد المتجر بيسجلها على كودك.
+      ولو المتجر لسه مبلّغش عن أرقام، بنكتب «لسه ما اتبلّغش» ومش بنقدّر رقم من عندنا.
+    </div>
+
+    <div class="rule">
+      <b>إزاي بيتحسب نصيبك</b>
+      <ul>
+        <li>نصيبك نسبة متفق عليها من أرباح برنامج الشراكة على المبيعات اللي اتسجلت على كودك — مش نسبة من سعر المنتج.</li>
+        <li>الأرقام بتيجي من داشبورد المتجر نفسه، مش تقدير.</li>
+        <li>لو في أي رقم مش فاهمه، كلّمنا وهنوضحه بالتفصيل.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- مستني موافقة -->
+  <section class="view" id="v-pending">
+    <div class="card narrow">
+      <h1>طلبك وصل</h1>
+      <p class="sub">هنراجع الطلب ونفعّل حسابك، وبعدها تقدر تسجل دخول وتشوف لينكك وأرقامك.</p>
+      <button class="btn ghost" id="p-back" type="button">رجوع</button>
+    </div>
+  </section>
+
+</main>
+<footer>اشتري إمتى — دليلك لأسعار مصر</footer>
+
+<script>
+(function () {
+  "use strict";
+  var API = "https://ishtryemta-partners.ishtryemta.workers.dev";
+  var TKEY = "pp_token";
+  var $ = function (id) { return document.getElementById(id); };
+
+  function show(id) {
+    var views = document.querySelectorAll(".view");
+    for (var i = 0; i < views.length; i++) views[i].classList.remove("on");
+    $(id).classList.add("on");
+    window.scrollTo(0, 0);
+  }
+
+  function token() {
+    try { return localStorage.getItem(TKEY) || ""; } catch (e) { return ""; }
+  }
+  function setToken(t) {
+    try { if (t) localStorage.setItem(TKEY, t); else localStorage.removeItem(TKEY); } catch (e) {}
+  }
+
+  function api(path, body, method) {
+    var opt = { method: method || (body ? "POST" : "GET"), headers: {} };
+    if (body) { opt.headers["Content-Type"] = "application/json"; opt.body = JSON.stringify(body); }
+    var t = token();
+    if (t) opt.headers["Authorization"] = "Bearer " + t;
+    return fetch(API + path, opt).then(function (r) {
+      return r.json().catch(function () { return { ok: false, error: "server" }; })
+        .then(function (j) { j._status = r.status; return j; });
+    });
+  }
+
+  function nf(n) {
+    try { return Number(n || 0).toLocaleString("ar-EG"); } catch (e) { return String(n || 0); }
+  }
+  function egp(n) {
+    try { return Number(n).toLocaleString("ar-EG", { maximumFractionDigits: 2 }) + " جنيه"; }
+    catch (e) { return n + " جنيه"; }
+  }
+
+  function render(d) {
+    $("whoami").textContent = d.partner.name || d.partner.email;
+    $("logout").hidden = false;
+    $("d-name").textContent = "أهلاً " + (d.partner.name || "");
+    $("d-link").value = d.partner.link || "";
+    $("d-status").innerHTML = '<span class="pill ok">حسابك مفعّل</span>';
+
+    $("s-visits").textContent = nf(d.traffic.visits);
+    $("s-people").textContent = nf(d.traffic.people);
+    $("s-clicks").textContent = nf(d.traffic.clicks);
+    $("s-orders").textContent = nf(d.money.orders);
+    $("s-share").textContent = d.money.share_pct == null ? "—" : nf(d.money.share_pct) + "%";
+
+    if (d.money.reported && d.money.due_egp != null) {
+      $("s-due").textContent = egp(d.money.due_egp);
+      $("s-due-note").textContent = "محسوب على أرقام المتجر المسجلة";
+    } else {
+      $("s-due").textContent = "لسه ما اتبلّغش";
+      $("s-due-note").textContent = "المتجر لسه ما بلّغش عن أرقام على كودك. مش بنقدّر.";
+    }
+    show("v-dash");
+  }
+
+  function loadMe() {
+    if (!token()) { show("v-login"); return; }
+    api("/p/me").then(function (d) {
+      if (d.ok) { render(d); return; }
+      if (d.error === "auth") { setToken(""); show("v-login"); return; }
+      setToken("");
+      show("v-login");
+    }).catch(function () { show("v-login"); });
+  }
+
+  /* ---------- login ---------- */
+  $("f-login").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    $("l-err").textContent = "";
+    $("l-go").disabled = true;
+    api("/p/login", { email: $("l-email").value.trim(), password: $("l-pass").value })
+      .then(function (d) {
+        $("l-go").disabled = false;
+        if (d.ok) { setToken(d.token); loadMe(); return; }
+        $("l-err").textContent = d.message || "حصلت مشكلة. جرب تاني.";
+      })
+      .catch(function () { $("l-go").disabled = false; $("l-err").textContent = "مشكلة في الاتصال. جرب تاني."; });
+  });
+
+  /* ---------- register ---------- */
+  $("f-reg").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    $("r-err").textContent = "";
+    $("r-ok").textContent = "";
+    $("r-go").disabled = true;
+    api("/p/register", {
+      name: $("r-name").value.trim(),
+      email: $("r-email").value.trim(),
+      phone: $("r-phone").value.trim(),
+      password: $("r-pass").value
+    }).then(function (d) {
+      $("r-go").disabled = false;
+      if (d.ok) { $("f-reg").reset(); show("v-pending"); return; }
+      $("r-err").textContent = d.message || "حصلت مشكلة. جرب تاني.";
+    }).catch(function () {
+      $("r-go").disabled = false;
+      $("r-err").textContent = "مشكلة في الاتصال. جرب تاني.";
+    });
+  });
+
+  /* ---------- nav ---------- */
+  $("to-register").onclick = function () { $("r-err").textContent = ""; show("v-register"); };
+  $("to-login").onclick = function () { $("l-err").textContent = ""; show("v-login"); };
+  $("p-back").onclick = function () { show("v-login"); };
+  $("logout").onclick = function () {
+    api("/p/logout", {}).then(function () {
+      setToken(""); $("whoami").textContent = ""; $("logout").hidden = true; show("v-login");
+    }).catch(function () {
+      setToken(""); $("whoami").textContent = ""; $("logout").hidden = true; show("v-login");
+    });
+  };
+
+  $("d-copy").onclick = function () {
+    var v = $("d-link").value;
+    function done() { $("d-copied").textContent = "اتنسخ ✓"; setTimeout(function () { $("d-copied").textContent = ""; }, 2500); }
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(v).then(done, function () { $("d-link").select(); });
+      } else {
+        $("d-link").select(); document.execCommand("copy"); done();
+      }
+    } catch (e) { $("d-link").select(); }
+  };
+
+  loadMe();
+})();
+</script>
+</body>
+</html>
