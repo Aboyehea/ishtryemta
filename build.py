@@ -93,6 +93,24 @@ def brand_of(name):
             return brand
     return None
 
+
+def short_name(p):
+    """Brand + model, without the variant tail and the connection bracket:
+    «آبل آيفون 18 برو» out of «آبل آيفون 18 برو (5G) — 12 جيجا رام + ...».
+    The searched phrase has to be short enough to survive a truncated title."""
+    name = (p.get("name") or "").strip()
+    head = name.split("—")[0].strip()
+    if "(" in head:
+        head = head.split("(")[0].strip() or head
+    return head or name
+
+
+def _pick(seed, options):
+    """Deterministic variation: the same page always reads the same way, and
+    two products with different ids read differently. Never random, so a
+    rebuild never rewrites the text of a page Google already indexed."""
+    return options[sum(ord(c) for c in str(seed)) % len(options)]
+
 # ---- SEO 2026-12-17: titles/descriptions follow the words Egyptians actually
 # type into Google, checked against Google autocomplete (hl=ar, gl=eg):
 # «سعر <منتج> في مصر», «سعر <منتج> اليوم», «سعر <منتج> في مصر النهاردة».
@@ -101,38 +119,134 @@ def brand_of(name):
 BRAND_SUFFIX = " | اشتري إمتى"
 TITLE_MAX = 60
 
-def product_seo_title(p, low):
-    base = f"سعر {p['name']} في مصر"
-    if low is not None:
-        for tail in (f" | أقل سعر {low:,} جنيه", f" | {low:,} جنيه"):
-            if len(base) + len(tail) <= TITLE_MAX:
-                base += tail
-                break
+def product_seo_title(p, low, low_store_label=""):
+    """Each page targets one of the phrases people actually type for that
+    product, chosen deterministically per product, so the site covers
+    «سعر X في مصر», «أرخص سعر X النهارده» and «سعر X من <متجر>» without every
+    page saying the same thing. If the chosen phrase is too long for a result
+    snippet it steps down to the plain phrase with the price, which also keeps
+    two variants of the same model from sharing one title."""
+    short = short_name(p)
+    store = low_store_label or ""
+    price = f"{low:,} جنيه" if low is not None else ""
+    opts = []
+    if low is not None and store:
+        opts = [
+            f"سعر {short} في مصر {price} — {store}",
+            f"أرخص سعر {short} النهارده — {price} على {store}",
+            f"سعر {short} من {store} في مصر — {price}",
+        ]
+    elif low is not None:
+        opts = [
+            f"سعر {short} في مصر — {price}",
+            f"أرخص سعر {short} النهارده — {price}",
+        ]
+    else:
+        opts = [f"سعر {short} في مصر — مقارنة أسعار المتاجر"]
+
+    ladder = [_pick(p["id"] + p["name"], opts),
+              f"سعر {short} في مصر {price}".strip(),
+              f"سعر {short} في مصر"]
+    base = next((c for c in ladder if len(c) <= TITLE_MAX), None)
+    if base is None:
+        tail = f" {price}" if price else ""
+        room = TITLE_MAX - len("سعر  في مصر") - len(tail)
+        nm = short
+        while len(nm) > 8 and len(nm) > room:
+            nm = nm.rsplit(" ", 1)[0] if " " in nm else nm[:-1]
+        base = f"سعر {nm} في مصر{tail}"
+    # Two colour/variant variants of one model would otherwise share a title
+    # once the price tail no longer fits: the variant word separates them.
+    name = p.get("name") or ""
+    if "—" in name and len(base) < TITLE_MAX:
+        variant = name.split("—")[-1].strip()
+        if variant and len(base) + len(variant) + 3 <= TITLE_MAX:
+            base += f" — {variant}"
     if len(base) + len(BRAND_SUFFIX) <= TITLE_MAX:
         base += BRAND_SUFFIX
     return base
 
+
 def product_seo_desc(p, low, low_store_label):
-    """Answer-first description. Built from priority parts and dropped from the
-    bottom up, so a long product name never cuts the sentence in half."""
+    """Answer-first description: the price, the store and the check date, in a
+    sentence built from this product's own numbers (not a fixed paragraph with
+    the name swapped)."""
+    short = short_name(p)
     spec = (p.get("spec") or "").strip()
+    if len(spec) < 12 or spec.lower() in (p.get("name") or "").lower():
+        spec = ""  # a spec that just repeats the model adds nothing
     latest = product_latest_check(p)
     checked = (f"آخر فحص {latest.day} {AR_MONTHS[f'{latest.month:02d}']}."
                if latest else "")
-    cta = "قارن الأسعار قبل ما تدفع واعرف تشتري دلوقتي ولا تستنى."
     if low is not None:
-        head = f"سعر {p['name']} في مصر {low:,} جنيه"
-        if low_store_label:
-            head += f" على {low_store_label}"
-        head += "."
+        on = f" على {low_store_label}" if low_store_label else ""
+        opts = [
+            f"{short} بـ{low:,} جنيه{on} النهارده. {checked} قارن المتاجر قبل ما تدفع.",
+            f"أرخص سعر لـ{short} النهارده {low:,} جنيه{on}. {checked} شوف المقارنة كاملة.",
+            f"سعر {short} في مصر {low:,} جنيه{on}. {checked} {spec}",
+        ]
     else:
-        head = f"سعر {p['name']} في مصر."
-    for parts in ((head, checked, spec, cta), (head, checked, spec),
-                  (head, spec), (head,)):
-        desc = " ".join(x for x in parts if x)
-        if len(desc) <= 160:
-            return desc
-    return desc[:157].rsplit(" ", 1)[0] + "…"
+        opts = [f"سعر {short} في مصر — قارن أسعار المتاجر قبل ما تدفع. {spec}"]
+    desc = _pick(p["id"] + "d", opts).strip()
+    if desc[-1:] not in ("." , "…", "!", "؟"):
+        desc += "."
+    if len(desc) > 160:
+        desc = desc[:157].rsplit(" ", 1)[0] + "…"
+    return desc
+
+
+def product_intro(p, low, low_store_label, drop, cat_txt):
+    """The block of text under the product. Every sentence carries a fact from
+    this product's own data: what it is, the cheapest confirmed price and the
+    store it is on, how far the most expensive store is, whether the price
+    fell, and the editorial verdict with its own reason."""
+    short = html.escape(short_name(p))
+    raw_spec = (p.get("spec") or "").strip()
+    if len(raw_spec) < 12 or raw_spec.lower() in (p.get("name") or "").lower():
+        raw_spec = ""
+    spec = html.escape(raw_spec)
+    latest = product_latest_check(p)
+    when = (f"{latest.day} {AR_MONTHS[f'{latest.month:02d}']} {latest.year}"
+            if latest else "")
+    fresh = tracked_fresh(p)
+    prices = sorted(r["price"] for r in fresh)
+    parts = []
+
+    if spec:
+        parts.append(_pick(p["id"] + "w", [
+            f"{short} من {cat_txt}، {spec}.",
+            f"{short}: {spec}، وده من {cat_txt}.",
+        ]))
+    else:
+        parts.append(f"{short} من {cat_txt}.")
+
+    if low is not None:
+        on = f" على {html.escape(low_store_label)}" if low_store_label else ""
+        today = [f"أرخص سعر مؤكد عندنا النهارده {fmt_price(low)} جنيه{on}."]
+        if when:
+            today = [
+                f"أرخص سعر مؤكد عندنا النهارده {fmt_price(low)} جنيه{on}، وآخر فحص للسعر يوم {when}.",
+                f"النهارده أرخص سعر ليه {fmt_price(low)} جنيه{on}، والسعر ده من آخر فحص يوم {when}.",
+            ]
+        parts.append(_pick(p["id"] + "p", today))
+
+    if len(prices) >= 2:
+        diff = int(round(prices[-1] - prices[0]))
+        parts.append(_pick(p["id"] + "c", [
+            f"بينه وبين أغلى متجر عندنا فرق {diff:,} جنيه، و{len(prices)} متاجر عندها سعر مؤكد للمنتج ده.",
+            f"أغلى متجر بيبيعه بـ{fmt_price(prices[-1])} جنيه، يعني فرق {diff:,} جنيه عن أرخص واحد.",
+        ]))
+    elif len(prices) == 1:
+        parts.append("المتجر ده هو الوحيد اللي عندنا منه سعر مؤكد دلوقتي، فقارن بنفسك قبل ما تدفع.")
+
+    if drop:
+        parts.append(f"سعره نزل {drop:g}% عن أول سعر سجّلناه للمنتج ده.")
+
+    verdict_txt = "اشتري دلوقتي" if p["verdict"] == "buy" else "استنى"
+    parts.append(f"حكمنا: {verdict_txt} — {html.escape(p['verdict_reason'].rstrip('.'))}.")
+
+    return ('<h2 class="ask">سعر ' + html.escape(short_name(p)) + ' في مصر</h2>'
+            '<p class="answer">' + " ".join(parts) + '</p>')
 
 def validate(data):
     """AUTO-SEO guard: a product without title/description/price/URL must never ship.
@@ -721,6 +835,7 @@ a{color:var(--gold-strong)}
 /* Long Arabic headings were getting cut off at both ends on phone width on
    the category pages: the rule lived only in the product template. */
 .prod-page h1,.prod-page .crumb,.prod-page .ask,.cat-intro,.legal h1{overflow-wrap:anywhere;word-break:break-word;max-width:100%}
+.prod-page .fullname{color:var(--muted);font-size:.95rem;margin:0 0 8px}
 .how{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:28px}
 .how h2{font-family:"Cairo",sans-serif;margin:0 0 12px;font-size:1.25rem}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
@@ -1728,7 +1843,8 @@ __CSS__
 <div id="ref-chip" class="refchip" hidden>وصلت من عند <span id="ref-name"></span> — الأسعار هنا بتوفّر لك فلوس</div>
 <main class="wrap prod-page" data-pid="__PID__">
   <p class="crumb"><a href="../index.html">الرئيسية</a> / <a href="../category/__CAT__.html">__CAT_LABEL__</a> / __NAME__</p>
-  <h1>__NAME__</h1>
+  <h1>__H1__</h1>
+  <p class="fullname">__NAME__</p>
   <p class="spec">__SPEC__</p>
   __IMG__
   <div class="prices" style="max-width:640px">__PRICE_ROWS__</div>
@@ -2033,7 +2149,7 @@ def main():
             if lr is not None:
                 low_store_label = STORE_LABELS.get(lr["store"], lr["store"])
                 low_buy = buy_url(lr)
-        title = product_seo_title(p, low)
+        title = product_seo_title(p, low, low_store_label)
         pdesc = product_seo_desc(p, low, low_store_label)
         canonical = SITE + f"products/{p['id']}.html"
         cat_url = SITE + f"category/{p['category']}.html"
@@ -2098,19 +2214,20 @@ def main():
                     f"{latest.day} {AR_MONTHS[f'{latest.month:02d}']} {latest.year}."
                     if latest else "وقت آخر فحص للسعر غير معروف.")
             on_store = f" على {html.escape(low_store_label)}" if low_store_label else ""
-            # Category link inside the answer paragraph itself (owner order
-            # 2026-12-17): a natural closing sentence whose anchor text is
-            # the sentence, href identical to the breadcrumb category link.
+            # The block under the product is built from this product's own
+            # numbers (product_intro), not from a fixed paragraph with the
+            # name swapped. The category link stays inside it.
             cat_sentence = ('شوف باقي '
                             + CATEGORY_SEO.get(p["category"],
                                                cat_label.get(p["category"], ""))
                             + ' وأسعارها')
-            answer = ('<h2 class="ask">سعر ' + html.escape(p["name"]) + ' في مصر</h2>'
-                      '<p class="answer">أرخص سعر مؤكد دلوقتي ' + fmt_price(low)
-                      + ' جنيه' + on_store + '. ' + when
-                      + ' الأسعار بتختلف من متجر لمتجر، فقارن قبل ما تدفع. '
-                      + '<a href="../category/' + p["category"] + '.html">'
-                      + html.escape(cat_sentence) + '</a>.</p>')
+            answer = product_intro(p, low, low_store_label,
+                                   drop_pct_for(p["id"], low, history),
+                                   html.escape(CATEGORY_SEO.get(
+                                       p["category"], cat_label.get(p["category"], ""))))
+            answer = answer.replace("</p>",
+                                    ' <a href="../category/' + p["category"] + '.html">'
+                                    + html.escape(cat_sentence) + '.</a></p>', 1)
         else:
             answer = ""
         price_rows = []
@@ -2189,6 +2306,7 @@ def main():
                 .replace("__CSS__", CSS)
                 .replace("__CAT__", p["category"])
                 .replace("__CAT_LABEL__", html.escape(cat_label.get(p["category"], "")))
+                .replace("__H1__", html.escape("سعر " + short_name(p) + " في مصر"))
                 .replace("__NAME__", html.escape(p["name"]))
                 .replace("__SPEC__", html.escape(p.get("spec", "")))
                 .replace("__IMG__", img_html)
@@ -2222,19 +2340,42 @@ def main():
             items.append(f'<li>{thumb}<div class="cat-main"><a href="../products/{q["id"]}.html">{html.escape(q["name"])}</a>{price}</div></li>')
         cat_url = SITE + f"category/{cid}.html"
         hlabel = CATEGORY_SEO.get(cid, label)
-        ctitle = f"أسعار {hlabel} في مصر | اشتري إمتى"
+        cheapest = None
+        for q in plist:
+            ql = lowest_fresh(q)
+            if ql is not None and (cheapest is None or ql < cheapest[0]):
+                cheapest = (ql, q)
+        if cheapest:
+            ctitle = f"أسعار {hlabel} في مصر — {len(plist)} منتج من {cheapest[0]:,} جنيه"
+        else:
+            ctitle = f"أسعار {hlabel} في مصر — {len(plist)} منتج"
         if len(ctitle) > 60:
-            ctitle = f"أسعار {hlabel} في مصر"
+            ctitle = f"أسعار {hlabel} في مصر — {len(plist)} منتج"
         latest = max((c for c in (product_latest_check(q) for q in plist) if c), default=None)
         when = (f"آخر فحص للأسعار يوم {latest.day} {AR_MONTHS[f'{latest.month:02d}']} {latest.year}."
                 if latest else "")
-        cdesc = (f"أسعار {hlabel} في مصر: {len(plist)} منتج بنقارن سعرهم من المتاجر اللي "
-                 f"بنتابعها، وأرخص سعر لكل واحد. {when}")
+        if cheapest:
+            cdesc = (f"أسعار {hlabel} في مصر: {len(plist)} منتج، وأرخصهم "
+                     f"{short_name(cheapest[1])} بـ{cheapest[0]:,} جنيه. {when} قارن قبل ما تدفع.")
+        else:
+            cdesc = (f"أسعار {hlabel} في مصر: {len(plist)} منتج بنقارن سعرهم من المتاجر "
+                     f"اللي بنتابعها. {when}")
         if len(cdesc) > 160:
             cdesc = cdesc[:157].rsplit(" ", 1)[0] + "…"
         intro = (f"دي كل {hlabel} اللي بنتابع أسعارهم في مصر: {len(plist)} منتج، ولكل واحد "
-                 f"أرخص سعر بنقدر نأكده من متجر بنتابعه. {when} السعر بيتغير بسرعة، "
-                 f"فافتح المنتج عشان تشوف مقارنة المتاجر قبل ما تدفع.")
+                 f"أرخص سعر بنقدر نأكده من متجر بنتابعه. {when}")
+        if cheapest:
+            cq = cheapest[1]
+            cstore = ""
+            for r in cq["retailers"]:
+                if (not r.get("stale") and r.get("in_stock", True) and is_tracked(r)
+                        and r.get("price") == cheapest[0]):
+                    cstore = STORE_LABELS.get(r["store"], r["store"])
+                    break
+            intro += (f" أرخص حاجة في الصفحة دلوقتي {html.escape(short_name(cq))} بـ"
+                      f"{cheapest[0]:,} جنيه" + (f" على {html.escape(cstore)}" if cstore else "")
+                      + ".")
+        intro += " السعر بيتغير بسرعة، فافتح المنتج عشان تشوف مقارنة المتاجر قبل ما تدفع."
         ld_list = {"@context": "https://schema.org", "@type": "ItemList",
                    "name": f"أسعار {label} في مصر",
                    "itemListElement": [
