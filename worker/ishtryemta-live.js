@@ -1179,6 +1179,31 @@ function scUsable(e) {
   return !!e && Array.isArray(e.results) && !!e.at && Date.now() - Date.parse(e.at) < SC_MAP_TTL_MS;
 }
 
+/* ---- warm-cache bookkeeping on the Cache API (2026-12-19) ----------------
+   KV's free plan allows 1,000 writes a day, and every warmed key was writing
+   its own row plus a backoff row plus a freshness map. That is bookkeeping
+   spending the budget the data needs. None of it has to be durable: it is
+   counters and cursors that can be rebuilt. So it lives in the Cache API,
+   which has no per-operation limit, and KV is left for the rows a shopper
+   actually reads. */
+const STATE_ORIGIN = 'https://state.ishtryemta.internal';
+function stateUrl(name) { return STATE_ORIGIN + '/' + encodeURIComponent(String(name)); }
+async function sGet(name) {
+  try {
+    const r = await caches.default.match(stateUrl(name));
+    return r ? await r.json() : null;
+  } catch { return null; }
+}
+async function sPut(name, obj, ttlSec) {
+  try {
+    await caches.default.put(stateUrl(name), new Response(JSON.stringify(obj), {
+      headers: { 'Content-Type': 'application/json', 'Cache-Control': 'max-age=' + (ttlSec || 86400) },
+    }));
+  } catch { /* bookkeeping is best effort by design */ }
+}
+async function sDel(name) {
+  try { await caches.default.delete(stateUrl(name)); } catch { /* best effort */ }
+}
 async function scGet(env, qKey) {
   // Layer 1: Cache API (no-op on workers.dev, real on a custom domain).
   try {
@@ -2146,23 +2171,23 @@ async function jumiaPut(env, nq, results, meta) {
    that still answers us. If Jumia challenges, the pass stops and backs off
    rather than retrying harder. */
 const JUMIA_TIERS = 200;          // hot 40 + the next 160
-const JUMIA_PASS_LIMIT = 6;
+const JUMIA_PASS_LIMIT = 3;
 const JUMIA_CHALLENGE_BACKOFF_MS = 2 * 3600 * 1000;
 
 async function jumiaStats(env) {
-  try { return (await env.PUSH_SUBS.get('wr:jstats', 'json')) || { runs: 0, fetches: 0, cards: 0, tracked: 0, untracked: 0 }; } catch { return { runs: 0, fetches: 0, cards: 0, tracked: 0, untracked: 0 }; }
+  return (await sGet('jstats')) || { runs: 0, fetches: 0, cards: 0, tracked: 0, untracked: 0 };
 }
 
 async function jumiaWarmPass(env, limit) {
   const max = Math.max(1, Math.min(limit || JUMIA_PASS_LIMIT, 12));
   let state = {};
-  try { state = (await env.PUSH_SUBS.get('wr:jstate', 'json')) || {}; } catch { state = {}; }
+  state = (await sGet('jstate')) || {};
   const now = Date.now();
   if (state.next && state.next > now) return { skipped: 'backoff', next_at: new Date(state.next).toISOString(), last_status: state.last_status || null };
   const idx = await warmIndex(env);
   const top = (idx.keys || []).slice(0, JUMIA_TIERS);
   let pos = 0;
-  try { pos = parseInt(await env.PUSH_SUBS.get('wr:jcursor'), 10) || 0; } catch { pos = 0; }
+  pos = (await sGet('jcursor')) || 0;
   const deepMap = await getJumiaDeep();
   const tried = [];
   let cards = 0, tracked = 0, untracked = 0, stored = 0, challenged = false, lastStatus = null;
@@ -2209,13 +2234,13 @@ async function jumiaWarmPass(env, limit) {
   stats.untracked = (stats.untracked || 0) + untracked;
   stats.last_at = run.at;
   try {
-    await env.PUSH_SUBS.put('wr:jcursor', String(nextPos));
-    await env.PUSH_SUBS.put('wr:jrun', JSON.stringify(run), { expirationTtl: 7 * 24 * 3600 });
-    await env.PUSH_SUBS.put('wr:jstats', JSON.stringify(stats));
+    await sPut('jcursor', nextPos);
+    await sPut('jrun', run, 7 * 24 * 3600);
+    await sPut('jstats', stats);
     const nextState = challenged
       ? { fails: (state.fails || 0) + 1, next: Date.now() + JUMIA_CHALLENGE_BACKOFF_MS, last_status: lastStatus }
       : { fails: 0, next: 0, last_status: lastStatus };
-    await env.PUSH_SUBS.put('wr:jstate', JSON.stringify(nextState));
+    await sPut('jstate', nextState);
   } catch { /* best effort */ }
   return run;
 }
@@ -2249,7 +2274,7 @@ async function warmEntry(env, q) {
   } catch { return null; }
 }
 async function warmState(env, q) {
-  try { return (await env.PUSH_SUBS.get('wr:st:' + q.slice(0, 100), 'json')) || {}; } catch { return {}; }
+  return (await sGet('st:' + q.slice(0, 100))) || {};
 }
 /* One small KV key holds {q: {at, n}} for every key that currently has
    results. Status and the key list are then two reads instead of a thousand:
@@ -2258,19 +2283,19 @@ async function warmState(env, q) {
    accelerator, never the source of truth: a missing entry only makes a key
    look cold until its next save. */
 async function seenMap(env) {
-  try { return (await env.PUSH_SUBS.get('wr:seen', 'json')) || {}; } catch { return {}; }
+  return (await sGet('seen')) || {};
 }
 async function seenPut(env, q, at, count) {
   try {
     const m = await seenMap(env);
     m[q] = { at, n: count || 0 };
-    await env.PUSH_SUBS.put('wr:seen', JSON.stringify(m));
+    await sPut('seen', m);
   } catch { /* best effort */ }
 }
 async function seenDel(env, q) {
   try {
     const m = await seenMap(env);
-    if (m[q]) { delete m[q]; await env.PUSH_SUBS.put('wr:seen', JSON.stringify(m)); }
+    if (m[q]) { delete m[q]; await sPut('seen', m); }
   } catch { /* best effort */ }
 }
 /* One cron tick: walk a few keys from the rotating cursor, refresh the ones
@@ -2280,7 +2305,7 @@ async function warmBatch(env, limit) {
   const idx = await warmIndex(env);
   const max = limit || 6;
   let pos = 0;
-  try { pos = parseInt(await env.PUSH_SUBS.get('wr:cursor'), 10) || 0; } catch { pos = 0; }
+  pos = (await sGet('cursor')) || 0;
   const tried = [];
   let ok = 0;
   for (let i = 0; i < idx.keys.length && tried.length < max; i++) {
@@ -2299,7 +2324,7 @@ async function warmBatch(env, limit) {
       const tracked = trackedOnlyResults(r.results);
       if (r.ok && tracked.length) {
         await env.PUSH_SUBS.put('noonwarm:' + row.q.slice(0, 100), JSON.stringify({ at: new Date().toISOString(), query: row.q, results: tracked }));
-        await env.PUSH_SUBS.put('wr:st:' + row.q.slice(0, 100), JSON.stringify({ fails: 0, next: 0, ok: Date.now() }));
+        await sPut('st:' + row.q.slice(0, 100), { fails: 0, next: 0, ok: Date.now() });
         await seenPut(env, row.q, new Date().toISOString(), tracked.length);
         good = true;
         ok++;
@@ -2308,14 +2333,14 @@ async function warmBatch(env, limit) {
     if (!good) {
       const fails = (st.fails || 0) + 1;
       const wait = Math.min(10 * 60 * 1000 * Math.pow(2, fails - 1), 6 * 3600 * 1000);
-      await env.PUSH_SUBS.put('wr:st:' + row.q.slice(0, 100), JSON.stringify({ fails, next: Date.now() + wait, ok: st.ok || 0 }));
+      await sPut('st:' + row.q.slice(0, 100), { fails, next: Date.now() + wait, ok: st.ok || 0 });
     }
   }
   const nextPos = (pos + Math.max(tried.length, 1)) % Math.max(idx.keys.length, 1);
   const run = { at: new Date().toISOString(), cursor: nextPos, tried, ok, failed: tried.length - ok };
   try {
-    await env.PUSH_SUBS.put('wr:cursor', String(nextPos));
-    await env.PUSH_SUBS.put('wr:run', JSON.stringify(run), { expirationTtl: 7 * 24 * 3600 });
+    await sPut('cursor', nextPos);
+    await sPut('run', run, 7 * 24 * 3600);
   } catch { /* summary is best effort */ }
   return run;
 }
@@ -2349,7 +2374,7 @@ async function warmStatus(env) {
     if (age < 24 * 3600 * 1000) f24++;
     if (row.n) { searched++; searchedWarm++; }
   }
-  const last = await env.PUSH_SUBS.get('wr:run', 'json').catch(() => null);
+  const last = await sGet('run');
   return {
     keys: idx.keys.length,
     warm: idx.keys.length - empty,
@@ -2818,7 +2843,6 @@ export default {
       if (!tracked.length) return json({ error: 'no_tracked_results', note: 'every row needs a tracked buyUrl (Noon UTM or jmia.io)' }, 400);
       const at = new Date().toISOString();
       await env.PUSH_SUBS.put('noonwarm:' + q, JSON.stringify({ at, query: q, results: tracked }), { expirationTtl: 30 * 24 * 3600 });
-      await env.PUSH_SUBS.put('wr:st:' + q, JSON.stringify({ fails: 0, next: 0, ok: Date.now() }));
       await seenPut(env, q, at, tracked.length);
       return json({ saved: true, q, at, results: tracked.length });
     }
@@ -2852,7 +2876,7 @@ export default {
       const q = normArW(u.searchParams.get('q') || '').slice(0, 100);
       if (!q) return json({ error: 'missing_q' }, 400);
       await env.PUSH_SUBS.delete('noonwarm:' + q);
-      await env.PUSH_SUBS.delete('wr:st:' + q);
+      await sDel('st:' + q);
       await seenDel(env, q);
       return json({ purged: true, q });
     }
@@ -2872,8 +2896,8 @@ export default {
         }
       }
       const [state, last, stats] = await Promise.all([
-        env.PUSH_SUBS.get('wr:jstate', 'json').catch(() => null),
-        env.PUSH_SUBS.get('wr:jrun', 'json').catch(() => null),
+        sGet('jstate'),
+        sGet('jrun'),
         jumiaStats(env),
       ]);
       return json({
