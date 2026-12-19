@@ -1689,9 +1689,26 @@ document.addEventListener("click", e => {
 });
 const searchBtn = document.getElementById("searchBtn");
 const searchInput = document.getElementById("searchInput");
+/* QUERY LOG (2026-12-19): the warm cache is fed by what people actually
+   search, not by a list we guessed. One beacon per distinct query per visit,
+   after a pause, carrying the query text only - no IP, no session, nothing
+   about the visitor. The worker keeps a counter; the warmer reads it. */
+let _qlogTimer = null, _qlogSent = {};
+function logQuery(q){
+  const s = String(q || "").trim();
+  if (s.length < 2 || s.length > 60 || _qlogSent[s]) return;
+  _qlogSent[s] = 1;
+  try {
+    const url = WORKER_URL + "/qlog?q=" + encodeURIComponent(s);
+    if (navigator.sendBeacon) navigator.sendBeacon(url);
+    else fetch(url, { method: "POST", keepalive: true });
+  } catch (e) { /* logging never blocks a search */ }
+}
 const doSearch = () => {
   query = searchInput.value; interacted = true; render();
   if (!query.trim()) { searchBtn.classList.remove("searched"); searchBtn.textContent = "ابحث"; }
+  clearTimeout(_qlogTimer);
+  if (query.trim().length >= 2) _qlogTimer = setTimeout(() => logQuery(query), 1200);
 };
 /* Pressing "ابحث" must FEEL like something happened (the old "دوّر" button
    re-rendered the same live results, so users thought it was broken):
@@ -1699,6 +1716,7 @@ const doSearch = () => {
    down to the results (live Noon results when shown, else the grid). */
 searchBtn.onclick = () => {
   doSearch();
+  logQuery(query);
   if (query.trim()) { searchBtn.classList.add("searched"); searchBtn.textContent = "✓ تم البحث"; }
   const target = (!document.getElementById("liveWrap").hidden)
     ? document.getElementById("liveWrap") : document.getElementById("grid");

@@ -1633,7 +1633,175 @@ async function handleAdmin(request, env, ctx, u) {
 }
 // =================== END ADMIN PANEL ===================
 
+// ===== WARM CACHE CONTROL PLANE (2026-12-19) =====
+// The Noon results behind live search come from KV 'noonwarm:<query>', written
+// by a warmer outside Cloudflare (Noon answers this worker with 520 on every
+// path, so the worker cannot fetch Noon itself). This block owns the LIST and
+// the STATE: which queries are worth warming, how often each is refreshed, the
+// retry backoff, and the coverage number. The warmer reads GET /warmer/keys;
+// the cron below also tries keys itself for the day Noon lets us back in.
+const WARM_TIERS = [
+  { id: 'hot', upTo: 50, everyMs: 3600 * 1000 },
+  { id: 'warm', upTo: 200, everyMs: 6 * 3600 * 1000 },
+  { id: 'cold', upTo: 300, everyMs: 24 * 3600 * 1000 },
+];
+// The list the warmer has been using by hand since 2026-12-13. Kept in the
+// universe so a cold start never loses coverage the site already had.
+const WARM_CURATED = ['iphone', 'samsung', 'xiaomi', 'redmi', 'realme', 'infinix', 'honor', 'oppo', 'huawei', 'tecno', 'nokia', 'vivo', 'laptop', 'airpods', 'airpods max', 'apple watch', 'controller', 'keyboard', 'monitor', 'mouse', 'playstation', 'ram', 'router', 'ssd', 'تابلت', 'تكييف', 'ثلاجة', 'ساعة ذكية', 'سماعات', 'شاشة', 'غسالة', 'موبايل', 'بوتاجاز', 'خلاط', 'دفاية', 'سخان', 'قلاية هوائية', 'مروحة', 'مكنسة', 'مكواة', 'أطفال', 'جاكيت', 'حذاء', 'شنطة', 'عطر', 'فستان', 'قهوة', 'مكياج'];
+const WARM_MAX = 300;
+
+function tierFor(rank) {
+  for (const t of WARM_TIERS) if (rank < t.upTo) return t;
+  return WARM_TIERS[WARM_TIERS.length - 1];
+}
+function trackedOnlyResults(arr) {
+  return (Array.isArray(arr) ? arr : []).filter((r) =>
+    r && r.buyUrl && (
+      (r.store === 'noon' &&
+        r.buyUrl.includes('noon.com') &&
+        r.buyUrl.includes('utm_campaign=CMP2ce0b63a6a1anoon') &&
+        r.buyUrl.includes('utm_medium=AFF5ba6fa48ec76') &&
+        r.buyUrl.includes('utm_source=C1000264L')) ||
+      (r.store === 'jumia' && r.buyUrl.includes('jmia.io'))));
+}
+/* One write per search: the counter that decides what is worth warming. The
+   query text is all we keep - no IP, no session, no per-visitor record. */
+async function qlog(env, raw) {
+  if (!env || !env.PUSH_SUBS) return;
+  const q = normArW(raw).slice(0, 60);
+  if (!q || q.length < 2 || q.length > 60) return;
+  try {
+    const key = 'q:' + q;
+    const cur = (await env.PUSH_SUBS.get(key, 'json')) || { n: 0 };
+    cur.n = (cur.n || 0) + 1;
+    cur.last = new Date().toISOString();
+    await env.PUSH_SUBS.put(key, JSON.stringify(cur), { expirationTtl: 90 * 24 * 3600 });
+  } catch { /* logging must never break a search */ }
+}
+/* The warm universe: real queries by volume, then the curated list, capped at
+   WARM_MAX. Rebuilt hourly by the cron so a status call is one KV read. */
+async function warmIndex(env, force) {
+  const now = Date.now();
+  if (!force) {
+    try {
+      const cur = await env.PUSH_SUBS.get('wr:index', 'json');
+      if (cur && cur.at && now - Date.parse(cur.at) < 3600 * 1000 && cur.keys) return cur;
+    } catch { /* fall through to a rebuild */ }
+  }
+  const scored = [];
+  let cursor;
+  do {
+    const page = await env.PUSH_SUBS.list({ prefix: 'q:', cursor, limit: 1000 });
+    for (const k of page.keys) {
+      const v = await env.PUSH_SUBS.get(k.name, 'json');
+      if (v && v.n) scored.push({ q: k.name.slice(2), n: v.n, last: v.last || null });
+    }
+    cursor = page.list_complete ? null : page.cursor;
+  } while (cursor);
+  scored.sort((a, b) => b.n - a.n || String(b.last || '').localeCompare(String(a.last || '')));
+  const keys = scored.slice(0, WARM_MAX).map((r, i) => ({ q: r.q, n: r.n, tier: tierFor(i).id }));
+  const have = new Set(keys.map((k) => k.q));
+  for (const q of WARM_CURATED) {
+    if (keys.length >= WARM_MAX) break;
+    if (have.has(q)) continue;
+    keys.push({ q, n: 0, tier: tierFor(keys.length).id });
+    have.add(q);
+  }
+  const idx = { at: new Date().toISOString(), keys };
+  try { await env.PUSH_SUBS.put('wr:index', JSON.stringify(idx)); } catch { /* index is best effort */ }
+  return idx;
+}
+async function warmEntry(env, q) {
+  try {
+    const e = await env.PUSH_SUBS.get('noonwarm:' + q.slice(0, 100), 'json');
+    return e && e.at ? e : null;
+  } catch { return null; }
+}
+async function warmState(env, q) {
+  try { return (await env.PUSH_SUBS.get('wr:st:' + q.slice(0, 100), 'json')) || {}; } catch { return {}; }
+}
+/* One cron tick: walk a few keys from the rotating cursor, refresh the ones
+   whose tier says they are due, and back off exponentially when Noon refuses
+   instead of leaving the key empty forever. */
+async function warmBatch(env, limit) {
+  const idx = await warmIndex(env);
+  const max = limit || 6;
+  let pos = 0;
+  try { pos = parseInt(await env.PUSH_SUBS.get('wr:cursor'), 10) || 0; } catch { pos = 0; }
+  const tried = [];
+  let ok = 0;
+  for (let i = 0; i < idx.keys.length && tried.length < max; i++) {
+    const row = idx.keys[(pos + i) % idx.keys.length];
+    const tier = WARM_TIERS.find((t) => t.id === row.tier) || WARM_TIERS[WARM_TIERS.length - 1];
+    const st = await warmState(env, row.q);
+    const now = Date.now();
+    if (st.next && st.next > now) continue;           // backing off after a refusal
+    const ent = await warmEntry(env, row.q);
+    const at = ent ? Date.parse(ent.at) : 0;
+    if (now - at < tier.everyMs) continue;            // still fresh for its tier
+    tried.push(row.q);
+    let good = false;
+    try {
+      const r = await searchNoon(row.q, false);
+      const tracked = trackedOnlyResults(r.results);
+      if (r.ok && tracked.length) {
+        await env.PUSH_SUBS.put('noonwarm:' + row.q.slice(0, 100), JSON.stringify({ at: new Date().toISOString(), query: row.q, results: tracked }));
+        await env.PUSH_SUBS.put('wr:st:' + row.q.slice(0, 100), JSON.stringify({ fails: 0, next: 0, ok: Date.now() }));
+        good = true;
+        ok++;
+      }
+    } catch { /* a failed attempt is recorded below, never thrown */ }
+    if (!good) {
+      const fails = (st.fails || 0) + 1;
+      const wait = Math.min(10 * 60 * 1000 * Math.pow(2, fails - 1), 6 * 3600 * 1000);
+      await env.PUSH_SUBS.put('wr:st:' + row.q.slice(0, 100), JSON.stringify({ fails, next: Date.now() + wait, ok: st.ok || 0 }));
+    }
+  }
+  const nextPos = (pos + Math.max(tried.length, 1)) % Math.max(idx.keys.length, 1);
+  const run = { at: new Date().toISOString(), cursor: nextPos, tried, ok, failed: tried.length - ok };
+  try {
+    await env.PUSH_SUBS.put('wr:cursor', String(nextPos));
+    await env.PUSH_SUBS.put('wr:run', JSON.stringify(run), { expirationTtl: 7 * 24 * 3600 });
+  } catch { /* summary is best effort */ }
+  return run;
+}
+/* Coverage: of the keys we want warm, how many actually hold a recent answer. */
+async function warmStatus(env) {
+  const idx = await warmIndex(env);
+  const now = Date.now();
+  let f1 = 0, f6 = 0, f24 = 0, empty = 0;
+  for (const row of idx.keys) {
+    const e = await warmEntry(env, row.q);
+    if (!e) { empty++; continue; }
+    const age = now - Date.parse(e.at);
+    if (age < 3600 * 1000) f1++;
+    if (age < 6 * 3600 * 1000) f6++;
+    if (age < 24 * 3600 * 1000) f24++;
+  }
+  const last = await env.PUSH_SUBS.get('wr:run', 'json').catch(() => null);
+  return {
+    keys: idx.keys.length,
+    fresh_1h: f1,
+    fresh_6h: f6,
+    fresh_24h: f24,
+    empty,
+    coverage_pct: idx.keys.length ? Math.round((f24 / idx.keys.length) * 1000) / 10 : 0,
+    index_at: idx.at,
+    last_run: last || null,
+  };
+}
+// ===== END WARM CACHE CONTROL PLANE =====
+
 export default {
+  /* Cron: keep the warm cache moving. Noon answers this worker with 520, so
+     most ticks record a failure and back off; the day it answers, the batch
+     lands in KV and the site serves it. See WARM CACHE CONTROL PLANE. */
+  async scheduled(event, env, ctx) {
+    try {
+      await warmBatch(env, 6);
+    } catch (e) { /* a cron tick must never throw */ }
+  },
+
   async fetch(request, env, ctx) {
     const u = new URL(request.url);
     if (request.method === 'OPTIONS') return new Response(null, { headers: CORS });
@@ -1762,14 +1930,7 @@ export default {
       // results appear ONLY with a harvested jmia.io buyUrl; Amazon never
       // enters live search. Anything else is dropped before responding, so
       // a customer can never buy untracked.
-      const trackedOnly = (arr) => (Array.isArray(arr) ? arr : []).filter((r) =>
-        r && r.buyUrl && (
-          (r.store === 'noon' &&
-            r.buyUrl.includes('noon.com') &&
-            r.buyUrl.includes('utm_campaign=CMP2ce0b63a6a1anoon') &&
-            r.buyUrl.includes('utm_medium=AFF5ba6fa48ec76') &&
-            r.buyUrl.includes('utm_source=C1000264L')) ||
-          (r.store === 'jumia' && r.buyUrl.includes('jmia.io'))));
+      const trackedOnly = trackedOnlyResults;
       /* Cache and warm-cache keys are built from the NORMALISED query, so
          «ايفون» and «آيفون» share one entry instead of missing each other. */
       const qNorm = normArW(q).slice(0, 100);
@@ -1858,6 +2019,30 @@ export default {
           }
         } catch { /* warm-cache read must never break search */ }
       }
+      /* LAST GOOD COPY (owner ask 2026-12-19): when Noon is down for days the
+         4.5h freshness rule above leaves the card empty even though we hold a
+         real answer. Serve the newest one we have, flagged stale, instead of
+         showing nothing - the shopper sees the product, the card says how old
+         the price is. */
+      if (!noonResults.length && env.PUSH_SUBS) {
+        try {
+          let best = null;
+          for (const cand of [q].concat(variants)) {
+            const nq = normArW(cand);
+            if (!nq) continue;
+            const e = await env.PUSH_SUBS.get('noonwarm:' + nq.slice(0, 100), 'json');
+            if (!e || !e.at || !e.results || !e.results.length) continue;
+            if (!best || Date.parse(e.at) > Date.parse(best.at)) best = e;
+          }
+          if (best) {
+            const cachedNoon = trackedOnly(best.results);
+            if (cachedNoon.length) {
+              noonResults = cachedNoon;
+              noonCache = { cached: true, stale: true, cached_at: best.at, query: best.query || null };
+            }
+          }
+        } catch { /* last-good read must never break search */ }
+      }
       const jumiaResults = trackedOnly(j.results);
       const results = [...noonResults, ...jumiaResults].sort((a, b) => a.price - b.price);
       const sources = {
@@ -1891,7 +2076,39 @@ export default {
       });
     }
 
-    return json({ service: 'ishtryemta-live', ok: true, endpoints: ['/search?q=...', '/resolve-link?url=...', '/go?store=jumia&url=...', 'POST /subscribe', 'POST /notify', 'GET /subs'] });
+    if (u.pathname === '/qlog') {
+      /* Called by the site's search box (sendBeacon), never by a shopper's
+         click. Only the query text is stored, as a counter. */
+      const origin = request.headers.get('Origin') || request.headers.get('Referer') || '';
+      if (origin && !/^https?:\/\/(ishtryemta\.com|www\.ishtryemta\.com|ishtryemta\.pages\.dev|[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev)/i.test(origin)) {
+        return new Response(null, { status: 204, headers: CORS });
+      }
+      await qlog(env, u.searchParams.get('q') || '');
+      return new Response(null, { status: 204, headers: CORS });
+    }
+    if (u.pathname === '/warmer/keys') {
+      const idx = await warmIndex(env, u.searchParams.get('refresh') === '1');
+      const limit = Math.min(parseInt(u.searchParams.get('limit') || '300', 10) || 300, WARM_MAX);
+      const out = [];
+      for (const row of idx.keys.slice(0, limit)) {
+        const st = await warmState(env, row.q);
+        const e = await warmEntry(env, row.q);
+        const tier = WARM_TIERS.find((t) => t.id === row.tier) || WARM_TIERS[WARM_TIERS.length - 1];
+        out.push({
+          q: row.q, tier: row.tier, every_s: Math.round(tier.everyMs / 1000),
+          last_ok: e ? e.at : null, results: e ? (e.results || []).length : 0,
+          fails: st.fails || 0, next_at: st.next ? new Date(st.next).toISOString() : null,
+        });
+      }
+      return json({ at: new Date().toISOString(), count: out.length, keys: out });
+    }
+    if (u.pathname === '/warmer/status') {
+      return json(await warmStatus(env));
+    }
+    if (u.pathname === '/warmer/run') {
+      return json(await warmBatch(env, Math.min(parseInt(u.searchParams.get('n') || '6', 10) || 6, 20)));
+    }
+    return json({ service: 'ishtryemta-live', ok: true, endpoints: ['/search?q=...', '/qlog?q=...', '/warmer/keys', '/warmer/status', '/resolve-link?url=...', '/go?store=jumia&url=...', 'POST /subscribe', 'POST /notify', 'GET /subs'] });
   },
 };
 
