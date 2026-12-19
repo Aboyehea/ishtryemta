@@ -94,7 +94,32 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;padding:26px 0}
         <button class="btn block" type="submit" id="l-go">دخول</button>
       </form>
       <p class="err" id="l-err"></p>
+      <p class="switch"><a id="to-reset">نسيت الباسورد؟</a></p>
       <p class="switch">لسه ماعندكش حساب؟ <a id="to-register">اطلب الانضمام</a></p>
+    </div>
+  </section>
+
+  <!-- استرجاع الباسورد -->
+  <section class="view" id="v-reset">
+    <div class="card narrow">
+      <h1>نسيت الباسورد؟</h1>
+      <p class="sub">اكتب إيميلك وهنبعتلك كود من 6 أرقام، صالح 10 دقايق وبيستخدم مرة واحدة.</p>
+      <form id="f-reset" autocomplete="on">
+        <div class="field"><label for="fp-email">الإيميل</label>
+          <input id="fp-email" type="email" dir="ltr" autocomplete="username" required /></div>
+        <button class="btn block" type="submit" id="fp-go">ابعت الكود</button>
+      </form>
+      <form id="f-reset2" autocomplete="on" hidden>
+        <div class="field"><label for="fp-code">الكود اللي وصلك على الإيميل</label>
+          <input id="fp-code" type="text" dir="ltr" inputmode="numeric" autocomplete="one-time-code" maxlength="6" required /></div>
+        <div class="field"><label for="fp-pass">الباسورد الجديد</label>
+          <input id="fp-pass" type="password" dir="ltr" autocomplete="new-password" required />
+          <div class="hint">10 حروف أو أكتر.</div></div>
+        <button class="btn block" type="submit" id="fp-go2">غيّر الباسورد</button>
+      </form>
+      <p class="err" id="fp-err"></p>
+      <p class="ok" id="fp-ok"></p>
+      <p class="switch">افتكرته؟ <a id="reset-to-login">سجّل دخول</a></p>
     </div>
   </section>
 
@@ -287,7 +312,63 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;padding:26px 0}
     });
   });
 
+  /* ---------- password reset ---------- */
+  $("f-reset").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    $("fp-err").textContent = "";
+    $("fp-ok").textContent = "";
+    $("fp-go").disabled = true;
+    api("/p/password-reset/request", { email: $("fp-email").value.trim() })
+      .then(function (d) {
+        $("fp-go").disabled = false;
+        if (d.ok) {
+          $("fp-ok").textContent = d.message || "لو الإيميل مسجل عندنا، هيوصلك كود على الإيميل خلال دقايق.";
+          $("f-reset2").hidden = false;
+          $("fp-go").textContent = "ابعت الكود تاني";
+          return;
+        }
+        /* send failure is shown as one plain line, never as success */
+        $("fp-err").textContent = d.message || "مش قادرين نبعت الإيميل دلوقتي، جرّب تاني";
+        $("fp-go").textContent = "ابعت الكود تاني";
+      })
+      .catch(function () {
+        $("fp-go").disabled = false;
+        $("fp-err").textContent = "مش قادرين نبعت الإيميل دلوقتي، جرّب تاني";
+      });
+  });
+  $("f-reset2").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    $("fp-err").textContent = "";
+    $("fp-ok").textContent = "";
+    $("fp-go2").disabled = true;
+    api("/p/password-reset/confirm", {
+      email: $("fp-email").value.trim(),
+      code: $("fp-code").value.trim(),
+      new_password: $("fp-pass").value
+    }).then(function (d) {
+      $("fp-go2").disabled = false;
+      if (d.ok) {
+        $("f-reset2").reset();
+        $("f-reset2").hidden = true;
+        $("l-email").value = $("fp-email").value.trim();
+        show("v-login");
+        $("l-err").textContent = "";
+        return;
+      }
+      $("fp-err").textContent = d.message || "الكود مش مظبوط أو انتهت صلاحيته.";
+    }).catch(function () {
+      $("fp-go2").disabled = false;
+      $("fp-err").textContent = "مشكلة في الاتصال. جرب تاني.";
+    });
+  });
+
   /* ---------- nav ---------- */
+  $("to-reset").onclick = function () {
+    $("fp-err").textContent = ""; $("fp-ok").textContent = "";
+    $("fp-email").value = $("l-email").value.trim();
+    show("v-reset");
+  };
+  $("reset-to-login").onclick = function () { $("l-err").textContent = ""; show("v-login"); };
   $("to-register").onclick = function () { $("r-err").textContent = ""; show("v-register"); };
   $("to-login").onclick = function () { $("l-err").textContent = ""; show("v-login"); };
   $("p-back").onclick = function () { show("v-login"); };
