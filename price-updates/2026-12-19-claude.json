@@ -131,5 +131,26 @@
     "price": 25650,
     "read_at": "2026-12-19T22:11:00+02:00",
     "url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ram-256gb-middle-east-version/N70158930V/p/"
+  },
+  {
+    "productId": "redmi-a7-4g-3gb-64gb-black",
+    "store": "noon",
+    "price": 7637.7,
+    "read_at": "2026-12-19T22:20:00+02:00",
+    "url": "https://www.noon.com/egypt-en/redmi-a7-dual-sim-black-3gb-ram-64gb-4g-middle-east-version/N70399962V/p/"
+  },
+  {
+    "productId": "redmi-a7-pro-4g-4gb-128gb-black",
+    "store": "noon",
+    "price": 9576.4,
+    "read_at": "2026-12-19T22:20:00+02:00",
+    "url": "https://www.noon.com/egypt-en/redmi-a7-pro-black-4gb-ram-128gb-rom-4g-global-version/N70312066V/p/"
+  },
+  {
+    "productId": "redmi-15c-4g-8gb-256gb-blue",
+    "store": "noon",
+    "price": 12932.1,
+    "read_at": "2026-12-19T22:20:00+02:00",
+    "url": "https://www.noon.com/egypt-en/redmi-15c-dual-sim-moonlight-blue-8gb-ram-256gb-4g-middle-east-version/N70210287V/p/"
   }
 ]
