@@ -1143,6 +1143,100 @@ async function adminVerify(env, request) {
   return claims;
 }
 
+// ---- Search cache (2026-12-19) ------------------------------------------
+// The search cache used to be one KV key per query ('sc:<q>'): one write per
+// distinct query, which is what pushed this namespace at its 1,000-writes-a-
+// day free tier while the site still had almost no visitors.
+//
+// Why not simply move it to the Cache API: Cloudflare documents that Cache
+// API operations "will have no impact" on *.workers.dev deployments - only
+// Workers on a custom domain get a working cache. This worker is only served
+// from its workers.dev hostname, so a cache-only version would silently stop
+// caching and every search would go live to Noon/Jumia.
+//
+// So the entry lives in two layers, same payload, same freshness rules:
+//   1. the Cache API (free, no write quota) - used first, and it starts
+//      working the day this worker gets a custom-domain route;
+//   2. one KV key, 'sc:map', holding a bounded map of recent queries, written
+//      at most once every 3 minutes. That caps KV writes at a few hundred a
+//      day no matter how many distinct queries arrive, instead of one per
+//      query.
+const SC_MAP_KEY = 'sc:map';
+const SC_MAP_MAX = 120;              // entries kept in the map
+const SC_MAP_TTL_MS = 3600 * 1000;   // same 1h life the per-query keys had
+const SC_FLUSH_MS = 3 * 60 * 1000;   // at most one map write per 3 min
+const SC_CACHE_HOST = 'https://search-cache.ishtryemta.internal/';
+const scPending = new Map();         // entries waiting for the next map write
+
+function scCacheRequest(qKey) {
+  return new Request(SC_CACHE_HOST + encodeURIComponent(qKey), { method: 'GET' });
+}
+
+async function scGet(env, qKey) {
+  // Layer 1: Cache API (no-op on workers.dev, real on a custom domain).
+  try {
+    if (typeof caches !== 'undefined' && caches.default) {
+      const hit = await caches.default.match(scCacheRequest(qKey));
+      if (hit) {
+        const j = await hit.json();
+        if (j && Array.isArray(j.results)) return j;
+      }
+    }
+  } catch { /* cache read must never break search */ }
+  // Layer 2: the bounded KV map.
+  if (!env || !env.PUSH_SUBS) return null;
+  try {
+    const map = await env.PUSH_SUBS.get(SC_MAP_KEY, 'json');
+    const e = map && map.entries && map.entries[qKey];
+    return e && Array.isArray(e.results) ? e : null;
+  } catch { return null; }
+}
+
+async function scPut(ctx, env, qKey, payload) {
+  try {
+    if (typeof caches !== 'undefined' && caches.default) {
+      const res = new Response(JSON.stringify(payload), {
+        headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=3600' },
+      });
+      await caches.default.put(scCacheRequest(qKey), res);
+    }
+  } catch { /* cache write must never break search */ }
+  scPending.set(qKey, payload);
+  while (scPending.size > SC_MAP_MAX) scPending.delete(scPending.keys().next().value);
+  if (!env || !env.PUSH_SUBS) return;
+  try {
+    const map = (await env.PUSH_SUBS.get(SC_MAP_KEY, 'json')) || { at: null, entries: {} };
+    const now = Date.now();
+    const last = map.at ? Date.parse(map.at) : 0;
+    if (last && now - last < SC_FLUSH_MS) return; // keep it pending, next flush writes it
+    const entries = map.entries && typeof map.entries === 'object' ? map.entries : {};
+    for (const [k, v] of scPending) entries[k] = v;
+    scPending.clear();
+    for (const k of Object.keys(entries)) {
+      const at = entries[k] && entries[k].at ? Date.parse(entries[k].at) : 0;
+      if (!at || now - at > SC_MAP_TTL_MS) delete entries[k];
+    }
+    const keys = Object.keys(entries);
+    if (keys.length > SC_MAP_MAX) {
+      keys.sort((a, b) => Date.parse(entries[a].at) - Date.parse(entries[b].at));
+      for (const k of keys.slice(0, keys.length - SC_MAP_MAX)) delete entries[k];
+    }
+    await env.PUSH_SUBS.put(SC_MAP_KEY, JSON.stringify({ at: new Date().toISOString(), entries }));
+  } catch { /* cache write must never break search */ }
+}
+
+// Same write throttle the per-query keys had: skip when the cached entry is
+// under 50 minutes old, unless the new results carry Noon cards the old entry
+// lacked.
+async function scMaybePut(ctx, env, qKey, payload) {
+  const prev = await scGet(env, qKey);
+  const prevHasNoon = prev && Array.isArray(prev.results) && prev.results.some((r) => r.store === 'noon');
+  const fresh = prev && prev.at && Date.now() - Date.parse(prev.at) < 3000000;
+  const addsNoon = payload.results.some((r) => r.store === 'noon');
+  if (fresh && (prevHasNoon || !addsNoon)) return;
+  await scPut(ctx, env, qKey, payload);
+}
+
 async function adminLog(env, kind, text) {
   if (!env.PUSH_SUBS) return;
   const ts = new Date().toISOString();
@@ -1150,21 +1244,37 @@ async function adminLog(env, kind, text) {
   try { await env.PUSH_SUBS.put(key, JSON.stringify({ ts, kind, text }), { expirationTtl: 60 * 60 * 24 * 120 }); } catch (e) { /* logging must never break a request */ }
 }
 
+// Admin login rate limit (2026-12-19). This used to cost one KV write per
+// failed attempt and one more on every successful login, against a namespace
+// that only allows 1,000 writes a day. It now lives in the isolate's memory:
+// a soft guard on a single-operator panel, zero writes. The trade-off is that
+// a fresh isolate starts the count again and two isolates count separately,
+// which is the same order of protection the KV version gave (that was not
+// atomic either) at none of the cost.
+const ADMIN_FAILS = new Map(); // ip -> { n, exp }
+
 async function adminRate(env, ip) {
-  if (!env.PUSH_SUBS) return { blocked: false };
-  try {
-    const cur = parseInt((await env.PUSH_SUBS.get('admrl:' + ip)) || '0', 10) || 0;
-    return { blocked: cur >= ADMIN_MAX_FAILS, fails: cur };
-  } catch (e) { return { blocked: false }; }
+  const rec = ADMIN_FAILS.get(ip);
+  if (!rec || Date.now() > rec.exp) return { blocked: false, fails: 0 };
+  return { blocked: rec.n >= ADMIN_MAX_FAILS, fails: rec.n };
 }
 
+// Returns true when this is the first failure of the window, so the caller
+// writes one activity-log entry per IP per window instead of one per attempt
+// (a brute-force run used to cost a KV write per try).
 async function adminNoteFail(env, ip) {
-  if (!env.PUSH_SUBS) return;
-  try {
-    const cur = parseInt((await env.PUSH_SUBS.get('admrl:' + ip)) || '0', 10) || 0;
-    await env.PUSH_SUBS.put('admrl:' + ip, String(cur + 1), { expirationTtl: ADMIN_WINDOW_SEC });
-  } catch (e) { /* ignore */ }
+  const now = Date.now();
+  const rec = ADMIN_FAILS.get(ip);
+  let first = false;
+  if (!rec || now > rec.exp) { ADMIN_FAILS.set(ip, { n: 1, exp: now + ADMIN_WINDOW_SEC * 1000 }); first = true; }
+  else rec.n += 1;
+  if (ADMIN_FAILS.size > 2000) {
+    for (const [k, v] of ADMIN_FAILS) if (now > v.exp) ADMIN_FAILS.delete(k);
+  }
+  return first;
 }
+
+function adminClearFails(ip) { ADMIN_FAILS.delete(ip); }
 
 // ---- Google Analytics 4 reader (service account, JWT bearer) ----
 let GA4_TOKEN_CACHE = { token: null, exp: 0 };
@@ -1360,12 +1470,12 @@ async function handleAdmin(request, env, ctx, u) {
     const emailOk = ctEqual(email, String(env.ADMIN_EMAIL).trim().toLowerCase());
     const passOk = ctEqual(hash, env.ADMIN_PASS_HASH);
     if (!emailOk || !passOk) {
-      await adminNoteFail(env, ip);
+      const firstFail = await adminNoteFail(env, ip);
       await new Promise((r) => setTimeout(r, 500));
-      await adminLog(env, 'login_fail', 'محاولة دخول فاشلة من ' + ip);
+      if (firstFail) await adminLog(env, 'login_fail', 'محاولة دخول فاشلة من ' + ip);
       return adminJson(request, { error: 'bad_credentials' }, 401);
     }
-    if (env.PUSH_SUBS) { try { await env.PUSH_SUBS.delete('admrl:' + ip); } catch (e) { /* ignore */ } }
+    adminClearFails(ip);
     const s = await adminSession(env, email);
     await adminLog(env, 'login_ok', 'دخول ناجح');
     return adminJson(request, { ok: true, token: s.token, exp: s.exp, email });
@@ -1533,12 +1643,12 @@ export default {
           (r.store === 'jumia' && r.buyUrl.includes('jmia.io'))));
       const qKey = 'sc:' + q.toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 100);
       // Fresh-cache fast path: a repeated query within 10 minutes is served
-      // instantly from KV (tracked results only — old cache entries are
+      // instantly from the Cache API (tracked results only — old cache entries are
       // filtered by trackedOnly and ignored when nothing tracked remains).
       // debug=1 always bypasses it so diagnostics show the real status.
-      if (!dbg && env.PUSH_SUBS) {
+      if (!dbg) {
         try {
-          const cached = await env.PUSH_SUBS.get(qKey, 'json');
+          const cached = await scGet(env, qKey);
           const fresh = cached && cached.at && (Date.now() - Date.parse(cached.at) < 600000);
           const cachedResults = fresh ? trackedOnly(cached.results) : [];
           // A cached entry with no Noon (written while Noon 520'd) must not
@@ -1598,29 +1708,21 @@ export default {
       };
       // STALE CACHE FALLBACK: when both sources fail (e.g. Noon 520),
       // serve the last good tracked results for this exact query (at most
-      // 1h old, flagged stale) instead of an empty search. Cache lives in
-      // PUSH_SUBS KV under 'sc:'; writes throttled to one per query per
-      // 50 min (KV free-tier write cap) via ctx.waitUntil.
-      if (results.length === 0 && !n.ok && !j.ok && env.PUSH_SUBS) {
+      // 1h old, flagged stale) instead of an empty search. Cache lives in the
+      // Cache API (no daily write quota); writes throttled to one per query
+      // per 50 min via ctx.waitUntil.
+      if (results.length === 0 && !n.ok && !j.ok) {
         try {
-          const cached = await env.PUSH_SUBS.get(qKey, 'json');
+          const cached = await scGet(env, qKey);
           const cachedResults = cached ? trackedOnly(cached.results) : [];
           if (cachedResults.length) {
             return json({ query: q, at: new Date().toISOString(), results: cachedResults, stale: true, cached_at: cached.at, sources: { ...sources, cache: { hit: true, cached_at: cached.at } } });
           }
         } catch { /* cache read must never break search */ }
       }
-      if (results.length > 0 && env.PUSH_SUBS && ctx && typeof ctx.waitUntil === 'function') {
+      if (results.length > 0 && ctx && typeof ctx.waitUntil === 'function') {
         const payload = { at: new Date().toISOString(), results };
-        ctx.waitUntil((async () => {
-          try {
-            const prev = await env.PUSH_SUBS.get(qKey, 'json');
-            const prevHasNoon = prev && Array.isArray(prev.results) && prev.results.some((r) => r.store === 'noon');
-            if (!prev || !prev.at || Date.now() - Date.parse(prev.at) > 3000000 || (!prevHasNoon && results.some((r) => r.store === 'noon'))) {
-              await env.PUSH_SUBS.put(qKey, JSON.stringify(payload), { expirationTtl: 3600 });
-            }
-          } catch { /* cache write must never break search */ }
-        })());
+        ctx.waitUntil(scMaybePut(ctx, env, qKey, payload));
       }
       return json({
         query: q,
