@@ -197,8 +197,13 @@
       ct: (q.get("utm_content") || "").slice(0, 40),
       p: location.pathname
     });
+    /* text/plain on purpose: a Blob typed application/json is not a
+       CORS-safelisted request, so sendBeacon would need a preflight it cannot
+       perform and the hit would silently never arrive. Measured 2026-12-19:
+       with application/json nothing reached the worker, with text/plain the
+       same payload landed. The worker parses the body as JSON either way. */
     if (navigator.sendBeacon) {
-      navigator.sendBeacon(API, new Blob([payload], { type: "application/json" }));
+      navigator.sendBeacon(API, new Blob([payload], { type: "text/plain;charset=UTF-8" }));
     } else {
       fetch(API, { method: "POST", body: payload, headers: { "Content-Type": "application/json" }, keepalive: true });
     }
