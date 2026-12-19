@@ -17529,6 +17529,7 @@ a{color:var(--gold-strong)}
 .verdict-badge{flex:none;font-size:.75rem;font-weight:800;border-radius:999px;padding:5px 10px;white-space:nowrap}
 .verdict-badge.buy{background:var(--green-soft);color:var(--green)}
 .verdict-badge.wait{background:var(--amber-soft);color:var(--amber)}
+.verdict-badge.none{background:var(--surface-2);color:var(--muted)}
 .prices{display:flex;flex-direction:column;gap:6px;border-top:1px dashed var(--line);padding-top:10px}
 .save-line{font-size:.8rem;color:var(--green);font-weight:700;margin-top:6px}
 .price-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.95rem;flex-wrap:wrap}
@@ -17552,6 +17553,7 @@ a{color:var(--gold-strong)}
 .verdict{border-radius:12px;padding:10px 12px;font-size:.95rem}
 .verdict.buy{background:var(--green-soft);color:var(--green)}
 .verdict.wait{background:var(--amber-soft);color:var(--amber)}
+.verdict.note{background:var(--surface-2);color:var(--muted)}
 .verdict b{font-family:"Cairo",sans-serif}
 .verdict .why{display:block;font-size:.88rem;font-weight:500;margin-top:2px}
 .checked{font-size:.78rem;color:var(--muted);margin-top:auto}
@@ -18136,7 +18138,7 @@ function buildCard(p, alerts){
     const buyBtn = (lowRow && lowRow.buy) ? '<a class="buy-btn big" href="' + esc(lowRow.buy) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a>' : "";
     const badge = p.verdict === "buy"
       ? '<span class="verdict-badge buy">✓ اشتري دلوقتي</span>'
-      : '<span class="verdict-badge wait">استنى</span>';
+      : (p.verdict === "wait" ? '<span class="verdict-badge wait">استنى</span>' : '');
     const cmpRows = sortedRows.map((r, i) => {
       const storeHtml = r.buy
         ? '<a href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">' + esc(r.store) + '</a>'
@@ -18298,7 +18300,7 @@ function showSuggestions(q, failed){
     const buyBtn = (lowRow && lowRow.buy) ? '<a class="buy-btn big" href="' + esc(lowRow.buy) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a>' : "";
     const badge = p.verdict === "buy"
       ? '<span class="verdict-badge buy">✓ اشتري دلوقتي</span>'
-      : '<span class="verdict-badge wait">استنى</span>';
+      : (p.verdict === "wait" ? '<span class="verdict-badge wait">استنى</span>' : '');
     const cmp = cmpRowsHtml(p, "__none__");
     const card = document.createElement("article");
     card.className = "card";

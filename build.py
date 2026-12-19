@@ -300,8 +300,15 @@ def product_intro(p, low, low_store_label, drop, cat_txt):
     if drop:
         parts.append(f"سعره نزل {drop:g}% عن أول سعر سجّلناه للمنتج ده.")
 
-    verdict_txt = "اشتري دلوقتي" if p["verdict"] == "buy" else "استنى"
-    parts.append(f"حكمنا: {verdict_txt} — {html.escape(p['verdict_reason'].rstrip('.'))}.")
+    # Three states (2026-12-19): buy, wait, and no verdict at all. A product we
+    # carry a price for but cannot recommend - its only price sits at a store
+    # that earns nothing - must not be dressed up as «استنى».
+    if p.get("verdict") in ("buy", "wait"):
+        verdict_txt = "اشتري دلوقتي" if p["verdict"] == "buy" else "استنى"
+        parts.append(f"حكمنا: {verdict_txt} — {html.escape(p['verdict_reason'].rstrip('.'))}.")
+    else:
+        note = (p.get("verdict_reason") or "").strip().rstrip(".")
+        parts.append(html.escape(note) + "." if note else "المنتج ده لسه من غير حكم.")
 
     return ('<h2 class="ask">سعر ' + html.escape(short_name(p)) + ' في مصر</h2>'
             '<p class="answer">' + " ".join(parts) + '</p>')
@@ -332,7 +339,10 @@ def validate(data):
             errors.append(f"{pid}: no price at all")
         if not any(r.get("url") for r in p["retailers"]):
             errors.append(f"{pid}: no retailer URL at all")
-        if not p.get("verdict_reason"):
+        v = p.get("verdict")
+        if v not in ("buy", "wait", None):
+            errors.append(f"{pid}: unknown verdict {v!r} (buy, wait or null)")
+        if v in ("buy", "wait") and not p.get("verdict_reason"):
             errors.append(f"{pid}: missing verdict_reason")
         if lowest_fresh(p) is None:
             warnings.append(f"{pid}: no fresh in-stock price (page ships without price offers in JSON-LD)")
@@ -924,6 +934,7 @@ a{color:var(--gold-strong)}
 .verdict-badge{flex:none;font-size:.75rem;font-weight:800;border-radius:999px;padding:5px 10px;white-space:nowrap}
 .verdict-badge.buy{background:var(--green-soft);color:var(--green)}
 .verdict-badge.wait{background:var(--amber-soft);color:var(--amber)}
+.verdict-badge.none{background:var(--surface-2);color:var(--muted)}
 .prices{display:flex;flex-direction:column;gap:6px;border-top:1px dashed var(--line);padding-top:10px}
 .save-line{font-size:.8rem;color:var(--green);font-weight:700;margin-top:6px}
 .price-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.95rem;flex-wrap:wrap}
@@ -947,6 +958,7 @@ a{color:var(--gold-strong)}
 .verdict{border-radius:12px;padding:10px 12px;font-size:.95rem}
 .verdict.buy{background:var(--green-soft);color:var(--green)}
 .verdict.wait{background:var(--amber-soft);color:var(--amber)}
+.verdict.note{background:var(--surface-2);color:var(--muted)}
 .verdict b{font-family:"Cairo",sans-serif}
 .verdict .why{display:block;font-size:.88rem;font-weight:500;margin-top:2px}
 .checked{font-size:.78rem;color:var(--muted);margin-top:auto}
@@ -1421,7 +1433,7 @@ function buildCard(p, alerts){
     const buyBtn = (lowRow && lowRow.buy) ? '<a class="buy-btn big" href="' + esc(lowRow.buy) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a>' : "";
     const badge = p.verdict === "buy"
       ? '<span class="verdict-badge buy">✓ اشتري دلوقتي</span>'
-      : '<span class="verdict-badge wait">استنى</span>';
+      : (p.verdict === "wait" ? '<span class="verdict-badge wait">استنى</span>' : '');
     const cmpRows = sortedRows.map((r, i) => {
       const storeHtml = r.buy
         ? '<a href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">' + esc(r.store) + '</a>'
@@ -1583,7 +1595,7 @@ function showSuggestions(q, failed){
     const buyBtn = (lowRow && lowRow.buy) ? '<a class="buy-btn big" href="' + esc(lowRow.buy) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a>' : "";
     const badge = p.verdict === "buy"
       ? '<span class="verdict-badge buy">✓ اشتري دلوقتي</span>'
-      : '<span class="verdict-badge wait">استنى</span>';
+      : (p.verdict === "wait" ? '<span class="verdict-badge wait">استنى</span>' : '');
     const cmp = cmpRowsHtml(p, "__none__");
     const card = document.createElement("article");
     card.className = "card";
@@ -3389,9 +3401,15 @@ def main():
             price_rows.append(
                 f'<div class="price-row"><span class="store">{store_html}{ship}{stale}{oos}</span>'
                 f'<span class="val">{fmt_price(r["price"])} <small>جنيه</small>{cond_badge}{badge}{buy_btn}</span></div>')
-        verdict = (f'<div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>'
-                   if p["verdict"] == "buy" else
-                   f'<div class="verdict wait"><b>استنى شوية</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>')
+        if p["verdict"] == "buy":
+            verdict = f'<div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>'
+        elif p["verdict"] == "wait":
+            verdict = f'<div class="verdict wait"><b>استنى شوية</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>'
+        else:
+            # No verdict: say why, in the same place, with no buy or wait label.
+            note = (p.get("verdict_reason") or "").strip() or "لسه مفيش سعر متتبّع للمنتج ده"
+            verdict = f'<div class="verdict note"><span class="why">{html.escape(note)}</span></div>'
+
         # Related products (2026-12-19 internal linking): these used to be
         # whatever came first in the category, which read as random. Rank by
         # what actually makes two products comparable - same brand first, then
