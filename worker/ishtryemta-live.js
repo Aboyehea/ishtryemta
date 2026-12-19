@@ -2140,15 +2140,19 @@ async function qlog(env, raw) {
    The site's own script posts one hit per page view with the referral host
    and any utm tags. Nothing that identifies a person is stored: no IP, no
    user agent, no cookie, no id that follows anyone across visits.
-   Hits are buffered in the isolate and written to KV in fifteen-minute
-   buckets: ~96 writes/day however much traffic arrives (the free KV plan
-   allows 1,000 writes/day), and 672 keys across the seven-day window, which
-   stays inside the 1,000-key KV list page that /admin/data reads. At five
-   minutes it was 2,016 keys, so the seven-day number would have started
-   dropping its oldest days after about three and a half days. */
+   Hits are buffered in the isolate and flushed into one KV key per hour, so
+   the seven-day window is 168 keys - inside the 1,000-key KV list page that
+   /admin/data reads. Writes are one per minute that had traffic, not one per
+   hit and not 1,440 a day. */
 const SRC_BUF = new Map();
 let SRC_LAST_FLUSH = 0;
-const SRC_FLUSH_MS = 15 * 60 * 1000;
+/* A flush writes only when the buffer holds something, so this is one write
+   per minute that actually had traffic, not 1,440 a day: today's real volume
+   is a few dozen. The earlier fifteen-minute window lost rows whenever an
+   isolate died between flushes - measured on 2026-12-19, two page views that
+   fired their beacon never reached KV. One minute bounds that loss to a
+   minute without touching the write budget in any way that matters. */
+const SRC_FLUSH_MS = 60 * 1000;
 
 function srcClean(v, max) {
   return String(v || '').toLowerCase().replace(/[^a-z0-9.\-_]/g, '').slice(0, max || 60);
@@ -2182,9 +2186,9 @@ async function srcFlush(env, force) {
   try {
     const prev = await env.PUSH_SUBS.get(key, 'json');
     const merged = (prev && prev.rows) ? prev.rows.slice() : [];
-    const idx = new Map(merged.map((r) => [[r.h, r.s, r.m, r.c, r.p].join('|'), r]));
+    const idx = new Map(merged.map((r) => [[r.h, r.s, r.m, r.c, r.ct, r.p].join('|'), r]));
     for (const r of rows) {
-      const k2 = [r.h, r.s, r.m, r.c, r.p].join('|');
+      const k2 = [r.h, r.s, r.m, r.c, r.ct, r.p].join('|');
       const cur = idx.get(k2);
       if (cur) cur.n = (Number(cur.n) || 0) + r.n;
       else { idx.set(k2, r); merged.push(r); }
