@@ -1,407 +1,501 @@
 {
   "date": "2026-12-19",
   "checked": 50,
-  "updated": 6,
+  "updated": 5,
   "blocked": 0,
   "no_price": 0,
-  "errors": 1,
-  "verdict_changes": 1,
+  "errors": 0,
+  "verdict_changes": 3,
   "needs_browser_check": [
-    "lattafa-khamrah-edp-100ml:jumia",
-    "pampers-baby-dry-size-1-60:jumia"
+    "infinix-hot-60-pro:jumia",
+    "realme-c75:jumia",
+    "lg-washer-f4y2vygyp-9kg:jumia",
+    "black-decker-airfryer-af350-b5:jumia",
+    "philips-airfryer-hd9200-91:jumia",
+    "samsung-65-u8000h:jumia"
   ],
-  "details": [
-    {
-      "product": "redmi-note-15",
-      "store": "jumia",
-      "status": "ok",
-      "old_price": 18444,
-      "new_price": 19000
-    },
-    {
-      "product": "galaxy-a17",
-      "store": "jumia",
-      "status": "ok",
-      "old_price": 17455,
-      "new_price": 17935
-    },
-    {
-      "product": "infinix-note-60",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "realme-c85-pro",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "honor-x8d",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "redmi-17-5g",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "redmi-note-14-pro",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "galaxy-a36",
-      "store": "jumia",
-      "status": "ok",
-      "old_price": 22099,
-      "new_price": 21777
-    },
-    {
-      "product": "fresh-cooker-jumbo",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "fresh-fridge-369",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "zanussi-washer-8",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "haier-washer-11",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "philips-airfryer-hd9270",
-      "store": "jumia",
-      "status": "ok",
-      "old_price": 8088,
-      "new_price": 8427
-    },
-    {
-      "product": "tornado-microwave-25",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "olympic-heater-mech",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "olympic-heater-turbo",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "samsung-tv-43",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "panasonic-vacuum",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "casio-f-91w-1dg",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "adidas-runfalcon-6",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "adidas-lite-racer-4-0",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "adidas-galaxy-7",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "garnier-fast-bright-vitamin-c-serum-30ml",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "cerave-foaming-cleanser-236ml",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "maybelline-lash-sensational-sky-high-mascara",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "lattafa-khamrah-edp-100ml",
-      "store": "jumia",
-      "status": "anomaly_rejected",
-      "old_price": 1495,
-      "rejected_price": 2500
-    },
-    {
-      "product": "lattafa-yara-edp-100ml",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "lattafa-yara-elixir-edp-100ml",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "mora-perla-l76-blanket-220x240",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "mora-perla-g18-blanket-220x240",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "mora-engraved-f93-blanket-220x240",
-      "store": "jumia",
-      "status": "ok"
-    },
+  "unavailable_count": 7,
+  "unavailable_products": [
     {
       "product": "pampers-baby-dry-size-1-60",
       "store": "jumia",
-      "status": "redirect_category"
+      "reason": "redirect_category"
     },
     {
-      "product": "johnsons-baby-shampoo-500ml",
+      "product": "infinix-hot-60-pro",
       "store": "jumia",
-      "status": "ok"
+      "reason": "redirect_category"
     },
     {
-      "product": "pampers-complete-clean-wipes-64",
+      "product": "realme-c75",
       "store": "jumia",
-      "status": "ok",
-      "old_price": 220,
-      "new_price": 133
+      "reason": "redirect_category"
     },
     {
-      "product": "hp-15-fd2003ne",
+      "product": "lg-washer-f4y2vygyp-9kg",
       "store": "jumia",
-      "status": "ok"
+      "reason": "redirect_category"
     },
     {
-      "product": "lenovo-ideapad-slim-3-15irh10-i7",
+      "product": "black-decker-airfryer-af350-b5",
       "store": "jumia",
-      "status": "ok"
+      "reason": "redirect_category"
     },
     {
-      "product": "hp-victus-15-fa2013dx",
+      "product": "philips-airfryer-hd9200-91",
       "store": "jumia",
-      "status": "ok"
+      "reason": "redirect_category"
     },
     {
-      "product": "anker-soundcore-r50i",
+      "product": "samsung-65-u8000h",
       "store": "jumia",
-      "status": "ok",
-      "old_price": 850,
-      "new_price": 855
-    },
-    {
-      "product": "xiaomi-redmi-buds-6-active",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "anker-soundcore-r60i-nc",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "sony-dualsense-ps5-white",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "microsoft-xbox-wireless-controller-carbon-black",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "sony-playstation-5-slim-digital",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "york-adjustable-dumbbell-15kg",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "yoga-mat-pvc-6mm",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "bosch-gsb-570",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "bosch-gsb-16-re",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "bosch-gws-700",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "total-ttac2506",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "xiaomi-mijia-car-vacuum",
-      "store": "jumia",
-      "status": "ok"
+      "reason": "redirect_category"
     }
   ],
-  "skipped_unusable_price_records": 13,
+  "details": [
+    {
+      "product": "70mai-a810-dash-cam",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "galaxy-a16",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "galaxy-a26",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "galaxy-a35",
+      "store": "jumia",
+      "status": "ok",
+      "old_price": 21800,
+      "new_price": 21850
+    },
+    {
+      "product": "honor-x5c-plus",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "honor-x7d",
+      "store": "jumia",
+      "status": "ok",
+      "old_price": 16450,
+      "new_price": 16666
+    },
+    {
+      "product": "infinix-hot-60-pro",
+      "store": "jumia",
+      "status": "unavailable",
+      "reason": "redirect_category"
+    },
+    {
+      "product": "infinix-hot-60i",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "infinix-hot-70",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "infinix-note-50s",
+      "store": "jumia",
+      "status": "ok",
+      "old_price": 20151.66,
+      "new_price": 20655.45
+    },
+    {
+      "product": "oppo-reno-16f-5g",
+      "store": "jumia",
+      "status": "ok",
+      "old_price": 29444,
+      "new_price": 30175
+    },
+    {
+      "product": "realme-c71",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "realme-c75",
+      "store": "jumia",
+      "status": "unavailable",
+      "reason": "redirect_category"
+    },
+    {
+      "product": "realme-c75x",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "lg-washer-f4y2vygyp-9kg",
+      "store": "jumia",
+      "status": "unavailable",
+      "reason": "redirect_category"
+    },
+    {
+      "product": "samsung-fridge-rt40a3010sa-396",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "sharp-fridge-sj-58c-450",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "zanussi-cooker-zcg94396xb-90",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "black-decker-airfryer-af350-b5",
+      "store": "jumia",
+      "status": "unavailable",
+      "reason": "redirect_category"
+    },
+    {
+      "product": "braun-blender-jb-1023",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "braun-hand-blender-mq20001mwh",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "fresh-airfryer-faf-d1500b-5l",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "kenwood-mixer-khh01-000si",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "philips-airfryer-hd9200-91",
+      "store": "jumia",
+      "status": "unavailable",
+      "reason": "redirect_category"
+    },
+    {
+      "product": "tefal-airfryer-ey2418eg-5l",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "ariston-heater-rubis-pro-50",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "ariston-heater-speed-evo-10ng-gas",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "fresh-heater-gas-10l-500021925",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "fresh-heater-relax-50",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "fresh-heater-relax-80",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "zanussi-heater-zye05031wn-50",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "haier-43-h43s80gfx",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "lg-43-lm6370pva",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "samsung-32-h5000",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "samsung-50-u8000h",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "samsung-55-m70h-mini-led",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "samsung-55-u8000h",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "samsung-58-u8000f",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "samsung-65-u8000h",
+      "store": "jumia",
+      "status": "unavailable",
+      "reason": "redirect_category"
+    },
+    {
+      "product": "tornado-55ua5300e",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "asus-vivobook-15-x1504ma-bq853w",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "asus-vivobook-15-x1504va-bq4615w",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "dell-pro-15-pv15250-i5",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "dell-vostro-3530-i7",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "hp-15-fd2040ne",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "lenovo-ideapad-slim-3-15iru8",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "anker-soundcore-liberty-5",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "honor-choice-earbuds-x5-anc",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "honor-choice-earbuds-x7-lite",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "jbl-flip-6",
+      "store": "jumia",
+      "status": "ok",
+      "old_price": 5095.53,
+      "new_price": 5115
+    }
+  ],
+  "slice_unusable_price_records": 0,
+  "catalogue_unusable_price_records": 14,
+  "unusable_price_records_outside_slice": 14,
+  "skipped_unusable_price_records": 0,
   "skipped_unusable_history_records": 0,
+  "reason_price_syncs": 0,
   "notify": {
-    "ok": true,
-    "drops": 1,
-    "fmt": 2,
-    "matched": 0,
-    "sent": 0,
-    "failed": 0,
-    "gone": 0
+    "skipped": "no_drop"
   },
-  "products_refreshed": 48,
-  "refresh_scope": "Jumia URLs only; all other retailer URLs not fetched in this slice",
+  "products_refreshed": 44,
+  "refresh_scope": "Jumia URLs only; other retailer URLs were not fetched in this slice",
   "slice": {
-    "start_index": 0,
-    "end_index_exclusive": 55,
+    "start_index": 55,
+    "end_index_exclusive": 107,
     "product_indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      9,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41,
-      42,
-      43,
-      44,
-      45,
-      46,
-      47,
-      49,
-      50,
-      51,
-      52,
-      53,
-      54
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      70,
+      71,
+      72,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "product_indices_selected": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      70,
+      71,
+      72,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
     ],
     "products_with_jumia_urls": 50,
     "jumia_urls_selected": 50,
     "catalogue_size": 857,
+    "products_without_jumia_url_in_range": 2,
     "wrapped_catalogue": false
   },
   "refresh_cursor": {
-    "next_index": 55,
-    "next_product_id": "70mai-a810-dash-cam",
+    "next_index": 107,
+    "next_product_id": "jbl-flip-7",
     "cycle": 0,
     "slice_url_target": 50,
-    "last_completed_at": "2026-12-19T16:56:13+02:00",
+    "last_completed_at": "2026-12-19T17:51:35+02:00",
     "total_catalogue_products": 857
   },
   "store_summary": {
     "jumia": {
       "attempted_urls": 50,
       "status_counts": {
-        "ok": 48,
-        "anomaly_rejected": 1,
-        "redirect_category": 1
+        "ok": 44,
+        "unavailable": 6
       },
-      "products_with_successful_read": 48,
-      "last_attempt_at": "2026-12-19T16:56:13+02:00"
+      "products_with_successful_read": 44,
+      "last_attempt_at": "2026-12-19T17:51:35+02:00"
     },
     "noon": {
       "attempted_urls": 0,
-      "status": "not_attempted_from_this_path"
+      "status": "not_attempted_from_this_path",
+      "note": "handled by the separate browser-based path"
     },
     "amazon": {
       "attempted_urls": 0,
       "status": "not_attempted_from_this_path",
-      "reason": "not tracked for stored prices"
+      "note": "not tracked for stored prices"
     },
-    "other_retailers": {
+    "raneen": {
+      "attempted_urls": 0,
+      "status": "not_attempted_in_this_slice"
+    },
+    "carrefour": {
+      "attempted_urls": 0,
+      "status": "not_attempted_in_this_slice"
+    },
+    "sharafdg": {
+      "attempted_urls": 0,
+      "status": "not_attempted_in_this_slice"
+    },
+    "aliexpress": {
       "attempted_urls": 0,
       "status": "not_attempted_in_this_slice"
     }
   },
   "skip_summary": {
-    "slice_unusable_price_records": 13,
+    "slice_unusable_price_records": 0,
     "catalogue_unusable_price_records": 14,
-    "unusable_price_records_outside_slice": 1,
+    "unusable_price_records_outside_slice": 14,
     "unusable_history_records": 0,
-    "unusable_price_records": 13
+    "unusable_price_records": 0
   },
-  "drop_count_preview": 1,
-  "notification_note": "The worker matched no subscribed device; no phone notification was delivered.",
-  "slice_unusable_price_records": 13,
-  "catalogue_unusable_price_records": 14,
-  "unusable_price_records_outside_slice": 1,
-  "unavailable_count": 1,
-  "unavailable_products": [
-    {
-      "product": "pampers-baby-dry-size-1-60",
-      "store": "jumia",
-      "reason": "redirect_category"
-    }
-  ],
   "supplemental_checks": [
     {
       "product": "pampers-baby-dry-size-1-60",
@@ -410,5 +504,18 @@
       "marked_unavailable": true,
       "cursor_advanced": false
     }
-  ]
+  ],
+  "catalogue_cycle_estimate": {
+    "jumia_urls_total": 264,
+    "urls_per_run_target": 50,
+    "runs_per_cycle": 6,
+    "hours_at_hourly_schedule": 6,
+    "scope_note": "products without Jumia URLs require the separate retailer path"
+  },
+  "prior_full_scan": {
+    "status": "execution_timeout_before_data_write",
+    "elapsed_limit_seconds": 120,
+    "request_counts_per_store": "unknown",
+    "notify_called": false
+  }
 }
