@@ -285,6 +285,49 @@ def recompute_verdict(p, history):
                 changed = True
     return changed
 
+# ---- price-drop notifications (Web Push) ----------------------------------
+# After a refresh, tell the browsers that follow a product that its lowest price
+# fell. The sender is the site's Worker (/notify); this script only calls it.
+# Rules (owner, 2026-12-19):
+#   * a real drop only — never a rise, never an unchanged price;
+#   * never twice for the same drop (the history entry appended in this run is
+#     the marker: an entry is appended only when the lowest actually moved);
+#   * a failed notification must never break the refresh.
+NOTIFY_URL = os.environ.get("ISHTRYEMTA_NOTIFY_URL",
+                            "https://ishtryemta-live.ishtryemta.workers.dev/notify")
+PRODUCT_URL = "https://ishtryemta.com/products/{id}.html"
+
+
+def notify_drops(dropped):
+    """POST every drop of this run to the Worker in one call. Never raises."""
+    if not dropped:
+        return {"skipped": "no_drop"}
+    token = (os.environ.get("NOTIFY_TOKEN") or "").strip()
+    if not token:
+        print(f"notify: NOTIFY_TOKEN not set — {len(dropped)} drop(s) not sent")
+        return {"skipped": "no_token", "drops": len(dropped)}
+    items = [{
+        "productId": p["id"],
+        "title": "نزل سعر " + str(p.get("name", p["id"])).split("—")[0].strip(),
+        "body": f"من {fmt(prev_low)} لـ {fmt(new_low)} جنيه — أقل سعر دلوقتي",
+        "url": PRODUCT_URL.format(id=p["id"]),
+    } for p, prev_low, new_low in dropped]
+    req = urllib.request.Request(
+        NOTIFY_URL,
+        data=json.dumps({"items": items}, ensure_ascii=False).encode("utf-8"),
+        headers={"Content-Type": "application/json", "Authorization": "Bearer " + token},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            body = r.read().decode("utf-8", "replace")[:200]
+        print(f"notify: {len(items)} drop(s) sent — {body}")
+        return {"ok": True, "drops": len(items), "response": body}
+    except Exception as e:  # never let a notification problem stop the refresh
+        print(f"notify: failed ({str(e)[:120]}) — prices still written")
+        return {"ok": False, "drops": len(items), "error": str(e)[:200]}
+
+
 def main():
     no_build = "--no-build" in sys.argv
     with open(DATA, encoding="utf-8") as f:
@@ -378,15 +421,17 @@ def main():
         report["details"].append(detail)
 
     # history: append a snapshot for products whose lowest changed (or first run)
+    dropped = []  # (product, previous lowest, new lowest) — real drops this run only
     for p in data["products"]:
         cur_low = lowest_fresh(p)
         if cur_low is None:
             continue
         hist = history.setdefault(p["id"], [])
         if not hist or hist[-1]["lowest"] != cur_low:
+            prev_low = hist[-1]["lowest"] if hist else None
             hist.append({"date": TODAY, "lowest": cur_low})
-            if p["id"] in changed_ids or not hist[:-1]:
-                pass
+            if prev_low is not None and cur_low < prev_low:
+                dropped.append((p, prev_low, cur_low))
         if p["id"] in changed_ids:
             if recompute_verdict(p, history):
                 report["verdict_changes"] += 1
@@ -396,6 +441,9 @@ def main():
         json.dump(data, f, ensure_ascii=False, indent=2)
     with open(HISTORY, "w", encoding="utf-8") as f:
         json.dump(history, f, ensure_ascii=False, indent=2)
+    # Notify after the prices and history are safely on disk, so a notification
+    # failure can never cost us a refresh, and a retry cannot re-send the same drop.
+    report["notify"] = notify_drops(dropped)
     with open(REPORT, "w", encoding="utf-8") as f:
         json.dump(report, f, ensure_ascii=False, indent=2)
 

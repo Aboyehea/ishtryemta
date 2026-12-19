@@ -12645,6 +12645,17 @@ async function syncPushSubscription(){
     return res.ok;
   } catch(e){ return false; }
 }
+/* A bell tap with notifications off is a follow the server never sees. Ask for
+   permission right there instead of silently storing it (owner order
+   2026-12-19). With notifications already on, this just re-sends the list. */
+async function offerEnableOnFollow(){
+  try {
+    const reg = await getPushReg();
+    const sub = reg ? await reg.pushManager.getSubscription() : null;
+    if (sub) { await syncPushSubscription(); return; }
+    if (window.__ishtryemtaNotifyCard) window.__ishtryemtaNotifyCard();
+  } catch(e){ /* the bell itself must never fail */ }
+}
 
 function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 
@@ -12879,7 +12890,7 @@ function bindGrid(){
     let a = getAlerts();
     if (a.includes(id)) a = a.filter(x => x !== id); else a.push(id);
     saveAlerts(a);
-    syncPushSubscription();
+    offerEnableOnFollow();
     if (fullLoaded) { const keep = Math.max(shownCount, CHUNK); render(keep); }
     else btn.classList.toggle("on", a.includes(id));
     updateBell();

@@ -1209,7 +1209,7 @@
   ]
 }
 </script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-DWLG6Y0BHK");</script><script>(function(){var started=false;function load(){if(started)return;started=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-DWLG6Y0BHK";document.head.appendChild(s);}function later(){if("requestIdleCallback" in window)requestIdleCallback(load,{timeout:2000});else setTimeout(load,800);}if(document.readyState==="complete")later();else window.addEventListener("load",later);setTimeout(load,4000);})();</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-DWLG6Y0BHK");</script><script>(function(){var started=false;function load(){if(started)return;started=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-DWLG6Y0BHK";document.head.appendChild(s);}function later(){if("requestIdleCallback" in window)requestIdleCallback(load,{timeout:2000});else setTimeout(load,800);}if(document.readyState==="complete")later();else window.addEventListener("load",later);setTimeout(load,4000);})();</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ff7955cd3d284a35b12e8cb20688fbca"}'></script><!-- End Cloudflare Web Analytics -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8214792928821226"
         crossorigin="anonymous"></script>
 <style>
@@ -1480,6 +1480,19 @@ footer p{margin:0}
       }).catch(function(){ return false; });
     }).catch(function(){ return false; });
   }
+  /* Same rule as the homepage bell: a follow with notifications off asks for
+     permission right there, so the server actually learns what this visitor
+     follows (owner order 2026-12-19). */
+  function offerEnableOnFollow(){
+    getPushReg().then(function(reg){
+      if (!reg){ if (window.__ishtryemtaNotifyCard) window.__ishtryemtaNotifyCard(); return false; }
+      return reg.pushManager.getSubscription().then(function(sub){
+        if (sub) return syncPush();
+        if (window.__ishtryemtaNotifyCard) window.__ishtryemtaNotifyCard();
+        return false;
+      }).catch(function(){ return false; });
+    }).catch(function(){ return false; });
+  }
 
   var bellBtn = document.getElementById("bellBtn");
   var panel = document.getElementById("alertsPanel");
@@ -1531,7 +1544,7 @@ footer p{margin:0}
     var a = getAlerts();
     var on = a.indexOf(PAGE.id) !== -1;
     a = on ? a.filter(function(x){ return x !== PAGE.id; }) : a.concat([PAGE.id]);
-    saveAlerts(a); paintWatch(); updateBell(); syncPush();
+    saveAlerts(a); paintWatch(); updateBell(); offerEnableOnFollow();
     if (panel && !on) panel.classList.add("open");
   };
 

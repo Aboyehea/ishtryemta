@@ -141,7 +141,7 @@
   }
 
   function showCard(opts) {
-    if (cardEl || shownThisSession()) return;
+    if (cardEl || (shownThisSession() && !opts.force)) return;
     markShownThisSession();
 
     var style = document.createElement("style");
@@ -228,16 +228,28 @@
   var BELL_SVG = '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">' +
     '<path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z"/></svg>';
 
-  function showNotifyCard() {
+  function showNotifyCard(force) {
+    /* iOS Safari only delivers web push to a site installed on the home
+       screen, so on iOS the card teaches the install first instead of letting
+       someone tap «allow» and get nothing (owner order 2026-12-19). */
+    var iosNeedsInstall = isIOS && !standalone;
     showCard({
+      force: !!force,
       storageKey: NOTIFY_KEY,
       trackPrefix: "pwa_notify_prompt",
       icon: BELL_SVG,
       title: "فعّل تنبيهات الأسعار",
-      body: "هنبعتلك إشعار أول ما سعر منتج بتتابعه ينزل — حتى لو قفلت الموقع. من غير إزعاج، تنبيهات أسعار بس.",
-      primaryLabel: "فعّل الإشعارات",
+      body: iosNeedsInstall
+        ? "إشعارات الأسعار على الآيفون بتشتغل بعد ما تضيف الموقع للشاشة الرئيسية. دوس «إزاي أضيفه؟» وفعّلها بعدها من الجرس."
+        : "هنبعتلك إشعار أول ما سعر منتج بتتابعه ينزل — حتى لو قفلت الموقع. من غير إزعاج، تنبيهات أسعار بس.",
+      primaryLabel: iosNeedsInstall ? "إزاي أضيفه؟" : "فعّل الإشعارات",
       laterLabel: "مش دلوقتي",
       onPrimary: function (ui) {
+        if (iosNeedsInstall) {
+          ui.message("من سفاري: زر المشاركة ← «إضافة إلى الشاشة الرئيسية». بعدها افتح الموقع من الأيقونة ودوس «فعّل الإشعارات» من الجرس.");
+          setTimeout(function () { ui.dismiss(SNOOZE_DAYS); }, 12000);
+          return;
+        }
         ui.button.disabled = true;
         ui.button.textContent = "… مستني إذنك";
         enableNotifications().then(function (result) {
@@ -260,6 +272,11 @@
       }
     });
   }
+
+  /* The bell on every card calls this when a follow is saved without push
+     enabled, so a tap can turn into a real server-side follow. force=true
+     bypasses the once-per-session cap: the visitor asked for it. */
+  window.__ishtryemtaNotifyCard = function () { showNotifyCard(true); };
 
   function showInstallBar() {
     var iosHint = !deferredInstall && isIOSSafari;

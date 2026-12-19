@@ -1224,6 +1224,17 @@ async function syncPushSubscription(){
     return res.ok;
   } catch(e){ return false; }
 }
+/* A bell tap with notifications off is a follow the server never sees. Ask for
+   permission right there instead of silently storing it (owner order
+   2026-12-19). With notifications already on, this just re-sends the list. */
+async function offerEnableOnFollow(){
+  try {
+    const reg = await getPushReg();
+    const sub = reg ? await reg.pushManager.getSubscription() : null;
+    if (sub) { await syncPushSubscription(); return; }
+    if (window.__ishtryemtaNotifyCard) window.__ishtryemtaNotifyCard();
+  } catch(e){ /* the bell itself must never fail */ }
+}
 
 function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 
@@ -1458,7 +1469,7 @@ function bindGrid(){
     let a = getAlerts();
     if (a.includes(id)) a = a.filter(x => x !== id); else a.push(id);
     saveAlerts(a);
-    syncPushSubscription();
+    offerEnableOnFollow();
     if (fullLoaded) { const keep = Math.max(shownCount, CHUNK); render(keep); }
     else btn.classList.toggle("on", a.includes(id));
     updateBell();
@@ -1851,6 +1862,19 @@ HEADER_JS = """<script>
       }).catch(function(){ return false; });
     }).catch(function(){ return false; });
   }
+  /* Same rule as the homepage bell: a follow with notifications off asks for
+     permission right there, so the server actually learns what this visitor
+     follows (owner order 2026-12-19). */
+  function offerEnableOnFollow(){
+    getPushReg().then(function(reg){
+      if (!reg){ if (window.__ishtryemtaNotifyCard) window.__ishtryemtaNotifyCard(); return false; }
+      return reg.pushManager.getSubscription().then(function(sub){
+        if (sub) return syncPush();
+        if (window.__ishtryemtaNotifyCard) window.__ishtryemtaNotifyCard();
+        return false;
+      }).catch(function(){ return false; });
+    }).catch(function(){ return false; });
+  }
 
   var bellBtn = document.getElementById("bellBtn");
   var panel = document.getElementById("alertsPanel");
@@ -1902,7 +1926,7 @@ HEADER_JS = """<script>
     var a = getAlerts();
     var on = a.indexOf(PAGE.id) !== -1;
     a = on ? a.filter(function(x){ return x !== PAGE.id; }) : a.concat([PAGE.id]);
-    saveAlerts(a); paintWatch(); updateBell(); syncPush();
+    saveAlerts(a); paintWatch(); updateBell(); offerEnableOnFollow();
     if (panel && !on) panel.classList.add("open");
   };
 

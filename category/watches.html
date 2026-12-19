@@ -556,6 +556,19 @@ footer p{margin:0}
       }).catch(function(){ return false; });
     }).catch(function(){ return false; });
   }
+  /* Same rule as the homepage bell: a follow with notifications off asks for
+     permission right there, so the server actually learns what this visitor
+     follows (owner order 2026-12-19). */
+  function offerEnableOnFollow(){
+    getPushReg().then(function(reg){
+      if (!reg){ if (window.__ishtryemtaNotifyCard) window.__ishtryemtaNotifyCard(); return false; }
+      return reg.pushManager.getSubscription().then(function(sub){
+        if (sub) return syncPush();
+        if (window.__ishtryemtaNotifyCard) window.__ishtryemtaNotifyCard();
+        return false;
+      }).catch(function(){ return false; });
+    }).catch(function(){ return false; });
+  }
 
   var bellBtn = document.getElementById("bellBtn");
   var panel = document.getElementById("alertsPanel");
@@ -607,7 +620,7 @@ footer p{margin:0}
     var a = getAlerts();
     var on = a.indexOf(PAGE.id) !== -1;
     a = on ? a.filter(function(x){ return x !== PAGE.id; }) : a.concat([PAGE.id]);
-    saveAlerts(a); paintWatch(); updateBell(); syncPush();
+    saveAlerts(a); paintWatch(); updateBell(); offerEnableOnFollow();
     if (panel && !on) panel.classList.add("open");
   };
 
