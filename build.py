@@ -3366,6 +3366,13 @@ def main():
             answer = ""
         cond_badge = '<span class="badge-lowest">مجدد</span>' if p.get("condition") == "refurbished" else ""
         price_rows = []
+        shown_prices = [r["price"] for r in p["retailers"]
+                        if r.get("store") not in NON_PAYING_STORES
+                        and r.get("store") != "amazon"
+                        and not r.get("stale") and not r.get("unavailable")
+                        and r.get("in_stock", True) and not r.get("broken")
+                        and isinstance(r.get("price"), (int, float)) and r["price"] > 0]
+        shown_low = min(shown_prices) if shown_prices else None
         for r in p["retailers"]:
             if r.get("store") in NON_PAYING_STORES:
                 continue        # a store that pays us nothing is not a comparison
@@ -3403,22 +3410,26 @@ def main():
                                          else r.get("affiliate_url"))
                 plain_html = (f'<a href="{html.escape(plain, quote=True)}" target="_blank" rel="noopener nofollow">{html.escape(label)}</a>'
                               if plain else html.escape(label))
+                plain_badge = ('<span class="badge-lowest">أقل سعر معروض</span>'
+                               if shown_low is not None and not r.get("stale")
+                               and r.get("in_stock", True) and r["price"] == shown_low else "")
                 price_rows.append(
                     f'<div class="price-row"><span class="store">{plain_html}'
                     f'{stale}{oos}</span>'
-                    f'<span class="val">{fmt_price(r["price"])} <small>جنيه</small>{cond_badge}</span></div>')
+                    f'<span class="val">{fmt_price(r["price"])} <small>جنيه</small>{cond_badge}{plain_badge}</span></div>')
                 continue
             row_buy = buy_url(r)
             store_html = (f'<a href="{html.escape(row_buy, quote=True)}" target="_blank" rel="noopener nofollow sponsored">{html.escape(label)}</a>'
                           if row_buy else html.escape(label))
             ship = ' <span class="tag-ship">شامل الشحن لمصر</span>' if r.get("free_shipping_egypt") else ""
-            is_low = (low is not None and not r.get("stale") and not r.get("unavailable")
-                      and r.get("in_stock", True)
-                      and r["price"] == low)
-            badge = '<span class="badge-lowest">أقل سعر</span>' if is_low else ""
+            is_badge = (shown_low is not None and not r.get("stale") and not r.get("unavailable")
+                        and r.get("in_stock", True) and r["price"] == shown_low)
+            badge = '<span class="badge-lowest">أقل سعر معروض</span>' if is_badge else ""
             buy = buy_url(r)
+            is_tracked_low = (low is not None and not r.get("stale") and not r.get("unavailable")
+                              and r.get("in_stock", True) and r["price"] == low)
             buy_btn = (f'<a class="buy-btn" href="{html.escape(buy, quote=True)}" target="_blank" rel="noopener nofollow sponsored">اشتري</a>'
-                       if is_low and buy else "")
+                       if is_tracked_low and buy else "")
             price_rows.append(
                 f'<div class="price-row"><span class="store">{store_html}{ship}{stale}{oos}</span>'
                 f'<span class="val">{fmt_price(r["price"])} <small>جنيه</small>{cond_badge}{badge}{buy_btn}</span></div>')
