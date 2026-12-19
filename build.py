@@ -809,7 +809,7 @@ __CSS__
   <div class="wrap">
     <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
     __AMAZON_NOTE__
-    <p><a href="../privacy.html">سياسة الخصوصية</a> · <a href="../terms.html">الشروط والأحكام</a></p>
+    <p><a href="../about.html">من نحن</a> · <a href="../contact.html">اتصل بنا</a> · <a href="../privacy.html">سياسة الخصوصية</a> · <a href="../terms.html">الشروط والأحكام</a></p>
   </div>
 </footer>
 __HEADER_JS__
@@ -2198,7 +2198,7 @@ __CSS__
     </nav>
     <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
     __AMAZON_NOTE__
-    <p><a href="privacy.html">سياسة الخصوصية</a> · <a href="terms.html">الشروط والأحكام</a></p>
+    <p><a href="about.html">من نحن</a> · <a href="contact.html">اتصل بنا</a> · <a href="privacy.html">سياسة الخصوصية</a> · <a href="terms.html">الشروط والأحكام</a></p>
   </div>
 </footer>
 <style>.catnav a{display:inline-block;margin:0 0 6px 10px;font-weight:700}</style>
@@ -2296,7 +2296,7 @@ __CSS__
   <div class="wrap">
     <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
     __AMAZON_NOTE__
-    <p><a href="../privacy.html">سياسة الخصوصية</a> · <a href="../terms.html">الشروط والأحكام</a></p>
+    <p><a href="../about.html">من نحن</a> · <a href="../contact.html">اتصل بنا</a> · <a href="../privacy.html">سياسة الخصوصية</a> · <a href="../terms.html">الشروط والأحكام</a></p>
   </div>
 </footer>
 <script>
@@ -3392,6 +3392,9 @@ def main():
     sitemap_urls = [(SITE, site_lm, "daily", "1.0")]
     for cat_url, lm in cat_pages:
         sitemap_urls.append((cat_url, lm, "daily", "0.9"))
+    # Trust pages: real pages with real content, so they belong in the index.
+    for trust in ("about.html", "contact.html"):
+        sitemap_urls.append((SITE + trust, updated, "monthly", "0.5"))
     for p in products:
         latest = product_latest_check(p)
         sitemap_urls.append((SITE + f"products/{p['id']}.html",
@@ -3411,8 +3414,8 @@ def main():
                     for loc, lm, cf, pr in rows)
                 + '</urlset>\n')
 
-    core_rows = sitemap_urls[:1 + len(cat_pages)]
-    product_rows = sitemap_urls[1 + len(cat_pages):]
+    core_rows = sitemap_urls[:3 + len(cat_pages)]
+    product_rows = sitemap_urls[3 + len(cat_pages):]
     CHUNKS = 4
     size = max(1, -(-len(product_rows) // CHUNKS))
     chunks = [product_rows[i:i + size] for i in range(0, len(product_rows), size)] or [[]]
