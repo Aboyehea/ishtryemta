@@ -55,6 +55,129 @@ def _lowest(product):
     return best
 
 
+# --- A page must not contradict its own numbers (2026-12-19) --------------
+# Two live defects, both found by hand on pages we had already called done:
+#   * a card kept quoting yesterday's price after a move under 5% (the sync in
+#     check_prices.py only recognised «أرخص سعر حالي», so «نزل من 455 لـ 450»
+#     matched nothing and reported success);
+#   * «لسه مفيش سعر متتبّع للمنتج ده» printed directly under a visible price,
+#     which a shopper reads as «مفيش سعر».
+# Both are checks now, so whoever writes products.json next cannot put them
+# back, and the self-test below fails the build if the sentence parser loses a
+# shape it used to read.
+TRACKED_STORES = ("jumia", "noon", "aliexpress")
+NON_PAYING_STORES = {"raneen", "sharafdg", "carrefour"}
+STORE_NAMES = {"jumia": "جوميا", "noon": "نون", "aliexpress": "علي إكسبريس",
+               "raneen": "رنين", "sharafdg": "شرف دي جي", "carrefour": "كارفور"}
+
+
+def _shown_rows(product):
+    """Rows whose price a visitor can see, mirroring build.shown_rows."""
+    out = []
+    for r in product.get("retailers", []):
+        if r.get("store") in NON_PAYING_STORES or r.get("store") == "amazon":
+            continue
+        if r.get("stale") or r.get("unavailable") or r.get("broken"):
+            continue
+        if r.get("in_stock") is False:
+            continue
+        price = r.get("price")
+        if not isinstance(price, (int, float)) or isinstance(price, bool) or price <= 0:
+            continue
+        out.append(r)
+    return out
+
+
+def _is_tracked(r):
+    """A row we earn on: store plus a real affiliate link (build.is_tracked).
+
+    Store alone is not enough - the 105 fashion rows are Jumia rows with a null
+    affiliate_url, and treating them as tracked is what let a card call a
+    tracked price the cheapest while a lower untracked row sat on the page.
+    """
+    store = r.get("store")
+    aff = r.get("affiliate_url") or ""
+    if store == "jumia":
+        return aff.startswith("https://jmia.io/") or (
+            aff.startswith("https://jforce.jumia.com.eg") and bool(r.get("url")))
+    if store == "noon":
+        return "utm_medium=AFF5ba6fa48ec76" in aff
+    if store == "aliexpress":
+        return aff.startswith("https://rzekl.com/")
+    return False
+
+
+def _tracked_lowest(product):
+    """Lowest price we earn on, mirroring check_prices.lowest_fresh."""
+    prices = [r["price"] for r in _shown_rows(product) if _is_tracked(r)]
+    return min(prices) if prices else None
+
+
+def _reason_helpers():
+    """check_prices' sentence reader, loaded by path (this file is a script)."""
+    import importlib.util
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "check_prices.py")
+    spec = importlib.util.spec_from_file_location("check_prices", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def _sentence_sync_self_test():
+    """The sub-5% move that shipped a stale number; must stay caught."""
+    cp = _reason_helpers()
+    problems = []
+    card = {"id": "self-test", "verdict": "buy",
+            "verdict_reason": "نزل من 455 لـ 450",
+            "retailers": [{"store": "jumia", "price": 440, "in_stock": True,
+                           "stale": False, "affiliate_url": "https://jmia.io/x"}]}
+    if cp.reason_price(card) != 450:
+        problems.append("self-test: reason_price cannot read «نزل من X لـ Y», so a "
+                        "stale sentence in that shape would go unnoticed")
+    if not cp.set_reason_price(card, 440):
+        problems.append("self-test: set_reason_price did not touch a stale "
+                        "«نزل من X لـ Y» sentence")
+    elif cp.reason_price(card) != 440:
+        problems.append(f"self-test: sentence still claims {cp.reason_price(card)} "
+                        f"after syncing to 440")
+    return problems
+
+
+def _copy_checks(products):
+    """Sentences that disagree with the prices on the same page."""
+    cp = _reason_helpers()
+    bad = _sentence_sync_self_test()
+    for p in products:
+        pid = p.get("id") or "(no id)"
+        reason = (p.get("verdict_reason") or "").strip()
+        verdict = p.get("verdict")
+        shown = _shown_rows(p)
+        shown_low = min((r["price"] for r in shown), default=None)
+        tracked_low = _tracked_lowest(p)
+        if verdict in ("buy", "wait"):
+            quoted = cp.reason_price(p)
+            if quoted is not None and tracked_low is not None and abs(quoted - tracked_low) > 0.005:
+                bad.append(f"{pid}: the card says {quoted} but the current tracked price "
+                           f"is {tracked_low} - the sentence was not re-synced")
+            if (("أرخص سعر" in reason or "أقل سعر" in reason)
+                    and "متتبّع" not in reason and "متتبَّع" not in reason
+                    and shown_low is not None and tracked_low is not None
+                    and shown_low < tracked_low - 0.005):
+                bad.append(f"{pid}: the sentence calls {quoted} the cheapest price while "
+                           f"the page shows {shown_low} - say «أرخص سعر متتبّع» instead")
+        elif verdict is None:
+            if shown and not any(_is_tracked(r) for r in shown):
+                cheapest = min(shown, key=lambda r: r["price"])
+                label = STORE_NAMES.get(cheapest["store"], cheapest["store"])
+                if "من غير لينك متتبّع" not in reason:
+                    bad.append(f"{pid}: shows {cheapest['price']} from {label} but the note "
+                               f"says {reason!r} - a shopper reads that as «مفيش سعر»")
+                elif label not in reason:
+                    bad.append(f"{pid}: the note does not name the store whose price is "
+                               f"on the page ({label})")
+    return bad
+
+
 def _previous_report():
     """The check_report.json from the commit before HEAD, when git can see it.
 
@@ -166,4 +289,29 @@ def check(data, history, report_path="check_report.json"):
         if before_key is not None and cur_key < before_key:
             bad.append(f"refresh_cursor went backwards: {before_key} -> {cur_key} "
                        f"(the refresh report was replaced with an older one)")
+
+    bad.extend(_copy_checks(products))
     return bad
+
+
+def main():
+    """Run the invariants by hand: python3 invariants.py
+
+    build.py calls check() and refuses to publish on a violation; this entry
+    point exists so the same answer can be had without a full build. Running
+    the file used to do nothing at all, which read as a pass.
+    """
+    here = os.path.dirname(os.path.abspath(__file__))
+    with open(os.path.join(here, "products.json"), encoding="utf-8") as f:
+        data = json.load(f)
+    with open(os.path.join(here, "price_history.json"), encoding="utf-8") as f:
+        history = json.load(f)
+    violations = check(data, history, os.path.join(here, "check_report.json"))
+    for v in violations:
+        print(f"VIOLATION: {v}")
+    print(f"invariants: {len(violations)} violation(s)")
+    return 1 if violations else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

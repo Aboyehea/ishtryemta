@@ -86,18 +86,40 @@ def money(n):
     return fmt(int(f)) if f.is_integer() else fmt(f)
 
 
-REASON_PRICE_RE = re.compile(r"(أرخص سعر حالي\s*)([\d,]+(?:\.\d+)?)")
+# The price a sentence claims, in every shape the reasons actually take.
+# The first version knew only «أرخص سعر حالي», so a card saying
+# «نزل من 455 لـ 450» kept quoting 450 after the price moved to 440: the sync
+# below matched nothing, changed nothing, and reported success. Four live cards
+# were carrying a stale number on 2026-12-19 when this was found, one of them
+# saying the price had gone up while the page showed it lower.
+REASON_PRICE_PATTERNS = (
+    # «نزل من X لـ Y» / «السعر طلع من X لـ Y»: Y is the price the card claims.
+    re.compile(r"لـ\s*([\d,]+(?:\.\d+)?)"),
+    # «أرخص سعر حالي Y», «أرخص سعر حي متتبَّع حاليًا Y», «أقل سعر متاح على نون Y»
+    re.compile(r"(?:أرخص|أقل)\s*سعر[^0-9]{0,40}?([\d,]+(?:\.\d+)?)"),
+    # «السعر نفسه على جوميا ونون Y»
+    re.compile(r"السعر نفسه على[^0-9]{0,30}?([\d,]+(?:\.\d+)?)"),
+)
+
+
+def reason_price_span(p):
+    """(start, end, value) of the price the sentence claims, or None."""
+    r = p.get("verdict_reason") or ""
+    for pat in REASON_PRICE_PATTERNS:
+        m = pat.search(r)
+        if not m:
+            continue
+        try:
+            return m.start(1), m.end(1), float(m.group(1).replace(",", ""))
+        except ValueError:
+            return None
+    return None
 
 
 def reason_price(p):
     """The cheapest price a card's sentence claims, or None."""
-    m = REASON_PRICE_RE.search(p.get("verdict_reason") or "")
-    if not m:
-        return None
-    try:
-        return float(m.group(2).replace(",", ""))
-    except ValueError:
-        return None
+    span = reason_price_span(p)
+    return None if span is None else span[2]
 
 
 def set_reason_price(p, cur_low):
@@ -110,13 +132,13 @@ def set_reason_price(p, cur_low):
     True when the sentence changed.
     """
     r = p.get("verdict_reason") or ""
-    m = REASON_PRICE_RE.search(r)
-    if not m:
+    span = reason_price_span(p)
+    if span is None or not usable_price(cur_low):
         return False
-    want = money(cur_low)
-    if m.group(2) == want:
+    start, end, value = span
+    if abs(value - float(cur_low)) < 0.005:
         return False
-    p["verdict_reason"] = r[:m.start(2)] + want + r[m.end(2):]
+    p["verdict_reason"] = r[:start] + money(cur_low) + r[end:]
     return True
 
 

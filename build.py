@@ -307,7 +307,7 @@ def product_intro(p, low, low_store_label, drop, cat_txt):
         verdict_txt = "اشتري دلوقتي" if p["verdict"] == "buy" else "استنى"
         parts.append(f"حكمنا: {verdict_txt} — {html.escape(p['verdict_reason'].rstrip('.'))}.")
     else:
-        note = (p.get("verdict_reason") or "").strip().rstrip(".")
+        note = null_verdict_note(p).rstrip(".")
         parts.append(html.escape(note) + "." if note else "المنتج ده لسه من غير حكم.")
 
     return ('<h2 class="ask">سعر ' + html.escape(short_name(p)) + ' في مصر</h2>'
@@ -615,6 +615,23 @@ def shown_lowest(p):
     return norm_price(min(r["price"] for r in rows)) if rows else None
 
 
+def null_verdict_note(p):
+    """What a page says when it shows a price but has no buy/wait verdict.
+
+    Naming the store is the whole point. «لسه مفيش سعر متتبّع للمنتج ده» printed
+    under a visible «2,039 جنيه» reads to a shopper as «مفيش سعر», which is the
+    opposite of what the page shows (owner note 2026-12-19). The sentence is
+    built here from the row the page actually badges, so it can never name the
+    wrong store or drift from the price above it.
+    """
+    rows = shown_rows(p)
+    if rows and not any(is_tracked(r) for r in rows):
+        cheapest = min(rows, key=lambda r: r["price"])
+        label = STORE_LABELS.get(cheapest["store"], cheapest["store"])
+        return f"السعر من {label}، لسه من غير لينك متتبّع"
+    return (p.get("verdict_reason") or "").strip()
+
+
 def load_history():
     """price_history.json: {product_id: [{date, lowest}, ...]}. Missing file = no baselines."""
     try:
@@ -695,7 +712,7 @@ def js_products(products, history):
             "id": p["id"], "cat": p["category"], "name": p["name"],
             "spec": p.get("spec", ""), "image": p.get("image"),
             "prices": prices, "verdict": p["verdict"],
-            "reason": p["verdict_reason"], "drop": bool(p.get("drop")),
+            "reason": null_verdict_note(p), "drop": bool(p.get("drop")),
             "dropPct": drop_pct_for(p["id"], lowest_fresh(p), history),
             "brand": brand_of(p["name"]),
             "condition": p.get("condition"),
@@ -3478,7 +3495,7 @@ def main():
             verdict = f'<div class="verdict wait"><b>استنى شوية</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>'
         else:
             # No verdict: say why, in the same place, with no buy or wait label.
-            note = (p.get("verdict_reason") or "").strip() or "لسه مفيش سعر متتبّع للمنتج ده"
+            note = null_verdict_note(p) or "لسه مفيش سعر متتبّع للمنتج ده"
             verdict = f'<div class="verdict note"><span class="why">{html.escape(note)}</span></div>'
 
         # Related products (2026-12-19 internal linking): these used to be
