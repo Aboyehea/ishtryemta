@@ -18,6 +18,8 @@
  *   reports(id, slug, period, orders, sale_value, commission_egp, source, at)
  *   log(id, at, who, what)
  *   rl(k, n, exp)                   rate-limit counters
+ *   password_resets(email PK, code_hash, exp, attempts)
+ *                                   one live reset code per partner, hash only
  *
  * Money rule: a partner's share is a percentage of OUR commission, never of the
  * product price. The partner API never returns our commission, our rate, or the
@@ -495,6 +497,316 @@ async function handleHit(env, request, url) {
   return new Response(null, { status: 204, headers: cors(request) });
 }
 
+/* ---------- password reset (same rules as the proven KV flow, on D1) ----------
+ *
+ * POST /p/password-reset/request {email}
+ * POST /p/password-reset/confirm {email, code, new_password}
+ *
+ * The request reply is byte-identical whether the address is registered or
+ * not (same status, same body, padded to the same minimum time). The code
+ * is 6 digits, lives 10 minutes, is single-use (the row is deleted on
+ * success, not left to expire), and is attempt-limited; only its SHA-256
+ * hash is stored. The new password goes through this worker's own
+ * hashPassword (PBKDF2 100000, salt+hash+iter in the partners row), so the
+ * old password dies the moment the new one is set and live sessions die
+ * with it (the session token carries a fingerprint of the old hash).
+ *
+ * Mail goes through the Resend HTTPS API from no-reply@ishtryemta.com, key
+ * in the worker secret RESEND_API_KEY (server-side only: never in client
+ * JS, the repo, a build output, or a log line). Send capability (key
+ * present, sending domain verified at the provider) is checked BEFORE any
+ * account lookup, so while the provider/domain is down registered and
+ * unregistered addresses get the identical visible failure — one plain
+ * line, no fake success, no raw provider error. A failed send never burns
+ * a still-valid earlier code (the new code is stored only after the
+ * provider accepts the mail) and never counts against the per-address
+ * send allowance, so asking again after a short wait works. Provider
+ * failures are logged with the provider HTTP status and error name only —
+ * never the key, the code, or the partner's email. */
+
+const RESET_CODE_TTL_SEC = 600;
+const RESET_CODE_MAX_ATTEMPTS = 5;
+const RESET_PER_EMAIL_HOUR = 3;
+const RESET_PER_IP_HOUR = 10;
+const RESET_PAD_MS = 1200; /* above the proven 700ms floor, same for every outcome */
+const RESET_OK_MSG = "لو الإيميل مسجل عندنا، هيوصلك كود على الإيميل خلال دقايق.";
+const RESET_SEND_FAIL_MSG = "مش قادرين نبعت الإيميل دلوقتي، جرّب تاني";
+const RESET_BAD_CODE_MSG = "الكود مش مظبوط أو انتهت صلاحيته.";
+
+async function sha256Hex(str) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(str));
+  return bytesToHex(buf);
+}
+
+function resetEmailOk(email) {
+  if (!EMAIL_RE.test(email)) return false;
+  /* Reserved/test domains can never be a partner inbox and the provider
+     rejects them at send time; refusing them here, before any account
+     lookup, keeps the reply identical for registered/unregistered alike. */
+  const domain = email.slice(email.lastIndexOf("@") + 1);
+  if (domain === "example.com" || domain === "example.org" || domain === "example.net") return false;
+  if (/\.(example|test|invalid|localhost)$/.test(domain)) return false;
+  return true;
+}
+
+async function ensureResetTable(env) {
+  await env.DB.prepare(
+    `CREATE TABLE IF NOT EXISTS password_resets (
+       email TEXT PRIMARY KEY,
+       code_hash TEXT NOT NULL,
+       exp INTEGER NOT NULL,
+       attempts INTEGER NOT NULL DEFAULT 0
+     )`
+  ).run();
+}
+
+/* Read-only rate-limit check (no increment): only accepted sends count
+   against the per-address allowance, so a provider outage cannot lock a
+   partner out of asking again. */
+async function rateLimitPeek(env, scope, key, limit, windowSec) {
+  const win = Math.floor(nowSec() / windowSec);
+  const row = await env.DB.prepare("SELECT n FROM rl WHERE k = ?")
+    .bind(`${scope}:${key}:${win}`)
+    .first();
+  return !!(row && row.n >= limit);
+}
+
+async function resetPad(startMs) {
+  const left = RESET_PAD_MS - (Date.now() - startMs);
+  if (left > 0) await new Promise((r) => setTimeout(r, left));
+}
+
+function resetRandomCode() {
+  const buf = new Uint32Array(1);
+  do { crypto.getRandomValues(buf); } while (buf[0] >= 4294000000);
+  return String(buf[0] % 1000000).padStart(6, "0");
+}
+
+async function providerErrorName(res) {
+  try {
+    const j = await res.clone().json();
+    const name = String((j && (j.name || j.error)) || "");
+    return /^[a-z0-9_]{1,60}$/.test(name) ? name : "unknown";
+  } catch (e) {
+    return "unknown";
+  }
+}
+
+function logSendFailure(stage, status, name) {
+  console.error("[partner-reset] resend " + stage + " failed status=" + status + " name=" + name);
+}
+
+async function resendFetch(env, path, init) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 8000);
+  try {
+    return await fetch("https://api.resend.com" + path, {
+      ...init,
+      signal: ctrl.signal,
+      headers: {
+        "Authorization": "Bearer " + env.RESEND_API_KEY,
+        "Content-Type": "application/json",
+        ...((init && init.headers) || {}),
+      },
+    });
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+/* Can mail actually leave right now? Checked BEFORE any account lookup.
+   Cached per isolate (ok 5 min, down 2 min) so this is not a provider
+   call on every request. A sending-only key cannot list domains (401
+   restricted_api_key); then, and only then, a code-free probe to
+   Resend's delivered@resend.dev sink proves the from-domain can send. */
+let sendCapCache = { ok: false, exp: 0 };
+async function sendCapable(env) {
+  if (!env.RESEND_API_KEY) {
+    logSendFailure("capability", "missing_key", "not_configured");
+    return false;
+  }
+  if (sendCapCache.exp > Date.now()) return sendCapCache.ok;
+  let ok = false;
+  try {
+    const res = await resendFetch(env, "/domains", { method: "GET" });
+    if (res.status >= 200 && res.status < 300) {
+      const j = await res.json().catch(() => null);
+      const domains = (j && (j.data || j.domains)) || [];
+      const ours = domains.find((d) => d && d.name === "ishtryemta.com");
+      ok = !!(ours && ours.status === "verified");
+      if (!ok) {
+        logSendFailure("capability", res.status,
+          "domain_" + String((ours && ours.status) || "missing").replace(/[^a-z_]/g, ""));
+      }
+    } else {
+      const name = await providerErrorName(res);
+      if (res.status === 401 && name === "restricted_api_key") {
+        const probe = await resendFetch(env, "/emails", {
+          method: "POST",
+          body: JSON.stringify({
+            from: "اشتري إمتى <no-reply@ishtryemta.com>",
+            to: ["delivered@resend.dev"],
+            subject: "send capability check",
+            text: "Capability check only. No code, no partner data.",
+          }),
+        });
+        ok = probe.status >= 200 && probe.status < 300;
+        if (!ok) logSendFailure("capability-probe", probe.status, await providerErrorName(probe));
+      } else {
+        logSendFailure("capability", res.status, name);
+      }
+    }
+  } catch (e) {
+    logSendFailure("capability", "network", "fetch_failed");
+    ok = false;
+  }
+  sendCapCache = { ok, exp: Date.now() + (ok ? 300000 : 120000) };
+  return ok;
+}
+
+async function sendResetCode(env, email, code) {
+  if (!env.RESEND_API_KEY) {
+    logSendFailure("send", "missing_key", "not_configured");
+    return false;
+  }
+  try {
+    const res = await resendFetch(env, "/emails", {
+      method: "POST",
+      body: JSON.stringify({
+        from: "اشتري إمتى <no-reply@ishtryemta.com>",
+        to: [email],
+        subject: "كود استرجاع باسورد حساب الشريك — اشتري إمتى",
+        text: "كود استرجاع الباسورد بتاعك هو: " + code +
+          "\nالكود صالح لمدة 10 دقايق وبيستخدم مرة واحدة بس." +
+          "\nلو ما طلبتش الكود ده، تجاهل الإيميل وباسوردك زي ما هو.",
+        html: '<div dir="rtl" style="font-family:sans-serif;line-height:1.8">' +
+          "<p>كود استرجاع الباسورد بتاعك هو:</p>" +
+          '<p style="font-size:28px;font-weight:900;letter-spacing:4px" dir="ltr">' + code + "</p>" +
+          "<p>الكود صالح لمدة 10 دقايق وبيستخدم مرة واحدة بس.<br>" +
+          "لو ما طلبتش الكود ده، تجاهل الإيميل وباسوردك زي ما هو.</p></div>",
+      }),
+    });
+    if (res.status >= 200 && res.status < 300) return true;
+    logSendFailure("send", res.status, await providerErrorName(res));
+    /* A real send just failed: drop the cached capability so the next
+       request re-checks instead of promising a send that will not happen. */
+    sendCapCache = { ok: false, exp: 0 };
+    return false;
+  } catch (e) {
+    logSendFailure("send", "network", "fetch_failed");
+    return false;
+  }
+}
+
+async function handleResetRequest(env, request) {
+  const start = Date.now();
+  const ip = clientIp(request);
+  let body;
+  try {
+    body = await request.json();
+  } catch (e) {
+    body = null;
+  }
+  const email = String((body && body.email) || "").trim().toLowerCase();
+  if (!resetEmailOk(email)) {
+    return out(request, { ok: false, error: "bad_email", message: "اكتب إيميل صحيح." }, 400);
+  }
+  await ensureResetTable(env);
+  const limited =
+    !(await rateLimit(env, "presetip", ip, RESET_PER_IP_HOUR, 3600)) ||
+    (await rateLimitPeek(env, "presetem", email, RESET_PER_EMAIL_HOUR, 3600));
+  if (limited) {
+    await resetPad(start);
+    return out(request, { ok: false, error: "rate_limited", message: "محاولات كتير، استنى شوية وجرّب تاني." }, 429);
+  }
+  /* Send capability BEFORE account lookup: while the provider/domain is
+     down, registered and unregistered addresses get this exact same
+     visible failure. Nothing is stored and no allowance is burned. */
+  if (!(await sendCapable(env))) {
+    await resetPad(start);
+    return out(request, { ok: false, error: "send_failed", message: RESET_SEND_FAIL_MSG }, 503);
+  }
+  const acct = await getAcct(env, email);
+  if (acct && (acct.status === "active" || acct.status === "pending")) {
+    const code = resetRandomCode();
+    const sent = await sendResetCode(env, acct.email, code);
+    if (!sent) {
+      /* Visible failure; any earlier still-valid code stays untouched
+         because the new code is stored only after an accepted send. */
+      await resetPad(start);
+      return out(request, { ok: false, error: "send_failed", message: RESET_SEND_FAIL_MSG }, 503);
+    }
+    await env.DB.prepare(
+      `INSERT INTO password_resets (email, code_hash, exp, attempts) VALUES (?, ?, ?, 0)
+       ON CONFLICT(email) DO UPDATE SET code_hash = excluded.code_hash,
+         exp = excluded.exp, attempts = 0`
+    )
+      .bind(email, await sha256Hex(email + ":" + code), nowSec() + RESET_CODE_TTL_SEC)
+      .run();
+    /* Only an accepted send counts against the per-address allowance. */
+    await rateLimit(env, "presetem", email, RESET_PER_EMAIL_HOUR, 3600);
+  } else {
+    /* Same work, same time, same reply for an unregistered address. */
+    await sha256Hex(email + ":" + resetRandomCode());
+  }
+  await resetPad(start);
+  return out(request, { ok: true, message: RESET_OK_MSG });
+}
+
+async function handleResetConfirm(env, request) {
+  const ip = clientIp(request);
+  let body;
+  try {
+    body = await request.json();
+  } catch (e) {
+    body = null;
+  }
+  const email = String((body && body.email) || "").trim().toLowerCase();
+  const code = String((body && body.code) || "").trim();
+  const newPassword = String((body && body.new_password) || "");
+  const badCode = () =>
+    out(request, { ok: false, error: "bad_code", message: RESET_BAD_CODE_MSG }, 400);
+  if (!resetEmailOk(email) || !/^\d{6}$/.test(code)) return badCode();
+  if (newPassword.length < 10 || newPassword.length > 200) {
+    return out(request, { ok: false, error: "weak_password", message: "الباسورد الجديد لازم 10 حروف أو أكتر." }, 400);
+  }
+  await ensureResetTable(env);
+  if (!(await rateLimit(env, "presetcf", ip, 20, 3600))) {
+    return out(request, { ok: false, error: "rate_limited", message: "محاولات كتير، استنى شوية وجرّب تاني." }, 429);
+  }
+  const rec = await env.DB.prepare("SELECT * FROM password_resets WHERE email = ?")
+    .bind(email)
+    .first();
+  if (!rec || !rec.code_hash || rec.exp < nowSec()) return badCode();
+  if ((rec.attempts || 0) >= RESET_CODE_MAX_ATTEMPTS) {
+    await env.DB.prepare("DELETE FROM password_resets WHERE email = ?").bind(email).run();
+    return badCode();
+  }
+  const givenHash = await sha256Hex(email + ":" + code);
+  if (!sameHex(givenHash, rec.code_hash)) {
+    const attempts = (rec.attempts || 0) + 1;
+    if (attempts >= RESET_CODE_MAX_ATTEMPTS) {
+      await env.DB.prepare("DELETE FROM password_resets WHERE email = ?").bind(email).run();
+    } else {
+      await env.DB.prepare("UPDATE password_resets SET attempts = ? WHERE email = ?")
+        .bind(attempts, email)
+        .run();
+    }
+    await new Promise((r) => setTimeout(r, 400));
+    return badCode();
+  }
+  const acct = await getAcct(env, email);
+  if (!acct || (acct.status !== "active" && acct.status !== "pending")) return badCode();
+  const { salt, hash, iter } = await hashPassword(newPassword);
+  await env.DB.prepare("UPDATE partners SET salt = ?, hash = ?, iter = ? WHERE email = ?")
+    .bind(salt, hash, iter, email)
+    .run();
+  /* Single-use: the code row is deleted the moment it works. */
+  await env.DB.prepare("DELETE FROM password_resets WHERE email = ?").bind(email).run();
+  await addLog(env, email, "استرجاع باسورد الشريك بكود الإيميل");
+  return out(request, { ok: true, message: "الباسورد اتغير. ادخل بالباسورد الجديد." });
+}
+
 /* ---------- owner (admin) endpoints ---------- */
 
 async function handleAdminLogin(env, request) {
@@ -727,6 +1039,12 @@ const SCHEMA = [
      n INTEGER NOT NULL,
      exp INTEGER NOT NULL
    )`,
+  `CREATE TABLE IF NOT EXISTS password_resets (
+     email TEXT PRIMARY KEY,
+     code_hash TEXT NOT NULL,
+     exp INTEGER NOT NULL,
+     attempts INTEGER NOT NULL DEFAULT 0
+   )`,
   `CREATE INDEX IF NOT EXISTS idx_reports_slug ON reports(slug)`,
   `CREATE INDEX IF NOT EXISTS idx_hits_slug ON hits(slug)`,
   `CREATE INDEX IF NOT EXISTS idx_visitors_slug ON visitors(slug)`,
@@ -759,7 +1077,8 @@ export default {
           service: "ishtryemta-partners",
           ok: true,
           store: "d1",
-          endpoints: ["POST /p/register", "POST /p/login", "GET /p/me", "POST /p/logout", "GET|POST /p/hit"],
+          endpoints: ["POST /p/register", "POST /p/login", "GET /p/me", "POST /p/logout", "GET|POST /p/hit",
+            "POST /p/password-reset/request", "POST /p/password-reset/confirm"],
         });
       }
 
@@ -768,6 +1087,8 @@ export default {
       if (url.pathname === "/p/logout" && request.method === "POST") return handleLogout(env, request);
       if (url.pathname === "/p/me" && request.method === "GET") return handleMe(env, request);
       if (url.pathname === "/p/hit") return handleHit(env, request, url);
+      if (url.pathname === "/p/password-reset/request" && request.method === "POST") return handleResetRequest(env, request);
+      if (url.pathname === "/p/password-reset/confirm" && request.method === "POST") return handleResetConfirm(env, request);
 
       if (url.pathname === "/a/login" && request.method === "POST") return handleAdminLogin(env, request);
       if (url.pathname === "/a/pending" && request.method === "GET") return handleAdminPending(env, request);
