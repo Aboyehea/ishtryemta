@@ -1685,9 +1685,16 @@ async function handleAdmin(request, env, ctx, u) {
 // RESEND_API_KEY (never in code, never in the comms channel). If the key is
 // missing or the send fails, the partner sees a plain visible failure —
 // «مش قادرين نبعت الإيميل دلوقتي، جرّب تاني» — never a fake success and
-// never a silent spinner. The missing-key check runs BEFORE the account
-// lookup, so that failure reply is identical for registered and
-// unregistered emails too.
+// never a silent spinner. Send capability (key present, sending domain
+// verified at the provider) is checked BEFORE the account lookup, so the
+// failure reply is identical for registered and unregistered emails too —
+// a provider outage must not leak which emails are registered. A failed
+// send never burns a still-valid earlier code (the new code is stored only
+// after the provider accepts the mail) and never counts against the
+// per-email send limit, so retrying after a short wait works. Provider
+// failures are logged server-side with the provider HTTP status and error
+// name only (401 bad/restricted key, 403 unverified domain, 429 rate or
+// quota) — never the key, the code, or the partner's email.
 
 const PARTNER_ITER = 10000;
 const PARTNER_CODE_TTL_SEC = 600;
@@ -1737,6 +1744,17 @@ async function partnerRateHit(env, key, limit, windowSec) {
   }
 }
 
+// Read-only limit check (no increment): provider failures must not burn a
+// partner's per-email send allowance; only accepted sends are counted.
+async function partnerRatePeek(env, key, limit) {
+  if (!env.PUSH_SUBS) return false;
+  try {
+    const cur = await env.PUSH_SUBS.get(key, 'json');
+    const now = Math.floor(Date.now() / 1000);
+    return !!(cur && cur.exp && cur.exp > now && cur.count >= limit);
+  } catch (e) { return false; }
+}
+
 async function partnerPad(startMs, minMs) {
   const left = minMs - (Date.now() - startMs);
   if (left > 0) await new Promise((r) => setTimeout(r, left));
@@ -1754,19 +1772,102 @@ function partnerRandomSaltHex() {
   return bytesToHex(buf);
 }
 
-// Sends the reset code via Resend. Returns true only on a 2xx from the API.
-async function partnerSendCode(env, email, code) {
-  if (!env.RESEND_API_KEY) return false;
+// Provider error name, sanitised for logs (never the key/code/email).
+async function partnerProviderErrorName(res) {
+  try {
+    const j = await res.clone().json();
+    const name = String((j && (j.name || j.error)) || '');
+    return /^[a-z0-9_]{1,60}$/.test(name) ? name : 'unknown';
+  } catch (e) { return 'unknown'; }
+}
+
+function partnerLogSendFailure(stage, status, name) {
+  console.error('[partner-reset] resend ' + stage + ' failed status=' + status + ' name=' + name);
+}
+
+async function partnerResendFetch(env, path, init) {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), 8000);
   try {
-    const res = await fetch('https://api.resend.com/emails', {
-      method: 'POST',
+    return await fetch('https://api.resend.com' + path, {
+      ...init,
       signal: ctrl.signal,
       headers: {
         'Authorization': 'Bearer ' + env.RESEND_API_KEY,
         'Content-Type': 'application/json',
+        ...((init && init.headers) || {}),
       },
+    });
+  } finally { clearTimeout(timer); }
+}
+
+// Can mail actually leave right now? Checked BEFORE any account lookup so
+// registered and unregistered emails get the identical reply even while
+// the provider/domain is down. Result cached in KV (ok 5 min, down 2 min)
+// so this is not a provider call on every request. A sending-only key
+// cannot list domains (401 restricted_api_key); then, and only then, a
+// code-free probe to Resend's delivered@resend.dev sink proves the
+// from-domain can send. Every failure is logged with provider status.
+async function partnerSendCapable(env) {
+  if (!env.RESEND_API_KEY) {
+    partnerLogSendFailure('capability', 'missing_key', 'not_configured');
+    return false;
+  }
+  const cacheKey = 'partner:sendcap:v1';
+  try {
+    const cached = env.PUSH_SUBS && await env.PUSH_SUBS.get(cacheKey, 'json');
+    if (cached && cached.exp && cached.exp * 1000 > Date.now()) return !!cached.ok;
+  } catch (e) { /* fall through to a live check */ }
+  let ok = false;
+  try {
+    const res = await partnerResendFetch(env, '/domains', { method: 'GET' });
+    if (res.status >= 200 && res.status < 300) {
+      const j = await res.json().catch(() => null);
+      const domains = (j && (j.data || j.domains)) || [];
+      const ours = domains.find((d) => d && d.name === 'ishtryemta.com');
+      ok = !!(ours && ours.status === 'verified');
+      if (!ok) partnerLogSendFailure('capability', res.status, 'domain_' + String((ours && ours.status) || 'missing').replace(/[^a-z_]/g, ''));
+    } else {
+      const name = await partnerProviderErrorName(res);
+      if (res.status === 401 && name === 'restricted_api_key') {
+        const probe = await partnerResendFetch(env, '/emails', {
+          method: 'POST',
+          body: JSON.stringify({
+            from: 'اشتري إمتى <no-reply@ishtryemta.com>',
+            to: ['delivered@resend.dev'],
+            subject: 'send capability check',
+            text: 'Capability check only. No code, no partner data.',
+          }),
+        });
+        ok = probe.status >= 200 && probe.status < 300;
+        if (!ok) partnerLogSendFailure('capability-probe', probe.status, await partnerProviderErrorName(probe));
+      } else {
+        partnerLogSendFailure('capability', res.status, name);
+      }
+    }
+  } catch (e) {
+    partnerLogSendFailure('capability', 'network', 'fetch_failed');
+    ok = false;
+  }
+  try {
+    if (env.PUSH_SUBS) {
+      const ttl = ok ? 300 : 120;
+      await env.PUSH_SUBS.put(cacheKey, JSON.stringify({ ok, exp: Math.floor(Date.now() / 1000) + ttl }), { expirationTtl: ttl });
+    }
+  } catch (e) { /* cache is best effort */ }
+  return ok;
+}
+
+// Sends the reset code via Resend. True only on a 2xx from the API;
+// failures are logged with the provider status/name, nothing else.
+async function partnerSendCode(env, email, code) {
+  if (!env.RESEND_API_KEY) {
+    partnerLogSendFailure('send', 'missing_key', 'not_configured');
+    return false;
+  }
+  try {
+    const res = await partnerResendFetch(env, '/emails', {
+      method: 'POST',
       body: JSON.stringify({
         from: 'اشتري إمتى <no-reply@ishtryemta.com>',
         to: [email],
@@ -1779,11 +1880,15 @@ async function partnerSendCode(env, email, code) {
           + 'لو ما طلبتش الكود ده، تجاهل الإيميل وباسوردك زي ما هو.</p></div>',
       }),
     });
-    return res.status >= 200 && res.status < 300;
-  } catch (e) {
+    if (res.status >= 200 && res.status < 300) return true;
+    partnerLogSendFailure('send', res.status, await partnerProviderErrorName(res));
+    // A real send just failed: drop the cached capability so the next
+    // request re-checks instead of promising a send that will not happen.
+    try { if (env.PUSH_SUBS) await env.PUSH_SUBS.delete('partner:sendcap:v1'); } catch (e) { /* ignore */ }
     return false;
-  } finally {
-    clearTimeout(timer);
+  } catch (e) {
+    partnerLogSendFailure('send', 'network', 'fetch_failed');
+    return false;
   }
 }
 
@@ -1806,41 +1911,47 @@ async function handlePartner(request, env, ctx, u) {
     }
     const emailHash = await sha256Hex(email);
     const ipHash = await sha256Hex(ip);
+    // Same minimum time on every outcome, so timing cannot tell a
+    // registered email (provider send) from an unregistered one (no send).
+    const PAD_MS = 2500;
     const limited =
-      (await partnerRateHit(env, 'partner:rl:req:email:' + emailHash, PARTNER_RESET_PER_EMAIL_HOUR, 3600)) ||
-      (await partnerRateHit(env, 'partner:rl:req:ip:' + ipHash, PARTNER_RESET_PER_IP_HOUR, 3600));
+      (await partnerRateHit(env, 'partner:rl:req:ip:' + ipHash, PARTNER_RESET_PER_IP_HOUR, 3600)) ||
+      (await partnerRatePeek(env, 'partner:rl:req:email:' + emailHash, PARTNER_RESET_PER_EMAIL_HOUR));
     if (limited) {
-      await partnerPad(start, 700);
+      await partnerPad(start, PAD_MS);
       return partnerJson(request, { error: 'rate_limited', message: 'محاولات كتير، استنى شوية وجرّب تاني.' }, 429);
     }
-    // Missing send key: visible failure, checked before any account lookup
-    // so registered and unregistered emails get the exact same reply.
-    if (!env.RESEND_API_KEY) {
-      await partnerPad(start, 700);
-      return partnerJson(request, { error: 'send_unavailable', message: PARTNER_SEND_FAIL_MSG }, 503);
+    // Send capability BEFORE account lookup: while the provider/domain is
+    // down, registered and unregistered emails get this exact same visible
+    // failure — never a fake success, never a registration leak. Nothing
+    // is stored and no allowance is burned, so a retry works.
+    if (!(await partnerSendCapable(env))) {
+      await partnerPad(start, PAD_MS);
+      return partnerJson(request, { error: 'send_failed', message: PARTNER_SEND_FAIL_MSG }, 503);
     }
     const acct = await env.PUSH_SUBS.get('partner:acct:' + emailHash, 'json');
     if (acct && acct.email) {
       const code = partnerRandomCode();
+      const sent = await partnerSendCode(env, acct.email, code);
+      if (!sent) {
+        // Visible failure; any earlier still-valid code stays untouched
+        // because the new code is stored only after an accepted send.
+        await partnerPad(start, PAD_MS);
+        return partnerJson(request, { error: 'send_failed', message: PARTNER_SEND_FAIL_MSG }, 503);
+      }
       const rec = {
         code_hash: await sha256Hex(emailHash + ':' + code),
         exp: Math.floor(Date.now() / 1000) + PARTNER_CODE_TTL_SEC,
         attempts: 0,
       };
       await env.PUSH_SUBS.put('partner:reset:' + emailHash, JSON.stringify(rec), { expirationTtl: PARTNER_CODE_TTL_SEC });
-      const sent = await partnerSendCode(env, acct.email, code);
-      if (!sent) {
-        // No fake success, no silent failure (brief 145500). The code is
-        // dropped so a code nobody received can never be used.
-        try { await env.PUSH_SUBS.delete('partner:reset:' + emailHash); } catch (e) { /* ignore */ }
-        await partnerPad(start, 700);
-        return partnerJson(request, { error: 'send_failed', message: PARTNER_SEND_FAIL_MSG }, 503);
-      }
+      // Only an accepted send counts against the per-email allowance.
+      await partnerRateHit(env, 'partner:rl:req:email:' + emailHash, PARTNER_RESET_PER_EMAIL_HOUR, 3600);
     } else {
       // Same work, same time, same reply for an unregistered email.
       await sha256Hex(emailHash + ':' + partnerRandomCode());
     }
-    await partnerPad(start, 700);
+    await partnerPad(start, PAD_MS);
     return partnerJson(request, { ok: true, message: PARTNER_RESET_OK_MSG });
   }
 
