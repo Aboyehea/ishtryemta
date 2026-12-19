@@ -1828,6 +1828,37 @@ async function warmIndex(env, force) {
   try { await env.PUSH_SUBS.put('wr:index', JSON.stringify(idx)); } catch { /* index is best effort */ }
   return idx;
 }
+/* Jumia is a live fetch on every search and it is the whole remaining cost
+   once Noon is answered from cache. Two rules keep it from holding a search
+   hostage without lying about freshness: a per-query cache with a short
+   window (stock and prices move faster there than on Noon), and a hard time
+   budget so a slow Jumia means fewer cards, never a slower page. */
+const JUMIA_FRESH_MS = 2 * 3600 * 1000;
+const JUMIA_STORE_TTL = 8 * 3600;
+const JUMIA_BUDGET_MS = 1200;
+function withBudget(promise, ms) {
+  return Promise.race([
+    promise,
+    new Promise((resolve) => setTimeout(() => resolve(null), ms)),
+  ]);
+}
+async function jumiaCached(env, nq) {
+  if (!env || !env.PUSH_SUBS) return null;
+  try { return await env.PUSH_SUBS.get('scj:' + String(nq).slice(0, 100), 'json'); } catch { return null; }
+}
+async function jumiaPut(env, nq, results) {
+  if (!env || !env.PUSH_SUBS || !results || !results.length) return;
+  try {
+    await env.PUSH_SUBS.put('scj:' + String(nq).slice(0, 100), JSON.stringify({ at: new Date().toISOString(), results }), { expirationTtl: JUMIA_STORE_TTL });
+  } catch { /* a cache write must never break a search */ }
+}
+async function jumiaRefresh(env, nq, q, deepMap) {
+  try {
+    const r = await searchJumia(q, false, deepMap);
+    const t = trackedOnly(r.results);
+    if (t.length) await jumiaPut(env, nq, t);
+  } catch { /* background refresh is best effort */ }
+}
 /* How old a warm entry may be before a search should go and ask Noon again.
    The tier the key sits in decides it: hot keys are meant to be fresh every
    few hours, the seeded tail once every two days. Unknown keys fall back to
@@ -2158,9 +2189,29 @@ export default {
             const age = Date.now() - Date.parse(hit.at);
             const cachedNoon = trackedOnly(hit.results);
             if (age < win && cachedNoon.length) {
-              let jr = { store: 'jumia', ok: false, status: 0, results: [] };
-              try { jr = await searchJumia(q, false, deepMap0); } catch { /* Jumia must not break the fast path */ }
-              const jumiaFast = trackedOnly(jr.results);
+              /* Jumia: serve its cached copy while a refresh runs behind
+                 it, and never let a slow fetch hold the page. A copy past
+                 its fresh window is served marked stale, never as current. */
+              const nqJ = normArW(q);
+              let jumiaFast = [];
+              let jumiaMeta = { ok: false, count: 0, status: 0 };
+              const jc = await jumiaCached(env, nqJ);
+              if (jc && jc.at && (jc.results || []).length) {
+                const ageJ = Date.now() - Date.parse(jc.at);
+                jumiaFast = trackedOnly(jc.results);
+                jumiaMeta = { ok: true, count: jumiaFast.length, status: 200, cached: true, stale: ageJ >= JUMIA_FRESH_MS, cached_at: jc.at };
+                if (ageJ >= JUMIA_FRESH_MS && ctx && typeof ctx.waitUntil === 'function') ctx.waitUntil(jumiaRefresh(env, nqJ, q, deepMap0));
+              } else {
+                const jr = await withBudget(searchJumia(q, false, deepMap0).catch(() => null), JUMIA_BUDGET_MS);
+                if (jr) {
+                  jumiaFast = trackedOnly(jr.results);
+                  jumiaMeta = { ok: jr.ok, count: jumiaFast.length, status: jr.status, error: jr.error || null };
+                  if (jumiaFast.length && ctx && typeof ctx.waitUntil === 'function') ctx.waitUntil(jumiaPut(env, nqJ, jumiaFast));
+                } else {
+                  jumiaMeta = { ok: false, count: 0, status: 0, budget_ms: JUMIA_BUDGET_MS, note: 'jumia_budget_exceeded' };
+                  if (ctx && typeof ctx.waitUntil === 'function') ctx.waitUntil(jumiaRefresh(env, nqJ, q, deepMap0));
+                }
+              }
               const results = [...cachedNoon, ...jumiaFast].sort((a, b) => a.price - b.price);
               return json({
                 query: q,
@@ -2172,7 +2223,7 @@ export default {
                 sources: {
                   query: { raw: q, normalised: qNorm, tried: [q], used: q },
                   noon: { ok: true, count: cachedNoon.length, status: 200, cached: true, stale: false, cache_first: true, cached_at: hit.at, warm_key: hitKey },
-                  jumia: { ok: jr.ok, count: jumiaFast.length, status: jr.status, error: jr.error || null, attempts: jr.attempts },
+                  jumia: jumiaMeta,
                 },
               });
             }
@@ -2190,7 +2241,10 @@ export default {
       let j = { store: 'jumia', ok: false, status: 0, results: [] };
       for (const v of variants) {
         tried.push(v);
-        const [nn, jj] = await Promise.all([searchNoon(v, dbg), searchJumia(v, dbg, deepMap)]);
+        const [nn, jj] = await Promise.all([
+          searchNoon(v, dbg),
+          withBudget(searchJumia(v, dbg, deepMap).catch(() => null), JUMIA_BUDGET_MS * 2),
+        ]).then(([a, b]) => [a, b || { store: 'jumia', ok: false, status: 0, results: [], budget_ms: JUMIA_BUDGET_MS * 2 }]);
         if (!n.results.length) n = nn;
         if (!j.results.length) j = jj;
         if (n.results.length && j.results.length) break;
