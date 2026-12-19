@@ -190,8 +190,11 @@ async function vapidJwt(audience, privateKeyB64) {
   return input + '.' + b64urlEncode(ecdsaSigToRaw(sig));
 }
 
-// Encrypt one payload for one subscription (RFC 8291 aes128gcm).
-// Returns {body, salt, serverPub} ready for POST to subscription.endpoint.
+// Encrypt one payload for one subscription (RFC 8291 aes128gcm, RFC 8188 body).
+// Returns {body, salt, serverPub}; the salt and the server key travel inside
+// the body header, which is what a browser reads — the draft-era headers
+// (Encryption/Crypto-Key) are not understood by current Chrome/Firefox and a
+// payload built for them is accepted by FCM and then silently dropped.
 async function encryptPush(sub, payloadObj) {
   const clientPub = b64urlDecode(sub.keys.p256dh);
   const auth = b64urlDecode(sub.keys.auth);
@@ -199,21 +202,21 @@ async function encryptPush(sub, payloadObj) {
   const serverKeys = await crypto.subtle.generateKey({ name: 'ECDH', namedCurve: 'P-256' }, true, ['deriveBits']);
   const serverPub = new Uint8Array(await crypto.subtle.exportKey('raw', serverKeys.publicKey));
   const clientKey = await crypto.subtle.importKey('raw', clientPub, { name: 'ECDH', namedCurve: 'P-256' }, false, []);
-  const sharedSecret = new Uint8Array(await crypto.subtle.deriveBits({ name: 'ECDH', public: clientKey }, serverKeys.privateKey, 256));
-  // HKDF-Extract + Expand, done explicitly with HMAC (WebCrypto HKDF cannot
-  // expand from an already-extracted PRK).
-  const prk = await hmacSha256(auth, sharedSecret);
-  const info = (label) => concatBytes(
-    new TextEncoder().encode('Content-Encoding: ' + label), new Uint8Array([0]),
-    new TextEncoder().encode('P-256'), new Uint8Array([0]),
-    u16be(clientPub.length), clientPub, u16be(serverPub.length), serverPub,
-  );
-  const cek = (await hmacSha256(prk, concatBytes(info('aes128gcm'), new Uint8Array([1])))).slice(0, 16);
-  const nonce = (await hmacSha256(prk, concatBytes(info('nonce'), new Uint8Array([1])))).slice(0, 12);
+  const ecdh = new Uint8Array(await crypto.subtle.deriveBits({ name: 'ECDH', public: clientKey }, serverKeys.privateKey, 256));
+  // RFC 8291 §3.4: IKM = HKDF(auth_secret, ecdh_secret, "WebPush: info" || 0 || ua_public || as_public, 32)
+  const ikmKey = await hmacSha256(auth, ecdh);
+  const keyInfo = concatBytes(new TextEncoder().encode('WebPush: info'), new Uint8Array([0]), clientPub, serverPub);
+  const ikm = (await hmacSha256(ikmKey, concatBytes(keyInfo, new Uint8Array([1])))).slice(0, 32);
+  // RFC 8188 §2.2: PRK = HKDF-Extract(message salt, IKM); CEK and NONCE expand from it.
+  const prk = await hmacSha256(salt, ikm);
+  const cek = (await hmacSha256(prk, concatBytes(new TextEncoder().encode('Content-Encoding: aes128gcm'), new Uint8Array([0, 1])))).slice(0, 16);
+  const nonce = (await hmacSha256(prk, concatBytes(new TextEncoder().encode('Content-Encoding: nonce'), new Uint8Array([0, 1])))).slice(0, 12);
   const record = concatBytes(new TextEncoder().encode(JSON.stringify(payloadObj)), new Uint8Array([2]));
   const aesKey = await crypto.subtle.importKey('raw', cek, { name: 'AES-GCM' }, false, ['encrypt']);
   const ciphertext = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv: nonce }, aesKey, record));
-  return { body: ciphertext, salt: b64urlEncode(salt), serverPub: b64urlEncode(serverPub) };
+  // Body header: salt(16) || record size(4) || key id length(1) || key id(65).
+  const header = concatBytes(salt, new Uint8Array([0x00, 0x00, 0x10, 0x00]), new Uint8Array([serverPub.length]), serverPub);
+  return { body: concatBytes(header, ciphertext), salt: b64urlEncode(salt), serverPub: b64urlEncode(serverPub) };
 }
 
 async function sendWebPush(sub, payloadObj, env) {
@@ -225,8 +228,6 @@ async function sendWebPush(sub, payloadObj, env) {
     headers: {
       'Content-Type': 'application/octet-stream',
       'Content-Encoding': 'aes128gcm',
-      'Encryption': 'salt=' + enc.salt,
-      'Crypto-Key': 'dh=' + enc.serverPub + '; p256ecdsa=' + VAPID_PUBLIC_KEY,
       'Authorization': 'vapid t=' + jwt + ', k=' + VAPID_PUBLIC_KEY,
       'Urgency': 'high',
       'TTL': '86400',
