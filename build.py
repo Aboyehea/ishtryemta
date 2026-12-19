@@ -3479,5 +3479,20 @@ def main():
           + (f" [HIDDEN (not ready, no tracked buy link): {len(hidden_ids)}: "
              f"{', '.join(hidden_ids)}]" if hidden_ids else ""))
 
+    # Last thing in every build: did this commit quietly undo a verified fix?
+    # See invariants.py. A violation fails the job, so the rebuild workflow
+    # turns it into a red run and an email rather than a silent publish.
+    try:
+        import invariants
+        violations = invariants.check(data, history, os.path.join(HERE, "check_report.json"))
+    except Exception as exc:  # a guard that crashes must not look like a pass
+        violations = [f"the invariant check itself failed: {exc!r}"]
+    if violations:
+        print("\nINVARIANT VIOLATION - this commit regressed products.json:")
+        for v in violations:
+            print(f"  * {v}")
+        print("Refusing to publish a build from this data.")
+        sys.exit(1)
+
 if __name__ == "__main__":
     main()

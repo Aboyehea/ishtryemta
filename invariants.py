@@ -1,0 +1,169 @@
+"""Invariants that must hold for products.json after any commit.
+
+Four separate agents write to this repo, and four times today a commit rewrote
+products.json from a stale local copy and silently undid a verified fix: the
+six refreshed prices, the canonical meta.site, and the unavailable marker on a
+retailer whose link no longer serves the product. Catching that by eye is not a
+control, so build.py runs this after every build and exits non-zero when
+something regressed. The rebuild workflow runs build.py on every push that
+touches products.json, so a regression fails the job and GitHub mails the repo
+owner instead of shipping quietly.
+
+Each check is deliberately about internal consistency rather than a fixed
+number where it can be: a real price change updates the product and its history
+together and passes; a revert that restores an old price without its history
+does not.
+"""
+import json
+import os
+import subprocess
+
+CANONICAL_SITE = "https://ishtryemta.com/"
+
+# Products whose price was verified on 2026-12-19 and then reverted by a stale
+# write. The check below is that the current lowest and the last history row
+# agree, not that the price equals this number: a genuine change moves both.
+PROTECTED = [
+    "redmi-note-15",
+    "galaxy-a17",
+    "galaxy-a36",
+    "philips-airfryer-hd9270",
+    "pampers-complete-clean-wipes-64",
+    "anker-soundcore-r50i",
+]
+
+# Rows that must stay marked unavailable: the retailer's link no longer serves
+# the product, so its price can never be shown as current.
+MUST_BE_UNAVAILABLE = [
+    ("pampers-baby-dry-size-1-60", "jumia"),
+]
+
+
+def _lowest(product):
+    best = None
+    for r in product.get("retailers", []):
+        if r.get("stale") or r.get("unavailable") or r.get("broken"):
+            continue
+        if r.get("in_stock") is False:
+            continue
+        if r.get("store") not in ("jumia", "noon", "aliexpress"):
+            continue
+        price = r.get("price")
+        if not isinstance(price, (int, float)) or price <= 0:
+            continue
+        best = price if best is None else min(best, price)
+    return best
+
+
+def _previous_report():
+    """The check_report.json from the commit before HEAD, when git can see it.
+
+    actions/checkout defaults to a single commit, so this usually returns
+    'unavailable' in CI; the cursor check then says so out loud rather than
+    passing quietly.
+    """
+    def show_prev():
+        out = subprocess.run(["git", "show", "HEAD~1:check_report.json"],
+                             capture_output=True, timeout=15, check=True)
+        return json.loads(out.stdout.decode("utf-8"))
+
+    try:
+        return show_prev(), None
+    except Exception:
+        pass
+    # actions/checkout fetches one commit by default, so ask for the parent
+    # before giving up: the checkout carries the job's token, and one extra
+    # commit is cheap.
+    try:
+        subprocess.run(["git", "fetch", "-q", "--depth=2", "origin", "HEAD"],
+                       capture_output=True, timeout=30, check=True)
+        return show_prev(), None
+    except Exception as e:
+        return None, str(e)[:120]
+
+
+def check(data, history, report_path="check_report.json"):
+    """Return a list of human-readable violations; empty means all good."""
+    bad = []
+    products = data.get("products", [])
+    by_id = {p.get("id"): p for p in products}
+
+    site = (data.get("meta") or {}).get("site")
+    if site != CANONICAL_SITE:
+        bad.append(f"meta.site is {site!r}, expected {CANONICAL_SITE!r} "
+                   f"(the old GitHub Pages host is not the site's address)")
+
+    for pid in PROTECTED:
+        p = by_id.get(pid)
+        if not p:
+            bad.append(f"protected product {pid} is missing from products.json")
+            continue
+        cur = _lowest(p)
+        rows = history.get(pid) or []
+        last = None
+        for row in reversed(rows):
+            if isinstance(row, dict) and isinstance(row.get("lowest"), (int, float)):
+                last = row["lowest"]
+                break
+        if cur is None:
+            bad.append(f"{pid}: no usable current price")
+        elif last is None:
+            bad.append(f"{pid}: has a current price {cur} but no history row")
+        elif abs(float(cur) - float(last)) > 0.01:
+            bad.append(f"{pid}: current lowest {cur} disagrees with its last "
+                       f"history row {last} - one of them was written without "
+                       f"the other, which is how a revert looks")
+
+    for pid, store in MUST_BE_UNAVAILABLE:
+        p = by_id.get(pid)
+        if not p:
+            bad.append(f"{pid} is missing from products.json")
+            continue
+        row = next((r for r in p.get("retailers", []) if r.get("store") == store), None)
+        if row is None:
+            bad.append(f"{pid}: no {store} row at all")
+            continue
+        if not row.get("unavailable"):
+            bad.append(f"{pid} {store}: unavailable flag is gone "
+                       f"(price {row.get('price')}, stale {row.get('stale')}) - "
+                       f"its link serves a category page, not the product")
+        if row.get("stale"):
+            bad.append(f"{pid} {store}: marked stale instead of unavailable")
+
+    try:
+        with open(report_path, encoding="utf-8") as f:
+            report = json.load(f)
+    except Exception as e:
+        bad.append(f"check_report.json cannot be read: {e}")
+        return bad
+
+    def cursor_key(rep):
+        """(cycle, index) for the refresh cursor, in either shape it takes."""
+        c = rep.get("refresh_cursor")
+        if isinstance(c, dict):
+            idx = c.get("next_index")
+            cyc = c.get("cycle", 0)
+            if not isinstance(idx, int) or not isinstance(cyc, int):
+                return None, f"refresh_cursor.next_index is {idx!r}"
+            total = c.get("total_catalogue_products") or len(products)
+            if total and not (0 <= idx < max(1, total)):
+                return None, f"refresh_cursor.next_index {idx} is outside the catalogue (0..{total - 1})"
+            return (cyc, idx), None
+        if isinstance(c, int):
+            if products and not (0 <= c < max(1, len(products))):
+                return None, f"refresh_cursor {c} is outside the catalogue (0..{len(products) - 1})"
+            return (0, c), None
+        return None, f"refresh_cursor is {c!r}, expected an integer or an object"
+
+    cur_key, cur_bad = cursor_key(report)
+    if cur_bad:
+        bad.append(cur_bad)
+    prev, why = _previous_report()
+    if prev is None:
+        print(f"invariants: cursor monotonicity not checked ({why})")
+    elif cur_key is not None:
+        before_key, _ = cursor_key(prev)
+        if before_key is not None and cur_key < before_key:
+            bad.append(f"refresh_cursor went backwards: {before_key} -> {cur_key} "
+                       f"(the refresh report was replaced with an older one)")
+    return bad
