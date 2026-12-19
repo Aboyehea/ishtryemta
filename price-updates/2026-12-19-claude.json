@@ -26,5 +26,19 @@
     "price": 3924.8,
     "read_at": "2026-12-19T18:44:00+02:00",
     "url": "https://www.noon.com/egypt-en/xbox-wireless-controller-carbon-black-compatible-with-xbox-series-x-s-xbox-one-windows-pc-android-ios-carbon-black/N40754691A/p/"
+  },
+  {
+    "productId": "infinix-note-50s",
+    "store": "noon",
+    "price": 20444,
+    "read_at": "2026-12-19T19:19:00+02:00",
+    "url": "https://www.noon.com/egypt-en/note-50-s-dual-sim-titanium-grey-8gb-ram-256gb-5g-middle-east-version/N70166624V/p/?o=ffeaed2b0512a9dd"
+  },
+  {
+    "productId": "realme-c75",
+    "store": "noon",
+    "price": 14938,
+    "read_at": "2026-12-19T19:19:00+02:00",
+    "url": "https://www.noon.com/egypt-en/c75-dual-sim-storm-black-8gb-256gb-4g-middle-east-version/N70136361V/p/?o=eb766a2ec6da91da"
   }
 ]
