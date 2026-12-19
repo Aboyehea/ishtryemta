@@ -22223,6 +22223,10 @@
   {
    "date": "2026-12-18",
    "lowest": 18000
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 18000
   }
  ],
  "samsung-galaxy-a27-5g-8gb-256gb-black": [
@@ -22357,6 +22361,10 @@
   {
    "date": "2026-12-17",
    "lowest": 24900
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 24900
   }
  ],
  "samsung-galaxy-a56-5g-8gb-128gb-graphite": [
@@ -22473,6 +22481,10 @@
   {
    "date": "2026-12-17",
    "lowest": 35350
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 35350
   }
  ],
  "samsung-galaxy-a57-5g-12gb-512gb-awesome-lilac": [
@@ -22538,6 +22550,10 @@
   },
   {
    "date": "2026-12-18",
+   "lowest": 43118
+  },
+  {
+   "date": "2026-12-19",
    "lowest": 43118
   }
  ],
@@ -27727,6 +27743,10 @@
   {
    "date": "2026-12-17",
    "lowest": 13190
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 13190
   }
  ],
  "xiaomi-redmi-17-5g-6gb-256gb-black": [
@@ -27845,6 +27865,10 @@
   {
    "date": "2026-12-18",
    "lowest": 25100
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 24500
   }
  ],
  "xiaomi-redmi-note-15-pro-5g-12gb-512gb-black": [
