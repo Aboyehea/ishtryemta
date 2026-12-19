@@ -625,7 +625,17 @@ def null_verdict_note(p):
     wrong store or drift from the price above it.
     """
     rows = shown_rows(p)
-    if rows and not any(is_tracked(r) for r in rows):
+    tracked = [r for r in rows if is_tracked(r)]
+    if tracked:
+        # A tracked price with no history yet. This sentence has to be built
+        # from the data too: 18 pages kept saying «لسه من غير لينك متتبّع»
+        # directly above a tracked buy button after the JForce links were
+        # wired (2026-12-19).
+        cheapest = min(tracked, key=lambda r: r["price"])
+        label = STORE_LABELS.get(cheapest["store"], cheapest["store"])
+        return (f"سعر {label} هو السعر المتتبّع اللي عندنا حاليًا. "
+                f"لسه مفيش سجل كفاية نحكم منه على السعر.")
+    if rows:
         cheapest = min(rows, key=lambda r: r["price"])
         label = STORE_LABELS.get(cheapest["store"], cheapest["store"])
         return f"السعر من {label}، لسه من غير لينك متتبّع"

@@ -185,6 +185,12 @@ def _copy_checks(products):
                 bad.append(f"{pid}: the sentence calls {quoted} the cheapest price while "
                            f"the page shows {shown_low} - say «أرخص سعر متتبّع» instead")
         elif verdict is None:
+            tracked_shown = [r for r in shown if _is_tracked(r)]
+            if tracked_shown and "من غير لينك متتبّع" in reason:
+                label = STORE_NAMES.get(tracked_shown[0]["store"], tracked_shown[0]["store"])
+                bad.append(f"{pid}: the note says there is no tracked link while the page "
+                           f"carries a tracked {label} row (18 pages did this the night the "
+                           f"JForce links were wired)")
             if shown and not any(_is_tracked(r) for r in shown):
                 cheapest = min(shown, key=lambda r: r["price"])
                 label = STORE_NAMES.get(cheapest["store"], cheapest["store"])
