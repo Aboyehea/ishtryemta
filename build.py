@@ -343,7 +343,12 @@ def validate(data):
                 # price and no verdict rather than borrowing a number we do not
                 # earn on.
                 warnings.append(f"{pid}: no price from a store that pays us")
-            else:
+            elif not any(r.get("store") == "amazon" for r in p["retailers"]):
+                # An Amazon row carries no price by owner rule (2026-12-17):
+                # the page shows the tagged «اطّلع على السعر الحالي على أمازون»
+                # button instead. A product whose only row is Amazon is
+                # therefore complete, not broken - three of them were added on
+                # 2026-12-19 for products the owner picked himself.
                 errors.append(f"{pid}: no price at all")
         if not any(r.get("url") for r in p["retailers"]):
             errors.append(f"{pid}: no retailer URL at all")
@@ -505,6 +510,15 @@ def pageable(p):
     page exists. Amazon stays out (UNVERIFIED_STORES: its prices are never
     shown)."""
     for r in p.get("retailers", []):
+        if r.get("store") == "amazon":
+            # OWNER ORDER 2026-12-19: he picked four Amazon-only products
+            # himself (pencils, a protractor, a name-card holder) to put cheap
+            # items in front of people. Amazon prices are never displayed, so
+            # the page is the tagged link and nothing else - but it is a real
+            # page, not a hidden row.
+            if r.get("url") and f"tag={AMAZON_TAG}" in (r.get("affiliate_url") or ""):
+                return True
+            continue
         if r.get("store") in UNVERIFIED_STORES or r.get("broken") or r.get("unavailable"):
             continue
         if not isinstance(r.get("price"), (int, float)) or r["price"] <= 0:

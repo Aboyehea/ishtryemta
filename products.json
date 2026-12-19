@@ -26796,6 +26796,94 @@
       "spec": "موديل BAG0275",
       "verdict": null,
       "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+    },
+    {
+      "category": "tools",
+      "drop": false,
+      "id": "amazon-faber-castell-pencil-blue",
+      "image": "https://m.media-amazon.com/images/I/51LoQq0gsvL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "last_checked": "2026-12-19",
+      "name": "قلم رصاص فيبر كاستل — أزرق",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.amazon.eg/dp/B07D98CC71?tag=ishtryemta-21",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "read_at": "2026-12-19T21:24:00+02:00",
+          "stale": false,
+          "store": "amazon",
+          "url": "https://www.amazon.eg/dp/B07D98CC71?tag=ishtryemta-21"
+        }
+      ],
+      "spec": "قلم رصاص من فيبر كاستل، لون أزرق",
+      "verdict": null,
+      "verdict_reason": "منتج من أمازون — السعر على أمازون نفسها، مش على الموقع ده."
+    },
+    {
+      "category": "tools",
+      "drop": false,
+      "id": "amazon-yplus-pencil-dot-orange-px-1201",
+      "image": "https://m.media-amazon.com/images/I/41Fv7S+YCpL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "last_checked": "2026-12-19",
+      "name": "قلم رصاص YPLUS DOT — برتقالي، موديل PX-1201",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.amazon.eg/dp/B09DFPW4TM?tag=ishtryemta-21",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "read_at": "2026-12-19T21:24:00+02:00",
+          "stale": false,
+          "store": "amazon",
+          "url": "https://www.amazon.eg/dp/B09DFPW4TM?tag=ishtryemta-21"
+        }
+      ],
+      "spec": "قلم رصاص YPLUS DOT، لون برتقالي، موديل PX-1201",
+      "verdict": null,
+      "verdict_reason": "منتج من أمازون — السعر على أمازون نفسها، مش على الموقع ده."
+    },
+    {
+      "category": "tools",
+      "drop": false,
+      "id": "amazon-prima-queen-1001-protractor",
+      "image": "https://m.media-amazon.com/images/I/61DYURLzzKL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "last_checked": "2026-12-19",
+      "name": "منقلة بريما كوين 1001",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.amazon.eg/dp/B0C2N5VP4N?tag=ishtryemta-21",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "read_at": "2026-12-19T21:24:00+02:00",
+          "stale": false,
+          "store": "amazon",
+          "url": "https://www.amazon.eg/dp/B0C2N5VP4N?tag=ishtryemta-21"
+        }
+      ],
+      "spec": "منقلة مدرسية موديل 1001 من بريما كوين",
+      "verdict": null,
+      "verdict_reason": "منتج من أمازون — السعر على أمازون نفسها، مش على الموقع ده."
+    },
+    {
+      "category": "tools",
+      "drop": false,
+      "id": "amazon-simba-name-card-holder-802",
+      "image": "https://m.media-amazon.com/images/I/41FP9t63yGL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "last_checked": "2026-12-19",
+      "name": "حامل كارت تعريف سيمبا — موديل 802",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.amazon.eg/dp/B0CZ6MW3KS?tag=ishtryemta-21",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "read_at": "2026-12-19T21:24:00+02:00",
+          "stale": false,
+          "store": "amazon",
+          "url": "https://www.amazon.eg/dp/B0CZ6MW3KS?tag=ishtryemta-21"
+        }
+      ],
+      "spec": "حامل كارت تعريف من سيمبا، موديل 802",
+      "verdict": null,
+      "verdict_reason": "منتج من أمازون — السعر على أمازون نفسها، مش على الموقع ده."
     }
   ]
 }
