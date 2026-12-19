@@ -1405,13 +1405,91 @@ async function ga4Summary(env) {
   }
 }
 
+// ---- Cloudflare zone analytics (fallback when GA4 has no viewer grant) ----
+// Reads the zone's own request analytics: page views, estimated unique
+// visitors, and the most requested paths. Needs two Worker secrets:
+//   CF_ANALYTICS_TOKEN   API token with Zone -> Analytics -> Read
+//   CF_ZONE_ID           the zone tag for ishtryemta.com
+// If they are not set the panel says so plainly instead of showing zeros.
+async function cfGql(env, query, variables) {
+  const res = await fetch('https://api.cloudflare.com/client/v4/graphql', {
+    method: 'POST',
+    headers: { 'Authorization': 'Bearer ' + env.CF_ANALYTICS_TOKEN, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ query, variables }),
+  });
+  const j = await res.json().catch(() => ({}));
+  if (!res.ok || (j.errors && j.errors.length)) {
+    throw new Error('cf ' + res.status + ' ' + ((j.errors && j.errors[0] && j.errors[0].message) || ''));
+  }
+  return j.data || {};
+}
+
+function cfDay(ms) { return new Date(ms).toISOString().slice(0, 10); }
+
+async function cfTraffic(env) {
+  if (!env.CF_ANALYTICS_TOKEN || !env.CF_ZONE_ID) return { connected: false, reason: 'cf_not_configured' };
+  const now = Date.now();
+  const today = cfDay(now);
+  const since30 = cfDay(now - 29 * 86400000);
+  const sum = (rows) => rows.reduce((a, d) => ({
+    users: a.users + Number((d.sum && d.sum.uniques) || 0),
+    sessions: a.sessions + Number((d.sum && d.sum.uniques) || 0),
+    views: a.views + Number((d.sum && d.sum.pageViews) || 0),
+  }), { users: 0, sessions: 0, views: 0 });
+  try {
+    const q = 'query($zone:String!,$since:Date!,$until:Date!){ viewer{ zones(filter:{zoneTag:$zone}){ ' +
+      'httpRequests1dGroups(limit:60, filter:{date_geq:$since, date_leq:$until}, orderBy:[date_ASC]){ dimensions{date} sum{requests pageViews uniques} } } } }';
+    const data = await cfGql(env, q, { zone: env.CF_ZONE_ID, since: since30, until: today });
+    const zone = (data.viewer && data.viewer.zones && data.viewer.zones[0]) || {};
+    const days = zone.httpRequests1dGroups || [];
+    if (!days.length) return { connected: false, reason: 'cf_no_data' };
+    const pick = (from) => days.filter((d) => d.dimensions.date >= from);
+    const out = {
+      connected: true,
+      source: 'cloudflare',
+      ranges: {
+        today: sum(days.filter((d) => d.dimensions.date === today)),
+        yesterday: sum(days.filter((d) => d.dimensions.date === cfDay(now - 86400000))),
+        d7: sum(pick(cfDay(now - 6 * 86400000))),
+        d30: sum(days),
+      },
+      sources: [],
+      devices: [],
+      events: [],
+      pages: [],
+    };
+    try {
+      const pq = 'query($zone:String!,$since:Time!,$until:Time!){ viewer{ zones(filter:{zoneTag:$zone}){ ' +
+        'httpRequestsAdaptiveGroups(limit:12, filter:{datetime_geq:$since, datetime_lt:$until}, orderBy:[count_DESC]){ dimensions{clientRequestPath} count } } } }';
+      const pd = await cfGql(env, pq, {
+        zone: env.CF_ZONE_ID,
+        since: new Date(now - 30 * 86400000).toISOString(),
+        until: new Date(now).toISOString(),
+      });
+      const z2 = (pd.viewer && pd.viewer.zones && pd.viewer.zones[0]) || {};
+      out.pages = (z2.httpRequestsAdaptiveGroups || []).map((r) => ({
+        path: r.dimensions.clientRequestPath, views: Number(r.count) || 0, users: 0,
+      }));
+    } catch (e) { out.pages = []; }
+    return out;
+  } catch (e) {
+    return { connected: false, reason: 'cf_error', detail: String((e && e.message) || e) };
+  }
+}
+
 async function adminData(request, env, ctx) {
   const claims = await adminVerify(env, request);
   if (!claims) return adminJson(request, { error: 'unauthorized' }, 401);
   const out = { ok: true, email: claims.sub, now: new Date().toISOString() };
 
-  // Analytics (GA4). Honest about not being connected rather than showing 0s.
+  // Analytics. GA4 first (needs the viewer grant); if that is not connected,
+  // fall back to the zone's own Cloudflare numbers. Honest when neither works.
   out.traffic = await ga4Summary(env);
+  if (!out.traffic.connected) {
+    const ga4reason = out.traffic.reason || 'not_connected';
+    const cf = await cfTraffic(env);
+    out.traffic = cf.connected ? cf : { connected: false, reason: cf.reason, ga4: ga4reason };
+  }
 
   // Activity log, newest first.
   out.activity = [];

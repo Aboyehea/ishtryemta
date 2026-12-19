@@ -495,7 +495,7 @@ tr.clickable:hover{background:#f4f8ff}
     var t = (state.data || {}).traffic || {};
     if (!t.connected) {
       $("traffic-body").innerHTML = '<div class="notice"><b>الزيارات مش موصولة</b>' +
-        'عشان اللوحة تعرض الزوار ومن فين جايين، لازم إذن قراءة على Google Analytics بتاع الموقع. لحد ما يتظبط، القسم ده فاضي.</div>';
+        'اللوحة محتاجة إذن قراءة واحد على تحليلات الموقع، وبعدها الأرقام تظهر هنا لوحدها من غير أي خطوة تانية.</div>';
       return;
     }
     var r = t.ranges || {};
@@ -505,12 +505,16 @@ tr.clickable:hover{background:#f4f8ff}
       card("٣٠ يوم", nf((r.d30 || {}).users), "زائر") +
       "</div>";
 
-    html += '<h2 class="section-title">من فين بيجو</h2>' + barTable(t.sources, "المصدر", "زيارة", "sessions");
-    html += '<h2 class="section-title">الأجهزة</h2>' + barTable(t.devices, "الجهاز", "زيارة", "sessions");
+    if (t.source === "cloudflare") {
+      html += '<p class="muted small">الأرقام دي من Cloudflare: مشاهدات الصفحات والزوار التقديريين. المصادر والأجهزة والكليكات الخارجية بتيجي من Google Analytics.</p>';
+    } else {
+      html += '<h2 class="section-title">من فين بيجو</h2>' + barTable(t.sources, "المصدر", "زيارة", "sessions");
+      html += '<h2 class="section-title">الأجهزة</h2>' + barTable(t.devices, "الجهاز", "زيارة", "sessions");
+    }
     if (t.pages && t.pages.length) {
       html += '<h2 class="section-title">أكتر الصفحات</h2><div class="table-wrap"><table><thead><tr><th>الصفحة</th><th>مشاهدات</th><th>زوار</th></tr></thead><tbody>';
       t.pages.forEach(function (p) {
-        html += "<tr><td>" + esc(p.path) + "</td><td class='num'>" + nf(p.views) + "</td><td class='num'>" + nf(p.users) + "</td></tr>";
+        html += "<tr><td>" + esc(p.path) + "</td><td class='num'>" + nf(p.views) + "</td><td class='num'>" + (p.users ? nf(p.users) : "-") + "</td></tr>";
       });
       html += "</tbody></table></div>";
     }
