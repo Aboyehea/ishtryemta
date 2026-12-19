@@ -1903,7 +1903,7 @@ async function jumiaWarmPass(env, limit) {
     const d = r.diag || {};
     if (r.status === 403 || r.status === 429 || r.status === 503 || d.challenge) { challenged = true; break; }
     if (!r.ok) continue;
-    const trackedRows = trackedOnly(r.results);
+    const trackedRows = trackedOnlyResults(r.results);
     const parsed = d.parsed || 0;
     cards += parsed;
     tracked += trackedRows.length;
@@ -1934,7 +1934,7 @@ async function jumiaWarmPass(env, limit) {
 async function jumiaRefresh(env, nq, q, deepMap) {
   try {
     const r = await searchJumia(q, false, deepMap);
-    const t = trackedOnly(r.results);
+    const t = trackedOnlyResults(r.results);
     if (t.length) await jumiaPut(env, nq, t);
   } catch { /* background refresh is best effort */ }
 }
@@ -2572,7 +2572,11 @@ export default {
         const tok = u.searchParams.get('token') || '';
         const sameOrigin = /^https?:\/\/(ishtryemta\.com|www\.ishtryemta\.com|ishtryemta\.pages\.dev|[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev)/i.test(origin);
         if (!sameOrigin && !(env.NOTIFY_TOKEN && tok === env.NOTIFY_TOKEN)) return json({ error: 'forbidden' }, 403);
-        return json({ run: await jumiaWarmPass(env, parseInt(u.searchParams.get('n') || '6', 10) || 6) });
+        try {
+          return json({ run: await jumiaWarmPass(env, parseInt(u.searchParams.get('n') || '6', 10) || 6) });
+        } catch (e) {
+          return json({ error: 'pass_failed', detail: String((e && e.message) || e).slice(0, 200) }, 500);
+        }
       }
       const [state, last, stats] = await Promise.all([
         env.PUSH_SUBS.get('wr:jstate', 'json').catch(() => null),
