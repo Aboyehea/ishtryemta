@@ -1,191 +1,198 @@
 [
-  {
-    "productId": "samsung-tv-43",
-    "store": "noon",
-    "price": 15050,
-    "read_at": "2026-12-19T18:10:00+02:00",
-    "url": "https://www.noon.com/egypt-en/43-inch-smart-tv-fhd-ua43f6000-hdr-ots-lite-sound-wifi-60hz-tizen-os-adaptive-sound-knox-security-model-2025-ua43f6000f-ua43f6000fuxsa-black/N70166003V/p/?o=cc619f882866308b"
-  },
-  {
-    "productId": "anker-soundcore-r50i",
-    "store": "noon",
-    "price": 798.75,
-    "read_at": "2026-12-19T18:41:00+02:00",
-    "url": "https://www.noon.com/egypt-en/r50i-true-wireless-earbuds-10mm-drivers-with-big-bass-30h-playtime-ipx5-water-resistant-ai-clear-calls-with-2-mics-22-preset-eqs-via-app-black/N53409767A/p/?o=ceefd524f9606d4e"
-  },
-  {
-    "productId": "sony-dualsense-ps5-white",
-    "store": "noon",
-    "price": 3870,
-    "read_at": "2026-12-19T18:44:00+02:00",
-    "url": "https://www.noon.com/egypt-en/dualsense-wireless-controller-for-playstation-5-white/N40633049A/p/?o=ae1603b6a8de4f9e"
-  },
-  {
-    "productId": "microsoft-xbox-wireless-controller-carbon-black",
-    "store": "noon",
-    "price": 3924.8,
-    "read_at": "2026-12-19T18:44:00+02:00",
-    "url": "https://www.noon.com/egypt-en/xbox-wireless-controller-carbon-black-compatible-with-xbox-series-x-s-xbox-one-windows-pc-android-ios-carbon-black/N40754691A/p/"
-  },
-  {
-    "productId": "infinix-note-50s",
-    "store": "noon",
-    "price": 20444,
-    "read_at": "2026-12-19T19:19:00+02:00",
-    "url": "https://www.noon.com/egypt-en/note-50-s-dual-sim-titanium-grey-8gb-ram-256gb-5g-middle-east-version/N70166624V/p/?o=ffeaed2b0512a9dd"
-  },
-  {
-    "productId": "realme-c75",
-    "store": "noon",
-    "price": 14938,
-    "read_at": "2026-12-19T19:19:00+02:00",
-    "url": "https://www.noon.com/egypt-en/c75-dual-sim-storm-black-8gb-256gb-4g-middle-east-version/N70136361V/p/?o=eb766a2ec6da91da"
-  },
-  {
-    "productId": "black-decker-airfryer-af350-b5",
-    "store": "noon",
-    "price": 3989,
-    "read_at": "2026-12-19T19:30:00+02:00",
-    "url": "https://www.noon.com/egypt-en/xl-air-fryer-with-1-3kg-anti-stick-with-rapid-air-convection-technology-suitable-for-3-5-people-4-5-l-1500-w-af350-b5-black/N41216984A/p/"
-  },
-  {
-    "productId": "haier-43-h43s80gfx",
-    "store": "noon",
-    "price": 12998,
-    "read_at": "2026-12-19T19:54:00+02:00",
-    "url": "https://www.noon.com/egypt-en/43-inch-full-hd-smart-google-tv-with-wide-color-gamut-hdr10-chromecast-bluetooth-5-1-built-in-satellite-receiver-h43s80gfx-black/N70379490V/p/?o=dceed6879e2f2dae"
-  },
-  {
-    "productId": "samsung-50-u8000h",
-    "store": "noon",
-    "price": 18818.35,
-    "read_at": "2026-12-19T19:55:00+02:00",
-    "url": "https://www.noon.com/egypt-en/50-inch-crystal-uhd-4k-smart-tv-vision-ai-hdr10-crystal-processor-4k-motion-xcelerator-tizen-os-2026-ua50u8000huxeg-ua50u8000huxeg-black/N70369505V/p/"
-  },
-  {
-    "productId": "asus-vivobook-15-x1504ma-bq853w",
-    "store": "noon",
-    "price": 30499,
-    "read_at": "2026-12-19T20:02:00+02:00",
-    "url": "https://www.noon.com/egypt-en/laptop-asus-vivobook-x1504ma-bq853w-core-3-304-ram-8gb-hd-512gb-ssd-intel-graphics-15-6-fhd-1920x1080-wide-view-chiclet-keyboard-with-num-key-win-90nb17i2-m00h70-cool-silver/N70431713V/p/?o=f80393da120982ed"
-  },
-  {
-    "productId": "asus-vivobook-15-x1504va-bq4615w",
-    "store": "noon",
-    "price": 33499,
-    "read_at": "2026-12-19T20:03:00+02:00",
-    "url": "https://www.noon.com/egypt-en/vivobook-15-x1504va-bq4615w-laptop-with-15-6-inch-display-core-5-120u-processor-8gb-ram-512gb-ssd-intel-graphics-windows-11-english-arabic-cool-silver/N70386351V/p/"
-  },
-  {
-    "productId": "logitech-g502-hero",
-    "store": "noon",
-    "price": 1829.74,
-    "read_at": "2026-12-19T20:26:00+02:00",
-    "url": "https://www.noon.com/egypt-en/g502-hero-high-performance-wired-gaming-mouse-hero-25k-sensor-25-600-dpi-rgb-adjustable-weights-11-programmable-buttons-on-board-memory-pc-and-mac/N21961435A/p/?o=aecd45b816be2e3f"
-  },
-  {
-    "productId": "jbl-go-4",
-    "store": "noon",
-    "price": 1850,
-    "read_at": "2026-12-19T20:28:00+02:00",
-    "url": "https://www.noon.com/egypt-en/go4-portable-waterproof-speaker-black/N70056564V/p/"
-  },
-  {
-    "productId": "casio-w-218h-4bvdf",
-    "store": "noon",
-    "price": 1472,
-    "read_at": "2026-12-19T21:06:00+02:00",
-    "url": "https://www.noon.com/egypt-en/men-resin-digital-wrist-watch-w-218h-4bvdf/N40717826A/p/?o=e50b2f401ce15c8e"
-  },
-  {
-    "productId": "cerave-blemish-control-cleanser-236ml",
-    "store": "noon",
-    "price": 692.2,
-    "read_at": "2026-12-19T21:16:00+02:00",
-    "url": "https://www.noon.com/egypt-en/blemish-control-cleanser-for-acne-skin-and-blemish-prone-skin-236ml/N53417489A/p/?o=ada0a09cd7aadc6e"
-  },
-  {
-    "productId": "cerave-hydrating-cleanser-473ml",
-    "store": "noon",
-    "price": 949.4,
-    "read_at": "2026-12-19T21:17:00+02:00",
-    "url": "https://www.noon.com/egypt-en/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-clear-473ml/N47570895A/p/"
-  },
-  {
-    "productId": "cerave-moisturizing-lotion-473ml",
-    "store": "noon",
-    "price": 1018.45,
-    "read_at": "2026-12-19T21:26:00+02:00",
-    "url": "https://www.noon.com/egypt-en/moisturising-lotion-473ml/N51083231A/p/"
-  },
-  {
-    "productId": "joyroom-qp192-star-power-bank-20000mah",
-    "store": "noon",
-    "price": 884.8,
-    "read_at": "2026-12-19T22:03:00+02:00",
-    "url": "https://www.noon.com/egypt-en/jr-qp192-star-series-mini-power-bank-20000mah-22-5w-max-super-fast-charging-digital-display-compact-lightweight-dual-usb-c-in-out-usb-a-black/N70357331V/p/"
-  },
-  {
-    "productId": "samsung-galaxy-a56-5g-8gb-256gb-graphite",
-    "store": "noon",
-    "price": 25650,
-    "read_at": "2026-12-19T22:11:00+02:00",
-    "url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ram-256gb-middle-east-version/N70158930V/p/"
-  },
-  {
-    "productId": "redmi-a7-4g-3gb-64gb-black",
-    "store": "noon",
-    "price": 7637.7,
-    "read_at": "2026-12-19T22:20:00+02:00",
-    "url": "https://www.noon.com/egypt-en/redmi-a7-dual-sim-black-3gb-ram-64gb-4g-middle-east-version/N70399962V/p/"
-  },
-  {
-    "productId": "redmi-a7-pro-4g-4gb-128gb-black",
-    "store": "noon",
-    "price": 9576.4,
-    "read_at": "2026-12-19T22:20:00+02:00",
-    "url": "https://www.noon.com/egypt-en/redmi-a7-pro-black-4gb-ram-128gb-rom-4g-global-version/N70312066V/p/"
-  },
-  {
-    "productId": "redmi-15c-4g-8gb-256gb-blue",
-    "store": "noon",
-    "price": 12932.1,
-    "read_at": "2026-12-19T22:20:00+02:00",
-    "url": "https://www.noon.com/egypt-en/redmi-15c-dual-sim-moonlight-blue-8gb-ram-256gb-4g-middle-east-version/N70210287V/p/"
-  },
-  {
-    "productId": "iphone-17-5g-256gb-green-nano-esim",
-    "store": "noon",
-    "price": 71030.25,
-    "read_at": "2026-12-19T22:29:00+02:00",
-    "url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-sage-5g-with-facetime-international-version/N70211552V/p/"
-  },
-  {
-    "productId": "iphone-17-5g-256gb-white-nano-esim",
-    "store": "noon",
-    "price": 71030.25,
-    "read_at": "2026-12-19T22:37:00+02:00",
-    "url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-white-5g-with-facetime-international-version/N70211556V/p/"
-  },
-  {
-    "productId": "iphone-17-pro-max-5g-256gb-blue-nano-esim",
-    "store": "noon",
-    "price": 97666.65,
-    "read_at": "2026-12-19T22:37:00+02:00",
-    "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-deep-blue-5g-with-facetime-international-version/N70211580V/p/"
-  },
-  {
-    "productId": "iphone-17-pro-max-5g-256gb-silver-nano-esim",
-    "store": "noon",
-    "price": 101444.25,
-    "read_at": "2026-12-19T22:47:00+02:00",
-    "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-silver-5g-with-facetime-international-version/N70211578V/p/"
-  },
-  {
-    "productId": "oppo-a6x-4g-4gb-128gb-purple",
-    "store": "noon",
-    "price": 11995,
-    "read_at": "2026-12-19T22:47:00+02:00",
-    "url": "https://www.noon.com/egypt-en/a6x-dual-sim-4g-plum-purple-4gb-ram-128gb-middle-east-version/N70267680V/p/"
-  }
+ {
+  "productId": "samsung-tv-43",
+  "store": "noon",
+  "price": 15050,
+  "read_at": "2026-12-19T18:10:00+02:00",
+  "url": "https://www.noon.com/egypt-en/43-inch-smart-tv-fhd-ua43f6000-hdr-ots-lite-sound-wifi-60hz-tizen-os-adaptive-sound-knox-security-model-2025-ua43f6000f-ua43f6000fuxsa-black/N70166003V/p/?o=cc619f882866308b"
+ },
+ {
+  "productId": "anker-soundcore-r50i",
+  "store": "noon",
+  "price": 798.75,
+  "read_at": "2026-12-19T18:41:00+02:00",
+  "url": "https://www.noon.com/egypt-en/r50i-true-wireless-earbuds-10mm-drivers-with-big-bass-30h-playtime-ipx5-water-resistant-ai-clear-calls-with-2-mics-22-preset-eqs-via-app-black/N53409767A/p/?o=ceefd524f9606d4e"
+ },
+ {
+  "productId": "sony-dualsense-ps5-white",
+  "store": "noon",
+  "price": 3870,
+  "read_at": "2026-12-19T18:44:00+02:00",
+  "url": "https://www.noon.com/egypt-en/dualsense-wireless-controller-for-playstation-5-white/N40633049A/p/?o=ae1603b6a8de4f9e"
+ },
+ {
+  "productId": "microsoft-xbox-wireless-controller-carbon-black",
+  "store": "noon",
+  "price": 3924.8,
+  "read_at": "2026-12-19T18:44:00+02:00",
+  "url": "https://www.noon.com/egypt-en/xbox-wireless-controller-carbon-black-compatible-with-xbox-series-x-s-xbox-one-windows-pc-android-ios-carbon-black/N40754691A/p/"
+ },
+ {
+  "productId": "infinix-note-50s",
+  "store": "noon",
+  "price": 20444,
+  "read_at": "2026-12-19T19:19:00+02:00",
+  "url": "https://www.noon.com/egypt-en/note-50-s-dual-sim-titanium-grey-8gb-ram-256gb-5g-middle-east-version/N70166624V/p/?o=ffeaed2b0512a9dd"
+ },
+ {
+  "productId": "realme-c75",
+  "store": "noon",
+  "price": 14938,
+  "read_at": "2026-12-19T19:19:00+02:00",
+  "url": "https://www.noon.com/egypt-en/c75-dual-sim-storm-black-8gb-256gb-4g-middle-east-version/N70136361V/p/?o=eb766a2ec6da91da"
+ },
+ {
+  "productId": "black-decker-airfryer-af350-b5",
+  "store": "noon",
+  "price": 3989,
+  "read_at": "2026-12-19T19:30:00+02:00",
+  "url": "https://www.noon.com/egypt-en/xl-air-fryer-with-1-3kg-anti-stick-with-rapid-air-convection-technology-suitable-for-3-5-people-4-5-l-1500-w-af350-b5-black/N41216984A/p/"
+ },
+ {
+  "productId": "haier-43-h43s80gfx",
+  "store": "noon",
+  "price": 12998,
+  "read_at": "2026-12-19T19:54:00+02:00",
+  "url": "https://www.noon.com/egypt-en/43-inch-full-hd-smart-google-tv-with-wide-color-gamut-hdr10-chromecast-bluetooth-5-1-built-in-satellite-receiver-h43s80gfx-black/N70379490V/p/?o=dceed6879e2f2dae"
+ },
+ {
+  "productId": "samsung-50-u8000h",
+  "store": "noon",
+  "price": 18818.35,
+  "read_at": "2026-12-19T19:55:00+02:00",
+  "url": "https://www.noon.com/egypt-en/50-inch-crystal-uhd-4k-smart-tv-vision-ai-hdr10-crystal-processor-4k-motion-xcelerator-tizen-os-2026-ua50u8000huxeg-ua50u8000huxeg-black/N70369505V/p/"
+ },
+ {
+  "productId": "asus-vivobook-15-x1504ma-bq853w",
+  "store": "noon",
+  "price": 30499,
+  "read_at": "2026-12-19T20:02:00+02:00",
+  "url": "https://www.noon.com/egypt-en/laptop-asus-vivobook-x1504ma-bq853w-core-3-304-ram-8gb-hd-512gb-ssd-intel-graphics-15-6-fhd-1920x1080-wide-view-chiclet-keyboard-with-num-key-win-90nb17i2-m00h70-cool-silver/N70431713V/p/?o=f80393da120982ed"
+ },
+ {
+  "productId": "asus-vivobook-15-x1504va-bq4615w",
+  "store": "noon",
+  "price": 33499,
+  "read_at": "2026-12-19T20:03:00+02:00",
+  "url": "https://www.noon.com/egypt-en/vivobook-15-x1504va-bq4615w-laptop-with-15-6-inch-display-core-5-120u-processor-8gb-ram-512gb-ssd-intel-graphics-windows-11-english-arabic-cool-silver/N70386351V/p/"
+ },
+ {
+  "productId": "logitech-g502-hero",
+  "store": "noon",
+  "price": 1829.74,
+  "read_at": "2026-12-19T20:26:00+02:00",
+  "url": "https://www.noon.com/egypt-en/g502-hero-high-performance-wired-gaming-mouse-hero-25k-sensor-25-600-dpi-rgb-adjustable-weights-11-programmable-buttons-on-board-memory-pc-and-mac/N21961435A/p/?o=aecd45b816be2e3f"
+ },
+ {
+  "productId": "jbl-go-4",
+  "store": "noon",
+  "price": 1850,
+  "read_at": "2026-12-19T20:28:00+02:00",
+  "url": "https://www.noon.com/egypt-en/go4-portable-waterproof-speaker-black/N70056564V/p/"
+ },
+ {
+  "productId": "casio-w-218h-4bvdf",
+  "store": "noon",
+  "price": 1472,
+  "read_at": "2026-12-19T21:06:00+02:00",
+  "url": "https://www.noon.com/egypt-en/men-resin-digital-wrist-watch-w-218h-4bvdf/N40717826A/p/?o=e50b2f401ce15c8e"
+ },
+ {
+  "productId": "cerave-blemish-control-cleanser-236ml",
+  "store": "noon",
+  "price": 692.2,
+  "read_at": "2026-12-19T21:16:00+02:00",
+  "url": "https://www.noon.com/egypt-en/blemish-control-cleanser-for-acne-skin-and-blemish-prone-skin-236ml/N53417489A/p/?o=ada0a09cd7aadc6e"
+ },
+ {
+  "productId": "cerave-hydrating-cleanser-473ml",
+  "store": "noon",
+  "price": 949.4,
+  "read_at": "2026-12-19T21:17:00+02:00",
+  "url": "https://www.noon.com/egypt-en/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-clear-473ml/N47570895A/p/"
+ },
+ {
+  "productId": "cerave-moisturizing-lotion-473ml",
+  "store": "noon",
+  "price": 1018.45,
+  "read_at": "2026-12-19T21:26:00+02:00",
+  "url": "https://www.noon.com/egypt-en/moisturising-lotion-473ml/N51083231A/p/"
+ },
+ {
+  "productId": "joyroom-qp192-star-power-bank-20000mah",
+  "store": "noon",
+  "price": 884.8,
+  "read_at": "2026-12-19T22:03:00+02:00",
+  "url": "https://www.noon.com/egypt-en/jr-qp192-star-series-mini-power-bank-20000mah-22-5w-max-super-fast-charging-digital-display-compact-lightweight-dual-usb-c-in-out-usb-a-black/N70357331V/p/"
+ },
+ {
+  "productId": "samsung-galaxy-a56-5g-8gb-256gb-graphite",
+  "store": "noon",
+  "price": 25650,
+  "read_at": "2026-12-19T22:11:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ram-256gb-middle-east-version/N70158930V/p/"
+ },
+ {
+  "productId": "redmi-a7-4g-3gb-64gb-black",
+  "store": "noon",
+  "price": 7637.7,
+  "read_at": "2026-12-19T22:20:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-a7-dual-sim-black-3gb-ram-64gb-4g-middle-east-version/N70399962V/p/"
+ },
+ {
+  "productId": "redmi-a7-pro-4g-4gb-128gb-black",
+  "store": "noon",
+  "price": 9576.4,
+  "read_at": "2026-12-19T22:20:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-a7-pro-black-4gb-ram-128gb-rom-4g-global-version/N70312066V/p/"
+ },
+ {
+  "productId": "redmi-15c-4g-8gb-256gb-blue",
+  "store": "noon",
+  "price": 12932.1,
+  "read_at": "2026-12-19T22:20:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-15c-dual-sim-moonlight-blue-8gb-ram-256gb-4g-middle-east-version/N70210287V/p/"
+ },
+ {
+  "productId": "iphone-17-5g-256gb-green-nano-esim",
+  "store": "noon",
+  "price": 71030.25,
+  "read_at": "2026-12-19T22:29:00+02:00",
+  "url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-sage-5g-with-facetime-international-version/N70211552V/p/"
+ },
+ {
+  "productId": "iphone-17-5g-256gb-white-nano-esim",
+  "store": "noon",
+  "price": 71030.25,
+  "read_at": "2026-12-19T22:37:00+02:00",
+  "url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-white-5g-with-facetime-international-version/N70211556V/p/"
+ },
+ {
+  "productId": "iphone-17-pro-max-5g-256gb-blue-nano-esim",
+  "store": "noon",
+  "price": 97666.65,
+  "read_at": "2026-12-19T22:37:00+02:00",
+  "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-deep-blue-5g-with-facetime-international-version/N70211580V/p/"
+ },
+ {
+  "productId": "iphone-17-pro-max-5g-256gb-silver-nano-esim",
+  "store": "noon",
+  "price": 101444.25,
+  "read_at": "2026-12-19T22:47:00+02:00",
+  "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-silver-5g-with-facetime-international-version/N70211578V/p/"
+ },
+ {
+  "productId": "oppo-a6x-4g-4gb-128gb-purple",
+  "store": "noon",
+  "price": 11995,
+  "read_at": "2026-12-19T22:47:00+02:00",
+  "url": "https://www.noon.com/egypt-en/a6x-dual-sim-4g-plum-purple-4gb-ram-128gb-middle-east-version/N70267680V/p/"
+ },
+ {
+  "productId": "realme-c100i-4g-4gb-128gb-purple",
+  "store": "noon",
+  "price": 10275,
+  "read_at": "2026-12-19T23:02:00+02:00",
+  "url": "https://www.noon.com/egypt-en/c100i-dual-sim-4gb-ram-128gb-dawn-purple-4g-middle-east-version/N70405461V/p/"
+ }
 ]
