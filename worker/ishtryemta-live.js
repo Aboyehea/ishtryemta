@@ -1819,30 +1819,41 @@ export default {
       let noonCache = null;
       if (!noonResults.length && env.PUSH_SUBS) {
         try {
-          const norm = (x) => normArW(x);
-          const nq = norm(q);
-          let entry = await env.PUSH_SUBS.get('noonwarm:' + nq.slice(0, 100), 'json');
-          if (!entry || !entry.results || !entry.results.length) {
-            const listed = await env.PUSH_SUBS.list({ prefix: 'noonwarm:', limit: 100 });
-            const qTokens = new Set(nq.split(' '));
-            let bestKey = null;
-            let bestScore = 0;
-            for (const k of listed.keys) {
-              const wq = k.name.slice('noonwarm:'.length);
-              const wTokens = wq.split(' ');
-              const subset = wTokens.every((t) => qTokens.has(t));
-              const superset = [...qTokens].every((t) => wTokens.includes(t));
-              const score = subset ? wTokens.length * 2 : (superset ? wTokens.length : 0);
-              if (score > bestScore) { bestScore = score; bestKey = k.name; }
+          /* The warmer stores Noon results under the queries it was given -
+             English brands and Arabic category words. Look the raw query up
+             first, then each alias variant, so «ايفون» reaches the «iphone»
+             entry instead of coming back empty while Noon is 520. */
+          const seenQ = [];
+          for (const cand of [q].concat(variants)) {
+            const nq = normArW(cand);
+            if (!nq || seenQ.indexOf(nq) >= 0) continue;
+            seenQ.push(nq);
+            let entry = await env.PUSH_SUBS.get('noonwarm:' + nq.slice(0, 100), 'json');
+            if (!entry || !entry.results || !entry.results.length) {
+              const listed = await env.PUSH_SUBS.list({ prefix: 'noonwarm:', limit: 100 });
+              const qTokens = new Set(nq.split(' '));
+              let bestKey = null;
+              let bestScore = 0;
+              for (const k of listed.keys) {
+                /* Normalise the stored key too: the warmer writes «ثلاجة»,
+                   the shopper types «تلاجة», and the two must still meet. */
+                const wq = normArW(k.name.slice('noonwarm:'.length));
+                const wTokens = wq.split(' ');
+                const subset = wTokens.every((t) => qTokens.has(t));
+                const superset = [...qTokens].every((t) => wTokens.includes(t));
+                const score = subset ? wTokens.length * 2 : (superset ? wTokens.length : 0);
+                if (score > bestScore) { bestScore = score; bestKey = k.name; }
+              }
+              if (bestKey) entry = await env.PUSH_SUBS.get(bestKey, 'json');
             }
-            if (bestKey) entry = await env.PUSH_SUBS.get(bestKey, 'json');
-          }
-          const ageMs = entry && entry.at ? Date.now() - Date.parse(entry.at) : Infinity;
-          if (entry && entry.results && ageMs < 4.5 * 3600000) {
-            const cachedNoon = trackedOnly(entry.results);
-            if (cachedNoon.length) {
-              noonResults = cachedNoon;
-              noonCache = { cached: true, cached_at: entry.at, query: entry.query || null };
+            const ageMs = entry && entry.at ? Date.now() - Date.parse(entry.at) : Infinity;
+            if (entry && entry.results && ageMs < 4.5 * 3600000) {
+              const cachedNoon = trackedOnly(entry.results);
+              if (cachedNoon.length) {
+                noonResults = cachedNoon;
+                noonCache = { cached: true, cached_at: entry.at, query: entry.query || null, warm_key: nq };
+                break;
+              }
             }
           }
         } catch { /* warm-cache read must never break search */ }
