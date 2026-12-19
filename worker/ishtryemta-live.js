@@ -1639,6 +1639,283 @@ async function handleAdmin(request, env, ctx, u) {
 }
 // =================== END ADMIN PANEL ===================
 
+// ===================== PARTNER PORTAL AUTH + PASSWORD RESET (2026-12-19) =====
+// Partner accounts live in KV (PUSH_SUBS), one record per email:
+//   partner:acct:<sha256(email)>  {email, slug, name, pass_salt, pass_hash,
+//                                  iter, created_at, updated_at}
+// Passwords use the same PBKDF2-SHA256 hashing as registration/admin
+// (pbkdf2Hex), per-account random salt, never stored or logged in plain text.
+// There is deliberately NO public registration endpoint: accounts are created
+// by the owner/Instinct, who write the same record shape.
+//
+// Reset flow (brief 20261219-144000 / 145000 / 145500):
+//   POST /partner/password-reset/request {email}
+//   POST /partner/password-reset/confirm {email, code, new_password}
+//   POST /partner/login {email, password}   GET /partner/me (Bearer token)
+// Rules: the request reply is byte-identical whether the email is registered
+// or not (same status, same body, padded to the same minimum time); the code
+// is 6 digits, lives 10 minutes, is single-use, and is attempt-limited per
+// email and per IP; only its SHA-256 hash is stored. Mail goes out through
+// the Resend HTTPS API from no-reply@ishtryemta.com, key in the worker secret
+// RESEND_API_KEY (never in code, never in the comms channel). If the key is
+// missing or the send fails, the partner sees a plain visible failure —
+// «مش قادرين نبعت الإيميل دلوقتي، جرّب تاني» — never a fake success and
+// never a silent spinner. The missing-key check runs BEFORE the account
+// lookup, so that failure reply is identical for registered and
+// unregistered emails too.
+
+const PARTNER_ITER = 10000;
+const PARTNER_CODE_TTL_SEC = 600;
+const PARTNER_CODE_MAX_ATTEMPTS = 5;
+const PARTNER_RESET_PER_EMAIL_HOUR = 3;
+const PARTNER_RESET_PER_IP_HOUR = 10;
+const PARTNER_LOGIN_MAX_FAILS = 8;
+const PARTNER_SEND_FAIL_MSG = 'مش قادرين نبعت الإيميل دلوقتي، جرّب تاني';
+const PARTNER_RESET_OK_MSG = 'لو الإيميل مسجل عندنا، هيوصلك كود على الإيميل خلال دقايق.';
+
+function partnerJson(request, data, status = 200) {
+  return adminJson(request, data, status);
+}
+
+async function sha256Hex(str) {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
+  return bytesToHex(buf);
+}
+
+function partnerNormEmail(v) {
+  return String(v || '').trim().toLowerCase();
+}
+
+function partnerEmailOk(email) {
+  return email.length >= 3 && email.length <= 254 && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+}
+
+async function partnerAcctKey(email) {
+  return 'partner:acct:' + (await sha256Hex(email));
+}
+
+// Fixed-window counter in KV. Returns true when the limit is exceeded.
+async function partnerRateHit(env, key, limit, windowSec) {
+  if (!env.PUSH_SUBS) return false;
+  try {
+    const cur = await env.PUSH_SUBS.get(key, 'json');
+    const now = Math.floor(Date.now() / 1000);
+    if (!cur || !cur.exp || cur.exp <= now) {
+      await env.PUSH_SUBS.put(key, JSON.stringify({ count: 1, exp: now + windowSec }), { expirationTtl: windowSec });
+      return false;
+    }
+    if (cur.count >= limit) return true;
+    await env.PUSH_SUBS.put(key, JSON.stringify({ count: cur.count + 1, exp: cur.exp }), { expirationTtl: Math.max(60, cur.exp - now) });
+    return false;
+  } catch (e) {
+    return false; // a KV hiccup must not lock every partner out
+  }
+}
+
+async function partnerPad(startMs, minMs) {
+  const left = minMs - (Date.now() - startMs);
+  if (left > 0) await new Promise((r) => setTimeout(r, left));
+}
+
+function partnerRandomCode() {
+  const buf = new Uint32Array(1);
+  do { crypto.getRandomValues(buf); } while (buf[0] >= 4294000000);
+  return String(buf[0] % 1000000).padStart(6, '0');
+}
+
+function partnerRandomSaltHex() {
+  const buf = new Uint8Array(16);
+  crypto.getRandomValues(buf);
+  return bytesToHex(buf);
+}
+
+// Sends the reset code via Resend. Returns true only on a 2xx from the API.
+async function partnerSendCode(env, email, code) {
+  if (!env.RESEND_API_KEY) return false;
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 8000);
+  try {
+    const res = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      signal: ctrl.signal,
+      headers: {
+        'Authorization': 'Bearer ' + env.RESEND_API_KEY,
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        from: 'اشتري إمتى <no-reply@ishtryemta.com>',
+        to: [email],
+        subject: 'كود استرجاع باسورد حساب الشريك — اشتري إمتى',
+        text: 'كود استرجاع الباسورد بتاعك هو: ' + code + '\nالكود صالح لمدة 10 دقايق وبيستخدم مرة واحدة بس.\nلو ما طلبتش الكود ده، تجاهل الإيميل وباسوردك زي ما هو.',
+        html: '<div dir="rtl" style="font-family:sans-serif;line-height:1.8">'
+          + '<p>كود استرجاع الباسورد بتاعك هو:</p>'
+          + '<p style="font-size:28px;font-weight:900;letter-spacing:4px" dir="ltr">' + code + '</p>'
+          + '<p>الكود صالح لمدة 10 دقايق وبيستخدم مرة واحدة بس.<br>'
+          + 'لو ما طلبتش الكود ده، تجاهل الإيميل وباسوردك زي ما هو.</p></div>',
+      }),
+    });
+    return res.status >= 200 && res.status < 300;
+  } catch (e) {
+    return false;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function handlePartner(request, env, ctx, u) {
+  const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
+  if (request.method === 'OPTIONS') return new Response(null, { headers: adminCors(request) });
+  if (!env.PUSH_SUBS) return partnerJson(request, { error: 'kv_not_bound', message: PARTNER_SEND_FAIL_MSG }, 503);
+
+  let body = null;
+  if (request.method === 'POST') {
+    try { body = await request.json(); } catch (e) { body = null; }
+  }
+
+  // ---- POST /partner/password-reset/request ----
+  if (u.pathname === '/partner/password-reset/request' && request.method === 'POST') {
+    const start = Date.now();
+    const email = partnerNormEmail(body && body.email);
+    if (!partnerEmailOk(email)) {
+      return partnerJson(request, { error: 'bad_email', message: 'اكتب إيميل صحيح.' }, 400);
+    }
+    const emailHash = await sha256Hex(email);
+    const ipHash = await sha256Hex(ip);
+    const limited =
+      (await partnerRateHit(env, 'partner:rl:req:email:' + emailHash, PARTNER_RESET_PER_EMAIL_HOUR, 3600)) ||
+      (await partnerRateHit(env, 'partner:rl:req:ip:' + ipHash, PARTNER_RESET_PER_IP_HOUR, 3600));
+    if (limited) {
+      await partnerPad(start, 700);
+      return partnerJson(request, { error: 'rate_limited', message: 'محاولات كتير، استنى شوية وجرّب تاني.' }, 429);
+    }
+    // Missing send key: visible failure, checked before any account lookup
+    // so registered and unregistered emails get the exact same reply.
+    if (!env.RESEND_API_KEY) {
+      await partnerPad(start, 700);
+      return partnerJson(request, { error: 'send_unavailable', message: PARTNER_SEND_FAIL_MSG }, 503);
+    }
+    const acct = await env.PUSH_SUBS.get('partner:acct:' + emailHash, 'json');
+    if (acct && acct.email) {
+      const code = partnerRandomCode();
+      const rec = {
+        code_hash: await sha256Hex(emailHash + ':' + code),
+        exp: Math.floor(Date.now() / 1000) + PARTNER_CODE_TTL_SEC,
+        attempts: 0,
+      };
+      await env.PUSH_SUBS.put('partner:reset:' + emailHash, JSON.stringify(rec), { expirationTtl: PARTNER_CODE_TTL_SEC });
+      const sent = await partnerSendCode(env, acct.email, code);
+      if (!sent) {
+        // No fake success, no silent failure (brief 145500). The code is
+        // dropped so a code nobody received can never be used.
+        try { await env.PUSH_SUBS.delete('partner:reset:' + emailHash); } catch (e) { /* ignore */ }
+        await partnerPad(start, 700);
+        return partnerJson(request, { error: 'send_failed', message: PARTNER_SEND_FAIL_MSG }, 503);
+      }
+    } else {
+      // Same work, same time, same reply for an unregistered email.
+      await sha256Hex(emailHash + ':' + partnerRandomCode());
+    }
+    await partnerPad(start, 700);
+    return partnerJson(request, { ok: true, message: PARTNER_RESET_OK_MSG });
+  }
+
+  // ---- POST /partner/password-reset/confirm ----
+  if (u.pathname === '/partner/password-reset/confirm' && request.method === 'POST') {
+    const email = partnerNormEmail(body && body.email);
+    const code = String((body && body.code) || '').trim();
+    const newPassword = String((body && body.new_password) || '');
+    if (!partnerEmailOk(email) || !/^\d{6}$/.test(code)) {
+      return partnerJson(request, { error: 'bad_code', message: 'الكود مش مظبوط أو انتهت صلاحيته.' }, 400);
+    }
+    if (newPassword.length < 8 || newPassword.length > 200) {
+      return partnerJson(request, { error: 'weak_password', message: 'الباسورد الجديد لازم يكون 8 حروف على الأقل.' }, 400);
+    }
+    const emailHash = await sha256Hex(email);
+    const ipHash = await sha256Hex(ip);
+    if (await partnerRateHit(env, 'partner:rl:confirm:ip:' + ipHash, 20, 3600)) {
+      return partnerJson(request, { error: 'rate_limited', message: 'محاولات كتير، استنى شوية وجرّب تاني.' }, 429);
+    }
+    const genericBad = () => partnerJson(request, { error: 'bad_code', message: 'الكود مش مظبوط أو انتهت صلاحيته.' }, 400);
+    const rec = await env.PUSH_SUBS.get('partner:reset:' + emailHash, 'json');
+    if (!rec || !rec.code_hash || !rec.exp || rec.exp * 1000 < Date.now()) return genericBad();
+    if ((rec.attempts || 0) >= PARTNER_CODE_MAX_ATTEMPTS) {
+      try { await env.PUSH_SUBS.delete('partner:reset:' + emailHash); } catch (e) { /* ignore */ }
+      return genericBad();
+    }
+    const givenHash = await sha256Hex(emailHash + ':' + code);
+    if (!ctEqual(givenHash, rec.code_hash)) {
+      rec.attempts = (rec.attempts || 0) + 1;
+      const ttl = Math.max(60, rec.exp - Math.floor(Date.now() / 1000));
+      if (rec.attempts >= PARTNER_CODE_MAX_ATTEMPTS) {
+        try { await env.PUSH_SUBS.delete('partner:reset:' + emailHash); } catch (e) { /* ignore */ }
+      } else {
+        await env.PUSH_SUBS.put('partner:reset:' + emailHash, JSON.stringify(rec), { expirationTtl: ttl });
+      }
+      await new Promise((r) => setTimeout(r, 400));
+      return genericBad();
+    }
+    const acct = await env.PUSH_SUBS.get('partner:acct:' + emailHash, 'json');
+    if (!acct || !acct.email) return genericBad();
+    const salt = partnerRandomSaltHex();
+    acct.pass_salt = salt;
+    acct.iter = PARTNER_ITER;
+    acct.pass_hash = await pbkdf2Hex(newPassword, salt, PARTNER_ITER);
+    acct.updated_at = new Date().toISOString();
+    await env.PUSH_SUBS.put('partner:acct:' + emailHash, JSON.stringify(acct));
+    // Single-use: the code dies the moment it works.
+    try { await env.PUSH_SUBS.delete('partner:reset:' + emailHash); } catch (e) { /* ignore */ }
+    return partnerJson(request, { ok: true, message: 'الباسورد اتغير. ادخل بالباسورد الجديد.' });
+  }
+
+  // ---- POST /partner/login ----
+  if (u.pathname === '/partner/login' && request.method === 'POST') {
+    const email = partnerNormEmail(body && body.email);
+    const password = String((body && body.password) || '');
+    if (!partnerEmailOk(email) || !password) {
+      return partnerJson(request, { error: 'bad_credentials', message: 'الإيميل أو الباسورد مش مظبوط.' }, 401);
+    }
+    if (!env.ADMIN_SESSION_SECRET) {
+      return partnerJson(request, { error: 'not_configured', message: 'الدخول مش متاح دلوقتي، جرّب تاني بعد شوية.' }, 503);
+    }
+    const emailHash = await sha256Hex(email);
+    const ipHash = await sha256Hex(ip);
+    if (await partnerRateHit(env, 'partner:rl:login:ip:' + ipHash, 30, 900)) {
+      return partnerJson(request, { error: 'rate_limited', message: 'محاولات كتير، استنى شوية وجرّب تاني.' }, 429);
+    }
+    const acct = await env.PUSH_SUBS.get('partner:acct:' + emailHash, 'json');
+    let ok = false;
+    if (acct && acct.pass_hash && acct.pass_salt) {
+      const hash = await pbkdf2Hex(password, acct.pass_salt, parseInt(acct.iter || PARTNER_ITER, 10) || PARTNER_ITER);
+      ok = ctEqual(hash, acct.pass_hash);
+    } else {
+      await pbkdf2Hex(password, '00000000000000000000000000000000', PARTNER_ITER); // same cost, no account
+    }
+    if (!ok) {
+      await partnerRateHit(env, 'partner:rl:loginfail:email:' + emailHash, PARTNER_LOGIN_MAX_FAILS, 900);
+      await new Promise((r) => setTimeout(r, 500));
+      return partnerJson(request, { error: 'bad_credentials', message: 'الإيميل أو الباسورد مش مظبوط.' }, 401);
+    }
+    const payload = b64urlStr(JSON.stringify({
+      sub: email, type: 'partner', slug: acct.slug || '',
+      exp: Math.floor(Date.now() / 1000) + 12 * 3600,
+    }));
+    const sig = await adminHmac(env.ADMIN_SESSION_SECRET, payload);
+    return partnerJson(request, { ok: true, token: payload + '.' + sig, email, slug: acct.slug || '', name: acct.name || '' });
+  }
+
+  // ---- GET /partner/me ----
+  if (u.pathname === '/partner/me' && request.method === 'GET') {
+    const claims = await adminVerify(env, request);
+    if (!claims || claims.type !== 'partner') {
+      return partnerJson(request, { error: 'unauthorized' }, 401);
+    }
+    return partnerJson(request, { ok: true, email: claims.sub, slug: claims.slug || '' });
+  }
+
+  return partnerJson(request, { error: 'not_found' }, 404);
+}
+// =================== END PARTNER PORTAL AUTH ===================
+
 // ===== WARM CACHE CONTROL PLANE (2026-12-19) =====
 // The Noon results behind live search come from KV 'noonwarm:<query>', written
 // by a warmer outside Cloudflare (Noon answers this worker with 520 on every
@@ -2109,6 +2386,11 @@ export default {
   async fetch(request, env, ctx) {
     const u = new URL(request.url);
     if (request.method === 'OPTIONS') return new Response(null, { headers: CORS });
+
+    // ---- partner portal routes (see handlePartner) ----
+    if (u.pathname.startsWith('/partner/')) {
+      return handlePartner(request, env, ctx, u);
+    }
 
     // ---- admin panel routes (see handleAdmin) ----
     if (u.pathname === '/admin' || u.pathname.startsWith('/admin/')) {
