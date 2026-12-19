@@ -2427,6 +2427,88 @@ def main():
     for fn in os.listdir(PRODUCTS_DIR):
         if fn.endswith(".html") and fn[:-5] not in {p["id"] for p in products}:
             os.remove(os.path.join(PRODUCTS_DIR, fn))
+    # DUPLICATE-TITLE GUARD (2026-12-19): two near-identical listings - the same
+    # speaker in another colour, a cleanser in another size - can land on the
+    # same 60-character title once the variant tail no longer fits, and Google
+    # treats duplicate titles as one page. Only the pages that actually collide
+    # are touched: each keeps «سعر <المنتج> في مصر» and gets the detail that
+    # separates it, instead of the price tail it shared with its twin. A rebuild
+    # never rewrites the title of a page that was already unique.
+    def _low_and_label(p):
+        low = lowest_fresh(p)
+        label = ""
+        if low is not None:
+            lr = next((r for r in p["retailers"]
+                       if not r.get("stale") and r.get("in_stock", True)
+                       and not r.get("broken") and is_tracked(r)
+                       and r["price"] == low), None)
+            if lr is not None:
+                label = STORE_LABELS.get(lr["store"], lr["store"])
+        return low, label
+
+    seo_titles = {}
+    for p in products:
+        low0, label0 = _low_and_label(p)
+        seo_titles[p["id"]] = product_seo_title(p, low0, label0)
+
+    def _compose(short, extra, suffix):
+        core = f"سعر {short} في مصر — {extra}"
+        if len(core) + len(suffix) <= 68:
+            return core + suffix
+        nm = short
+        while len(nm) > 10 and len(f"سعر {nm} في مصر — {extra}") > 68:
+            nm = nm.rsplit(" ", 1)[0] if " " in nm else nm[:-1]
+        core = f"سعر {nm} في مصر — {extra}"
+        return core + suffix if len(core) + len(suffix) <= 72 else core
+
+    by_title = {}
+    for p in products:
+        by_title.setdefault(seo_titles[p["id"]], []).append(p)
+    colliding = [g for g in by_title.values() if len(g) > 1]
+    taken = {t for t, g in by_title.items() if len(g) == 1}
+    for group in colliding:
+        for p in group:
+            short = short_name(p)
+            short_toks = set(short.split())
+            nm = p.get("name") or ""
+            cands = []
+            if "—" in nm:
+                cands.append(nm.split("—")[-1].strip())
+            for g in reversed(re.findall(r"\(([^)]+)\)", nm)):
+                cands.append(g.strip())
+            if p.get("spec"):
+                cands.extend(c.strip() for c in p["spec"].split("•"))
+            low0, _ = _low_and_label(p)
+            if low0 is not None:
+                cands.append(f"{low0:,} جنيه")
+            new = None
+            for c in cands:
+                if not c or c in taken:
+                    continue
+                # a candidate that only repeats words already in the name
+                # separates nothing: «جهاز بلايستيشن 5 سليم» on a page whose
+                # name is «بلايستيشن 5 سليم …» is the same title twice.
+                toks = set(c.split())
+                if toks and toks <= short_toks:
+                    continue
+                # a model-code fragment («(49)», «GR-RT559WE-DMN») tells a
+                # shopper nothing, so only Arabic detail may separate a title.
+                if len(c) < 3 or not re.search(r"[\u0600-\u06FF]", c):
+                    continue
+                trial = _compose(short, c, BRAND_SUFFIX)
+                if trial in taken or trial in seo_titles.values():
+                    continue
+                new = trial
+                break
+            if new is None:
+                i = 2
+                while _compose(short, f"نسخة {i}", BRAND_SUFFIX) in taken:
+                    i += 1
+                new = _compose(short, f"نسخة {i}", BRAND_SUFFIX)
+            seo_titles[p["id"]] = new
+    if len(set(seo_titles.values())) != len(seo_titles):
+        raise SystemExit("FATAL: product titles still collide after the de-dup pass")
+
     for p in products:
         low = lowest_fresh(p)
         low_store_label = ""
@@ -2439,7 +2521,7 @@ def main():
             if lr is not None:
                 low_store_label = STORE_LABELS.get(lr["store"], lr["store"])
                 low_buy = buy_url(lr)
-        title = product_seo_title(p, low, low_store_label)
+        title = seo_titles[p["id"]]
         pdesc = product_seo_desc(p, low, low_store_label)
         canonical = SITE + f"products/{p['id']}.html"
         cat_url = SITE + f"category/{p['category']}.html"
