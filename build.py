@@ -352,8 +352,10 @@ def validate(data):
             errors.append(f"{pid}: unknown verdict {v!r} (buy, wait or null)")
         if v in ("buy", "wait") and not p.get("verdict_reason"):
             errors.append(f"{pid}: missing verdict_reason")
-        if lowest_fresh(p) is None:
-            warnings.append(f"{pid}: no fresh in-stock price (page ships without price offers in JSON-LD)")
+        # The markup now carries every row the page shows, not only tracked
+        # ones, so the warning must ask the same question the markup asks.
+        if shown_lowest(p) is None:
+            warnings.append(f"{pid}: no fresh in-stock price from a paying store (page ships without price offers in JSON-LD)")
         if not p.get("image"):
             warnings.append(f"{pid}: no product image")
     return errors, warnings
