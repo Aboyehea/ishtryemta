@@ -1720,7 +1720,14 @@ function partnerNormEmail(v) {
 }
 
 function partnerEmailOk(email) {
-  return email.length >= 3 && email.length <= 254 && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  if (!(email.length >= 3 && email.length <= 254 && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) return false;
+  // Reserved/test domains can never be a partner inbox and the provider
+  // rejects them at send time; refusing them here, before any account
+  // lookup, keeps the reply identical for registered/unregistered alike.
+  const domain = email.slice(email.lastIndexOf('@') + 1);
+  if (domain === 'example.com' || domain === 'example.org' || domain === 'example.net') return false;
+  if (/\.(example|test|invalid|localhost)$/.test(domain)) return false;
+  return true;
 }
 
 async function partnerAcctKey(email) {
