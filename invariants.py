@@ -140,6 +140,21 @@ def _sentence_sync_self_test():
     elif cp.reason_price(card) != 440:
         problems.append(f"self-test: sentence still claims {cp.reason_price(card)} "
                         f"after syncing to 440")
+    # The same sync patched the second number onto the first and left a card
+    # saying «نزل من 21,850 لـ 21,850 — وفّرت 50» (galaxy-a35, 2026-12-19).
+    liar = {"id": "self-test-2", "verdict": "buy",
+            "verdict_reason": "نزل من 21,850 لـ 21,850 — وفّرت 50 جنيه",
+            "retailers": [{"store": "jumia", "price": 21850, "in_stock": True,
+                           "stale": False, "affiliate_url": "https://jmia.io/x"}]}
+    if not cp.drop_sentence_contradicts(liar["verdict_reason"]):
+        problems.append("self-test: a drop from X to X is not recognised")
+    elif not cp.set_reason_price(liar, 21850):
+        problems.append("self-test: the contradictory sentence was left in place")
+    elif cp.drop_sentence_contradicts(liar["verdict_reason"]):
+        problems.append("self-test: the contradictory sentence survived the repair")
+    # A rise sentence is not a contradiction and must keep its advice.
+    if cp.drop_sentence_contradicts("السعر طلع من 3,999 لـ 4,699 — استنى نزول"):
+        problems.append("self-test: a rise sentence was mistaken for a bad drop")
     return problems
 
 
@@ -155,6 +170,10 @@ def _copy_checks(products):
         shown_low = min((r["price"] for r in shown), default=None)
         tracked_low = _tracked_lowest(p)
         if verdict in ("buy", "wait"):
+            if cp.drop_sentence_contradicts(reason):
+                bad.append(f"{pid}: the sentence reports a drop that is not one "
+                           f"({reason!r}) - the sync patched the number without "
+                           f"rebuilding the sentence")
             quoted = cp.reason_price(p)
             if quoted is not None and tracked_low is not None and abs(quoted - tracked_low) > 0.005:
                 bad.append(f"{pid}: the card says {quoted} but the current tracked price "

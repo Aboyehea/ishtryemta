@@ -137,9 +137,51 @@ def set_reason_price(p, cur_low):
         return False
     start, end, value = span
     if abs(value - float(cur_low)) < 0.005:
+        # The number is right, but a sentence can still describe a move that
+        # never happened («نزل من 21,850 لـ 21,850 — وفّرت 50»): a later sync
+        # patched the second number onto the first. Repair it even though the
+        # price needs no patching.
+        if drop_sentence_contradicts(r):
+            p["verdict_reason"] = neutral_sentence(p, cur_low)
+            return True
         return False
-    p["verdict_reason"] = r[:start] + money(cur_low) + r[end:]
+    patched = r[:start] + money(cur_low) + r[end:]
+    if drop_sentence_contradicts(patched):
+        # Patching the number turned «نزل من 21,800 لـ 21,850» into «نزل من
+        # 21,850 لـ 21,850 — وفّرت 50»: the price went back up, so there is no
+        # drop to report. Say where the price is instead of inventing a move.
+        p["verdict_reason"] = neutral_sentence(p, cur_low)
+    else:
+        p["verdict_reason"] = patched
     return True
+
+
+def drop_sentence_contradicts(sentence):
+    """True when a sentence claims a drop that its own numbers deny.
+
+    Only «نزل من X لـ Y» counts. A rise sentence («طلع من X لـ Y») has X < Y by
+    definition, and treating that as a contradiction would rewrite every «استنى
+    نزول» card into a neutral one and lose the advice.
+    """
+    m = re.search(r"نزل(?:ت)?\s*من\s*([\d,]+(?:\.\d+)?)\s*لـ\s*([\d,]+(?:\.\d+)?)",
+                  sentence or "")
+    if not m:
+        return False
+    try:
+        return float(m.group(1).replace(",", "")) <= float(m.group(2).replace(",", ""))
+    except ValueError:
+        return False
+
+
+def neutral_sentence(p, cur_low):
+    """What to say when a sentence's own numbers can no longer be trusted."""
+    for r in p.get("retailers", []):
+        if not is_tracked(r) or not usable_price(r.get("price")):
+            continue
+        if abs(float(r["price"]) - float(cur_low)) < 0.005:
+            label = STORE_LABELS.get(r.get("store"), r.get("store"))
+            return f"{label} أرخص سعر متتبّع حاليًا {money(cur_low)} جنيه"
+    return f"أرخص سعر متتبّع حاليًا {money(cur_low)} جنيه"
 
 
 def usable_price(value):
