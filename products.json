@@ -117,7 +117,7 @@
   },
   "currency": "EGP",
   "notes": "المصدر الوحيد للأسعار. لا أسعار مخترعة: كل سعر من صفحة متجر أو زحف موثّق بتاريخ فحص. stale=true يعني آخر سعر مسجل قديم وليس سعرًا حيًا.",
-  "site": "https://aboyehea.github.io/ishtryemta/",
+  "site": "https://ishtryemta.com/",
   "updated": "2026-12-19",
   "version": 2
  },
@@ -1390,8 +1390,9 @@
      "last_checked": "2026-12-14",
      "old_price": 591,
      "price": 405,
-     "stale": true,
+     "stale": false,
      "store": "jumia",
+     "unavailable": true,
      "url": "https://www.jumia.com.eg/ar/pampers-baby-dry-diapers-60-pieces-130235562.html"
     },
     {
