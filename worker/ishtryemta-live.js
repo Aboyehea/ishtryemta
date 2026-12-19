@@ -2140,9 +2140,12 @@ async function qlog(env, raw) {
    The site's own script posts one hit per page view with the referral host
    and any utm tags. Nothing that identifies a person is stored: no IP, no
    user agent, no cookie, no id that follows anyone across visits.
-   Hits are buffered in the isolate and written to KV in five-minute
-   buckets, so writes stay at ~288/day however much traffic arrives
-   (the free KV plan allows 1,000 writes/day). */
+   Hits are buffered in the isolate and written to KV in fifteen-minute
+   buckets: ~96 writes/day however much traffic arrives (the free KV plan
+   allows 1,000 writes/day), and 672 keys across the seven-day window, which
+   stays inside the 1,000-key KV list page that /admin/data reads. At five
+   minutes it was 2,016 keys, so the seven-day number would have started
+   dropping its oldest days after about three and a half days. */
 const SRC_BUF = new Map();
 let SRC_LAST_FLUSH = 0;
 const SRC_FLUSH_MS = 15 * 60 * 1000;
