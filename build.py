@@ -1200,8 +1200,21 @@ function urlBase64ToUint8Array(b64){
   return out;
 }
 let pushReg = null;
+/* Only the site's own domain may register a service worker. A registration made
+   on aboyehea.github.io (where the site lived before the domain) shows that
+   origin on every notification it delivers, and one of those is still alive on
+   a phone. On any other host we register nothing and drop whatever is there. */
+const SW_HOST_OK = /^(www\.)?ishtryemta\.com$/i.test(location.hostname);
+function dropForeignRegistrations(){
+  try {
+    if ("serviceWorker" in navigator && navigator.serviceWorker.getRegistrations) {
+      navigator.serviceWorker.getRegistrations().then(rs => rs.forEach(r => r.unregister())).catch(()=>{});
+    }
+  } catch(e){}
+}
 async function getPushReg(){
   if (!("serviceWorker" in navigator) || !("PushManager" in window)) return null;
+  if (!SW_HOST_OK) { dropForeignRegistrations(); return null; }
   try {
     pushReg = pushReg || await navigator.serviceWorker.register("sw.js");
     return pushReg;
@@ -1845,8 +1858,18 @@ HEADER_JS = """<script>
     return out;
   }
   var pushReg = null;
+  /* Same rule as the homepage: a service worker only exists on ishtryemta.com.
+     A registration on the old github.io address stamps that origin on every
+     notification it delivers. */
+  var SW_HOST_OK = /^(www\.)?ishtryemta\.com$/i.test(location.hostname);
   function getPushReg(){
     if (!("serviceWorker" in navigator) || !("PushManager" in window)) return Promise.resolve(null);
+    if (!SW_HOST_OK) {
+      if (navigator.serviceWorker.getRegistrations) {
+        navigator.serviceWorker.getRegistrations().then(function(rs){ rs.forEach(function(r){ r.unregister(); }); }).catch(function(){});
+      }
+      return Promise.resolve(null);
+    }
     if (pushReg) return Promise.resolve(pushReg);
     return navigator.serviceWorker.register(SW_PATH).then(function(r){ pushReg = r; return r; }).catch(function(){ return null; });
   }
@@ -2263,7 +2286,9 @@ __CSS__
     v.unshift("__PID__");
     localStorage.setItem(KEY, JSON.stringify(v.slice(0, 20)));
   } catch(e){}
-  if ("serviceWorker" in navigator) { navigator.serviceWorker.register("../sw.js").catch(function(){}); }
+  if ("serviceWorker" in navigator && /^(www\.)?ishtryemta\.com$/i.test(location.hostname)) {
+    navigator.serviceWorker.register("../sw.js").catch(function(){});
+  }
 })();
 </script>
 __HEADER_JS__

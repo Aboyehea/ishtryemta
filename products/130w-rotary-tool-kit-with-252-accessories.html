@@ -300,7 +300,9 @@ footer p{margin:0}
     v.unshift("130w-rotary-tool-kit-with-252-accessories");
     localStorage.setItem(KEY, JSON.stringify(v.slice(0, 20)));
   } catch(e){}
-  if ("serviceWorker" in navigator) { navigator.serviceWorker.register("../sw.js").catch(function(){}); }
+  if ("serviceWorker" in navigator && /^(www\.)?ishtryemta\.com$/i.test(location.hostname)) {
+    navigator.serviceWorker.register("../sw.js").catch(function(){});
+  }
 })();
 </script>
 <script>
@@ -338,8 +340,18 @@ footer p{margin:0}
     return out;
   }
   var pushReg = null;
+  /* Same rule as the homepage: a service worker only exists on ishtryemta.com.
+     A registration on the old github.io address stamps that origin on every
+     notification it delivers. */
+  var SW_HOST_OK = /^(www\.)?ishtryemta\.com$/i.test(location.hostname);
   function getPushReg(){
     if (!("serviceWorker" in navigator) || !("PushManager" in window)) return Promise.resolve(null);
+    if (!SW_HOST_OK) {
+      if (navigator.serviceWorker.getRegistrations) {
+        navigator.serviceWorker.getRegistrations().then(function(rs){ rs.forEach(function(r){ r.unregister(); }); }).catch(function(){});
+      }
+      return Promise.resolve(null);
+    }
     if (pushReg) return Promise.resolve(pushReg);
     return navigator.serviceWorker.register(SW_PATH).then(function(r){ pushReg = r; return r; }).catch(function(){ return null; });
   }

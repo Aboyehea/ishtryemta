@@ -12621,8 +12621,21 @@ function urlBase64ToUint8Array(b64){
   return out;
 }
 let pushReg = null;
+/* Only the site's own domain may register a service worker. A registration made
+   on aboyehea.github.io (where the site lived before the domain) shows that
+   origin on every notification it delivers, and one of those is still alive on
+   a phone. On any other host we register nothing and drop whatever is there. */
+const SW_HOST_OK = /^(www\.)?ishtryemta\.com$/i.test(location.hostname);
+function dropForeignRegistrations(){
+  try {
+    if ("serviceWorker" in navigator && navigator.serviceWorker.getRegistrations) {
+      navigator.serviceWorker.getRegistrations().then(rs => rs.forEach(r => r.unregister())).catch(()=>{});
+    }
+  } catch(e){}
+}
 async function getPushReg(){
   if (!("serviceWorker" in navigator) || !("PushManager" in window)) return null;
+  if (!SW_HOST_OK) { dropForeignRegistrations(); return null; }
   try {
     pushReg = pushReg || await navigator.serviceWorker.register("sw.js");
     return pushReg;

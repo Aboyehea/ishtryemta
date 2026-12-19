@@ -113,8 +113,13 @@
     });
   }
 
+  /* The card, and any registration behind it, belongs to the site's own domain
+     only: a service worker on the old github.io address would stamp that origin
+     on every notification it delivers. */
+  var SW_HOST_OK = /^(www\.)?ishtryemta\.com$/i.test(location.hostname);
+
   function notifySupported() {
-    return "Notification" in window && "serviceWorker" in navigator &&
+    return SW_HOST_OK && "Notification" in window && "serviceWorker" in navigator &&
       "PushManager" in window;
   }
 
