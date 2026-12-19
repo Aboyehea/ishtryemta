@@ -1528,8 +1528,11 @@ async function adminData(request, env, ctx) {
   out.traffic = await ga4Summary(env);
   if (!out.traffic.connected) {
     const ga4reason = out.traffic.reason || 'not_connected';
+    const ga4detail = out.traffic.detail || null;
     const cf = await cfTraffic(env);
-    out.traffic = cf.connected ? cf : { connected: false, reason: cf.reason, ga4: ga4reason };
+    out.traffic = cf.connected
+      ? Object.assign({}, cf, { ga4_reason: ga4reason, ga4_detail: ga4detail })
+      : { connected: false, reason: cf.reason, ga4: ga4reason, ga4_detail: ga4detail };
   }
 
   // Activity log, newest first.
