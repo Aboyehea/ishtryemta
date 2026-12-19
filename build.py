@@ -878,6 +878,12 @@ a{color:var(--gold-strong)}
 .tag-ship{font-size:.72rem;color:var(--green);font-weight:700;white-space:nowrap}
 .buy-btn{display:inline-block;background:var(--gold);color:var(--navy);font-size:.78rem;font-weight:800;border-radius:999px;padding:3px 12px;margin-inline-start:6px;text-decoration:none;white-space:nowrap}
 .buy-btn:hover{filter:brightness(1.07)}
+/* The Amazon row carries a sentence, not a word (owner order 2026-12-19:
+   «الزرار كان بيتقطع على الموبايل»). Its value cell may shrink and its label
+   wraps, so the whole sentence stays inside the card at 360px and 390px
+   without changing any other row's look. */
+.price-row.amz-row .val{white-space:normal;min-width:0;text-align:end}
+.price-row.amz-row .buy-btn.amz{max-width:100%;white-space:normal;text-align:center;line-height:1.4;margin-inline-start:0;border-radius:12px;padding:5px 10px}
 .verdict{border-radius:12px;padding:10px 12px;font-size:.95rem}
 .verdict.buy{background:var(--green-soft);color:var(--green)}
 .verdict.wait{background:var(--amber-soft);color:var(--amber)}
@@ -899,7 +905,7 @@ a{color:var(--gold-strong)}
 .related li a{text-decoration:none;color:var(--ink);font-weight:700}
 .related li a:hover{color:var(--gold-strong)}
 .related li span{display:block;color:var(--muted);font-size:.85rem}
-.prod-page{padding:22px 0 10px}
+.prod-page{padding-top:22px;padding-bottom:10px}  /* was `padding:22px 0 10px`, which wiped .wrap's 20px side padding and pushed the price rows (and the Amazon button) flush to the screen edge on phones */
 .prod-page h1{font-family:"Cairo",sans-serif;font-size:1.6rem;line-height:1.4;margin:0 0 6px}
 /* Long Arabic headings were getting cut off at both ends on phone width on
    the category pages: the rule lived only in the product template. */
@@ -990,7 +996,7 @@ function cmpRowsHtml(p, excludeStore){
      price, never in lowest/badge/verdict. Shown even when its stored price
      is stale, because no price is displayed at all. */
   const amzHtml = (ex === "أمازون") ? "" : p.prices.filter(x => x.amazon && x.buy).map(r =>
-    '<div class="price-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div>'
+    '<div class="price-row amz-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn amz" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div>'
   ).join("");
   return trackedHtml + infoHtml + amzHtml;
 }
@@ -1222,7 +1228,7 @@ function render(){
       '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
     ).join("") + p.prices.filter(x => x.amazon && x.buy).map(r =>
       /* Amazon policy 2026-12-17: tracked button, no price, no badge. */
-      '<div class="price-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div>'
+      '<div class="price-row amz-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn amz" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div>'
     ).join("");
     const saveLine = sortedRows.length > 1
       ? '<div class="save-line">وفّر ' + fmt(sortedRows[sortedRows.length - 1].price - sortedRows[0].price) + ' جنيه عن أغلى سعر (' + esc(sortedRows[sortedRows.length - 1].store) + ')</div>'
@@ -2694,8 +2700,8 @@ def main():
                 aff = r.get("affiliate_url") or ""
                 if SHOW_AMAZON and f"tag={AMAZON_TAG}" in aff and not r.get("broken"):
                     price_rows.append(
-                        f'<div class="price-row"><span class="store">{html.escape(label)}{oos}</span>'
-                        f'<span class="val"><a class="buy-btn" href="{html.escape(aff, quote=True)}" '
+                        f'<div class="price-row amz-row"><span class="store">{html.escape(label)}{oos}</span>'
+                        f'<span class="val"><a class="buy-btn amz" href="{html.escape(aff, quote=True)}" '
                         f'target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div>')
                 continue
             if not is_tracked(r):
