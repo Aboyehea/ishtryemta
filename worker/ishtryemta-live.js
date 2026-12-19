@@ -1878,6 +1878,20 @@ async function warmBatch(env, limit) {
   } catch { /* summary is best effort */ }
   return run;
 }
+/* Housekeeping: a warm key whose query starts with "__" is a probe or a test
+   row that no shopper can reach by a real search. Drop it rather than let it
+   sit for the 30-day TTL. Runs on every cron tick; costs one list call. */
+async function purgeGuardKeys(env) {
+  let removed = [];
+  try {
+    const listed = await env.PUSH_SUBS.list({ prefix: 'noonwarm:__', limit: 20 });
+    for (const k of listed.keys) {
+      await env.PUSH_SUBS.delete(k.name);
+      removed.push(k.name.slice('noonwarm:'.length));
+    }
+  } catch { /* housekeeping must never break a tick */ }
+  return removed;
+}
 /* Coverage: of the keys we want warm, how many actually hold a recent answer. */
 async function warmStatus(env) {
   const idx = await warmIndex(env);
@@ -1911,6 +1925,7 @@ export default {
      lands in KV and the site serves it. See WARM CACHE CONTROL PLANE. */
   async scheduled(event, env, ctx) {
     try {
+      await purgeGuardKeys(env);
       await warmBatch(env, 6);
     } catch (e) { /* a cron tick must never throw */ }
   },
@@ -2285,6 +2300,17 @@ export default {
       await env.PUSH_SUBS.put('wr:seed', JSON.stringify(payload));
       await warmIndex(env, true);
       return json({ stored: list.length, at: payload.at });
+    }
+    if (u.pathname === '/warmer/purge' && request.method === 'POST') {
+      /* Admin delete for one warm key: POST /warmer/purge?q=<query> */
+      const auth = request.headers.get('Authorization') || '';
+      const tok = auth.replace(/^Bearer\s+/i, '').trim();
+      if (!env.WARMER_TOKEN || tok !== env.WARMER_TOKEN) return json({ error: 'unauthorized' }, 401);
+      const q = normArW(u.searchParams.get('q') || '').slice(0, 100);
+      if (!q) return json({ error: 'missing_q' }, 400);
+      await env.PUSH_SUBS.delete('noonwarm:' + q);
+      await env.PUSH_SUBS.delete('wr:st:' + q);
+      return json({ purged: true, q });
     }
     if (u.pathname === '/warmer/status') {
       return json(await warmStatus(env));
