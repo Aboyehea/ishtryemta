@@ -636,6 +636,7 @@ def js_products(products, history):
             "reason": p["verdict_reason"], "drop": bool(p.get("drop")),
             "dropPct": drop_pct_for(p["id"], lowest_fresh(p), history),
             "brand": brand_of(p["name"]),
+            "condition": p.get("condition"),
         })
     return out
 
@@ -1024,6 +1025,7 @@ function catalogMatchFor(liveUrl){
 /* Comparison rows for a catalog product, minus the row of the store the live
    card already shows (default "نون"): tracked rows link to the store,
    info-only rows show the price as plain text with a "للعلم فقط" tag — no link. */
+function condBadge(p){ return p.condition === "refurbished" ? '<span class="badge-lowest">مجدد</span>' : ""; }
 function cmpRowsHtml(p, excludeStore){
   const ex = excludeStore || "نون";
   const fresh = p.prices.filter(x => !x.stale && x.inStock !== false && x.store !== ex);
@@ -1035,7 +1037,7 @@ function cmpRowsHtml(p, excludeStore){
       : esc(r.store);
     const lowBadge = i === 0 ? '<span class="badge-lowest">أقل سعر</span>' : "";
     const shipTag = r.shipIncl ? ' <span class="tag-ship">شامل الشحن لمصر</span>' : "";
-    return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>';
+    return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small>' + condBadge(p) + '</span></div>';
   }).join("");
   const infoHtml = info.filter(r => !r.amazon).map(r =>
     '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
@@ -1377,7 +1379,7 @@ function buildCard(p, alerts){
         : esc(r.store);
       const lowBadge = i === 0 ? '<span class="badge-lowest">أقل سعر</span>' : "";
       const shipTag = r.shipIncl ? ' <span class="tag-ship">شامل الشحن لمصر</span>' : "";
-      return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>';
+      return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small>' + condBadge(p) + '</span></div>';
     }).join("") + infoRows.map(r =>
       '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
     ).join("") + p.prices.filter(x => x.amazon && x.buy).map(r =>
@@ -1393,7 +1395,7 @@ function buildCard(p, alerts){
       '<button class="watch-btn' + (watched ? " on" : "") + '" data-id="' + esc(p.id) + '" title="نبّهني لو السعر نزل" aria-label="تنبيه سعر">' + BELL_SVG + '</button>' +
       '<button class="share-btn" type="button" data-id="' + esc(p.id) + '" data-name="' + esc(p.name) + '" data-price="' + (isFinite(low) ? fmt(low) : "") + '" data-store="' + (lowRow ? esc(lowRow.store) : "") + '" data-verdict="' + esc(p.verdict) + '" title="شارك المنتج" aria-label="شارك المنتج">' + SHARE_SVG + '</button></div>' +
       '<h2><a class="card-name" href="products/' + esc(p.id) + '.html">' + esc(p.name) + '</a></h2>' +
-      '<div class="price-line"><b>' + lowTxt + ' <small>جنيه</small></b><span class="store">' + esc(headlineStore) + '</span></div>' +
+      '<div class="price-line"><b>' + lowTxt + ' <small>جنيه</small></b>' + condBadge(p) + '<span class="store">' + esc(headlineStore) + '</span></div>' +
       '<div class="prices">' + cmpRows + '</div>' + saveLine +
       '<div class="card-actions">' + buyBtn + badge + '</div>';
     return card;
@@ -1540,7 +1542,7 @@ function showSuggestions(q, failed){
     card.innerHTML = imgHtml +
       '<div class="card-top"><span class="cat">' + esc(catLabel) + '</span></div>' +
       '<h2><a class="card-name" href="products/' + esc(p.id) + '.html">' + esc(p.name) + '</a></h2>' +
-      '<div class="price-line"><b>' + fmt(low) + ' <small>جنيه</small></b><span class="store">' + (lowRow ? esc(lowRow.store) : "") + '</span></div>' +
+      '<div class="price-line"><b>' + fmt(low) + ' <small>جنيه</small></b>' + condBadge(p) + '<span class="store">' + (lowRow ? esc(lowRow.store) : "") + '</span></div>' +
       (cmp ? '<div class="prices">' + cmp + '</div>' : "") +
       '<div class="card-actions">' + buyBtn + badge + '</div>';
     liveGrid.appendChild(card);
@@ -2942,6 +2944,8 @@ def main():
                                             "addressCountry": "EG"},
                 }
             ld_offers.append(offer)
+        if p.get("condition") == "refurbished":
+            ld_product["itemCondition"] = "https://schema.org/RefurbishedCondition"
         if ld_offers:
             vals = [float(o["price"]) for o in ld_offers]
             ld_product["offers"] = ld_offers[0] if len(ld_offers) == 1 else {
@@ -2982,6 +2986,7 @@ def main():
                                     + html.escape(cat_sentence) + '.</a></p>', 1)
         else:
             answer = ""
+        cond_badge = '<span class="badge-lowest">مجدد</span>' if p.get("condition") == "refurbished" else ""
         price_rows = []
         for r in p["retailers"]:
             label = STORE_LABELS.get(r["store"], r["store"])
@@ -3016,7 +3021,7 @@ def main():
                 price_rows.append(
                     f'<div class="price-row"><span class="store">{plain_html}'
                     f'{stale}{oos}</span>'
-                    f'<span class="val">{fmt_price(r["price"])} <small>جنيه</small></span></div>')
+                    f'<span class="val">{fmt_price(r["price"])} <small>جنيه</small>{cond_badge}</span></div>')
                 continue
             row_buy = buy_url(r)
             store_html = (f'<a href="{html.escape(row_buy, quote=True)}" target="_blank" rel="noopener nofollow sponsored">{html.escape(label)}</a>'
@@ -3030,7 +3035,7 @@ def main():
                        if is_low and buy else "")
             price_rows.append(
                 f'<div class="price-row"><span class="store">{store_html}{ship}{stale}{oos}</span>'
-                f'<span class="val">{fmt_price(r["price"])} <small>جنيه</small>{badge}{buy_btn}</span></div>')
+                f'<span class="val">{fmt_price(r["price"])} <small>جنيه</small>{cond_badge}{badge}{buy_btn}</span></div>')
         verdict = (f'<div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>'
                    if p["verdict"] == "buy" else
                    f'<div class="verdict wait"><b>استنى شوية</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>')
@@ -3086,7 +3091,8 @@ def main():
         items = []
         for q in plist:
             qlow = lowest_fresh(q)
-            price = (f'<span class="p">أقل سعر <b>{fmt_price(qlow)}</b> جنيه</span>'
+            cond = ' <span class="badge-lowest">مجدد</span>' if q.get("condition") == "refurbished" else ""
+            price = (f'<span class="p">أقل سعر <b>{fmt_price(qlow)}</b> جنيه{cond}</span>'
                      if qlow is not None else '<span class="p">قارن الأسعار</span>')
             thumb = (f'<img class="cat-thumb" src="{html.escape(q["image"], quote=True)}" alt="" loading="lazy" />'
                      if q.get("image") else '<span class="cat-thumb ph" aria-hidden="true"></span>')

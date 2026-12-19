@@ -5830,15 +5830,15 @@
    "drop": false,
    "id": "toshiba-vacuum-vc-dr200acme-21l",
    "image": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/eg/eg-new-assets/vc/200ac/dr200acme1.png/jcr:content/renditions/dr200acme1.webp",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-19",
    "name": "مكنسة توشيبا VC-DR200ACME(B) — 21 لتر 2000 وات",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/lOv2XyW",
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-19",
      "old_price": 8335.04,
-     "price": 7717.63,
+     "price": 6449,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/toshiba-liter-vacuum-cleaner-with-precise-and-adjustable-airflow-21-liter-capacity-2000-watts-blackaqua-blue-vc-dr200acmeb-134481323.html"
@@ -5856,7 +5856,7 @@
    ],
    "spec": "2000 وات • سعة 21 لتر • شفط 21,000 باسكال • فلتر HEPA • كابل 6 م • أسود/أزرق مائي",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 7,717.63 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 6,449 جنيه (اتفحص 19 ديسمبر 2026)"
   },
   {
    "category": "baby",
@@ -13715,7 +13715,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
-     "old_price": null,
+     "old_price": 450,
      "price": 166.5,
      "stale": false,
      "store": "noon",
@@ -14010,7 +14010,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
-     "old_price": null,
+     "old_price": 782,
      "price": 172.8,
      "stale": false,
      "store": "noon",
@@ -14106,7 +14106,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
-     "old_price": null,
+     "old_price": 1099,
      "price": 227,
      "stale": false,
      "store": "noon",
@@ -14154,7 +14154,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
-     "old_price": null,
+     "old_price": 1099,
      "price": 294.3,
      "stale": false,
      "store": "noon",
@@ -20756,11 +20756,11 @@
      "free_shipping_egypt": true,
      "in_stock": true,
      "last_checked": "2026-12-19",
+     "old_price": null,
      "price": 60.32,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005013438448221.html",
-     "old_price": null
+     "url": "https://www.aliexpress.com/item/1005013438448221.html"
     }
    ],
    "spec": "سيليكون سائل • مقاوم للصدمات • ضد بصمات الأصابع • قابل للغسل • آيفون 17/16 برو ماكس",
@@ -20782,11 +20782,11 @@
      "free_shipping_egypt": true,
      "in_stock": true,
      "last_checked": "2026-12-19",
+     "old_price": null,
      "price": 60.32,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005013270362263.html",
-     "old_price": null
+     "url": "https://www.aliexpress.com/item/1005013270362263.html"
     }
    ],
    "spec": "شحن سريع 240 واط • نايلون • تيار 5 أمبير • شاشة LED رقمية • أطوال 1 / 1.5 / 2 متر",
@@ -20808,11 +20808,11 @@
      "free_shipping_egypt": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
+     "old_price": null,
      "price": 60.32,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005010373956403.html",
-     "old_price": null
+     "url": "https://www.aliexpress.com/item/1005010373956403.html"
     }
    ],
    "spec": "شحن لاسلكي مغناطيسي 15 واط • آيفون 12–17 برو ماكس وآيربودز • شهادة RoHS, CE",
@@ -20859,11 +20859,11 @@
      "free_shipping_egypt": true,
      "in_stock": true,
      "last_checked": "2026-12-19",
+     "old_price": null,
      "price": 571.56,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005007499830997.html",
-     "old_price": null
+     "url": "https://www.aliexpress.com/item/1005007499830997.html"
     }
    ],
    "spec": "سعة 10/5 كجم • دقة 1 جرام • شاشة LED • سطح ستانلس ستيل • يعمل بالبطارية",
@@ -20885,11 +20885,11 @@
      "free_shipping_egypt": true,
      "in_stock": true,
      "last_checked": "2026-12-19",
+     "old_price": null,
      "price": 97.06,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005009116445500.html",
-     "old_price": null
+     "url": "https://www.aliexpress.com/item/1005009116445500.html"
     }
    ],
    "spec": "شريط 5050 RGB • طول 5 متر • 5 فولت • USB • خلفية تلفزيون",
@@ -23970,6 +23970,7 @@
   },
   {
    "category": "phones",
+   "condition": "refurbished",
    "drop": false,
    "id": "apple-iphone-15-pro-5g-128gb-white-titanium-refurbished",
    "image": "https://f.nooncdn.com/p/pzsku/Z1F5C04FCBBB1020ABCEDZ/45/_/1785344647/24011d55-2bdd-48c9-b6bd-e55a4bed0f00.jpg?width=800",
@@ -23994,6 +23995,7 @@
   },
   {
    "category": "phones",
+   "condition": "refurbished",
    "drop": false,
    "id": "apple-iphone-15-pro-max-5g-256gb-black-titanium-refurbished",
    "image": "https://f.nooncdn.com/p/pzsku/Z5F21676368CF6094098CZ/45/_/1785344646/9dfc19df-8544-4779-9bc5-4cbc05a104ff.jpg?width=800",
@@ -24042,6 +24044,7 @@
   },
   {
    "category": "phones",
+   "condition": "refurbished",
    "drop": false,
    "id": "apple-iphone-16-pro-5g-128gb-black-titanium-refurbished",
    "image": "https://f.nooncdn.com/p/pzsku/ZC418E8061357543CFA66Z/45/_/1785344619/d1b73664-d511-4efb-be9f-566aeca788a0.jpg?width=800",
@@ -24066,6 +24069,7 @@
   },
   {
    "category": "phones",
+   "condition": "refurbished",
    "drop": false,
    "id": "apple-iphone-16-pro-max-5g-256gb-desert-titanium-refurbished",
    "image": "https://f.nooncdn.com/p/pzsku/ZCAEE5C4B085D5FDD2764Z/45/_/1785691941/1ef0cbae-589a-4412-86ba-cd6d5be944c1.jpg?width=800",
