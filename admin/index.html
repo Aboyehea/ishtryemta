@@ -506,10 +506,20 @@ tr.clickable:hover{background:#f4f8ff}
       "</div>";
 
     if (t.source === "cloudflare") {
-      html += '<p class="muted small">الأرقام دي من Cloudflare: مشاهدات الصفحات والزوار التقديريين. المصادر والأجهزة مش متاحة من Cloudflare دلوقتي.</p>';
-    } else {
+      html += '<p class="muted small">مشاهدات الصفحات والزوار من Cloudflare. المصادر والأجهزة من عداد Cloudflare اللي اتشغّل النهاردة، فبتظهر بعد أول زيارات.</p>';
+    }
+    if (t.sources && t.sources.length) {
       html += '<h2 class="section-title">من فين بيجو</h2>' + barTable(t.sources, "المصدر", "زيارة", "sessions");
+    }
+    if (t.devices && t.devices.length) {
       html += '<h2 class="section-title">الأجهزة</h2>' + barTable(t.devices, "الجهاز", "زيارة", "sessions");
+    }
+    if (t.campaigns && t.campaigns.length) {
+      html += '<h2 class="section-title">لينكات الحملات</h2><div class="table-wrap"><table><thead><tr><th>اللينك</th><th>مشاهدات</th></tr></thead><tbody>';
+      t.campaigns.forEach(function (c) {
+        html += "<tr><td style='direction:ltr;word-break:break-all'>" + esc(c.path) + "</td><td class='num'>" + nf(c.views) + "</td></tr>";
+      });
+      html += "</tbody></table></div>";
     }
     if (t.pages && t.pages.length) {
       html += '<h2 class="section-title">أكتر الصفحات</h2><div class="table-wrap"><table><thead><tr><th>الصفحة</th><th>مشاهدات</th><th>زوار</th></tr></thead><tbody>';

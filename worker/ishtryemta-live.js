@@ -1388,6 +1388,7 @@ async function cfTraffic(env) {
       devices: [],
       events: [],
       pages: [],
+      campaigns: [],
     };
     try {
       const pq = 'query($zone:String!,$since:Time!,$until:Time!){ viewer{ zones(filter:{zoneTag:$zone}){ ' +
@@ -1406,6 +1407,40 @@ async function cfTraffic(env) {
           path: r.dimensions.clientRequestPath, views: Number(r.count) || 0, users: 0,
         }));
     } catch (e) { out.pages = []; }
+    // Web Analytics (RUM beacon): where visits came from, and which tagged
+    // campaign URLs were opened. Needs CF_RUM_SITE_TAG + CF_ACCOUNT_ID.
+    if (env.CF_RUM_SITE_TAG && env.CF_ACCOUNT_ID) {
+      const rum = async (dim) => {
+        const q2 = 'query($a:String!,$s:Time!,$u:Time!,$t:String!){ viewer{ accounts(filter:{accountTag:$a}){ ' +
+          'rumPageloadEventsAdaptiveGroups(limit:25, filter:{siteTag:$t, datetime_geq:$s, datetime_lt:$u}, orderBy:[count_DESC]){ count dimensions{' + dim + '} } } } }';
+        const d2 = await cfGql(env, q2, {
+          a: env.CF_ACCOUNT_ID, t: env.CF_RUM_SITE_TAG,
+          s: new Date(now - 29 * 86400000).toISOString(), u: new Date(now).toISOString(),
+        });
+        const acct = (d2.viewer && d2.viewer.accounts && d2.viewer.accounts[0]) || {};
+        return acct.rumPageloadEventsAdaptiveGroups || [];
+      };
+      try {
+        const rows = await rum('refererHost');
+        out.sources = rows.map((r) => ({
+          name: (r.dimensions.refererHost || '').trim() || 'زيارة مباشرة',
+          sessions: Number(r.count) || 0,
+        })).filter((r) => r.sessions > 0).slice(0, 8);
+      } catch (e) { out.sources = []; }
+      try {
+        const rows = await rum('requestPath');
+        out.campaigns = rows
+          .filter((r) => /[?&]utm_/.test(r.dimensions.requestPath || ''))
+          .map((r) => ({ path: r.dimensions.requestPath, views: Number(r.count) || 0, users: 0 }))
+          .slice(0, 10);
+      } catch (e) { out.campaigns = []; }
+      try {
+        const rows = await rum('deviceType');
+        out.devices = rows.map((r) => ({
+          name: r.dimensions.deviceType || 'غير معروف', sessions: Number(r.count) || 0,
+        })).slice(0, 5);
+      } catch (e) { out.devices = []; }
+    }
     return out;
   } catch (e) {
     return { connected: false, reason: 'cf_error', detail: String((e && e.message) || e) };
