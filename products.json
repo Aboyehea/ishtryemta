@@ -26884,6 +26884,50 @@
       "spec": "حامل كارت تعريف من سيمبا، موديل 802",
       "verdict": null,
       "verdict_reason": "منتج من أمازون — السعر على أمازون نفسها، مش على الموقع ده."
+    },
+    {
+      "category": "tools",
+      "drop": false,
+      "id": "amazon-samir-aly-labels-a4-168-per-sheet",
+      "image": "https://m.media-amazon.com/images/I/51vlsudWzML._AC_SY300_SX300_QL70_ML2_.jpg",
+      "last_checked": "2026-12-19",
+      "name": "ملصقات متعددة الأغراض A4 من سمير وعلي — 100 ورقة، 168 ملصق في الورقة، 30×10 مم",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.amazon.eg/dp/B0CQXVG1WS?tag=ishtryemta-21",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "read_at": "2026-12-19T21:26:00+02:00",
+          "stale": false,
+          "store": "amazon",
+          "url": "https://www.amazon.eg/dp/B0CQXVG1WS?tag=ishtryemta-21"
+        }
+      ],
+      "spec": "ملصقات A4 متعددة الأغراض، 100 ورقة، 168 ملصق في الورقة، مقاس الملصق 30×10 مم",
+      "verdict": null,
+      "verdict_reason": "منتج من أمازون — السعر على أمازون نفسها، مش على الموقع ده."
+    },
+    {
+      "category": "tools",
+      "drop": false,
+      "id": "amazon-samir-aly-labels-a4-2-per-sheet",
+      "image": "https://m.media-amazon.com/images/I/41WHj135U+L._AC_SY300_SX300_QL70_ML2_.jpg",
+      "last_checked": "2026-12-19",
+      "name": "ملصقات متعددة الأغراض A4 من سمير وعلي — 100 ورقة، ملصقان في الورقة، 77 مم",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.amazon.eg/dp/B0CQXWDL1J?tag=ishtryemta-21",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "read_at": "2026-12-19T21:26:00+02:00",
+          "stale": false,
+          "store": "amazon",
+          "url": "https://www.amazon.eg/dp/B0CQXWDL1J?tag=ishtryemta-21"
+        }
+      ],
+      "spec": "ملصقات A4 متعددة الأغراض، 100 ورقة، ملصقان في الورقة، مقاس الملصق 77 مم",
+      "verdict": null,
+      "verdict_reason": "منتج من أمازون — السعر على أمازون نفسها، مش على الموقع ده."
     }
   ]
 }
