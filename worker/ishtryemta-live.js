@@ -2299,6 +2299,29 @@ async function warmState(env, q) {
 async function seenMap(env) {
   return (await sGet('seen')) || {};
 }
+/* KV is the source of truth for what is warm: every noonwarm: entry carries
+   its own timestamp. The seen map is only an accelerator, and it lives in the
+   Cache API, which is per-location and empty after a deploy or on a location
+   that has never served this traffic. So an empty map is rebuilt from the
+   rows themselves rather than reported as "nothing is warm", and a status
+   that cannot verify says so instead of printing 0%. */
+async function seenVerified(env, keys) {
+  const map = await sGet('seen');
+  if (map && Object.keys(map).length) return { map, source: 'cache', uncertain: false };
+  const list = (keys || []).slice(0, 250);
+  const fresh = {};
+  for (let i = 0; i < list.length; i += 12) {
+    const slice = list.slice(i, i + 12);
+    const got = await Promise.all(slice.map(async (row) => ({ q: row.q, e: await warmEntry(env, row.q).catch(() => null) })));
+    for (const pair of got) if (pair.e && pair.e.at) fresh[pair.q] = { at: pair.e.at, n: (pair.e.results || []).length };
+  }
+  const n = Object.keys(fresh).length;
+  if (n) {
+    await sPut('seen', fresh, 7 * 24 * 3600);
+    return { map: fresh, source: 'kv-rebuild', uncertain: false };
+  }
+  return { map: {}, source: 'kv-empty', uncertain: true };
+}
 async function seenPut(env, q, at, count) {
   try {
     const m = await seenMap(env);
@@ -2375,7 +2398,8 @@ async function purgeGuardKeys(env) {
 /* Coverage: of the keys we want warm, how many actually hold a recent answer. */
 async function warmStatus(env) {
   const idx = await warmIndex(env);
-  const seen = await seenMap(env);
+  const ver = await seenVerified(env, idx.keys);
+  const seen = ver.map;
   const now = Date.now();
   let f1 = 0, f6 = 0, f24 = 0, empty = 0;
   let searched = 0, searchedWarm = 0;
@@ -2403,6 +2427,11 @@ async function warmStatus(env) {
     searched_warm: searchedWarm,
     searched_pct: searched ? Math.round((searchedWarm / searched) * 1000) / 10 : null,
     index_at: idx.at,
+    /* Where the freshness picture came from, and whether it could be
+       verified at all. 0% with uncertain true means "we could not check",
+       never "the cache is empty". */
+    freshness_source: ver.source,
+    uncertain: !!ver.uncertain,
     last_run: last || null,
   };
 }
@@ -2823,7 +2852,8 @@ export default {
          whole list. ?full=1 falls back to per-key reads for backoff detail,
          which is the slow path and should not be polled. */
       const full = u.searchParams.get('full') === '1';
-      const seen = await seenMap(env);
+      const verK = await seenVerified(env, idx.keys);
+      const seen = verK.map;
       const out = [];
       for (const row of idx.keys.slice(0, limit)) {
         const tier = WARM_TIERS.find((t) => t.id === row.tier) || WARM_TIERS[WARM_TIERS.length - 1];
