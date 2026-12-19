@@ -334,9 +334,17 @@ def validate(data):
             errors.append(f"{pid}: no retailers at all")
             continue
         prices = [r["price"] for r in p["retailers"]
-                  if isinstance(r.get("price"), (int, float)) and r["price"] > 0]
+                  if r.get("store") not in NON_PAYING_STORES
+                  and isinstance(r.get("price"), (int, float)) and r["price"] > 0]
         if not prices:
-            errors.append(f"{pid}: no price at all")
+            if any(isinstance(r.get("price"), (int, float)) and r["price"] > 0
+                   for r in p["retailers"]):
+                # Only non-paying stores carry a price: the page ships with no
+                # price and no verdict rather than borrowing a number we do not
+                # earn on.
+                warnings.append(f"{pid}: no price from a store that pays us")
+            else:
+                errors.append(f"{pid}: no price at all")
         if not any(r.get("url") for r in p["retailers"]):
             errors.append(f"{pid}: no retailer URL at all")
         v = p.get("verdict")
@@ -349,6 +357,8 @@ def validate(data):
         if not p.get("image"):
             warnings.append(f"{pid}: no product image")
     return errors, warnings
+
+NON_PAYING_STORES = {"raneen", "sharafdg", "carrefour"}
 
 STORE_LABELS = {
     "jumia": "جوميا",
@@ -368,6 +378,13 @@ STORE_LABELS = {
 # seller ROW still renders below with a tracked buy button and the text
 # AMAZON_PRICE_TEXT instead of a price. Do not remove "amazon" here.
 UNVERIFIED_STORES = {"amazon"}
+# USER DECISION 2026-12-19: only stores that pay us a commission appear in the
+# comparison at all - «انا عايز مقارنة بين المتاجر اللي بتدينا عمولة بس، علي
+# اكسبريس، نون، امازون، جوميا». Raneen, Sharaf DG and Carrefour have no
+# affiliate programme, so their rows are not rendered anywhere a customer
+# looks: not on a product page, not on a card. The data stays in products.json
+# for the price agent to clean up; this is the display rule, and it is one line
+# to reverse if a programme is signed. Noon stays until its answer is in.
 AMAZON_TAG = "ishtryemta-21"
 
 # AMAZON VISIBILITY SWITCH (owner order 2026-12-18 18:04 EET: «اخفى اللينكات
@@ -607,6 +624,8 @@ def js_products(products, history):
     for p in products:
         prices = []
         for r in p["retailers"]:
+            if r.get("store") in NON_PAYING_STORES:
+                continue        # see NON_PAYING_STORES: no commission, no row
             if r.get("store") == "amazon":
                 # AMAZON POLICY 2026-12-17: row shows with a tracked buy
                 # button and AMAZON_PRICE_TEXT, never a price. Only
@@ -3348,6 +3367,8 @@ def main():
         cond_badge = '<span class="badge-lowest">مجدد</span>' if p.get("condition") == "refurbished" else ""
         price_rows = []
         for r in p["retailers"]:
+            if r.get("store") in NON_PAYING_STORES:
+                continue        # a store that pays us nothing is not a comparison
             label = STORE_LABELS.get(r["store"], r["store"])
             if r.get("unavailable"):
                 price_rows.append(
