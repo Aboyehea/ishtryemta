@@ -199,6 +199,12 @@ a{color:var(--gold-strong)}
 .tag-ship{font-size:.72rem;color:var(--green);font-weight:700;white-space:nowrap}
 .buy-btn{display:inline-block;background:var(--gold);color:var(--navy);font-size:.78rem;font-weight:800;border-radius:999px;padding:3px 12px;margin-inline-start:6px;text-decoration:none;white-space:nowrap}
 .buy-btn:hover{filter:brightness(1.07)}
+/* The Amazon row carries a sentence, not a word (owner order 2026-12-19:
+   «الزرار كان بيتقطع على الموبايل»). Its value cell may shrink and its label
+   wraps, so the whole sentence stays inside the card at 360px and 390px
+   without changing any other row's look. */
+.price-row.amz-row .val{white-space:normal;min-width:0;text-align:end}
+.price-row.amz-row .buy-btn.amz{max-width:100%;white-space:normal;text-align:center;line-height:1.4;margin-inline-start:0;border-radius:12px;padding:5px 10px}
 .verdict{border-radius:12px;padding:10px 12px;font-size:.95rem}
 .verdict.buy{background:var(--green-soft);color:var(--green)}
 .verdict.wait{background:var(--amber-soft);color:var(--amber)}
@@ -220,7 +226,7 @@ a{color:var(--gold-strong)}
 .related li a{text-decoration:none;color:var(--ink);font-weight:700}
 .related li a:hover{color:var(--gold-strong)}
 .related li span{display:block;color:var(--muted);font-size:.85rem}
-.prod-page{padding:22px 0 10px}
+.prod-page{padding-top:22px;padding-bottom:10px}  /* was `padding:22px 0 10px`, which wiped .wrap's 20px side padding and pushed the price rows (and the Amazon button) flush to the screen edge on phones */
 .prod-page h1{font-family:"Cairo",sans-serif;font-size:1.6rem;line-height:1.4;margin:0 0 6px}
 /* Long Arabic headings were getting cut off at both ends on phone width on
    the category pages: the rule lived only in the product template. */
@@ -271,7 +277,7 @@ footer p{margin:0}
   <p class="fullname">ميكروويف فريش سولو 20 لتر 700 وات FMW-20MC-B — أسود</p>
   <p class="spec">ميكروويف سولو • 20 لتر • 700 وات • تحكم ميكانيكي • أسود</p>
   <img class="card-img" style="max-width:100%;width:auto;height:auto" src="https://f.nooncdn.com/p/pzsku/Z19270842B77E4CEBE4D2Z/45/_/1778748095/88930e83-0f0e-4cee-bbbe-63e3c73355ee.jpg" alt="ميكروويف فريش سولو 20 لتر 700 وات FMW-20MC-B — أسود" loading="lazy" />
-  <div class="prices" style="max-width:640px"><div class="price-row"><span class="store"><a href="https://www.noon.com/egypt-en/solo-microwave-oven-with-mechanical-dial-controls-and-glass-turntable-20-l-700-w-fmw-20mc-b-black/N46456893A/p/?utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">نون</a></span><span class="val">4,099 <small>جنيه</small><span class="badge-lowest">أقل سعر</span><a class="buy-btn" href="https://www.noon.com/egypt-en/solo-microwave-oven-with-mechanical-dial-controls-and-glass-turntable-20-l-700-w-fmw-20mc-b-black/N46456893A/p/?utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">اشتري</a></span></div><div class="price-row"><span class="store">أمازون</span><span class="val"><a class="buy-btn" href="https://www.amazon.eg/s?k=%D9%85%D9%8A%D9%83%D8%B1%D9%88%D9%88%D9%8A%D9%81+%D9%81%D8%B1%D9%8A%D8%B4+%D8%B3%D9%88%D9%84%D9%88+20+%D9%84%D8%AA%D8%B1+700+%D9%88%D8%A7%D8%AA+FMW-20MC-B+%E2%80%94+%D8%A3%D8%B3%D9%88%D8%AF&amp;tag=ishtryemta-21" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div></div>
+  <div class="prices" style="max-width:640px"><div class="price-row"><span class="store"><a href="https://www.noon.com/egypt-en/solo-microwave-oven-with-mechanical-dial-controls-and-glass-turntable-20-l-700-w-fmw-20mc-b-black/N46456893A/p/?utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">نون</a></span><span class="val">4,099 <small>جنيه</small><span class="badge-lowest">أقل سعر</span><a class="buy-btn" href="https://www.noon.com/egypt-en/solo-microwave-oven-with-mechanical-dial-controls-and-glass-turntable-20-l-700-w-fmw-20mc-b-black/N46456893A/p/?utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">اشتري</a></span></div><div class="price-row amz-row"><span class="store">أمازون</span><span class="val"><a class="buy-btn amz" href="https://www.amazon.eg/s?k=%D9%85%D9%8A%D9%83%D8%B1%D9%88%D9%88%D9%8A%D9%81+%D9%81%D8%B1%D9%8A%D8%B4+%D8%B3%D9%88%D9%84%D9%88+20+%D9%84%D8%AA%D8%B1+700+%D9%88%D8%A7%D8%AA+FMW-20MC-B+%E2%80%94+%D8%A3%D8%B3%D9%88%D8%AF&amp;tag=ishtryemta-21" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div></div>
   <h2 class="ask">سعر ميكروويف فريش سولو 20 لتر 700 وات FMW-20MC-B في مصر</h2><p class="answer">ميكروويف فريش سولو 20 لتر 700 وات FMW-20MC-B من أجهزة المطبخ، ميكروويف سولو • 20 لتر • 700 وات • تحكم ميكانيكي • أسود. النهارده أرخص سعر ليه 4,099 جنيه على نون، والسعر ده من آخر فحص يوم 19 ديسمبر 2026. المتجر ده هو الوحيد اللي عندنا منه سعر مؤكد دلوقتي، فقارن بنفسك قبل ما تدفع. سعره نزل 3.9% عن أول سعر سجّلناه للمنتج ده. حكمنا: اشتري دلوقتي — نون أرخص سعر حالي 4,099 جنيه — السعر نازل، اشتري دلوقتي. <a href="../category/kitchen.html">شوف باقي أجهزة المطبخ وأسعارها.</a></p>
   <div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">نون أرخص سعر حالي 4,099 جنيه — السعر نازل، اشتري دلوقتي</span></div>
   <p class="checked">اتفحص يوم 19 ديسمبر 2026 • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>

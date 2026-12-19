@@ -195,6 +195,12 @@ a{color:var(--gold-strong)}
 .tag-ship{font-size:.72rem;color:var(--green);font-weight:700;white-space:nowrap}
 .buy-btn{display:inline-block;background:var(--gold);color:var(--navy);font-size:.78rem;font-weight:800;border-radius:999px;padding:3px 12px;margin-inline-start:6px;text-decoration:none;white-space:nowrap}
 .buy-btn:hover{filter:brightness(1.07)}
+/* The Amazon row carries a sentence, not a word (owner order 2026-12-19:
+   «الزرار كان بيتقطع على الموبايل»). Its value cell may shrink and its label
+   wraps, so the whole sentence stays inside the card at 360px and 390px
+   without changing any other row's look. */
+.price-row.amz-row .val{white-space:normal;min-width:0;text-align:end}
+.price-row.amz-row .buy-btn.amz{max-width:100%;white-space:normal;text-align:center;line-height:1.4;margin-inline-start:0;border-radius:12px;padding:5px 10px}
 .verdict{border-radius:12px;padding:10px 12px;font-size:.95rem}
 .verdict.buy{background:var(--green-soft);color:var(--green)}
 .verdict.wait{background:var(--amber-soft);color:var(--amber)}
@@ -216,7 +222,7 @@ a{color:var(--gold-strong)}
 .related li a{text-decoration:none;color:var(--ink);font-weight:700}
 .related li a:hover{color:var(--gold-strong)}
 .related li span{display:block;color:var(--muted);font-size:.85rem}
-.prod-page{padding:22px 0 10px}
+.prod-page{padding-top:22px;padding-bottom:10px}  /* was `padding:22px 0 10px`, which wiped .wrap's 20px side padding and pushed the price rows (and the Amazon button) flush to the screen edge on phones */
 .prod-page h1{font-family:"Cairo",sans-serif;font-size:1.6rem;line-height:1.4;margin:0 0 6px}
 /* Long Arabic headings were getting cut off at both ends on phone width on
    the category pages: the rule lived only in the product template. */
@@ -267,7 +273,7 @@ footer p{margin:0}
   <p class="fullname">مضرب يد كهربائي SK-201A</p>
   <p class="spec">SK-201A</p>
   <img class="card-img" style="max-width:100%;width:auto;height:auto" src="https://f.nooncdn.com/p/pzsku/ZA4F8061F5CF9C385F762Z/45/1761671164/50996b9e-137d-443c-9ecf-5d7edbb6b5a8.jpg" alt="مضرب يد كهربائي SK-201A" loading="lazy" />
-  <div class="prices" style="max-width:640px"><div class="price-row"><span class="store"><a href="https://www.noon.com/egypt-en/usb-hand-mixer-egg-beater-sk-201a-multicolored/ZA4F8061F5CF9C385F762Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">نون</a></span><span class="val">344 <small>جنيه</small><span class="badge-lowest">أقل سعر</span><a class="buy-btn" href="https://www.noon.com/egypt-en/usb-hand-mixer-egg-beater-sk-201a-multicolored/ZA4F8061F5CF9C385F762Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">اشتري</a></span></div><div class="price-row"><span class="store">أمازون</span><span class="val"><a class="buy-btn" href="https://www.amazon.eg/s?k=%D9%85%D8%B6%D8%B1%D8%A8+%D9%8A%D8%AF+%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A+SK-201A&amp;tag=ishtryemta-21" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div></div>
+  <div class="prices" style="max-width:640px"><div class="price-row"><span class="store"><a href="https://www.noon.com/egypt-en/usb-hand-mixer-egg-beater-sk-201a-multicolored/ZA4F8061F5CF9C385F762Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">نون</a></span><span class="val">344 <small>جنيه</small><span class="badge-lowest">أقل سعر</span><a class="buy-btn" href="https://www.noon.com/egypt-en/usb-hand-mixer-egg-beater-sk-201a-multicolored/ZA4F8061F5CF9C385F762Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">اشتري</a></span></div><div class="price-row amz-row"><span class="store">أمازون</span><span class="val"><a class="buy-btn amz" href="https://www.amazon.eg/s?k=%D9%85%D8%B6%D8%B1%D8%A8+%D9%8A%D8%AF+%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A+SK-201A&amp;tag=ishtryemta-21" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div></div>
   <h2 class="ask">سعر مضرب يد كهربائي SK-201A في مصر</h2><p class="answer">مضرب يد كهربائي SK-201A من أجهزة المطبخ. أرخص سعر مؤكد عندنا النهارده 344 جنيه على نون، وآخر فحص للسعر يوم 19 ديسمبر 2026. المتجر ده هو الوحيد اللي عندنا منه سعر مؤكد دلوقتي، فقارن بنفسك قبل ما تدفع. سعره نزل 0.6% عن أول سعر سجّلناه للمنتج ده. حكمنا: اشتري دلوقتي — نزل من 346 لـ 344 — وفّرت 2 جنيه. <a href="../category/kitchen.html">شوف باقي أجهزة المطبخ وأسعارها.</a></p>
   <div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">نزل من 346 لـ 344 — وفّرت 2 جنيه</span></div>
   <p class="checked">اتفحص يوم 19 ديسمبر 2026 • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>

@@ -219,6 +219,12 @@ a{color:var(--gold-strong)}
 .tag-ship{font-size:.72rem;color:var(--green);font-weight:700;white-space:nowrap}
 .buy-btn{display:inline-block;background:var(--gold);color:var(--navy);font-size:.78rem;font-weight:800;border-radius:999px;padding:3px 12px;margin-inline-start:6px;text-decoration:none;white-space:nowrap}
 .buy-btn:hover{filter:brightness(1.07)}
+/* The Amazon row carries a sentence, not a word (owner order 2026-12-19:
+   «الزرار كان بيتقطع على الموبايل»). Its value cell may shrink and its label
+   wraps, so the whole sentence stays inside the card at 360px and 390px
+   without changing any other row's look. */
+.price-row.amz-row .val{white-space:normal;min-width:0;text-align:end}
+.price-row.amz-row .buy-btn.amz{max-width:100%;white-space:normal;text-align:center;line-height:1.4;margin-inline-start:0;border-radius:12px;padding:5px 10px}
 .verdict{border-radius:12px;padding:10px 12px;font-size:.95rem}
 .verdict.buy{background:var(--green-soft);color:var(--green)}
 .verdict.wait{background:var(--amber-soft);color:var(--amber)}
@@ -240,7 +246,7 @@ a{color:var(--gold-strong)}
 .related li a{text-decoration:none;color:var(--ink);font-weight:700}
 .related li a:hover{color:var(--gold-strong)}
 .related li span{display:block;color:var(--muted);font-size:.85rem}
-.prod-page{padding:22px 0 10px}
+.prod-page{padding-top:22px;padding-bottom:10px}  /* was `padding:22px 0 10px`, which wiped .wrap's 20px side padding and pushed the price rows (and the Amazon button) flush to the screen edge on phones */
 .prod-page h1{font-family:"Cairo",sans-serif;font-size:1.6rem;line-height:1.4;margin:0 0 6px}
 /* Long Arabic headings were getting cut off at both ends on phone width on
    the category pages: the rule lived only in the product template. */
@@ -291,7 +297,7 @@ footer p{margin:0}
   <p class="fullname">ساعة كاسيو W-217HM ديجيتال — مقاومة للماء 50 متر</p>
   <p class="spec">ديجيتال • بطارية 7 سنوات • مقاومة للماء 50 متر • 41.2 مم</p>
   <img class="card-img" style="max-width:100%;width:auto;height:auto" src="https://f.nooncdn.com/p/pzsku/Z9011DDA449AA0E8B1FCFZ/45/_/1787569555/10fae81a-8468-413e-88a7-35ed2ea888b6.jpg?width=800" alt="ساعة كاسيو W-217HM ديجيتال — مقاومة للماء 50 متر" loading="lazy" />
-  <div class="prices" style="max-width:640px"><div class="price-row"><span class="store"><a href="https://jmia.io/MwDVr1v" target="_blank" rel="noopener nofollow sponsored">جوميا</a></span><span class="val">1,975 <small>جنيه</small><span class="badge-lowest">أقل سعر</span><a class="buy-btn" href="https://jmia.io/MwDVr1v" target="_blank" rel="noopener nofollow sponsored">اشتري</a></span></div><div class="price-row"><span class="store"><a href="https://www.noon.com/egypt-en/resin-digital-wrist-watch-w-217hm-7bvdf/Z9011DDA449AA0E8B1FCFZ/p/?o=d0a3f700644acafd&amp;utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">نون</a></span><span class="val">2,070 <small>جنيه</small></span></div><div class="price-row"><span class="store">أمازون</span><span class="val"><a class="buy-btn" href="https://www.amazon.eg/s?k=%D8%B3%D8%A7%D8%B9%D8%A9+%D9%83%D8%A7%D8%B3%D9%8A%D9%88+W-217HM+%D8%AF%D9%8A%D8%AC%D9%8A%D8%AA%D8%A7%D9%84+%E2%80%94+%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%A9+%D9%84%D9%84%D9%85%D8%A7%D8%A1+50+%D9%85%D8%AA%D8%B1&amp;tag=ishtryemta-21" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div></div>
+  <div class="prices" style="max-width:640px"><div class="price-row"><span class="store"><a href="https://jmia.io/MwDVr1v" target="_blank" rel="noopener nofollow sponsored">جوميا</a></span><span class="val">1,975 <small>جنيه</small><span class="badge-lowest">أقل سعر</span><a class="buy-btn" href="https://jmia.io/MwDVr1v" target="_blank" rel="noopener nofollow sponsored">اشتري</a></span></div><div class="price-row"><span class="store"><a href="https://www.noon.com/egypt-en/resin-digital-wrist-watch-w-217hm-7bvdf/Z9011DDA449AA0E8B1FCFZ/p/?o=d0a3f700644acafd&amp;utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">نون</a></span><span class="val">2,070 <small>جنيه</small></span></div><div class="price-row amz-row"><span class="store">أمازون</span><span class="val"><a class="buy-btn amz" href="https://www.amazon.eg/s?k=%D8%B3%D8%A7%D8%B9%D8%A9+%D9%83%D8%A7%D8%B3%D9%8A%D9%88+W-217HM+%D8%AF%D9%8A%D8%AC%D9%8A%D8%AA%D8%A7%D9%84+%E2%80%94+%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%A9+%D9%84%D9%84%D9%85%D8%A7%D8%A1+50+%D9%85%D8%AA%D8%B1&amp;tag=ishtryemta-21" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div></div>
   <h2 class="ask">سعر ساعة كاسيو W-217HM ديجيتال في مصر</h2><p class="answer">ساعة كاسيو W-217HM ديجيتال: ديجيتال • بطارية 7 سنوات • مقاومة للماء 50 متر • 41.2 مم، وده من الساعات. أرخص سعر مؤكد عندنا النهارده 1,975 جنيه على جوميا، وآخر فحص للسعر يوم 18 ديسمبر 2026. أغلى متجر بيبيعه بـ2,070 جنيه، يعني فرق 95 جنيه عن أرخص واحد. حكمنا: اشتري دلوقتي — جوميا أرخص سعر حالي 1,975 جنيه. <a href="../category/watches.html">شوف باقي الساعات وأسعارها.</a></p>
   <div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">جوميا أرخص سعر حالي 1,975 جنيه</span></div>
   <p class="checked">اتفحص يوم 18 ديسمبر 2026 • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>

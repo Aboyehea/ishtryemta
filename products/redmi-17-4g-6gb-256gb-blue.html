@@ -199,6 +199,12 @@ a{color:var(--gold-strong)}
 .tag-ship{font-size:.72rem;color:var(--green);font-weight:700;white-space:nowrap}
 .buy-btn{display:inline-block;background:var(--gold);color:var(--navy);font-size:.78rem;font-weight:800;border-radius:999px;padding:3px 12px;margin-inline-start:6px;text-decoration:none;white-space:nowrap}
 .buy-btn:hover{filter:brightness(1.07)}
+/* The Amazon row carries a sentence, not a word (owner order 2026-12-19:
+   «الزرار كان بيتقطع على الموبايل»). Its value cell may shrink and its label
+   wraps, so the whole sentence stays inside the card at 360px and 390px
+   without changing any other row's look. */
+.price-row.amz-row .val{white-space:normal;min-width:0;text-align:end}
+.price-row.amz-row .buy-btn.amz{max-width:100%;white-space:normal;text-align:center;line-height:1.4;margin-inline-start:0;border-radius:12px;padding:5px 10px}
 .verdict{border-radius:12px;padding:10px 12px;font-size:.95rem}
 .verdict.buy{background:var(--green-soft);color:var(--green)}
 .verdict.wait{background:var(--amber-soft);color:var(--amber)}
@@ -220,7 +226,7 @@ a{color:var(--gold-strong)}
 .related li a{text-decoration:none;color:var(--ink);font-weight:700}
 .related li a:hover{color:var(--gold-strong)}
 .related li span{display:block;color:var(--muted);font-size:.85rem}
-.prod-page{padding:22px 0 10px}
+.prod-page{padding-top:22px;padding-bottom:10px}  /* was `padding:22px 0 10px`, which wiped .wrap's 20px side padding and pushed the price rows (and the Amazon button) flush to the screen edge on phones */
 .prod-page h1{font-family:"Cairo",sans-serif;font-size:1.6rem;line-height:1.4;margin:0 0 6px}
 /* Long Arabic headings were getting cut off at both ends on phone width on
    the category pages: the rule lived only in the product template. */
@@ -271,7 +277,7 @@ footer p{margin:0}
   <p class="fullname">ريدمي 17 (4G) — 6 جيجا رام + 256 جيجا — أزرق داكن</p>
   <p class="spec">شريحتين • 4G • أزرق داكن</p>
   <img class="card-img" style="max-width:100%;width:auto;height:auto" src="https://f.nooncdn.com/p/pzsku/Z17F7E9E13FF9398BA32BZ/45/_/1788190372/769bd7c5-4fa3-429e-b1ba-0cc677077865.jpg" alt="ريدمي 17 (4G) — 6 جيجا رام + 256 جيجا — أزرق داكن" loading="lazy" />
-  <div class="prices" style="max-width:640px"><div class="price-row"><span class="store"><a href="https://www.noon.com/egypt-en/redmi-17-dual-sim-deep-blue-6gb-ram-256gb-4g-middle-east-version/N70431147V/p/?utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">نون</a></span><span class="val">12,999 <small>جنيه</small><span class="badge-lowest">أقل سعر</span><a class="buy-btn" href="https://www.noon.com/egypt-en/redmi-17-dual-sim-deep-blue-6gb-ram-256gb-4g-middle-east-version/N70431147V/p/?utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">اشتري</a></span></div><div class="price-row"><span class="store">أمازون</span><span class="val"><a class="buy-btn" href="https://www.amazon.eg/s?k=%D8%B1%D9%8A%D8%AF%D9%85%D9%8A+17+%284G%29+%E2%80%94+6+%D8%AC%D9%8A%D8%AC%D8%A7+%D8%B1%D8%A7%D9%85+%2B+256+%D8%AC%D9%8A%D8%AC%D8%A7+%E2%80%94+%D8%A3%D8%B2%D8%B1%D9%82+%D8%AF%D8%A7%D9%83%D9%86&amp;tag=ishtryemta-21" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div></div>
+  <div class="prices" style="max-width:640px"><div class="price-row"><span class="store"><a href="https://www.noon.com/egypt-en/redmi-17-dual-sim-deep-blue-6gb-ram-256gb-4g-middle-east-version/N70431147V/p/?utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">نون</a></span><span class="val">12,999 <small>جنيه</small><span class="badge-lowest">أقل سعر</span><a class="buy-btn" href="https://www.noon.com/egypt-en/redmi-17-dual-sim-deep-blue-6gb-ram-256gb-4g-middle-east-version/N70431147V/p/?utm_campaign=CMP2ce0b63a6a1anoon&amp;utm_medium=AFF5ba6fa48ec76&amp;adjust_deeplink_js=1&amp;utm_source=C1000264L" target="_blank" rel="noopener nofollow sponsored">اشتري</a></span></div><div class="price-row amz-row"><span class="store">أمازون</span><span class="val"><a class="buy-btn amz" href="https://www.amazon.eg/s?k=%D8%B1%D9%8A%D8%AF%D9%85%D9%8A+17+%284G%29+%E2%80%94+6+%D8%AC%D9%8A%D8%AC%D8%A7+%D8%B1%D8%A7%D9%85+%2B+256+%D8%AC%D9%8A%D8%AC%D8%A7+%E2%80%94+%D8%A3%D8%B2%D8%B1%D9%82+%D8%AF%D8%A7%D9%83%D9%86&amp;tag=ishtryemta-21" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div></div>
   <h2 class="ask">سعر ريدمي 17 في مصر</h2><p class="answer">ريدمي 17: شريحتين • 4G • أزرق داكن، وده من الموبايلات. أرخص سعر مؤكد عندنا النهارده 12,999 جنيه على نون، وآخر فحص للسعر يوم 18 ديسمبر 2026. المتجر ده هو الوحيد اللي عندنا منه سعر مؤكد دلوقتي، فقارن بنفسك قبل ما تدفع. حكمنا: اشتري دلوقتي — نون أرخص سعر حالي 12,999 جنيه. <a href="../category/phones.html">شوف باقي الموبايلات وأسعارها.</a></p>
   <div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">نون أرخص سعر حالي 12,999 جنيه</span></div>
   <p class="checked">اتفحص يوم 18 ديسمبر 2026 • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>
