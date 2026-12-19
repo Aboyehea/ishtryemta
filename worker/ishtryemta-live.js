@@ -18,7 +18,7 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 // the bot + owner and stays under 200 req/min). Use ONLY for jumia.com.eg
 // fetches; Noon/Amazon keep the browser UA. Our volume (one fetch per
 // search / resolve) is far below the 200/min allowance.
-const BOT_UA = 'IshtryemtaBot/1.0 (+https://aboyehea.github.io/ishtryemta/)';
+const BOT_UA = 'IshtryemtaBot/1.0 (+https://ishtryemta.com/)';
 const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type, Authorization' };
 
 // ===== SEARCH ALIASES — generated from search-aliases.json by sync_search_aliases.py. Do not edit by hand. =====
@@ -422,7 +422,7 @@ async function getJumiaDeep() {
   if (jumiaDeepCache && Date.now() - jumiaDeepCache.at < 3600000) return jumiaDeepCache.map;
   const map = { ...JUMIA_DEEP };
   try {
-    const res = await fetch('https://aboyehea.github.io/ishtryemta/products.json', { headers: { 'User-Agent': BOT_UA } });
+    const res = await fetch('https://ishtryemta.com/products.json', { headers: { 'User-Agent': BOT_UA } });
     if (res.ok) {
       const data = await res.json();
       for (const p of (data.products || [])) {
@@ -2675,7 +2675,7 @@ export default {
       const payloadFor = (it) => ({
         title: it.title,
         body: it.body || '',
-        url: it.url || ('https://aboyehea.github.io/ishtryemta/products/' + it.productId + '.html'),
+        url: it.url || ('https://ishtryemta.com/products/' + it.productId + '.html'),
         productId: it.productId,
       });
       let sent = 0, failed = 0, gone = 0, matched = 0;

@@ -1201,9 +1201,10 @@ function urlBase64ToUint8Array(b64){
 }
 let pushReg = null;
 /* Only the site's own domain may register a service worker. A registration made
-   on aboyehea.github.io (where the site lived before the domain) shows that
-   origin on every notification it delivers, and one of those is still alive on
-   a phone. On any other host we register nothing and drop whatever is there. */
+   on the old GitHub Pages host (where the site lived before the domain) shows
+   that origin on every notification it delivers, and one of those is still
+   alive on a phone. On any other host we register nothing and drop whatever is
+   there. */
 const SW_HOST_OK = /^(www\.)?ishtryemta\.com$/i.test(location.hostname);
 function dropForeignRegistrations(){
   try {
