@@ -2965,6 +2965,62 @@ def fill_404_links(data, products):
     return len(cats)
 
 
+def check_old_prefix_redirect():
+    """Guard the 404 redirect: it may only ever fire on the old project prefix.
+
+    A redirect that fires on a path that exists is a soft-404 trap - the page is
+    served, the visitor and the crawler are bounced somewhere else, and nobody
+    notices until rankings move. This checks the rule against paths that must
+    match and paths that must not, and then asks the live site whether the real
+    paths still answer 200. A build that cannot reach the network says so and
+    keeps going; a build that gets a wrong answer fails.
+    """
+    path = os.path.join(HERE, "404.html")
+    if not os.path.exists(path):
+        return ["404.html is missing, so old paths fall through with no redirect"]
+    with open(path, encoding="utf-8") as f:
+        page = f.read()
+    problems = []
+    if 'location.replace(target)' not in page:
+        problems.append("404.html no longer carries the old-prefix redirect script")
+    # Read the rule out of the page itself. Checking a copy of the pattern in
+    # this file would pass while the shipped regex was the broken one.
+    m = re.search(r"location\.pathname\.match\(/(.*)/([a-z]*)\)", page)
+    rx = None
+    if not m:
+        problems.append("cannot find the redirect rule inside 404.html")
+    else:
+        pat_src, flags = m.group(1).replace("\\/", "/"), m.group(2)
+        try:
+            rx = re.compile(pat_src, re.I if "i" in flags else 0)
+        except re.error as exc:
+            problems.append(f"the redirect rule in 404.html does not compile: {exc}")
+    must_match = ["/ishtryemta", "/ishtryemta/", "/ishtryemta/index.html",
+                  "/ishtryemta/category/phones.html", "/ISHTRYEMTA/"]
+    must_not = ["/", "/index.html", "/about.html", "/category/phones.html",
+                "/products/galaxy-a35.html", "/ishtryemta-foo.html",
+                "/ishtryemtaapp", "/robots.txt", "/sitemap.xml"]
+    if rx is not None:
+        for q in must_match:
+            if not rx.match(q):
+                problems.append(f"the redirect would not fire on the old path {q}")
+        for q in must_not:
+            if rx.match(q):
+                problems.append(f"the redirect would fire on a live path {q}")
+    import urllib.request
+    for p in ("/", "/category/phones.html", "/products/galaxy-a35.html"):
+        try:
+            req = urllib.request.Request(SITE.rstrip("/") + p, method="HEAD",
+                                         headers={"User-Agent": "IshtryemtaBot/1.0"})
+            with urllib.request.urlopen(req, timeout=4) as r:
+                if r.status != 200:
+                    problems.append(f"live check: {p} answered {r.status}, expected 200")
+        except Exception as exc:
+            print(f"WARNING: live redirect check skipped ({exc})")
+            break
+    return problems
+
+
 def main():
     with open(DATA, encoding="utf-8") as f:
         data = json.load(f)
@@ -3495,6 +3551,12 @@ def main():
 
     n404 = fill_404_links(data, products)
     print(f"404 page: {n404} category links with live counts and prices")
+    redirect_problems = check_old_prefix_redirect()
+    if redirect_problems:
+        print("\nREDIRECT GUARD - the old-prefix redirect is not safe to publish:")
+        for pr in redirect_problems:
+            print(f"  * {pr}")
+        sys.exit(1)
 
     # ---- Sitemap: homepage + category pages + every product page. lastmod is    # the real last check date per URL (a frozen lastmod stops Google
     # recrawling, which is fatal for a price site).

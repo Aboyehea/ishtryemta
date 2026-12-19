@@ -193,7 +193,10 @@ footer p{margin:0}
   if (!m) return;
   var rest = m[1] || "/";
   if (rest === "/index.html") rest = "/";
-  location.replace("https://ishtryemta.com" + rest + (location.search || ""));
+  var target = "https://ishtryemta.com" + rest + (location.search || "");
+  /* Never bounce to the URL we are already on: a redirect loop is worse than
+     the 404 it replaces. */
+  if (target !== location.href) location.replace(target);
 })();
 </script>
 </head>
