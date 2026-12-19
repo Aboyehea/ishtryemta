@@ -173,5 +173,19 @@
     "price": 97666.65,
     "read_at": "2026-12-19T22:37:00+02:00",
     "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-deep-blue-5g-with-facetime-international-version/N70211580V/p/"
+  },
+  {
+    "productId": "iphone-17-pro-max-5g-256gb-silver-nano-esim",
+    "store": "noon",
+    "price": 101444.25,
+    "read_at": "2026-12-19T22:47:00+02:00",
+    "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-silver-5g-with-facetime-international-version/N70211578V/p/"
+  },
+  {
+    "productId": "oppo-a6x-4g-4gb-128gb-purple",
+    "store": "noon",
+    "price": 11995,
+    "read_at": "2026-12-19T22:47:00+02:00",
+    "url": "https://www.noon.com/egypt-en/a6x-dual-sim-4g-plum-purple-4gb-ram-128gb-middle-east-version/N70267680V/p/"
   }
 ]
