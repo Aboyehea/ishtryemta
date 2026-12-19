@@ -172,3 +172,34 @@
     });
   }, false);
 })();
+
+/* ---- first-party source counter (2026-12-19) -------------------------
+   One hit per page view, sent to the site's own worker. It records only the
+   referral host, the utm tags on the landing URL and the landing path.
+   No IP, no user agent, no cookie, no id: nothing here follows a person. */
+(function () {
+  "use strict";
+  try {
+    var API = "https://ishtryemta-live.ishtryemta.workers.dev/v1/hit";
+    var ref = "";
+    try {
+      if (document.referrer) {
+        var h = new URL(document.referrer).hostname.replace(/^www\./, "").toLowerCase();
+        if (h && h !== location.hostname.replace(/^www\./, "")) ref = h;
+      }
+    } catch (e) {}
+    var q = new URLSearchParams(location.search);
+    var payload = JSON.stringify({
+      r: ref,
+      s: (q.get("utm_source") || "").slice(0, 40),
+      m: (q.get("utm_medium") || "").slice(0, 40),
+      c: (q.get("utm_campaign") || "").slice(0, 60),
+      p: location.pathname
+    });
+    if (navigator.sendBeacon) {
+      navigator.sendBeacon(API, new Blob([payload], { type: "application/json" }));
+    } else {
+      fetch(API, { method: "POST", body: payload, headers: { "Content-Type": "application/json" }, keepalive: true });
+    }
+  } catch (e) {}
+})();

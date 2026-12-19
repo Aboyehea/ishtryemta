@@ -1535,6 +1535,9 @@ async function adminData(request, env, ctx) {
       : { connected: false, reason: cf.reason, ga4: ga4reason, ga4_detail: ga4detail };
   }
 
+  // First-party sources: the site's own counter (referral host + utm only).
+  try { out.firstParty = await srcSummary(env, 7); } catch (e) { out.firstParty = null; }
+
   // Activity log, newest first.
   out.activity = [];
   if (env.PUSH_SUBS) {
@@ -1693,6 +1696,85 @@ async function qlog(env, raw) {
     await env.PUSH_SUBS.put(key, JSON.stringify(cur), { expirationTtl: 90 * 24 * 3600 });
   } catch { /* logging must never break a search */ }
 }
+/* ---- first-party source counter (2026-12-19) -------------------------
+   The site's own script posts one hit per page view with the referral host
+   and any utm tags. Nothing that identifies a person is stored: no IP, no
+   user agent, no cookie, no id that follows anyone across visits.
+   Hits are buffered in the isolate and written to KV in five-minute
+   buckets, so writes stay at ~288/day however much traffic arrives
+   (the free KV plan allows 1,000 writes/day). */
+const SRC_BUF = new Map();
+let SRC_LAST_FLUSH = 0;
+const SRC_FLUSH_MS = 5 * 60 * 1000;
+
+function srcClean(v, max) {
+  return String(v || '').toLowerCase().replace(/[^a-z0-9.\-_]/g, '').slice(0, max || 60);
+}
+function srcPath(v) {
+  const p = String(v || '/').split('?')[0].replace(/[^A-Za-z0-9._~\-/]/g, '').slice(0, 120);
+  return p.startsWith('/') ? p : '/' + p;
+}
+function srcBuffer(hit) {
+  const k = [hit.h, hit.s, hit.m, hit.c, hit.p].join('|');
+  SRC_BUF.set(k, (SRC_BUF.get(k) || 0) + 1);
+  if (SRC_BUF.size > 400) return true;   // force a flush rather than grow
+  return false;
+}
+async function srcFlush(env, force) {
+  if (!env || !env.PUSH_SUBS || !SRC_BUF.size) return 0;
+  const now = Date.now();
+  if (!force && now - SRC_LAST_FLUSH < SRC_FLUSH_MS) return 0;
+  const rows = [];
+  for (const [k, n] of SRC_BUF) {
+    const parts = k.split('|');
+    rows.push({ h: parts[0], s: parts[1], m: parts[2], c: parts[3], p: parts[4], n });
+  }
+  SRC_BUF.clear();
+  SRC_LAST_FLUSH = now;
+  const iso = new Date(now).toISOString();               // 2026-12-19T11:45:00.000Z
+  const key = 'src:' + iso.slice(0, 16).replace(/[-:T]/g, '');  // src:202612191145
+  try {
+    await env.PUSH_SUBS.put(key, JSON.stringify({ at: iso, rows }), { expirationTtl: 10 * 24 * 3600 });
+  } catch { /* a counter must never break a page */ }
+  return rows.length;
+}
+async function srcSummary(env, days) {
+  if (!env || !env.PUSH_SUBS) return null;
+  try {
+    await srcFlush(env, true);
+    const listed = await env.PUSH_SUBS.list({ prefix: 'src:', limit: 1000 });
+    const from = Date.now() - (days || 7) * 86400000;
+    const src = new Map(), camp = new Map(), pages = new Map();
+    let total = 0;
+    const rows = await Promise.all(listed.keys.map((k) => env.PUSH_SUBS.get(k.name, 'json')));
+    for (const v of rows) {
+      if (!v || !v.at || new Date(v.at).getTime() < from) continue;
+      for (const r of v.rows || []) {
+        const n = Number(r.n) || 0;
+        if (!n) continue;
+        total += n;
+        const host = r.h || 'direct';
+        const label = r.s ? host + ' / ' + r.s : host;
+        src.set(label, (src.get(label) || 0) + n);
+        if (r.c) {
+          const ck = r.c + (r.p && r.p !== '/' ? ' · ' + r.p : '');
+          camp.set(ck, (camp.get(ck) || 0) + n);
+        }
+        pages.set(r.p || '/', (pages.get(r.p || '/') || 0) + n);
+      }
+    }
+    const top = (m, k) => [...m.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8).map(([name, n]) => ({ [k]: name, n }));
+    return {
+      connected: true,
+      window_days: days || 7,
+      hits: total,
+      sources: top(src, 'name'),
+      campaigns: top(camp, 'name'),
+      pages: top(pages, 'name'),
+    };
+  } catch { return null; }
+}
+
 /* The warm universe: real queries by volume, then the curated list, capped at
    WARM_MAX. Rebuilt hourly by the cron so a status call is one KV read. */
 async function warmIndex(env, force) {
@@ -2107,6 +2189,23 @@ export default {
       });
     }
 
+    if (u.pathname === '/v1/hit') {
+      /* One hit per page view from the site's own script. Referral host and
+         utm tags only - nothing that identifies a person. */
+      if (request.method === 'OPTIONS') return new Response(null, { headers: CORS });
+      const org = request.headers.get('Origin') || '';
+      if (org && !/^https?:\/\/(ishtryemta\.com|www\.ishtryemta\.com|ishtryemta\.pages\.dev|[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev)$/i.test(org)) {
+        return new Response(null, { status: 204, headers: CORS });
+      }
+      let b = {};
+      try { b = await request.json(); } catch (e) { b = {}; }
+      const force = srcBuffer({
+        h: srcClean(b.r, 80), s: srcClean(b.s, 40), m: srcClean(b.m, 40),
+        c: srcClean(b.c, 60), p: srcPath(b.p),
+      });
+      ctx.waitUntil(srcFlush(env, force));
+      return new Response(null, { status: 204, headers: CORS });
+    }
     if (u.pathname === '/qlog') {
       /* Called by the site's search box (sendBeacon), never by a shopper's
          click. Only the query text is stored, as a counter. */
