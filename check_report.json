@@ -1,337 +1,360 @@
 {
   "date": "2026-12-19",
-  "checked": 50,
-  "updated": 4,
-  "blocked": 0,
+  "checked": 64,
+  "updated": 0,
+  "blocked": 22,
   "no_price": 0,
   "errors": 0,
-  "verdict_changes": 2,
+  "verdict_changes": 0,
   "needs_browser_check": [
-    "honor-600-lite-5g-8gb-256gb-velvet-black:jumia",
-    "samsung-galaxy-a27-5g-6gb-128gb-black:jumia",
-    "samsung-galaxy-a27-5g-6gb-128gb-light-pink:jumia",
-    "xiaomi-redmi-note-15-pro-5g-12gb-512gb-titanium:jumia"
+    "xiaomi-poco-c95-pro-4g-8gb-256gb-blue:noon",
+    "vivo-y21-5g-4gb-128gb-black:noon",
+    "huawei-nova-16s-5g-12gb-256gb-starry-black:noon",
+    "vivo-y05-4g-4gb-128gb-black:noon",
+    "honor-play20a-4g-4gb-64gb-light-blue:noon",
+    "xiaomi-redmi-17-4g-6gb-256gb-oak-green:noon",
+    "tecno-spark-slim-4g-8gb-256gb-cool-black:noon",
+    "apple-iphone-18-pro-5g-12gb-256gb-glacier:noon",
+    "xiaomi-redmi-note-17-pro-max-5g-12gb-256gb-black:noon",
+    "xiaomi-redmi-note-15-pro-plus-5g-12gb-512gb-glacier-blue:noon",
+    "apple-iphone-18-pro-max-5g-12gb-256gb-glacier:noon",
+    "samsung-galaxy-s26-5g-12gb-256gb-cobalt-violet:noon",
+    "huawei-nova-15-max-4g-8gb-256gb-lake-cyan:noon",
+    "capixy-hair-serum-120ml:noon",
+    "apple-iphone-15-5g-128gb-black:noon",
+    "apple-iphone-15-pro-5g-128gb-white-titanium-refurbished:noon",
+    "apple-iphone-15-pro-max-5g-256gb-black-titanium-refurbished:noon",
+    "apple-iphone-16-5g-128gb-black:noon",
+    "apple-iphone-16-pro-5g-128gb-black-titanium-refurbished:noon",
+    "apple-iphone-16-pro-max-5g-256gb-desert-titanium-refurbished:noon",
+    "fashion-activ-loose-fit-cotton-slip-on-printed-hoodie-light-brown-135262757:jumia",
+    "fashion-waterproof-winter-puffer-jacket-with-removable-hood-ze86d06052546ed8638fez:noon",
+    "fashion-black-man-regular-fit-lined-puffer-jacket-casual-zf517cd453a36ef42381az:noon"
   ],
-  "unavailable_count": 11,
-  "unavailable_products": [
-    {
-      "product": "pampers-baby-dry-size-1-60",
-      "store": "jumia",
-      "reason": "persisted_unavailable"
-    },
-    {
-      "product": "infinix-hot-60-pro",
-      "store": "jumia",
-      "reason": "persisted_unavailable"
-    },
-    {
-      "product": "realme-c75",
-      "store": "jumia",
-      "reason": "persisted_unavailable"
-    },
-    {
-      "product": "lg-washer-f4y2vygyp-9kg",
-      "store": "jumia",
-      "reason": "persisted_unavailable"
-    },
-    {
-      "product": "black-decker-airfryer-af350-b5",
-      "store": "jumia",
-      "reason": "persisted_unavailable"
-    },
-    {
-      "product": "philips-airfryer-hd9200-91",
-      "store": "jumia",
-      "reason": "persisted_unavailable"
-    },
-    {
-      "product": "samsung-65-u8000h",
-      "store": "jumia",
-      "reason": "persisted_unavailable"
-    },
-    {
-      "product": "honor-600-lite-5g-8gb-256gb-velvet-black",
-      "store": "jumia",
-      "reason": "persisted_unavailable"
-    },
-    {
-      "product": "samsung-galaxy-a27-5g-6gb-128gb-black",
-      "store": "jumia",
-      "reason": "persisted_unavailable"
-    },
-    {
-      "product": "samsung-galaxy-a27-5g-6gb-128gb-light-pink",
-      "store": "jumia",
-      "reason": "persisted_unavailable"
-    },
-    {
-      "product": "xiaomi-redmi-note-15-pro-5g-12gb-512gb-titanium",
-      "store": "jumia",
-      "reason": "persisted_unavailable"
-    }
-  ],
+  "unavailable_count": 0,
+  "unavailable_products": [],
   "details": [
     {
-      "product": "samsung-galaxy-a18-4g-6gb-128gb-silver",
+      "product": "xiaomi-poco-c95-pro-4g-8gb-256gb-blue",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "honor-600-lite-5g-8gb-256gb-velvet-black",
-      "store": "jumia",
-      "status": "unavailable",
-      "reason": "redirect_category"
+      "product": "xiaomi-poco-c95-pro-4g-8gb-256gb-blue",
+      "store": "noon",
+      "status": "blocked"
     },
     {
-      "product": "samsung-galaxy-a27-5g-6gb-128gb-black",
-      "store": "jumia",
-      "status": "unavailable",
-      "reason": "redirect_category"
-    },
-    {
-      "product": "samsung-galaxy-a37-5g-8gb-256gb-awesome-gray-green",
-      "store": "jumia",
-      "status": "ok",
-      "old_price": 25444,
-      "new_price": 30000
-    },
-    {
-      "product": "xiaomi-redmi-17-5g-6gb-256gb-black",
+      "product": "vivo-y21-5g-4gb-128gb-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-galaxy-a08-4g-6gb-128gb-silver",
+      "product": "vivo-y21-5g-4gb-128gb-black",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "huawei-nova-16s-5g-12gb-256gb-starry-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "vivo-y31d-4g-8gb-128gb-gold",
+      "product": "huawei-nova-16s-5g-12gb-256gb-starry-black",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "vivo-y05-4g-4gb-128gb-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-galaxy-s26-ultra-5g-12gb-512gb-black",
+      "product": "vivo-y05-4g-4gb-128gb-black",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "honor-play20a-4g-4gb-64gb-light-blue",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "honor-600-lite-5g-8gb-128gb-desert-gold",
+      "product": "honor-play20a-4g-4gb-64gb-light-blue",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "xiaomi-redmi-17-4g-6gb-256gb-oak-green",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "honor-600-5g-8gb-256gb-golden-white",
+      "product": "xiaomi-redmi-17-4g-6gb-256gb-oak-green",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "tecno-spark-slim-4g-8gb-256gb-cool-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "honor-x7e-4g-6gb-256gb-sunrise-orange",
+      "product": "tecno-spark-slim-4g-8gb-256gb-cool-black",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "apple-iphone-18-pro-5g-12gb-256gb-glacier",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "honor-x7e-4g-6gb-128gb-midnight-black",
+      "product": "apple-iphone-18-pro-5g-12gb-256gb-glacier",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "xiaomi-redmi-note-17-pro-max-5g-12gb-256gb-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "honor-600-pro-5g-12gb-512gb-orange",
+      "product": "xiaomi-redmi-note-17-pro-max-5g-12gb-256gb-black",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "xiaomi-redmi-note-15-pro-plus-5g-12gb-512gb-glacier-blue",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "xiaomi-redmi-note-15-pro-5g-12gb-512gb-black",
+      "product": "xiaomi-redmi-note-15-pro-plus-5g-12gb-512gb-glacier-blue",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "apple-iphone-18-pro-max-5g-12gb-256gb-glacier",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "xiaomi-redmi-note-15-pro-5g-12gb-256gb-black",
+      "product": "apple-iphone-18-pro-max-5g-12gb-256gb-glacier",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "samsung-galaxy-s26-5g-12gb-256gb-cobalt-violet",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-galaxy-s25-fe-5g-8gb-512gb-navy",
+      "product": "samsung-galaxy-s26-5g-12gb-256gb-cobalt-violet",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "huawei-nova-15-max-4g-8gb-256gb-lake-cyan",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-galaxy-a27-5g-6gb-128gb-light-pink",
-      "store": "jumia",
-      "status": "unavailable",
-      "reason": "redirect_category"
+      "product": "huawei-nova-15-max-4g-8gb-256gb-lake-cyan",
+      "store": "noon",
+      "status": "blocked"
     },
     {
-      "product": "samsung-galaxy-a37-5g-8gb-256gb-awesome-lavender",
-      "store": "jumia",
-      "status": "ok",
-      "old_price": 30000,
-      "new_price": 25055
-    },
-    {
-      "product": "xiaomi-redmi-17-5g-4gb-256gb-deep-blue",
+      "product": "capixy-hair-serum-120ml",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-galaxy-a57-5g-12gb-512gb-awesome-gray",
-      "store": "jumia",
-      "status": "ok",
-      "old_price": 35350,
-      "new_price": 38199
+      "product": "capixy-hair-serum-120ml",
+      "store": "noon",
+      "status": "blocked"
     },
     {
-      "product": "infinix-hot-70-4g-6gb-128gb-dive-blue",
+      "product": "apple-iphone-15-5g-128gb-black",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "apple-iphone-15-pro-5g-128gb-white-titanium-refurbished",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "apple-iphone-15-pro-max-5g-256gb-black-titanium-refurbished",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "apple-iphone-16-5g-128gb-black",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "apple-iphone-16-pro-5g-128gb-black-titanium-refurbished",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "apple-iphone-16-pro-max-5g-256gb-desert-titanium-refurbished",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "fashion-lc-waikiki-regular-fit-hooded-mens-puffer-coat-135530764",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "vivo-y500-4g-6gb-256gb-white",
+      "product": "fashion-defacto-water-repellent-regular-fit-hooded-zip-up-puffer-jacke-135305759",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "xiaomi-redmi-17-5g-6gb-256gb-deep-blue",
+      "product": "fashion-lc-waikiki-reversible-hooded-mens-puffer-coat-135477984",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "xiaomi-redmi-note-15-pro-5g-12gb-512gb-titanium",
-      "store": "jumia",
-      "status": "unavailable",
-      "reason": "redirect_category"
-    },
-    {
-      "product": "oppo-reno-15-5g-12gb-256gb-twilight-blue",
+      "product": "fashion-lc-waikiki-standard-fit-hooded-mens-puffer-coat-135091762",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "xiaomi-redmi-note-17-4g-8gb-256gb-celestial-purple",
+      "product": "fashion-lc-waikiki-standard-fit-mens-puffer-coat-135470688",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "infinix-smart-20-4g-4gb-64gb-sunlike-orange",
+      "product": "fashion-defacto-regular-fit-puffer-jacket-135049529",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "xiaomi-redmi-a7-pro-4g-4gb-128gb-sunset-orange",
+      "product": "fashion-abova-mens-winter-puffer-jacket-with-flap-pockets-frontback-pr-135487165",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "honor-t10-4g-4gb-64gb-silver",
+      "product": "fashion-alnasser-men-fleece-hoodie-kangaroo-pocket-135309719",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "infinix-smart-10-4g-4gb-128gb-twilight-gold",
+      "product": "fashion-alnasser-men-full-zip-hoodie-135309684",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "xiaomi-redmi-note-17-5g-8gb-256gb-sky-teal",
-      "store": "jumia",
-      "status": "ok",
-      "old_price": 18199,
-      "new_price": 18188
-    },
-    {
-      "product": "samsung-galaxy-s26-ultra-5g-12gb-256gb-white",
+      "product": "fashion-alnasser-men-printed-hoodie-kangaroo-pocket-135308957",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-galaxy-a07s-4g-4gb-64gb-black",
+      "product": "fashion-alnasser-marine-graphic-pullover-hoodie-135276702",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-galaxy-a07s-4g-4gb-64gb-green",
+      "product": "fashion-activ-loose-fit-cotton-slip-on-printed-hoodie-light-brown-135262757",
+      "store": "jumia",
+      "status": "anomaly_rejected",
+      "old_price": 899,
+      "rejected_price": 1999
+    },
+    {
+      "product": "fashion-alnasser-graphic-crew-neck-sweatshirt-135277295",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-galaxy-a07s-4g-4gb-64gb-light-violet",
+      "product": "fashion-clover-mens-winter-fleece-lined-plush-cotton-melton-hoodie-135482964",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "honor-x9e-pro-5g-8gb-256gb-deep-purple",
+      "product": "fashion-generic-mens-conquer-hoodie-burgundy-135570228",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "honor-x9e-pro-5g-8gb-256gb-reddish-brown",
+      "product": "fashion-defacto-man-denim-trousers-black-134565032",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "oppo-a6-4g-6gb-128gb-sapphire-blue",
+      "product": "fashion-lc-waikiki-regular-fit-mens-jogger-trousers-135244357",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "honor-600-5g-8gb-256gb-black",
+      "product": "fashion-lc-waikiki-780-jogger-mens-jeans-133745879",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "honor-600-5g-12gb-256gb-black",
+      "product": "fashion-defacto-baggy-fit-regular-waist-wide-leg-five-pocket-jeans-135305729",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "huawei-nova-16s-pro-12gb-256gb-black",
+      "product": "fashion-lc-waikiki-779-regular-fit-mens-jeans-134834478",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "oppo-reno-15-5g-12gb-512gb-aurora-white",
+      "product": "fashion-lc-waikiki-slim-fit-twill-mens-cargo-trousers-135083495",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "oppo-reno-15f-5g-12gb-256gb-twilight-blue",
+      "product": "fashion-lc-waikiki-700-straight-mens-jeans-134838211",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "honor-play20a-4g-4gb-64gb-midnight-black",
+      "product": "fashion-generic-mens-winter-plaid-flannel-overshirt-brown-135507334",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-galaxy-a57-5g-12gb-512gb-awesome-lilac",
+      "product": "fashion-lc-waikiki-crew-neck-plaid-mens-knitwear-sweater-135529793",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "xiaomi-redmi-note-17-5g-8gb-256gb-celestial-purple",
+      "product": "fashion-lc-waikiki-relaxed-fit-plaid-wool-blend-mens-shirt-134512972",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-galaxy-a18-4g-6gb-128gb-black",
+      "product": "fashion-defacto-oversize-fit-crew-neck-knitwear-pullover-135484153",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "tecno-spark-50-4g-6gb-128gb-ink-black",
+      "product": "fashion-lc-waikiki-crew-neck-mens-knitwear-sweater-135472837",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "huawei-nova-y74-4g-8gb-256gb-black",
+      "product": "fashion-defacto-relaxed-fit-striped-with-shirt-detail-knit-pullover-135488553",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "joyroom-jr-w050-magnetic-power-bank-10000mah-ring-holder-black",
-      "store": "jumia",
-      "status": "ok"
+      "product": "fashion-waterproof-winter-puffer-jacket-with-removable-hood-ze86d06052546ed8638fez",
+      "store": "noon",
+      "status": "blocked"
+    },
+    {
+      "product": "fashion-black-man-regular-fit-lined-puffer-jacket-casual-zf517cd453a36ef42381az",
+      "store": "noon",
+      "status": "blocked"
     }
   ],
   "slice_unusable_price_records": 0,
@@ -348,164 +371,169 @@
   "notify": {
     "skipped": "no_drop"
   },
-  "products_refreshed": 46,
-  "refresh_scope": "Jumia URLs only; other retailer URLs were not fetched in this slice",
+  "products_refreshed": 41,
+  "refresh_scope": "Jumia URLs in this product slice; Noon probe blocked, Noon product rows/history and verdict changes from that probe were not applied.",
   "slice": {
-    "start_index": 787,
-    "end_index_exclusive": 837,
+    "start_index": 837,
+    "end_index_exclusive": 887,
     "product_indices": [
-      787,
-      788,
-      789,
-      790,
-      791,
-      792,
-      793,
-      794,
-      795,
-      796,
-      797,
-      798,
-      799,
-      800,
-      801,
-      802,
-      803,
-      804,
-      805,
-      806,
-      807,
-      808,
-      809,
-      810,
-      811,
-      812,
-      813,
-      814,
-      815,
-      816,
-      817,
-      818,
-      819,
-      820,
-      821,
-      822,
-      823,
-      824,
-      825,
-      826,
-      827,
-      828,
-      829,
-      830,
-      831,
-      832,
-      833,
-      834,
-      835,
-      836
+      837,
+      838,
+      839,
+      840,
+      841,
+      842,
+      843,
+      844,
+      845,
+      846,
+      847,
+      848,
+      849,
+      850,
+      851,
+      852,
+      853,
+      854,
+      855,
+      856,
+      857,
+      858,
+      859,
+      860,
+      861,
+      862,
+      863,
+      864,
+      865,
+      866,
+      867,
+      868,
+      869,
+      870,
+      871,
+      872,
+      873,
+      874,
+      875,
+      876,
+      877,
+      878,
+      879,
+      880,
+      881,
+      882,
+      883,
+      884,
+      885,
+      886
     ],
     "product_indices_selected": [
-      787,
-      788,
-      789,
-      790,
-      791,
-      792,
-      793,
-      794,
-      795,
-      796,
-      797,
-      798,
-      799,
-      800,
-      801,
-      802,
-      803,
-      804,
-      805,
-      806,
-      807,
-      808,
-      809,
-      810,
-      811,
-      812,
-      813,
-      814,
-      815,
-      816,
-      817,
-      818,
-      819,
-      820,
-      821,
-      822,
-      823,
-      824,
-      825,
-      826,
-      827,
-      828,
-      829,
-      830,
-      831,
-      832,
-      833,
-      834,
-      835,
-      836
+      837,
+      838,
+      839,
+      840,
+      841,
+      842,
+      843,
+      844,
+      845,
+      846,
+      847,
+      848,
+      849,
+      850,
+      851,
+      852,
+      853,
+      854,
+      855,
+      856,
+      857,
+      858,
+      859,
+      860,
+      861,
+      862,
+      863,
+      864,
+      865,
+      866,
+      867,
+      868,
+      869,
+      870,
+      871,
+      872,
+      873,
+      874,
+      875,
+      876,
+      877,
+      878,
+      879,
+      880,
+      881,
+      882,
+      883,
+      884,
+      885,
+      886
     ],
-    "products_with_jumia_urls": 50,
-    "jumia_urls_selected": 50,
-    "catalogue_size": 857,
-    "products_without_jumia_url_in_range": 0,
+    "products_with_jumia_urls": 42,
+    "jumia_urls_selected": 42,
+    "catalogue_size": 962,
+    "products_without_jumia_url_in_range": 8,
     "wrapped_catalogue": false
   },
   "refresh_cursor": {
-    "next_index": 837,
-    "next_product_id": "xiaomi-poco-c95-pro-4g-8gb-256gb-blue",
+    "next_index": 887,
+    "next_product_id": "fashion-atum-womens-puffer-jacket-121397401",
     "cycle": 0,
     "slice_url_target": 50,
-    "last_completed_at": "2026-12-19T19:26:17+02:00",
+    "last_completed_at": "2026-12-19T20:44:32+02:00",
     "total_catalogue_products": 962
   },
   "store_summary": {
     "jumia": {
-      "attempted_urls": 50,
+      "attempted_urls": 42,
       "status_counts": {
-        "ok": 46,
-        "unavailable": 4
+        "ok": 41,
+        "anomaly_rejected": 1
       },
-      "products_with_successful_read": 46,
-      "last_attempt_at": "2026-12-19T19:26:17+02:00"
+      "products_with_successful_read": 41,
+      "last_attempt_at": "2026-12-19T20:44:32+02:00"
     },
     "noon": {
-      "attempted_urls": 0,
-      "status": "not_attempted_from_this_path",
-      "note": "handled by the separate browser-based path"
+      "attempted_urls": 22,
+      "status_counts": {
+        "blocked": 22
+      },
+      "products_with_successful_read": 0,
+      "last_attempt_at": "2026-12-19T20:44:32+02:00",
+      "data_merged": false,
+      "note": "Noon rows were left unchanged; gentle retry deferred until tomorrow."
     },
     "amazon": {
       "attempted_urls": 0,
-      "status": "not_attempted_from_this_path",
-      "note": "not tracked for stored prices"
+      "status": "not_attempted",
+      "note": "link-only; no Amazon price read"
     },
     "raneen": {
       "attempted_urls": 0,
-      "status": "not_attempted_in_this_slice"
+      "status": "not_attempted"
     },
     "carrefour": {
       "attempted_urls": 0,
-      "status": "not_attempted_in_this_slice"
+      "status": "not_attempted"
     },
     "sharafdg": {
       "attempted_urls": 0,
-      "status": "not_attempted_in_this_slice"
+      "status": "not_attempted"
     },
     "aliexpress": {
       "attempted_urls": 0,
-      "status": "not_attempted_in_this_slice"
+      "status": "not_attempted"
     }
   },
   "skip_summary": {
@@ -561,5 +589,9 @@
     "elapsed_limit_seconds": 120,
     "request_counts_per_store": "unknown",
     "notify_called": false
-  }
+  },
+  "last_run": "2026-12-19T20:44:32+02:00",
+  "last_completed_at": "2026-12-19T20:44:32+02:00",
+  "drops": 0,
+  "notifications": 0
 }
