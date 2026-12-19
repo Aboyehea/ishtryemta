@@ -21,6 +21,9 @@ OUT_HTML = os.path.join(HERE, "index.html")
 OUT_SITEMAP = os.path.join(HERE, "sitemap.xml")
 OUT_ROBOTS = os.path.join(HERE, "robots.txt")
 OUT_SW = os.path.join(HERE, "sw.js")
+# Homepage catalogue data: a separate file, never inlined into index.html
+# (2026-12-19, speed work). See main().
+OUT_DATA = os.path.join(HERE, "products", "catalogue.js")
 PRODUCTS_DIR = os.path.join(HERE, "products")
 # Host the site is published on. Default is the current GitHub Pages URL;
 # a Cloudflare Pages build passes SITE_URL so canonicals, the sitemap and
@@ -926,7 +929,12 @@ footer p{margin:0}
 JS = """<script>
 /* مولّد آليًا من products.json بواسطة build.py — لا تعدل الأسعار هنا، عدّل products.json ثم شغّل build.py.
    stale:true = آخر سعر مسجل للمتجر (زحف قديم) وليس سعرًا حيًا مؤكدًا اليوم. */
-const PRODUCTS = __PRODUCTS_JSON__;
+/* The catalogue does NOT live in this document (2026-12-19): it is fetched
+   from products/catalogue.js after the page is up. Inlining all 845 products made index.html
+   1.7 MB, so a phone had to download and parse the whole catalogue before it
+   could paint anything. Everything below runs unchanged once the data lands. */
+let PRODUCTS = [];
+let booted = false;
 const CATS = __CATS_JSON__;
 const VERDICTS = [
   {id:"all", label:"كل الأحكام"},
@@ -1010,8 +1018,6 @@ function searchHay(p){
   const catLabel = (CATS.find(c => c.id === p.cat) || {label:""}).label;
   return normAr([p.name, p.spec, catLabel, p.brand || "", p.id.replace(/-/g, " "), p.prices.map(x => x.store).join(" ")].join(" "));
 }
-PRODUCTS.forEach(p => { p._hay = searchHay(p); p._tokens = p._hay.split(/[\\s\\-–—\\/().,،:؛]+/).filter(Boolean); });
-
 /* Split tokens at letter↔digit boundaries (UA43F6000 → ua, 43, f6000) and add
    light-stem variants (شاشات/شاشه → شاش) so size + category words match model
    codes and plurals. Query words get the same treatment in render(). The stem
@@ -1019,7 +1025,6 @@ PRODUCTS.forEach(p => { p._hay = searchHay(p); p._tokens = p._hay.split(/[\\s\\-
    never degrades to "و" and still can't match "سنوات". */
 function splitNum(t){ return t.replace(/([a-zا-ي])(\d)/g, "$1 $2").replace(/(\d)([a-zا-ي])/g, "$1 $2").split(" "); }
 function stem(w){ const s = w.replace(/ات$/, "").replace(/ه$/, ""); return s.length >= 3 ? s : w; }
-PRODUCTS.forEach(p => { const sp = p._tokens.flatMap(t => splitNum(t)); p._tokens = sp.concat(sp.map(stem)).filter(Boolean); });
 /* Search scoring (2026-12-19). The old rule was "every query word is a prefix
    of some token", so «آيفون 15» returned a 15W MagSafe case: the accessory's
    title carries both words and the phones did not outrank it. Now the product
@@ -1028,12 +1033,19 @@ PRODUCTS.forEach(p => { const sp = p._tokens.flatMap(t => splitNum(t)); p._token
    a bonus, and accessory words are pushed down unless the shopper asked for an
    accessory. */
 const ACC_WORDS = ["كفر","جراب","غطاء","حمايه","حماية","سكرين","فيلم","كابل","محول","ادابتر","حامل","ستاند","لاصق","قلم","ريموت","حافظة","شاحن","شنطة"];
+/* Build the whole search index once - called by boot() when the
+   catalogue arrives (it is fetched after the page is up). */
+function indexCatalog(){
+PRODUCTS.forEach(p => { p._hay = searchHay(p); p._tokens = p._hay.split(/[\\s\\-–—\\/().,،:؛]+/).filter(Boolean); });
+
+PRODUCTS.forEach(p => { const sp = p._tokens.flatMap(t => splitNum(t)); p._tokens = sp.concat(sp.map(stem)).filter(Boolean); });
 PRODUCTS.forEach(p => {
   p._nameNorm = normAr(p.name);
   p._rawToks = p._nameNorm.split(/[\s\-–—\/().,،:؛]+/).filter(Boolean);
   const nsp = p._rawToks.flatMap(t => splitNum(t));
   p._nameToks = nsp.concat(nsp.map(stem)).filter(Boolean);
 });
+}
 let activeCat = "all", activeVerdict = "all", query = "";
 const ALERT_KEY = "ishtryemta_alerts_v1";
 const getAlerts = () => { try { return JSON.parse(localStorage.getItem(ALERT_KEY) || "[]"); } catch(e){ return []; } };
@@ -1110,7 +1122,8 @@ function buildFilters(){
   });
 }
 
-function render(){
+function render(keepCount){
+  if (!PRODUCTS.length) return;   /* catalogue not here yet — nothing to draw */
   const grid = document.getElementById("grid");
   const alerts = getAlerts();
   const qWords = normAr(query).split(" ").filter(Boolean).flatMap(w => splitNum(w)).map(stem).filter(Boolean);
@@ -1185,9 +1198,26 @@ function render(){
   const strong = qWords.length
     ? list.filter(p => qWords.every(w => p._nameToks.some(t => t.startsWith(w)))).length : 0;
   updateLive(list.length, strong);
-  if (!list.length){ grid.innerHTML = query.trim() ? "" : '<div class="empty">جرّب كلمة مختلفة أو غيّر الفلتر.</div>'; return; }
+  if (!list.length){ grid.innerHTML = query.trim() ? "" : '<div class="empty">جرّب كلمة مختلفة أو غيّر الفلتر.</div>'; currentList = []; shownCount = 0; return; }
+  /* Cards are built in chunks, not all 845 in one innerHTML pass (2026-12-19):
+     one pass built 27k DOM nodes and blocked the main thread for seconds on a
+     phone. The first chunk paints, the sentinel after the grid pulls the next
+     one in as the shopper scrolls. Search, filters, sort and the verdict all
+     still run over every product — they work on the data, not on the DOM. */
+  currentList = list;
+  shownCount = 0;
   grid.innerHTML = "";
-  list.forEach(p => {
+  const chunk = "IntersectionObserver" in window ? Math.min(keepCount || CHUNK, list.length) : list.length;
+  appendCards(chunk);
+  fillViewport();
+}
+
+let currentList = [], shownCount = 0;
+const CHUNK = 24;
+let gridSentinel = null;
+
+function buildCard(p, alerts){
+  {
     const low = lowestFresh(p);
     const card = document.createElement("article");
     card.className = "card";
@@ -1242,17 +1272,68 @@ function render(){
       '<div class="price-line"><b>' + lowTxt + ' <small>جنيه</small></b><span class="store">' + esc(headlineStore) + '</span></div>' +
       '<div class="prices">' + cmpRows + '</div>' + saveLine +
       '<div class="card-actions">' + buyBtn + badge + '</div>';
-    grid.appendChild(card);
-  });
-  grid.querySelectorAll(".watch-btn").forEach(btn => {
-    btn.onclick = () => {
-      const id = btn.dataset.id;
-      let a = getAlerts();
-      if (a.includes(id)) a = a.filter(x => x !== id); else a.push(id);
-      saveAlerts(a);
-      syncPushSubscription();
-      render(); updateBell();
-    };
+    return card;
+  }
+}
+
+/* Append the next `n` cards of the current filtered list. */
+function appendCards(n){
+  const grid = document.getElementById("grid");
+  if (!grid || !currentList.length) return;
+  const alerts = getAlerts();
+  const end = Math.min(currentList.length, shownCount + n);
+  if (end <= shownCount) return;
+  const frag = document.createDocumentFragment();
+  for (let i = shownCount; i < end; i++) frag.appendChild(buildCard(currentList[i], alerts));
+  shownCount = end;
+  grid.appendChild(frag);
+}
+
+/* A 1px marker after the grid: when it comes near the viewport the next chunk
+   is appended. Browsers without IntersectionObserver get every card at once,
+   exactly as before. */
+function gridMore(){
+  if (gridSentinel) return;
+  const grid = document.getElementById("grid");
+  if (!grid) return;
+  gridSentinel = document.createElement("div");
+  gridSentinel.id = "gridMore";
+  gridSentinel.setAttribute("aria-hidden", "true");
+  grid.insertAdjacentElement("afterend", gridSentinel);
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(es => {
+      if (es.some(e => e.isIntersecting)) { appendCards(CHUNK); fillViewport(); }
+    }, { rootMargin: "800px 0px" }).observe(gridSentinel);
+  }
+}
+
+/* If the sentinel is already in view after a render (short list, restored
+   scroll position), keep filling until it is not — otherwise a new, longer
+   list would sit at one chunk until the shopper scrolled away and back. */
+function fillViewport(){
+  if (!gridSentinel) return;
+  let guard = 0;
+  while (shownCount < currentList.length && guard++ < 80) {
+    if (gridSentinel.getBoundingClientRect().top > window.innerHeight + 800) break;
+    appendCards(CHUNK);
+  }
+}
+
+/* One delegated handler for the bell on every card, including the cards that
+   arrive later — they are no longer bound one by one after a full render. */
+function bindGrid(){
+  const grid = document.getElementById("grid");
+  if (!grid) return;
+  grid.addEventListener("click", ev => {
+    const btn = ev.target && ev.target.closest ? ev.target.closest(".watch-btn") : null;
+    if (!btn) return;
+    const id = btn.dataset.id;
+    let a = getAlerts();
+    if (a.includes(id)) a = a.filter(x => x !== id); else a.push(id);
+    saveAlerts(a);
+    syncPushSubscription();
+    const keep = Math.max(shownCount, CHUNK);
+    render(keep); updateBell();
   });
 }
 
@@ -1518,10 +1599,33 @@ sortSelect.onchange = () => { sortMode = sortSelect.value; syncSortOptions(); re
 // Deep link: ?cat=<category id> preselects the category filter (used by product pages).
 const _params = new URLSearchParams(location.search);
 const _catParam = _params.get("cat");
-if (_catParam && CATS.some(c => c.id === _catParam)) { activeCat = _catParam; }
-buildFilters();
-render();
-updateBell();
+
+function boot(){
+  if (booted) return;
+  booted = true;
+  indexCatalog();
+  if (_catParam && CATS.some(c => c.id === _catParam)) { activeCat = _catParam; }
+  bindGrid();
+  gridMore();
+  buildFilters();
+  render();
+  updateBell();
+}
+function catalogFailed(){
+  const grid = document.getElementById("grid");
+  if (grid && !booted) grid.innerHTML = '<div class="empty">مش قادرين نحمّل المنتجات دلوقتي — اسحب الصفحة عشان تحدّثها.</div>';
+}
+/* Fetch the catalogue now that the page itself is up. */
+(function loadCatalog(){
+  const rc = document.getElementById("resultsCount");
+  if (rc) rc.textContent = "بنحمّل المنتجات…";
+  const s = document.createElement("script");
+  s.src = "products/catalogue.js";
+  s.async = true;
+  s.onload = () => { if (window.PDATA && window.PDATA.products) { PRODUCTS = window.PDATA.products; boot(); } else catalogFailed(); };
+  s.onerror = catalogFailed;
+  document.head.appendChild(s);
+})();
 </script>"""
 
 # Shared header widget (bell + «نبّهني لو سعره نزل» + push) for the pages that
@@ -2478,8 +2582,18 @@ def main():
     cat_nav = " ".join(f'<a href="category/{c["id"]}.html">{html.escape(c["label"])}</a>'
                        for c in cats if c["id"] != "all")
 
-    js = (JS.replace("__PRODUCTS_JSON__", json.dumps(js_products(products, history), ensure_ascii=False))
-            .replace("__CATS_JSON__", json.dumps(cats, ensure_ascii=False))
+    # Homepage catalogue as its own file (2026-12-19 speed work). It used to be
+    # inlined into index.html, which made one document carry all 845 products:
+    # 1.25 MB of JSON that every phone had to download and parse before the page
+    # could paint. The homepage now fetches it after first paint.
+    with open(OUT_DATA, "w", encoding="utf-8") as f:
+        f.write("/* Generated by build.py from products.json. The homepage fetches this "
+                "after the page is up; never edit by hand. */\n")
+        f.write("window.PDATA=")
+        f.write(json.dumps({"products": js_products(products, history)}, ensure_ascii=False))
+        f.write(";\n")
+
+    js = (JS.replace("__CATS_JSON__", json.dumps(cats, ensure_ascii=False))
             .replace("__VAPID_PUBLIC_KEY__", VAPID_PUBLIC_KEY))
 
     html_out = (HTML_TEMPLATE
