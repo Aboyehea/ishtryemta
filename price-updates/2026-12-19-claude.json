@@ -61,5 +61,19 @@
     "price": 18818.35,
     "read_at": "2026-12-19T19:55:00+02:00",
     "url": "https://www.noon.com/egypt-en/50-inch-crystal-uhd-4k-smart-tv-vision-ai-hdr10-crystal-processor-4k-motion-xcelerator-tizen-os-2026-ua50u8000huxeg-ua50u8000huxeg-black/N70369505V/p/"
+  },
+  {
+    "productId": "asus-vivobook-15-x1504ma-bq853w",
+    "store": "noon",
+    "price": 30499,
+    "read_at": "2026-12-19T20:02:00+02:00",
+    "url": "https://www.noon.com/egypt-en/laptop-asus-vivobook-x1504ma-bq853w-core-3-304-ram-8gb-hd-512gb-ssd-intel-graphics-15-6-fhd-1920x1080-wide-view-chiclet-keyboard-with-num-key-win-90nb17i2-m00h70-cool-silver/N70431713V/p/?o=f80393da120982ed"
+  },
+  {
+    "productId": "asus-vivobook-15-x1504va-bq4615w",
+    "store": "noon",
+    "price": 33499,
+    "read_at": "2026-12-19T20:03:00+02:00",
+    "url": "https://www.noon.com/egypt-en/vivobook-15-x1504va-bq4615w-laptop-with-15-6-inch-display-core-5-120u-processor-8gb-ram-512gb-ssd-intel-graphics-windows-11-english-arabic-cool-silver/N70386351V/p/"
   }
 ]
