@@ -1272,6 +1272,7 @@ async function scPut(ctx, env, qKey, payload) {
 // under 50 minutes old, unless the new results carry Noon cards the old entry
 // lacked.
 async function scMaybePut(ctx, env, qKey, payload) {
+  if (kvQuiet()) return;
   const prev = await scGet(env, qKey);
   const prevHasNoon = prev && Array.isArray(prev.results) && prev.results.some((r) => r.store === 'noon');
   const fresh = prev && prev.at && Date.now() - Date.parse(prev.at) < 3000000;
@@ -2128,6 +2129,7 @@ async function qlog(env, raw) {
   if (!env || !env.PUSH_SUBS) return;
   const q = normArW(raw).slice(0, 60);
   if (!q || q.length < 2 || q.length > 60) return;
+  if (kvQuiet()) return;
   try {
     const key = 'q:' + q;
     const cur = (await env.PUSH_SUBS.get(key, 'json')) || { n: 0 };
@@ -2169,6 +2171,7 @@ function srcBuffer(hit) {
 }
 async function srcFlush(env, force) {
   if (!env || !env.PUSH_SUBS || !SRC_BUF.size) return 0;
+  if (kvQuiet()) return 0;
   const now = Date.now();
   if (!force && now - SRC_LAST_FLUSH < SRC_FLUSH_MS) return 0;
   const rows = [];
@@ -2291,6 +2294,7 @@ async function jumiaCached(env, nq) {
 }
 async function jumiaPut(env, nq, results, meta) {
   if (!env || !env.PUSH_SUBS) return;
+  if (kvQuiet()) return;
   try {
     const row = { at: new Date().toISOString(), results: results || [] };
     if (meta) {
@@ -2318,6 +2322,15 @@ const JUMIA_PASS_LIMIT = 2;
    The cron is hourly from that deploy, so the resumed rate is about 24 ticks a
    day instead of 144. */
 const WARM_RESUME_AT = Date.parse('2026-12-20T00:00:00Z');
+/* ONE GATE FOR EVERY CACHE, ANALYTICS AND QUERY-COUNTER WRITE (2026-12-19
+   22:45 EET). The namespace allows 1,000 writes a UTC day and the day stood at
+   941 with over three hours left, so the remainder is reserved for the writes a
+   visitor would notice if they failed: push signup, partner codes, rate
+   limits. A cold search still answers from the live fetch - it just does not
+   store what it found. Warming itself is paused by the cron's own
+   WARM_RESUME_AT check; this gate catches the external writer and the
+   per-visitor paths that the cron gate never touched. */
+function kvQuiet() { return Date.now() < WARM_RESUME_AT; }
 const JUMIA_CHALLENGE_BACKOFF_MS = 2 * 3600 * 1000;
 
 async function jumiaStats(env) {
@@ -2490,6 +2503,7 @@ async function seenDel(env, q) {
    whose tier says they are due, and back off exponentially when Noon refuses
    instead of leaving the key empty forever. */
 async function warmBatch(env, limit) {
+  if (kvQuiet()) return 0;
   const idx = await warmIndex(env);
   const max = limit || 6;
   let pos = 0;
@@ -3053,6 +3067,12 @@ export default {
       try { body = await request.json(); } catch { return json({ error: 'bad_json' }, 400); }
       const q = normArW(body && (body.q || body.query) || '').slice(0, 100);
       if (!q) return json({ error: 'missing_q' }, 400);
+      /* Write ceiling: refuse the save outright while the daily allowance is
+         being protected, and say why, so the runner backs off instead of
+         retrying. 503 is the shape it already handles for a full allowance. */
+      if (kvQuiet()) {
+        return json({ saved: false, q, error: 'kv_quiet', note: 'warming paused until the KV write allowance resets at 00:00 UTC' }, 503);
+      }
       /* A runner may send a plain Noon product URL; derive the tracked link
          here, from the same suffix the catalogue uses, so the rule lives in
          one place. Rows with neither a product URL nor a tracked link are
@@ -3122,6 +3142,7 @@ export default {
         const tok = u.searchParams.get('token') || '';
         const sameOrigin = /^https?:\/\/(ishtryemta\.com|www\.ishtryemta\.com|ishtryemta\.pages\.dev|[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev)/i.test(origin);
         if (!sameOrigin && !(env.NOTIFY_TOKEN && tok === env.NOTIFY_TOKEN)) return json({ error: 'forbidden' }, 403);
+        if (kvQuiet()) return json({ skipped: 'kv_quiet', note: 'warming paused until the KV write allowance resets at 00:00 UTC' }, 503);
         try {
           return json({ run: await jumiaWarmPass(env, parseInt(u.searchParams.get('n') || '6', 10) || 6) });
         } catch (e) {
