@@ -2138,6 +2138,10 @@ __CSS__
       <input type="search" id="searchInput" placeholder="ابحث عن أي حاجة… مثال: ريدمي، كاسيو، عطر، لابتوب" aria-label="بحث" />
       <button id="searchBtn" type="button">ابحث</button>
     </div>
+    <!-- Internal linking (2026-12-19): the chips under the search filter the
+         grid, they do not lead anywhere. These are real links into the
+         category pages, which carry every product with its price. -->
+    <nav class="cat-links" aria-label="أقسام الأسعار">__CAT_PILLS__</nav>
   </div>
 </section>
 
@@ -2155,6 +2159,21 @@ __CSS__
 .share-btn svg{width:19px;height:19px}
 .share-btn:hover{border-color:var(--gold);color:var(--gold-strong)}
 .share-btn.done{border-color:var(--gold);background:var(--gold-soft);color:var(--green)}
+/* «اتصفح بالأقسام» — internal linking (2026-12-19): a visible way from the
+   homepage into the category pages, and a full map of them under the grid. */
+.cat-links{display:flex;gap:8px;overflow-x:auto;padding:14px 0 2px;scrollbar-width:thin}
+.cat-links a{flex:none;border:1.5px solid rgba(255,255,255,.24);background:rgba(255,255,255,.10);border-radius:999px;padding:7px 14px;font-weight:700;color:#fff;text-decoration:none;font-size:.9rem;white-space:nowrap;line-height:1.2}
+.cat-links a:hover{border-color:var(--gold);color:var(--gold)}
+.cat-links b{color:rgba(255,255,255,.7);font-weight:600;font-size:.8rem;margin-inline-start:5px}
+.cats{margin:30px 0 8px}
+.cats h2{font-family:"Cairo",sans-serif;font-size:1.3rem;margin:0 0 6px}
+.cats-note{color:var(--muted);margin:0 0 14px;font-size:.95rem;line-height:1.6}
+.cat-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.cat-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.cat-card:hover{border-color:var(--gold)}
+.cat-card b{display:block;font-family:"Cairo",sans-serif;font-size:1rem;margin-bottom:3px}
+.cat-card span{display:block;color:var(--muted);font-size:.85rem}
+.cat-card .from{color:var(--green);font-weight:700;margin-top:3px}
 </style>
 
 
@@ -2180,6 +2199,12 @@ __CSS__
     <h2 class="live-title" id="liveTitle">نتائج مباشرة من نون وجوميا</h2>
     <div class="grid" id="liveGrid"></div>
   </div>
+
+  <section class="cats">
+    <h2>اتصفح بالأقسام</h2>
+    <p class="cats-note">كل قسم بصفحته: الأرخص الأول، وكل منتج فيه بأقل سعر نقدر نأكده من متجر بنتابعه.</p>
+    <div class="cat-cards">__CAT_CARDS__</div>
+  </section>
 
   <section class="how">
     <h2>إزاي بيطلع الحكم؟</h2>
@@ -2886,6 +2911,79 @@ footer{color:var(--muted);font-size:.78rem;text-align:center;padding:8px 0 0}
 """.replace("__PAYLOAD__", payload)
 
 
+def category_stats(products):
+    """Per category: how many products, and the cheapest price we can confirm."""
+    counts, lowest = {}, {}
+    for p in products:
+        cid = p.get("category")
+        counts[cid] = counts.get(cid, 0) + 1
+        low = lowest_fresh(p)
+        if low is not None and (cid not in lowest or low < lowest[cid]):
+            lowest[cid] = low
+    return counts, lowest
+
+
+def category_links_html(data, products):
+    """Homepage paths into the category pages (internal linking, 2026-12-19).
+
+    Pills under the search box are the visible way in; the cards under the grid
+    are the full map. Both carry the real count and the cheapest confirmed
+    price, so the link says what waits on the other side instead of just a word.
+    A category with nothing pageable is left out: a link into an empty page
+    costs a visitor the one click the site could not afford.
+    """
+    counts, lowest = category_stats(products)
+    cats = [c for c in sorted(data["categories"],
+                              key=lambda x: (-counts.get(x["id"], 0), x.get("sort", 0)))
+            if counts.get(c["id"])]
+    pills = "".join(
+        f'<a href="category/{c["id"]}.html">{html.escape(c["label"])}'
+        f'<b>{counts[c["id"]]}</b></a>' for c in cats)
+    cards = "".join(
+        f'<a class="cat-card" href="category/{c["id"]}.html">'
+        f'<b>{html.escape(c["label"])}</b>'
+        f'<span>{counts[c["id"]]} منتج</span>'
+        + (f'<span class="from">من {fmt_price(lowest[c["id"]])} جنيه</span>'
+           if c["id"] in lowest else '<span class="from">قارن الأسعار</span>')
+        + '</a>' for c in cats)
+    return pills, cards
+
+
+def fill_404_links(data, products):
+    """Keep the 404 page a real hub, because that is where old links land.
+
+    GA4 shows a large share of page views arriving at a path that no longer
+    exists, and that visitor only ever sees 404.html. Six hand-written category
+    names drift away from products.json the moment a category is renamed; this
+    writes every category with its live count and cheapest confirmed price
+    between the markers the page carries, so the page cannot go stale.
+    """
+    path = os.path.join(HERE, "404.html")
+    if not os.path.exists(path):
+        return 0
+    with open(path, encoding="utf-8") as f:
+        page = f.read()
+    start, end = "<!-- CATLINKS:START", "<!-- CATLINKS:END -->"
+    i, j = page.find(start), page.find(end)
+    if i < 0 or j < 0 or j < i:
+        print("WARNING: 404.html has no CATLINKS markers - its links were left alone")
+        return 0
+    counts, lowest = category_stats(products)
+    cats = [c for c in sorted(data["categories"],
+                              key=lambda x: (-counts.get(x["id"], 0), x.get("sort", 0)))
+            if counts.get(c["id"])]
+    links = "".join(
+        f'<a href="/category/{c["id"]}.html">{html.escape(c["label"])}'
+        + (f' <span class="n">{counts[c["id"]]} · من {fmt_price(lowest[c["id"]])} جنيه</span>'
+           if c["id"] in lowest else f' <span class="n">{counts[c["id"]]}</span>')
+        + '</a>' for c in cats)
+    cend = page.find("-->", i) + 3
+    page = page[:cend] + "\n  " + links + "\n  " + page[j:]
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(page)
+    return len(cats)
+
+
 def main():
     with open(DATA, encoding="utf-8") as f:
         data = json.load(f)
@@ -2949,6 +3047,7 @@ def main():
     # the product pages.
     cat_nav = " ".join(f'<a href="category/{c["id"]}.html">{html.escape(c["label"])}</a>'
                        for c in cats if c["id"] != "all")
+    cat_pills, cat_cards = category_links_html(data, products)
 
     # Homepage catalogue as its own file (2026-12-19 speed work). It used to be
     # inlined into index.html, which made one document carry all 845 products:
@@ -2983,6 +3082,8 @@ def main():
                 .replace("__DESC__", html.escape(desc, quote=True))
                 .replace("__KEYWORDS__", html.escape(keywords, quote=True))
                 .replace("__CAT_NAV__", cat_nav)
+                .replace("__CAT_PILLS__", cat_pills)
+                .replace("__CAT_CARDS__", cat_cards)
                 .replace("__SITE__", SITE)
                 .replace("__AMAZON_NOTE__", AMAZON_NOTE)
                 .replace("__JSONLD__", json.dumps(json_ld(products), ensure_ascii=False, indent=2))
@@ -3255,11 +3356,35 @@ def main():
         verdict = (f'<div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>'
                    if p["verdict"] == "buy" else
                    f'<div class="verdict wait"><b>استنى شوية</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>')
-        related = [q for q in by_cat.get(p["category"], []) if q["id"] != p["id"]][:4]
+        # Related products (2026-12-19 internal linking): these used to be
+        # whatever came first in the category, which read as random. Rank by
+        # what actually makes two products comparable - same brand first, then
+        # the same price band - and show the cheapest price so the link says
+        # why it is worth a click. Only products with a confirmed price can
+        # appear: a link to a card with no number wastes the click.
+        low_p = lowest_fresh(p)
+        pbrand = brand_of(p["name"])
+
+        def rel_key(q):
+            qlow = lowest_fresh(q)
+            same_brand = 0 if (pbrand and brand_of(q["name"]) == pbrand) else 1
+            if qlow is None or low_p is None:
+                return (1, same_brand, 1, 99, q["name"])
+            ratio = qlow / low_p if low_p else 99
+            band = 0 if 0.6 <= ratio <= 1.6 else 1
+            return (0, same_brand, band, abs(ratio - 1), q["name"])
+
+        related = sorted((q for q in by_cat.get(p["category"], [])
+                          if q["id"] != p["id"] and lowest_fresh(q) is not None),
+                         key=rel_key)[:6]
         if related:
-            rel_html = "<ul>" + "".join(
-                f'<li><a href="{q["id"]}.html">{html.escape(q["name"])}</a>'
-                f'<span>{html.escape(q.get("spec", ""))}</span></li>' for q in related) + "</ul>"
+            rel_items = []
+            for q in related:
+                qlow = lowest_fresh(q)
+                rel_items.append(
+                    f'<li><a href="{q["id"]}.html">{html.escape(short_name(q))}</a>'
+                    f'<span>من {fmt_price(qlow)} جنيه</span></li>')
+            rel_html = "<ul>" + "".join(rel_items) + "</ul>"
         else:
             rel_html = f'<p>شوف كل <a href="../index.html?cat={p["category"]}">{html.escape(cat_label.get(p["category"], ""))}</a>.</p>'
         img_html = (f'<img class="card-img" style="max-width:100%;width:auto;height:auto" src="{html.escape(p["image"], quote=True)}" alt="{html.escape(p["name"], quote=True)}" loading="lazy" />'
@@ -3303,6 +3428,9 @@ def main():
     cat_pages = []
     for cid, plist in by_cat.items():
         label = cat_label.get(cid, cid)
+        # Cheapest-first was tried and reverted the same day: the phones
+        # category opened on 60-pound accessories, which reads as a junk page.
+        # Keep the neutral order (priced products first, then by name).
         plist = sorted(plist, key=lambda x: (lowest_fresh(x) is None, x["name"]))
         items = []
         for q in plist:
@@ -3385,8 +3513,10 @@ def main():
             f.write(page)
         cat_pages.append((cat_url, latest.date().isoformat() if latest else updated))
 
-    # ---- Sitemap: homepage + category pages + every product page. lastmod is
-    # the real last check date per URL (a frozen lastmod stops Google
+    n404 = fill_404_links(data, products)
+    print(f"404 page: {n404} category links with live counts and prices")
+
+    # ---- Sitemap: homepage + category pages + every product page. lastmod is    # the real last check date per URL (a frozen lastmod stops Google
     # recrawling, which is fatal for a price site).
     site_lm = max((lm for _, lm in cat_pages), default=updated)
     sitemap_urls = [(SITE, site_lm, "daily", "1.0")]

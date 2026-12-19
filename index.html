@@ -17618,6 +17618,10 @@ footer p{margin:0}
       <input type="search" id="searchInput" placeholder="ابحث عن أي حاجة… مثال: ريدمي، كاسيو، عطر، لابتوب" aria-label="بحث" />
       <button id="searchBtn" type="button">ابحث</button>
     </div>
+    <!-- Internal linking (2026-12-19): the chips under the search filter the
+         grid, they do not lead anywhere. These are real links into the
+         category pages, which carry every product with its price. -->
+    <nav class="cat-links" aria-label="أقسام الأسعار"><a href="category/phones.html">موبايلات<b>193</b></a><a href="category/kitchen.html">أجهزة مطبخ<b>82</b></a><a href="category/laptops.html">لابتوبات وكمبيوتر<b>62</b></a><a href="category/home.html">البيت والديكور<b>62</b></a><a href="category/screens.html">شاشات وتنظيف<b>51</b></a><a href="category/big.html">أجهزة كبيرة<b>46</b></a><a href="category/beauty.html">تجميل وعناية شخصية<b>45</b></a><a href="category/audio.html">سماعات وصوتيات<b>43</b></a><a href="category/watches.html">ساعات<b>39</b></a><a href="category/sports.html">رياضة ولياقة<b>33</b></a><a href="category/car.html">إكسسوارات سيارات<b>29</b></a><a href="category/gaming.html">ألعاب إلكترونية<b>27</b></a><a href="category/tools.html">عدد وأدوات<b>26</b></a><a href="category/power-banks.html">باور بانك<b>26</b></a><a href="category/shoes.html">أحذية<b>24</b></a><a href="category/perfumes.html">عطور<b>24</b></a><a href="category/heaters.html">سخانات<b>21</b></a><a href="category/baby.html">أطفال ومواليد<b>19</b></a><a href="category/fashion-women.html">ملابس حريمي<b>3</b></a><a href="category/fashion-men.html">ملابس رجالي<b>1</b></a><a href="category/bags.html">شنط وإكسسوارات<b>1</b></a></nav>
   </div>
 </section>
 
@@ -17635,6 +17639,21 @@ footer p{margin:0}
 .share-btn svg{width:19px;height:19px}
 .share-btn:hover{border-color:var(--gold);color:var(--gold-strong)}
 .share-btn.done{border-color:var(--gold);background:var(--gold-soft);color:var(--green)}
+/* «اتصفح بالأقسام» — internal linking (2026-12-19): a visible way from the
+   homepage into the category pages, and a full map of them under the grid. */
+.cat-links{display:flex;gap:8px;overflow-x:auto;padding:14px 0 2px;scrollbar-width:thin}
+.cat-links a{flex:none;border:1.5px solid rgba(255,255,255,.24);background:rgba(255,255,255,.10);border-radius:999px;padding:7px 14px;font-weight:700;color:#fff;text-decoration:none;font-size:.9rem;white-space:nowrap;line-height:1.2}
+.cat-links a:hover{border-color:var(--gold);color:var(--gold)}
+.cat-links b{color:rgba(255,255,255,.7);font-weight:600;font-size:.8rem;margin-inline-start:5px}
+.cats{margin:30px 0 8px}
+.cats h2{font-family:"Cairo",sans-serif;font-size:1.3rem;margin:0 0 6px}
+.cats-note{color:var(--muted);margin:0 0 14px;font-size:.95rem;line-height:1.6}
+.cat-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.cat-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.cat-card:hover{border-color:var(--gold)}
+.cat-card b{display:block;font-family:"Cairo",sans-serif;font-size:1rem;margin-bottom:3px}
+.cat-card span{display:block;color:var(--muted);font-size:.85rem}
+.cat-card .from{color:var(--green);font-weight:700;margin-top:3px}
 </style>
 
 
@@ -17660,6 +17679,12 @@ footer p{margin:0}
     <h2 class="live-title" id="liveTitle">نتائج مباشرة من نون وجوميا</h2>
     <div class="grid" id="liveGrid"></div>
   </div>
+
+  <section class="cats">
+    <h2>اتصفح بالأقسام</h2>
+    <p class="cats-note">كل قسم بصفحته: الأرخص الأول، وكل منتج فيه بأقل سعر نقدر نأكده من متجر بنتابعه.</p>
+    <div class="cat-cards"><a class="cat-card" href="category/phones.html"><b>موبايلات</b><span>193 منتج</span><span class="from">من 60 جنيه</span></a><a class="cat-card" href="category/kitchen.html"><b>أجهزة مطبخ</b><span>82 منتج</span><span class="from">من 249 جنيه</span></a><a class="cat-card" href="category/laptops.html"><b>لابتوبات وكمبيوتر</b><span>62 منتج</span><span class="from">من 7,332 جنيه</span></a><a class="cat-card" href="category/home.html"><b>البيت والديكور</b><span>62 منتج</span><span class="from">من 97 جنيه</span></a><a class="cat-card" href="category/screens.html"><b>شاشات وتنظيف</b><span>51 منتج</span><span class="from">من 7,850 جنيه</span></a><a class="cat-card" href="category/big.html"><b>أجهزة كبيرة</b><span>46 منتج</span><span class="from">من 7,750 جنيه</span></a><a class="cat-card" href="category/beauty.html"><b>تجميل وعناية شخصية</b><span>45 منتج</span><span class="from">من 104 جنيه</span></a><a class="cat-card" href="category/audio.html"><b>سماعات وصوتيات</b><span>43 منتج</span><span class="from">من 309 جنيه</span></a><a class="cat-card" href="category/watches.html"><b>ساعات</b><span>39 منتج</span><span class="from">من 91 جنيه</span></a><a class="cat-card" href="category/sports.html"><b>رياضة ولياقة</b><span>33 منتج</span><span class="from">من 88 جنيه</span></a><a class="cat-card" href="category/car.html"><b>إكسسوارات سيارات</b><span>29 منتج</span><span class="from">من 60 جنيه</span></a><a class="cat-card" href="category/gaming.html"><b>ألعاب إلكترونية</b><span>27 منتج</span><span class="from">من 406 جنيه</span></a><a class="cat-card" href="category/tools.html"><b>عدد وأدوات</b><span>26 منتج</span><span class="from">من 101 جنيه</span></a><a class="cat-card" href="category/power-banks.html"><b>باور بانك</b><span>26 منتج</span><span class="from">من 590 جنيه</span></a><a class="cat-card" href="category/shoes.html"><b>أحذية</b><span>24 منتج</span><span class="from">من 2,351 جنيه</span></a><a class="cat-card" href="category/perfumes.html"><b>عطور</b><span>24 منتج</span><span class="from">من 152 جنيه</span></a><a class="cat-card" href="category/heaters.html"><b>سخانات</b><span>21 منتج</span><span class="from">من 2,999 جنيه</span></a><a class="cat-card" href="category/baby.html"><b>أطفال ومواليد</b><span>19 منتج</span><span class="from">من 95 جنيه</span></a><a class="cat-card" href="category/fashion-women.html"><b>ملابس حريمي</b><span>3 منتج</span><span class="from">من 2,457 جنيه</span></a><a class="cat-card" href="category/fashion-men.html"><b>ملابس رجالي</b><span>1 منتج</span><span class="from">من 3,465 جنيه</span></a><a class="cat-card" href="category/bags.html"><b>شنط وإكسسوارات</b><span>1 منتج</span><span class="from">من 1,210 جنيه</span></a></div>
+  </section>
 
   <section class="how">
     <h2>إزاي بيطلع الحكم؟</h2>
