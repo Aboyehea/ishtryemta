@@ -2705,6 +2705,10 @@
   {
    "date": "2026-12-18",
    "lowest": 112999
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 112999
   }
  ],
  "apple-iphone-18-pro-max-5g-12gb-256gb-glacier": [
@@ -22702,7 +22706,7 @@
  "samsung-galaxy-s26-5g-12gb-256gb-cobalt-violet": [
   {
    "date": "2026-12-19",
-   "lowest": 50444
+   "lowest": 50222
   }
  ],
  "samsung-galaxy-s26-fe-5g-8gb-512gb-graphite": [
@@ -24826,6 +24830,10 @@
  "tecno-spark-slim-4g-8gb-256gb-cool-black": [
   {
    "date": "2026-12-18",
+   "lowest": 14250
+  },
+  {
+   "date": "2026-12-19",
    "lowest": 14250
   }
  ],
