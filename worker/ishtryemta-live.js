@@ -2429,9 +2429,28 @@ async function seenMap(env) {
    that has never served this traffic. So an empty map is rebuilt from the
    rows themselves rather than reported as "nothing is warm", and a status
    that cannot verify says so instead of printing 0%. */
-async function seenVerified(env, keys) {
+async function seenVerified(env, keys, opts) {
   const map = await sGet('seen');
-  if (map && Object.keys(map).length) return { map, source: 'cache', uncertain: false };
+  if (map && Object.keys(map).length) {
+    /* Never report a key cold on the map's word alone. The map is written by
+       whichever location saved last, and the key index is rebuilt hourly, so a
+       row saved after the last index cycle (or in another location) is missing
+       here while its noonwarm: entry is sitting in KV. Coverage read 41 of 43
+       on 2026-12-19 when both "empty" keys were warm, which is the kind of
+       number someone repeats to a person. Read the row for the keys the map
+       marks missing, capped so a status call stays a handful of reads. */
+    const limit = (opts && opts.verify) || 40;
+    const cold = (keys || []).filter((r) => !map[r.q] || !map[r.q].at).slice(0, limit);
+    if (!cold.length) return { map, source: 'cache', uncertain: false };
+    const merged = Object.assign({}, map);
+    let found = 0;
+    for (let i = 0; i < cold.length; i += 12) {
+      const slice = cold.slice(i, i + 12);
+      const got = await Promise.all(slice.map(async (row) => ({ q: row.q, e: await warmEntry(env, row.q).catch(() => null) })));
+      for (const pair of got) if (pair.e && pair.e.at && !merged[pair.q]) { merged[pair.q] = { at: pair.e.at, n: (pair.e.results || []).length }; found++; }
+    }
+    return { map: merged, source: found ? 'cache+rows' : 'cache', uncertain: false };
+  }
   const list = (keys || []).slice(0, 250);
   const fresh = {};
   for (let i = 0; i < list.length; i += 12) {
