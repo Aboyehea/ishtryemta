@@ -75,5 +75,19 @@
     "price": 33499,
     "read_at": "2026-12-19T20:03:00+02:00",
     "url": "https://www.noon.com/egypt-en/vivobook-15-x1504va-bq4615w-laptop-with-15-6-inch-display-core-5-120u-processor-8gb-ram-512gb-ssd-intel-graphics-windows-11-english-arabic-cool-silver/N70386351V/p/"
+  },
+  {
+    "productId": "logitech-g502-hero",
+    "store": "noon",
+    "price": 1829.74,
+    "read_at": "2026-12-19T20:26:00+02:00",
+    "url": "https://www.noon.com/egypt-en/g502-hero-high-performance-wired-gaming-mouse-hero-25k-sensor-25-600-dpi-rgb-adjustable-weights-11-programmable-buttons-on-board-memory-pc-and-mac/N21961435A/p/?o=aecd45b816be2e3f"
+  },
+  {
+    "productId": "jbl-go-4",
+    "store": "noon",
+    "price": 1850,
+    "read_at": "2026-12-19T20:28:00+02:00",
+    "url": "https://www.noon.com/egypt-en/go4-portable-waterproof-speaker-black/N70056564V/p/"
   }
 ]
