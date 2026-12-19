@@ -2161,19 +2161,11 @@ __CSS__
 .share-btn.done{border-color:var(--gold);background:var(--gold-soft);color:var(--green)}
 /* «اتصفح بالأقسام» — internal linking (2026-12-19): a visible way from the
    homepage into the category pages, and a full map of them under the grid. */
-.cat-links{display:flex;gap:8px;overflow-x:auto;padding:14px 0 2px;scrollbar-width:thin}
+.cat-links{display:flex;gap:8px;overflow-x:auto;padding:14px 0 2px;scrollbar-width:none;-ms-overflow-style:none}
+.cat-links::-webkit-scrollbar{display:none}
 .cat-links a{flex:none;border:1.5px solid rgba(255,255,255,.24);background:rgba(255,255,255,.10);border-radius:999px;padding:7px 14px;font-weight:700;color:#fff;text-decoration:none;font-size:.9rem;white-space:nowrap;line-height:1.2}
 .cat-links a:hover{border-color:var(--gold);color:var(--gold)}
 .cat-links b{color:rgba(255,255,255,.7);font-weight:600;font-size:.8rem;margin-inline-start:5px}
-.cats{margin:30px 0 8px}
-.cats h2{font-family:"Cairo",sans-serif;font-size:1.3rem;margin:0 0 6px}
-.cats-note{color:var(--muted);margin:0 0 14px;font-size:.95rem;line-height:1.6}
-.cat-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
-.cat-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
-.cat-card:hover{border-color:var(--gold)}
-.cat-card b{display:block;font-family:"Cairo",sans-serif;font-size:1rem;margin-bottom:3px}
-.cat-card span{display:block;color:var(--muted);font-size:.85rem}
-.cat-card .from{color:var(--green);font-weight:700;margin-top:3px}
 </style>
 
 
@@ -2199,12 +2191,6 @@ __CSS__
     <h2 class="live-title" id="liveTitle">نتائج مباشرة من نون وجوميا</h2>
     <div class="grid" id="liveGrid"></div>
   </div>
-
-  <section class="cats">
-    <h2>اتصفح بالأقسام</h2>
-    <p class="cats-note">كل قسم بصفحته: الأرخص الأول، وكل منتج فيه بأقل سعر نقدر نأكده من متجر بنتابعه.</p>
-    <div class="cat-cards">__CAT_CARDS__</div>
-  </section>
 
   <section class="how">
     <h2>إزاي بيطلع الحكم؟</h2>
@@ -2938,15 +2924,10 @@ def category_links_html(data, products):
             if counts.get(c["id"])]
     pills = "".join(
         f'<a href="category/{c["id"]}.html">{html.escape(c["label"])}'
-        f'<b>{counts[c["id"]]}</b></a>' for c in cats)
-    cards = "".join(
-        f'<a class="cat-card" href="category/{c["id"]}.html">'
-        f'<b>{html.escape(c["label"])}</b>'
-        f'<span>{counts[c["id"]]} منتج</span>'
-        + (f'<span class="from">من {fmt_price(lowest[c["id"]])} جنيه</span>'
-           if c["id"] in lowest else '<span class="from">قارن الأسعار</span>')
+        + (f'<b>من {fmt_price(lowest[c["id"]])}</b>' if c["id"] in lowest
+           else f'<b>{counts[c["id"]]}</b>')
         + '</a>' for c in cats)
-    return pills, cards
+    return pills
 
 
 def fill_404_links(data, products):
@@ -3047,7 +3028,7 @@ def main():
     # the product pages.
     cat_nav = " ".join(f'<a href="category/{c["id"]}.html">{html.escape(c["label"])}</a>'
                        for c in cats if c["id"] != "all")
-    cat_pills, cat_cards = category_links_html(data, products)
+    cat_pills = category_links_html(data, products)
 
     # Homepage catalogue as its own file (2026-12-19 speed work). It used to be
     # inlined into index.html, which made one document carry all 845 products:
@@ -3083,7 +3064,6 @@ def main():
                 .replace("__KEYWORDS__", html.escape(keywords, quote=True))
                 .replace("__CAT_NAV__", cat_nav)
                 .replace("__CAT_PILLS__", cat_pills)
-                .replace("__CAT_CARDS__", cat_cards)
                 .replace("__SITE__", SITE)
                 .replace("__AMAZON_NOTE__", AMAZON_NOTE)
                 .replace("__JSONLD__", json.dumps(json_ld(products), ensure_ascii=False, indent=2))
