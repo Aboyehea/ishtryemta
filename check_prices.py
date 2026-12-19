@@ -298,6 +298,15 @@ NOTIFY_URL = os.environ.get("ISHTRYEMTA_NOTIFY_URL",
 PRODUCT_URL = "https://ishtryemta.com/products/{id}.html"
 
 
+def short_name(name, limit=34):
+    """Product name trimmed for a lock-screen line, cut on a word boundary."""
+    n = str(name or "").split("—")[0].strip()
+    if len(n) <= limit:
+        return n
+    cut = n[:limit].rsplit(" ", 1)[0] or n[:limit]
+    return cut.rstrip(" ،-") + "…"
+
+
 def notify_drops(dropped):
     """POST every drop of this run to the Worker in one call. Never raises."""
     if not dropped:
@@ -308,7 +317,7 @@ def notify_drops(dropped):
         return {"skipped": "no_token", "drops": len(dropped)}
     items = [{
         "productId": p["id"],
-        "title": "نزل سعر " + str(p.get("name", p["id"])).split("—")[0].strip(),
+        "title": "نزل سعر " + short_name(p.get("name", p["id"])),
         "body": f"من {fmt(prev_low)} لـ {fmt(new_low)} جنيه — أقل سعر دلوقتي",
         "url": PRODUCT_URL.format(id=p["id"]),
     } for p, prev_low, new_low in dropped]

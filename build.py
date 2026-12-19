@@ -1232,6 +1232,7 @@ async function offerEnableOnFollow(){
     const reg = await getPushReg();
     const sub = reg ? await reg.pushManager.getSubscription() : null;
     if (sub) { await syncPushSubscription(); return; }
+    if (window.Notification && Notification.permission === "denied") return; /* nothing the page can offer */
     if (window.__ishtryemtaNotifyCard) window.__ishtryemtaNotifyCard();
   } catch(e){ /* the bell itself must never fail */ }
 }
@@ -1870,6 +1871,7 @@ HEADER_JS = """<script>
       if (!reg){ if (window.__ishtryemtaNotifyCard) window.__ishtryemtaNotifyCard(); return false; }
       return reg.pushManager.getSubscription().then(function(sub){
         if (sub) return syncPush();
+        if (window.Notification && Notification.permission === "denied") return false; /* nothing the page can offer */
         if (window.__ishtryemtaNotifyCard) window.__ishtryemtaNotifyCard();
         return false;
       }).catch(function(){ return false; });

@@ -141,6 +141,9 @@
   }
 
   function showCard(opts) {
+    /* A forced card (a bell tap) replaces whatever card is on screen instead of
+       being dropped because something else is already showing. */
+    if (cardEl && opts.force) { var old = cardEl; cardEl = null; old.remove(); }
     if (cardEl || (shownThisSession() && !opts.force)) return;
     markShownThisSession();
 

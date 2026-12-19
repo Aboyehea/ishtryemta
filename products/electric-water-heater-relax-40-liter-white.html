@@ -357,6 +357,7 @@ footer p{margin:0}
       if (!reg){ if (window.__ishtryemtaNotifyCard) window.__ishtryemtaNotifyCard(); return false; }
       return reg.pushManager.getSubscription().then(function(sub){
         if (sub) return syncPush();
+        if (window.Notification && Notification.permission === "denied") return false; /* nothing the page can offer */
         if (window.__ishtryemtaNotifyCard) window.__ishtryemtaNotifyCard();
         return false;
       }).catch(function(){ return false; });
