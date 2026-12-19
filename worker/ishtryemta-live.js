@@ -2842,8 +2842,9 @@ export default {
         const e = await env.PUSH_SUBS.get(k.name, 'json');
         if (e && e.at) map[k.name.slice('noonwarm:'.length)] = { at: e.at, n: (e.results || []).length };
       }
+      if (u.searchParams.get('clear') === '1') await sDel('seen');
       await sPut('seen', map, 7 * 24 * 3600);
-      return json({ rebuilt: Object.keys(map).length });
+      return json({ rebuilt: Object.keys(map).length, cleared: u.searchParams.get('clear') === '1' });
     }
     if (u.pathname === '/warmer/keys') {
       const idx = await warmIndex(env, u.searchParams.get('refresh') === '1');
