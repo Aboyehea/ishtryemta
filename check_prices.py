@@ -331,7 +331,16 @@ def notify_drops(dropped):
         with urllib.request.urlopen(req, timeout=20) as r:
             body = r.read().decode("utf-8", "replace")[:200]
         print(f"notify: {len(items)} drop(s) sent — {body}")
-        return {"ok": True, "drops": len(items), "response": body}
+        # fmt 2 = RFC 8291 payloads. Anything else means the Worker is running a
+        # sender whose pushes the phone will drop without a trace (2026-12-19).
+        try:
+            fmt = json.loads(body).get("fmt")
+        except Exception:
+            fmt = None
+        if fmt != 2:
+            print(f"notify: WARNING worker reports payload format {fmt!r}, expected 2 — "
+                  "pushes may be accepted by FCM and never shown")
+        return {"ok": True, "drops": len(items), "fmt": fmt, "response": body}
     except Exception as e:  # never let a notification problem stop the refresh
         print(f"notify: failed ({str(e)[:120]}) — prices still written")
         return {"ok": False, "drops": len(items), "error": str(e)[:200]}

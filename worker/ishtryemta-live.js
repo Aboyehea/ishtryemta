@@ -108,6 +108,11 @@ function withNoonUtm(url) {
 // embedded in the site JS too.
 const VAPID_PUBLIC_KEY = 'BMnbDJLpxGorD4jcATEuzUU92Ijes1KIDuwKvs7KHdfVg2jlh4R5LPnBut7MfGmGhIU1YsS9XNXuIF3Xd2rw_QM';
 const VAPID_SUBJECT = 'https://ishtryemta.com/';
+// Payload format the encryptor below implements. 1 = the draft-era scheme that
+// FCM accepted and Chrome silently discarded (2026-12-19 incident); 2 = RFC
+// 8291/8188. Bump only with the encryptor, and keep tests/push_format_test.mjs
+// passing — it decrypts a real payload the way a browser does.
+const PUSH_FMT = 2;
 
 function b64urlEncode(buf) {
   const bytes = buf instanceof Uint8Array ? buf : new Uint8Array(buf);
@@ -2667,7 +2672,10 @@ export default {
         }
       }
       await Promise.all(jobs);
-      return json({ ok: true, matched, sent, failed, gone });
+      /* fmt travels with every send result so a log line says which code path
+         built the payload: a regression to the old scheme shows up here, not
+         only as a phone that never buzzes. */
+      return json({ ok: true, fmt: PUSH_FMT, matched, sent, failed, gone });
     }
 
     if (u.pathname === '/go') {
