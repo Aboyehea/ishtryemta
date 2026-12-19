@@ -1657,6 +1657,18 @@ function tierFor(rank) {
   for (const t of WARM_TIERS) if (rank < t.upTo) return t;
   return WARM_TIERS[WARM_TIERS.length - 1];
 }
+/* Same affiliate suffix build.py appends to every catalogue Noon link; the
+   constant itself is declared once at the top of the file.
+   A plain Noon PRODUCT url -> the tracked url the catalogue uses. Anything
+   that is not a noon.com /p/ page returns null, so a runner cannot push a
+   category page, a search page or another store into the warm cache. */
+function trackedNoonUrl(u) {
+  const s = String(u || '').trim();
+  if (!/^https?:\/\/(www\.)?noon\.com\//i.test(s)) return null;
+  if (!/\/p\/(?:[?#]|$)/.test(s)) return null;
+  if (s.indexOf('utm_campaign=CMP2ce0b63a6a1anoon') >= 0) return s;
+  return s + (s.indexOf('?') >= 0 ? '&' : '?') + NOON_UTM;
+}
 function trackedOnlyResults(arr) {
   return (Array.isArray(arr) ? arr : []).filter((r) =>
     r && r.buyUrl && (
@@ -2134,7 +2146,19 @@ export default {
       try { body = await request.json(); } catch { return json({ error: 'bad_json' }, 400); }
       const q = normArW(body && (body.q || body.query) || '').slice(0, 100);
       if (!q) return json({ error: 'missing_q' }, 400);
-      const tracked = trackedOnlyResults((body && body.results) || []);
+      /* A runner may send a plain Noon product URL; derive the tracked link
+         here, from the same suffix the catalogue uses, so the rule lives in
+         one place. Rows with neither a product URL nor a tracked link are
+         still dropped. */
+      const rows = ((body && body.results) || []).map((r) => {
+        const row = Object.assign({}, r);
+        if (!row.buyUrl && row.url) {
+          const t = trackedNoonUrl(row.url);
+          if (t) row.buyUrl = t;
+        }
+        return row;
+      });
+      const tracked = trackedOnlyResults(rows);
       if (!tracked.length) return json({ error: 'no_tracked_results', note: 'every row needs a tracked buyUrl (Noon UTM or jmia.io)' }, 400);
       const at = new Date().toISOString();
       await env.PUSH_SUBS.put('noonwarm:' + q, JSON.stringify({ at, query: q, results: tracked }), { expirationTtl: 30 * 24 * 3600 });
