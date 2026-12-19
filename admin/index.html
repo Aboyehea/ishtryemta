@@ -856,15 +856,19 @@ tr.clickable:hover{background:#f4f8ff}
       } else {
         ps.forEach(function (p) {
           var m = p.money || {}, tr = p.traffic || {};
-          var link = p.link || ("https://ishtryemta.com/?ref=" + encodeURIComponent(p.slug || ""));
+          var slug = (p.slug || "").trim();
+          var link = p.link || (slug ? "https://ishtryemta.com/?ref=" + encodeURIComponent(slug) : "");
+          var isActive = p.status === "active" && !!link;
           var pill = p.status === "active" ? '<span class="pill ok">مفعّل</span>' : p.status === "pending" ? '<span class="pill warn">مستني</span>' : '<span class="pill neutral">مرفوض</span>';
           h += '<div class="card" style="margin-top:12px">' +
             '<div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap">' +
             "<div><b>" + esc(p.name || p.slug || "—") + "</b> " + pill + "</div>" +
             '<div class="small muted">' + esc(p.email || "") + "</div></div>" +
-            '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px">' +
-            '<a class="small" style="direction:ltr;word-break:break-all" href="' + esc(link) + '" target="_blank" rel="noopener">' + esc(link) + "</a>" +
-            copyBtn(link) + "</div>" +
+            (isActive
+              ? '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px">' +
+                '<a class="small" style="direction:ltr;word-break:break-all" href="' + esc(link) + '" target="_blank" rel="noopener">' + esc(link) + "</a>" +
+                copyBtn(link) + "</div>"
+              : (p.status === "pending" ? '<p class="small muted" style="margin:12px 0 0">اللينك بيتفعّل بعد الموافقة.</p>' : "")) +
             '<div style="display:flex;gap:22px;flex-wrap:wrap;margin-top:14px">' +
             '<div><div class="small muted">زيارات / أشخاص / نقرات</div><div><b>' + nf(tr.visits || 0) + " / " + nf(tr.people || 0) + " / " + nf(tr.clicks || 0) + "</b></div></div>" +
             '<div><div class="small muted">طلبات</div><div><b>' + nf(m.orders || 0) + "</b></div></div>" +
