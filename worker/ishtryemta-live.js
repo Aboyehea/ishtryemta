@@ -2146,13 +2146,13 @@ async function qlog(env, raw) {
    hit and not 1,440 a day. */
 const SRC_BUF = new Map();
 let SRC_LAST_FLUSH = 0;
-/* A flush writes only when the buffer holds something, so this is one write
-   per minute that actually had traffic, not 1,440 a day: today's real volume
-   is a few dozen. The earlier fifteen-minute window lost rows whenever an
-   isolate died between flushes - measured on 2026-12-19, two page views that
-   fired their beacon never reached KV. One minute bounds that loss to a
-   minute without touching the write budget in any way that matters. */
-const SRC_FLUSH_MS = 60 * 1000;
+/* Fifteen minutes, and one write per flush with no read before it. The KV
+   daily write allowance is 1,000 and it was reached on 2026-12-19, so the
+   counter keeps its own share small: at most 96 writes a day, and 672 keys
+   across the seven-day window, which fits the single KV list page that
+   /admin/data reads. A shorter interval buys freshness the counter does not
+   need and costs writes the account cannot spare. */
+const SRC_FLUSH_MS = 15 * 60 * 1000;
 
 function srcClean(v, max) {
   return String(v || '').toLowerCase().replace(/[^a-z0-9.\-_]/g, '').slice(0, max || 60);
@@ -2179,21 +2179,13 @@ async function srcFlush(env, force) {
   SRC_BUF.clear();
   SRC_LAST_FLUSH = now;
   const iso = new Date(now).toISOString();               // 2026-12-19T11:45:00.000Z
-  /* One key per hour, appended, instead of one per 5 minutes: the counter was
-     spending 288 of the 1,000 daily KV writes by itself. Same shape for
-     srcSummary, a quarter of the writes. */
-  const key = 'src:' + iso.slice(0, 13).replace(/[-:T]/g, '');  // src:2026121911
+  /* One key per flush, and no read before the write. Merging into a shared
+     hourly key cost a read on every flush and lost rows to concurrent
+     read-modify-write, so each flush now appends its own key instead. The
+     random tail keeps two isolates flushing in the same second apart. */
+  const key = 'src:' + iso.slice(0, 19).replace(/[-:T]/g, '') + Math.random().toString(36).slice(2, 6);
   try {
-    const prev = await env.PUSH_SUBS.get(key, 'json');
-    const merged = (prev && prev.rows) ? prev.rows.slice() : [];
-    const idx = new Map(merged.map((r) => [[r.h, r.s, r.m, r.c, r.ct, r.p].join('|'), r]));
-    for (const r of rows) {
-      const k2 = [r.h, r.s, r.m, r.c, r.ct, r.p].join('|');
-      const cur = idx.get(k2);
-      if (cur) cur.n = (Number(cur.n) || 0) + r.n;
-      else { idx.set(k2, r); merged.push(r); }
-    }
-    await env.PUSH_SUBS.put(key, JSON.stringify({ at: iso, rows: merged }), { expirationTtl: 10 * 24 * 3600 });
+    await env.PUSH_SUBS.put(key, JSON.stringify({ at: iso, rows }), { expirationTtl: 10 * 24 * 3600 });
   } catch { /* a counter must never break a page */ }
   return rows.length;
 }
