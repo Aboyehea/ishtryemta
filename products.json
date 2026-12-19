@@ -678,11 +678,11 @@
      "affiliate_url": "https://jmia.io/JWlKdS0",
      "in_stock": true,
      "last_checked": "2026-12-18",
+     "old_price": null,
      "price": 8665,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/tornado-microwave-solo-25-litre-900-watt-in-black-color-tm-25mk-135166616.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/tornado-microwave-solo-25-litre-900-watt-in-black-color-tm-25mk-135166616.html"
     },
     {
      "affiliate_url": "https://www.amazon.eg/dp/B093FRHNFW?tag=ishtryemta-21",
@@ -1575,6 +1575,7 @@
    "image": "https://www.laptopstore.lk/public/dbimages/product/1689940456_pdt_2.jpg",
    "last_checked": "2026-12-18",
    "name": "لابتوب إتش بي فيكتوس 15-fa2013dx للألعاب",
+   "old_price": 53599,
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/LsYVIMN",
@@ -1602,8 +1603,7 @@
    ],
    "spec": "Intel Core i5-13420H، رام 8GB، SSD 512GB، كارت RTX 3050 6GB، شاشة 15.6 بوصة FHD 144Hz",
    "verdict": "wait",
-   "verdict_reason": "جوميا أرخص سعر حالي 48,799 جنيه — استنى نزول",
-   "old_price": 53599
+   "verdict_reason": "جوميا أرخص سعر حالي 48,799 جنيه — استنى نزول"
   },
   {
    "category": "audio",
@@ -1612,6 +1612,7 @@
    "image": "https://najemstarcall.com/wp-content/uploads/2023/05/Anker-Soundcore-R50i-Earbuds-tws-earphone-true-wireless-earphone-768x768.jpg",
    "last_checked": "2026-12-18",
    "name": "سماعات أنكر ساوندكور R50i اللاسلكية",
+   "old_price": 1245,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/r50i-true-wireless-earbuds-10mm-drivers-with-big-bass-30h-playtime-ipx5-water-resistant-ai-clear-calls-with-2-mics-22-preset-eqs-via-app-black/N53409767A/p/?o=ceefd524f9606d4e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -1638,8 +1639,7 @@
    ],
    "spec": "بلوتوث 5.3، بطارية حتى 30 ساعة، مقاومة IPX5، درايفر 10 مم",
    "verdict": "wait",
-   "verdict_reason": "جوميا أرخص سعر حالي 850 جنيه — استنى نزول",
-   "old_price": 1245
+   "verdict_reason": "جوميا أرخص سعر حالي 850 جنيه — استنى نزول"
   },
   {
    "category": "audio",
@@ -1648,6 +1648,7 @@
    "image": "https://microless.com/cdn/products/2d57698b83fe81964a87d488f7102dc9-hi.jpg",
    "last_checked": "2026-12-18",
    "name": "سماعات شاومي ريدمي بودز 6 أكتيف",
+   "old_price": 1932,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-buds-6-active-wireles-earbuds-black/N70161137V/p/?o=fb7fdc0eaa85376e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -1674,8 +1675,7 @@
    ],
    "spec": "بلوتوث 5.3، إلغاء ضوضاء للمكالمات، بطارية حتى 30 ساعة",
    "verdict": "wait",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,667 جنيه — استنى نزول",
-   "old_price": 1932
+   "verdict_reason": "جوميا أرخص سعر حالي 1,667 جنيه — استنى نزول"
   },
   {
    "category": "audio",
@@ -1684,6 +1684,7 @@
    "image": "https://iq-mobiles.com/cdn/shop/files/anker_soundcore_r60i_nc_-_black_1__1.jpg?v=1786959410",
    "last_checked": "2026-12-18",
    "name": "سماعات أنكر ساوندكور R60i NC",
+   "old_price": 1800,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/soundcore-r60i-nc-by-anker-real-time-adaptive-noise-cancelling-hi-res-sound-wireless-bluetooth-earbuds-translation-earbuds-50h-playtime-wireless-earbuds-bluetooth-earbuds-bluetooth-headphones-black/N70304821V/p/?o=d68bba65c919e80e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -1710,8 +1711,7 @@
    ],
    "spec": "إلغاء ضوضاء ANC، صوت Hi-Res LDAC، بطارية حتى 50 ساعة",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,630 جنيه — السعر نازل، اشتري دلوقتي",
-   "old_price": 1800
+   "verdict_reason": "جوميا أرخص سعر حالي 1,630 جنيه — السعر نازل، اشتري دلوقتي"
   },
   {
    "category": "gaming",
@@ -1720,6 +1720,7 @@
    "image": "https://media.extra.com/s/aurora/100486154_800/Sony-PS5-Dual-Sense-Wireless-Controller%2C-White?locale=en-GB,en-*,*",
    "last_checked": "2026-12-18",
    "name": "يد تحكم سوني دوال سينس لبلايستيشن 5 (أبيض)",
+   "old_price": 4565,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/dualsense-wireless-controller-for-playstation-5-white/N40633049A/p/?o=ae1603b6a8de4f9e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -1746,8 +1747,7 @@
    ],
    "spec": "لاسلكية، اهتزاز لمسي، أزرار تكيفية، ميكروفون مدمج",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 3,949 جنيه — السعر نازل، اشتري دلوقتي",
-   "old_price": 4565
+   "verdict_reason": "نون أرخص سعر حالي 3,949 جنيه — السعر نازل، اشتري دلوقتي"
   },
   {
    "category": "gaming",
@@ -7880,6 +7880,7 @@
    "image": "https://f.nooncdn.com/p/pzsku/Z5F2EE41687E9FF4855BEZ/45/_/1779716214/87e1e684-ff79-4637-826b-37abccf6c5f5.jpg",
    "last_checked": "2026-12-18",
    "name": "إنفينكس سمارت 20 (4G) — 4 جيجا رام + 128 جيجا — أزرق",
+   "old_price": 11399,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-cloudline-blue-4gb-ram-128gb-middle-east-version/N70357051V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -7895,8 +7896,7 @@
    ],
    "spec": "شريحتين • 4G • أزرق",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 8,800 جنيه",
-   "old_price": 11399
+   "verdict_reason": "نون أرخص سعر حالي 8,800 جنيه"
   },
   {
    "category": "phones",
@@ -7905,6 +7905,7 @@
    "image": "https://f.nooncdn.com/p/pzsku/Z03510167E6411DA2FD3DZ/45/_/1783938901/0006dc3b-3030-428d-9a63-d7f8c70712aa.jpg",
    "last_checked": "2026-12-18",
    "name": "إنفينكس هوت 70 (4G) — 8 جيجا رام + 128 جيجا — أسود",
+   "old_price": 14199,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-night-pulse-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70379182V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -7920,8 +7921,7 @@
    ],
    "spec": "شريحتين • 4G • أسود",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 10,179 جنيه",
-   "old_price": 14199
+   "verdict_reason": "نون أرخص سعر حالي 10,179 جنيه"
   },
   {
    "category": "phones",
@@ -7930,6 +7930,7 @@
    "image": "https://f.nooncdn.com/p/pzsku/Z7C828DB9D2D2D38CFF37Z/45/_/1783938899/f92d5d5f-881e-4a14-9667-98608e45fec6.jpg",
    "last_checked": "2026-12-18",
    "name": "إنفينكس هوت 70 (4G) — 8 جيجا رام + 128 جيجا — فضي",
+   "old_price": 14199,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-silver-dancer-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70379184V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -7945,8 +7946,7 @@
    ],
    "spec": "شريحتين • 4G • فضي",
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 9,799 جنيه.",
-   "old_price": 14199
+   "verdict_reason": "أقل سعر متاح على نون 9,799 جنيه."
   },
   {
    "category": "phones",
@@ -7955,6 +7955,7 @@
    "image": "https://f.nooncdn.com/p/pzsku/ZB8095051054BAB6198FCZ/45/_/1779704272/27d6104f-a740-48e5-a27f-c75ff36e1921.jpg",
    "last_checked": "2026-12-18",
    "name": "إنفينكس هوت 60i (4G) — 12 جيجا رام + 128 جيجا — أخضر",
+   "old_price": 13999,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/hot-60i-dual-sim-meadow-green-6-6gb-ram-128gb-4g-middle-east-version/N70204493V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -7970,8 +7971,7 @@
    ],
    "spec": "شريحتين • 4G • أخضر",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 9,999 جنيه — السعر نازل، اشتري دلوقتي",
-   "old_price": 13999
+   "verdict_reason": "نون أرخص سعر حالي 9,999 جنيه — السعر نازل، اشتري دلوقتي"
   },
   {
    "category": "phones",
@@ -8124,6 +8124,7 @@
    "image": "https://f.nooncdn.com/p/pzsku/Z1512D77E4D921BF506C5Z/45/_/1780572662/b489ba51-7877-49d4-95c9-371c27df05ba.jpg",
    "last_checked": "2026-12-18",
    "name": "هونر X5c بلس (4G) — 4 جيجا رام + 128 جيجا — سماوي",
+   "old_price": 10499,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x5c-plus-4g-dual-sim-4gb-ram-128gb-ocean-cyan-middle-east-version/N70221571V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -8139,8 +8140,7 @@
    ],
    "spec": "شريحتين • 4G • سماوي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 9,199 جنيه",
-   "old_price": 10499
+   "verdict_reason": "نون أرخص سعر حالي 9,199 جنيه"
   },
   {
    "category": "phones",
@@ -8149,6 +8149,7 @@
    "image": "https://f.nooncdn.com/p/pzsku/Z03D2A416843AD463B2A5Z/45/_/1788869635/47c53ed7-4f0e-45fc-901e-e2e75cd70808.jpg",
    "last_checked": "2026-12-18",
    "name": "هونر بلاي 20A (4G) — 4 جيجا رام + 128 جيجا — أسود",
+   "old_price": 12299,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-midnight-black-4gb-ram-128gb-middle-east-version/N70434314V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -8164,8 +8165,7 @@
    ],
    "spec": "شريحتين • 4G • أسود",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 10,099 جنيه",
-   "old_price": 12299
+   "verdict_reason": "نون أرخص سعر حالي 10,099 جنيه"
   },
   {
    "category": "phones",
@@ -8174,6 +8174,7 @@
    "image": "https://f.nooncdn.com/p/pzsku/Z229BAA6C2636250E96CDZ/45/_/1788783302/cc740b1a-0712-4f59-8561-9e40963caa78.jpg",
    "last_checked": "2026-12-18",
    "name": "هونر بلاي 20A (4G) — 4 جيجا رام + 128 جيجا — أزرق فاتح",
+   "old_price": 12299,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-128gb-light-blue-middle-east-version/N70433721V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -8189,8 +8190,7 @@
    ],
    "spec": "شريحتين • 4G • أزرق فاتح",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 9,670 جنيه — السعر نازل، اشتري دلوقتي",
-   "old_price": 12299
+   "verdict_reason": "نون أرخص سعر حالي 9,670 جنيه — السعر نازل، اشتري دلوقتي"
   },
   {
    "category": "phones",
@@ -8199,6 +8199,7 @@
    "image": "https://f.nooncdn.com/p/pzsku/Z2C6F892E907FFC0BE474Z/45/_/1784101266/26e39960-6947-4aad-b0de-dc9a93803e20.jpg",
    "last_checked": "2026-12-18",
    "name": "هونر X7e (4G) — 6 جيجا رام + 128 جيجا — برتقالي",
+   "old_price": 14499,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x7e-dual-sim-4g-sunrise-orange-6gb-ram-128gb-middle-east-version/N70372357V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -8214,8 +8215,7 @@
    ],
    "spec": "شريحتين • 4G • برتقالي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 12,174 جنيه — السعر نازل، اشتري دلوقتي",
-   "old_price": 14499
+   "verdict_reason": "نون أرخص سعر حالي 12,174 جنيه — السعر نازل، اشتري دلوقتي"
   },
   {
    "category": "phones",
@@ -8224,6 +8224,7 @@
    "image": "https://f.nooncdn.com/p/pzsku/Z8B22971D8EAECA21FA66Z/45/_/1780572344/a87d83ab-47c0-4307-b105-8349381696e1.jpg",
    "last_checked": "2026-12-18",
    "name": "هونر X7d (4G) — 8 جيجا رام + 256 جيجا — ذهبي",
+   "old_price": null,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-dessert-gold-middle-east-version/N70211445V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -8239,8 +8240,7 @@
    ],
    "spec": "شريحتين • 4G • ذهبي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 15,199 جنيه",
-   "old_price": null
+   "verdict_reason": "نون أرخص سعر حالي 15,199 جنيه"
   },
   {
    "category": "phones",
@@ -8249,6 +8249,7 @@
    "image": "https://f.nooncdn.com/p/pzsku/Z7B7A6DB8EB5CA6EAC737Z/45/_/1780572394/78a503a3-fa7f-47dd-861c-29cb05de046a.jpg",
    "last_checked": "2026-12-18",
    "name": "هونر X8d (4G) — 8 جيجا رام + 256 جيجا — رمادي",
+   "old_price": null,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -8264,8 +8265,7 @@
    ],
    "spec": "شريحتين • 4G • رمادي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 19,999 جنيه",
-   "old_price": null
+   "verdict_reason": "نون أرخص سعر حالي 19,999 جنيه"
   },
   {
    "category": "phones",
@@ -12039,11 +12039,11 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
+     "old_price": 5500,
      "price": 3799,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/microwave-20-l-1200-w-mw20-ja11a-black/N46938459A/p/",
-     "old_price": 5500
+     "url": "https://www.noon.com/egypt-en/microwave-20-l-1200-w-mw20-ja11a-black/N46938459A/p/"
     }
    ],
    "spec": "ميكروويف • 20 لتر • 1200 وات • أسود",
@@ -13769,14 +13769,14 @@
    "drop": false,
    "id": "pink-perfume-for-women-my-way-50-ml",
    "image": "https://f.nooncdn.com/p/pzsku/Z69CCC699AA4E77B9746DZ/45/1752583974/68bcb187-4f28-43b7-979a-de584de086df.jpg",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-19",
    "name": "عطر بينك حريمي ماي واي — 50 مل",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/pink-perfume-for-women-my-way-50-ml/Z69CCC699AA4E77B9746DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-17",
+     "last_checked": "2026-12-19",
      "old_price": 400,
      "price": 179,
      "stale": false,
@@ -13817,14 +13817,14 @@
    "drop": false,
    "id": "soft-natural-edp-35ml",
    "image": "https://f.nooncdn.com/p/pzsku/ZAD7D609BCD9FF55F4F37Z/45/_/1779791755/0563200f-49fb-4e31-9cd7-af20efdd7cd5.jpg",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-19",
    "name": "عطر سوفت ناتشورال EDP — 35 مل",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/soft-natural-edp-35ml/N53333546A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-17",
+     "last_checked": "2026-12-19",
      "old_price": null,
      "price": 229,
      "stale": false,
@@ -13841,14 +13841,14 @@
    "drop": false,
    "id": "al-fares-natural-edp-spray-50ml",
    "image": "https://f.nooncdn.com/p/pzsku/Z167BDE9B0F5EB57943ABZ/45/_/1779791475/14441464-96f4-4700-bdc5-1308b5eb8caa.jpg",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-19",
    "name": "عطر الفارس ناتشورال EDP سبراي — 50 مل",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/al-fares-natural-edp-spray-50ml/N45795146A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-17",
+     "last_checked": "2026-12-19",
      "old_price": null,
      "price": 229,
      "stale": false,
@@ -13888,14 +13888,14 @@
    "drop": false,
    "id": "mayar-natural-intense-edp-100-ml",
    "image": "https://f.nooncdn.com/p/pzsku/Z95E62A46B2499F658DC3Z/45/1742537818/3c8d0889-5ffe-4113-8eb8-da567173c01d.jpg",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-19",
    "name": "عطر ميار ناتشورال إنتنس EDP — 100 مل",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/mayar-natural-intense-edp-100-ml/Z95E62A46B2499F658DC3Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-17",
+     "last_checked": "2026-12-19",
      "old_price": null,
      "price": 1176,
      "stale": false,
@@ -23296,11 +23296,11 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a57-dual-sim-awesome-lilac-12gb-ram-512gb-5g-middle-east-version/N70320373V/p/?o=ee36aa0fa458959c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
      "last_checked": "2026-12-18",
+     "old_price": null,
      "price": 36660,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/galaxy-a57-dual-sim-awesome-lilac-12gb-ram-512gb-5g-middle-east-version/N70320373V/p/?o=ee36aa0fa458959c",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/galaxy-a57-dual-sim-awesome-lilac-12gb-ram-512gb-5g-middle-east-version/N70320373V/p/?o=ee36aa0fa458959c"
     }
    ],
    "spec": "شاشة 6.7 بوصة AMOLED • معالج Exynos 1680 • كاميرا 50+13+5 ميجابكسل • بطارية 5000 مللي أمبير • أندرويد 16",
@@ -23395,11 +23395,11 @@
      "affiliate_url": "https://www.noon.com/egypt-en/spark-50-dual-sim-ink-black-6gb-ram-128gb-4g-middle-east-version/N70384426V/p/?o=ea5f6ca2bfef4a2b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
      "last_checked": "2026-12-18",
+     "old_price": null,
      "price": 10350,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/spark-50-dual-sim-ink-black-6gb-ram-128gb-4g-middle-east-version/N70384426V/p/?o=ea5f6ca2bfef4a2b",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/spark-50-dual-sim-ink-black-6gb-ram-128gb-4g-middle-east-version/N70384426V/p/?o=ea5f6ca2bfef4a2b"
     }
    ],
    "spec": "شاشة 6.78 بوصة • بطارية 7000 مللي أمبير شحن 18 وات • مقاومة IP64 وحماية سقوط SGS حتى 1.8 متر",
@@ -23461,11 +23461,11 @@
      "affiliate_url": "https://www.noon.com/egypt-en/10000-mah-magnetic-wireless-10000mah-fast-charging-power-bank-20w-pd-fast-charging-15w-wireless-strong-ring-grip-kickstand-feature-3-device-charging-at-once-smart-temp-control-certified-safe-black/N53411591A/p/?o=a43ec2902d40a8cc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
      "last_checked": "2026-12-18",
+     "old_price": null,
      "price": 1044,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/10000-mah-magnetic-wireless-10000mah-fast-charging-power-bank-20w-pd-fast-charging-15w-wireless-strong-ring-grip-kickstand-feature-3-device-charging-at-once-smart-temp-control-certified-safe-black/N53411591A/p/?o=a43ec2902d40a8cc",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/10000-mah-magnetic-wireless-10000mah-fast-charging-power-bank-20w-pd-fast-charging-15w-wireless-strong-ring-grip-kickstand-feature-3-device-charging-at-once-smart-temp-control-certified-safe-black/N53411591A/p/?o=a43ec2902d40a8cc"
     }
    ],
    "spec": "سعة 10000 مللي أمبير • شحن مغناطيسي لاسلكي 15 وات وسلكي PD 20 وات • حلقة تثبيت وستاند • شحن 3 أجهزة معًا",
@@ -23473,268 +23473,268 @@
    "verdict_reason": "نون أرخص سعر حالي 1,044 جنيه"
   },
   {
+   "category": "phones",
+   "drop": false,
    "id": "xiaomi-poco-c95-pro-4g-8gb-256gb-blue",
-   "name": "شاومي بوكو C95 برو (4G) — 8 جيجا رام + 256 جيجا — أزرق",
-   "category": "phones",
-   "spec": "شاشة 6.9 بوصة AMOLED 120Hz • كاميرا 50+8 ميجابكسل • بطارية 7500 مللي أمبير",
    "image": "https://f.nooncdn.com/p/pzsku/Z31ABB3B50D1AB9A01701Z/45/_/1790851133/8c970bd2-d907-4c25-bd7e-bb6610a674bd.jpg?width=800",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 14,569.35 جنيه وباقي قطعتين، وجوميا بتبيعه بـ 14,949 جنيه (مشطوب 20,000)، فاشتري دلوقتي.",
-   "drop": false,
    "last_checked": "2026-12-18",
+   "name": "شاومي بوكو C95 برو (4G) — 8 جيجا رام + 256 جيجا — أزرق",
    "retailers": [
     {
-     "store": "jumia",
-     "price": 14949,
+     "affiliate_url": "https://jmia.io/E45hmpC",
+     "in_stock": true,
+     "last_checked": "2026-12-18",
      "old_price": 20000,
-     "in_stock": true,
+     "price": 14949,
      "stale": false,
-     "last_checked": "2026-12-18",
-     "url": "https://www.jumia.com.eg/ar/poco-c95-pro-dual-sim-blue-8gb-256g-4g-135561458.html",
-     "affiliate_url": "https://jmia.io/E45hmpC"
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/poco-c95-pro-dual-sim-blue-8gb-256g-4g-135561458.html"
     },
     {
-     "store": "noon",
+     "affiliate_url": "https://www.noon.com/egypt-en/poco-c95-pro-dual-sim-blue-8gb-256g-4g-global-version/N70434118V/p/?o=b00a7bd88985e96a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "in_stock": true,
+     "last_checked": "2026-12-18",
+     "old_price": null,
      "price": 14569.35,
-     "old_price": null,
-     "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-18",
-     "url": "https://www.noon.com/egypt-en/poco-c95-pro-dual-sim-blue-8gb-256g-4g-global-version/N70434118V/p/?o=b00a7bd88985e96a",
-     "affiliate_url": "https://www.noon.com/egypt-en/poco-c95-pro-dual-sim-blue-8gb-256g-4g-global-version/N70434118V/p/?o=b00a7bd88985e96a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L"
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/poco-c95-pro-dual-sim-blue-8gb-256g-4g-global-version/N70434118V/p/?o=b00a7bd88985e96a"
     }
-   ]
+   ],
+   "spec": "شاشة 6.9 بوصة AMOLED 120Hz • كاميرا 50+8 ميجابكسل • بطارية 7500 مللي أمبير",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 14,569.35 جنيه وباقي قطعتين، وجوميا بتبيعه بـ 14,949 جنيه (مشطوب 20,000)، فاشتري دلوقتي."
   },
   {
+   "category": "phones",
+   "drop": false,
    "id": "vivo-y21-5g-4gb-128gb-black",
-   "name": "فيفو Y21 (5G) — 4 جيجا رام + 128 جيجا — أسود",
-   "category": "phones",
-   "spec": "شاشة 6.74 بوصة 120Hz • كاميرا 50 ميجابكسل • بطارية 6500 مللي أمبير شحن 44 وات",
    "image": "https://f.nooncdn.com/p/pzsku/ZBDB7B2ACB2FAD9CFFC1EZ/45/_/1770639363/5ef0cb8a-dc34-4854-b7a7-7d5dfb9ef6d8.jpg?width=800",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 12,980 جنيه وباقي 5 قطع، وجوميا بتبيعه بـ 13,500 جنيه، فاشتري دلوقتي.",
-   "drop": false,
    "last_checked": "2026-12-18",
+   "name": "فيفو Y21 (5G) — 4 جيجا رام + 128 جيجا — أسود",
    "retailers": [
     {
-     "store": "jumia",
-     "price": 13500,
+     "affiliate_url": "https://jmia.io/yoYTA1t",
+     "in_stock": true,
+     "last_checked": "2026-12-18",
      "old_price": 13995,
-     "in_stock": true,
+     "price": 13500,
      "stale": false,
-     "last_checked": "2026-12-18",
-     "url": "https://www.jumia.com.eg/vivo-y21-dual-sim-128gb-4gb-ram-5g-black-135426270.html",
-     "affiliate_url": "https://jmia.io/yoYTA1t"
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/vivo-y21-dual-sim-128gb-4gb-ram-5g-black-135426270.html"
     },
     {
-     "store": "noon",
+     "affiliate_url": "https://www.noon.com/egypt-en/y21-ai-5g-dual-sim-black-4gb-ram-128gb-middle-east-version/N70405323V/p/?o=b9e8559beff6161c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "in_stock": true,
+     "last_checked": "2026-12-18",
+     "old_price": null,
      "price": 12980,
-     "old_price": null,
-     "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-18",
-     "url": "https://www.noon.com/egypt-en/y21-ai-5g-dual-sim-black-4gb-ram-128gb-middle-east-version/N70405323V/p/?o=b9e8559beff6161c",
-     "affiliate_url": "https://www.noon.com/egypt-en/y21-ai-5g-dual-sim-black-4gb-ram-128gb-middle-east-version/N70405323V/p/?o=b9e8559beff6161c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L"
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/y21-ai-5g-dual-sim-black-4gb-ram-128gb-middle-east-version/N70405323V/p/?o=b9e8559beff6161c"
     }
-   ]
+   ],
+   "spec": "شاشة 6.74 بوصة 120Hz • كاميرا 50 ميجابكسل • بطارية 6500 مللي أمبير شحن 44 وات",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 12,980 جنيه وباقي 5 قطع، وجوميا بتبيعه بـ 13,500 جنيه، فاشتري دلوقتي."
   },
   {
+   "category": "phones",
+   "drop": false,
    "id": "huawei-nova-16s-5g-12gb-256gb-starry-black",
-   "name": "هواوي نوفا 16s (5G) — 12 جيجا رام + 256 جيجا — أسود نجمي",
-   "category": "phones",
-   "spec": "شاشة 6.68 بوصة OLED 120Hz • كاميرا 50+50 ميجابكسل • بطارية 7000 مللي أمبير",
    "image": "https://f.nooncdn.com/p/pzsku/ZB634532B9EB38C047208Z/45/_/1790775531/bacf67da-7484-4901-bd68-074e4ebb4717.jpg?width=800",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 30,899 جنيه وباقي 5 قطع، وجوميا بتبيعه بـ 33,353 جنيه (مشطوب 40,000)، فاشتري دلوقتي.",
-   "drop": false,
    "last_checked": "2026-12-18",
+   "name": "هواوي نوفا 16s (5G) — 12 جيجا رام + 256 جيجا — أسود نجمي",
    "retailers": [
     {
-     "store": "jumia",
-     "price": 33353,
+     "affiliate_url": "https://jmia.io/xtBgbQP",
+     "in_stock": true,
+     "last_checked": "2026-12-18",
      "old_price": 40000,
-     "in_stock": true,
+     "price": 33353,
      "stale": false,
-     "last_checked": "2026-12-18",
-     "url": "https://www.jumia.com.eg/huawei-nova-16s-256-gb-12-gb-5g-dual-sim-starry-black-135394532.html",
-     "affiliate_url": "https://jmia.io/xtBgbQP"
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/huawei-nova-16s-256-gb-12-gb-5g-dual-sim-starry-black-135394532.html"
     },
     {
-     "store": "noon",
+     "affiliate_url": "https://www.noon.com/egypt-en/nova-16s-dual-sim-smartphone-black-12gb-ram-256gb-middle-east-version/N70652273V/p/?o=b86d8e94dd22ecaa&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "in_stock": true,
+     "last_checked": "2026-12-18",
+     "old_price": null,
      "price": 30899,
-     "old_price": null,
-     "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-18",
-     "url": "https://www.noon.com/egypt-en/nova-16s-dual-sim-smartphone-black-12gb-ram-256gb-middle-east-version/N70652273V/p/?o=b86d8e94dd22ecaa",
-     "affiliate_url": "https://www.noon.com/egypt-en/nova-16s-dual-sim-smartphone-black-12gb-ram-256gb-middle-east-version/N70652273V/p/?o=b86d8e94dd22ecaa&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L"
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/nova-16s-dual-sim-smartphone-black-12gb-ram-256gb-middle-east-version/N70652273V/p/?o=b86d8e94dd22ecaa"
     }
-   ]
+   ],
+   "spec": "شاشة 6.68 بوصة OLED 120Hz • كاميرا 50+50 ميجابكسل • بطارية 7000 مللي أمبير",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 30,899 جنيه وباقي 5 قطع، وجوميا بتبيعه بـ 33,353 جنيه (مشطوب 40,000)، فاشتري دلوقتي."
   },
   {
+   "category": "phones",
+   "drop": false,
    "id": "vivo-y05-4g-4gb-128gb-black",
-   "name": "فيفو Y05 (4G) — 4 جيجا رام + 128 جيجا — أسود",
-   "category": "phones",
-   "spec": "شاشة 6.74 بوصة 120Hz • كاميرا 8 ميجابكسل • بطارية 6500 مللي أمبير",
    "image": "https://f.nooncdn.com/p/pzsku/ZEBA9A9EA78BE0451AE0AZ/45/_/1779094465/c40039f8-5636-4166-b9b8-ba8d0a0655b5.jpg?width=800",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 10,450 جنيه وباقي 5 قطع، وجوميا بتبيعه بـ 10,999 جنيه (مشطوب 14,080)، فاشتري دلوقتي.",
-   "drop": false,
    "last_checked": "2026-12-18",
+   "name": "فيفو Y05 (4G) — 4 جيجا رام + 128 جيجا — أسود",
    "retailers": [
     {
-     "store": "jumia",
-     "price": 10999,
+     "affiliate_url": "https://jmia.io/SCZRneN",
+     "in_stock": true,
+     "last_checked": "2026-12-18",
      "old_price": 14080,
-     "in_stock": true,
+     "price": 10999,
      "stale": false,
-     "last_checked": "2026-12-18",
-     "url": "https://www.jumia.com.eg/vivo-y05-dual-sim-128gb-4gb-ram-4g-lte-black-134419989.html",
-     "affiliate_url": "https://jmia.io/SCZRneN"
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/vivo-y05-dual-sim-128gb-4gb-ram-4g-lte-black-134419989.html"
     },
     {
-     "store": "noon",
+     "affiliate_url": "https://www.noon.com/egypt-en/y05-dual-sim-black-4gb-ram-128gb-4g-middle-east-version/N70292093V/p/?o=ce4abb66921b62ef&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "in_stock": true,
+     "last_checked": "2026-12-18",
+     "old_price": null,
      "price": 10450,
-     "old_price": null,
-     "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-18",
-     "url": "https://www.noon.com/egypt-en/y05-dual-sim-black-4gb-ram-128gb-4g-middle-east-version/N70292093V/p/?o=ce4abb66921b62ef",
-     "affiliate_url": "https://www.noon.com/egypt-en/y05-dual-sim-black-4gb-ram-128gb-4g-middle-east-version/N70292093V/p/?o=ce4abb66921b62ef&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L"
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/y05-dual-sim-black-4gb-ram-128gb-4g-middle-east-version/N70292093V/p/?o=ce4abb66921b62ef"
     }
-   ]
+   ],
+   "spec": "شاشة 6.74 بوصة 120Hz • كاميرا 8 ميجابكسل • بطارية 6500 مللي أمبير",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 10,450 جنيه وباقي 5 قطع، وجوميا بتبيعه بـ 10,999 جنيه (مشطوب 14,080)، فاشتري دلوقتي."
   },
   {
+   "category": "phones",
+   "drop": false,
    "id": "honor-play20a-4g-4gb-64gb-light-blue",
-   "name": "هونر Play20A (4G) — 4 جيجا رام + 64 جيجا — أزرق فاتح",
-   "category": "phones",
-   "spec": "شاشة 6.9 بوصة TFT 90Hz + شاشة خلفية ذكية 2 بوصة • كاميرا 13 ميجابكسل • بطارية 6000 مللي أمبير",
    "image": "https://f.nooncdn.com/p/pzsku/Z5CEDD6301F2A62B1C7C3Z/45/_/1787571631/3f98d3de-e600-463d-93ed-b512359e10ed.jpg?width=800",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 7,960 جنيه (مشطوب 10,499)، وجوميا بتبيعه بـ 8,077 جنيه وباقي قطعة واحدة، فاشتري دلوقتي.",
-   "drop": false,
    "last_checked": "2026-12-18",
+   "name": "هونر Play20A (4G) — 4 جيجا رام + 64 جيجا — أزرق فاتح",
    "retailers": [
     {
-     "store": "jumia",
-     "price": 8077,
+     "affiliate_url": "https://jmia.io/E5HB6fp",
+     "in_stock": true,
+     "last_checked": "2026-12-18",
      "old_price": 8777,
-     "in_stock": true,
+     "price": 8077,
      "stale": false,
-     "last_checked": "2026-12-18",
-     "url": "https://www.jumia.com.eg/play-20a-dual-sim-4g-4gb-64gb-light-blue-honor-mpg3968173.html",
-     "affiliate_url": "https://jmia.io/E5HB6fp"
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/play-20a-dual-sim-4g-4gb-64gb-light-blue-honor-mpg3968173.html"
     },
     {
-     "store": "noon",
-     "price": 7960,
+     "affiliate_url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-64gb-light-blue-middle-east-version/N70407562V/p/?o=f6c1a2fac54148ee&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "in_stock": true,
+     "last_checked": "2026-12-18",
      "old_price": 10499,
-     "in_stock": true,
+     "price": 7960,
      "stale": false,
-     "last_checked": "2026-12-18",
-     "url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-64gb-light-blue-middle-east-version/N70407562V/p/?o=f6c1a2fac54148ee",
-     "affiliate_url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-64gb-light-blue-middle-east-version/N70407562V/p/?o=f6c1a2fac54148ee&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L"
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-64gb-light-blue-middle-east-version/N70407562V/p/?o=f6c1a2fac54148ee"
     }
-   ]
+   ],
+   "spec": "شاشة 6.9 بوصة TFT 90Hz + شاشة خلفية ذكية 2 بوصة • كاميرا 13 ميجابكسل • بطارية 6000 مللي أمبير",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 7,960 جنيه (مشطوب 10,499)، وجوميا بتبيعه بـ 8,077 جنيه وباقي قطعة واحدة، فاشتري دلوقتي."
   },
   {
+   "category": "phones",
+   "drop": false,
    "id": "xiaomi-redmi-17-4g-6gb-256gb-oak-green",
-   "name": "شاومي ريدمي 17 (4G) — 6 جيجا رام + 256 جيجا — أخضر Oak",
-   "category": "phones",
-   "spec": "شاشة 6.9 بوصة • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير",
    "image": "https://f.nooncdn.com/p/pzsku/ZFF22E40542E06B2D28A1Z/45/_/1788179564/ace51c35-0ea6-4d81-b0da-6862bc9f80df.jpg?width=800",
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 13,360 جنيه وباقي 8 قطع، ونون بتبيعه بـ 13,379.65 جنيه، فاشتري دلوقتي.",
-   "drop": false,
    "last_checked": "2026-12-18",
+   "name": "شاومي ريدمي 17 (4G) — 6 جيجا رام + 256 جيجا — أخضر Oak",
    "retailers": [
     {
-     "store": "jumia",
-     "price": 13360,
+     "affiliate_url": "https://jmia.io/5phJw92",
+     "in_stock": true,
+     "last_checked": "2026-12-18",
      "old_price": 15038,
-     "in_stock": true,
+     "price": 13360,
      "stale": false,
-     "last_checked": "2026-12-18",
-     "url": "https://www.jumia.com.eg/xiaomi-redmi-17-256gb-6gb-ram-oak-green-4g-135142218.html",
-     "affiliate_url": "https://jmia.io/5phJw92"
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/xiaomi-redmi-17-256gb-6gb-ram-oak-green-4g-135142218.html"
     },
     {
-     "store": "noon",
-     "price": 13379.65,
+     "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-oak-green-6gb-ram-256gb-4g-middle-east-version/N70431091V/p/?o=f140f9c200e8e7da&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "in_stock": true,
+     "last_checked": "2026-12-18",
      "old_price": 14499,
-     "in_stock": true,
+     "price": 13379.65,
      "stale": false,
-     "last_checked": "2026-12-18",
-     "url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-oak-green-6gb-ram-256gb-4g-middle-east-version/N70431091V/p/?o=f140f9c200e8e7da",
-     "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-oak-green-6gb-ram-256gb-4g-middle-east-version/N70431091V/p/?o=f140f9c200e8e7da&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L"
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-oak-green-6gb-ram-256gb-4g-middle-east-version/N70431091V/p/?o=f140f9c200e8e7da"
     }
-   ]
+   ],
+   "spec": "شاشة 6.9 بوصة • كاميرا 50 ميجابكسل • بطارية 7500 مللي أمبير",
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 13,360 جنيه وباقي 8 قطع، ونون بتبيعه بـ 13,379.65 جنيه، فاشتري دلوقتي."
   },
   {
+   "category": "phones",
+   "drop": false,
    "id": "tecno-spark-slim-4g-8gb-256gb-cool-black",
-   "name": "تكنو سبارك سليم (4G) — 8 جيجا رام + 256 جيجا — أسود Cool",
-   "category": "phones",
-   "spec": "شاشة 6.78 بوصة AMOLED 144Hz • كاميرا 50 ميجابكسل • بطارية 5160 مللي أمبير",
    "image": "https://f.nooncdn.com/p/pzsku/ZF4BDD22D1AA3F27D35F9Z/45/_/1779095117/01c8dd49-3db1-4ab4-b349-282cd3bbcfd7.jpg?width=800",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 14,250 جنيه، وجوميا بتبيعه بـ 14,547 جنيه (مشطوب 15,877)، فاشتري دلوقتي.",
-   "drop": false,
    "last_checked": "2026-12-18",
+   "name": "تكنو سبارك سليم (4G) — 8 جيجا رام + 256 جيجا — أسود Cool",
    "retailers": [
     {
-     "store": "jumia",
-     "price": 14547,
-     "old_price": 15877,
+     "affiliate_url": "https://jmia.io/uP7alDR",
      "in_stock": true,
-     "stale": false,
      "last_checked": "2026-12-18",
-     "url": "https://www.jumia.com.eg/tecno-spark-slim-256gb8gb-cool-black-134224994.html",
-     "affiliate_url": "https://jmia.io/uP7alDR"
+     "old_price": 15877,
+     "price": 14547,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/tecno-spark-slim-256gb8gb-cool-black-134224994.html"
     },
     {
-     "store": "noon",
-     "price": 14250,
-     "old_price": null,
+     "affiliate_url": "https://www.noon.com/egypt-en/spark-slim-dual-sim-8gb-ram-256gb-cool-black-4g-middle-east-version/N70284908V/p/?o=fe13e507ad6f1eaa&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "stale": false,
      "last_checked": "2026-12-18",
-     "url": "https://www.noon.com/egypt-en/spark-slim-dual-sim-8gb-ram-256gb-cool-black-4g-middle-east-version/N70284908V/p/?o=fe13e507ad6f1eaa",
-     "affiliate_url": "https://www.noon.com/egypt-en/spark-slim-dual-sim-8gb-ram-256gb-cool-black-4g-middle-east-version/N70284908V/p/?o=fe13e507ad6f1eaa&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L"
+     "old_price": null,
+     "price": 14250,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/spark-slim-dual-sim-8gb-ram-256gb-cool-black-4g-middle-east-version/N70284908V/p/?o=fe13e507ad6f1eaa"
     }
-   ]
+   ],
+   "spec": "شاشة 6.78 بوصة AMOLED 144Hz • كاميرا 50 ميجابكسل • بطارية 5160 مللي أمبير",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 14,250 جنيه، وجوميا بتبيعه بـ 14,547 جنيه (مشطوب 15,877)، فاشتري دلوقتي."
   },
   {
-   "id": "apple-iphone-18-pro-5g-12gb-256gb-glacier",
-   "name": "آبل آيفون 18 برو (5G) — 12 جيجا رام + 256 جيجا — Glacier",
    "category": "phones",
-   "spec": "شاشة 6.3 بوصة 120Hz • كاميرات 48+48+48 ميجابكسل • بطارية 4056 مللي أمبير • Nano SIM + eSIM",
-   "image": "https://f.nooncdn.com/p/pzsku/Z12C174B42178B784B00BZ/45/_/1790095350/186e28cb-a5eb-4e2f-881a-d3431096b764.jpg?width=800",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 112,999 جنيه (مشطوب 124,999) وباقي قطعتين، وجوميا بتبيعه بـ 116,110.80 جنيه، فاشتري دلوقتي.",
    "drop": false,
+   "id": "apple-iphone-18-pro-5g-12gb-256gb-glacier",
+   "image": "https://f.nooncdn.com/p/pzsku/Z12C174B42178B784B00BZ/45/_/1790095350/186e28cb-a5eb-4e2f-881a-d3431096b764.jpg?width=800",
    "last_checked": "2026-12-18",
+   "name": "آبل آيفون 18 برو (5G) — 12 جيجا رام + 256 جيجا — Glacier",
    "retailers": [
     {
-     "store": "jumia",
-     "price": 116110.8,
-     "old_price": 133528,
+     "affiliate_url": "https://jmia.io/8hc0iyj",
      "in_stock": true,
-     "stale": false,
      "last_checked": "2026-12-18",
-     "url": "https://www.jumia.com.eg/apple-iphone-18-pro-256gb-nano-sim-esim-5g-with-facetime-glacier-135235595.html",
-     "affiliate_url": "https://jmia.io/8hc0iyj"
+     "old_price": 133528,
+     "price": 116110.8,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/apple-iphone-18-pro-256gb-nano-sim-esim-5g-with-facetime-glacier-135235595.html"
     },
     {
-     "store": "noon",
-     "price": 112999,
-     "old_price": 124999,
+     "affiliate_url": "https://www.noon.com/egypt-en/iphone-18-pro-256gb-nano-sim-esim-glacier-5g-with-facetime-middle-east-version/N70439566V/p/?o=fda17ec20b017a6e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "stale": false,
      "last_checked": "2026-12-18",
-     "url": "https://www.noon.com/egypt-en/iphone-18-pro-256gb-nano-sim-esim-glacier-5g-with-facetime-middle-east-version/N70439566V/p/?o=fda17ec20b017a6e",
-     "affiliate_url": "https://www.noon.com/egypt-en/iphone-18-pro-256gb-nano-sim-esim-glacier-5g-with-facetime-middle-east-version/N70439566V/p/?o=fda17ec20b017a6e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L"
+     "old_price": 124999,
+     "price": 112999,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/iphone-18-pro-256gb-nano-sim-esim-glacier-5g-with-facetime-middle-east-version/N70439566V/p/?o=fda17ec20b017a6e"
     }
-   ]
+   ],
+   "spec": "شاشة 6.3 بوصة 120Hz • كاميرات 48+48+48 ميجابكسل • بطارية 4056 مللي أمبير • Nano SIM + eSIM",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 112,999 جنيه (مشطوب 124,999) وباقي قطعتين، وجوميا بتبيعه بـ 116,110.80 جنيه، فاشتري دلوقتي."
   }
  ]
 }
