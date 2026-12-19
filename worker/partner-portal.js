@@ -4,15 +4,20 @@
  * work on the site, and a deploy from an older copy would silently delete these
  * routes. This one only changes when the partner portal changes.
  *
- * Storage: KV namespace bound as PARTNERS.
- *   acct:<email>            partner account (hash only, never a password)
- *   slug:<slug>             email that owns a slug (uniqueness)
- *   sess:<sha256(token)>    session, with TTL (partner or admin)
- *   ev:<slug>:<ts>:<rand>   one key per visit ("v") or store click ("c")
- *   uv:<slug>:<vid>         one key per distinct browser that arrived via slug
- *   rep:<slug>:<period>:<id>  one commission report, entered by the owner
- *   log:<ts>:<rand>         activity log
- *   rl:<scope>:<key>:<win>  rate-limit counter
+ * Storage: D1 (binding DB), not KV.
+ *   KV charges one write per key against a 1,000-a-day free quota and has no
+ *   atomic increment, so counting visits in KV was the wrong tool: every visit
+ *   and every click would have spent a write, and concurrent hits could lose
+ *   counts. D1 is a real database: one upsert per event, atomic, strongly
+ *   consistent, and free up to 100,000 rows written a day.
+ *
+ *   partners(email PK, name, phone, salt, hash, iter, status, slug UNIQUE,
+ *            share_pct, created_at, approved_at)
+ *   hits(slug, day, kind, n)        one row per partner/day/kind, n incremented
+ *   visitors(slug, vid)             one row per distinct anonymous browser
+ *   reports(id, slug, period, orders, sale_value, commission_egp, source, at)
+ *   log(id, at, who, what)
+ *   rl(k, n, exp)                   rate-limit counters
  *
  * Money rule: a partner's share is a percentage of OUR commission, never of the
  * product price. The partner API never returns our commission, our rate, or the
@@ -25,7 +30,6 @@ const SESSION_DAYS = 30;
 const ADMIN_SESSION_HOURS = 12;
 const EMAIL_RE = /^[^\s@]{1,64}@[^\s@.]+(\.[^\s@.]+)+$/;
 const SLUG_RE = /^[a-z0-9-]{1,30}$/;
-const MAX_LIST_PAGES = 8;
 
 /* ---------- small helpers ---------- */
 
@@ -54,14 +58,18 @@ function nowSec() {
   return Math.floor(Date.now() / 1000);
 }
 
+function dayKey(ts) {
+  return new Date(ts * 1000).toISOString().slice(0, 10);
+}
+
 function bytesToHex(buf) {
   return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
 function hexToBytes(hex) {
-  const out2 = new Uint8Array(hex.length / 2);
-  for (let i = 0; i < out2.length; i++) out2[i] = parseInt(hex.substr(i * 2, 2), 16);
-  return out2;
+  const a = new Uint8Array(hex.length / 2);
+  for (let i = 0; i < a.length; i++) a[i] = parseInt(hex.substr(i * 2, 2), 16);
+  return a;
 }
 
 function b64url(bytes) {
@@ -72,13 +80,12 @@ function b64url(bytes) {
   return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 }
 
-function randToken(nBytes) {
-  return b64url(crypto.getRandomValues(new Uint8Array(nBytes)));
+function b64urlStr(str) {
+  return b64url(new TextEncoder().encode(str));
 }
 
-async function sha256hex(str) {
-  const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(str));
-  return bytesToHex(d);
+function randToken(nBytes) {
+  return b64url(crypto.getRandomValues(new Uint8Array(nBytes)));
 }
 
 async function pbkdf2hex(password, saltHex, iterations) {
@@ -97,7 +104,6 @@ async function pbkdf2hex(password, saltHex, iterations) {
   return bytesToHex(bits);
 }
 
-/* constant-time-ish compare for equal-length hex strings */
 function sameHex(a, b) {
   if (typeof a !== "string" || typeof b !== "string" || a.length !== b.length) return false;
   let diff = 0;
@@ -113,7 +119,6 @@ async function hashPassword(password) {
 
 async function verifyPassword(password, acct) {
   if (!acct || !acct.salt || !acct.hash) {
-    /* burn the same work on a missing account so timing does not reveal it */
     await pbkdf2hex(password, "00112233445566778899aabbccddeeff", PBKDF2_ITER);
     return false;
   }
@@ -121,15 +126,29 @@ async function verifyPassword(password, acct) {
   return sameHex(got, acct.hash);
 }
 
-/* ---------- rate limiting (KV counter per window) ---------- */
+/* ---------- rate limiting (one atomic upsert per attempt) ---------- */
 
 async function rateLimit(env, scope, key, limit, windowSec) {
   const win = Math.floor(nowSec() / windowSec);
-  const k = `rl:${scope}:${key}:${win}`;
-  const cur = parseInt((await env.PARTNERS.get(k)) || "0", 10) || 0;
-  if (cur >= limit) return false;
-  await env.PARTNERS.put(k, String(cur + 1), { expirationTtl: windowSec + 60 });
-  return true;
+  const k = `${scope}:${key}:${win}`;
+  let row;
+  try {
+    row = await env.DB.prepare(
+      `INSERT INTO rl (k, n, exp) VALUES (?, 1, ?)
+       ON CONFLICT(k) DO UPDATE SET n = rl.n + 1
+       RETURNING n`
+    )
+      .bind(k, nowSec() + windowSec + 60)
+      .first();
+  } catch (e) {
+    /* Only the first run, before the tables exist, lands here: the schema is
+       created through /a/migrate, which needs an admin login, which needs this
+       limiter. Any other database error is a real failure and is re-thrown. */
+    if (String(e && e.message).indexOf("no such table") !== -1) return true;
+    throw e;
+  }
+  const n = row ? row.n : 1;
+  return n <= limit;
 }
 
 function clientIp(request) {
@@ -138,47 +157,25 @@ function clientIp(request) {
 
 /* ---------- accounts ---------- */
 
-const acctKey = (email) => `acct:${email.toLowerCase()}`;
-
 async function getAcct(env, email) {
   if (!email) return null;
-  const raw = await env.PARTNERS.get(acctKey(email));
-  if (!raw) return null;
-  try {
-    return JSON.parse(raw);
-  } catch (e) {
-    return null;
-  }
+  return await env.DB.prepare("SELECT * FROM partners WHERE email = ?").bind(email.toLowerCase()).first();
 }
 
-async function putAcct(env, acct) {
-  await env.PARTNERS.put(acctKey(acct.email), JSON.stringify(acct));
-}
-
-function publicPartner(acct) {
+function publicPartner(a) {
   return {
-    email: acct.email,
-    name: acct.name,
-    slug: acct.slug || null,
-    status: acct.status,
-    share_pct: acct.share_pct == null ? null : acct.share_pct,
-    created_at: acct.created_at,
-    approved_at: acct.approved_at || null,
-    link: acct.slug ? `https://ishtryemta.com/?ref=${acct.slug}` : null,
+    email: a.email,
+    name: a.name,
+    slug: a.slug || null,
+    status: a.status,
+    share_pct: a.share_pct == null ? null : a.share_pct,
+    created_at: a.created_at,
+    approved_at: a.approved_at || null,
+    link: a.slug ? `https://ishtryemta.com/?ref=${a.slug}` : null,
   };
 }
 
-/* ---------- sessions ----------
- * Sessions are signed tokens, not KV rows: KV is eventually consistent, so a
- * session written a second ago could still read as missing and bounce the user
- * straight back to the login screen. The signature carries the expiry and a
- * fingerprint of the current password hash, so changing the password ends every
- * older session. No server-side state to go stale.
- */
-
-function b64urlStr(str) {
-  return b64url(new TextEncoder().encode(str));
-}
+/* ---------- sessions (signed tokens, no server state) ---------- */
 
 async function hmacSign(secret, msg) {
   const key = await crypto.subtle.importKey(
@@ -234,23 +231,16 @@ async function readSession(env, request, kind) {
 /* ---------- activity log ---------- */
 
 async function addLog(env, who, what) {
-  const ts = nowSec();
-  await env.PARTNERS.put(`log:${String(ts).padStart(11, "0")}:${randToken(6)}`, JSON.stringify({ at: ts, who, what }));
+  await env.DB.prepare("INSERT INTO log (at, who, what) VALUES (?, ?, ?)")
+    .bind(nowSec(), String(who || "").slice(0, 120), String(what).slice(0, 400))
+    .run();
 }
 
 async function readLog(env, limit = 60) {
-  const res = await env.PARTNERS.list({ prefix: "log:", limit: 1000 });
-  const keys = res.keys.map((k) => k.name).sort().reverse().slice(0, limit);
-  const rows = [];
-  for (const k of keys) {
-    const raw = await env.PARTNERS.get(k);
-    if (raw) {
-      try {
-        rows.push(JSON.parse(raw));
-      } catch (e) {}
-    }
-  }
-  return rows;
+  const r = await env.DB.prepare("SELECT at, who, what FROM log ORDER BY id DESC LIMIT ?")
+    .bind(limit)
+    .all();
+  return (r.results || []).map((x) => ({ at: x.at, who: x.who, what: x.what }));
 }
 
 /* ---------- slugs ---------- */
@@ -267,85 +257,70 @@ function slugBase(name, email) {
   return base.slice(0, 24).replace(/-+$/g, "") || "partner";
 }
 
-async function uniqueSlug(env, wanted) {
-  let base = slugBase(wanted, wanted);
-  let candidate = base;
-  for (let i = 2; i < 50; i++) {
-    const owner = await env.PARTNERS.get(`slug:${candidate}`, );
-    if (!owner) return candidate;
-    candidate = `${base}-${i}`.slice(0, 30);
+async function uniqueSlug(env, name, email) {
+  const base = slugBase(name, email);
+  for (let i = 1; i < 50; i++) {
+    const candidate = (i === 1 ? base : `${base}-${i}`).slice(0, 30);
+    const taken = await env.DB.prepare("SELECT 1 AS x FROM partners WHERE slug = ?")
+      .bind(candidate)
+      .first();
+    if (!taken) return candidate;
   }
   return `p-${randToken(5).toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 8)}`;
 }
 
-/* ---------- traffic counters ---------- */
+/* ---------- traffic counters (one upsert per event) ---------- */
 
-async function recordHit(env, slug, type, vid) {
-  const ts = String(nowSec()).padStart(11, "0");
-  await env.PARTNERS.put(`ev:${slug}:${ts}:${randToken(4)}`, type === "c" ? "c" : "v", {
-    metadata: { t: type === "c" ? "c" : "v" },
-  });
+async function recordHit(env, slug, kind, vid) {
+  const day = dayKey(nowSec());
+  await env.DB.prepare(
+    `INSERT INTO hits (slug, day, kind, n) VALUES (?, ?, ?, 1)
+     ON CONFLICT(slug, day, kind) DO UPDATE SET n = hits.n + 1`
+  )
+    .bind(slug, day, kind)
+    .run();
   if (vid && /^[A-Za-z0-9_-]{8,40}$/.test(vid)) {
-    const uvKey = `uv:${slug}:${vid}`;
-    const seen = await env.PARTNERS.get(uvKey);
-    if (!seen) await env.PARTNERS.put(uvKey, "1");
+    const seen = await env.DB.prepare("SELECT 1 AS x FROM visitors WHERE slug = ? AND vid = ?")
+      .bind(slug, vid)
+      .first();
+    if (!seen) {
+      await env.DB.prepare("INSERT OR IGNORE INTO visitors (slug, vid, first_seen) VALUES (?, ?, ?)")
+        .bind(slug, vid, nowSec())
+        .run();
+    }
   }
 }
 
 async function countTraffic(env, slug) {
-  let cursor = undefined;
-  let visits = 0;
-  let clicks = 0;
-  let pages = 0;
-  do {
-    const res = await env.PARTNERS.list({ prefix: `ev:${slug}:`, cursor, limit: 1000 });
-    for (const k of res.keys) {
-      if (k.metadata && k.metadata.t) {
-        if (k.metadata.t === "c") clicks++;
-        else visits++;
-      }
-    }
-    cursor = res.list_complete ? undefined : res.cursor;
-    pages++;
-  } while (cursor && pages < MAX_LIST_PAGES);
-
-  /* values are not in list results, so read the small tail if metadata is absent */
-  if (visits === 0 && clicks === 0) {
-    const res = await env.PARTNERS.list({ prefix: `ev:${slug}:`, limit: 1000 });
-    for (const k of res.keys) {
-      const v = await env.PARTNERS.get(k.name);
-      if (v === "c") clicks++;
-      else visits++;
-    }
-  }
-
-  let people = 0;
-  let pcursor = undefined;
-  let ppages = 0;
-  do {
-    const res = await env.PARTNERS.list({ prefix: `uv:${slug}:`, cursor: pcursor, limit: 1000 });
-    people += res.keys.length;
-    pcursor = res.list_complete ? undefined : res.cursor;
-    ppages++;
-  } while (pcursor && ppages < MAX_LIST_PAGES);
-
-  return { visits, clicks, people };
+  const visits = await env.DB.prepare(
+    "SELECT COALESCE(SUM(n), 0) AS n FROM hits WHERE slug = ? AND kind = 'v'"
+  )
+    .bind(slug)
+    .first();
+  const clicks = await env.DB.prepare(
+    "SELECT COALESCE(SUM(n), 0) AS n FROM hits WHERE slug = ? AND kind = 'c'"
+  )
+    .bind(slug)
+    .first();
+  const people = await env.DB.prepare("SELECT COUNT(*) AS n FROM visitors WHERE slug = ?")
+    .bind(slug)
+    .first();
+  return {
+    visits: Number((visits && visits.n) || 0),
+    clicks: Number((clicks && clicks.n) || 0),
+    people: Number((people && people.n) || 0),
+  };
 }
 
 /* ---------- commission reports (entered by the owner) ---------- */
 
 async function listReports(env, slug) {
-  const res = await env.PARTNERS.list({ prefix: `rep:${slug}:`, limit: 1000 });
-  const rows = [];
-  for (const k of res.keys) {
-    const raw = await env.PARTNERS.get(k.name);
-    if (!raw) continue;
-    try {
-      rows.push(JSON.parse(raw));
-    } catch (e) {}
-  }
-  rows.sort((a, b) => String(a.period).localeCompare(String(b.period)));
-  return rows;
+  const r = await env.DB.prepare(
+    "SELECT period, orders, sale_value, commission_egp, source, at FROM reports WHERE slug = ? ORDER BY period ASC, id ASC"
+  )
+    .bind(slug)
+    .all();
+  return r.results || [];
 }
 
 function money(n) {
@@ -408,19 +383,12 @@ async function handleRegister(env, request) {
   }
 
   const { salt, hash, iter } = await hashPassword(password);
-  const acct = {
-    email,
-    name,
-    phone,
-    salt,
-    hash,
-    iter,
-    status: "pending",
-    slug: null,
-    share_pct: null,
-    created_at: nowSec(),
-  };
-  await putAcct(env, acct);
+  await env.DB.prepare(
+    `INSERT INTO partners (email, name, phone, salt, hash, iter, status, created_at)
+     VALUES (?, ?, ?, ?, ?, ?, 'pending', ?)`
+  )
+    .bind(email, name, phone, salt, hash, iter, nowSec())
+    .run();
   await addLog(env, email, "تسجيل طلب شريك جديد");
   return out(request, {
     ok: true,
@@ -505,20 +473,25 @@ async function handleLogout(env, request) {
 
 async function handleHit(env, request, url) {
   const ip = clientIp(request);
-  if (!(await rateLimit(env, "hit", ip, 600, 3600))) {
-    return new Response(null, { status: 204, headers: cors(request) });
-  }
   const slug = String(url.searchParams.get("ref") || "");
-  const type = url.searchParams.get("t") === "c" ? "c" : "v";
+  const kind = url.searchParams.get("t") === "c" ? "c" : "v";
   const vid = String(url.searchParams.get("v") || "");
   if (!SLUG_RE.test(slug)) return new Response(null, { status: 204, headers: cors(request) });
 
-  const owner = await env.PARTNERS.get(`slug:${slug}`, );
-  if (!owner) return new Response(null, { status: 204, headers: cors(request) });
-  const acct = await getAcct(env, owner);
-  if (!acct || acct.status !== "active") return new Response(null, { status: 204, headers: cors(request) });
+  /* A generous per-IP cap: a page that loads once cannot send many beacons,
+     and this stops one machine from inflating a partner's numbers. */
+  if (!(await rateLimit(env, "hit", ip, 600, 3600))) {
+    return new Response(null, { status: 204, headers: cors(request) });
+  }
 
-  await recordHit(env, slug, type, vid);
+  const owner = await env.DB.prepare(
+    "SELECT slug FROM partners WHERE slug = ? AND status = 'active'"
+  )
+    .bind(slug)
+    .first();
+  if (!owner) return new Response(null, { status: 204, headers: cors(request) });
+
+  await recordHit(env, slug, kind, vid);
   return new Response(null, { status: 204, headers: cors(request) });
 }
 
@@ -551,30 +524,21 @@ async function handleAdminLogin(env, request) {
 }
 
 async function requireAdmin(env, request) {
-  const s = await readSession(env, request, "admin");
-  return s ? s : null;
+  return await readSession(env, request, "admin");
 }
 
 async function listAccounts(env) {
-  const res = await env.PARTNERS.list({ prefix: "acct:", limit: 1000 });
-  const rows = [];
-  for (const k of res.keys) {
-    const raw = await env.PARTNERS.get(k.name);
-    if (!raw) continue;
-    try {
-      rows.push(JSON.parse(raw));
-    } catch (e) {}
-  }
-  rows.sort((a, b) => (b.created_at || 0) - (a.created_at || 0));
-  return rows;
+  const r = await env.DB.prepare("SELECT * FROM partners ORDER BY created_at DESC").all();
+  return r.results || [];
 }
 
 async function handleAdminPending(env, request) {
   const s = await requireAdmin(env, request);
   if (!s) return out(request, { ok: false, error: "auth" }, 401);
-  const all = await listAccounts(env);
-  const pending = all.filter((a) => a.status === "pending").map(publicPartner);
-  return out(request, { ok: true, pending });
+  const r = await env.DB.prepare(
+    "SELECT * FROM partners WHERE status = 'pending' ORDER BY created_at DESC"
+  ).all();
+  return out(request, { ok: true, pending: (r.results || []).map(publicPartner) });
 }
 
 async function handleAdminApprove(env, request) {
@@ -596,20 +560,21 @@ async function handleAdminApprove(env, request) {
   let slug = acct.slug;
   if (!slug) {
     const wanted = String(body.slug || "").trim().toLowerCase();
-    slug = SLUG_RE.test(wanted) ? wanted : await uniqueSlug(env, acct.name || email.split("@")[0]);
-    const taken = await env.PARTNERS.get(`slug:${slug}`, );
-    if (taken && taken !== email) {
-      slug = await uniqueSlug(env, slug);
+    if (SLUG_RE.test(wanted)) {
+      const taken = await env.DB.prepare("SELECT 1 AS x FROM partners WHERE slug = ?").bind(wanted).first();
+      slug = taken ? await uniqueSlug(env, wanted, email) : wanted;
+    } else {
+      slug = await uniqueSlug(env, acct.name, email);
     }
-    await env.PARTNERS.put(`slug:${slug}`, email);
   }
-  acct.slug = slug;
-  acct.share_pct = Math.round(share * 100) / 100;
-  acct.status = "active";
-  acct.approved_at = nowSec();
-  await putAcct(env, acct);
-  await addLog(env, s.s, `تفعيل الشريك ${email} على ${acct.share_pct}% ولينك ${slug}`);
-  return out(request, { ok: true, partner: publicPartner(acct) });
+  await env.DB.prepare(
+    "UPDATE partners SET slug = ?, share_pct = ?, status = 'active', approved_at = ? WHERE email = ?"
+  )
+    .bind(slug, Math.round(share * 100) / 100, nowSec(), email)
+    .run();
+  await addLog(env, s.s, `تفعيل الشريك ${email} على ${Math.round(share * 100) / 100}% ولينك ${slug}`);
+  const fresh = await getAcct(env, email);
+  return out(request, { ok: true, partner: publicPartner(fresh) });
 }
 
 async function handleAdminReject(env, request) {
@@ -624,8 +589,7 @@ async function handleAdminReject(env, request) {
   const email = String(body.email || "").trim().toLowerCase();
   const acct = await getAcct(env, email);
   if (!acct) return out(request, { ok: false, error: "not_found" }, 404);
-  acct.status = "rejected";
-  await putAcct(env, acct);
+  await env.DB.prepare("UPDATE partners SET status = 'rejected' WHERE email = ?").bind(email).run();
   await addLog(env, s.s, `رفض طلب الشريك ${email}`);
   return out(request, { ok: true });
 }
@@ -683,7 +647,7 @@ async function handleAdminReport(env, request) {
   if (commission > sale) {
     return out(request, { ok: false, error: "numbers", message: "العمولة مش ممكن تكون أكبر من قيمة المبيعات." }, 400);
   }
-  const owner = await env.PARTNERS.get(`slug:${slug}`, );
+  const owner = await env.DB.prepare("SELECT 1 AS x FROM partners WHERE slug = ?").bind(slug).first();
   if (!owner) return out(request, { ok: false, error: "not_found" }, 404);
 
   const rec = {
@@ -694,7 +658,11 @@ async function handleAdminReport(env, request) {
     source,
     at: nowSec(),
   };
-  await env.PARTNERS.put(`rep:${slug}:${period}:${randToken(4)}`, JSON.stringify(rec));
+  await env.DB.prepare(
+    "INSERT INTO reports (slug, period, orders, sale_value, commission_egp, source, at) VALUES (?, ?, ?, ?, ?, ?, ?)"
+  )
+    .bind(slug, rec.period, rec.orders, rec.sale_value, rec.commission_egp, rec.source, rec.at)
+    .run();
   await addLog(env, s.s, `أرقام ${period} للشريك ${slug}: ${rec.orders} طلب، مبيعات ${rec.sale_value}، عمولتنا ${rec.commission_egp}`);
   return out(request, { ok: true, report: rec });
 }
@@ -707,6 +675,72 @@ async function handleAdminLog(env, request) {
   const s = await requireAdmin(env, request);
   if (!s) return out(request, { ok: false, error: "auth" }, 401);
   return out(request, { ok: true, rows: await readLog(env) });
+}
+
+/* ---------- schema ---------- */
+
+const SCHEMA = [
+  `CREATE TABLE IF NOT EXISTS partners (
+     email TEXT PRIMARY KEY,
+     name TEXT NOT NULL,
+     phone TEXT,
+     salt TEXT NOT NULL,
+     hash TEXT NOT NULL,
+     iter INTEGER NOT NULL,
+     status TEXT NOT NULL,
+     slug TEXT UNIQUE,
+     share_pct REAL,
+     created_at INTEGER NOT NULL,
+     approved_at INTEGER
+   )`,
+  `CREATE TABLE IF NOT EXISTS hits (
+     slug TEXT NOT NULL,
+     day TEXT NOT NULL,
+     kind TEXT NOT NULL,
+     n INTEGER NOT NULL DEFAULT 0,
+     PRIMARY KEY (slug, day, kind)
+   )`,
+  `CREATE TABLE IF NOT EXISTS visitors (
+     slug TEXT NOT NULL,
+     vid TEXT NOT NULL,
+     first_seen INTEGER NOT NULL,
+     PRIMARY KEY (slug, vid)
+   )`,
+  `CREATE TABLE IF NOT EXISTS reports (
+     id INTEGER PRIMARY KEY AUTOINCREMENT,
+     slug TEXT NOT NULL,
+     period TEXT NOT NULL,
+     orders INTEGER NOT NULL,
+     sale_value REAL NOT NULL,
+     commission_egp REAL NOT NULL,
+     source TEXT,
+     at INTEGER NOT NULL
+   )`,
+  `CREATE TABLE IF NOT EXISTS log (
+     id INTEGER PRIMARY KEY AUTOINCREMENT,
+     at INTEGER NOT NULL,
+     who TEXT,
+     what TEXT NOT NULL
+   )`,
+  `CREATE TABLE IF NOT EXISTS rl (
+     k TEXT PRIMARY KEY,
+     n INTEGER NOT NULL,
+     exp INTEGER NOT NULL
+   )`,
+  `CREATE INDEX IF NOT EXISTS idx_reports_slug ON reports(slug)`,
+  `CREATE INDEX IF NOT EXISTS idx_hits_slug ON hits(slug)`,
+  `CREATE INDEX IF NOT EXISTS idx_visitors_slug ON visitors(slug)`,
+];
+
+async function handleMigrate(env, request) {
+  const s = await requireAdmin(env, request);
+  if (!s) return out(request, { ok: false, error: "auth" }, 401);
+  const done = [];
+  for (const sql of SCHEMA) {
+    await env.DB.prepare(sql).run();
+    done.push(sql.split("\n")[0].slice(0, 60));
+  }
+  return out(request, { ok: true, applied: done.length });
 }
 
 /* ---------- router ---------- */
@@ -724,6 +758,7 @@ export default {
         return out(request, {
           service: "ishtryemta-partners",
           ok: true,
+          store: "d1",
           endpoints: ["POST /p/register", "POST /p/login", "GET /p/me", "POST /p/logout", "GET|POST /p/hit"],
         });
       }
@@ -742,6 +777,7 @@ export default {
       if (url.pathname === "/a/report" && request.method === "POST") return handleAdminReport(env, request);
       if (url.pathname === "/a/log" && request.method === "GET") return handleAdminLog(env, request);
       if (url.pathname === "/a/logout" && request.method === "POST") return handleAdminLogout(env, request);
+      if (url.pathname === "/a/migrate" && request.method === "POST") return handleMigrate(env, request);
 
       return out(request, { ok: false, error: "not_found" }, 404);
     } catch (e) {
