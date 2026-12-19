@@ -3103,7 +3103,15 @@ def main():
             offer = {
                 "@type": "Offer",
                 "priceCurrency": "EGP",
-                "price": str(norm_price(r["price"])),
+                # Google types price as a Number and its merchant listing check
+                # rejects a quoted string (2026-12-19: 776 items read as invalid
+                # merchant listings while the product snippet passed).
+                "price": (int(norm_price(r["price"]))
+                          if float(norm_price(r["price"])).is_integer()
+                          else float(norm_price(r["price"]))),
+                "itemCondition": ("https://schema.org/RefurbishedCondition"
+                                  if p.get("condition") == "refurbished"
+                                  else "https://schema.org/NewCondition"),
                 "availability": "https://schema.org/InStock",
                 "url": buy_url(r) or canonical,
                 "seller": {"@type": "Organization",
@@ -3126,12 +3134,11 @@ def main():
         if p.get("condition") == "refurbished":
             ld_product["itemCondition"] = "https://schema.org/RefurbishedCondition"
         if ld_offers:
-            vals = [float(o["price"]) for o in ld_offers]
-            ld_product["offers"] = ld_offers[0] if len(ld_offers) == 1 else {
-                "@type": "AggregateOffer", "priceCurrency": "EGP",
-                "lowPrice": str(norm_price(min(vals))),
-                "highPrice": str(norm_price(max(vals))),
-                "offerCount": len(ld_offers), "offers": ld_offers}
+            # A list of Offer, never an AggregateOffer: Google's merchant listing
+            # requires an Offer because the merchant has to be the seller, and it
+            # accepts AggregateOffer only for product snippets. Every store keeps
+            # its own price here, so nothing is dropped to satisfy the validator.
+            ld_product["offers"] = ld_offers[0] if len(ld_offers) == 1 else ld_offers
         ld_crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList",
                     "itemListElement": [
                         {"@type": "ListItem", "position": 1, "name": "الرئيسية",
