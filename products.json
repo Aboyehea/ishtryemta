@@ -24161,6 +24161,2643 @@
       "spec": "256 جيجا • 5G • FaceTime • نسخة عالمية • جهاز مجدّد (Refurbished) مش جديد",
       "verdict": "wait",
       "verdict_reason": "ده جهاز مجدّد على نون بـ 79,811 جنيه (اتفحص 19 ديسمبر 2026) ومفيش منه جديد متوفر على نون أو جوميا، فاستنى وراجع حالة الجهاز والضمان على صفحة نون قبل ما تشتري."
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-lc-waikiki-regular-fit-hooded-mens-puffer-coat-135530764",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/46/7035531/1.jpg?7444",
+      "last_checked": "2026-12-19",
+      "name": "جاكيت بامب رجالي إل سي وايكيكي بكابيشو، بني غامق",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 2039,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lc-waikiki-regular-fit-hooded-mens-puffer-coat-135530764.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "قصة عادية، موديل W60640Z8-HNM",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-defacto-water-repellent-regular-fit-hooded-zip-up-puffer-jacke-135305759",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/95/7503531/1.jpg?9718",
+      "last_checked": "2026-12-19",
+      "name": "جاكيت بامب رجالي ديفاكتو طارد للمياه",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 2159,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/defacto-water-repellent-regular-fit-hooded-zip-up-puffer-jacket-with-pockets-135305759.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "كابيشو وسوستة أمامية وجيوب",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-lc-waikiki-reversible-hooded-mens-puffer-coat-135477984",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/48/9774531/1.jpg?2848",
+      "last_checked": "2026-12-19",
+      "name": "جاكيت بامب رجالي إل سي وايكيكي بوجهين، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 4589,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/lc-waikiki-reversible-hooded-mens-puffer-coat-135477984.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "كابيشو، جاكيت شتوي مبطن",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-lc-waikiki-standard-fit-hooded-mens-puffer-coat-135091762",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/26/7190531/1.jpg?0183",
+      "last_checked": "2026-12-19",
+      "name": "جاكيت بامب رجالي إل سي وايكيكي بكابيشو، كحلي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 3869,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lc-waikiki-standard-fit-hooded-mens-puffer-coat-135091762.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "قصة ستاندرد، موديل W6AG47Z8-RFD",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-lc-waikiki-standard-fit-mens-puffer-coat-135470688",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/88/6074531/1.jpg?1616",
+      "last_checked": "2026-12-19",
+      "name": "جاكيت بامب رجالي إل سي وايكيكي، رمادي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 4879,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lc-waikiki-standard-fit-mens-puffer-coat-135470688.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "قصة ستاندرد، موديل W5M310Z8-VYV",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-defacto-regular-fit-puffer-jacket-135049529",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/92/5940531/1.jpg?3842",
+      "last_checked": "2026-12-19",
+      "name": "جاكيت بامب رجالي ديفاكتو، كحلي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 2549,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/defacto-regular-fit-puffer-jacket-135049529.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "قصة عادية",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-abova-mens-winter-puffer-jacket-with-flap-pockets-frontback-pr-135487165",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/56/1784531/1.jpg?6623",
+      "last_checked": "2026-12-19",
+      "name": "جاكيت بامب رجالي أبوفا مطبوع، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 749,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/abova-mens-winter-puffer-jacket-with-flap-pockets-frontback-print-black-135487165.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "جيوب أمامية بغطاء وطبعة على الصدر والظهر",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-alnasser-men-fleece-hoodie-kangaroo-pocket-135309719",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/91/7903531/1.jpg?4573",
+      "last_checked": "2026-12-19",
+      "name": "هودي رجالي النصر فليس، رمادي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 995,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/alnasser-men-fleece-hoodie-kangaroo-pocket-135309719.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "جيب أمامي، موديل 1004315148",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-alnasser-men-full-zip-hoodie-135309684",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/48/6903531/1.jpg?4570",
+      "last_checked": "2026-12-19",
+      "name": "هودي رجالي النصر بسوستة، زيتي غامق",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 945,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/alnasser-men-full-zip-hoodie-135309684.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "سوستة كاملة، موديل 1004315157",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-alnasser-men-printed-hoodie-kangaroo-pocket-135308957",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/75/9803531/1.jpg?4510",
+      "last_checked": "2026-12-19",
+      "name": "هودي رجالي النصر مطبوع، كحلي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 945,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/alnasser-men-printed-hoodie-kangaroo-pocket-135308957.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "جيب أمامي، موديل 1004315147",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-alnasser-marine-graphic-pullover-hoodie-135276702",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/20/7672531/1.jpg?6342",
+      "last_checked": "2026-12-19",
+      "name": "هودي رجالي النصر بطبعة بحرية، أصفر",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 895,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/alnasser-marine-graphic-pullover-hoodie-135276702.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "هودي بدون سوستة، موديل 1002215483",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-activ-loose-fit-cotton-slip-on-printed-hoodie-light-brown-135262757",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/75/7262531/1.jpg?7983",
+      "last_checked": "2026-12-19",
+      "name": "هودي رجالي أكتيف قطن مطبوع، بني فاتح",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 899,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/activ-loose-fit-cotton-slip-on-printed-hoodie-light-brown-135262757.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "قصة واسعة، موديل SSHFW26-16775",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-alnasser-graphic-crew-neck-sweatshirt-135277295",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/59/2772531/1.jpg?6387",
+      "last_checked": "2026-12-19",
+      "name": "سويت شيرت رجالي النصر مطبوع، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 845,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/alnasser-graphic-crew-neck-sweatshirt-135277295.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "ياقة دائرية، موديل 1004315164",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-clover-mens-winter-fleece-lined-plush-cotton-melton-hoodie-135482964",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/46/9284531/1.jpg?3228",
+      "last_checked": "2026-12-19",
+      "name": "هودي رجالي كلوفر ميلتون شتوي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 695,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/clover-mens-winter-fleece-lined-plush-cotton-melton-hoodie-135482964.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "ميلتون قطن بحسب وصف المتجر",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-generic-mens-conquer-hoodie-burgundy-135570228",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/82/2075531/1.jpg?8324",
+      "last_checked": "2026-12-19",
+      "name": "هودي رجالي كونكر، نبيتي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 699,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-mens-conquer-hoodie-burgundy-135570228.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "تصميم Conquer",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-defacto-man-denim-trousers-black-134565032",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/23/0565431/1.jpg?4643",
+      "last_checked": "2026-12-19",
+      "name": "بنطلون جينز رجالي ديفاكتو، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 676,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/defacto-man-denim-trousers-black-134565032.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "دينم، موديل F1872AX.NM40",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-lc-waikiki-regular-fit-mens-jogger-trousers-135244357",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/75/3442531/1.jpg?1375",
+      "last_checked": "2026-12-19",
+      "name": "بنطلون جوجر رجالي إل سي وايكيكي، رمادي غامق",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1559,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lc-waikiki-regular-fit-mens-jogger-trousers-135244357.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "قصة عادية، موديل W6J086Z8-HLC",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-lc-waikiki-780-jogger-mens-jeans-133745879",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/97/8547331/1.jpg?1664",
+      "last_checked": "2026-12-19",
+      "name": "بنطلون جينز جوجر رجالي إل سي وايكيكي 780",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1099,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lc-waikiki-780-jogger-mens-jeans-133745879.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "دينم رمادي فحمي، موديل 780 Jogger",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-defacto-baggy-fit-regular-waist-wide-leg-five-pocket-jeans-135305729",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/92/7503531/1.jpg?2550",
+      "last_checked": "2026-12-19",
+      "name": "بنطلون جينز باجي رجالي ديفاكتو، أزرق فاتح",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1369,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/defacto-baggy-fit-regular-waist-wide-leg-five-pocket-jeans-135305729.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "رجل واسعة وخمس جيوب، موديل I9312AX.NM39",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-lc-waikiki-779-regular-fit-mens-jeans-134834478",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/87/4438431/1.jpg?1694",
+      "last_checked": "2026-12-19",
+      "name": "بنطلون جينز رجالي إل سي وايكيكي 779، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1319,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lc-waikiki-779-regular-fit-mens-jeans-134834478.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "قصة عادية، موديل S6CT28Z8-326",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-lc-waikiki-slim-fit-twill-mens-cargo-trousers-135083495",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/59/4380531/1.jpg?2504",
+      "last_checked": "2026-12-19",
+      "name": "بنطلون كارجو رجالي إل سي وايكيكي، بيج",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 849,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lc-waikiki-slim-fit-twill-mens-cargo-trousers-135083495.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "قصة ضيقة، قماش تويل، موديل S3AD84Z8-S55",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-lc-waikiki-700-straight-mens-jeans-134838211",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/11/2838431/1.jpg?8926",
+      "last_checked": "2026-12-19",
+      "name": "بنطلون جينز رجالي إل سي وايكيكي 700 مستقيم",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1319,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lc-waikiki-700-straight-mens-jeans-134838211.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "دينم رمادي فحمي، موديل S6KS29Z8-M0U",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-generic-mens-winter-plaid-flannel-overshirt-brown-135507334",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/43/3705531/1.jpg?2618",
+      "last_checked": "2026-12-19",
+      "name": "قميص جاكيت رجالي فلانيل كاروهات، بني",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 500,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-mens-winter-plaid-flannel-overshirt-brown-135507334.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "قميص شتوي خارجي",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-lc-waikiki-crew-neck-plaid-mens-knitwear-sweater-135529793",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/39/7925531/1.jpg?7307",
+      "last_checked": "2026-12-19",
+      "name": "بلوفر تريكو رجالي إل سي وايكيكي كاروهات",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1319,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-plaid-mens-knitwear-sweater-135529793.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "ياقة دائرية، رمادي فحمي ميلانج، موديل W6E368Z8-L8N",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-lc-waikiki-relaxed-fit-plaid-wool-blend-mens-shirt-134512972",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/27/9215431/1.jpg?8730",
+      "last_checked": "2026-12-19",
+      "name": "قميص صوف مخلوط رجالي إل سي وايكيكي كارو، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1079,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lc-waikiki-relaxed-fit-plaid-wool-blend-mens-shirt-134512972.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "قصة مريحة، موديل W5IV34Z8-LKX",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-defacto-oversize-fit-crew-neck-knitwear-pullover-135484153",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/35/1484531/1.jpg?3377",
+      "last_checked": "2026-12-19",
+      "name": "بلوفر تريكو رجالي ديفاكتو أوفر سايز",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1299,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/defacto-oversize-fit-crew-neck-knitwear-pullover-135484153.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "ياقة دائرية، قصة واسعة",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-lc-waikiki-crew-neck-mens-knitwear-sweater-135472837",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/73/8274531/1.jpg?1850",
+      "last_checked": "2026-12-19",
+      "name": "بلوفر تريكو رجالي إل سي وايكيكي، نبيتي غامق",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1449,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-mens-knitwear-sweater-135472837.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "ياقة دائرية، موديل W5BR77Z8-P10",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-defacto-relaxed-fit-striped-with-shirt-detail-knit-pullover-135488553",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/35/5884531/1.jpg?1163",
+      "last_checked": "2026-12-19",
+      "name": "بلوفر تريكو رجالي ديفاكتو مخطط",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1699,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/defacto-relaxed-fit-striped-with-shirt-detail-knit-pullover-135488553.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "قصة مريحة وتفاصيل قميص",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-waterproof-winter-puffer-jacket-with-removable-hood-ze86d06052546ed8638fez",
+      "image": "https://f.nooncdn.com/p/pzsku/ZE86D06052546ED8638FEZ/45/_/1781502356/0614a4e8-8483-4704-bd22-688a934daa64.jpg?width=800",
+      "last_checked": "2026-12-19",
+      "name": "جاكيت بامب شتوي بكابيشو قابل للفك",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/waterproof-winter-puffer-jacket-with-removable-hood/ZE86D06052546ED8638FEZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 979,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/waterproof-winter-puffer-jacket-with-removable-hood/ZE86D06052546ED8638FEZ/p/",
+          "custom_link_todo": false
+        }
+      ],
+      "spec": "قماش طارد للمياه بحسب وصف المتجر",
+      "verdict": null,
+      "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+    },
+    {
+      "category": "fashion-men",
+      "drop": false,
+      "id": "fashion-black-man-regular-fit-lined-puffer-jacket-casual-zf517cd453a36ef42381az",
+      "image": "https://f.nooncdn.com/p/pzsku/ZF517CD453A36EF42381AZ/45/_/1789226887/7c85e1ec-748c-4cb9-af4d-ce849d1d12a8.jpg?width=800",
+      "last_checked": "2026-12-19",
+      "name": "جاكيت بامب رجالي ديفاكتو مبطن، أسود",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/black-man-regular-fit-lined-puffer-jacket-casual/ZF517CD453A36EF42381AZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 3499,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/black-man-regular-fit-lined-puffer-jacket-casual/ZF517CD453A36EF42381AZ/p/",
+          "custom_link_todo": false
+        }
+      ],
+      "spec": "قصة عادية، موديل I7122AX-26 AU-BK27",
+      "verdict": null,
+      "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-atum-womens-puffer-jacket-121397401",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/10/4793121/1.jpg?2544",
+      "last_checked": "2026-12-19",
+      "name": "جاكيت بامب حريمي أتوم، كحلي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 2796,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/atum-womens-puffer-jacket-121397401.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "موديل 0913",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-generic-100-cotton-oversized-women-hoodie-black-135622580",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/08/5226531/1.jpg?5712",
+      "last_checked": "2026-12-19",
+      "name": "هودي قطن حريمي أوفر سايز، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 999,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-100-cotton-oversized-women-hoodie-black-135622580.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "قصة واسعة، قطن 100٪ بحسب وصف المتجر",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-sqap-women-jacket-with-long-sleeves-and-fur-black-135334586",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/68/5433531/1.jpg?3186",
+      "last_checked": "2026-12-19",
+      "name": "جاكيت حريمي سكاب SQAP فرو، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1100,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/sqap-women-jacket-with-long-sleeves-and-fur-black-135334586.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "أكمام طويلة",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-lc-waikiki-mock-neck-oversize-womens-puffer-coat-135529333",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/33/3925531/1.jpg?7257",
+      "last_checked": "2026-12-19",
+      "name": "بالطو بامب حريمي إل سي وايكيكي أوفر سايز، بني",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 2399,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/lc-waikiki-mock-neck-oversize-womens-puffer-coat-135529333.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "ياقة عالية وقصة واسعة",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-lc-waikiki-hooded-womens-puffer-coat-135533019",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/91/0335531/1.jpg?7975",
+      "last_checked": "2026-12-19",
+      "name": "بالطو بامب حريمي إل سي وايكيكي بكابيشو، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 3599,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lc-waikiki-hooded-womens-puffer-coat-135533019.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "موديل W6D105Z8-CVL",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-lc-waikiki-fur-hooded-womens-puffer-coat-135474249",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/94/2474531/1.jpg?2044",
+      "last_checked": "2026-12-19",
+      "name": "بالطو بامب حريمي إل سي وايكيكي بكابيشو فرو، بني غامق",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 3059,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lc-waikiki-fur-hooded-womens-puffer-coat-135474249.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "موديل W67411Z8-ZRF",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-generic-womens-high-waist-puffer-jacket-black-one-size-135498223",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/32/2894531/1.jpg?9893",
+      "last_checked": "2026-12-19",
+      "name": "جاكيت بامب حريمي قصير، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 550,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/generic-womens-high-waist-puffer-jacket-black-one-size-135498223.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "مقاس موحد بحسب المتجر",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-generic-womens-ribbed-knit-pullover-with-front-zipper-and-brow-135507877",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/77/8705531/1.jpg?2674",
+      "last_checked": "2026-12-19",
+      "name": "بلوفر حريمي تريكو مضلع بسوستة، بني",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 787.5,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/generic-womens-ribbed-knit-pullover-with-front-zipper-and-brown-hood-135507877.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "سوستة أمامية وكابيشو",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-lc-waikiki-hooded-womens-knitwear-cardigan-135529756",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/65/7925531/1.jpg?7303",
+      "last_checked": "2026-12-19",
+      "name": "كارديجان تريكو حريمي إل سي وايكيكي بكابيشو، بيج فاتح",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 2399,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/lc-waikiki-hooded-womens-knitwear-cardigan-135529756.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "تريكو بياقة بغطاء للرأس",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-defeet-womens-plush-wearable-blanket-hoodie-long-sherpa-fleece-135580795",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/59/7085531/1.jpg?4826",
+      "last_checked": "2026-12-19",
+      "name": "هودي بطانية حريمي ديفيت Defeet، أوف وايت",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 699,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/defeet-womens-plush-wearable-blanket-hoodie-long-sherpa-fleece-hoodie-with-hood-and-front-pocket-off-white-135580795.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "فليس شيربا، تصميم طويل وجيب أمامي",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-lc-waikiki-shawl-collar-hole-knitted-oversize-womens-knitwear-134856073",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/37/0658431/1.jpg?8744",
+      "last_checked": "2026-12-19",
+      "name": "كارديجان تريكو حريمي إل سي وايكيكي أوفر سايز، بيج",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1139,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lc-waikiki-shawl-collar-hole-knitted-oversize-womens-knitwear-cardigan-134856073.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "ياقة شال وتريكو مفرغ، موديل S5ID83Z8-YDZ",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-defacto-loose-fit-hooded-modal-cardigan-134216767",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/76/7612431/1.jpg?9222",
+      "last_checked": "2026-12-19",
+      "name": "كارديجان حريمي ديفاكتو بكابيشو، بني",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 711,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/defacto-loose-fit-hooded-modal-cardigan-134216767.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "منسوج بقصة فضفاضة",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-generic-womens-hooded-sweatshirt-with-a-modern-design-fits-up-135623245",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/54/2326531/1.jpg?5810",
+      "last_checked": "2026-12-19",
+      "name": "سويت شيرت حريمي بكابيشو وسوستة كاملة",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 450,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/generic-womens-hooded-sweatshirt-with-a-modern-design-fits-up-to-80-kg-labneh-135623245.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "سوستة أمامية كاملة",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-forever-21-womens-high-waisted-wide-leg-cargo-pants-134663940",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/04/9366431/1.jpg?6449",
+      "last_checked": "2026-12-19",
+      "name": "بنطلون كارجو حريمي فوريفر 21 وايد ليج، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1597.5,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/forever-21-womens-high-waisted-wide-leg-cargo-pants-134663940.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "خصر عالي ورجل واسعة",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-carina-wide-leg-cargo-pants-135308706",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/60/7803531/1.jpg?4488",
+      "last_checked": "2026-12-19",
+      "name": "بنطلون كارجو حريمي كارينا وايد ليج",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 2070,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/carina-wide-leg-cargo-pants-135308706.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "قصة واسعة",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-lantique-womens-wide-leg-cargo-pants-with-contrast-stitching-e-135590405",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/50/4095531/1.jpg?3932",
+      "last_checked": "2026-12-19",
+      "name": "بنطلون كارجو حريمي لانتيك بخياطة بارزة",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 650,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/lantique-womens-wide-leg-cargo-pants-with-contrast-stitching-elastic-waist-summer-melton-blue-135590405.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "سمر ميلتون، أستك عند الخصر",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-carina-high-rise-denim-pants-135254708",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/80/7452531/1.jpg?7510",
+      "last_checked": "2026-12-19",
+      "name": "بنطلون جينز حريمي كارينا وسط عالي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1440,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/carina-high-rise-denim-pants-135254708.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "دينم بخصر مرتفع",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-lc-waikiki-wideleg-womens-jeans-133848241",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/14/2848331/1.jpg?7911",
+      "last_checked": "2026-12-19",
+      "name": "بنطلون جينز حريمي إل سي وايكيكي وايد ليج، أزرق",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 619,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lc-waikiki-wideleg-womens-jeans-133848241.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "قصة Wideleg، غسيل أزرق متوسط",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-defacto-high-waist-wide-leg-culotte-jeans-135340302",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/20/3043531/1.jpg?1756",
+      "last_checked": "2026-12-19",
+      "name": "بنطلون جينز كولوت حريمي ديفاكتو",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1299,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/defacto-high-waist-wide-leg-culotte-jeans-135340302.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "وسط عالي وقصة واسعة",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-lc-waikiki-baggy-fit-womens-jeans-135273330",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/03/3372531/1.jpg?5349",
+      "last_checked": "2026-12-19",
+      "name": "بنطلون جينز باجي حريمي إل سي وايكيكي، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1299,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lc-waikiki-baggy-fit-womens-jeans-135273330.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "قصة فضفاضة، موديل W5MS62Z8-327",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-clue-ribbed-crew-neck-long-sleeve-knit-top-135286905",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/50/9682531/1.jpg?1012",
+      "last_checked": "2026-12-19",
+      "name": "بلوزة تريكو حريمي كلو مضلعة، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1040,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/clue-ribbed-crew-neck-long-sleeve-knit-top-135286905.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "أكمام طويلة وياقة دائرية",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-generic-womens-ribbed-knit-mock-neck-top-with-lace-sleeves-bla-135543772",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/27/7345531/1.jpg?6501",
+      "last_checked": "2026-12-19",
+      "name": "بلوزة تريكو حريمي بأكمام دانتيل، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 425,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-womens-ribbed-knit-mock-neck-top-with-lace-sleeves-black-135543772.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "قماش مضلع وياقة عالية قصيرة",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-nileton-ribbed-cotton-knit-mock-neck-top-long-sleeve-t-shirt-w-135554246",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/64/2455531/1.jpg?0198",
+      "last_checked": "2026-12-19",
+      "name": "بلوزة حريمي نايلتون قطن مضلع، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 550,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/nileton-ribbed-cotton-knit-mock-neck-top-long-sleeve-t-shirt-women-135554246.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "أكمام طويلة وياقة مرتفعة، موديل 2145",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-generic-womens-striped-knit-blouse-in-light-blue-and-off-white-135591651",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/15/6195531/1.jpg?4303",
+      "last_checked": "2026-12-19",
+      "name": "بلوزة تريكو حريمي مخططة، لبني وأوف وايت",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 990,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-womens-striped-knit-blouse-in-light-blue-and-off-white-featuring-a-half-zip-and-long-sleeves-135591651.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "أكمام طويلة ونص سوستة",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-esla-womens-turtleneck-camel-long-sleeves-top-135534332",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/23/3435531/1.jpg?5110",
+      "last_checked": "2026-12-19",
+      "name": "بلوزة حريمي إسلا برقبة عالية",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1350,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/esla-womens-turtleneck-camel-long-sleeves-top-135534332.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "أكمام طويلة",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-thick-fleece-inside-standard-fit-hooded-knitted-sweatshirt-z2cff0d35b7e35729d685z",
+      "image": "https://f.nooncdn.com/p/pzsku/Z2CFF0D35B7E35729D685Z/45/_/1793001188/37984b19-a35b-4c29-b74e-7b515439c959.jpg?width=800",
+      "last_checked": "2026-12-19",
+      "name": "هودي حريمي ترينديول مبطن فليس، أزرق",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/thick-fleece-inside-standard-fit-hooded-knitted-sweatshirt/Z2CFF0D35B7E35729D685Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1155,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/thick-fleece-inside-standard-fit-hooded-knitted-sweatshirt/Z2CFF0D35B7E35729D685Z/p/",
+          "custom_link_todo": false
+        }
+      ],
+      "spec": "قصة عادية، موديل TWOSS26SW00008",
+      "verdict": null,
+      "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-long-sleeves-fleece-hoodie-z6d5ee3466f84710139bdz",
+      "image": "https://f.nooncdn.com/p/pzsku/Z6D5EE3466F84710139BDZ/45/_/1725786546/2672c9b4-5fc9-46d1-b711-49be853f481f.jpg?width=800",
+      "last_checked": "2026-12-19",
+      "name": "هودي حريمي أندورا فليس، أخضر منت",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/long-sleeves-fleece-hoodie/Z6D5EE3466F84710139BDZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 649,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/long-sleeves-fleece-hoodie/Z6D5EE3466F84710139BDZ/p/",
+          "custom_link_todo": false
+        }
+      ],
+      "spec": "أكمام طويلة، موديل 38W25W30303",
+      "verdict": null,
+      "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-anthracite-bow-detail-oversized-loose-fit-thick-fleece-lined-k-z3954e25dc0417bc785d3z",
+      "image": "https://f.nooncdn.com/p/pzsku/Z3954E25DC0417BC785D3Z/45/_/1793001204/15250ec6-6325-4d38-8755-02fa9f2e5ac2.jpg?width=800",
+      "last_checked": "2026-12-19",
+      "name": "سويت شيرت حريمي ترينديول مبطن بفيونكة، فحمي",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/anthracite-bow-detail-oversized-loose-fit-thick-fleece-lined-knit-sweatshirt/Z3954E25DC0417BC785D3Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1485,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/anthracite-bow-detail-oversized-loose-fit-thick-fleece-lined-knit-sweatshirt/Z3954E25DC0417BC785D3Z/p/",
+          "custom_link_todo": false
+        }
+      ],
+      "spec": "قصة أوفر سايز، موديل TWOAW25SW00249",
+      "verdict": null,
+      "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-black-oversize-relaxed-fit-basic-crew-neck-thick-inner-fleece-za2d4d7a008e7828bfc74z",
+      "image": "https://f.nooncdn.com/p/pzsku/ZA2D4D7A008E7828BFC74Z/45/_/1791799465/4f871c9e-3b80-4055-ae5b-c0e197152111.jpg?width=800",
+      "last_checked": "2026-12-19",
+      "name": "سويت شيرت حريمي ترينديول فليس أوفر سايز، أسود",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/black-oversize-relaxed-fit-basic-crew-neck-thick-inner-fleece-knitted-sweatshirt/ZA2D4D7A008E7828BFC74Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1000,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/black-oversize-relaxed-fit-basic-crew-neck-thick-inner-fleece-knitted-sweatshirt/ZA2D4D7A008E7828BFC74Z/p/",
+          "custom_link_todo": false
+        }
+      ],
+      "spec": "ياقة دائرية، موديل TBBAW25AO00008",
+      "verdict": null,
+      "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+    },
+    {
+      "category": "fashion-women",
+      "drop": false,
+      "id": "fashion-waterproof-plain-adjustable-hooded-puffer-cream-jacket-white-z0adf2a85706f0f634fdez",
+      "image": "https://f.nooncdn.com/p/pzsku/Z0ADF2A85706F0F634FDEZ/45/_/1699440913/c5a2539f-efd8-4659-9bb3-5f223d978246.jpg?width=800",
+      "last_checked": "2026-12-19",
+      "name": "جاكيت بامب حريمي أندورا بكابيشو، أبيض",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/waterproof-plain-adjustable-hooded-puffer-cream-jacket-white/Z0ADF2A85706F0F634FDEZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 999,
+          "read_at": "2026-12-19T20:13:55+02:00",
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/waterproof-plain-adjustable-hooded-puffer-cream-jacket-white/Z0ADF2A85706F0F634FDEZ/p/",
+          "custom_link_todo": false
+        }
+      ],
+      "spec": "كابيشو قابل للضبط، موديل 36W24W0408",
+      "verdict": null,
+      "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-starter-shadow-cell-kinetic-mens-sneaker-grey-134196142",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/24/1691431/1.jpg?9645",
+      "last_checked": "2026-12-19",
+      "name": "كوتشي رجالي ستارتر شادو سيل كينيتك، رمادي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 2056.25,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/starter-shadow-cell-kinetic-mens-sneaker-grey-134196142.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "Shadow-Cell Kinetic، موديل 425101",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-vinitto-mens-lace-up-microfiber-knit-running-sneakers-black-pu-135399016",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/61/0993531/1.jpg?7274",
+      "last_checked": "2026-12-19",
+      "name": "كوتشي جري رجالي فينيتو محبوك، أسود وبنفسجي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 419,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/vinitto-mens-lace-up-microfiber-knit-running-sneakers-black-purple-accent-135399016.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "تصميم برباط، مايكروفايبر محبوك بحسب المتجر",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-vinitto-mens-lace-up-mesh-athletic-running-sneakers-black-ligh-135399014",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/41/0993531/1.jpg?7234",
+      "last_checked": "2026-12-19",
+      "name": "كوتشي جري رجالي فينيتو شبكي، أسود ولبني",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 539,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/vinitto-mens-lace-up-mesh-athletic-running-sneakers-black-light-blue-135399014.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "تصميم شبكي برباط",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-activ-comfy-lace-up-textile-sneakers-dark-grey-135130542",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/24/5031531/1.jpg?3811",
+      "last_checked": "2026-12-19",
+      "name": "كوتشي رجالي أكتيف كومفي، رمادي غامق",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1499,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/activ-comfy-lace-up-textile-sneakers-dark-grey-135130542.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "خامة نسيج ورباط، موديل 20261085",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-starter-mens-pacemaker-sneaker-black-134714527",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/72/5417431/1.jpg?4120",
+      "last_checked": "2026-12-19",
+      "name": "كوتشي رجالي ستارتر بيس ميكر، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1881.25,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/starter-mens-pacemaker-sneaker-black-134714527.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "PaceMaker، موديل 426007",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-mintra-mens-knit-lace-up-sneakers-134968382",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/28/3869431/1.jpg?5993",
+      "last_checked": "2026-12-19",
+      "name": "كوتشي رجالي مينترا محبوك، زيتي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 829,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/mintra-mens-knit-lace-up-sneakers-134968382.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "حذاء رياضي برباط",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-generic-mk4-womens-casual-sport-sneakers-flat-lightweight-brea-135386363",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/36/3683531/1.jpg?2588",
+      "last_checked": "2026-12-19",
+      "name": "كوتشي حريمي MK4 فلات، أبيض وأسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 299,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-mk4-womens-casual-sport-sneakers-flat-lightweight-breathable-design-non-slip-rubber-sole-comfortable-daily-walking-shoes-whiteblack-135386363.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "تصميم كاجوال للمشي، نعل مطاط بحسب المتجر",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-generic-ab16-womens-sport-sneakers-comfortable-chunky-sole-cas-135187368",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/86/3781531/1.jpg?0988",
+      "last_checked": "2026-12-19",
+      "name": "كوتشي حريمي AB16 بنعل سميك، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 430,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-ab16-womens-sport-sneakers-comfortable-chunky-sole-casual-shoes-for-daily-wear-walking-black-135187368.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "حذاء كاجوال للمشي والاستخدام اليومي",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-abova-womens-lightweight-knit-slip-on-walking-sneakers-whitebl-135444844",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/44/8444531/1.jpg?9683",
+      "last_checked": "2026-12-19",
+      "name": "كوتشي حريمي أبوفا سهل اللبس، أبيض وأزرق",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 369,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/abova-womens-lightweight-knit-slip-on-walking-sneakers-whiteblue-135444844.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "قماش شبكي، موديل NGHLA156",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-generic-mk17-womens-sport-sneakers-comfortable-chunky-sole-cas-135395136",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/63/1593531/1.jpg?5529",
+      "last_checked": "2026-12-19",
+      "name": "كوتشي حريمي MK17 بنعل سميك، أبيض وفوشيا",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 599,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-mk17-womens-sport-sneakers-comfortable-chunky-sole-casual-shoes-for-daily-wear-walking-whitefuchsia-135395136.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "حذاء كاجوال للمشي والاستخدام اليومي",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-decathlon-womens-walking-shoes-pw-160-slip-on-black-50744232",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/23/244705/1.jpg?2964",
+      "last_checked": "2026-12-19",
+      "name": "كوتشي مشي حريمي ديكاتلون PW 160، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 3019,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/decathlon-womens-walking-shoes-pw-160-slip-on-black-50744232.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "سهل اللبس، موديل 8774167",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-vbranda-a-stylish-womens-sneaker-featuring-a-modern-and-eye-ca-135253729",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/92/7352531/1.jpg?7436",
+      "last_checked": "2026-12-19",
+      "name": "كوتشي حريمي فيبراندا L-36، زيتي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 449,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/vbranda-a-stylish-womens-sneaker-featuring-a-modern-and-eye-catching-design-l-36-dark-green-135253729.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "موديل L-36، تصميم كاجوال",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-abova-mens-100-genuine-pebbled-leather-chelsea-ankle-boot-blac-135468788",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/88/7864531/1.jpg?9229",
+      "last_checked": "2026-12-19",
+      "name": "بوت تشيلسي رجالي أبوفا، جلد أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 999,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/abova-mens-100-genuine-pebbled-leather-chelsea-ankle-boot-black-135468788.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "بوت للكاحل بجلد محبب بحسب وصف المتجر",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-generic-genuine-leather-lace-up-ankle-boot-130163446",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/64/4361031/1.jpg?0863",
+      "last_checked": "2026-12-19",
+      "name": "بوت كاحل رجالي جلد طبيعي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1200,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/generic-genuine-leather-lace-up-ankle-boot-130163446.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "خامة الجلد بحسب وصف المتجر",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-generic-mens-pebbled-leather-chelsea-ankle-boot-with-durable-b-135481586",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/68/5184531/1.jpg?3088",
+      "last_checked": "2026-12-19",
+      "name": "بوت تشيلسي رجالي جلد محبب، بني غامق",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1700,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-mens-pebbled-leather-chelsea-ankle-boot-with-durable-black-sole-dark-brown-135481586.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "بوت للكاحل بنعل أسود",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-generic-mens-premium-chunky-ankle-boots-with-side-zip-and-lug-135489442",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/24/4984531/1.jpg?6608",
+      "last_checked": "2026-12-19",
+      "name": "بوت رجالي للكاحل بسوستة جانبية، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1600,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-mens-premium-chunky-ankle-boots-with-side-zip-and-lug-sole-135489442.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "نعل عريض بنقشة بارزة",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-generic-leazus-genuine-leather-casual-halfboots-gray-63452494",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/49/425436/1.jpg?0496",
+      "last_checked": "2026-12-19",
+      "name": "هاف بوت رجالي ليزس جلد، رمادي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1950,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-leazus-genuine-leather-casual-halfboots-gray-63452494.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "تصميم كاجوال، Leazus Half Boots",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-generic-womens-stylish-ankle-chelsea-boot-with-crocodile-textu-135392228",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/82/2293531/1.jpg?5118",
+      "last_checked": "2026-12-19",
+      "name": "بوت تشيلسي حريمي بنقشة تمساح، بني",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1875,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-womens-stylish-ankle-chelsea-boot-with-crocodile-texture-and-chunky-lug-sole-brown-135392228.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "بوت للكاحل بنعل عريض",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-women-s-ankle-boots-with-mixed-leather-and-suede-finish-gold-b-zed4bbc6ba1e49fd68f09z",
+      "image": "https://f.nooncdn.com/p/pzsku/ZED4BBC6BA1E49FD68F09Z/45/_/1795681922/ce5ef047-8689-400b-ba08-365d2f19f411.jpg?width=800",
+      "last_checked": "2026-12-19",
+      "name": "بوت حريمي فيبراندا B-81، أسود",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.noon.com/egypt-ar/women-s-ankle-boots-with-mixed-leather-and-suede-finish-gold-buckle-strap-side-zipper-b-81-black/ZED4BBC6BA1E49FD68F09Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 999,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/women-s-ankle-boots-with-mixed-leather-and-suede-finish-gold-buckle-strap-side-zipper-b-81-black/ZED4BBC6BA1E49FD68F09Z/p/",
+          "custom_link_todo": false
+        },
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 999,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/vbranda-womens-black-ankle-boots-with-mixed-leather-and-suede-finish-gold-buckle-strap-side-zipper-b-81-black-135392257.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "جلد وشمواه بحسب المتجر، سوستة جانبية وإبزيم ذهبي",
+      "verdict": null,
+      "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-life-stylish-womens-block-heel-ankle-boots-leather-and-suede-w-49297991",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/19/979294/1.jpg?5367",
+      "last_checked": "2026-12-19",
+      "name": "بوت حريمي لايف ستيلاش R-9، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1150,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/life-stylish-womens-block-heel-ankle-boots-leather-and-suede-with-dual-side-zippers-r-9-black-49297991.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "كعب عريض وسوستتان جانبيتان",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-life-stylish-ankle-boot-leather-heel-elastic-on-the-side-e-131-135572054",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/45/0275531/1.jpg?3669",
+      "last_checked": "2026-12-19",
+      "name": "بوت كاحل حريمي لايف ستيلاش E-131، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1334,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/life-stylish-ankle-boot-leather-heel-elastic-on-the-side-e-131-black-135572054.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "كعب وجانب مطاطي، موديل E-131",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-levent-women-leather-boot-black-134248198",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/89/1842431/1.jpg?6359",
+      "last_checked": "2026-12-19",
+      "name": "بوت حريمي ليفنت جلد، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1600,
+          "read_at": "2026-12-19T20:13:45+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/ar/levent-women-leather-boot-black-134248198.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "الجلد بحسب وصف المتجر",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-leazus-suede-flat-ankle-boot-s-8001-z9ccfbd929460264b6d90z",
+      "image": "https://f.nooncdn.com/p/pzsku/Z9CCFBD929460264B6D90Z/45/_/1716725738/7df173ef-ec8a-4792-a4d9-dadc52ee0f58.jpg?width=800",
+      "last_checked": "2026-12-19",
+      "name": "بوت كاحل رجالي ليزس S-8001، أسود",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.noon.com/egypt-ar/leazus-suede-flat-ankle-boot-s-8001/Z9CCFBD929460264B6D90Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 2500,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/leazus-suede-flat-ankle-boot-s-8001/Z9CCFBD929460264B6D90Z/p/",
+          "custom_link_todo": false
+        }
+      ],
+      "spec": "نعل مطاط ومقدمة دائرية، موديل S-8001BLACK",
+      "verdict": null,
+      "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-women-s-ankle-boots-leather-with-chunky-heel-g-65-brown-z4500a56fee16550f569dz",
+      "image": "https://f.nooncdn.com/p/pzsku/Z4500A56FEE16550F569DZ/45/_/1791624843/ab154c74-5b08-4de8-809f-b962311cee7a.jpg?width=800",
+      "last_checked": "2026-12-19",
+      "name": "بوت كاحل حريمي لايف ستيلاش G-65، بني",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.noon.com/egypt-ar/women-s-ankle-boots-leather-with-chunky-heel-g-65-brown/Z4500A56FEE16550F569DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1350,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/women-s-ankle-boots-leather-with-chunky-heel-g-65-brown/Z4500A56FEE16550F569DZ/p/",
+          "custom_link_todo": false
+        }
+      ],
+      "spec": "كعب سميك، موديل G-65",
+      "verdict": null,
+      "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-women-s-ankle-boots-with-block-heel-side-zipper-metallic-buckl-z513e0246930420e73bcez",
+      "image": "https://f.nooncdn.com/p/pzsku/Z513E0246930420E73BCEZ/45/_/1793469039/0f631773-8910-4e4b-8b35-cda531fcde68.jpg?width=800",
+      "last_checked": "2026-12-19",
+      "name": "بوت كاحل حريمي لايف ستيلاش R-34، بني",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.noon.com/egypt-ar/women-s-ankle-boots-with-block-heel-side-zipper-metallic-buckle-detail-r-34-brown/Z513E0246930420E73BCEZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1350,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/women-s-ankle-boots-with-block-heel-side-zipper-metallic-buckle-detail-r-34-brown/Z513E0246930420E73BCEZ/p/",
+          "custom_link_todo": false
+        }
+      ],
+      "spec": "سوستة جانبية وكعب عريض، موديل R-34",
+      "verdict": null,
+      "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+    },
+    {
+      "category": "shoes",
+      "drop": false,
+      "id": "fashion-women-s-leather-ankle-boot-with-thick-heel-and-side-zipper-wit-z0a7fe128039e53f2fae5z",
+      "image": "https://f.nooncdn.com/p/pzsku/Z0A7FE128039E53F2FAE5Z/45/_/1791639901/f91dcbc1-a279-4a2b-9b25-a6fa65d88338.jpg?width=800",
+      "last_checked": "2026-12-19",
+      "name": "بوت جلد حريمي لايف ستيلاش G-68، بيج",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.noon.com/egypt-ar/women-s-leather-ankle-boot-with-thick-heel-and-side-zipper-with-episodes-g-68-beige/Z0A7FE128039E53F2FAE5Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1350,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-ar/women-s-leather-ankle-boot-with-thick-heel-and-side-zipper-with-episodes-g-68-beige/Z0A7FE128039E53F2FAE5Z/p/",
+          "custom_link_todo": false
+        }
+      ],
+      "spec": "كعب سميك وسوستة جانبية بحلقات",
+      "verdict": null,
+      "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-b-s-collection-soft-canvas-tote-bag-and-shoulder-bag-for-women-46007458",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/85/470064/1.jpg?8810",
+      "last_checked": "2026-12-19",
+      "name": "شنطة كتف حريمي بي إس كوليكشن توت، هافان",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 450,
+          "read_at": "2026-12-19T20:13:43+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/b.s-collection-soft-canvas-tote-bag-and-shoulder-bag-for-women-havan-46007458.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "كانفاس ناعم، موديل Havan-3043",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-generic-womens-leather-shoulder-and-handbag-large-size-small-c-134545274",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/47/2545431/1.jpg?8960",
+      "last_checked": "2026-12-19",
+      "name": "شنطة يد وكتف حريمي مع كروس صغيرة، زيتي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 399,
+          "read_at": "2026-12-19T20:13:43+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-womens-leather-shoulder-and-handbag-large-size-small-crossbody-bag-olive-134545274.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "طقم شنطتين، الكبيرة للاستخدام باليد أو على الكتف",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-chance-casual-shoulder-handbag-crossbody-bag-cafe-135277018",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/81/0772531/1.jpg?6366",
+      "last_checked": "2026-12-19",
+      "name": "شنطة كتف حريمي تشانس مع كروس، بني كافيه",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 600,
+          "read_at": "2026-12-19T20:13:43+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/chance-casual-shoulder-handbag-crossbody-bag-cafe-135277018.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "طقم شنطتين، موديل 462",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-generic-premium-faux-leather-handbag-crossbody-multi-pocket-de-134240838",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/83/8042431/1.jpg?3380",
+      "last_checked": "2026-12-19",
+      "name": "شنطة يد وكروس حريمي بأربع سوست، بيج",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 350,
+          "read_at": "2026-12-19T20:13:43+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-premium-faux-leather-handbag-crossbody-multi-pocket-design-4-zippers-134240838.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "جلد صناعي بحسب وصف المتجر",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-generic-elegant-womens-handbag-with-extra-shoulder-strap-large-134268992",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/29/9862431/1.jpg?2524",
+      "last_checked": "2026-12-19",
+      "name": "شنطة يد حريمي كبيرة بحزام كتف إضافي، بني قهوة",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 350,
+          "read_at": "2026-12-19T20:13:43+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-elegant-womens-handbag-with-extra-shoulder-strap-large-capacity-134268992.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "تصميم واسع مع حزام إضافي",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-milano-premium-aluminum-and-polycarbonate-pc-travel-suitcase-t-135187875",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/57/8781531/1.jpg?1143",
+      "last_checked": "2026-12-19",
+      "name": "شنطة سفر ميلانو صلبة بقفل TSA، أسود",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1850,
+          "read_at": "2026-12-19T20:13:43+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/milano-premium-aluminum-and-polycarbonate-pc-travel-suitcase-tsa-combination-lock-360-wheels-and-hydraulic-metal-handles-135187875.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "خليط ألومنيوم وبولي كربونات بحسب وصف المتجر، عجلات دوارة",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-generic-20-inch-polypropylene-hard-shell-cabin-carry-on-luggag-134856471",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/17/4658431/1.jpg?8929",
+      "last_checked": "2026-12-19",
+      "name": "شنطة سفر كابينة صلبة 20 بوصة، فضي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 999,
+          "read_at": "2026-12-19T20:13:43+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-20-inch-polypropylene-hard-shell-cabin-carry-on-luggage-silver-134856471.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "هيكل بولي بروبيلين بحسب وصف المتجر",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-american-tourister-skytrac-55-cm-navy-blue-134263650",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/05/6362431/1.jpg?5766",
+      "last_checked": "2026-12-19",
+      "name": "شنطة سفر أمريكان توريستر سكاي تراك 55 سم، كحلي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 2750,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/american-tourister-skytrac-55-cm-navy-blue-134263650.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "American Tourister SKYTRAC",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-journey-journey-tokyo-black-x-neon-green-55-cm-134460323",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/32/3064431/1.jpg?9864",
+      "last_checked": "2026-12-19",
+      "name": "شنطة سفر جورني توكيو 55 سم، أسود وأخضر فوسفوري",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1500,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/journey-journey-tokyo-black-x-neon-green-55-cm-134460323.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "Journey Tokyo",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-generic-mens-wallet-for-cards-and-cash-classic-design-with-ele-135553289",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/98/2355531/1.jpg?0704",
+      "last_checked": "2026-12-19",
+      "name": "محفظة رجالي للنقود والكروت، هافان",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 175,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-mens-wallet-for-cards-and-cash-classic-design-with-elegant-stitching-high-quality-leather-havan-135553289.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "تصميم كلاسيكي، موديل 500506-W",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-lc-waikiki-mens-belt-and-card-holder-set-135532284",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/48/2235531/1.jpg?7735",
+      "last_checked": "2026-12-19",
+      "name": "طقم حزام وحافظة كروت رجالي إل سي وايكيكي، بني",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 1559,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lc-waikiki-mens-belt-and-card-holder-set-135532284.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "موديل W6FI73Z8-1MW",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-generic-elegant-adjustable-gold-belt-for-women-134533881",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/18/8335431/1.jpg?1473",
+      "last_checked": "2026-12-19",
+      "name": "حزام حريمي قابل للتعديل، ذهبي",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 325,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/generic-elegant-adjustable-gold-belt-for-women-134533881.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "إكسسوار ملابس قابل للضبط",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-khan-youssef-belt-natural-leather-handmade-134560030",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/03/0065431/1.jpg?0494",
+      "last_checked": "2026-12-19",
+      "name": "حزام رجالي خان يوسف، أحمر غامق",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 415,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/khan-youssef-belt-natural-leather-handmade-134560030.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "مصنوع يدوياً من جلد طبيعي بحسب المتجر",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-carpisa-mens-wallet-135423953",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/35/9324531/1.jpg?5727",
+      "last_checked": "2026-12-19",
+      "name": "محفظة رجالي كاربيسا، بني",
+      "retailers": [
+        {
+          "affiliate_url": null,
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 3200,
+          "read_at": "2026-12-19T20:13:44+02:00",
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/carpisa-mens-wallet-135423953.html",
+          "affiliate_todo": "mint jmia.io short link"
+        }
+      ],
+      "spec": "Carpisa",
+      "verdict": null,
+      "verdict_reason": "لسه مفيش سعر متتبّع للمنتج ده"
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-bs-collection-boom-big-bag-soft-quilted-canvas-shoulder-bag-fo-zf9492325d768cbf144f5z",
+      "image": "https://f.nooncdn.com/p/pzsku/ZF9492325D768CBF144F5Z/45/1767808180/a89c954c-f8d9-4bdc-a796-c7a2159c66ec.jpg?width=800",
+      "last_checked": "2026-12-19",
+      "name": "شنطة كتف حريمي بي إس كوليكشن بوم، أسود",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/bs-collection-boom-big-bag-soft-quilted-canvas-shoulder-bag-for-women-black/ZF9492325D768CBF144F5Z/p/?o=zf9492325d768cbf144f5z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 449,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/bs-collection-boom-big-bag-soft-quilted-canvas-shoulder-bag-for-women-black/ZF9492325D768CBF144F5Z/p/?o=zf9492325d768cbf144f5z-1",
+          "custom_link_todo": false
+        }
+      ],
+      "spec": "شنطة كبيرة مبطنة بسوستة، موديل Black-3044",
+      "verdict": null,
+      "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-women-s-tote-bag-practical-and-comfortable-design-white-z82920779c4a5f25e345dz",
+      "image": "https://f.nooncdn.com/p/pzsku/Z82920779C4A5F25E345DZ/45/_/1774811368/ffce1a1f-14b9-432a-a254-5342e5ffd98c.jpg?width=800",
+      "last_checked": "2026-12-19",
+      "name": "شنطة توت حريمي بي إس كوليكشن، أبيض",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/women-s-tote-bag-practical-and-comfortable-design-white/Z82920779C4A5F25E345DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 599,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/women-s-tote-bag-practical-and-comfortable-design-white/Z82920779C4A5F25E345DZ/p/",
+          "custom_link_todo": false
+        }
+      ],
+      "spec": "تصميم توت للاستخدام اليومي",
+      "verdict": null,
+      "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-mr-joe-beige-crochet-straw-tote-bag-lightweight-summer-handbag-zcb627b96d9ed432b2023z",
+      "image": "https://f.nooncdn.com/p/pzsku/ZCB627B96D9ED432B2023Z/45/1754514491/9bd23ae5-0ef2-4318-ace0-0ccbfeaebb5f.jpg?width=800",
+      "last_checked": "2026-12-19",
+      "name": "شنطة توت حريمي مستر جو 4142، بيج",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/mr-joe-beige-crochet-straw-tote-bag-lightweight-summer-handbag-4142/ZCB627B96D9ED432B2023Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 999,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/mr-joe-beige-crochet-straw-tote-bag-lightweight-summer-handbag-4142/ZCB627B96D9ED432B2023Z/p/",
+          "custom_link_todo": false
+        }
+      ],
+      "spec": "تصميم كروشيه خفيف، موديل 41420210",
+      "verdict": null,
+      "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-guess-women-s-crossbody-2-in-1-double-tote-bag-latona-mini-tot-z2ce1a100f6362e0a7142z",
+      "image": "https://f.nooncdn.com/p/pzsku/Z2CE1A100F6362E0A7142Z/45/1743065406/56e03efa-eb96-4c13-ab64-0bbae33717a3.jpg?width=800",
+      "last_checked": "2026-12-19",
+      "name": "شنطة جيس لاتونا ميني توت وكروس، وردي فاتح",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/guess-women-s-crossbody-2-in-1-double-tote-bag-latona-mini-tote-light-rose/Z2CE1A100F6362E0A7142Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 4999,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/guess-women-s-crossbody-2-in-1-double-tote-bag-latona-mini-tote-light-rose/Z2CE1A100F6362E0A7142Z/p/",
+          "custom_link_todo": false
+        }
+      ],
+      "spec": "تصميم 2 في 1، موديل GU24310",
+      "verdict": null,
+      "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+    },
+    {
+      "category": "bags",
+      "drop": false,
+      "id": "fashion-alamki-premium-crossbody-bag-z46b48d01588db0c5cb5bz",
+      "image": "https://f.nooncdn.com/p/pzsku/Z46B48D01588DB0C5CB5BZ/45/_/1784007060/4d60e47b-938c-4f57-bf24-78a82a3bec04.jpg?width=800",
+      "last_checked": "2026-12-19",
+      "name": "شنطة كروس حريمي علامكي بيلا، فوشيا",
+      "retailers": [
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/alamki-premium-crossbody-bag/Z46B48D01588DB0C5CB5BZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
+          "old_price": null,
+          "price": 899,
+          "read_at": "2026-12-19T20:13:46+02:00",
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/alamki-premium-crossbody-bag/Z46B48D01588DB0C5CB5BZ/p/",
+          "custom_link_todo": false
+        }
+      ],
+      "spec": "موديل BAG0275",
+      "verdict": null,
+      "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
     }
   ]
 }

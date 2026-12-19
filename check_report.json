@@ -469,7 +469,7 @@
     "cycle": 0,
     "slice_url_target": 50,
     "last_completed_at": "2026-12-19T19:26:17+02:00",
-    "total_catalogue_products": 857
+    "total_catalogue_products": 962
   },
   "store_summary": {
     "jumia": {
@@ -550,10 +550,10 @@
     }
   },
   "catalogue_cycle_estimate": {
-    "jumia_urls_total": 264,
+    "jumia_urls_total": 357,
     "urls_per_run_target": 50,
-    "runs_per_cycle": 6,
-    "hours_at_hourly_schedule": 6,
+    "runs_per_cycle": 8,
+    "hours_at_hourly_schedule": 8,
     "scope_note": "products without Jumia URLs require the separate retailer path"
   },
   "prior_full_scan": {
