@@ -651,25 +651,45 @@ def js_cats(data):
     return cats, counts
 
 def json_ld(products):
+    """Homepage ItemList. Google read every item here as an invalid merchant
+    listing because the Product carried no image (2026-12-19: 776 of 805 items,
+    "الحقل image غير مضمَّن"), and its price was a quoted string. A product with
+    no image and no brand cannot be a valid listing, so it is left out of the
+    list rather than emitted invalid; the page still shows it, this is only the
+    structured data."""
     items = []
     pos = 0
+    skipped_no_image = 0
     for p in products:
         low = lowest_fresh(p)
         if low is None:
             continue
-        pos += 1
-        items.append({
-            "@type": "ListItem", "position": pos,
-            "item": {
-                "@type": "Product", "name": p["name"],
-                "description": p.get("spec", ""),
-                "offers": {
-                    "@type": "Offer", "priceCurrency": "EGP",
-                    "price": str(low),
-                    "availability": "https://schema.org/InStock",
-                },
+        image = p.get("image")
+        brand = brand_of(p["name"])
+        if not image:
+            skipped_no_image += 1
+            continue
+        item = {
+            "@type": "Product", "name": p["name"],
+            "description": p.get("spec", ""),
+            "image": image,
+            "sku": p["id"],
+            "url": SITE + f"products/{p['id']}.html",
+            "offers": {
+                "@type": "Offer", "priceCurrency": "EGP",
+                "price": (int(low) if float(low).is_integer() else float(low)),
+                "itemCondition": ("https://schema.org/RefurbishedCondition"
+                                  if p.get("condition") == "refurbished"
+                                  else "https://schema.org/NewCondition"),
+                "availability": "https://schema.org/InStock",
+                "url": SITE + f"products/{p['id']}.html",
             },
-        })
+        }
+        if brand:
+            item["brand"] = {"@type": "Brand", "name": brand}
+        pos += 1
+        items.append({"@type": "ListItem", "position": pos, "item": item})
+    json_ld.skipped_no_image = skipped_no_image
     return {"@context": "https://schema.org", "@type": "ItemList",
             "name": "اشتري إمتى — منتجات بأسعار متفحصة في مصر",
             "itemListElement": items}
