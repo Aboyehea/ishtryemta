@@ -20626,11 +20626,11 @@
      "free_shipping_egypt": true,
      "in_stock": true,
      "last_checked": "2026-12-19",
+     "old_price": null,
      "price": 90.84,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005012011173209.html",
-     "old_price": null
+     "url": "https://www.aliexpress.com/item/1005012011173209.html"
     }
    ],
    "spec": "شاشة 2.0 بوصة AMOLED لمس كامل • دقة 302×385 • بطارية +450mAh • بلوتوث 5.3 • موديل ET571",
@@ -20652,11 +20652,11 @@
      "free_shipping_egypt": true,
      "in_stock": true,
      "last_checked": "2026-12-19",
+     "old_price": null,
      "price": 991.62,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005012238682780.html",
-     "old_price": null
+     "url": "https://www.aliexpress.com/item/1005012238682780.html"
     }
    ],
    "spec": "شاشة 1.83 بوصة • GPS • بلوتوث 5.0 • بطارية 300-450mAh • مقاومة مياه IP68",
@@ -20678,11 +20678,11 @@
      "free_shipping_egypt": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
+     "old_price": null,
      "price": 308.96,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005012727198344.html",
-     "old_price": null
+     "url": "https://www.aliexpress.com/item/1005012727198344.html"
     }
    ],
    "spec": "صوت 360 درجة • تصميم كروي • قماش شبكي • بلوتوث لاسلكي • USB",
@@ -23738,8 +23738,8 @@
    "name": "شاومي ريدمي نوت 17 برو ماكس (5G) — 12 جيجا رام + 256 جيجا — أسود + سماعة وساعة هدية",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/hzobbAz",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": 38500,
@@ -23773,8 +23773,8 @@
    "name": "شاومي ريدمي نوت 15 برو بلس (5G) — 12 جيجا رام + 512 جيجا — أزرق جليدي",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/frNR8jL",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": 34649,
@@ -23808,8 +23808,8 @@
    "name": "آبل آيفون 18 برو ماكس (5G) — 12 جيجا رام + 256 جيجا — Glacier",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/XMyAs9v",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": null,
@@ -23843,8 +23843,8 @@
    "name": "سامسونج جالاكسي S26 (5G) — 12 جيجا رام + 256 جيجا — بنفسجي كوبالت",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/tyNWpZc",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": 55999,
@@ -23878,8 +23878,8 @@
    "name": "هواوي نوفا 15 ماكس (4G) — 8 جيجا رام + 256 جيجا — سماوي Lake Cyan",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/UMmEman",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": 22049,
@@ -23913,8 +23913,8 @@
    "name": "سيروم شعر كابيكسي Capixy — 120 مل",
    "retailers": [
     {
-     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/uBzWsdW",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": 475,
