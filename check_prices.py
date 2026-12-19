@@ -130,6 +130,45 @@ def usable_price(value):
         return False
 
 
+def old_price_credible(price, old_price):
+    """One rule for a struck-through price, used on read and on load.
+
+    Credible only if price < old_price <= 2.5 * price and it is not a rounded
+    placeholder (>= 100,000, divisible by 10,000, and >= 1.8 * price). The 2.5x
+    ceiling comes from the owner's 2026-12-14 order that the old 1.8x limit was
+    deleting real struck-through values; the placeholder test catches the
+    generic-page figures (100,000 for a 20,000 item) that are not prices at all.
+    """
+    if not usable_price(price) or not usable_price(old_price):
+        return False
+    placeholder = (old_price >= 100000 and old_price % 10000 == 0
+                   and old_price >= 1.8 * price)
+    return not (old_price <= price or old_price > 2.5 * price or placeholder)
+
+
+def sanitize_old_prices(data):
+    """Null any stored old_price that fails the rule; returns what it removed.
+
+    Old rows were written by earlier runs that trusted whatever the page
+    showed, so an incredible struck-through value can already sit in
+    products.json. Removing it changes only that one field: price, verdict and
+    verdict_reason are never touched here, so a card loses a struck-through
+    number and nothing else.
+    """
+    removed = []
+    for p in data.get("products", []):
+        for r in p.get("retailers", []):
+            if r.get("old_price") is None:
+                continue  # already absent or null: nothing to clean, no churn
+            if old_price_credible(r.get("price"), r.get("old_price")):
+                continue
+            removed.append({"product": p.get("id"), "store": r.get("store"),
+                            "price": r.get("price"),
+                            "old_price": r.get("old_price")})
+            r.pop("old_price", None)
+    return removed
+
+
 def latest_history_low(history_rows):
     """Return the newest usable historical low, skipping malformed entries."""
     if not isinstance(history_rows, list):
@@ -300,9 +339,7 @@ def parse_price(text):
     if price is not None and in_stock is None:
         in_stock = not re.search(r'out of stock|غير متوفر|نفدت الكمية', text, re.I)
     if old_price is not None and price is not None:
-        placeholder = (old_price >= 100000 and old_price % 10000 == 0
-                       and old_price >= 1.8 * price)
-        if old_price <= price or old_price > 2.5 * price or placeholder:
+        if not old_price_credible(price, old_price):
             old_price = None
     return price, old_price, in_stock
 
@@ -488,6 +525,16 @@ def main():
     report["skipped_unusable_price_records"] = report["slice_unusable_price_records"]
     report["skipped_unusable_history_records"] = count_unusable_history(
         history, [p.get("id") for p in data.get("products", []) if p.get("id") is not None])
+    # Stored struck-through prices that fail the rule are removed before
+    # anything else runs, so the file written at the end carries only credible
+    # ones. Visible in the report: a silent cleanup is indistinguishable from a
+    # bug that dropped a real discount.
+    removed_old_prices = sanitize_old_prices(data)
+    report["old_price_sanitizer"] = {
+        "nulled_count": len(removed_old_prices),
+        "rule": "price < old_price <= 2.5 * price, and not a rounded placeholder "
+                "(old_price >= 100000, divisible by 10000, >= 1.8 * price)",
+        "products": removed_old_prices}
     changed_ids = set()
 
     # Fetch all retailer URLs in parallel (8 workers), then apply results in order.
@@ -631,7 +678,8 @@ def main():
 
     print(f"checked={report['checked']} updated={report['updated']} "
           f"blocked={report['blocked']} no_price={report['no_price']} "
-          f"errors={report['errors']} verdict_changes={report['verdict_changes']}")
+          f"errors={report['errors']} verdict_changes={report['verdict_changes']} "
+          f"old_prices_nulled={report['old_price_sanitizer']['nulled_count']}")
     if report["needs_browser_check"]:
         print("needs browser check:", ", ".join(report["needs_browser_check"][:20]))
     if not no_build:
