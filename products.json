@@ -21797,9 +21797,10 @@
      "last_checked": "2026-12-17",
      "old_price": 27321.6,
      "price": 22768,
-     "stale": true,
+     "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/honor-600-lite-dual-sim-5g-8gb-256gb-velvet-black-135248432.html"
+     "url": "https://www.jumia.com.eg/ar/honor-600-lite-dual-sim-5g-8gb-256gb-velvet-black-135248432.html",
+     "unavailable": true
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/600-lite-dual-sim-5g-velvet-black-8gb-ram-256gb-middle-east-version/N70306363V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -21831,9 +21832,10 @@
      "last_checked": "2026-12-17",
      "old_price": 19358.4,
      "price": 16300,
-     "stale": true,
+     "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/samsung-galaxy-a27-dual-sim-5g-6gb-128gb-black-135241110.html"
+     "url": "https://www.jumia.com.eg/ar/samsung-galaxy-a27-dual-sim-5g-6gb-128gb-black-135241110.html",
+     "unavailable": true
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-black-6gb-ram-128gb-middle-east-version/N70379502V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -21864,8 +21866,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
-     "old_price": 30000,
-     "price": 25444,
+     "price": 30000,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/galaxy-a37-dual-sim-5g-8gb-256gb-awesome-gray-green-samsung-mpg3968008.html"
@@ -21883,8 +21884,8 @@
     }
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Exynos 1480 • كاميرا 50+8+5 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 16",
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 25,444 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 25,444 لـ 29,999 — استنى نزول"
   },
   {
    "category": "phones",
@@ -22311,9 +22312,10 @@
      "last_checked": "2026-12-17",
      "old_price": 19358.4,
      "price": 16300,
-     "stale": true,
+     "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/samsung-galaxy-a27-dual-sim-5g-6gb-128gb-light-pink-135241131.html"
+     "url": "https://www.jumia.com.eg/ar/samsung-galaxy-a27-dual-sim-5g-6gb-128gb-light-pink-135241131.html",
+     "unavailable": true
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-light-pink-6gb-ram-128gb-middle-east-version/N70379498V/p/?o=ebebea38bd86428b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -22344,8 +22346,8 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
-     "old_price": null,
-     "price": 30000,
+     "old_price": 30000,
+     "price": 25055,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/galaxy-a37-dual-sim-5g-8gb-256gb-awesome-lavender-samsung-mpg3967976.html"
@@ -22414,8 +22416,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
-     "old_price": 38199,
-     "price": 35350,
+     "price": 38199,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/galaxy-a57-dual-sim-5g-12gb-512gb-awesome-gray-samsung-mpg3966526.html"
@@ -22434,7 +22435,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED+ 120Hz • معالج Exynos 1680 • كاميرا 50+12+5 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 35,350 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 36,666 جنيه"
   },
   {
    "category": "phones",
@@ -22556,9 +22557,10 @@
      "last_checked": "2026-12-16",
      "old_price": 30331.2,
      "price": 25276,
-     "stale": true,
+     "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/redmi-note-15-pro-dual-sim-5g-12gb-512gb-titanium-xiaomi-mpg3968000.html"
+     "url": "https://www.jumia.com.eg/ar/redmi-note-15-pro-dual-sim-5g-12gb-512gb-titanium-xiaomi-mpg3968000.html",
+     "unavailable": true
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-titanium-12gb-ram-512-5g-middle-east-version/N70286290V/p/?o=f7c8afe300b12e7a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -22797,10 +22799,9 @@
      "affiliate_url": "https://jmia.io/vNRL8wI",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": null,
-     "price": 18199,
-     "stale": true,
+     "last_checked": "2026-12-19",
+     "price": 18188,
+     "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/redmi-note-17-dual-sim-5g-8gb-256gb-sky-teal-xiaomi-mpg3976391.html"
     },
@@ -22832,7 +22833,6 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
-     "old_price": null,
      "price": 73999,
      "stale": false,
      "store": "jumia",
@@ -23305,7 +23305,6 @@
      "affiliate_url": "https://jmia.io/KfR9tLb",
      "in_stock": true,
      "last_checked": "2026-12-19",
-     "old_price": null,
      "price": 18750,
      "stale": false,
      "store": "jumia",

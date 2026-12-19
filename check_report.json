@@ -1,13 +1,18 @@
 {
   "date": "2026-12-19",
   "checked": 50,
-  "updated": 0,
+  "updated": 4,
   "blocked": 0,
   "no_price": 0,
   "errors": 0,
-  "verdict_changes": 0,
-  "needs_browser_check": [],
-  "unavailable_count": 7,
+  "verdict_changes": 2,
+  "needs_browser_check": [
+    "honor-600-lite-5g-8gb-256gb-velvet-black:jumia",
+    "samsung-galaxy-a27-5g-6gb-128gb-black:jumia",
+    "samsung-galaxy-a27-5g-6gb-128gb-light-pink:jumia",
+    "xiaomi-redmi-note-15-pro-5g-12gb-512gb-titanium:jumia"
+  ],
+  "unavailable_count": 11,
   "unavailable_products": [
     {
       "product": "pampers-baby-dry-size-1-60",
@@ -43,256 +48,288 @@
       "product": "samsung-65-u8000h",
       "store": "jumia",
       "reason": "persisted_unavailable"
+    },
+    {
+      "product": "honor-600-lite-5g-8gb-256gb-velvet-black",
+      "store": "jumia",
+      "reason": "persisted_unavailable"
+    },
+    {
+      "product": "samsung-galaxy-a27-5g-6gb-128gb-black",
+      "store": "jumia",
+      "reason": "persisted_unavailable"
+    },
+    {
+      "product": "samsung-galaxy-a27-5g-6gb-128gb-light-pink",
+      "store": "jumia",
+      "reason": "persisted_unavailable"
+    },
+    {
+      "product": "xiaomi-redmi-note-15-pro-5g-12gb-512gb-titanium",
+      "store": "jumia",
+      "reason": "persisted_unavailable"
     }
   ],
   "details": [
     {
-      "product": "tefal-fan-vg4130ee-16",
+      "product": "samsung-galaxy-a18-4g-6gb-128gb-silver",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "tefal-fan-vy5391e2-15",
+      "product": "honor-600-lite-5g-8gb-256gb-velvet-black",
+      "store": "jumia",
+      "status": "unavailable",
+      "reason": "redirect_category"
+    },
+    {
+      "product": "samsung-galaxy-a27-5g-6gb-128gb-black",
+      "store": "jumia",
+      "status": "unavailable",
+      "reason": "redirect_category"
+    },
+    {
+      "product": "samsung-galaxy-a37-5g-8gb-256gb-awesome-gray-green",
+      "store": "jumia",
+      "status": "ok",
+      "old_price": 25444,
+      "new_price": 30000
+    },
+    {
+      "product": "xiaomi-redmi-17-5g-6gb-256gb-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "tefal-iron-fv5718-2500w",
+      "product": "samsung-galaxy-a08-4g-6gb-128gb-silver",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "tefal-iron-fv5751e2-2700w",
+      "product": "vivo-y31d-4g-8gb-128gb-gold",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "toshiba-vacuum-vc-dr200acme-21l",
+      "product": "samsung-galaxy-s26-ultra-5g-12gb-512gb-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "fine-baby-size-4-58",
+      "product": "honor-600-lite-5g-8gb-128gb-desert-gold",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "johnsons-baby-oil-200ml",
+      "product": "honor-600-5g-8gb-256gb-golden-white",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "pampers-baby-dry-size-4-58",
+      "product": "honor-x7e-4g-6gb-256gb-sunrise-orange",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "pampers-sensitive-protect-wipes-56",
+      "product": "honor-x7e-4g-6gb-128gb-midnight-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "half-finger-gym-gloves",
+      "product": "honor-600-pro-5g-12gb-512gb-orange",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "hand-grip-strengthener-5-60kg-counter",
+      "product": "xiaomi-redmi-note-15-pro-5g-12gb-512gb-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "resistance-bands-5pcs-latex",
+      "product": "xiaomi-redmi-note-15-pro-5g-12gb-256gb-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "bosch-gst-650-jigsaw",
+      "product": "samsung-galaxy-s25-fe-5g-8gb-512gb-navy",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "total-tacsd30326-precision-screwdriver-set",
+      "product": "samsung-galaxy-a27-5g-6gb-128gb-light-pink",
+      "store": "jumia",
+      "status": "unavailable",
+      "reason": "redirect_category"
+    },
+    {
+      "product": "samsung-galaxy-a37-5g-8gb-256gb-awesome-lavender",
+      "store": "jumia",
+      "status": "ok",
+      "old_price": 30000,
+      "new_price": 25055
+    },
+    {
+      "product": "xiaomi-redmi-17-5g-4gb-256gb-deep-blue",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "total-tckli20256-combo-kit",
+      "product": "samsung-galaxy-a57-5g-12gb-512gb-awesome-gray",
+      "store": "jumia",
+      "status": "ok",
+      "old_price": 35350,
+      "new_price": 38199
+    },
+    {
+      "product": "infinix-hot-70-4g-6gb-128gb-dive-blue",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "total-tdli205062-cordless-drill",
+      "product": "vivo-y500-4g-6gb-256gb-white",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "areon-dry-smile-new-car-air-freshener",
+      "product": "xiaomi-redmi-17-5g-6gb-256gb-deep-blue",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "xiaomi-air-compressor-2-pro",
+      "product": "xiaomi-redmi-note-15-pro-5g-12gb-512gb-titanium",
+      "store": "jumia",
+      "status": "unavailable",
+      "reason": "redirect_category"
+    },
+    {
+      "product": "oppo-reno-15-5g-12gb-256gb-twilight-blue",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-galaxy-a18-4g-4gb-128gb-silver",
+      "product": "xiaomi-redmi-note-17-4g-8gb-256gb-celestial-purple",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "maybelline-lifter-gloss-008-stone",
+      "product": "infinix-smart-20-4g-4gb-64gb-sunlike-orange",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "clary-hair-mask-procapil-300ml",
+      "product": "xiaomi-redmi-a7-pro-4g-4gb-128gb-sunset-orange",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "clary-fresh-scalp-spray-120ml",
+      "product": "honor-t10-4g-4gb-64gb-silver",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "favelin-miracle-revive-hijab-shampoo-300ml",
+      "product": "infinix-smart-10-4g-4gb-128gb-twilight-gold",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "favelin-miracle-revive-co-wash-300ml",
+      "product": "xiaomi-redmi-note-17-5g-8gb-256gb-sky-teal",
+      "store": "jumia",
+      "status": "ok",
+      "old_price": 18199,
+      "new_price": 18188
+    },
+    {
+      "product": "samsung-galaxy-s26-ultra-5g-12gb-256gb-white",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "clary-hair-care-set-4pcs",
+      "product": "samsung-galaxy-a07s-4g-4gb-64gb-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "tecno-spark-go-3-4g-4gb-64gb-black",
+      "product": "samsung-galaxy-a07s-4g-4gb-64gb-green",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "black-decker-airfryer-saf80w-b5-8l",
+      "product": "samsung-galaxy-a07s-4g-4gb-64gb-light-violet",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "infinix-smart-20-4g-4gb-128gb-black",
+      "product": "honor-x9e-pro-5g-8gb-256gb-deep-purple",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-galaxy-s25-fe-5g-8gb-512gb-white",
+      "product": "honor-x9e-pro-5g-8gb-256gb-reddish-brown",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "honor-x7e-plus-5g-6gb-128gb-velvet-black",
+      "product": "oppo-a6-4g-6gb-128gb-sapphire-blue",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "infinix-gtwatch-5-pro-silver",
+      "product": "honor-600-5g-8gb-256gb-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-galaxy-s26-fe-5g-8gb-512gb-graphite",
+      "product": "honor-600-5g-12gb-256gb-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "xiaomi-redmi-note-17-pro-5g-8gb-256gb-black",
+      "product": "huawei-nova-16s-pro-12gb-256gb-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "xiaomi-redmi-note-17-4g-8gb-256gb-black",
+      "product": "oppo-reno-15-5g-12gb-512gb-aurora-white",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "ariston-heater-rubis-pro-80",
+      "product": "oppo-reno-15f-5g-12gb-256gb-twilight-blue",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "earldom-power-bank-et-pd71-10000mah-120w-grey",
+      "product": "honor-play20a-4g-4gb-64gb-midnight-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-galaxy-s26-ultra-5g-12gb-256gb-black",
+      "product": "samsung-galaxy-a57-5g-12gb-512gb-awesome-lilac",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-galaxy-s26-plus-5g-12gb-256gb-sky-blue",
+      "product": "xiaomi-redmi-note-17-5g-8gb-256gb-celestial-purple",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "hisense-32-inch-32a4q-vidaa-smart-tv",
+      "product": "samsung-galaxy-a18-4g-6gb-128gb-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "xiaomi-redmi-17-5g-4gb-256gb-black",
+      "product": "tecno-spark-50-4g-6gb-128gb-ink-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "itel-a100c-4g-2gb-64gb-titanium-gold",
+      "product": "huawei-nova-y74-4g-8gb-256gb-black",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-galaxy-a37-5g-12gb-256gb-awesome-charcoal",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "samsung-galaxy-a18-4g-8gb-256gb-black",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "samsung-galaxy-a08-4g-4gb-128gb-green",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "oppo-a7-pro-5g-6gb-256gb-shine-titanium",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "poco-c71-4g-4gb-128gb-black",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "samsung-galaxy-a27-5g-8gb-256gb-black",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "oppo-reno-16-5g-12gb-256gb-pop-white",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "honor-600-5g-8gb-256gb-orange",
-      "store": "jumia",
-      "status": "ok"
-    },
-    {
-      "product": "infinix-note-60-pro-5g-12gb-256gb-mist-titanium",
+      "product": "joyroom-jr-w050-magnetic-power-bank-10000mah-ring-holder-black",
       "store": "jumia",
       "status": "ok"
     }
@@ -311,137 +348,138 @@
   "notify": {
     "skipped": "no_drop"
   },
-  "products_refreshed": 50,
+  "products_refreshed": 46,
   "refresh_scope": "Jumia URLs only; other retailer URLs were not fetched in this slice",
   "slice": {
-    "start_index": 158,
-    "end_index_exclusive": 787,
+    "start_index": 787,
+    "end_index_exclusive": 837,
     "product_indices": [
-      158,
-      159,
-      160,
-      161,
-      163,
-      164,
-      165,
-      166,
-      167,
-      168,
-      169,
-      170,
-      171,
-      172,
-      173,
-      174,
-      175,
-      176,
-      732,
-      733,
-      734,
-      735,
-      736,
-      737,
-      738,
-      742,
-      743,
-      744,
-      745,
-      746,
-      747,
-      768,
-      769,
-      770,
-      771,
-      772,
-      773,
-      774,
-      775,
-      776,
-      777,
-      778,
-      779,
-      780,
-      781,
-      782,
-      783,
-      784,
-      785,
-      786
+      787,
+      788,
+      789,
+      790,
+      791,
+      792,
+      793,
+      794,
+      795,
+      796,
+      797,
+      798,
+      799,
+      800,
+      801,
+      802,
+      803,
+      804,
+      805,
+      806,
+      807,
+      808,
+      809,
+      810,
+      811,
+      812,
+      813,
+      814,
+      815,
+      816,
+      817,
+      818,
+      819,
+      820,
+      821,
+      822,
+      823,
+      824,
+      825,
+      826,
+      827,
+      828,
+      829,
+      830,
+      831,
+      832,
+      833,
+      834,
+      835,
+      836
     ],
     "product_indices_selected": [
-      158,
-      159,
-      160,
-      161,
-      163,
-      164,
-      165,
-      166,
-      167,
-      168,
-      169,
-      170,
-      171,
-      172,
-      173,
-      174,
-      175,
-      176,
-      732,
-      733,
-      734,
-      735,
-      736,
-      737,
-      738,
-      742,
-      743,
-      744,
-      745,
-      746,
-      747,
-      768,
-      769,
-      770,
-      771,
-      772,
-      773,
-      774,
-      775,
-      776,
-      777,
-      778,
-      779,
-      780,
-      781,
-      782,
-      783,
-      784,
-      785,
-      786
+      787,
+      788,
+      789,
+      790,
+      791,
+      792,
+      793,
+      794,
+      795,
+      796,
+      797,
+      798,
+      799,
+      800,
+      801,
+      802,
+      803,
+      804,
+      805,
+      806,
+      807,
+      808,
+      809,
+      810,
+      811,
+      812,
+      813,
+      814,
+      815,
+      816,
+      817,
+      818,
+      819,
+      820,
+      821,
+      822,
+      823,
+      824,
+      825,
+      826,
+      827,
+      828,
+      829,
+      830,
+      831,
+      832,
+      833,
+      834,
+      835,
+      836
     ],
     "products_with_jumia_urls": 50,
     "jumia_urls_selected": 50,
     "catalogue_size": 857,
-    "products_without_jumia_url_in_range": 579,
+    "products_without_jumia_url_in_range": 0,
     "wrapped_catalogue": false
   },
   "refresh_cursor": {
-    "next_index": 787,
-    "next_product_id": "samsung-galaxy-a18-4g-6gb-128gb-silver",
+    "next_index": 837,
+    "next_product_id": "xiaomi-poco-c95-pro-4g-8gb-256gb-blue",
     "cycle": 0,
     "slice_url_target": 50,
-    "last_completed_at": "2026-12-19T18:25:49+02:00",
+    "last_completed_at": "2026-12-19T19:26:17+02:00",
     "total_catalogue_products": 857
   },
   "store_summary": {
     "jumia": {
       "attempted_urls": 50,
       "status_counts": {
-        "ok": 50
+        "ok": 46,
+        "unavailable": 4
       },
-      "products_with_successful_read": 50,
-      "last_attempt_at": "2026-12-19T18:25:49+02:00"
+      "products_with_successful_read": 46,
+      "last_attempt_at": "2026-12-19T19:26:17+02:00"
     },
     "noon": {
       "attempted_urls": 0,
