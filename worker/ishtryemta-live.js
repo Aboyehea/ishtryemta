@@ -2245,6 +2245,10 @@ export default {
         const tier = WARM_TIERS.find((t) => t.id === row.tier) || WARM_TIERS[WARM_TIERS.length - 1];
         out.push({
           q: row.q, tier: row.tier, every_s: Math.round(tier.everyMs / 1000),
+          /* n is how often shoppers typed this on the site: the only honest
+             way to answer "were the terms people actually searched served
+             from the cache". 0 means the row is a seed or the curated list. */
+          n: row.n || 0, seed: !!row.seed,
           last_ok: e ? e.at : null, results: e ? (e.results || []).length : 0,
           fails: st.fails || 0, next_at: st.next ? new Date(st.next).toISOString() : null,
         });
