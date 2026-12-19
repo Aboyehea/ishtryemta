@@ -1432,13 +1432,13 @@ async function cfTraffic(env) {
   const today = cfDay(now);
   const since30 = cfDay(now - 29 * 86400000);
   const sum = (rows) => rows.reduce((a, d) => ({
-    users: a.users + Number((d.sum && d.sum.uniques) || 0),
-    sessions: a.sessions + Number((d.sum && d.sum.uniques) || 0),
+    users: a.users + Number((d.uniq && d.uniq.uniques) || 0),
+    sessions: a.sessions + Number((d.uniq && d.uniq.uniques) || 0),
     views: a.views + Number((d.sum && d.sum.pageViews) || 0),
   }), { users: 0, sessions: 0, views: 0 });
   try {
     const q = 'query($zone:String!,$since:Date!,$until:Date!){ viewer{ zones(filter:{zoneTag:$zone}){ ' +
-      'httpRequests1dGroups(limit:60, filter:{date_geq:$since, date_leq:$until}, orderBy:[date_ASC]){ dimensions{date} sum{requests pageViews uniques} } } } }';
+      'httpRequests1dGroups(limit:60, filter:{date_geq:$since, date_leq:$until}, orderBy:[date_ASC]){ dimensions{date} sum{requests pageViews} uniq{uniques} } } } }';
     const data = await cfGql(env, q, { zone: env.CF_ZONE_ID, since: since30, until: today });
     const zone = (data.viewer && data.viewer.zones && data.viewer.zones[0]) || {};
     const days = zone.httpRequests1dGroups || [];
@@ -1463,7 +1463,7 @@ async function cfTraffic(env) {
         'httpRequestsAdaptiveGroups(limit:12, filter:{datetime_geq:$since, datetime_lt:$until}, orderBy:[count_DESC]){ dimensions{clientRequestPath} count } } } }';
       const pd = await cfGql(env, pq, {
         zone: env.CF_ZONE_ID,
-        since: new Date(now - 30 * 86400000).toISOString(),
+        since: new Date(now - 29 * 86400000).toISOString(),
         until: new Date(now).toISOString(),
       });
       const z2 = (pd.viewer && pd.viewer.zones && pd.viewer.zones[0]) || {};

@@ -506,7 +506,7 @@ tr.clickable:hover{background:#f4f8ff}
       "</div>";
 
     if (t.source === "cloudflare") {
-      html += '<p class="muted small">الأرقام دي من Cloudflare: مشاهدات الصفحات والزوار التقديريين. المصادر والأجهزة والكليكات الخارجية بتيجي من Google Analytics.</p>';
+      html += '<p class="muted small">الأرقام دي من Cloudflare: مشاهدات الصفحات والزوار التقديريين. المصادر والأجهزة مش متاحة من Cloudflare دلوقتي.</p>';
     } else {
       html += '<h2 class="section-title">من فين بيجو</h2>' + barTable(t.sources, "المصدر", "زيارة", "sessions");
       html += '<h2 class="section-title">الأجهزة</h2>' + barTable(t.devices, "الجهاز", "زيارة", "sessions");
