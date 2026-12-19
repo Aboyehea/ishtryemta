@@ -51,6 +51,27 @@ def ga4_snippet(ga4_id):
             f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}'
             f'gtag("js",new Date());gtag("config","{ga4_id}");</script>')
 
+# Cloudflare Web Analytics: free, cookieless page-view + referrer counting.
+# Token comes ONLY from config.json (cf_web_analytics_token). Empty = no-op.
+def load_cfwa_token():
+    try:
+        with open(CONFIG, encoding="utf-8") as f:
+            cfg = json.load(f)
+        return (cfg.get("cf_web_analytics_token") or "").strip()
+    except (FileNotFoundError, json.JSONDecodeError):
+        return ""
+
+def cfwa_snippet(token):
+    if not token:
+        return ""
+    if not re.fullmatch(r"[0-9a-f]{32}", token):
+        print(f"WARNING: config cf_web_analytics_token {token!r} is not a 32-hex token - beacon skipped")
+        return ""
+    return ("<!-- Cloudflare Web Analytics --><script type='module' "
+            "src='https://static.cloudflareinsights.com/beacon.min.js' "
+            "data-cf-beacon='{\"token\": \"" + token + "\"}'></script>"
+            "<!-- End Cloudflare Web Analytics -->")
+
 # Google AdSense: publisher client ID comes ONLY from config.json
 # (adsense_client_id). Empty/missing = no-op (no tag injected). The ID is public:
 # it is the same ca-pub- value the AdSense code snippet shows in the account.
@@ -2352,7 +2373,7 @@ def main():
     updated = data["meta"]["updated"]
     updated_ar = ar_date(updated)
     ga4_id = load_ga4_id()
-    ga4 = ga4_snippet(ga4_id)
+    ga4 = ga4_snippet(ga4_id) + cfwa_snippet(load_cfwa_token())
     adsense = adsense_snippet(load_adsense_id())
 
     # Header widget for the non-homepage page types (see HEADER_JS). Both sit
