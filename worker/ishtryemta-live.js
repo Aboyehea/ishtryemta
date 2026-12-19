@@ -1654,7 +1654,7 @@ const WARM_TIERS = [
 // The list the warmer has been using by hand since 2026-12-13. Kept in the
 // universe so a cold start never loses coverage the site already had.
 const WARM_CURATED = ['iphone', 'samsung', 'xiaomi', 'redmi', 'realme', 'infinix', 'honor', 'oppo', 'huawei', 'tecno', 'nokia', 'vivo', 'laptop', 'airpods', 'airpods max', 'apple watch', 'controller', 'keyboard', 'monitor', 'mouse', 'playstation', 'ram', 'router', 'ssd', 'تابلت', 'تكييف', 'ثلاجة', 'ساعة ذكية', 'سماعات', 'شاشة', 'غسالة', 'موبايل', 'بوتاجاز', 'خلاط', 'دفاية', 'سخان', 'قلاية هوائية', 'مروحة', 'مكنسة', 'مكواة', 'أطفال', 'جاكيت', 'حذاء', 'شنطة', 'عطر', 'فستان', 'قهوة', 'مكياج'];
-const WARM_MAX = 300;
+const WARM_MAX = 500;
 
 function tierFor(rank) {
   for (const t of WARM_TIERS) if (rank < t.upTo) return t;
@@ -1926,7 +1926,7 @@ export default {
   async scheduled(event, env, ctx) {
     try {
       await purgeGuardKeys(env);
-      await warmBatch(env, 6);
+      await warmBatch(env, 12);
     } catch (e) { /* a cron tick must never throw */ }
   },
 
@@ -2295,7 +2295,7 @@ export default {
       } else {
         list = (u.searchParams.get('q') || '').split('|');
       }
-      list = list.map((x) => String(x || '').trim()).filter((x) => x.length >= 2 && x.length <= 60).slice(0, 200);
+      list = list.map((x) => String(x || '').trim()).filter((x) => x.length >= 2 && x.length <= 60).slice(0, 600);
       const payload = { at: new Date().toISOString(), queries: list };
       await env.PUSH_SUBS.put('wr:seed', JSON.stringify(payload));
       await warmIndex(env, true);
