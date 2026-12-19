@@ -134,9 +134,8 @@
           "affiliate_url": "https://jmia.io/1hUzHuf",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-18",
-          "old_price": 19000,
-          "price": 18444,
+          "last_checked": "2026-12-19",
+          "price": 19000,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/ar/redmi-note-15-dual-sim-4g-8gb-256gb-glacier-blue-xiaomi-mpg3968142.html"
@@ -152,7 +151,7 @@
       ],
       "spec": "النسخة الـ 4G • الألوان المتاحة حسب البائع",
       "verdict": "wait",
-      "verdict_reason": "جوميا أرخص سعر حالي 18,444 جنيه وباقي قطعة واحدة — استنى نزول"
+      "verdict_reason": "جوميا أرخص سعر حالي 19,000 جنيه وباقي قطعة واحدة — استنى نزول"
     },
     {
       "category": "phones",
@@ -175,9 +174,9 @@
           "affiliate_url": "https://jmia.io/8qjyMLC",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-18",
-          "old_price": 30000,
-          "price": 17455,
+          "last_checked": "2026-12-19",
+          "old_price": 19999,
+          "price": 17935,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/galaxy-a17-dual-sim-4g-8gb-256gb-black-samsung-mpg3968961.html"
@@ -413,9 +412,9 @@
         {
           "affiliate_url": "https://jmia.io/G1FXHIB",
           "in_stock": true,
-          "last_checked": "2026-12-18",
+          "last_checked": "2026-12-19",
           "old_price": 30000,
-          "price": 22099,
+          "price": 21777,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/samsung-galaxy-a36-dual-sim-5g-8gb-256gb-awesome-black-135124284.html"
@@ -635,9 +634,9 @@
           "affiliate_url": "https://jmia.io/O0aUhEm",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-18",
+          "last_checked": "2026-12-19",
           "old_price": 10924,
-          "price": 8088,
+          "price": 8427,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/philips-essential-airfryer-xl-6.2-liters-2000-watts-black-hd927090-134004202.html"
@@ -653,7 +652,7 @@
       ],
       "spec": "2000 وات • شاشة ديجيتال • تقنية RapidAir",
       "verdict": "wait",
-      "verdict_reason": "جوميا أرخص سعر حالي 8,088 جنيه — استنى نزول"
+      "verdict_reason": "جوميا أرخص سعر حالي 8,427 جنيه — استنى نزول"
     },
     {
       "category": "kitchen",
@@ -1449,7 +1448,7 @@
     },
     {
       "category": "baby",
-      "drop": false,
+      "drop": true,
       "id": "pampers-complete-clean-wipes-64",
       "image": "https://magazine.ackermans.co.za/cdn/shop/files/PR27140BI61412_166582_PAMPERS_WET_WIPES_FRESH_64_NO_COLOUR_ONE_SIZE_SZ4_e4d6b401-631a-435b-a0a4-4eccd3d9c7a8.webp?v=1729362555&width=1100",
       "last_checked": "2026-12-18",
@@ -1458,11 +1457,11 @@
         {
           "affiliate_url": "https://jmia.io/jIFp6MT",
           "deep_link_todo": false,
-          "in_stock": false,
-          "last_checked": "2026-12-14",
+          "in_stock": true,
+          "last_checked": "2026-12-19",
           "old_price": 300,
-          "price": 220,
-          "stale": true,
+          "price": 133,
+          "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/ar/pampers-complete-clean-baby-wipes-with-0-alcohol-64-wipes-pack-133953278.html"
         },
@@ -1479,8 +1478,8 @@
         }
       ],
       "spec": "64 منديل",
-      "verdict": "wait",
-      "verdict_reason": "نون أرخص سعر حالي 147 جنيه — السعر طلع، استنى نزول"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 147 لـ 133 — وفّرت 14 جنيه"
     },
     {
       "category": "laptops",
@@ -1615,9 +1614,9 @@
           "affiliate_url": "https://jmia.io/teFiMWG",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-18",
+          "last_checked": "2026-12-19",
           "old_price": 1245,
-          "price": 850,
+          "price": 855,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/ar/soundcore-r50i-black-true-wireless-earbuds-with-10mm-drivers-big-bass-bluetooth-5.3-30h-playtime-ipx5-water-resistant-ai-clear-calls-2-mics-black-134548637.html"
@@ -1625,7 +1624,7 @@
       ],
       "spec": "بلوتوث 5.3، بطارية حتى 30 ساعة، مقاومة IPX5، درايفر 10 مم",
       "verdict": "wait",
-      "verdict_reason": "جوميا أرخص سعر حالي 850 جنيه — استنى نزول"
+      "verdict_reason": "جوميا أرخص سعر حالي 855 جنيه — استنى نزول"
     },
     {
       "category": "audio",
