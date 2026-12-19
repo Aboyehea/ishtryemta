@@ -1460,16 +1460,20 @@ async function cfTraffic(env) {
     };
     try {
       const pq = 'query($zone:String!,$since:Time!,$until:Time!){ viewer{ zones(filter:{zoneTag:$zone}){ ' +
-        'httpRequestsAdaptiveGroups(limit:12, filter:{datetime_geq:$since, datetime_lt:$until}, orderBy:[count_DESC]){ dimensions{clientRequestPath} count } } } }';
+        'httpRequestsAdaptiveGroups(limit:40, filter:{datetime_geq:$since, datetime_lt:$until}, orderBy:[count_DESC]){ dimensions{clientRequestPath} count } } } }';
       const pd = await cfGql(env, pq, {
         zone: env.CF_ZONE_ID,
         since: new Date(now - 29 * 86400000).toISOString(),
         until: new Date(now).toISOString(),
       });
       const z2 = (pd.viewer && pd.viewer.zones && pd.viewer.zones[0]) || {};
-      out.pages = (z2.httpRequestsAdaptiveGroups || []).map((r) => ({
-        path: r.dimensions.clientRequestPath, views: Number(r.count) || 0, users: 0,
-      }));
+      const ASSET = /\.(js|css|png|jpe?g|svg|webp|gif|ico|woff2?|ttf|apk|xml|json|txt|map)$/i;
+      out.pages = (z2.httpRequestsAdaptiveGroups || [])
+        .filter((r) => !ASSET.test(r.dimensions.clientRequestPath || ''))
+        .slice(0, 12)
+        .map((r) => ({
+          path: r.dimensions.clientRequestPath, views: Number(r.count) || 0, users: 0,
+        }));
     } catch (e) { out.pages = []; }
     return out;
   } catch (e) {
