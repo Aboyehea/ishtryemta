@@ -5,9 +5,11 @@
      ({subscription, productIds: followed, interests: viewed}). No new system.
    - Never shows both prompts together: at most one per page view, and the
      notification card goes first; the install bar waits for a later visit.
-   - A refusal/close is remembered in localStorage and the prompt stays away
-     for 14 days (30 after a browser-level permission denial). Ignoring it
-     (navigating away) only caps it to once per session.
+   - Each card is shown ONCE and then never again (owner order 2026-12-19):
+     AdSense's anchor ad now owns the bottom of the screen, and two things
+     fighting for that strip is worse than one prompt too few. The bell in
+     the header and on every card still opens the notification card on a
+     direct tap (window.__ishtryemtaNotifyCard), which is the manual route.
    - Compact bottom card: it never blocks the page or the buy buttons, and
      the close button is always visible. */
 (function () {
@@ -225,6 +227,9 @@
     });
 
     document.body.appendChild(cardEl);
+    /* Once ever: the fact that it was shown is the whole memory we keep, so
+       the next page view never puts a card back on top of the anchor ad. */
+    if (opts.onceEver) writeState(opts.storageKey, "done", 0);
     requestAnimationFrame(function () {
       requestAnimationFrame(function () {
         if (cardEl) cardEl.classList.add("pwa-show");
@@ -243,6 +248,7 @@
     var iosNeedsInstall = isIOS && !standalone;
     showCard({
       force: !!force,
+      onceEver: true,
       storageKey: NOTIFY_KEY,
       trackPrefix: "pwa_notify_prompt",
       icon: BELL_SVG,
@@ -289,6 +295,7 @@
   function showInstallBar() {
     var iosHint = !deferredInstall && isIOSSafari;
     showCard({
+      onceEver: true,
       storageKey: INSTALL_KEY,
       trackPrefix: "pwa_install_prompt",
       icon: '<img src="' + BASE + 'icon-192.png" alt="" />',
