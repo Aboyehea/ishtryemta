@@ -1837,6 +1837,28 @@ async function warmEntry(env, q) {
 async function warmState(env, q) {
   try { return (await env.PUSH_SUBS.get('wr:st:' + q.slice(0, 100), 'json')) || {}; } catch { return {}; }
 }
+/* One small KV key holds {q: {at, n}} for every key that currently has
+   results. Status and the key list are then two reads instead of a thousand:
+   reading every noonwarm: entry per request took 16-66s once the universe
+   reached 500 keys, which is warming time thrown away. The map is an
+   accelerator, never the source of truth: a missing entry only makes a key
+   look cold until its next save. */
+async function seenMap(env) {
+  try { return (await env.PUSH_SUBS.get('wr:seen', 'json')) || {}; } catch { return {}; }
+}
+async function seenPut(env, q, at, count) {
+  try {
+    const m = await seenMap(env);
+    m[q] = { at, n: count || 0 };
+    await env.PUSH_SUBS.put('wr:seen', JSON.stringify(m));
+  } catch { /* best effort */ }
+}
+async function seenDel(env, q) {
+  try {
+    const m = await seenMap(env);
+    if (m[q]) { delete m[q]; await env.PUSH_SUBS.put('wr:seen', JSON.stringify(m)); }
+  } catch { /* best effort */ }
+}
 /* One cron tick: walk a few keys from the rotating cursor, refresh the ones
    whose tier says they are due, and back off exponentially when Noon refuses
    instead of leaving the key empty forever. */
@@ -1864,6 +1886,7 @@ async function warmBatch(env, limit) {
       if (r.ok && tracked.length) {
         await env.PUSH_SUBS.put('noonwarm:' + row.q.slice(0, 100), JSON.stringify({ at: new Date().toISOString(), query: row.q, results: tracked }));
         await env.PUSH_SUBS.put('wr:st:' + row.q.slice(0, 100), JSON.stringify({ fails: 0, next: 0, ok: Date.now() }));
+        await seenPut(env, row.q, new Date().toISOString(), tracked.length);
         good = true;
         ok++;
       }
@@ -1899,24 +1922,33 @@ async function purgeGuardKeys(env) {
 /* Coverage: of the keys we want warm, how many actually hold a recent answer. */
 async function warmStatus(env) {
   const idx = await warmIndex(env);
+  const seen = await seenMap(env);
   const now = Date.now();
   let f1 = 0, f6 = 0, f24 = 0, empty = 0;
+  let searched = 0, searchedWarm = 0;
   for (const row of idx.keys) {
-    const e = await warmEntry(env, row.q);
-    if (!e) { empty++; continue; }
+    const e = seen[row.q];
+    if (!e || !e.at) { empty++; if (row.n) searched++; continue; }
     const age = now - Date.parse(e.at);
     if (age < 3600 * 1000) f1++;
     if (age < 6 * 3600 * 1000) f6++;
     if (age < 24 * 3600 * 1000) f24++;
+    if (row.n) { searched++; searchedWarm++; }
   }
   const last = await env.PUSH_SUBS.get('wr:run', 'json').catch(() => null);
   return {
     keys: idx.keys.length,
+    warm: idx.keys.length - empty,
     fresh_1h: f1,
     fresh_6h: f6,
     fresh_24h: f24,
     empty,
-    coverage_pct: idx.keys.length ? Math.round((f24 / idx.keys.length) * 1000) / 10 : 0,
+    coverage_pct: idx.keys.length ? Math.round(((idx.keys.length - empty) / idx.keys.length) * 1000) / 10 : 0,
+    /* The number that matters: terms shoppers actually typed, and how many of
+       them had a cached answer ready. */
+    searched_keys: searched,
+    searched_warm: searchedWarm,
+    searched_pct: searched ? Math.round((searchedWarm / searched) * 1000) / 10 : null,
     index_at: idx.at,
     last_run: last || null,
   };
@@ -2238,20 +2270,29 @@ export default {
     if (u.pathname === '/warmer/keys') {
       const idx = await warmIndex(env, u.searchParams.get('refresh') === '1');
       const limit = Math.min(parseInt(u.searchParams.get('limit') || '300', 10) || 300, WARM_MAX);
+      /* Served from the stored index and the seen map: two reads for the
+         whole list. ?full=1 falls back to per-key reads for backoff detail,
+         which is the slow path and should not be polled. */
+      const full = u.searchParams.get('full') === '1';
+      const seen = await seenMap(env);
       const out = [];
       for (const row of idx.keys.slice(0, limit)) {
-        const st = await warmState(env, row.q);
-        const e = await warmEntry(env, row.q);
         const tier = WARM_TIERS.find((t) => t.id === row.tier) || WARM_TIERS[WARM_TIERS.length - 1];
-        out.push({
+        const e = seen[row.q];
+        const item = {
           q: row.q, tier: row.tier, every_s: Math.round(tier.everyMs / 1000),
           /* n is how often shoppers typed this on the site: the only honest
              way to answer "were the terms people actually searched served
              from the cache". 0 means the row is a seed or the curated list. */
           n: row.n || 0, seed: !!row.seed,
-          last_ok: e ? e.at : null, results: e ? (e.results || []).length : 0,
-          fails: st.fails || 0, next_at: st.next ? new Date(st.next).toISOString() : null,
-        });
+          last_ok: e ? e.at : null, results: e ? (e.n || 0) : 0,
+        };
+        if (full) {
+          const st = await warmState(env, row.q);
+          item.fails = st.fails || 0;
+          item.next_at = st.next ? new Date(st.next).toISOString() : null;
+        }
+        out.push(item);
       }
       return json({ at: new Date().toISOString(), count: out.length, keys: out });
     }
@@ -2285,6 +2326,7 @@ export default {
       const at = new Date().toISOString();
       await env.PUSH_SUBS.put('noonwarm:' + q, JSON.stringify({ at, query: q, results: tracked }), { expirationTtl: 30 * 24 * 3600 });
       await env.PUSH_SUBS.put('wr:st:' + q, JSON.stringify({ fails: 0, next: 0, ok: Date.now() }));
+      await seenPut(env, q, at, tracked.length);
       return json({ saved: true, q, at, results: tracked.length });
     }
     if (u.pathname === '/warmer/seed' && (request.method === 'POST' || request.method === 'GET')) {
@@ -2318,6 +2360,7 @@ export default {
       if (!q) return json({ error: 'missing_q' }, 400);
       await env.PUSH_SUBS.delete('noonwarm:' + q);
       await env.PUSH_SUBS.delete('wr:st:' + q);
+      await seenDel(env, q);
       return json({ purged: true, q });
     }
     if (u.pathname === '/warmer/status') {
