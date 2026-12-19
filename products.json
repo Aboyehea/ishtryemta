@@ -20923,53 +20923,53 @@
   },
   {
    "category": "home",
-   "drop": false,
+   "drop": true,
    "id": "ae-led-night-light",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2cf19d1409fc447194a0eb2a9184092bW.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-19",
    "name": "مصباح ليل LED بمستشعر حركة",
    "retailers": [
     {
      "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007038328076.html&subid=ae-led-night-light",
      "currency": "EGP",
-     "delivery": "23 ديسمبر - 5 يناير",
+     "delivery": "29 ديسمبر - 4 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 126.15,
-     "stale": true,
+     "last_checked": "2026-12-19",
+     "price": 124.11,
+     "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005007038328076.html"
     }
    ],
    "spec": "مستشعر حركة ذكي • LED • فيشة EU • 90-260 فولت • إضاءة ليلية",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 126.15 لـ 124.11 — وفّرت 2.04 جنيه"
   },
   {
    "category": "car",
-   "drop": false,
+   "drop": true,
    "id": "ae-car-phone-holder",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa9320613a51542e89207599b918269a25.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-19",
    "name": "حامل هاتف مغناطيسي للسيارة لآيفون وسامسونج وريدمي",
    "retailers": [
     {
      "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005013380955350.html&subid=ae-car-phone-holder",
      "currency": "EGP",
-     "delivery": "24 ديسمبر - 5 يناير",
+     "delivery": "30 ديسمبر - 4 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 60.39,
-     "stale": true,
+     "last_checked": "2026-12-19",
+     "price": 60.32,
+     "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005013380955350.html"
     }
    ],
    "spec": "مغناطيسي قوي • دوران 360° • آيفون وسامسونج وريدمي • أسود وفضي",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 60.39 لـ 60.32 — وفّرت 0.07 جنيه"
   },
   {
    "category": "beauty",
@@ -20998,29 +20998,29 @@
   },
   {
    "category": "home",
-   "drop": false,
+   "drop": true,
    "id": "ae-tuya-bulb",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0a8da41dba9141d7a38e6a2451752aacM.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-19",
    "name": "لمبة ذكية Tuya WiFi E27 RGB تحكم بالصوت",
    "retailers": [
     {
      "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005012011293002.html&subid=ae-tuya-bulb",
      "currency": "EGP",
-     "delivery": "24 ديسمبر - 5 يناير",
+     "delivery": "29 ديسمبر - 4 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "old_price": 997.04,
-     "price": 498.52,
-     "stale": true,
+     "last_checked": "2026-12-19",
+     "old_price": 990.98,
+     "price": 495.49,
+     "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005012011293002.html"
     }
    ],
    "spec": "لمبة E27 RGB ذكية • 10/15/20 واط • WiFi Tuya • قابلة للتعتيم • تحكم صوتي",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 498.52 لـ 495.49 — وفّرت 3.03 جنيه"
   },
   {
    "category": "home",
