@@ -584,6 +584,35 @@ def lowest_fresh(p):
     fresh = [r["price"] for r in tracked_fresh(p)]
     return norm_price(min(fresh)) if fresh else None
 
+def shown_rows(p):
+    """Rows a visitor actually sees a price on: a store that pays us, not
+    Amazon (no price is ever shown), fresh, in stock, not broken.
+
+    This is the set the page displays, so it is the set the «أقل سعر معروض»
+    badge, the cards and the structured data must agree with. It is wider than
+    tracked_fresh: a Jumia row whose affiliate link has not been minted yet
+    shows its price with a plain store link, and the page must not then claim a
+    higher number is the lowest."""
+    out = []
+    for r in p.get("retailers", []):
+        if r.get("store") in NON_PAYING_STORES or r.get("store") == "amazon":
+            continue
+        if r.get("stale") or r.get("unavailable") or r.get("broken"):
+            continue
+        if r.get("in_stock", True) is False:
+            continue
+        if not isinstance(r.get("price"), (int, float)) or r["price"] <= 0:
+            continue
+        out.append(r)
+    return out
+
+
+def shown_lowest(p):
+    """The lowest price the page actually displays, whichever store it is."""
+    rows = shown_rows(p)
+    return norm_price(min(r["price"] for r in rows)) if rows else None
+
+
 def load_history():
     """price_history.json: {product_id: [{date, lowest}, ...]}. Missing file = no baselines."""
     try:
@@ -692,7 +721,8 @@ def json_ld(products):
     pos = 0
     skipped_no_image = 0
     for p in products:
-        low = lowest_fresh(p)
+        # The marked-up price must be the number the page shows as its lowest.
+        low = shown_lowest(p)
         if low is None:
             continue
         image = p.get("image")
@@ -1083,18 +1113,20 @@ function condBadge(p){ return p.condition === "refurbished" ? '<span class="badg
 function cmpRowsHtml(p, excludeStore){
   const ex = excludeStore || "نون";
   const fresh = p.prices.filter(x => !x.stale && !x.unavailable && x.inStock !== false && x.store !== ex);
+  const shownAll = fresh.filter(x => !x.amazon);
+  const shownLow = shownAll.length ? Math.min(...shownAll.map(x => x.price)) : null;
   const tracked = fresh.filter(x => !x.infoOnly).sort((a, b) => a.price - b.price);
   const info = fresh.filter(x => x.infoOnly && !x.amazon).sort((a, b) => a.price - b.price);
   const trackedHtml = tracked.map((r, i) => {
     const storeHtml = r.buy
       ? '<a href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">' + esc(r.store) + '</a>'
       : esc(r.store);
-    const lowBadge = i === 0 ? '<span class="badge-lowest">أقل سعر</span>' : "";
+    const lowBadge = (shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "";
     const shipTag = r.shipIncl ? ' <span class="tag-ship">شامل الشحن لمصر</span>' : "";
     return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small>' + condBadge(p) + '</span></div>';
   }).join("");
   const infoHtml = info.filter(r => !r.amazon).map(r =>
-    '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
+    '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + ((shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "") + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
   ).join("");
   /* Amazon (policy 2026-12-19): tracked button, «اطّلع على السعر الحالي على أمازون», no
      price, never in lowest/badge/verdict. Shown even when its stored price
@@ -1453,15 +1485,17 @@ function buildCard(p, alerts){
     const badge = p.verdict === "buy"
       ? '<span class="verdict-badge buy">✓ اشتري دلوقتي</span>'
       : (p.verdict === "wait" ? '<span class="verdict-badge wait">استنى</span>' : '');
+    const shownAll = sortedRows.concat(infoRows).filter(x => !x.amazon);
+    const shownLow = shownAll.length ? Math.min(...shownAll.map(x => x.price)) : null;
     const cmpRows = sortedRows.map((r, i) => {
       const storeHtml = r.buy
         ? '<a href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">' + esc(r.store) + '</a>'
         : esc(r.store);
-      const lowBadge = i === 0 ? '<span class="badge-lowest">أقل سعر</span>' : "";
+      const lowBadge = (shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "";
       const shipTag = r.shipIncl ? ' <span class="tag-ship">شامل الشحن لمصر</span>' : "";
       return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small>' + condBadge(p) + '</span></div>';
     }).join("") + infoRows.map(r =>
-      '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
+      '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + ((shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "") + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
     ).join("") + p.prices.filter(x => x.amazon && x.buy && !x.unavailable).map(r =>
       /* Amazon policy 2026-12-17: tracked button, no price, no badge. */
       '<div class="price-row amz-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn amz" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div>'
@@ -3291,7 +3325,10 @@ def main():
         if p.get("image"):
             ld_product["image"] = p["image"]
         ld_offers = []
-        for r in tracked_fresh(p):
+        # Every price the page shows, so the markup's lowest offer equals the
+        # page's lowest price. An untracked row carries the store's own product
+        # URL instead of an affiliate link.
+        for r in sorted(shown_rows(p), key=lambda x: x["price"]):
             offer = {
                 "@type": "Offer",
                 "priceCurrency": "EGP",
@@ -3305,7 +3342,7 @@ def main():
                                   if p.get("condition") == "refurbished"
                                   else "https://schema.org/NewCondition"),
                 "availability": "https://schema.org/InStock",
-                "url": buy_url(r) or canonical,
+                "url": buy_url(r) or r.get("url") or canonical,
                 "seller": {"@type": "Organization",
                            "name": STORE_LABELS.get(r["store"], r["store"])},
             }
@@ -3520,9 +3557,9 @@ def main():
         plist = sorted(plist, key=lambda x: (lowest_fresh(x) is None, x["name"]))
         items = []
         for q in plist:
-            qlow = lowest_fresh(q)
+            qlow = shown_lowest(q)
             cond = ' <span class="badge-lowest">مجدد</span>' if q.get("condition") == "refurbished" else ""
-            price = (f'<span class="p">أقل سعر <b>{fmt_price(qlow)}</b> جنيه{cond}</span>'
+            price = (f'<span class="p">أقل سعر معروض <b>{fmt_price(qlow)}</b> جنيه{cond}</span>'
                      if qlow is not None else '<span class="p">قارن الأسعار</span>')
             thumb = (f'<img class="cat-thumb" src="{html.escape(q["image"], quote=True)}" alt="" loading="lazy" />'
                      if q.get("image") else '<span class="cat-thumb ph" aria-hidden="true"></span>')
