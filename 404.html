@@ -183,6 +183,19 @@ footer p{margin:0}
 .nf .links a .n{color:var(--muted);font-weight:600;font-size:.82rem;margin-inline-start:5px;white-space:nowrap}
 .nf .home{display:inline-block;margin-top:20px;background:var(--gold);color:#1a1206;border-radius:12px;padding:11px 20px;text-decoration:none;font-weight:800}
 </style>
+<script>
+/* Old project paths (/ishtryemta/...) are still linked from places we do not
+   control, and they land here. The host (GitHub Pages) cannot answer them with
+   a 301, so this sends the visitor to the same path on the live site before
+   anything paints. Only the old prefix is touched; a genuine 404 is left alone. */
+(function () {
+  var m = location.pathname.match(/^\/ishtryemta(\/.*)?$/i);
+  if (!m) return;
+  var rest = m[1] || "/";
+  if (rest === "/index.html") rest = "/";
+  location.replace("https://ishtryemta.com" + rest + (location.search || ""));
+})();
+</script>
 </head>
 <body>
 <header class="topbar">
