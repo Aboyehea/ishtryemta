@@ -464,7 +464,8 @@ def tracked_fresh(p):
     """Fresh in-stock rows with a tracked buy link — the only rows a
     customer may ever see or buy through."""
     return [r for r in p.get("retailers", [])
-            if not r.get("stale") and r.get("in_stock", True)
+            if not r.get("stale") and not r.get("unavailable")
+            and r.get("in_stock", True)
             and not r.get("broken") and is_tracked(r)]
 
 def pageable(p):
@@ -475,7 +476,7 @@ def pageable(p):
     page exists. Amazon stays out (UNVERIFIED_STORES: its prices are never
     shown)."""
     for r in p.get("retailers", []):
-        if r.get("store") in UNVERIFIED_STORES or r.get("broken"):
+        if r.get("store") in UNVERIFIED_STORES or r.get("broken") or r.get("unavailable"):
             continue
         if not isinstance(r.get("price"), (int, float)) or r["price"] <= 0:
             continue
@@ -602,7 +603,7 @@ def js_products(products, history):
                 # rows carrying our tag render; price is null and infoOnly
                 # keeps it out of lowest/verdict/badge/alert math in JS.
                 aff = r.get("affiliate_url") or ""
-                if SHOW_AMAZON and f"tag={AMAZON_TAG}" in aff and not r.get("broken"):
+                if SHOW_AMAZON and f"tag={AMAZON_TAG}" in aff and not r.get("broken") and not r.get("unavailable"):
                     prices.append({
                         "store": STORE_LABELS["amazon"], "price": None,
                         "url": None, "buy": aff, "amazon": True,
@@ -619,10 +620,11 @@ def js_products(products, history):
             tracked = is_tracked(r)
             prices.append({
                 "store": STORE_LABELS.get(r["store"], r["store"]),
-                "price": r["price"],
-                "url": r.get("url"),
-                "buy": buy_url(r) if tracked else None,
+                "price": None if r.get("unavailable") else r.get("price"),
+                "url": None if r.get("unavailable") else r.get("url"),
+                "buy": None if r.get("unavailable") else (buy_url(r) if tracked else None),
                 "stale": bool(r.get("stale")),
+                "unavailable": bool(r.get("unavailable")),
                 "inStock": bool(r.get("in_stock", True)),
                 "shipIncl": bool(r.get("free_shipping_egypt")),
                 "infoOnly": not tracked,
@@ -1022,7 +1024,7 @@ const BELL_SVG = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentC
 const SHARE_SVG = '<svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92S19.61 16.08 18 16.08z"/></svg>';
 /* Lowest price the customer can actually BUY at — tracked rows only.
    An info-only ("للعلم فقط") price is display-only and never counts here. */
-const lowestFresh = p => Math.min(...p.prices.filter(x => !x.stale && x.inStock !== false && !x.infoOnly).map(x => x.price));
+const lowestFresh = p => Math.min(...p.prices.filter(x => !x.stale && !x.unavailable && x.inStock !== false && !x.infoOnly).map(x => x.price));
 
 /* Noon product code (Z...Z) from a live result's buyUrl — matches the
    catalog product whose Noon URL carries the same code. */
@@ -1049,7 +1051,7 @@ function catalogMatchFor(liveUrl){
 function condBadge(p){ return p.condition === "refurbished" ? '<span class="badge-lowest">مجدد</span>' : ""; }
 function cmpRowsHtml(p, excludeStore){
   const ex = excludeStore || "نون";
-  const fresh = p.prices.filter(x => !x.stale && x.inStock !== false && x.store !== ex);
+  const fresh = p.prices.filter(x => !x.stale && !x.unavailable && x.inStock !== false && x.store !== ex);
   const tracked = fresh.filter(x => !x.infoOnly).sort((a, b) => a.price - b.price);
   const info = fresh.filter(x => x.infoOnly && !x.amazon).sort((a, b) => a.price - b.price);
   const trackedHtml = tracked.map((r, i) => {
@@ -1066,7 +1068,7 @@ function cmpRowsHtml(p, excludeStore){
   /* Amazon (policy 2026-12-19): tracked button, «اطّلع على السعر الحالي على أمازون», no
      price, never in lowest/badge/verdict. Shown even when its stored price
      is stale, because no price is displayed at all. */
-  const amzHtml = (ex === "أمازون") ? "" : p.prices.filter(x => x.amazon && x.buy).map(r =>
+  const amzHtml = (ex === "أمازون") ? "" : p.prices.filter(x => x.amazon && x.buy && !x.unavailable).map(r =>
     '<div class="price-row amz-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn amz" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div>'
   ).join("");
   return trackedHtml + infoHtml + amzHtml;
@@ -1403,7 +1405,7 @@ function buildCard(p, alerts){
     // vs the most expensive. Stale prices never appear on cards. Untracked
     // prices appear BELOW as display-only ("للعلم فقط") rows — no link, no
     // badge, never counted in the lowest price or the saving.
-    const freshRows = p.prices.filter(x => !x.stale && x.inStock !== false);
+    const freshRows = p.prices.filter(x => !x.stale && !x.unavailable && x.inStock !== false);
     const trackedRows = freshRows.filter(x => !x.infoOnly).sort((a, b) => a.price - b.price);
     const infoRows = freshRows.filter(x => x.infoOnly && !x.amazon).sort((a, b) => a.price - b.price);
     const sortedRows = trackedRows;
@@ -1411,8 +1413,8 @@ function buildCard(p, alerts){
     /* No tracked price (2026-12-17): show the best recorded store price as the
        headline instead of a dash, marked «آخر ظهور» when it is a stale one.
        The badge and the buy button still only ever follow a tracked price. */
-    const anyRow = p.prices.filter(x => x.inStock !== false && x.price).sort((a, b) => a.price - b.price);
-    const headline = lowRow || anyRow[0] || p.prices.filter(x => x.price).sort((a, b) => a.price - b.price)[0] || null;
+    const anyRow = p.prices.filter(x => !x.unavailable && x.inStock !== false && x.price).sort((a, b) => a.price - b.price);
+    const headline = lowRow || anyRow[0] || p.prices.filter(x => !x.unavailable && x.price).sort((a, b) => a.price - b.price)[0] || null;
     const lowTxt = isFinite(low) ? fmt(low) : (headline ? fmt(headline.price) : "—");
     const headlineStore = lowRow ? lowRow.store
       : (headline ? headline.store + (headline.inStock === false ? " · غير متوفر" : (headline.stale ? " · آخر ظهور" : "")) : "");
@@ -1429,7 +1431,7 @@ function buildCard(p, alerts){
       return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small>' + condBadge(p) + '</span></div>';
     }).join("") + infoRows.map(r =>
       '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
-    ).join("") + p.prices.filter(x => x.amazon && x.buy).map(r =>
+    ).join("") + p.prices.filter(x => x.amazon && x.buy && !x.unavailable).map(r =>
       /* Amazon policy 2026-12-17: tracked button, no price, no badge. */
       '<div class="price-row amz-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn amz" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div>'
     ).join("");
@@ -1574,7 +1576,7 @@ function showSuggestions(q, failed){
     : '<div class="empty" style="padding:2px 0 6px">جرّب كلمة مختلفة أو شوف أقرب حاجة عندنا</div>';
   list.forEach(p => {
     const low = lowestFresh(p);
-    const trackedRows = p.prices.filter(x => !x.stale && x.inStock !== false && !x.infoOnly).sort((a, b) => a.price - b.price);
+    const trackedRows = p.prices.filter(x => !x.stale && !x.unavailable && x.inStock !== false && !x.infoOnly).sort((a, b) => a.price - b.price);
     const lowRow = trackedRows.length ? trackedRows[0] : null;
     const catLabel = (CATS.find(c => c.id === p.cat) || {label:""}).label;
     const imgHtml = p.image ? '<a href="products/' + esc(p.id) + '.html"><img class="card-img" src="' + esc(p.image) + '" alt="" loading="lazy" /></a>' : "";
@@ -3020,7 +3022,8 @@ def main():
         label = ""
         if low is not None:
             lr = next((r for r in p["retailers"]
-                       if not r.get("stale") and r.get("in_stock", True)
+                       if not r.get("stale") and not r.get("unavailable")
+                       and r.get("in_stock", True)
                        and not r.get("broken") and is_tracked(r)
                        and r["price"] == low), None)
             if lr is not None:
@@ -3096,7 +3099,8 @@ def main():
         low_buy = None
         if low is not None:
             lr = next((r for r in p["retailers"]
-                       if not r.get("stale") and r.get("in_stock", True)
+                       if not r.get("stale") and not r.get("unavailable")
+                       and r.get("in_stock", True)
                        and not r.get("broken") and is_tracked(r)
                        and r["price"] == low), None)
             if lr is not None:
@@ -3196,6 +3200,11 @@ def main():
         price_rows = []
         for r in p["retailers"]:
             label = STORE_LABELS.get(r["store"], r["store"])
+            if r.get("unavailable"):
+                price_rows.append(
+                    f'<div class="price-row"><span class="store">{html.escape(label)} '
+                    f'<span class="tag-stale">(السعر غير متاح)</span></span><span class="val">—</span></div>')
+                continue
             stale = ' <span class="tag-stale">(آخر ظهور)</span>' if r.get("stale") else ""
             oos = ' <span class="tag-stale">(غير متوفر)</span>' if r.get("in_stock") is False else ""
             if r.get("store") == "amazon":
@@ -3233,7 +3242,8 @@ def main():
             store_html = (f'<a href="{html.escape(row_buy, quote=True)}" target="_blank" rel="noopener nofollow sponsored">{html.escape(label)}</a>'
                           if row_buy else html.escape(label))
             ship = ' <span class="tag-ship">شامل الشحن لمصر</span>' if r.get("free_shipping_egypt") else ""
-            is_low = (low is not None and not r.get("stale") and r.get("in_stock", True)
+            is_low = (low is not None and not r.get("stale") and not r.get("unavailable")
+                      and r.get("in_stock", True)
                       and r["price"] == low)
             badge = '<span class="badge-lowest">أقل سعر</span>' if is_low else ""
             buy = buy_url(r)
@@ -3333,7 +3343,8 @@ def main():
             cq = cheapest[1]
             cstore = ""
             for r in cq["retailers"]:
-                if (not r.get("stale") and r.get("in_stock", True) and is_tracked(r)
+                if (not r.get("stale") and not r.get("unavailable")
+                        and r.get("in_stock", True) and is_tracked(r)
                         and r.get("price") == cheapest[0]):
                     cstore = STORE_LABELS.get(r["store"], r["store"])
                     break

@@ -117,7 +117,7 @@
   },
   "currency": "EGP",
   "notes": "المصدر الوحيد للأسعار. لا أسعار مخترعة: كل سعر من صفحة متجر أو زحف موثّق بتاريخ فحص. stale=true يعني آخر سعر مسجل قديم وليس سعرًا حيًا.",
-  "site": "https://aboyehea.github.io/ishtryemta/",
+  "site": "https://ishtryemta.com/",
   "updated": "2026-12-19",
   "version": 2
  },
@@ -1390,9 +1390,10 @@
      "last_checked": "2026-12-14",
      "old_price": 591,
      "price": 405,
-     "stale": true,
+     "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/pampers-baby-dry-diapers-60-pieces-130235562.html"
+     "url": "https://www.jumia.com.eg/ar/pampers-baby-dry-diapers-60-pieces-130235562.html",
+     "unavailable": true
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/baby-dry-diapers-size-1-new-born-2-5-kg-60-diapers/N20676311A/p/?o=b907a8629ecd8a7b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",

@@ -383,9 +383,32 @@
     }
   },
   "skip_summary": {
-    "unusable_price_records": 13,
-    "unusable_history_records": 0
+    "slice_unusable_price_records": 13,
+    "catalogue_unusable_price_records": 14,
+    "unusable_price_records_outside_slice": 1,
+    "unusable_history_records": 0,
+    "unusable_price_records": 13
   },
   "drop_count_preview": 1,
-  "notification_note": "The worker matched no subscribed device; no phone notification was delivered."
+  "notification_note": "The worker matched no subscribed device; no phone notification was delivered.",
+  "slice_unusable_price_records": 13,
+  "catalogue_unusable_price_records": 14,
+  "unusable_price_records_outside_slice": 1,
+  "unavailable_count": 1,
+  "unavailable_products": [
+    {
+      "product": "pampers-baby-dry-size-1-60",
+      "store": "jumia",
+      "reason": "redirect_category"
+    }
+  ],
+  "supplemental_checks": [
+    {
+      "product": "pampers-baby-dry-size-1-60",
+      "store": "jumia",
+      "status": "redirect_category",
+      "marked_unavailable": true,
+      "cursor_advanced": false
+    }
+  ]
 }

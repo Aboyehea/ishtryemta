@@ -12,13 +12,11 @@ check_prices.py — يفحص أسعار المتجر دوريًا ويحدّث p
      المشطوب الأكبر منه فقط (جوميا: .-old) وإلا null. JSON-LD/OG تأكيد فقط
      لو السعر المرئي مش موجود — ثبت حيًا 2026-12-14 إن JSON-LD جوميا ممكن
      يحمل سعرًا قديمًا (hp-15-fd2003ne: JSON-LD 47,147 والبيع 45,245).
-   - ممنوع كتابة أي رقم من صفحة قسم/بحث/تحويل: لو الرابط النهائي مش صفحة
-     منتج (جوميا من غير .html، نون من غير /p/، أو JSON-LD من نوع ItemList)
-     النتيجة redirect_category -> stale=true فقط، من غير لمس السعر.
+   - ممنوع كتابة أي رقم من صفحة قسم/بحث/تحويل: لو الرابط النهائي مش صفحة منتج (أو الصفحة النهائية لا تعرض سعر المنتج نفسه)، تتعلّم unavailable=true ولا تدخل في الحكم أو التنبيه. السعر القديم يفضل للتدقيق فقط.
    - مطابقة هوية المنتج (إصلاح تدقيق 2026-12-17): السعر لا يُعلَّم طازجًا
      (stale=false + last_checked) إلا لو الرابط النهائي هو صفحة نفس المنتج:
      معرّف المنتج في آخر رابط جوميا (الرقم أو mpgXXXX) لازم يطابق المطلوب،
-     وأي تحويل لصفحة قسم/بحث/منتج تاني = stale=true فقط من غير كتابة سعر
+     وأي تحويل لصفحة قسم/بحث/منتج تاني = unavailable=true من غير كتابة سعر
      ولا last_checked. السعر المرئي الرئيسي فقط (جوميا: عنصر -fs24،
      والمشطوب -lthr) — JSON-LD/OG لا يُكتب منهما سعر أبدًا (تأكيد توفر فقط).
    - رقم placeholder متكرر: نفس السعر بالضبط لخمسة منتجات مختلفة أو أكتر
@@ -142,6 +140,11 @@ def latest_history_low(history_rows):
     return None
 
 
+def count_unusable_price_records(products):
+    return sum(1 for p in products for r in p.get("retailers", [])
+               if not usable_price(r.get("price")))
+
+
 def count_unusable_history(history, product_ids):
     """Count malformed history records for products included in this run."""
     skipped = 0
@@ -202,9 +205,9 @@ def identity_matches(requested_url, final_url):
 
 def fetch_price(url):
     """Returns (status, price, old_price, in_stock).
-    status: ok | blocked | error | no_price | redirect_category
-    'ok' means the read matched the destination product page itself;
-    every other status may only mark stale, never write price/date."""
+    status: ok | blocked | error | no_price | redirect_category | unavailable_no_price
+    'ok' means a priced read matched the destination product; category redirects or
+    a matching page with no price are unavailable, never stale-low inputs."""
     headers = JUMIA_UA if "jumia." in (url or "") else UA
     req = urllib.request.Request(url, headers=headers)
     try:
@@ -228,7 +231,9 @@ def fetch_price(url):
         return ("blocked", None, None, None)
     price, old_price, in_stock = parse_price(text)
     if price is None:
-        return ("no_price", None, None, None)
+        if in_stock is False:
+            return ("ok", None, None, False)
+        return ("unavailable_no_price", None, None, None)
     return ("ok", price, old_price, in_stock)
 
 def _num(v):
@@ -324,7 +329,8 @@ def is_tracked(r):
 
 def lowest_fresh(p):
     fresh = [r.get("price") for r in p.get("retailers", [])
-             if not r.get("stale") and r.get("in_stock", True)
+             if not r.get("stale") and not r.get("unavailable")
+             and r.get("in_stock", True)
              and not r.get("broken") and is_tracked(r)
              and usable_price(r.get("price"))]
     return min(fresh) if fresh else None
@@ -339,12 +345,14 @@ def recompute_verdict(p, history):
     changed = False
     # Rule 3: stale price far below current lowest -> wait
     stale_lows = [(r.get("price"), r.get("store")) for r in p.get("retailers", [])
-                  if r.get("stale") and usable_price(r.get("price")) and r.get("store")]
+                  if r.get("stale") and not r.get("unavailable")
+                  and usable_price(r.get("price")) and r.get("store")]
     for sp, store in stale_lows:
         if sp < cur_low * 0.8:
             low_store = next((STORE_LABELS.get(r.get("store"), r.get("store"))
                               for r in p.get("retailers", [])
-                              if not r.get("stale") and usable_price(r.get("price"))
+                              if not r.get("stale") and not r.get("unavailable")
+                              and usable_price(r.get("price"))
                               and r.get("price") == cur_low and r.get("store")), "")
             new_reason = (f"فرق كبير بين آخر سعر على {STORE_LABELS.get(store, store)} ({money(sp)}) "
                           f"وسعر {low_store} الحالي ({money(cur_low)}) — راجع {STORE_LABELS.get(store, store)} قبل ما تشتري")
@@ -451,10 +459,33 @@ def main():
 
     report = {"date": TODAY, "checked": 0, "updated": 0, "blocked": 0,
               "no_price": 0, "errors": 0, "verdict_changes": 0,
-              "needs_browser_check": [], "details": []}
-    report["skipped_unusable_price_records"] = sum(
-        1 for p in data.get("products", []) for r in p.get("retailers", [])
-        if not usable_price(r.get("price")))
+              "needs_browser_check": [], "unavailable_count": 0,
+              "unavailable_products": [], "details": []}
+    report["slice_unusable_price_records"] = count_unusable_price_records(
+        data.get("products", []))
+    # Most runs pass the full catalogue as products.json. A slice runner that
+    # loads only selected products can name the untouched full catalogue here.
+    catalogue_path = os.environ.get("ISHTRYEMTA_CATALOGUE_DATA")
+    catalogue_count = report["slice_unusable_price_records"]
+    if catalogue_path:
+        if os.path.exists(catalogue_path):
+            try:
+                with open(catalogue_path, encoding="utf-8") as f:
+                    catalogue_data = json.load(f)
+                catalogue_count = count_unusable_price_records(
+                    catalogue_data.get("products", []))
+            except Exception:
+                catalogue_count = None
+                report["catalogue_count_read_failed"] = True
+        else:
+            catalogue_count = None
+            report["catalogue_count_read_failed"] = True
+    report["catalogue_unusable_price_records"] = catalogue_count
+    report["unusable_price_records_outside_slice"] = (
+        max(0, catalogue_count - report["slice_unusable_price_records"])
+        if catalogue_count is not None else None)
+    # Keep the old field as a compatibility alias for the selected slice.
+    report["skipped_unusable_price_records"] = report["slice_unusable_price_records"]
     report["skipped_unusable_history_records"] = count_unusable_history(
         history, [p.get("id") for p in data.get("products", []) if p.get("id") is not None])
     changed_ids = set()
@@ -493,14 +524,29 @@ def main():
         if (r.get("last_checked") or "") > TODAY:
             continue  # never overwrite a newer check with an older run
         detail = {"product": p["id"], "store": r["store"], "status": status}
-        if status == "ok" and in_stock is False:
+        if status in ("redirect_category", "unavailable_no_price") and r.get("store") != "amazon":
+            # Not a product-price page: keep the old value for review only.
+            r["unavailable"] = True
+            r["stale"] = False
+            detail["status"] = "unavailable"
+            detail["reason"] = status
+            report["unavailable_count"] += 1
+            report["unavailable_products"].append(
+                {"product": p["id"], "store": r.get("store"), "reason": status})
+            report["needs_browser_check"].append(f"{p['id']}:{r['store']}")
+            changed_ids.add(p["id"])
+        elif status in ("redirect_category", "unavailable_no_price") and r.get("store") == "amazon":
+            detail["status"] = "unpriced_info_only"
+        elif status == "ok" and in_stock is False:
             # Out of stock: flag it, never write a price for it.
+            r.pop("unavailable", None)
             r["in_stock"] = False
             r["stale"] = False
             r["last_checked"] = TODAY
             changed_ids.add(p["id"])
         elif status == "ok" and anomaly(r.get("price"), price):
             # >=40% jump / implausibly cheap: reject, mark stale, keep price.
+            r.pop("unavailable", None)
             detail["status"] = "anomaly_rejected"
             detail["old_price"] = r["price"]
             detail["rejected_price"] = price
@@ -508,6 +554,7 @@ def main():
             report["needs_browser_check"].append(f"{p['id']}:{r['store']}")
             changed_ids.add(p["id"])
         elif status == "ok":
+            r.pop("unavailable", None)
             if price != r["price"]:
                 detail["old_price"] = r["price"]
                 detail["new_price"] = price
@@ -522,11 +569,11 @@ def main():
             if in_stock is not None:
                 r["in_stock"] = in_stock
             changed_ids.add(p["id"])
-        elif status in ("blocked", "no_price", "redirect_category", "error",
-                        "placeholder_repeat"):
-            # Failed read: stale=true only — price and last_checked untouched,
-            # so the old number never poses as a current price.
-            r["stale"] = True
+        elif status in ("blocked", "no_price", "error", "placeholder_repeat"):
+            # Transient failure leaves the old price stale; a known unavailable
+            # row keeps that stronger status until a valid product read.
+            if not r.get("unavailable"):
+                r["stale"] = True
             changed_ids.add(p["id"])
             if status == "blocked":
                 report["blocked"] += 1
