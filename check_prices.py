@@ -55,7 +55,7 @@ check_prices.py — يفحص أسعار المتجر دوريًا ويحدّث p
 4. غير كده: الحكم والسبب يفضلان كما هما.
 الاستخدام: python3 check_prices.py [--no-build]
 """
-import json, os, re, subprocess, sys, urllib.request, urllib.error
+import json, math, os, re, subprocess, sys, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 
@@ -77,6 +77,41 @@ BLOCK_MARKERS = ("captcha", "just a moment", "access denied", "attention require
 
 def fmt(n):
     return f"{n:,}".replace(",", ",")
+
+
+def usable_price(value):
+    """True only for a positive, finite numeric price."""
+    if not isinstance(value, (int, float)) or isinstance(value, bool):
+        return False
+    try:
+        return math.isfinite(float(value)) and value > 0
+    except (OverflowError, TypeError, ValueError):
+        return False
+
+
+def latest_history_low(history_rows):
+    """Return the newest usable historical low, skipping malformed entries."""
+    if not isinstance(history_rows, list):
+        return None
+    for row in reversed(history_rows):
+        if isinstance(row, dict) and usable_price(row.get("lowest")):
+            return row["lowest"]
+    return None
+
+
+def count_unusable_history(history, product_ids):
+    """Count malformed history records for products included in this run."""
+    skipped = 0
+    for product_id in product_ids:
+        if product_id not in history:
+            continue
+        rows = history[product_id]
+        if not isinstance(rows, list):
+            skipped += 1
+            continue
+        skipped += sum(1 for row in rows
+                       if not isinstance(row, dict) or not usable_price(row.get("lowest")))
+    return skipped
 
 STORE_LABELS = {"jumia": "جوميا", "amazon": "أمازون", "noon": "نون",
                 "raneen": "رنين", "aliexpress": "علي إكسبريس"}
@@ -245,25 +280,29 @@ def is_tracked(r):
     return False  # raneen/sharafdg/carrefour: info-only, never the lowest
 
 def lowest_fresh(p):
-    fresh = [r["price"] for r in p["retailers"]
+    fresh = [r.get("price") for r in p.get("retailers", [])
              if not r.get("stale") and r.get("in_stock", True)
-             and not r.get("broken") and is_tracked(r)]
+             and not r.get("broken") and is_tracked(r)
+             and usable_price(r.get("price"))]
     return min(fresh) if fresh else None
 
 def recompute_verdict(p, history):
     """Apply the documented rules. Returns True if verdict/reason changed."""
     hist = history.get(p["id"], [])
-    prev_low = hist[-1]["lowest"] if hist else None
+    prev_low = latest_history_low(hist)
     cur_low = lowest_fresh(p)
     if cur_low is None:
         return False
     changed = False
     # Rule 3: stale price far below current lowest -> wait
-    stale_lows = [(r["price"], r["store"]) for r in p["retailers"] if r.get("stale")]
+    stale_lows = [(r.get("price"), r.get("store")) for r in p.get("retailers", [])
+                  if r.get("stale") and usable_price(r.get("price")) and r.get("store")]
     for sp, store in stale_lows:
         if sp < cur_low * 0.8:
-            low_store = next((STORE_LABELS.get(r["store"], r["store"]) for r in p["retailers"]
-                              if not r.get("stale") and r["price"] == cur_low), "")
+            low_store = next((STORE_LABELS.get(r.get("store"), r.get("store"))
+                              for r in p.get("retailers", [])
+                              if not r.get("stale") and usable_price(r.get("price"))
+                              and r.get("price") == cur_low and r.get("store")), "")
             new_reason = (f"فرق كبير بين آخر سعر على {STORE_LABELS.get(store, store)} ({fmt(sp)}) "
                           f"وسعر {low_store} الحالي ({fmt(cur_low)}) — راجع {STORE_LABELS.get(store, store)} قبل ما تشتري")
             if p["verdict"] != "wait" or p["verdict_reason"] != new_reason:
@@ -358,6 +397,11 @@ def main():
     report = {"date": TODAY, "checked": 0, "updated": 0, "blocked": 0,
               "no_price": 0, "errors": 0, "verdict_changes": 0,
               "needs_browser_check": [], "details": []}
+    report["skipped_unusable_price_records"] = sum(
+        1 for p in data.get("products", []) for r in p.get("retailers", [])
+        if not usable_price(r.get("price")))
+    report["skipped_unusable_history_records"] = count_unusable_history(
+        history, [p.get("id") for p in data.get("products", []) if p.get("id") is not None])
     changed_ids = set()
 
     # Fetch all retailer URLs in parallel (8 workers), then apply results in order.
@@ -444,9 +488,17 @@ def main():
         cur_low = lowest_fresh(p)
         if cur_low is None:
             continue
-        hist = history.setdefault(p["id"], [])
-        if not hist or hist[-1]["lowest"] != cur_low:
-            prev_low = hist[-1]["lowest"] if hist else None
+        if p["id"] not in history:
+            hist = []
+            history[p["id"]] = hist
+        else:
+            hist = history[p["id"]]
+            if not isinstance(hist, list):
+                continue  # malformed history container: counted above, never overwrite it
+        prev_low = latest_history_low(hist)
+        last_entry_valid = bool(hist and isinstance(hist[-1], dict)
+                                and usable_price(hist[-1].get("lowest")))
+        if cur_low is not None and (not last_entry_valid or hist[-1]["lowest"] != cur_low):
             hist.append({"date": TODAY, "lowest": cur_low})
             if prev_low is not None and cur_low < prev_low:
                 dropped.append((p, prev_low, cur_low))
