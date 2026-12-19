@@ -229,5 +229,19 @@
   "price": 8950,
   "read_at": "2026-12-19T23:26:00+02:00",
   "url": "https://www.noon.com/egypt-en/x5c-plus-4g-dual-sim-4gb-ram-128gb-midnight-black-middle-east-version/N70221570V/p/"
+ },
+ {
+  "productId": "honor-play-20a-4g-4gb-128gb-blue",
+  "store": "noon",
+  "price": 9666,
+  "read_at": "2026-12-19T23:34:00+02:00",
+  "url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-128gb-light-blue-middle-east-version/N70433721V/p/"
+ },
+ {
+  "productId": "honor-x9d-5g-12gb-256gb-gold",
+  "store": "noon",
+  "price": 24918.9,
+  "read_at": "2026-12-19T23:35:00+02:00",
+  "url": "https://www.noon.com/egypt-en/x9d-5g-dual-sim-12gb-ram-256gb-sunrise-gold-middle-east-version/N70245191V/p/"
  }
 ]
