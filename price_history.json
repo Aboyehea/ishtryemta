@@ -2590,7 +2590,7 @@
   },
   {
    "date": "2026-12-19",
-   "lowest": 855
+   "lowest": 798.75
   }
  ],
  "anker-soundcore-r60i-nc": [
@@ -3517,6 +3517,10 @@
   {
    "date": "2026-12-18",
    "lowest": 31999
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 30499
   }
  ],
  "asus-vivobook-15-x1504va-bq4615w": [
@@ -3555,6 +3559,10 @@
   {
    "date": "2026-12-18",
    "lowest": 34349
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 33499
   }
  ],
  "asus-vivobook-16-x1607qa-snapdragon-x-16gb-1tb": [
@@ -3932,7 +3940,7 @@
   },
   {
    "date": "2026-12-19",
-   "lowest": 4700
+   "lowest": 3989
   }
  ],
  "black-decker-airfryer-saf80w-b5-8l": [
@@ -9431,6 +9439,10 @@
   {
    "date": "2026-12-18",
    "lowest": 13099
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 12998
   }
  ],
  "haier-43inch-h43k75ffx-fhd": [
@@ -12334,7 +12346,7 @@
   },
   {
    "date": "2026-12-19",
-   "lowest": 20500
+   "lowest": 20444
   }
  ],
  "infinix-note-60": [
@@ -13439,6 +13451,10 @@
   {
    "date": "2026-12-18",
    "lowest": 1999
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 1850
   }
  ],
  "johnsons-baby-oil-200ml": [
@@ -15459,6 +15475,10 @@
   {
    "date": "2026-12-18",
    "lowest": 1990
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 1829.74
   }
  ],
  "loreal-hyaluron-expert-serum-30ml": [
@@ -16357,6 +16377,10 @@
   {
    "date": "2026-12-18",
    "lowest": 3949.1
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 3924.8
   }
  ],
  "microwave-20-l-1200-w-mw20-ja11a-black": [
@@ -20230,7 +20254,7 @@
   },
   {
    "date": "2026-12-19",
-   "lowest": 17499.95
+   "lowest": 14938
   }
  ],
  "realme-c75x": [
@@ -21412,6 +21436,10 @@
   },
   {
    "date": "2026-12-18",
+   "lowest": 18650
+  },
+  {
+   "date": "2026-12-19",
    "lowest": 18650
   }
  ],
@@ -22935,6 +22963,10 @@
   {
    "date": "2026-12-18",
    "lowest": 15299
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 15050
   }
  ],
  "samsung-z-flip7-shockproof-case": [
@@ -23653,6 +23685,10 @@
   {
    "date": "2026-12-18",
    "lowest": 3949
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 3870
   }
  ],
  "sony-playstation-5-slim-digital": [
