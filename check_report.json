@@ -517,5 +517,30 @@
     "elapsed_limit_seconds": 120,
     "request_counts_per_store": "unknown",
     "notify_called": false
+  },
+  "manual_data_corrections": {
+    "galaxy-a17": {
+      "store": "jumia",
+      "live_read_status": "ok",
+      "price_before": 17935,
+      "price_after": 17355,
+      "old_price_before": 19999,
+      "old_price_after": 30000,
+      "live_in_stock": true,
+      "history_row_added": false,
+      "product_low_remains": 16699,
+      "notification_sent": false
+    },
+    "old_price_cleanup": {
+      "rule": "credible only if price < old_price <= 2.5 * price and it is not a rounded placeholder (old_price >= 100000, divisible by 10000, and >= 1.8 * price)",
+      "nulled_count": 4,
+      "remaining_rows_failing_rule": 0,
+      "products": [
+        "diala-eau-de-perfume-alrehab-50ml",
+        "loreal-paris-elvive-glycolic-gloss-shampoo-for",
+        "eva-hair-clinic-gold-argan-hair-shampoo-230-ml",
+        "loreal-paris-elvive-glycolic-gloss-shampoo-for-2"
+      ]
+    }
   }
 }
