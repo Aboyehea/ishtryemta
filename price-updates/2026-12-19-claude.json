@@ -243,5 +243,33 @@
   "price": 24918.9,
   "read_at": "2026-12-19T23:35:00+02:00",
   "url": "https://www.noon.com/egypt-en/x9d-5g-dual-sim-12gb-ram-256gb-sunrise-gold-middle-east-version/N70245191V/p/"
+ },
+ {
+  "productId": "honor-x9e-pro-5g-8gb-256gb-black",
+  "store": "noon",
+  "price": 27101.75,
+  "read_at": "2026-12-19T23:41:00+02:00",
+  "url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8gb-ram-256gb-midnight-black-with-free-honor-earbuds-e6i-color-of-gift-may-vary-middle-east-version/N72566365V/p/"
+ },
+ {
+  "productId": "honor-600-5g-12gb-256gb-white",
+  "store": "noon",
+  "price": 34631.35,
+  "read_at": "2026-12-19T23:42:00+02:00",
+  "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-12gb-ram-256gb-golden-white-middle-east-version/N70350066V/p/"
+ },
+ {
+  "productId": "hp-15-fd1062ne-core-ultra-7-155h-8gb-512gb",
+  "store": "noon",
+  "price": 41359.06,
+  "read_at": "2026-12-19T23:43:00+02:00",
+  "url": "https://www.noon.com/egypt-en/hp-15-fd1062ne-laptop-intel-core-ultra-7-155h-processor-15-6-inch-fhd-display-512-gb-ssd-8-gb-ram-ddr5-intel-arc-graphics-dos-natural-silver-d41p1ea-silver/N70431673V/p/"
+ },
+ {
+  "productId": "hp-victus-15-fa2013dx-core-i5-13420h-8gb-512gb-2",
+  "store": "noon",
+  "price": 55980,
+  "read_at": "2026-12-19T23:41:00+02:00",
+  "url": "https://www.noon.com/egypt-en/upgraded-version-victus-15-fa2013dx-gaming-laptop-15-6-fhd-144hz-display-intel-core-i5-13420h-8gb-ram-512gb-ssd-geforce-rtx-3050-6gb-gpu-keyboard-windows-11-home-english-mica-silver/N70190800V/p/"
  }
 ]
