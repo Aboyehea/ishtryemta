@@ -20588,7 +20588,7 @@
     {
      "affiliate_url": "https://jmia.io/LF2lfCp",
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-19",
      "old_price": 4500,
      "price": 3100,
      "stale": false,
@@ -20599,7 +20599,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/gtwatch-5-pro-smartwatch-amoled-display-multi-gnss-bluetooth-calling-5atm-swim-proof-silver-silver/N70385886V/p/?o=c139865db50f0edc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-19",
      "old_price": null,
      "price": 3306,
      "stale": false,
@@ -20613,7 +20613,7 @@
   },
   {
    "category": "watches",
-   "drop": false,
+   "drop": true,
    "id": "ae-smartwatch-health-92",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sedbd1612c31e490198ffa9fc79ef7564v.jpg",
    "last_checked": "2026-12-14",
@@ -20625,20 +20625,21 @@
      "delivery": "17-23 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 92.69,
-     "stale": true,
+     "last_checked": "2026-12-19",
+     "price": 90.84,
+     "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005012011173209.html"
+     "url": "https://www.aliexpress.com/item/1005012011173209.html",
+     "old_price": null
     }
    ],
    "spec": "شاشة 2.0 بوصة AMOLED لمس كامل • دقة 302×385 • بطارية +450mAh • بلوتوث 5.3 • موديل ET571",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 92.69 لـ 90.84 — وفّرت 1.85 جنيه"
   },
   {
    "category": "watches",
-   "drop": false,
+   "drop": true,
    "id": "ae-smartwatch-series10-2026",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S666cbd99298e4fba8e63e56cb17fa8a3I.jpg",
    "last_checked": "2026-12-14",
@@ -20650,20 +20651,21 @@
      "delivery": "18-25 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 998.97,
-     "stale": true,
+     "last_checked": "2026-12-19",
+     "price": 991.62,
+     "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005012238682780.html"
+     "url": "https://www.aliexpress.com/item/1005012238682780.html",
+     "old_price": null
     }
    ],
    "spec": "شاشة 1.83 بوصة • GPS • بلوتوث 5.0 • بطارية 300-450mAh • مقاومة مياه IP68",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 998.97 لـ 991.62 — وفّرت 7.35 جنيه"
   },
   {
    "category": "audio",
-   "drop": false,
+   "drop": true,
    "id": "ae-bt-speaker-ball",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S924125dd30fe402da12e00f127e12f1fG.jpg",
    "last_checked": "2026-12-14",
@@ -20675,20 +20677,21 @@
      "delivery": "6 فبراير",
      "free_shipping_egypt": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 312.14,
-     "stale": true,
+     "last_checked": "2026-12-19",
+     "price": 308.96,
+     "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005012727198344.html"
+     "url": "https://www.aliexpress.com/item/1005012727198344.html",
+     "old_price": null
     }
    ],
    "spec": "صوت 360 درجة • تصميم كروي • قماش شبكي • بلوتوث لاسلكي • USB",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 312.14 لـ 308.96 — وفّرت 3.18 جنيه"
   },
   {
    "category": "gaming",
-   "drop": false,
+   "drop": true,
    "id": "ae-logitech-g102",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S158b0a1baa724ac38151a8d7216694c0x.jpg",
    "last_checked": "2026-12-14",
@@ -20700,21 +20703,21 @@
      "delivery": "20 ديسمبر - 2 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "old_price": 2835.03,
-     "price": 1148.43,
-     "stale": true,
+     "last_checked": "2026-12-19",
+     "old_price": 2817.8,
+     "price": 1140.17,
+     "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005006678070473.html"
     }
    ],
    "spec": "تسارع 30G • سرعة 300 IPS • لليدين الاتنين • ماوس سلكي بإضاءة قابلة للتخصيص",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,148.43 لـ 1,140.17 — وفّرت 8.26 جنيه"
   },
   {
    "category": "gaming",
-   "drop": false,
+   "drop": true,
    "id": "ae-ajazz-nk61",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S469bc0d89a2a4555bcdfb41a43c7140a1.jpg",
    "last_checked": "2026-12-14",
@@ -20726,17 +20729,17 @@
      "delivery": "16-21 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "old_price": 4211.74,
-     "price": 1836.79,
-     "stale": true,
+     "last_checked": "2026-12-19",
+     "old_price": 4186.14,
+     "price": 1824.34,
+     "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005009916209766.html"
     }
    ],
    "spec": "مفاتيح قابلة للتبديل Hot-swappable • إضاءة RGB • 61 زر • كيبورد ميكانيكي سلكي",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,836.79 لـ 1,824.34 — وفّرت 12.45 جنيه"
   },
   {
    "category": "phones",
