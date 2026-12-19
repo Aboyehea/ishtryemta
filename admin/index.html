@@ -499,6 +499,13 @@ tr.clickable:hover{background:#f4f8ff}
       return;
     }
     var r = t.ranges || {};
+    var fp = (state.data || {}).firstParty || null;
+    var srcRows = (fp && fp.sources && fp.sources.length)
+      ? fp.sources.map(function (x) { return { name: x.name, sessions: x.n }; })
+      : t.sources;
+    var campRows = (fp && fp.campaigns && fp.campaigns.length)
+      ? fp.campaigns.map(function (x) { return { path: x.name, views: x.n, users: 0 }; })
+      : t.campaigns;
     var html = '<div class="grid">' +
       card("النهاردة", nf((r.today || {}).users), "زائر · " + nf((r.today || {}).views) + " مشاهدة") +
       card("٧ أيام", nf((r.d7 || {}).users), "زائر") +
@@ -508,15 +515,18 @@ tr.clickable:hover{background:#f4f8ff}
     if (t.source === "cloudflare") {
       html += '<p class="muted small">مشاهدات الصفحات والزوار من Cloudflare. المصادر والأجهزة من عداد Cloudflare اللي اتشغّل النهاردة، فبتظهر بعد أول زيارات.</p>';
     }
-    if (t.sources && t.sources.length) {
-      html += '<h2 class="section-title">من فين بيجو</h2>' + barTable(t.sources, "المصدر", "زيارة", "sessions");
+    if (srcRows && srcRows.length) {
+      html += '<h2 class="section-title">من فين بيجو</h2>' + barTable(srcRows, "المصدر", "زيارة", "sessions");
+      if (fp && fp.hits) {
+        html += '<p class="muted small">من عداد الموقع نفسه: ' + nf(fp.hits) + ' زيارة في آخر ' + nf(fp.window_days) + ' أيام. بيسجل مصدر الزيارة والوسوم بس، ومفيش أي حاجة تعرّف الشخص.</p>';
+      }
     }
     if (t.devices && t.devices.length) {
       html += '<h2 class="section-title">الأجهزة</h2>' + barTable(t.devices, "الجهاز", "زيارة", "sessions");
     }
-    if (t.campaigns && t.campaigns.length) {
+    if (campRows && campRows.length) {
       html += '<h2 class="section-title">لينكات الحملات</h2><div class="table-wrap"><table><thead><tr><th>اللينك</th><th>مشاهدات</th></tr></thead><tbody>';
-      t.campaigns.forEach(function (c) {
+      campRows.forEach(function (c) {
         html += "<tr><td style='direction:ltr;word-break:break-all'>" + esc(c.path) + "</td><td class='num'>" + nf(c.views) + "</td></tr>";
       });
       html += "</tbody></table></div>";
