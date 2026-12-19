@@ -241,8 +241,11 @@ tr.clickable:hover{background:#f4f8ff}
 
       <!-- PARTNERS -->
       <section class="panel" id="panel-partners">
-        <h2 class="section-title">الشركاء</h2>
-        <p class="section-sub">كل شريك وعدد الزيارات والضغطات اللي جابها من لينك <code>?ref=</code>.</p>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+          <h2 class="section-title" style="margin:0">الشركاء</h2>
+          <button class="btn ghost" id="partners-refresh" type="button">تحديث</button>
+        </div>
+        <p class="section-sub">الطلبات المستنية، ولينك كل شريك جاهز للنسخ، وأرقامه من بوابة الشركاء.</p>
         <div id="partners-body"></div>
       </section>
 
@@ -363,6 +366,7 @@ tr.clickable:hover{background:#f4f8ff}
     Array.prototype.forEach.call(document.querySelectorAll("section.panel"), function (p) {
       p.classList.toggle("active", p.id === "panel-" + name);
     });
+    if (name === "partners") renderPartners();
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
   Array.prototype.forEach.call(tabs, function (b) {
@@ -768,66 +772,149 @@ tr.clickable:hover{background:#f4f8ff}
   }
 
   /* ---------------- partners ---------------- */
+  var PA_API = "https://ishtryemta-partners.ishtryemta.workers.dev";
+  var PA_KEY = "pa_token";
+  var paPending = [];
+
+  function paToken() { try { return localStorage.getItem(PA_KEY) || ""; } catch (e) { return ""; } }
+
+  function paApi(path, body) {
+    var opt = { method: body ? "POST" : "GET", headers: { "Authorization": "Bearer " + paToken() } };
+    if (body) { opt.headers["Content-Type"] = "application/json"; opt.body = JSON.stringify(body); }
+    return fetch(PA_API + path, opt).then(function (r) {
+      return r.json().catch(function () { return { ok: false }; }).then(function (j) { j._status = r.status; return j; });
+    });
+  }
+
+  function paGate(why) {
+    return '<div class="notice"><b>' + esc(why) + "</b>" +
+      "الشركاء بيتفتحوا بجلسة صفحة الشركاء. سجّل دخول هناك مرة واحدة، وارجع للتاب ده واضغط «تحديث»." +
+      '<a class="btn" style="margin-top:12px;display:inline-block" href="/partner-admin.html" target="_blank" rel="noopener">افتح صفحة الشركاء وسجّل دخول</a></div>';
+  }
+
+  function paDate(ts) {
+    if (!ts) return "";
+    try { return new Date(ts * 1000).toLocaleDateString("ar-EG"); } catch (e) { return ""; }
+  }
+
   function copyBtn(text) {
     return '<button class="btn ghost copy" type="button" data-copy="' + esc(text) + '">نسخ</button>';
   }
 
-  function renderPartners() {
-    var t = (state.data || {}).traffic || {};
-    var html = "";
-    if (t.connected && t.events && t.events.length) {
-      var visits = 0, clicks = 0;
-      t.events.forEach(function (e) {
-        if (e.name === "ref_visit") visits += e.count;
-        if (e.name === "ref_outbound") clicks += e.count;
-      });
-      html += '<div class="grid">' + card("زيارات من لينك شريك (٣٠ يوم)", nf(visits), "فتح الموقع من ?ref=") + card("ضغطات شراء من لينك شريك", nf(clicks), "٣٠ يوم") + "</div>";
-    } else {
-      html += '<div class="notice"><b>أرقام الزيارات والضغطات لسه مش موصولة</b>' +
-        'بتتجمع في Google Analytics من <code>ref_visit</code> و<code>ref_outbound</code>، ومحتاجة إذن قراءة واحد عشان تظهر هنا.</div>';
-    }
-    html += '<h2 class="section-title">الشركاء</h2><div id="partner-list" class="muted small">بنجيب القائمة…</div>';
-    html += '<div class="card" style="margin-top:14px"><p class="k">حد عايز يبقى شريك؟</p>' +
-      '<p class="small muted" style="margin:6px 0 0">مفيش صفحة تسجيل للشركاء على الموقع لحد دلوقتي. الطريقة الحالية: هو يبعتلك، وانت تضيفه في <code>partners.json</code> بالاسم والـ slug ونسبة مشاركته، وبعد كده لينكه الكامل يظهر هنا جاهز للنسخ.</p></div>';
-    $("partners-body").innerHTML = html;
-
-    Promise.all([
-      fetch("/partners.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).catch(function () { return null; }),
-      fetch("/affiliate-data.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).catch(function () { return null; })
-    ]).then(function (res) {
-      var p = res[0] || {}, aff = res[1] || {};
-      var list = p.partners || [];
-      var commission = (aff.totals && aff.totals.commission_egp_total) || 0;
-      var el = $("partner-list");
-      if (!el) return;
-      if (!list.length) {
-        el.innerHTML = '<div class="card"><p class="k">مفيش شركاء مسجّلين لحد دلوقتي</p>' +
-          '<p class="small muted" style="margin:6px 0 0">أول ما تضيف شريك، هتلاقي هنا لينكه الكامل جاهز للنسخ، وأرقامه، والمستحق له.</p></div>';
-        return;
-      }
-      var h = '<div class="table-wrap"><table><thead><tr><th>الشريك</th><th>لينك المشاركة</th><th>الزيارات / الضغطات</th><th>المستحق</th><th>صفحته</th></tr></thead><tbody>';
-      list.forEach(function (p2) {
-        var refUrl = "https://ishtryemta.com/?ref=" + encodeURIComponent(p2.slug);
-        var due = (p2.share_pct != null && commission) ? (commission * p2.share_pct / 100) : null;
-        h += "<tr><td><b>" + esc(p2.name || p2.slug) + '</b><div class="small muted">' + esc(p2.slug) + "</div></td>" +
-          '<td><div class="small" style="direction:ltr;word-break:break-all"><a href="' + esc(refUrl) + '" target="_blank" rel="noopener">' + esc(refUrl) + "</a></div>" + copyBtn(refUrl) + "</td>" +
-          '<td class="num">— <span class="small muted">لسه</span></td>' +
-          '<td class="num">' + (due != null ? money(due) : (p2.share_pct != null ? esc(p2.share_pct) + "% من العمولة" : "—")) + "</td>" +
-          '<td><a href="/partners.html" target="_blank" rel="noopener">افتح صفحة الشركاء</a></td></tr>';
-      });
-      h += "</tbody></table></div>";
-      h += '<p class="small muted" style="margin-top:10px">صفحة الشركاء بتتفتح بمفتاح واحد دلوقتي، مش مفتاح لكل شريك. عشان تبقى صفحة خاصة لكل شريك، لازم يتعمل لكل واحد مفتاح لوحده.</p>';
-      el.innerHTML = h;
-      Array.prototype.forEach.call(document.querySelectorAll(".copy"), function (b) {
-        b.addEventListener("click", function () {
-          var v = b.getAttribute("data-copy");
-          var done = function () { b.textContent = "اتنسخ ✓"; setTimeout(function () { b.textContent = "نسخ"; }, 1500); };
-          if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(v).then(done, done); }
-          else { done(); }
-        });
+  function wireCopy() {
+    Array.prototype.forEach.call(document.querySelectorAll("#partners-body .copy"), function (b) {
+      b.addEventListener("click", function () {
+        var v = b.getAttribute("data-copy");
+        var done = function () { b.textContent = "اتنسخ ✓"; setTimeout(function () { b.textContent = "نسخ"; }, 1500); };
+        if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(v).then(done, done); }
+        else { done(); }
       });
     });
   }
+
+  function renderPartners() {
+    var box = $("partners-body");
+    if (!box) return;
+    if (!paToken()) { box.innerHTML = paGate("محتاج تسجيل دخول لصفحة الشركاء"); return; }
+    box.innerHTML = '<p class="muted small">بنجيب بيانات الشركاء…</p>';
+    Promise.all([paApi("/a/pending"), paApi("/a/partners")]).then(function (res) {
+      var pend = res[0] || {}, parts = res[1] || {};
+      if (pend._status === 401 || parts._status === 401 || !parts.ok) {
+        box.innerHTML = paGate("جلسة الشركاء خلصت أو مرفوضة (بتفضل ١٢ ساعة)");
+        return;
+      }
+      paPending = pend.pending || [];
+      var h = "";
+
+      h += '<div class="card"><p class="k">طلبات مستنية (' + nf(paPending.length) + ")</p>";
+      if (!paPending.length) {
+        h += '<p class="small muted" style="margin:6px 0 0">مفيش طلبات مستنية دلوقتي.</p>';
+      } else {
+        h += '<div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>الطلب</th><th>نسبته من عمولتنا</th><th>القرار</th></tr></thead><tbody>';
+        paPending.forEach(function (p, i) {
+          h += "<tr><td><b>" + esc(p.name || "(بدون اسم)") + "</b>" +
+            '<div class="small muted">' + esc(p.email) + (p.created_at ? " • " + esc(paDate(p.created_at)) : "") + "</div></td>" +
+            '<td><div style="display:flex;gap:8px;align-items:center">' +
+            '<input id="pa-pct-' + i + '" type="number" min="0.1" max="50" step="0.1" value="2" style="width:92px;padding:10px;border:2px solid var(--line);border-radius:12px;font:inherit">' +
+            '<span class="small muted">%</span></div>' +
+            '<div class="small muted" style="margin-top:4px">من عمولتنا احنا، مش من سعر المنتج</div></td>' +
+            '<td style="white-space:nowrap"><button class="btn small" type="button" data-pa-ok="' + i + '">وافق</button> ' +
+            '<button class="btn small ghost" type="button" data-pa-no="' + i + '">ارفض</button></td></tr>';
+        });
+        h += "</tbody></table></div>";
+      }
+      h += "</div>";
+
+      var ps = parts.partners || [];
+      h += '<h2 class="section-title" style="margin-top:20px">الشركاء (' + nf(ps.length) + ")</h2>";
+      if (!ps.length) {
+        h += '<div class="card"><p class="k">مفيش شركاء مفعّلين لسه</p><p class="small muted" style="margin:6px 0 0">أول ما توافق على طلب، هيظهر هنا بلينكه وأرقامه.</p></div>';
+      } else {
+        h += '<div class="table-wrap"><table><thead><tr><th>الشريك</th><th>الحالة</th><th>لينكه</th><th>زيارات / أشخاص / نقرات</th><th>طلبات</th><th>مبيعات</th><th>عمولتنا</th><th>نسبته</th><th>مستحق له</th></tr></thead><tbody>';
+        ps.forEach(function (p) {
+          var m = p.money || {}, tr = p.traffic || {};
+          var link = p.link || ("https://ishtryemta.com/?ref=" + encodeURIComponent(p.slug || ""));
+          var pill = p.status === "active" ? '<span class="pill ok">مفعّل</span>' : p.status === "pending" ? '<span class="pill warn">مستني</span>' : '<span class="pill neutral">مرفوض</span>';
+          h += "<tr><td><b>" + esc(p.name || p.slug || "—") + '</b><div class="small muted">' + esc(p.email || "") + "</div></td>" +
+            "<td>" + pill + "</td>" +
+            '<td><div class="small" style="direction:ltr;word-break:break-all"><a href="' + esc(link) + '" target="_blank" rel="noopener">' + esc(link) + "</a></div>" + copyBtn(link) + "</td>" +
+            '<td class="num">' + nf(tr.visits || 0) + " / " + nf(tr.people || 0) + " / " + nf(tr.clicks || 0) + "</td>" +
+            '<td class="num">' + nf(m.orders || 0) + "</td>" +
+            '<td class="num">' + (m.reported ? money(m.sale_value) : '<span class="small muted">لسه</span>') + "</td>" +
+            '<td class="num">' + (m.reported ? money(m.commission_egp) : "—") + "</td>" +
+            '<td class="num">' + (m.share_pct == null ? "—" : nf(m.share_pct) + "%") + "</td>" +
+            '<td class="num">' + (m.reported ? money(m.due_egp) : '<span class="small muted">لسه</span>') + "</td></tr>";
+        });
+        h += "</tbody></table></div>";
+        h += '<p class="small muted" style="margin-top:10px">مستحق الشريك = عمولتنا من المتجر × نسبته. الأرقام بتتكتب من داشبوردات نون وجوميا في صفحة الشركاء، والشريك ما بيشوفش عمولتنا ولا نسبته.</p>';
+      }
+      h += '<p class="small muted" style="margin-top:14px">إبلاغ أرقام الشهر وأي تفاصيل تانية من <a href="/partner-admin.html" target="_blank" rel="noopener">صفحة الشركاء</a>.</p>';
+
+      box.innerHTML = h;
+      wireCopy();
+      wirePending();
+    }).catch(function () {
+      box.innerHTML = paGate("مش قادر أوصل لبوابة الشركاء");
+    });
+  }
+
+  function wirePending() {
+    Array.prototype.forEach.call(document.querySelectorAll("#partners-body [data-pa-ok]"), function (b) {
+      b.addEventListener("click", function () {
+        var i = Number(b.getAttribute("data-pa-ok"));
+        var p = paPending[i];
+        if (!p) return;
+        var inp = $("pa-pct-" + i);
+        var pct = inp ? Number(inp.value) : 2;
+        if (!(pct > 0 && pct <= 50)) { toast("اكتب نسبة بين 0.1 و 50"); return; }
+        b.disabled = true;
+        paApi("/a/approve", { email: p.email, share_pct: pct }).then(function (r) {
+          b.disabled = false;
+          if (!r.ok) { toast(r.message || "الموافقة ماحصلتش"); return; }
+          toast("اتوافق على " + (p.name || p.email));
+          renderPartners();
+        }).catch(function () { b.disabled = false; toast("مشكلة في الاتصال"); });
+      });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("#partners-body [data-pa-no]"), function (b) {
+      b.addEventListener("click", function () {
+        var i = Number(b.getAttribute("data-pa-no"));
+        var p = paPending[i];
+        if (!p) return;
+        if (!confirm("ترفض طلب " + (p.name || p.email) + "؟")) return;
+        b.disabled = true;
+        paApi("/a/reject", { email: p.email }).then(function (r) {
+          b.disabled = false;
+          if (!r.ok) { toast(r.message || "الرفض ماحصلش"); return; }
+          toast("اترفض طلب " + (p.name || p.email));
+          renderPartners();
+        }).catch(function () { b.disabled = false; toast("مشكلة في الاتصال"); });
+      });
+    });
+  }
+
+  var paRefreshBtn = $("partners-refresh");
+  if (paRefreshBtn) paRefreshBtn.addEventListener("click", function () { renderPartners(); });
 
   /* ---------------- seo ---------------- */
   function renderSeo() {
