@@ -607,7 +607,7 @@ async function searchJumia(q, debug, deepMap) {
     return r;
   }).filter((r) => r.buyUrl && r.buyUrl.includes('jmia.io'));
   const out = { store: 'jumia', ok: true, status: 200, attempts: res.attempts, searchUrl: url, results: tracked.slice(0, 12) };
-  if (debug) out.diag = { html_len: res.html.length, cards: (res.html.match(/<article class="prd/g) || []).length, parsed: items.length, tracked: tracked.length, deep_map: deepMap ? Object.keys(deepMap).length : Object.keys(JUMIA_DEEP).length };
+  if (debug) out.diag = { html_len: res.html.length, cards: (res.html.match(/<article class="prd/g) || []).length, parsed: items.length, tracked: tracked.length, deep_map: deepMap ? Object.keys(deepMap).length : Object.keys(JUMIA_DEEP).length, challenge: /just a moment|captcha|verify you are human|cf_chl|attention required/i.test(res.html) };
   return out;
 }
 
@@ -1846,11 +1846,90 @@ async function jumiaCached(env, nq) {
   if (!env || !env.PUSH_SUBS) return null;
   try { return await env.PUSH_SUBS.get('scj:' + String(nq).slice(0, 100), 'json'); } catch { return null; }
 }
-async function jumiaPut(env, nq, results) {
-  if (!env || !env.PUSH_SUBS || !results || !results.length) return;
+async function jumiaPut(env, nq, results, meta) {
+  if (!env || !env.PUSH_SUBS) return;
   try {
-    await env.PUSH_SUBS.put('scj:' + String(nq).slice(0, 100), JSON.stringify({ at: new Date().toISOString(), results }), { expirationTtl: JUMIA_STORE_TTL });
+    const row = { at: new Date().toISOString(), results: results || [] };
+    if (meta) {
+      /* Cards Jumia showed, how many carried a tracked link, and how many did
+         not. The ratio decides how much of the Jumia side is actually ours. */
+      row.cards = meta.cards || 0;
+      row.tracked = meta.tracked || 0;
+      row.untracked = meta.untracked || 0;
+    }
+    await env.PUSH_SUBS.put('scj:' + String(nq).slice(0, 100), JSON.stringify(row), { expirationTtl: JUMIA_STORE_TTL });
   } catch { /* a cache write must never break a search */ }
+}
+/* JUMIA WARM PASS (2026-12-19): the worker can reach Jumia directly, so the
+   cron fills the Jumia side itself and the browser runner keeps its scarce
+   slots for Noon. Top two tiers only, Jumia side only - this pass never reads
+   or writes a noonwarm: entry. Six keys a tick is about 0.6 requests a
+   minute and 864 a day: enough to refresh the keys people actually search
+   inside two hours, polite enough not to get us thrown off the one retailer
+   that still answers us. If Jumia challenges, the pass stops and backs off
+   rather than retrying harder. */
+const JUMIA_TIERS = 200;          // hot 40 + the next 160
+const JUMIA_PASS_LIMIT = 6;
+const JUMIA_CHALLENGE_BACKOFF_MS = 2 * 3600 * 1000;
+
+async function jumiaStats(env) {
+  try { return (await env.PUSH_SUBS.get('wr:jstats', 'json')) || { runs: 0, fetches: 0, cards: 0, tracked: 0, untracked: 0 }; } catch { return { runs: 0, fetches: 0, cards: 0, tracked: 0, untracked: 0 }; }
+}
+
+async function jumiaWarmPass(env, limit) {
+  const max = Math.max(1, Math.min(limit || JUMIA_PASS_LIMIT, 12));
+  let state = {};
+  try { state = (await env.PUSH_SUBS.get('wr:jstate', 'json')) || {}; } catch { state = {}; }
+  const now = Date.now();
+  if (state.next && state.next > now) return { skipped: 'backoff', next_at: new Date(state.next).toISOString(), last_status: state.last_status || null };
+  const idx = await warmIndex(env);
+  const top = (idx.keys || []).slice(0, JUMIA_TIERS);
+  let pos = 0;
+  try { pos = parseInt(await env.PUSH_SUBS.get('wr:jcursor'), 10) || 0; } catch { pos = 0; }
+  const deepMap = await getJumiaDeep();
+  const tried = [];
+  let cards = 0, tracked = 0, untracked = 0, stored = 0, challenged = false, lastStatus = null;
+  for (let i = 0; i < top.length && tried.length < max; i++) {
+    const row = top[(pos + i) % top.length];
+    const nq = normArW(row.q);
+    const cur = await jumiaCached(env, nq);
+    const age = cur && cur.at ? now - Date.parse(cur.at) : Infinity;
+    if (age < JUMIA_FRESH_MS) continue;
+    tried.push(row.q);
+    let r = null;
+    try { r = await searchJumia(row.q, true, deepMap); } catch { r = null; }
+    if (!r) continue;
+    lastStatus = r.status || 0;
+    const d = r.diag || {};
+    if (r.status === 403 || r.status === 429 || r.status === 503 || d.challenge) { challenged = true; break; }
+    if (!r.ok) continue;
+    const trackedRows = trackedOnly(r.results);
+    const parsed = d.parsed || 0;
+    cards += parsed;
+    tracked += trackedRows.length;
+    untracked += Math.max(0, parsed - trackedRows.length);
+    await jumiaPut(env, nq, trackedRows, { cards: parsed, tracked: trackedRows.length, untracked: Math.max(0, parsed - trackedRows.length) });
+    stored++;
+  }
+  const nextPos = (pos + Math.max(tried.length, 1)) % Math.max(top.length, 1);
+  const run = { at: new Date().toISOString(), tried, stored, cards, tracked, untracked, challenged, last_status: lastStatus, cursor: nextPos };
+  const stats = await jumiaStats(env);
+  stats.runs = (stats.runs || 0) + 1;
+  stats.fetches = (stats.fetches || 0) + tried.length;
+  stats.cards = (stats.cards || 0) + cards;
+  stats.tracked = (stats.tracked || 0) + tracked;
+  stats.untracked = (stats.untracked || 0) + untracked;
+  stats.last_at = run.at;
+  try {
+    await env.PUSH_SUBS.put('wr:jcursor', String(nextPos));
+    await env.PUSH_SUBS.put('wr:jrun', JSON.stringify(run), { expirationTtl: 7 * 24 * 3600 });
+    await env.PUSH_SUBS.put('wr:jstats', JSON.stringify(stats));
+    const nextState = challenged
+      ? { fails: (state.fails || 0) + 1, next: Date.now() + JUMIA_CHALLENGE_BACKOFF_MS, last_status: lastStatus }
+      : { fails: 0, next: 0, last_status: lastStatus };
+    await env.PUSH_SUBS.put('wr:jstate', JSON.stringify(nextState));
+  } catch { /* best effort */ }
+  return run;
 }
 async function jumiaRefresh(env, nq, q, deepMap) {
   try {
@@ -2009,6 +2088,9 @@ export default {
   async scheduled(event, env, ctx) {
     try {
       await purgeGuardKeys(env);
+      /* Jumia side of the top two tiers: the worker can reach Jumia, so the
+         browser runner never spends a slot on it. Never touches Noon keys. */
+      try { await jumiaWarmPass(env, JUMIA_PASS_LIMIT); } catch { /* its own failure must not stop Noon */ }
       await warmBatch(env, 6);
     } catch (e) { /* a cron tick must never throw */ }
   },
@@ -2480,6 +2562,31 @@ export default {
       await env.PUSH_SUBS.delete('wr:st:' + q);
       await seenDel(env, q);
       return json({ purged: true, q });
+    }
+    if (u.pathname === '/warmer/jumia') {
+      /* Read-only view of the Jumia warm pass. ?run=1 forces one pass, guarded
+         like /warmer/seed so it cannot be used as a free proxy for strangers. */
+      const wantRun = u.searchParams.get('run') === '1';
+      if (wantRun) {
+        const origin = request.headers.get('Origin') || request.headers.get('Referer') || '';
+        const tok = u.searchParams.get('token') || '';
+        const sameOrigin = /^https?:\/\/(ishtryemta\.com|www\.ishtryemta\.com|ishtryemta\.pages\.dev|[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev)/i.test(origin);
+        if (!sameOrigin && !(env.NOTIFY_TOKEN && tok === env.NOTIFY_TOKEN)) return json({ error: 'forbidden' }, 403);
+        return json({ run: await jumiaWarmPass(env, parseInt(u.searchParams.get('n') || '6', 10) || 6) });
+      }
+      const [state, last, stats] = await Promise.all([
+        env.PUSH_SUBS.get('wr:jstate', 'json').catch(() => null),
+        env.PUSH_SUBS.get('wr:jrun', 'json').catch(() => null),
+        jumiaStats(env),
+      ]);
+      return json({
+        state: state || {},
+        last: last || null,
+        totals: stats,
+        ratio: stats && stats.cards ? Math.round((stats.tracked / stats.cards) * 1000) / 10 : null,
+        tiers: JUMIA_TIERS,
+        per_tick: JUMIA_PASS_LIMIT,
+      });
     }
     if (u.pathname === '/warmer/status') {
       return json(await warmStatus(env));
