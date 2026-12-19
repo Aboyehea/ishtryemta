@@ -2011,7 +2011,7 @@ async function qlog(env, raw) {
    (the free KV plan allows 1,000 writes/day). */
 const SRC_BUF = new Map();
 let SRC_LAST_FLUSH = 0;
-const SRC_FLUSH_MS = 5 * 60 * 1000;
+const SRC_FLUSH_MS = 15 * 60 * 1000;
 
 function srcClean(v, max) {
   return String(v || '').toLowerCase().replace(/[^a-z0-9.\-_]/g, '').slice(0, max || 60);
@@ -2038,9 +2038,21 @@ async function srcFlush(env, force) {
   SRC_BUF.clear();
   SRC_LAST_FLUSH = now;
   const iso = new Date(now).toISOString();               // 2026-12-19T11:45:00.000Z
-  const key = 'src:' + iso.slice(0, 16).replace(/[-:T]/g, '');  // src:202612191145
+  /* One key per hour, appended, instead of one per 5 minutes: the counter was
+     spending 288 of the 1,000 daily KV writes by itself. Same shape for
+     srcSummary, a quarter of the writes. */
+  const key = 'src:' + iso.slice(0, 13).replace(/[-:T]/g, '');  // src:2026121911
   try {
-    await env.PUSH_SUBS.put(key, JSON.stringify({ at: iso, rows }), { expirationTtl: 10 * 24 * 3600 });
+    const prev = await env.PUSH_SUBS.get(key, 'json');
+    const merged = (prev && prev.rows) ? prev.rows.slice() : [];
+    const idx = new Map(merged.map((r) => [[r.h, r.s, r.m, r.c, r.p].join('|'), r]));
+    for (const r of rows) {
+      const k2 = [r.h, r.s, r.m, r.c, r.p].join('|');
+      const cur = idx.get(k2);
+      if (cur) cur.n = (Number(cur.n) || 0) + r.n;
+      else { idx.set(k2, r); merged.push(r); }
+    }
+    await env.PUSH_SUBS.put(key, JSON.stringify({ at: iso, rows: merged }), { expirationTtl: 10 * 24 * 3600 });
   } catch { /* a counter must never break a page */ }
   return rows.length;
 }
@@ -2170,8 +2182,8 @@ async function jumiaPut(env, nq, results, meta) {
    inside two hours, polite enough not to get us thrown off the one retailer
    that still answers us. If Jumia challenges, the pass stops and backs off
    rather than retrying harder. */
-const JUMIA_TIERS = 200;          // hot 40 + the next 160
-const JUMIA_PASS_LIMIT = 3;
+const JUMIA_TIERS = 40;           // the hot tier only
+const JUMIA_PASS_LIMIT = 2;
 const JUMIA_CHALLENGE_BACKOFF_MS = 2 * 3600 * 1000;
 
 async function jumiaStats(env) {
@@ -2859,7 +2871,14 @@ export default {
       const tracked = trackedOnlyResults(rows);
       if (!tracked.length) return json({ error: 'no_tracked_results', note: 'every row needs a tracked buyUrl (Noon UTM or jmia.io)' }, 400);
       const at = new Date().toISOString();
-      await env.PUSH_SUBS.put('noonwarm:' + q, JSON.stringify({ at, query: q, results: tracked }), { expirationTtl: 30 * 24 * 3600 });
+      try {
+        await env.PUSH_SUBS.put('noonwarm:' + q, JSON.stringify({ at, query: q, results: tracked }), { expirationTtl: 30 * 24 * 3600 });
+      } catch (e) {
+        /* The free plan's 1,000 writes a day can run out. Say so plainly so
+           the runner backs off instead of hammering, and never pretend the
+           row was stored. */
+        return json({ saved: false, q, error: 'kv_write_failed', note: 'KV daily write limit reached or KV refused the write' }, 503);
+      }
       await seenPut(env, q, at, tracked.length);
       return json({ saved: true, q, at, results: tracked.length });
     }
