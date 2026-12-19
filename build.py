@@ -107,10 +107,12 @@ def adsense_snippet(client_id):
     if not re.fullmatch(r"ca-pub-\d{16}", client_id):
         print(f"WARNING: config adsense_client_id {client_id!r} is not a valid AdSense client ID — tag skipped")
         return ""
-    body = ('var s=document.createElement("script");s.async=true;s.crossOrigin="anonymous";'
-            f's.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={client_id}";'
-            'document.head.appendChild(s);')
-    return _deferred_tag_loader(body)
+    # AdSense stays at parse time ON PURPOSE (2026-12-19): loading it late made
+    # the ad slot appear after the page had painted, which pushed <main> down and
+    # turned CLS 0 into 0.88 — a worse trade than the main-thread time it saved.
+    # gtag.js is deferred (no visual effect); the ad library is not.
+    return (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={client_id}"\n'
+            f'        crossorigin="anonymous"></script>')
 
 # Brand detection for JSON-LD: keyword in the Arabic product name -> schema.org brand.
 # First match wins. No match = brand omitted (never invented).
