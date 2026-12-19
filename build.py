@@ -280,10 +280,10 @@ def product_intro(p, low, low_store_label, drop, cat_txt):
 
     if low is not None:
         on = f" على {html.escape(low_store_label)}" if low_store_label else ""
-        today = [f"أرخص سعر مؤكد عندنا النهارده {fmt_price(low)} جنيه{on}."]
+        today = [f"أرخص سعر متتبَّع عندنا النهارده {fmt_price(low)} جنيه{on}."]
         if when:
             today = [
-                f"أرخص سعر مؤكد عندنا النهارده {fmt_price(low)} جنيه{on}، وآخر فحص للسعر يوم {when}.",
+                f"أرخص سعر متتبَّع عندنا النهارده {fmt_price(low)} جنيه{on}، وآخر فحص للسعر يوم {when}.",
                 f"النهارده أرخص سعر ليه {fmt_price(low)} جنيه{on}، والسعر ده من آخر فحص يوم {when}.",
             ]
         parts.append(_pick(p["id"] + "p", today))
@@ -291,11 +291,11 @@ def product_intro(p, low, low_store_label, drop, cat_txt):
     if len(prices) >= 2:
         diff = int(round(prices[-1] - prices[0]))
         parts.append(_pick(p["id"] + "c", [
-            f"بينه وبين أغلى متجر عندنا فرق {diff:,} جنيه، و{len(prices)} متاجر عندها سعر مؤكد للمنتج ده.",
+            f"بينه وبين أغلى متجر عندنا فرق {diff:,} جنيه، و{len(prices)} متاجر عندها سعر متتبَّع للمنتج ده.",
             f"أغلى متجر بيبيعه بـ{fmt_price(prices[-1])} جنيه، يعني فرق {diff:,} جنيه عن أرخص واحد.",
         ]))
     elif len(prices) == 1:
-        parts.append("المتجر ده هو الوحيد اللي عندنا منه سعر مؤكد دلوقتي، فقارن بنفسك قبل ما تدفع.")
+        parts.append("المتجر ده هو الوحيد اللي عندنا منه سعر متتبَّع دلوقتي، فقارن بنفسك قبل ما تدفع.")
 
     if drop:
         parts.append(f"سعره نزل {drop:g}% عن أول سعر سجّلناه للمنتج ده.")
@@ -3541,7 +3541,7 @@ def main():
         if len(cdesc) > 160:
             cdesc = cdesc[:157].rsplit(" ", 1)[0] + "…"
         intro = (f"دي كل {hlabel} اللي بنتابع أسعارهم في مصر: {len(plist)} منتج، ولكل واحد "
-                 f"أرخص سعر بنقدر نأكده من متجر بنتابعه. {when}")
+                 f"أرخص سعر متتبَّع من متجر بنشتغل معاه. {when}")
         if cheapest:
             cq = cheapest[1]
             cstore = ""
