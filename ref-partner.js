@@ -194,6 +194,7 @@
       s: (q.get("utm_source") || "").slice(0, 40),
       m: (q.get("utm_medium") || "").slice(0, 40),
       c: (q.get("utm_campaign") || "").slice(0, 60),
+      ct: (q.get("utm_content") || "").slice(0, 40),
       p: location.pathname
     });
     if (navigator.sendBeacon) {

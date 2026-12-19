@@ -530,7 +530,7 @@ tr.clickable:hover{background:#f4f8ff}
       html += '<h2 class="section-title">الأجهزة</h2>' + barTable(t.devices, "الجهاز", "زيارة", "sessions");
     }
     if (campRows && campRows.length) {
-      html += '<h2 class="section-title">لينكات الحملات</h2><div class="table-wrap"><table><thead><tr><th>اللينك</th><th>مشاهدات</th></tr></thead><tbody>';
+      html += '<h2 class="section-title">لينكات الحملات</h2><div class="table-wrap"><table><thead><tr><th>الحملة</th><th>زيارة</th></tr></thead><tbody>';
       campRows.forEach(function (c) {
         html += "<tr><td style='direction:ltr;word-break:break-all'>" + esc(c.path) + "</td><td class='num'>" + nf(c.views) + "</td></tr>";
       });

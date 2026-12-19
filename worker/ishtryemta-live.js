@@ -2158,7 +2158,7 @@ function srcPath(v) {
   return p.startsWith('/') ? p : '/' + p;
 }
 function srcBuffer(hit) {
-  const k = [hit.h, hit.s, hit.m, hit.c, hit.p].join('|');
+  const k = [hit.h, hit.s, hit.m, hit.c, hit.ct, hit.p].join('|');
   SRC_BUF.set(k, (SRC_BUF.get(k) || 0) + 1);
   if (SRC_BUF.size > 400) return true;   // force a flush rather than grow
   return false;
@@ -2170,7 +2170,7 @@ async function srcFlush(env, force) {
   const rows = [];
   for (const [k, n] of SRC_BUF) {
     const parts = k.split('|');
-    rows.push({ h: parts[0], s: parts[1], m: parts[2], c: parts[3], p: parts[4], n });
+    rows.push({ h: parts[0], s: parts[1], m: parts[2], c: parts[3], ct: parts[4], p: parts[5], n });
   }
   SRC_BUF.clear();
   SRC_LAST_FLUSH = now;
@@ -2208,11 +2208,15 @@ async function srcSummary(env, days) {
         const n = Number(r.n) || 0;
         if (!n) continue;
         total += n;
-        const host = r.h || 'direct';
-        const label = r.s ? host + ' / ' + r.s : host;
+        /* A tagged visit is labelled by its own source, not by "direct": the
+           social apps strip the referrer, so utm_source is often the only
+           honest answer to where someone came from. The referrer host is
+           still shown when there is one and it is not the same thing. */
+        const base = r.s ? (r.h ? r.h + ' / ' + r.s : r.s) : (r.h || 'direct');
+        const label = r.m ? base + ' · ' + r.m : base;
         src.set(label, (src.get(label) || 0) + n);
         if (r.c) {
-          const ck = r.c + (r.p && r.p !== '/' ? ' · ' + r.p : '');
+          const ck = r.c + (r.ct ? ' · ' + r.ct : '') + (r.p && r.p !== '/' ? ' · ' + r.p : '');
           camp.set(ck, (camp.get(ck) || 0) + n);
         }
         pages.set(r.p || '/', (pages.get(r.p || '/') || 0) + n);
@@ -2962,7 +2966,7 @@ export default {
       try { b = await request.json(); } catch (e) { b = {}; }
       const force = srcBuffer({
         h: srcClean(b.r, 80), s: srcClean(b.s, 40), m: srcClean(b.m, 40),
-        c: srcClean(b.c, 60), p: srcPath(b.p),
+        c: srcClean(b.c, 60), ct: srcClean(b.ct, 40), p: srcPath(b.p),
       });
       ctx.waitUntil(srcFlush(env, force));
       return new Response(null, { status: 204, headers: CORS });
