@@ -4,6 +4,8 @@
 # products.json is the source; index.html, products/, category/ and the
 # sitemaps are generated from it by build.py and committed back with a
 # [rebuild] marker. The job ignores its own commits, so it cannot loop.
+# Other agents commit to this repo at the same time, so the push is retried
+# on top of whatever landed in the meantime instead of failing the run.
 name: rebuild site
 on:
   push:
@@ -36,7 +38,15 @@ jobs:
           git add index.html products category sitemap*.xml robots.txt sw.js manifest.json 404.html privacy.html terms.html partners.html
           if git diff --cached --quiet; then
             echo "nothing changed"
-          else
-            git commit -m "rebuild: regenerate pages from products.json [rebuild]"
-            git push
+            exit 0
           fi
+          git commit -m "rebuild: regenerate pages from products.json [rebuild]"
+          for i in 1 2 3 4 5; do
+            if git push origin HEAD:main; then
+              echo "pushed on attempt $i"
+              exit 0
+            fi
+            git pull --rebase origin main || true
+          done
+          echo "could not push after 5 attempts"
+          exit 1
