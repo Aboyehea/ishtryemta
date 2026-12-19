@@ -2564,6 +2564,12 @@ footer{color:var(--muted);font-size:.78rem;text-align:center;padding:8px 0 0}
 #gate button{font:inherit;font-weight:800;width:100%;padding:12px;border:0;border-radius:11px;
   background:var(--gold);color:#1a1206;cursor:pointer}
 .err{color:#a8220a;font-size:.85rem;min-height:1.2em;margin:8px 0 0}
+#gate .alt{background:none;color:var(--gold-strong);font-size:.88rem;padding:8px}
+#gate .sep{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:.8rem;margin:14px 0}
+#gate .sep:before,#gate .sep:after{content:"";flex:1;border-top:1px solid var(--line)}
+#gate button[disabled]{opacity:.55;cursor:wait}
+.msg{font-size:.88rem;min-height:1.2em;margin:8px 0 0}
+.msg.ok{color:var(--green)} .msg.bad{color:#a8220a}
 @media (max-width:480px){
   h1{font-size:1.3rem}
   .hero{padding:18px 16px}
@@ -2579,10 +2585,29 @@ footer{color:var(--muted);font-size:.78rem;text-align:center;padding:8px 0 0}
 
 <div id="gate" hidden class="card">
   <h1>حساب الشريك</h1>
-  <p>اكتب المفتاح اللي وصلك من اشتري إمتى.</p>
-  <input id="k" type="password" placeholder="المفتاح" autocomplete="off" />
-  <button id="go" type="button">افتح الحساب</button>
-  <p class="err" id="err"></p>
+  <div id="loginbox">
+    <p>ادخل بإيميلك والباسورد.</p>
+    <input id="lemail" type="email" placeholder="الإيميل" autocomplete="email" dir="ltr" />
+    <input id="lpass" type="password" placeholder="الباسورد" autocomplete="current-password" />
+    <button id="login" type="button">ادخل</button>
+    <button id="forgot" type="button" class="alt">نسيت الباسورد؟</button>
+    <div class="sep">أو بالمفتاح</div>
+    <input id="k" type="password" placeholder="المفتاح اللي وصلك من اشتري إمتى" autocomplete="off" />
+    <button id="go" type="button">افتح الحساب بالمفتاح</button>
+  </div>
+  <div id="resetbox" hidden>
+    <p>اكتب إيميلك وهنبعتلك كود من 6 أرقام تغيّر بيه الباسورد.</p>
+    <input id="remail" type="email" placeholder="الإيميل" autocomplete="email" dir="ltr" />
+    <button id="rsend" type="button">ابعت الكود</button>
+    <div id="rstep2" hidden>
+      <div class="sep">الكود اللي وصلك</div>
+      <input id="rcode" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="الكود (6 أرقام)" dir="ltr" maxlength="6" />
+      <input id="rpass" type="password" placeholder="الباسورد الجديد (8 حروف على الأقل)" autocomplete="new-password" />
+      <button id="rconfirm" type="button">غيّر الباسورد</button>
+    </div>
+    <button id="rback" type="button" class="alt">رجوع للدخول</button>
+  </div>
+  <p class="msg" id="err"></p>
 </div>
 
 <main id="view" hidden>
@@ -2671,6 +2696,101 @@ footer{color:var(--muted);font-size:.78rem;text-align:center;padding:8px 0 0}
       return false;
     });
   }
+  /* ---- email login + password reset (worker /partner/*) ---- */
+  var API = "https://ishtryemta-live.ishtryemta.workers.dev";
+  var SEND_FAIL = "مش قادرين نبعت الإيميل دلوقتي، جرّب تاني";
+  function msg(t, ok){
+    var el = document.getElementById("err");
+    el.textContent = t || "";
+    el.className = "msg " + (ok ? "ok" : "bad");
+  }
+  function api(path, body, failText){
+    var ctrl = ("AbortController" in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function(){ ctrl.abort(); }, 15000) : null;
+    return fetch(API + path, {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify(body),
+      signal: ctrl ? ctrl.signal : undefined
+    }).then(function(r){
+      if (timer) clearTimeout(timer);
+      return r.json().catch(function(){ return {}; }).then(function(j){
+        return {status: r.status, body: j};
+      });
+    }).catch(function(){
+      if (timer) clearTimeout(timer);
+      return {status: 0, body: {message: failText}};
+    });
+  }
+  function busy(btn, on, label){
+    btn.disabled = on;
+    if (label) btn.textContent = label;
+  }
+  document.getElementById("forgot").onclick = function(){
+    document.getElementById("loginbox").hidden = true;
+    document.getElementById("resetbox").hidden = false;
+    msg("");
+  };
+  document.getElementById("rback").onclick = function(){
+    document.getElementById("resetbox").hidden = true;
+    document.getElementById("loginbox").hidden = false;
+    msg("");
+  };
+  document.getElementById("rsend").onclick = function(){
+    var btn = this;
+    var email = document.getElementById("remail").value.trim();
+    if (!email){ msg("اكتب إيميلك الأول."); return; }
+    busy(btn, true, "بنبعت…");
+    api("/partner/password-reset/request", {email: email}, SEND_FAIL).then(function(r){
+      busy(btn, false, "ابعت الكود تاني");
+      if (r.status === 200){
+        document.getElementById("rstep2").hidden = false;
+        msg(r.body.message || "لو الإيميل مسجل عندنا، هيوصلك كود على الإيميل خلال دقايق.", true);
+      } else {
+        /* Send failure is always visible, never a fake success. */
+        msg(r.body.message || SEND_FAIL);
+      }
+    });
+  };
+  document.getElementById("rconfirm").onclick = function(){
+    var btn = this;
+    var email = document.getElementById("remail").value.trim();
+    var code = document.getElementById("rcode").value.trim();
+    var pass = document.getElementById("rpass").value;
+    if (!/^\d{6}$/.test(code)){ msg("الكود 6 أرقام."); return; }
+    if (pass.length < 8){ msg("الباسورد الجديد لازم يكون 8 حروف على الأقل."); return; }
+    busy(btn, true, "بنغيّر…");
+    api("/partner/password-reset/confirm", {email: email, code: code, new_password: pass}, "مش قادرين نكمل دلوقتي، جرّب تاني").then(function(r){
+      busy(btn, false, "غيّر الباسورد");
+      if (r.status === 200){
+        document.getElementById("resetbox").hidden = true;
+        document.getElementById("loginbox").hidden = false;
+        document.getElementById("lemail").value = email;
+        msg(r.body.message || "الباسورد اتغير. ادخل بالباسورد الجديد.", true);
+      } else {
+        msg(r.body.message || "الكود مش مظبوط أو انتهت صلاحيته.");
+      }
+    });
+  };
+  document.getElementById("login").onclick = function(){
+    var btn = this;
+    var email = document.getElementById("lemail").value.trim();
+    var pass = document.getElementById("lpass").value;
+    if (!email || !pass){ msg("اكتب الإيميل والباسورد."); return; }
+    busy(btn, true, "بندخل…");
+    api("/partner/login", {email: email, password: pass}, "مش قادرين نكمل دلوقتي، جرّب تاني").then(function(r){
+      busy(btn, false, "ادخل");
+      if (r.status === 200 && r.body.token){
+        try { sessionStorage.setItem("partner_token", r.body.token); } catch(e){}
+        for (var i = 0; i < ROWS.length; i++){
+          if (r.body.slug && ROWS[i].slug === r.body.slug){ show(ROWS[i], ""); return; }
+        }
+        msg("دخلت بنجاح" + (r.body.name ? "، أهلاً " + r.body.name : "") + ".", true);
+      } else {
+        msg(r.body.message || "الإيميل أو الباسورد مش مظبوط.");
+      }
+    });
+  };
   var k = "";
   try { k = new URLSearchParams(location.search).get("k") || ""; } catch(e){}
   if (k){
