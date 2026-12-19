@@ -1701,6 +1701,22 @@ async function warmIndex(env, force) {
   scored.sort((a, b) => b.n - a.n || String(b.last || '').localeCompare(String(a.last || '')));
   const keys = scored.slice(0, WARM_MAX).map((r, i) => ({ q: r.q, n: r.n, tier: tierFor(i).id }));
   const have = new Set(keys.map((k) => k.q));
+  /* SEEDS from Google Analytics / Search Console: demand we know about before
+     a single site search has been logged. They sit after the real queries and
+     before the old curated list, and fall out of the index as real searches
+     arrive and outrank them. */
+  let seeds = [];
+  try {
+    const sd = await env.PUSH_SUBS.get('wr:seed', 'json');
+    seeds = (sd && sd.queries) || [];
+  } catch { seeds = []; }
+  for (const raw of seeds) {
+    if (keys.length >= WARM_MAX) break;
+    const q = normArW(raw);
+    if (!q || have.has(q)) continue;
+    keys.push({ q, n: 0, tier: tierFor(keys.length).id, seed: true });
+    have.add(q);
+  }
   for (const q of WARM_CURATED) {
     if (keys.length >= WARM_MAX) break;
     if (have.has(q)) continue;
@@ -2101,6 +2117,48 @@ export default {
         });
       }
       return json({ at: new Date().toISOString(), count: out.length, keys: out });
+    }
+    if (u.pathname === '/warmer/save' && request.method === 'POST') {
+      /* WRITE PATH for a browser agent that can reach Noon (the worker cannot:
+         520 on every path). Same shape the external writer leaves behind, so
+         search reads it with no extra code: noonwarm:<q> = {at, query,
+         results[]}, plus a cleared backoff counter for that key.
+         Auth: Authorization: Bearer <WARMER_TOKEN> (Worker secret). */
+      const auth = request.headers.get('Authorization') || '';
+      const tok = auth.replace(/^Bearer\s+/i, '').trim() || (u.searchParams.get('token') || '');
+      if (!env.WARMER_TOKEN || tok !== env.WARMER_TOKEN) return json({ error: 'unauthorized' }, 401);
+      let body = null;
+      try { body = await request.json(); } catch { return json({ error: 'bad_json' }, 400); }
+      const q = normArW(body && (body.q || body.query) || '').slice(0, 100);
+      if (!q) return json({ error: 'missing_q' }, 400);
+      const tracked = trackedOnlyResults((body && body.results) || []);
+      if (!tracked.length) return json({ error: 'no_tracked_results', note: 'every row needs a tracked buyUrl (Noon UTM or jmia.io)' }, 400);
+      const at = new Date().toISOString();
+      await env.PUSH_SUBS.put('noonwarm:' + q, JSON.stringify({ at, query: q, results: tracked }), { expirationTtl: 30 * 24 * 3600 });
+      await env.PUSH_SUBS.put('wr:st:' + q, JSON.stringify({ fails: 0, next: 0, ok: Date.now() }));
+      return json({ saved: true, q, at, results: tracked.length });
+    }
+    if (u.pathname === '/warmer/seed' && (request.method === 'POST' || request.method === 'GET')) {
+      /* Seeds come from GA4 / Search Console: what people already type to find
+         the site. Guarded like /qlog (same-origin) so nobody else can shape
+         what the store warms. */
+      const origin = request.headers.get('Origin') || request.headers.get('Referer') || '';
+      const tok = u.searchParams.get('token') || '';
+      const sameOrigin = /^https?:\/\/(ishtryemta\.com|www\.ishtryemta\.com|ishtryemta\.pages\.dev|[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev)/i.test(origin);
+      if (!sameOrigin && !(env.NOTIFY_TOKEN && tok === env.NOTIFY_TOKEN)) {
+        return json({ error: 'forbidden' }, 403);
+      }
+      let list = [];
+      if (request.method === 'POST') {
+        try { const body = await request.json(); list = Array.isArray(body) ? body : (body.queries || []); } catch { list = []; }
+      } else {
+        list = (u.searchParams.get('q') || '').split('|');
+      }
+      list = list.map((x) => String(x || '').trim()).filter((x) => x.length >= 2 && x.length <= 60).slice(0, 200);
+      const payload = { at: new Date().toISOString(), queries: list };
+      await env.PUSH_SUBS.put('wr:seed', JSON.stringify(payload));
+      await warmIndex(env, true);
+      return json({ stored: list.length, at: payload.at });
     }
     if (u.pathname === '/warmer/status') {
       return json(await warmStatus(env));
