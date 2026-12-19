@@ -103,6 +103,10 @@
   {
    "date": "2026-12-18",
    "lowest": 999
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 998.95
   }
  ],
  "10000-mah-joyroom-jr-pbf17-pd-22-5w-fast-charging-10000mah-h": [
@@ -140,6 +144,10 @@
   },
   {
    "date": "2026-12-18",
+   "lowest": 999.95
+  },
+  {
+   "date": "2026-12-19",
    "lowest": 999.95
   }
  ],
@@ -217,6 +225,10 @@
   {
    "date": "2026-12-18",
    "lowest": 998.95
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 998.95
   }
  ],
  "10000-mah-kigo-power-bank-portable-charger-simultaneous-char": [
@@ -281,6 +293,10 @@
   {
    "date": "2026-12-18",
    "lowest": 699
+  },
+  {
+   "date": "2026-12-19",
+   "lowest": 699
   }
  ],
  "10000-mah-power-bank-10-000mah-20w-pd-usb-c-22-5w-usb-a-port": [
@@ -314,6 +330,10 @@
   },
   {
    "date": "2026-12-18",
+   "lowest": 849
+  },
+  {
+   "date": "2026-12-19",
    "lowest": 849
   }
  ],
@@ -828,6 +848,10 @@
   },
   {
    "date": "2026-12-18",
+   "lowest": 3599
+  },
+  {
+   "date": "2026-12-19",
    "lowest": 3599
   }
  ],
