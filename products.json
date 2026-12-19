@@ -21636,13 +21636,13 @@
    "drop": false,
    "id": "samsung-galaxy-a27-5g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z49575101B43A54F02FAEZ/45/_/1790850449/afdfcc8d-c9a0-4a96-8056-2b769958587b.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-19",
    "name": "سامسونج جالاكسي A27 (5G) — 8 جيجا رام + 256 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/FIounSD",
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-19",
      "old_price": 30700,
      "price": 22500,
      "stale": false,
@@ -21653,8 +21653,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-black-8gb-ram-256gb-middle-east-version/N70379503V/p/?o=e230f0df004fae5a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
-     "price": 21300,
+     "last_checked": "2026-12-19",
+     "price": 21899,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-black-8gb-ram-256gb-middle-east-version/N70379503V/p/?o=e230f0df004fae5a"
@@ -21662,20 +21662,20 @@
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Snapdragon 6 Gen 3 • كاميرا 50+5+2 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 25 وات • مقاومة IP64 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 21,300 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "نون أرخص سعر حالي 21,899 جنيه"
   },
   {
    "category": "phones",
    "drop": false,
    "id": "oppo-reno-16-5g-12gb-256gb-pop-white",
    "image": "https://f.nooncdn.com/p/pzsku/ZAF5EDB5F6A18F78F6179Z/45/_/1787065591/372e15ba-ba6d-4a95-bfe0-24218e3a19fe.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-19",
    "name": "أوبو رينو 16 (5G) — 12 جيجا رام + 256 جيجا — أبيض ناصع",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/zK3TIsu",
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-19",
      "old_price": 43450,
      "price": 38999,
      "stale": false,
@@ -21686,7 +21686,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/reno-16-5g-dual-sim-and-esim-pop-white-12gb-ram-256gb-middle-east-version/N70408747V/p/?o=c6c2f8f94a1bf5ec&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-19",
      "price": 41700,
      "stale": false,
      "store": "noon",
@@ -21702,12 +21702,12 @@
    "drop": false,
    "id": "honor-600-5g-8gb-256gb-orange",
    "image": "https://f.nooncdn.com/p/pzsku/Z0F4DE0BA4B23F3878988Z/45/_/1780572885/e27e3822-8545-47f4-8c47-6f72469abcd3.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-19",
    "name": "هونر 600 (5G) — 8 جيجا رام + 256 جيجا — برتقالي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/I9xYGwg",
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-18",
      "old_price": 33100,
      "price": 28199,
@@ -21719,7 +21719,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-orange-middle-east-version/N70350074V/p/?o=ece56f4dc1dce34d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-19",
      "old_price": 31499,
      "price": 29500,
      "stale": false,
@@ -21729,21 +21729,21 @@
    ],
    "spec": "شاشة 6.57 بوصة AMOLED 120Hz • معالج Snapdragon 7 Gen 4 • كاميرا 200+12 ميجابكسل OIS • بطارية 7000 مللي أمبير شحن 80 وات • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 28,199 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 29,500 جنيه"
   },
   {
    "category": "phones",
    "drop": false,
    "id": "infinix-note-60-pro-5g-12gb-256gb-mist-titanium",
    "image": "https://f.nooncdn.com/p/pzsku/ZDDE2EDE1D1361A0D0EE4Z/45/_/1779705194/31885119-40c9-4b28-84e6-bb148f4f1bdf.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-19",
    "name": "إنفينيكس نوت 60 برو (5G) — 12 جيجا رام + 256 جيجا — تيتانيوم ضبابي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/RUvAkIn",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-19",
      "old_price": 28600,
      "price": 26099,
      "stale": false,
@@ -21753,10 +21753,10 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/note-60-pro-dual-sim-5g-smartphone-12gb-ram-256gb-mist-titanium-middle-east-version/N70358135V/p/?o=ac2a0535b160f4ba&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-15",
-     "price": 28400,
-     "stale": true,
+     "in_stock": true,
+     "last_checked": "2026-12-19",
+     "price": 26990,
+     "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/note-60-pro-dual-sim-5g-smartphone-12gb-ram-256gb-mist-titanium-middle-east-version/N70358135V/p/?o=ac2a0535b160f4ba"
     }
@@ -21770,13 +21770,13 @@
    "drop": false,
    "id": "samsung-galaxy-a18-4g-6gb-128gb-silver",
    "image": "https://f.nooncdn.com/p/pzsku/Z98720A2456C75B517AB5Z/45/_/1792411702/49b5618e-2c5e-4c16-9de7-ce2d8cafdac2.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-19",
    "name": "سامسونج جالاكسي A18 (4G) — 6 جيجا رام + 128 جيجا — فضي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/MKZ0ENw",
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-19",
      "old_price": 17892,
      "price": 13999,
      "stale": false,
@@ -21787,9 +21787,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a18-dual-sim-4g-silver-6gb-ram-128gb-middle-east-version/N72469328V/p/?o=cedf89e570aab1cc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-19",
      "old_price": 17099,
-     "price": 13999,
+     "price": 15999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-a18-dual-sim-4g-silver-6gb-ram-128gb-middle-east-version/N72469328V/p/?o=cedf89e570aab1cc"
@@ -21797,14 +21797,14 @@
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 90Hz • معالج Exynos 1610 • كاميرا 50+5+2 ميجابكسل • بطارية 5000 مللي أمبير شحن 25 وات • أندرويد 17",
    "verdict": "buy",
-   "verdict_reason": "أرخص سعر حالي 13,999 جنيه على جوميا ونون"
+   "verdict_reason": "جوميا أرخص سعر حالي 13,999 جنيه"
   },
   {
    "category": "phones",
    "drop": false,
    "id": "honor-600-lite-5g-8gb-256gb-velvet-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z0DC63302DDE9AF7C7D7BZ/45/_/1780572392/001dfb93-9074-4108-a474-23fbad2a99ba.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-19",
    "name": "هونر 600 لايت (5G) — 8 جيجا رام + 256 جيجا — أسود مخملي",
    "retailers": [
     {
@@ -21822,7 +21822,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/600-lite-dual-sim-5g-velvet-black-8gb-ram-256gb-middle-east-version/N70306363V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-19",
      "price": 24200,
      "stale": false,
      "store": "noon",
