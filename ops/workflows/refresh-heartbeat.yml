@@ -1,9 +1,10 @@
-# The heartbeat the refresh needs: if no price check has landed for three hours,
-# this job fails, and a failed scheduled job emails the repo owner. A schedule
-# that stops is worse than no schedule, so the silence itself has to speak.
-#
-# Move this file to .github/workflows/refresh-heartbeat.yml — the agent that
-# wrote it could not push there (its token has no `workflow` scope).
+# The heartbeat the refresh needs. Two silences it turns into a failure, because
+# a failed scheduled job emails the repo owner:
+#   1. no price refresh has landed for three hours (the schedule stopped);
+#   2. a refresh did land but its notification call failed, or the Worker built
+#      a payload the phone will drop — a 401 on NOTIFY_TOKEN looks exactly like
+#      a quiet day from the outside.
+# Move to .github/workflows/refresh-heartbeat.yml (needs a token with `workflow` scope).
 name: refresh heartbeat
 on:
   schedule:
@@ -16,21 +17,43 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: fail if the price refresh has gone quiet
+      - name: fail if the refresh went quiet, or ran but could not send
         run: |
           python3 - <<'PY'
-          import json, sys
+          import json, os, sys
           from datetime import datetime, timezone
+
+          problems = []
+
+          # 1. did a refresh land recently?
           data = json.load(open('products.json', encoding='utf-8'))
           stamp = (data.get('meta') or {}).get('updated') or ''
           try:
               last = datetime.fromisoformat(stamp).replace(tzinfo=timezone.utc)
+              age_h = (datetime.now(timezone.utc) - last).total_seconds() / 3600
+              print(f'last price refresh: {stamp} ({age_h:.1f}h ago)')
+              if age_h > 3:
+                  problems.append(f'no price refresh for {age_h:.1f} hours')
           except Exception:
-              print(f'::error::products.json has no usable meta.updated ({stamp!r})')
-              sys.exit(1)
-          age_h = (datetime.now(timezone.utc) - last).total_seconds() / 3600
-          print(f'last price refresh: {stamp} ({age_h:.1f}h ago)')
-          if age_h > 3:
-              print('::error::no price refresh for over 3 hours — price alerts are not being evaluated')
-              sys.exit(1)
+              problems.append(f'products.json has no usable meta.updated ({stamp!r})')
+
+          # 2. did the last refresh manage to notify?
+          if not os.path.exists('check_report.json'):
+              problems.append('check_report.json is missing — the refresh did not finish')
+          else:
+              rep = json.load(open('check_report.json', encoding='utf-8'))
+              n = rep.get('notify') or {}
+              print('last notify result:', n)
+              if not n:
+                  problems.append('the last refresh recorded no notify step')
+              elif n.get('ok') is False:
+                  problems.append(f"the last refresh ran but the send failed: {n.get('error') or n}")
+              elif n.get('ok') and n.get('fmt') != 2:
+                  problems.append(f"the Worker built payload format {n.get('fmt')!r}, not 2 — phones drop it silently")
+              elif n.get('skipped') == 'no_token':
+                  problems.append('NOTIFY_TOKEN was not set for the refresh — drops were not sent')
+
+          for p in problems:
+              print(f'::error::{p}')
+          sys.exit(1 if problems else 0)
           PY

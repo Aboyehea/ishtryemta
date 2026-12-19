@@ -1,0 +1,25 @@
+# Guards the Web Push payload format. On 2026-12-19 every push this site sent was
+# undeliverable: FCM answered 201, Chrome failed to decrypt, nothing showed.
+# tests/push_format_test.mjs decrypts a real payload from the worker file the way
+# a browser does, so a regression fails here instead of on someone's phone.
+# Move to .github/workflows/push-format.yml (needs a token with `workflow` scope).
+name: push payload format
+on:
+  push:
+    paths:
+      - 'worker/ishtryemta-live.js'
+      - 'tests/push_format_test.mjs'
+      - '.github/workflows/push-format.yml'
+  pull_request:
+    paths:
+      - 'worker/ishtryemta-live.js'
+jobs:
+  decrypt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: a browser must be able to decrypt the payload
+        run: node tests/push_format_test.mjs
