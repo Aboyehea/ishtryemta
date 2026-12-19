@@ -25,6 +25,21 @@ OUT_SW = os.path.join(HERE, "sw.js")
 # (2026-12-19, speed work). See main().
 OUT_DATA = os.path.join(HERE, "products", "catalogue.js")
 PRODUCTS_DIR = os.path.join(HERE, "products")
+# Search aliases (brands, categories, appliance words). One JSON file shared by
+# the site search (inlined below) and the live worker search
+# (sync_search_aliases.py copies it into worker/ishtryemta-live.js).
+SEARCH_ALIASES = os.path.join(HERE, "search-aliases.json")
+
+
+def search_groups():
+    """Alias groups for search. A missing or unreadable file means no aliases:
+    search keeps working exactly as it did, the build never fails over this."""
+    try:
+        with open(SEARCH_ALIASES, encoding="utf-8") as f:
+            return json.load(f).get("groups", [])
+    except Exception as e:
+        print(f"WARNING: search aliases unavailable ({e}); search runs without them")
+        return []
 # Host the site is published on. Default is the current GitHub Pages URL;
 # a Cloudflare Pages build passes SITE_URL so canonicals, the sitemap and
 # the service-worker fallbacks point at the new host.
@@ -1058,6 +1073,83 @@ function stem(w){ const s = w.replace(/ات$/, "").replace(/ه$/, ""); return s.
    a bonus, and accessory words are pushed down unless the shopper asked for an
    accessory. */
 const ACC_WORDS = ["كفر","جراب","غطاء","حمايه","حماية","سكرين","فيلم","كابل","محول","ادابتر","حامل","ستاند","لاصق","قلم","ريموت","حافظة","شاحن","شنطة"];
+/* ALIAS GROUPS (2026-12-19): how a shopper types a brand or a category versus
+   how the catalogue spells it — «ايفون»/«iphone», «تلفزيون»/«شاشة»,
+   «تلاجة»/«ثلاجة», «لاب توب»/«لابتوب». search-aliases.json is the single
+   source; build.py inlines it here and sync_search_aliases.py copies the same
+   JSON into the worker, so the catalogue search and the live search agree. */
+const SEARCH_GROUPS = __SEARCH_GROUPS__;
+const GROUP_FORMS = {}, GROUP_TOKENS = {}, ALIAS_PHRASES = [];
+SEARCH_GROUPS.forEach(g => {
+  const forms = (g.forms || []).map(normAr).filter(Boolean);
+  GROUP_FORMS[g.id] = forms;
+  forms.forEach(f => [f, f.replace(/\s+/g, "")].forEach(f0 => [f0, stem(f0)].forEach(t => {
+    if (!GROUP_TOKENS[t]) GROUP_TOKENS[t] = [];
+    if (GROUP_TOKENS[t].indexOf(g.id) < 0) GROUP_TOKENS[t].push(g.id);
+  })));
+  forms.forEach(f => { if (f.indexOf(" ") > 0) ALIAS_PHRASES.push([f, f.replace(/\s+/g, "")]); });
+});
+/* «لاب توب» answers as «لابتوب»: a form written with a space also matches as
+   one word, which is how the catalogue spells most of these. */
+function normQuery(s){
+  let t = normAr(s);
+  for (const ph of ALIAS_PHRASES) t = t.split(ph[0]).join(ph[1]);
+  return t;
+}
+/* Which alias groups a product belongs to. cat limits a group to one
+   category; name demands one of its words in the product NAME, so a vacuum
+   in the شاشات category never joins the TV group. */
+function productGroups(p){
+  const toks = normAr([p.name, p.spec || "", p.id.replace(/-/g, " ")].join(" "))
+    .split(/[^a-z0-9\u0600-\u06FF]+/).filter(Boolean);
+  const set = {};
+  toks.forEach(t => { set[t] = 1; });
+  const hay = " " + toks.join(" ") + " ";
+  const nm = " " + normAr(p.name) + " ";
+  const out = [];
+  for (const g of SEARCH_GROUPS) {
+    if (g.cat && p.cat !== g.cat) continue;
+    if (g.name && !g.name.some(h => nm.indexOf(normAr(h)) >= 0)) continue;
+    /* catOnly groups (موبايل، لابتوب) name a category that holds nothing else,
+       so every product in it belongs: the shopper typed the category, not a
+       word the catalogue happens to print. Broad categories such as «big»
+       (fridges, cookers, washing machines) are matched by word instead, or
+       «تكييف» would answer with a fridge. */
+    if (g.catOnly) { out.push(g.id); continue; }
+    const hit = GROUP_FORMS[g.id].some(f => f.indexOf(" ") > 0 ? hay.indexOf(" " + f + " ") >= 0 : !!set[f]);
+    if (hit) out.push(g.id);
+  }
+  return out;
+}
+/* One query word against one product: a name match beats a spec, id or store
+   match, and an alias group answers for every form it lists. */
+function wordHit(p, w){
+  let hit = 0;
+  /* Prefix matching only for words of 3+ letters: at 1-2 letters it turns
+     model codes into brands («hp» used to answer with a 1200W car vacuum
+     whose code is HPW1200, and «ac» with headphones whose id says "active"). */
+  const pre = w.length > 2;
+  if (p._nameToks.some(t => t === w)) hit = 6;
+  else if (pre && p._nameToks.some(t => t.startsWith(w))) hit = 4;
+  else if (p._tokens.some(t => t === w)) hit = 2;
+  else if (pre && p._tokens.some(t => t.startsWith(w))) hit = 1;
+  const gids = GROUP_TOKENS[w];
+  if (gids && p._groups) {
+    const g = gids.find(id => p._groups.indexOf(id) >= 0);
+    if (g) {
+      /* A product that belongs to the alias group is what the shopper asked
+         for, so it outranks a single-word coincidence in another name (the
+         LED strip whose name ends in «تلفزيون» is not a television). 15 is the
+         most a plain name match can reach: 6 + 3 (every word in the name) +
+         5 (the whole query as one phrase). */
+      const inName = GROUP_FORMS[g].some(f => p._nameNorm.indexOf(f) >= 0);
+      hit = Math.max(hit, inName ? 15 : 4);
+      /* Brand-first naming («هواوي نوفا 16s» vs «سماعات هواوي») wins a tie. */
+      if (inName && GROUP_FORMS[g].some(f => p._nameNorm.indexOf(f) === 0)) hit += 1;
+    }
+  }
+  return hit;
+}
 /* Build the whole search index once - called by boot() when the
    catalogue arrives (it is fetched after the page is up). */
 function indexCatalog(){
@@ -1069,6 +1161,14 @@ PRODUCTS.forEach(p => {
   p._rawToks = p._nameNorm.split(/[\s\-–—\/().,،:؛]+/).filter(Boolean);
   const nsp = p._rawToks.flatMap(t => splitNum(t));
   p._nameToks = nsp.concat(nsp.map(stem)).filter(Boolean);
+});
+/* Alias groups per product, plus the one-word form of any multi-word form
+   («باور بانك» → «باوربانك») so a joined query still hits these products. */
+PRODUCTS.forEach(p => {
+  p._groups = productGroups(p);
+  const extra = [];
+  p._groups.forEach(gid => GROUP_FORMS[gid].forEach(f => { if (f.indexOf(" ") > 0) extra.push(f.replace(/\s+/g, "")); }));
+  if (extra.length) p._tokens = p._tokens.concat(extra);
 });
 }
 let activeCat = "all", activeVerdict = "all", query = "";
@@ -1151,8 +1251,8 @@ function render(keepCount){
   if (!PRODUCTS.length) return;   /* catalogue not here yet — nothing to draw */
   const grid = document.getElementById("grid");
   const alerts = getAlerts();
-  const qWords = normAr(query).split(" ").filter(Boolean).flatMap(w => splitNum(w)).map(stem).filter(Boolean);
-  const qNorm = normAr(query).replace(/\s+/g, " ").trim();
+  const qWords = normQuery(query).split(" ").filter(Boolean).flatMap(w => splitNum(w)).map(stem).filter(Boolean);
+  const qNorm = normQuery(query).replace(/\s+/g, " ").trim();
   const qAcc = qWords.some(w => ACC_WORDS.some(a => a.startsWith(w) || w.startsWith(a)));
   let list = PRODUCTS.filter(p => {
     if (activeCat !== "all" && p.cat !== activeCat) return false;
@@ -1170,11 +1270,7 @@ function render(keepCount){
     if (!qWords.length) { p._score = 0; return true; }
     let score = 0;
     for (const w of qWords) {
-      let hit = 0;
-      if (p._nameToks.some(t => t === w)) hit = 6;
-      else if (p._nameToks.some(t => t.startsWith(w))) hit = 4;
-      else if (p._tokens.some(t => t === w)) hit = 2;
-      else if (p._tokens.some(t => t.startsWith(w))) hit = 1;
+      const hit = wordHit(p, w);
       if (!hit) { p._score = 0; return false; }
       score += hit;
       if (/^\d+$/.test(w) && p._rawToks.includes(w)) score += 2;
@@ -1388,7 +1484,7 @@ function showSuggestions(q, failed){
   const wrap = document.getElementById("liveWrap");
   const liveGrid = document.getElementById("liveGrid");
   const title = document.getElementById("liveTitle");
-  const qWords = normAr(q).split(" ").filter(Boolean).flatMap(w => splitNum(w)).map(stem).filter(Boolean);
+  const qWords = normQuery(q).split(" ").filter(Boolean).flatMap(w => splitNum(w)).map(stem).filter(Boolean);
   const usable = p => isFinite(lowestFresh(p));
   /* Suggestions are the last chance to answer the query, so they use the same
      weighting as the grid (name beats spec, accessories down) and they must
@@ -1399,14 +1495,7 @@ function showSuggestions(q, failed){
   const noun = qWords[0] || "";
   const scored = PRODUCTS.filter(usable).map(p => {
     let score = 0;
-    for (const w of qWords) {
-      let hit = 0;
-      if (p._nameToks.some(t => t === w)) hit = 6;
-      else if (p._nameToks.some(t => t.startsWith(w))) hit = 4;
-      else if (p._tokens.some(t => t === w)) hit = 2;
-      else if (p._tokens.some(t => t.startsWith(w))) hit = 1;
-      score += hit;
-    }
+    for (const w of qWords) score += wordHit(p, w);
     if (!qAcc && ACC_WORDS.some(a => p._nameToks.includes(a))) score = score * 0.25;
     return {p: p, score: score, noun: !!noun && p._nameToks.some(t => t.startsWith(noun))};
   }).filter(x => x.score > 0);
@@ -2655,6 +2744,7 @@ def main():
     js = (JS.replace("__FIRST_JSON__", json.dumps(payload[:12], ensure_ascii=False))
             .replace("__TOTAL__", str(len(payload)))
             .replace("__CATS_JSON__", json.dumps(cats, ensure_ascii=False))
+            .replace("__SEARCH_GROUPS__", json.dumps(search_groups(), ensure_ascii=False))
             .replace("__VAPID_PUBLIC_KEY__", VAPID_PUBLIC_KEY))
 
     # The first card is the first thing a shopper sees: preload its image and

@@ -21,6 +21,77 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 const BOT_UA = 'IshtryemtaBot/1.0 (+https://aboyehea.github.io/ishtryemta/)';
 const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type, Authorization' };
 
+// ===== SEARCH ALIASES — generated from search-aliases.json by sync_search_aliases.py. Do not edit by hand. =====
+const SEARCH_GROUPS = [{"id":"case","forms":["كفر","كفرات","غطاء","غطاءات","جراب","جرابات","حافظه","حافظة","case","cover"],"primary":{"ar":"كفر","en":"case"}},{"id":"charger","forms":["شاحن","شواحن","charger","chargers"],"primary":{"ar":"شاحن","en":"charger"}},{"id":"cable","forms":["كابل","كيبل","كابلات","cable","cables"],"primary":{"ar":"كابل","en":"cable"}},{"id":"protector","forms":["سكرين","فيلم حمايه","فيلم حماية","شاشه حمايه","screen protector","protector"],"primary":{"ar":"سكرين حماية","en":"screen protector"}},{"id":"iphone","forms":["iphone","ايفون","ابل","apple"],"primary":{"ar":"ايفون","en":"iphone"}},{"id":"samsung","forms":["samsung","سامسونج","جالاكسي","galaxy"],"primary":{"ar":"سامسونج","en":"samsung"}},{"id":"xiaomi","forms":["xiaomi","شاومي","شياومي"],"primary":{"ar":"شاومي","en":"xiaomi"}},{"id":"redmi","forms":["redmi","ريدمي","ريدمى"],"primary":{"ar":"ريدمي","en":"redmi"}},{"id":"realme","forms":["realme","ريلمي","ريلمى"],"primary":{"ar":"ريلمي","en":"realme"}},{"id":"infinix","forms":["infinix","انفينكس","انفنكس"],"primary":{"ar":"انفينكس","en":"infinix"}},{"id":"honor","forms":["honor","هونر"],"primary":{"ar":"هونر","en":"honor"}},{"id":"oppo","forms":["oppo","اوبو"],"primary":{"ar":"اوبو","en":"oppo"}},{"id":"huawei","forms":["huawei","هواوي"],"primary":{"ar":"هواوي","en":"huawei"}},{"id":"tecno","forms":["tecno","تكنو"],"primary":{"ar":"تكنو","en":"tecno"}},{"id":"nokia","forms":["nokia","نوكيا"],"primary":{"ar":"نوكيا","en":"nokia"}},{"id":"lenovo","forms":["lenovo","لينوفو"],"primary":{"ar":"لينوفو","en":"lenovo"}},{"id":"dell","forms":["dell","ديل"],"primary":{"ar":"ديل","en":"dell"}},{"id":"hp","forms":["hp","اتش بي","hp laptop"],"primary":{"ar":"اتش بي","en":"hp"}},{"id":"asus","forms":["asus","اسوس"],"primary":{"ar":"اسوس","en":"asus"}},{"id":"acer","forms":["acer","ايسر"],"primary":{"ar":"ايسر","en":"acer"}},{"id":"toshiba","forms":["toshiba","توشيبا"],"primary":{"ar":"توشيبا","en":"toshiba"}},{"id":"lg","forms":["lg","ال جي","إل جي"],"primary":{"ar":"ال جي","en":"lg"}},{"id":"sony","forms":["sony","سوني"],"primary":{"ar":"سوني","en":"sony"}},{"id":"playstation","forms":["playstation","بلايستيشن","بلاي ستيشن","ps5","ps4"],"primary":{"ar":"بلايستيشن","en":"playstation"}},{"id":"xbox","forms":["xbox","اكس بوكس","إكس بوكس"],"primary":{"ar":"اكس بوكس","en":"xbox"}},{"id":"nintendo","forms":["nintendo","نينتندو","سويتش","switch"],"primary":{"ar":"نينتندو","en":"nintendo"}},{"id":"anker","forms":["anker","انكر","ساوندكور","soundcore"],"primary":{"ar":"انكر","en":"anker"}},{"id":"ugreen","forms":["ugreen","يوجرين"],"primary":{"ar":"يوجرين","en":"ugreen"}},{"id":"jbl","forms":["jbl"],"primary":{"ar":"jbl","en":"jbl"}},{"id":"casio","forms":["casio","كاسيو"],"primary":{"ar":"كاسيو","en":"casio"}},{"id":"philips","forms":["philips","فيليبس"],"primary":{"ar":"فيليبس","en":"philips"}},{"id":"braun","forms":["braun","براون"],"primary":{"ar":"براون","en":"braun"}},{"id":"haier","forms":["haier","هاير"],"primary":{"ar":"هاير","en":"haier"}},{"id":"fresh","forms":["fresh","فريش"],"primary":{"ar":"فريش","en":"fresh"}},{"id":"unionaire","forms":["unionaire","يونيون اير"],"primary":{"ar":"يونيون اير","en":"unionaire"}},{"id":"zanussi","forms":["zanussi","زانوسي"],"primary":{"ar":"زانوسي","en":"zanussi"}},{"id":"ariston","forms":["ariston","اريستون"],"primary":{"ar":"اريستون","en":"ariston"}},{"id":"tornado","forms":["tornado","تورنيدو"],"primary":{"ar":"تورنيدو","en":"tornado"}},{"id":"midea","forms":["midea","ميديا"],"primary":{"ar":"ميديا","en":"midea"}},{"id":"sharp","forms":["sharp","شارب"],"primary":{"ar":"شارب","en":"sharp"}},{"id":"total","forms":["total","توتال"],"primary":{"ar":"توتال","en":"total"}},{"id":"bosch","forms":["bosch","بوش"],"primary":{"ar":"بوش","en":"bosch"}},{"id":"logitech","forms":["logitech","لوجيتك"],"primary":{"ar":"لوجيتك","en":"logitech"}},{"id":"microsoft","forms":["microsoft","مايكروسوفت"],"primary":{"ar":"مايكروسوفت","en":"microsoft"}},{"id":"adidas","forms":["adidas","اديداس"],"primary":{"ar":"اديداس","en":"adidas"}},{"id":"phones","cat":"phones","forms":["موبايل","موبايلات","تليفون","تليفونات","هاتف","هواتف","جوال","phone","phones","smartphone","mobile"],"primary":{"ar":"موبايل","en":"smartphone"},"catOnly":true},{"id":"laptops","cat":"laptops","forms":["لابتوب","لابتوبات","لاب توب","لاب توبات","كمبيوتر","كمبيوترات","laptop","laptops","notebook","pc"],"primary":{"ar":"لابتوب","en":"laptop"},"catOnly":true},{"id":"tv","cat":"screens","name":["بوصه","بوصة"," tv","تي في","تلفزيون","تلفزيونات","شاشه","شاشة"],"forms":["تلفزيون","تلفزيونات","تليفزيون","تي في","tv","television","شاشه","شاشة"],"primary":{"ar":"تلفزيون","en":"tv"}},{"id":"fridge","cat":"big","forms":["ثلاجه","ثلاجة","تلاجه","تلاجة","ثلاجات","refrigerator","fridge"],"primary":{"ar":"ثلاجة","en":"refrigerator"}},{"id":"freezer","cat":"big","forms":["ديب فريزر","فريزر","freezer"],"primary":{"ar":"ديب فريزر","en":"freezer"}},{"id":"washing","cat":"big","forms":["غساله","غسالة","غسالات","washing machine","washer"],"primary":{"ar":"غسالة","en":"washing machine"}},{"id":"dishwasher","cat":"big","forms":["غساله اطباق","غسالة اطباق","غسالة أطباق","dishwasher"],"primary":{"ar":"غسالة أطباق","en":"dishwasher"}},{"id":"cooker","cat":"big","forms":["بوتاجاز","بوتجاز","بوتوجاز","فرن","cooker","oven","stove"],"primary":{"ar":"بوتاجاز","en":"cooker"}},{"id":"ac","cat":"big","forms":["تكييف","تكييفات","مكيف","air conditioner","conditioner"],"primary":{"ar":"تكييف","en":"air conditioner"}},{"id":"heater","cat":"heaters","forms":["سخان","سخانات","سخان كهرباء","water heater","heater"],"primary":{"ar":"سخان","en":"water heater"},"catOnly":true},{"id":"vacuum","forms":["مكنسه","مكنسة","مكانس","vacuum","vacuum cleaner"],"primary":{"ar":"مكنسة","en":"vacuum cleaner"}},{"id":"microwave","cat":"kitchen","forms":["ميكروويف","ميكرويف","microwave"],"primary":{"ar":"ميكروويف","en":"microwave"}},{"id":"airfryer","cat":"kitchen","forms":["قلايه","قلاية","قلايات","air fryer","airfryer","fryer"],"primary":{"ar":"قلاية هوائية","en":"air fryer"}},{"id":"blender","cat":"kitchen","forms":["خلاط","خلاطات","blender"],"primary":{"ar":"خلاط","en":"blender"}},{"id":"kettle","cat":"kitchen","forms":["كاتيل","غلايه","غلاية","kettle"],"primary":{"ar":"غلاية","en":"kettle"}},{"id":"iron","forms":["مكواه","مكواة","مكوات","steam iron"],"primary":{"ar":"مكواة","en":"steam iron"}},{"id":"fan","cat":"home","forms":["مروحه","مروحة","مراوح","fan"],"primary":{"ar":"مروحة","en":"fan"}},{"id":"audio","cat":"audio","forms":["سماعات","سماعه","سماعة","هيدفون","headphones","earbuds","headset"],"primary":{"ar":"سماعات","en":"headphones"}},{"id":"speaker","forms":["سبيكر","مكبر صوت","speaker","soundbar","ساوند بار"],"primary":{"ar":"سبيكر","en":"speaker"}},{"id":"watch","cat":"watches","forms":["ساعه","ساعة","ساعات","watch","watches","smartwatch"],"primary":{"ar":"ساعة","en":"watch"},"catOnly":true},{"id":"powerbank","cat":"power-banks","forms":["باور بانك","باوربانك","power bank","powerbank"],"primary":{"ar":"باور بانك","en":"power bank"},"catOnly":true},{"id":"perfume","cat":"perfumes","forms":["عطر","عطور","perfume"],"primary":{"ar":"عطر","en":"perfume"},"catOnly":true},{"id":"shoes","cat":"shoes","forms":["حذاء","جزمه","جزمة","shoes","sneakers"],"primary":{"ar":"حذاء","en":"shoes"},"catOnly":true},{"id":"gaming","cat":"gaming","forms":["جيمنج","gaming","لعبة","العاب"],"primary":{"ar":"جيمنج","en":"gaming"},"catOnly":true}];
+// ===== END SEARCH ALIASES =====
+
+// Arabic normalisation, identical to the site's normAr: hamza forms unified,
+// ة→ه, ى→ي, Arabic-Indic digits to ASCII, diacritics/tatweel/zero-width marks
+// stripped, spaces collapsed. A shopper types «ايفون» or «آيفون»; the stores
+// index one spelling and answer nothing for the other, so we normalise first
+// and try the variants below.
+function normArW(s) {
+  return String(s || '').toLowerCase()
+    .replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي')
+    .replace(/[٠-٩]/g, (d) => '٠١٢٣٤٥٦٧٨٩'.indexOf(d))
+    .replace(/[\u064B-\u0655\u0640\u200B-\u200F]/g, '')
+    .replace(/\s+/g, ' ').trim();
+}
+const ALIAS_TOKENS = {};
+const ALIAS_PHRASES = [];
+const ALIAS_GROUPS = {};
+SEARCH_GROUPS.forEach((g) => {
+  ALIAS_GROUPS[g.id] = g;
+  (g.forms || []).forEach((f) => {
+    const n = normArW(f);
+    if (!n) return;
+    [n, n.replace(/\s+/g, '')].forEach((t) => {
+      if (!ALIAS_TOKENS[t]) ALIAS_TOKENS[t] = [];
+      if (ALIAS_TOKENS[t].indexOf(g.id) < 0) ALIAS_TOKENS[t].push(g.id);
+    });
+    if (n.indexOf(' ') > 0) ALIAS_PHRASES.push([n, n.replace(/\s+/g, '')]);
+  });
+});
+
+// Query variants for the live stores, in the order we try them: the raw query,
+// the same query with split words joined («لاب توب» → «لابتوب»), then the
+// English alias of every brand/category word, then the Arabic alias. Noon and
+// Jumia answer «iphone 15» and return nothing for «ايفون 15», so without the
+// English variant an Arabic shopper never reaches the same product.
+function queryVariants(q) {
+  const raw = String(q || '').replace(/\s+/g, ' ').trim();
+  const base = normArW(raw);
+  let joined = base;
+  ALIAS_PHRASES.forEach((ph) => { joined = joined.split(ph[0]).join(ph[1]); });
+  const toks = joined.split(' ').filter(Boolean);
+  const en = [], ar = [];
+  toks.forEach((t) => {
+    const ids = ALIAS_TOKENS[t];
+    const g = ids && ids.length ? (ALIAS_GROUPS[ids[0]] || {}) : null;
+    const pr = (g && g.primary) || {};
+    en.push(pr.en || t);
+    ar.push(pr.ar ? normArW(pr.ar) : t);
+  });
+  const out = [];
+  const baseNorm = normArW(raw);
+  const push = (v) => {
+    const s2 = String(v || '').replace(/\s+/g, ' ').trim();
+    if (!s2 || out.indexOf(s2) >= 0) return;
+    /* A variant that normalises to the same string as the raw query asks the
+       store the same question twice; skip it. */
+    if (s2 !== raw && normArW(s2) === baseNorm) return;
+    out.push(s2);
+  };
+  push(raw);
+  push(en.join(' '));
+  push(ar.join(' '));
+  /* The joined form only matters when an Arabic word was written split
+     («لاب توب»); for any other query it is just the normalised duplicate. */
+  if (joined !== base && /[\u0600-\u06FF]/.test(base)) push(joined);
+  return out.slice(0, 3);
+}
+
+
 // Noon affiliate tracking — VERIFIED live 2026-12-05 01:24: identical on every
 // generated Noon affiliate link (custom product link + UAE/KSA homepage links).
 // Appended to every Noon buyUrl the worker returns.
@@ -1699,7 +1770,10 @@ export default {
             r.buyUrl.includes('utm_medium=AFF5ba6fa48ec76') &&
             r.buyUrl.includes('utm_source=C1000264L')) ||
           (r.store === 'jumia' && r.buyUrl.includes('jmia.io'))));
-      const qKey = 'sc:' + q.toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 100);
+      /* Cache and warm-cache keys are built from the NORMALISED query, so
+         «ايفون» and «آيفون» share one entry instead of missing each other. */
+      const qNorm = normArW(q).slice(0, 100);
+      const qKey = 'sc:' + qNorm;
       // Fresh-cache fast path: a repeated query within 10 minutes is served
       // instantly from the Cache API (tracked results only — old cache entries are
       // filtered by trackedOnly and ignored when nothing tracked remains).
@@ -1717,7 +1791,22 @@ export default {
         } catch { /* cache read must never break search */ }
       }
       const deepMap = await getJumiaDeep();
-      const [n, j] = await Promise.all([searchNoon(q, dbg), searchJumia(q, dbg, deepMap)]);
+      /* Try the query variants in order (raw, joined, English alias, Arabic
+         alias) and stop as soon as both stores have answered. A single
+         Arabic word that Noon does not index («ايفون», «لابتوب») now reaches
+         the same products as its English spelling. */
+      const variants = queryVariants(q);
+      const tried = [];
+      let n = { store: 'noon', ok: false, status: 0, results: [] };
+      let j = { store: 'jumia', ok: false, status: 0, results: [] };
+      for (const v of variants) {
+        tried.push(v);
+        const [nn, jj] = await Promise.all([searchNoon(v, dbg), searchJumia(v, dbg, deepMap)]);
+        if (!n.results.length) n = nn;
+        if (!j.results.length) j = jj;
+        if (n.results.length && j.results.length) break;
+      }
+      const queryUsed = tried.length ? tried[tried.length - 1] : q;
       let noonResults = trackedOnly(n.results);
       // NOON WARM CACHE (2026-12-13): Noon 520s every direct worker request
       // (WAF on Cloudflare Workers egress; worked until ~2026-12-06). A
@@ -1730,7 +1819,7 @@ export default {
       let noonCache = null;
       if (!noonResults.length && env.PUSH_SUBS) {
         try {
-          const norm = (x) => x.toLowerCase().replace(/\s+/g, ' ').trim();
+          const norm = (x) => normArW(x);
           const nq = norm(q);
           let entry = await env.PUSH_SUBS.get('noonwarm:' + nq.slice(0, 100), 'json');
           if (!entry || !entry.results || !entry.results.length) {
@@ -1761,6 +1850,7 @@ export default {
       const jumiaResults = trackedOnly(j.results);
       const results = [...noonResults, ...jumiaResults].sort((a, b) => a.price - b.price);
       const sources = {
+        query: { raw: q, normalised: qNorm, tried: tried, used: queryUsed },
         noon: { ok: n.ok || !!noonCache, count: noonResults.length, status: n.status, error: n.error, attempts: n.attempts, attemptsLog: dbg ? n.attemptsLog : undefined, searchUrl: n.searchUrl, diag: n.diag, ...(noonCache || {}) },
         jumia: { ok: j.ok, count: jumiaResults.length, status: j.status, error: j.error, attempts: j.attempts, searchUrl: j.searchUrl, diag: j.diag },
       };
