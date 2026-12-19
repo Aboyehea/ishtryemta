@@ -23,6 +23,11 @@
 <meta name="mitgo-verification" content="84295fd1-ceb0-4038-a4b8-a4fc69963697" />
 <meta name="mitgo-verification" content="593e5503-2aa3-4390-934a-456d9db3e7a0" />
 <title>اشتري إمتى | مقارنة أسعار كل حاجة في مصر — أرخص سعر</title>
+<!-- Speed (2026-12-19): the catalogue is fetched by the preload scanner as soon
+     as the document starts parsing, not after it. -->
+<script src="products/catalogue.js" defer></script>
+<link rel="preconnect" href="https://www.tgfone.com" crossorigin />
+<link rel="preload" as="image" href="https://www.tgfone.com/img_master/product/medium/20260115170512_1.jpg?v=2026-01-15%2017:05:13" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -12736,16 +12741,19 @@ function catalogFailed(){
   const grid = document.getElementById("grid");
   if (grid && !booted) grid.innerHTML = '<div class="empty">مش قادرين نحمّل المنتجات دلوقتي — اسحب الصفحة عشان تحدّثها.</div>';
 }
-/* Fetch the catalogue now that the page itself is up. */
+/* products/catalogue.js is a deferred script in <head>, so it downloads while
+   the page parses. Start as soon as it is there (or when parsing finishes). */
 (function loadCatalog(){
   const rc = document.getElementById("resultsCount");
-  if (rc) rc.textContent = "بنحمّل المنتجات…";
-  const s = document.createElement("script");
-  s.src = "products/catalogue.js";
-  s.async = true;
-  s.onload = () => { if (window.PDATA && window.PDATA.products) { PRODUCTS = window.PDATA.products; boot(); } else catalogFailed(); };
-  s.onerror = catalogFailed;
-  document.head.appendChild(s);
+  if (rc && !booted) rc.textContent = "بنحمّل المنتجات…";
+  function start(){
+    if (window.PDATA && window.PDATA.products) { PRODUCTS = window.PDATA.products; boot(); }
+    else if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+    else catalogFailed();
+  }
+  if (window.PDATA) start();
+  else if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else setTimeout(start, 0);
 })();
 </script>
 </body>

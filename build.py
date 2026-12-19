@@ -1615,16 +1615,19 @@ function catalogFailed(){
   const grid = document.getElementById("grid");
   if (grid && !booted) grid.innerHTML = '<div class="empty">مش قادرين نحمّل المنتجات دلوقتي — اسحب الصفحة عشان تحدّثها.</div>';
 }
-/* Fetch the catalogue now that the page itself is up. */
+/* products/catalogue.js is a deferred script in <head>, so it downloads while
+   the page parses. Start as soon as it is there (or when parsing finishes). */
 (function loadCatalog(){
   const rc = document.getElementById("resultsCount");
-  if (rc) rc.textContent = "بنحمّل المنتجات…";
-  const s = document.createElement("script");
-  s.src = "products/catalogue.js";
-  s.async = true;
-  s.onload = () => { if (window.PDATA && window.PDATA.products) { PRODUCTS = window.PDATA.products; boot(); } else catalogFailed(); };
-  s.onerror = catalogFailed;
-  document.head.appendChild(s);
+  if (rc && !booted) rc.textContent = "بنحمّل المنتجات…";
+  function start(){
+    if (window.PDATA && window.PDATA.products) { PRODUCTS = window.PDATA.products; boot(); }
+    else if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+    else catalogFailed();
+  }
+  if (window.PDATA) start();
+  else if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else setTimeout(start, 0);
 })();
 </script>"""
 
@@ -1857,6 +1860,10 @@ HTML_TEMPLATE = """<!doctype html>
 <meta name="mitgo-verification" content="84295fd1-ceb0-4038-a4b8-a4fc69963697" />
 <meta name="mitgo-verification" content="593e5503-2aa3-4390-934a-456d9db3e7a0" />
 <title>اشتري إمتى | مقارنة أسعار كل حاجة في مصر — أرخص سعر</title>
+<!-- Speed (2026-12-19): the catalogue is fetched by the preload scanner as soon
+     as the document starts parsing, not after it. -->
+<script src="products/catalogue.js" defer></script>
+__PRELOAD__
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -2596,6 +2603,17 @@ def main():
     js = (JS.replace("__CATS_JSON__", json.dumps(cats, ensure_ascii=False))
             .replace("__VAPID_PUBLIC_KEY__", VAPID_PUBLIC_KEY))
 
+    # The first card is the first thing a shopper sees: preload its image and
+    # warm its host so the largest paint is not stuck behind the data file.
+    lcp_preload = ""
+    if products and products[0].get("image"):
+        from urllib.parse import urlsplit
+        img0 = products[0]["image"]
+        origin0 = urlsplit(img0).scheme + "://" + urlsplit(img0).netloc
+        lcp_preload = ('<link rel="preconnect" href="%s" crossorigin />\n'
+                       '<link rel="preload" as="image" href="%s" />'
+                       % (html.escape(origin0, quote=True), html.escape(img0, quote=True)))
+
     html_out = (HTML_TEMPLATE
                 .replace("__DESC__", html.escape(desc, quote=True))
                 .replace("__KEYWORDS__", html.escape(keywords, quote=True))
@@ -2606,6 +2624,7 @@ def main():
                 .replace("__GA4__", ga4)
                 .replace("__ADSENSE__", adsense)
                 .replace("__CSS__", CSS)
+                .replace("__PRELOAD__", lcp_preload)
                 .replace("__UPDATED_AR__", updated_ar)
                 .replace("__JS__", js))
     with open(OUT_HTML, "w", encoding="utf-8") as f:
