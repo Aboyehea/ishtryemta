@@ -1,323 +1,300 @@
 {
   "date": "2026-12-19",
   "checked": 50,
-  "updated": 5,
+  "updated": 0,
   "blocked": 0,
   "no_price": 0,
   "errors": 0,
-  "verdict_changes": 3,
-  "needs_browser_check": [
-    "infinix-hot-60-pro:jumia",
-    "realme-c75:jumia",
-    "lg-washer-f4y2vygyp-9kg:jumia",
-    "black-decker-airfryer-af350-b5:jumia",
-    "philips-airfryer-hd9200-91:jumia",
-    "samsung-65-u8000h:jumia"
-  ],
+  "verdict_changes": 0,
+  "needs_browser_check": [],
   "unavailable_count": 7,
   "unavailable_products": [
     {
       "product": "pampers-baby-dry-size-1-60",
       "store": "jumia",
-      "reason": "redirect_category"
+      "reason": "persisted_unavailable"
     },
     {
       "product": "infinix-hot-60-pro",
       "store": "jumia",
-      "reason": "redirect_category"
+      "reason": "persisted_unavailable"
     },
     {
       "product": "realme-c75",
       "store": "jumia",
-      "reason": "redirect_category"
+      "reason": "persisted_unavailable"
     },
     {
       "product": "lg-washer-f4y2vygyp-9kg",
       "store": "jumia",
-      "reason": "redirect_category"
+      "reason": "persisted_unavailable"
     },
     {
       "product": "black-decker-airfryer-af350-b5",
       "store": "jumia",
-      "reason": "redirect_category"
+      "reason": "persisted_unavailable"
     },
     {
       "product": "philips-airfryer-hd9200-91",
       "store": "jumia",
-      "reason": "redirect_category"
+      "reason": "persisted_unavailable"
     },
     {
       "product": "samsung-65-u8000h",
       "store": "jumia",
-      "reason": "redirect_category"
+      "reason": "persisted_unavailable"
     }
   ],
   "details": [
     {
-      "product": "70mai-a810-dash-cam",
+      "product": "jbl-flip-7",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "galaxy-a16",
+      "product": "jbl-go-4",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "galaxy-a26",
+      "product": "samsung-galaxy-buds-core",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "galaxy-a35",
-      "store": "jumia",
-      "status": "ok",
-      "old_price": 21800,
-      "new_price": 21850
-    },
-    {
-      "product": "honor-x5c-plus",
+      "product": "logitech-g502-hero",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "honor-x7d",
-      "store": "jumia",
-      "status": "ok",
-      "old_price": 16450,
-      "new_price": 16666
-    },
-    {
-      "product": "infinix-hot-60-pro",
-      "store": "jumia",
-      "status": "unavailable",
-      "reason": "redirect_category"
-    },
-    {
-      "product": "infinix-hot-60i",
+      "product": "nintendo-switch-oled",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "infinix-hot-70",
+      "product": "sony-pulse-elite",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "infinix-note-50s",
-      "store": "jumia",
-      "status": "ok",
-      "old_price": 20151.66,
-      "new_price": 20655.45
-    },
-    {
-      "product": "oppo-reno-16f-5g",
-      "store": "jumia",
-      "status": "ok",
-      "old_price": 29444,
-      "new_price": 30175
-    },
-    {
-      "product": "realme-c71",
+      "product": "puma-smash-3-0",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "realme-c75",
-      "store": "jumia",
-      "status": "unavailable",
-      "reason": "redirect_category"
-    },
-    {
-      "product": "realme-c75x",
+      "product": "adidas-duramo-sl-2-women",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "lg-washer-f4y2vygyp-9kg",
-      "store": "jumia",
-      "status": "unavailable",
-      "reason": "redirect_category"
-    },
-    {
-      "product": "samsung-fridge-rt40a3010sa-396",
+      "product": "nike-court-vision-low-next-nature-women",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "sharp-fridge-sj-58c-450",
+      "product": "nike-downshifter-13-women",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "zanussi-cooker-zcg94396xb-90",
+      "product": "adidas-breaknet-3-0-jq4647",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "black-decker-airfryer-af350-b5",
-      "store": "jumia",
-      "status": "unavailable",
-      "reason": "redirect_category"
-    },
-    {
-      "product": "braun-blender-jb-1023",
+      "product": "adidas-cloudfoam-flex-laces-hq4960",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "braun-hand-blender-mq20001mwh",
+      "product": "adidas-galaxy-8",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "fresh-airfryer-faf-d1500b-5l",
+      "product": "adidas-questar-3-ji4623",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "kenwood-mixer-khh01-000si",
+      "product": "adidas-response-runner-2-kk4301",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "philips-airfryer-hd9200-91",
-      "store": "jumia",
-      "status": "unavailable",
-      "reason": "redirect_category"
-    },
-    {
-      "product": "tefal-airfryer-ey2418eg-5l",
+      "product": "adidas-runfalcon-5-ie8593",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "ariston-heater-rubis-pro-50",
+      "product": "nike-court-vision-lo-nn-dh3158-003",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "ariston-heater-speed-evo-10ng-gas",
+      "product": "nike-downshifter-13-women-fd6476",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "fresh-heater-gas-10l-500021925",
+      "product": "nike-promina-fv6343",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "fresh-heater-relax-50",
+      "product": "nike-run-defy-women-hm9593-002",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "fresh-heater-relax-80",
+      "product": "adidas-classic-3-bar-logo-backpack",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "zanussi-heater-zye05031wn-50",
+      "product": "casio-a700wevg-9adf",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "haier-43-h43s80gfx",
+      "product": "casio-ae-1000w-4bvdf",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "lg-43-lm6370pva",
+      "product": "casio-ae-1100w-1avdf",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-32-h5000",
+      "product": "casio-ae-1300wh-1a2vdf",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-50-u8000h",
+      "product": "casio-gbx-100-8dr",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-55-m70h-mini-led",
+      "product": "casio-hdc-700-1avdf",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-55-u8000h",
+      "product": "casio-w-217hm-5avdf",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-58-u8000f",
+      "product": "casio-w-219h-2avdf",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "samsung-65-u8000h",
-      "store": "jumia",
-      "status": "unavailable",
-      "reason": "redirect_category"
-    },
-    {
-      "product": "tornado-55ua5300e",
+      "product": "cerave-blemish-control-cleanser-236ml",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "asus-vivobook-15-x1504ma-bq853w",
+      "product": "cerave-facial-moisturizing-lotion-pm-52ml",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "asus-vivobook-15-x1504va-bq4615w",
+      "product": "cerave-hydrating-cleanser-236ml",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "dell-pro-15-pv15250-i5",
+      "product": "cerave-hydrating-cleanser-473ml",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "dell-vostro-3530-i7",
+      "product": "cerave-moisturizing-cream-340g",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "hp-15-fd2040ne",
+      "product": "cerave-moisturizing-lotion-473ml",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "lenovo-ideapad-slim-3-15iru8",
+      "product": "garnier-micellar-water-400ml",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "anker-soundcore-liberty-5",
+      "product": "la-roche-posay-cicaplast-baume-b5-plus-40ml",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "honor-choice-earbuds-x5-anc",
+      "product": "loreal-hyaluron-expert-serum-30ml",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "honor-choice-earbuds-x7-lite",
+      "product": "maybelline-fit-me-120-classic-ivory",
       "store": "jumia",
       "status": "ok"
     },
     {
-      "product": "jbl-flip-6",
+      "product": "lattafa-asad-bourbon-edp-100ml",
       "store": "jumia",
-      "status": "ok",
-      "old_price": 5095.53,
-      "new_price": 5115
+      "status": "ok"
+    },
+    {
+      "product": "lattafa-asad-edp-100ml",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "lattafa-badee-al-oud-honor-glory-edp-100ml",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "lattafa-fakhar-edp-100ml",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "rasasi-daarej-pour-homme-verve-edp-100ml",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "rasasi-daarej-women-edp-100ml",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "rasasi-hawas-black-edp-100ml",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "rasasi-hawas-elixir-edp-100ml",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "rasasi-hawas-ice-edp-100ml",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "jac-oil-heater-ngh-3211b-11",
+      "store": "jumia",
+      "status": "ok"
+    },
+    {
+      "product": "tefal-fan-vg4110ee-16",
+      "store": "jumia",
+      "status": "ok"
     }
   ],
   "slice_unusable_price_records": 0,
@@ -325,142 +302,146 @@
   "unusable_price_records_outside_slice": 14,
   "skipped_unusable_price_records": 0,
   "skipped_unusable_history_records": 0,
+  "old_price_sanitizer": {
+    "nulled_count": 0,
+    "rule": "price < old_price <= 2.5 * price, and not a rounded placeholder (old_price >= 100000, divisible by 10000, >= 1.8 * price)",
+    "products": []
+  },
   "reason_price_syncs": 0,
   "notify": {
     "skipped": "no_drop"
   },
-  "products_refreshed": 44,
+  "products_refreshed": 50,
   "refresh_scope": "Jumia URLs only; other retailer URLs were not fetched in this slice",
   "slice": {
-    "start_index": 55,
-    "end_index_exclusive": 107,
+    "start_index": 107,
+    "end_index_exclusive": 158,
     "product_indices": [
-      55,
-      56,
-      57,
-      58,
-      59,
-      60,
-      61,
-      62,
-      63,
-      64,
-      65,
-      66,
-      67,
-      68,
-      70,
-      71,
-      72,
-      74,
-      75,
-      76,
-      77,
-      78,
-      79,
-      80,
-      81,
-      82,
-      83,
-      84,
-      85,
-      86,
-      87,
-      88,
-      89,
-      90,
-      91,
-      92,
-      93,
-      94,
-      95,
-      96,
-      97,
-      98,
-      99,
-      100,
-      101,
-      102,
-      103,
-      104,
-      105,
-      106
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157
     ],
     "product_indices_selected": [
-      55,
-      56,
-      57,
-      58,
-      59,
-      60,
-      61,
-      62,
-      63,
-      64,
-      65,
-      66,
-      67,
-      68,
-      70,
-      71,
-      72,
-      74,
-      75,
-      76,
-      77,
-      78,
-      79,
-      80,
-      81,
-      82,
-      83,
-      84,
-      85,
-      86,
-      87,
-      88,
-      89,
-      90,
-      91,
-      92,
-      93,
-      94,
-      95,
-      96,
-      97,
-      98,
-      99,
-      100,
-      101,
-      102,
-      103,
-      104,
-      105,
-      106
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157
     ],
     "products_with_jumia_urls": 50,
     "jumia_urls_selected": 50,
     "catalogue_size": 857,
-    "products_without_jumia_url_in_range": 2,
+    "products_without_jumia_url_in_range": 1,
     "wrapped_catalogue": false
   },
   "refresh_cursor": {
-    "next_index": 107,
-    "next_product_id": "jbl-flip-7",
+    "next_index": 158,
+    "next_product_id": "tefal-fan-vg4130ee-16",
     "cycle": 0,
     "slice_url_target": 50,
-    "last_completed_at": "2026-12-19T17:51:35+02:00",
+    "last_completed_at": "2026-12-19T18:08:51+02:00",
     "total_catalogue_products": 857
   },
   "store_summary": {
     "jumia": {
       "attempted_urls": 50,
       "status_counts": {
-        "ok": 44,
-        "unavailable": 6
+        "ok": 50
       },
-      "products_with_successful_read": 44,
-      "last_attempt_at": "2026-12-19T17:51:35+02:00"
+      "products_with_successful_read": 50,
+      "last_attempt_at": "2026-12-19T18:08:51+02:00"
     },
     "noon": {
       "attempted_urls": 0,
@@ -505,19 +486,6 @@
       "cursor_advanced": false
     }
   ],
-  "catalogue_cycle_estimate": {
-    "jumia_urls_total": 264,
-    "urls_per_run_target": 50,
-    "runs_per_cycle": 6,
-    "hours_at_hourly_schedule": 6,
-    "scope_note": "products without Jumia URLs require the separate retailer path"
-  },
-  "prior_full_scan": {
-    "status": "execution_timeout_before_data_write",
-    "elapsed_limit_seconds": 120,
-    "request_counts_per_store": "unknown",
-    "notify_called": false
-  },
   "manual_data_corrections": {
     "galaxy-a17": {
       "store": "jumia",
@@ -542,5 +510,18 @@
         "loreal-paris-elvive-glycolic-gloss-shampoo-for-2"
       ]
     }
+  },
+  "catalogue_cycle_estimate": {
+    "jumia_urls_total": 264,
+    "urls_per_run_target": 50,
+    "runs_per_cycle": 6,
+    "hours_at_hourly_schedule": 6,
+    "scope_note": "products without Jumia URLs require the separate retailer path"
+  },
+  "prior_full_scan": {
+    "status": "execution_timeout_before_data_write",
+    "elapsed_limit_seconds": 120,
+    "request_counts_per_store": "unknown",
+    "notify_called": false
   }
 }
