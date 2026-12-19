@@ -1158,18 +1158,23 @@ async function adminVerify(env, request) {
 //   1. the Cache API (free, no write quota) - used first, and it starts
 //      working the day this worker gets a custom-domain route;
 //   2. one KV key, 'sc:map', holding a bounded map of recent queries, written
-//      at most once every 3 minutes. That caps KV writes at a few hundred a
-//      day no matter how many distinct queries arrive, instead of one per
-//      query.
+//      at most once every 5 minutes. That caps KV writes at 288 a day no
+//      matter how many distinct queries arrive, instead of one per query.
 const SC_MAP_KEY = 'sc:map';
 const SC_MAP_MAX = 120;              // entries kept in the map
 const SC_MAP_TTL_MS = 3600 * 1000;   // same 1h life the per-query keys had
-const SC_FLUSH_MS = 3 * 60 * 1000;   // at most one map write per 3 min
+const SC_FLUSH_MS = 5 * 60 * 1000;   // at most one map write per 5 min (<=288 a day)
 const SC_CACHE_HOST = 'https://search-cache.ishtryemta.internal/';
 const scPending = new Map();         // entries waiting for the next map write
 
 function scCacheRequest(qKey) {
   return new Request(SC_CACHE_HOST + encodeURIComponent(qKey), { method: 'GET' });
+}
+
+// An entry is usable for one hour, exactly like the 1h TTL the per-query KV
+// keys carried.
+function scUsable(e) {
+  return !!e && Array.isArray(e.results) && !!e.at && Date.now() - Date.parse(e.at) < SC_MAP_TTL_MS;
 }
 
 async function scGet(env, qKey) {
@@ -1179,16 +1184,21 @@ async function scGet(env, qKey) {
       const hit = await caches.default.match(scCacheRequest(qKey));
       if (hit) {
         const j = await hit.json();
-        if (j && Array.isArray(j.results)) return j;
+        if (scUsable(j)) return j;
       }
     }
   } catch { /* cache read must never break search */ }
+  // Entries still waiting for the next map write (same isolate only): serves
+  // the immediate repeat search without a KV write, which KV's ~60s
+  // consistency would otherwise miss anyway.
+  const pending = scPending.get(qKey);
+  if (scUsable(pending)) return pending;
   // Layer 2: the bounded KV map.
   if (!env || !env.PUSH_SUBS) return null;
   try {
     const map = await env.PUSH_SUBS.get(SC_MAP_KEY, 'json');
     const e = map && map.entries && map.entries[qKey];
-    return e && Array.isArray(e.results) ? e : null;
+    return scUsable(e) ? e : null;
   } catch { return null; }
 }
 
