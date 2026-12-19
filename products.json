@@ -20743,10 +20743,10 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "ae-iphone-case-silicone",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sff356c9ca1fe4fe58bb37d92f8be74ccm.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-19",
    "name": "غطاء هاتف سيليكون سائل لآيفون 17/16 برو ماكس مقاوم للصدمات",
    "retailers": [
     {
@@ -20755,23 +20755,24 @@
      "delivery": "16-21 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 61.89,
-     "stale": true,
+     "last_checked": "2026-12-19",
+     "price": 60.32,
+     "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005013438448221.html"
+     "url": "https://www.aliexpress.com/item/1005013438448221.html",
+     "old_price": null
     }
    ],
    "spec": "سيليكون سائل • مقاوم للصدمات • ضد بصمات الأصابع • قابل للغسل • آيفون 17/16 برو ماكس",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 61.89 لـ 60.32 — وفّرت 1.57 جنيه"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "ae-usbc-cable-240w",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S662a1b9fb4184ebdbc153459dbc275cdY.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-19",
    "name": "كابل شحن 240 واط نايلون USB-C بشاشة LED",
    "retailers": [
     {
@@ -20780,23 +20781,24 @@
      "delivery": "16-21 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 60.39,
-     "stale": true,
+     "last_checked": "2026-12-19",
+     "price": 60.32,
+     "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005013270362263.html"
+     "url": "https://www.aliexpress.com/item/1005013270362263.html",
+     "old_price": null
     }
    ],
    "spec": "شحن سريع 240 واط • نايلون • تيار 5 أمبير • شاشة LED رقمية • أطوال 1 / 1.5 / 2 متر",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 60.39 لـ 60.32 — وفّرت 0.07 جنيه"
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "ae-magsafe-charger",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0e978a218e0f4a79b037ef87cabcff88i.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-19",
    "name": "شاحن لاسلكي مغناطيسي صغير MagSafe لآيفون وآيربودز",
    "retailers": [
     {
@@ -20805,16 +20807,17 @@
      "delivery": "6 فبراير",
      "free_shipping_egypt": false,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 60.39,
-     "stale": true,
+     "last_checked": "2026-12-19",
+     "price": 60.32,
+     "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005010373956403.html"
+     "url": "https://www.aliexpress.com/item/1005010373956403.html",
+     "old_price": null
     }
    ],
    "spec": "شحن لاسلكي مغناطيسي 15 واط • آيفون 12–17 برو ماكس وآيربودز • شهادة RoHS, CE",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 60.39 لـ 60.32 — وفّرت 0.07 جنيه"
   },
   {
    "category": "kitchen",
@@ -20843,10 +20846,10 @@
   },
   {
    "category": "kitchen",
-   "drop": false,
+   "drop": true,
    "id": "ae-kitchen-scale",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5b539cf65aac432a9d5a8b03980a5211a.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-19",
    "name": "ميزان مطبخ رقمي 10/5 كجم شاشة LED",
    "retailers": [
     {
@@ -20855,23 +20858,24 @@
      "delivery": "19 ديسمبر - 2 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 582.35,
-     "stale": true,
+     "last_checked": "2026-12-19",
+     "price": 571.56,
+     "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005007499830997.html"
+     "url": "https://www.aliexpress.com/item/1005007499830997.html",
+     "old_price": null
     }
    ],
    "spec": "سعة 10/5 كجم • دقة 1 جرام • شاشة LED • سطح ستانلس ستيل • يعمل بالبطارية",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 582.35 لـ 571.56 — وفّرت 10.79 جنيه"
   },
   {
    "category": "home",
-   "drop": false,
+   "drop": true,
    "id": "ae-led-strip-5m",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S88641965c03f4ec0b95b1f3d71a942caq.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-19",
    "name": "شريط إضاءة LED ملون 5 متر خلفية تلفزيون USB",
    "retailers": [
     {
@@ -20880,16 +20884,17 @@
      "delivery": "20 ديسمبر - 2 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 98.95,
-     "stale": true,
+     "last_checked": "2026-12-19",
+     "price": 97.06,
+     "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005009116445500.html"
+     "url": "https://www.aliexpress.com/item/1005009116445500.html",
+     "old_price": null
     }
    ],
    "spec": "شريط 5050 RGB • طول 5 متر • 5 فولت • USB • خلفية تلفزيون",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 98.95 لـ 97.06 — وفّرت 1.89 جنيه"
   },
   {
    "category": "home",
