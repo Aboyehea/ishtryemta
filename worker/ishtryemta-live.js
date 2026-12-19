@@ -1647,9 +1647,13 @@ async function handleAdmin(request, env, ctx, u) {
 // retry backoff, and the coverage number. The warmer reads GET /warmer/keys;
 // the cron below also tries keys itself for the day Noon lets us back in.
 const WARM_TIERS = [
-  { id: 'hot', upTo: 50, everyMs: 3600 * 1000 },
-  { id: 'warm', upTo: 200, everyMs: 6 * 3600 * 1000 },
-  { id: 'cold', upTo: 300, everyMs: 24 * 3600 * 1000 },
+  /* Sized to what one browser can actually deliver, not to what we would
+     like. The worker cannot reach Noon; the runner saves ~8 keys every 15
+     minutes, about 768 saves a day. These tiers add up to ~710 a day:
+     hot 40 x 6 = 240, warm 160 x 2 = 320, cold 300 x 0.5 = 150. */
+  { id: 'hot', upTo: 40, everyMs: 4 * 3600 * 1000 },
+  { id: 'warm', upTo: 200, everyMs: 12 * 3600 * 1000 },
+  { id: 'cold', upTo: 500, everyMs: 48 * 3600 * 1000 },
 ];
 // The list the warmer has been using by hand since 2026-12-13. Kept in the
 // universe so a cold start never loses coverage the site already had.
@@ -1926,7 +1930,7 @@ export default {
   async scheduled(event, env, ctx) {
     try {
       await purgeGuardKeys(env);
-      await warmBatch(env, 12);
+      await warmBatch(env, 6);
     } catch (e) { /* a cron tick must never throw */ }
   },
 
