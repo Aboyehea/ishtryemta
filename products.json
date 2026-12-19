@@ -118,7 +118,7 @@
   "currency": "EGP",
   "notes": "المصدر الوحيد للأسعار. لا أسعار مخترعة: كل سعر من صفحة متجر أو زحف موثّق بتاريخ فحص. stale=true يعني آخر سعر مسجل قديم وليس سعرًا حيًا.",
   "site": "https://aboyehea.github.io/ishtryemta/",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "version": 2
  },
  "products": [
@@ -23735,6 +23735,216 @@
    "spec": "شاشة 6.3 بوصة 120Hz • كاميرات 48+48+48 ميجابكسل • بطارية 4056 مللي أمبير • Nano SIM + eSIM",
    "verdict": "buy",
    "verdict_reason": "نون أرخص سعر حالي 112,999 جنيه (مشطوب 124,999) وباقي قطعتين، وجوميا بتبيعه بـ 116,110.80 جنيه، فاشتري دلوقتي."
+  },
+  {
+   "category": "phones",
+   "drop": false,
+   "id": "xiaomi-redmi-note-17-pro-max-5g-12gb-256gb-black",
+   "image": "https://f.nooncdn.com/p/pzsku/ZE6F6BEE2A7C8507FB742Z/45/_/1793505907/fb6a11fa-fd7e-4342-b908-8203744209af.jpg?width=800",
+   "last_checked": "2026-12-19",
+   "name": "شاومي ريدمي نوت 17 برو ماكس (5G) — 12 جيجا رام + 256 جيجا — أسود + سماعة وساعة هدية",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-19",
+     "old_price": 38500,
+     "price": 34480,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-note-17-pro-max-dual-sim-5g-12gb-256gb-black-free-buds-8-active-watch-5-active-135346450.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-17-pro-max-dual-sim-5g-black-12gb-ram-256gb-with-free-buds-8-and-watch-5-active-color-of-gifts-may-vary-middle-east-version/N72908695V/p/?o=c2a8acc1818b1c1c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-19",
+     "old_price": 37499,
+     "price": 33500,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/redmi-note-17-pro-max-dual-sim-5g-black-12gb-ram-256gb-with-free-buds-8-and-watch-5-active-color-of-gifts-may-vary-middle-east-version/N72908695V/p/?o=c2a8acc1818b1c1c"
+    }
+   ],
+   "spec": "شاشة 6.83 بوصة 1.5K AMOLED • بطارية 10000 مللي أمبير وشحن 100 وات • معالج Snapdragon 6 Gen 5",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 33,500 جنيه (مشطوب 37,499) ومعاه سماعة وساعة هدية، وجوميا بتبيعه بـ 34,480 جنيه، فاشتري دلوقتي."
+  },
+  {
+   "category": "phones",
+   "drop": false,
+   "id": "xiaomi-redmi-note-15-pro-plus-5g-12gb-512gb-glacier-blue",
+   "image": "https://f.nooncdn.com/p/pzsku/ZF9D5F55EF381CA93A2B8Z/45/_/1780467250/c59803ea-9f93-4f4f-84ea-c940249b4dec.jpg?width=800",
+   "last_checked": "2026-12-19",
+   "name": "شاومي ريدمي نوت 15 برو بلس (5G) — 12 جيجا رام + 512 جيجا — أزرق جليدي",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-19",
+     "old_price": 34649,
+     "price": 32999,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-note-15-pro-dual-sim-5g-12gb-512gb-glacier-blue-135109012.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-glacier-blue-12gb-ram-512-5g-middle-east-version/N70286294V/p/?o=eb585b4aae1d43ad&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-19",
+     "old_price": null,
+     "price": 30600,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-glacier-blue-12gb-ram-512-5g-middle-east-version/N70286294V/p/?o=eb585b4aae1d43ad"
+    }
+   ],
+   "spec": "شاشة 6.83 بوصة AMOLED • كاميرا رئيسية 200 ميجابكسل • بطارية 6500 مللي أمبير",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 30,600 جنيه، وجوميا بتبيعه بـ 32,999 جنيه (مشطوب 34,649)، فاشتري دلوقتي."
+  },
+  {
+   "category": "phones",
+   "drop": false,
+   "id": "apple-iphone-18-pro-max-5g-12gb-256gb-glacier",
+   "image": "https://f.nooncdn.com/p/pzsku/ZB9069E83E2EF46EDDB1DZ/45/_/1789046034/9e5c5f2a-febf-438b-b1f8-1c83bb328c55.jpg?width=800",
+   "last_checked": "2026-12-19",
+   "name": "آبل آيفون 18 برو ماكس (5G) — 12 جيجا رام + 256 جيجا — Glacier",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-19",
+     "old_price": null,
+     "price": 138799,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/apple-iphone-18-pro-max-256gb-nano-sim-esim-5g-with-facetime-glacier-135292597.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-en/iphone-18-pro-max-256gb-nano-sim-esim-glacier-5g-with-facetime-international-version/N70434548V/p/?o=c50fb9778aaf846c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-19",
+     "old_price": 130292.2,
+     "price": 115514.3,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/iphone-18-pro-max-256gb-nano-sim-esim-glacier-5g-with-facetime-international-version/N70434548V/p/?o=c50fb9778aaf846c"
+    }
+   ],
+   "spec": "شاشة 6.9 بوصة • كاميرا رئيسية 48 ميجابكسل • بطارية 5391 مللي أمبير • Nano SIM + eSIM",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 115,514.30 جنيه (مشطوب 130,292.20)، وجوميا بتبيعه بـ 138,799 جنيه، فاشتري دلوقتي."
+  },
+  {
+   "category": "phones",
+   "drop": false,
+   "id": "samsung-galaxy-s26-5g-12gb-256gb-cobalt-violet",
+   "image": "https://f.nooncdn.com/p/pzsku/Z97EF5BD81A8198536FCAZ/45/_/1772090771/ff9da7f6-56e5-4ae1-9b26-71d4bba9721b.jpg?width=800",
+   "last_checked": "2026-12-19",
+   "name": "سامسونج جالاكسي S26 (5G) — 12 جيجا رام + 256 جيجا — بنفسجي كوبالت",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-19",
+     "old_price": 55999,
+     "price": 50444,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/galaxy-s26-dual-sim-5g-12gb-256gb-cobalt-violet-samsung-mpg3979933.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-en/galaxy-s26-dual-sim-cobalt-violet-12gb-ram-256gb-5g-middle-east-version/N70283840V/p/?o=e812786fa14f682c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-19",
+     "old_price": null,
+     "price": 53500,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/galaxy-s26-dual-sim-cobalt-violet-12gb-ram-256gb-5g-middle-east-version/N70283840V/p/?o=e812786fa14f682c"
+    }
+   ],
+   "spec": "ثنائي الشريحة 5G • 12 جيجا رام + 256 جيجا تخزين",
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 50,444 جنيه (مشطوب 55,999) وباقي قطعة واحدة، ونون بتبيعه بـ 53,500 جنيه، فاشتري دلوقتي."
+  },
+  {
+   "category": "phones",
+   "drop": false,
+   "id": "huawei-nova-15-max-4g-8gb-256gb-lake-cyan",
+   "image": "https://f.nooncdn.com/p/pzsku/Z18F84B6ACDBEF724603EZ/45/_/1784128607/f996112a-9e58-44d8-a9c7-2c97a6e0851b.jpg?width=800",
+   "last_checked": "2026-12-19",
+   "name": "هواوي نوفا 15 ماكس (4G) — 8 جيجا رام + 256 جيجا — سماوي Lake Cyan",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-19",
+     "old_price": 22049,
+     "price": 20599,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/huawei-nova-15-max-8gb-ram-256gb-lake-cyan-135520154.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-en/nova-15-max-dual-sim-lake-cyan-256gb-8gb-4g-middle-east-version/N70395847V/p/?o=ff94ce7217dd936c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-19",
+     "old_price": 19299,
+     "price": 18162.05,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/nova-15-max-dual-sim-lake-cyan-256gb-8gb-4g-middle-east-version/N70395847V/p/?o=ff94ce7217dd936c"
+    }
+   ],
+   "spec": "شاشة 6.84 بوصة OLED ‏120Hz • كاميرا خلفية 50 ميجابكسل • بطارية 8500 مللي أمبير وشحن 40 وات",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 18,162.05 جنيه (مشطوب 19,299) وباقي قطعتين، وجوميا بتبيعه بـ 20,599 جنيه، فاشتري دلوقتي."
+  },
+  {
+   "category": "beauty",
+   "drop": false,
+   "id": "capixy-hair-serum-120ml",
+   "image": "https://f.nooncdn.com/p/pzsku/Z2EA4BD2F0E74091E5685Z/45/_/1796736129/eb5dfd66-d677-4aa6-8d85-ed332ecc69a1.jpg?width=800",
+   "last_checked": "2026-12-19",
+   "name": "سيروم شعر كابيكسي Capixy — 120 مل",
+   "retailers": [
+    {
+     "affiliate_url": "https://jforce.jumia.com.eg/s/XvpExpZ",
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-19",
+     "old_price": 475,
+     "price": 190,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/capixy-hair-serum-120ml-133183841.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-en/capixy-hair-serum-120ml/Z2EA4BD2F0E74091E5685Z/p/?o=z2ea4bd2f0e74091e5685z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-19",
+     "old_price": 475,
+     "price": 238,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/capixy-hair-serum-120ml/Z2EA4BD2F0E74091E5685Z/p/?o=z2ea4bd2f0e74091e5685z-1"
+    }
+   ],
+   "spec": "120 مل • لإصلاح الأطراف المتقصفة وترطيب الشعر الجاف التالف • لجميع أنواع الشعر",
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 190 جنيه في الفلاش سيل (مشطوب 475)، ونون بتبيعه بـ 238 جنيه، فاشتري دلوقتي."
   }
  ]
 }
