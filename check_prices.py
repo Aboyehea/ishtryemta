@@ -79,6 +79,49 @@ def fmt(n):
     return f"{n:,}".replace(",", ",")
 
 
+def money(n):
+    """A price as it appears in a sentence: 19,000 not 19,000.0."""
+    try:
+        f = float(n)
+    except (TypeError, ValueError):
+        return fmt(n)
+    return fmt(int(f)) if f.is_integer() else fmt(f)
+
+
+REASON_PRICE_RE = re.compile(r"(أرخص سعر حالي\s*)([\d,]+(?:\.\d+)?)")
+
+
+def reason_price(p):
+    """The cheapest price a card's sentence claims, or None."""
+    m = REASON_PRICE_RE.search(p.get("verdict_reason") or "")
+    if not m:
+        return None
+    try:
+        return float(m.group(2).replace(",", ""))
+    except ValueError:
+        return None
+
+
+def set_reason_price(p, cur_low):
+    """Keep the number inside a reason equal to the current lowest price.
+
+    The reasons are prose with a price baked in, so a refresh that moves the
+    price without tripping a rule leaves the card telling a shopper a price it
+    no longer charges (2026-12-19: four cards quoted yesterday's number, one
+    of them while saying the price had gone up when it had fallen). Returns
+    True when the sentence changed.
+    """
+    r = p.get("verdict_reason") or ""
+    m = REASON_PRICE_RE.search(r)
+    if not m:
+        return False
+    want = money(cur_low)
+    if m.group(2) == want:
+        return False
+    p["verdict_reason"] = r[:m.start(2)] + want + r[m.end(2):]
+    return True
+
+
 def usable_price(value):
     """True only for a positive, finite numeric price."""
     if not isinstance(value, (int, float)) or isinstance(value, bool):
@@ -303,25 +346,37 @@ def recompute_verdict(p, history):
                               for r in p.get("retailers", [])
                               if not r.get("stale") and usable_price(r.get("price"))
                               and r.get("price") == cur_low and r.get("store")), "")
-            new_reason = (f"فرق كبير بين آخر سعر على {STORE_LABELS.get(store, store)} ({fmt(sp)}) "
-                          f"وسعر {low_store} الحالي ({fmt(cur_low)}) — راجع {STORE_LABELS.get(store, store)} قبل ما تشتري")
+            new_reason = (f"فرق كبير بين آخر سعر على {STORE_LABELS.get(store, store)} ({money(sp)}) "
+                          f"وسعر {low_store} الحالي ({money(cur_low)}) — راجع {STORE_LABELS.get(store, store)} قبل ما تشتري")
             if p["verdict"] != "wait" or p["verdict_reason"] != new_reason:
                 p["verdict"], p["verdict_reason"] = "wait", new_reason
                 changed = True
             return changed
+    # What the card currently tells a shopper is its cheapest price. The history
+    # row for today is appended before this runs, so prev_low can already equal
+    # cur_low and no rule would ever fire on the move that just happened. When
+    # the sentence quotes a different number, that number is the price the card
+    # was showing, so compare against it.
+    shown = reason_price(p)
+    if shown is not None and abs(shown - cur_low) > 0.005:
+        prev_low = shown
     if prev_low is not None and prev_low != cur_low:
         if cur_low > prev_low * 1.05:
-            new_reason = f"السعر طلع من {fmt(prev_low)} لـ {fmt(cur_low)} — استنى نزول"
+            new_reason = f"السعر طلع من {money(prev_low)} لـ {money(cur_low)} — استنى نزول"
             if p["verdict"] != "wait" or p["verdict_reason"] != new_reason:
                 p["verdict"], p["verdict_reason"] = "wait", new_reason
                 p["drop"] = False
                 changed = True
         elif cur_low < prev_low:
-            new_reason = f"نزل من {fmt(prev_low)} لـ {fmt(cur_low)} — وفّرت {fmt(prev_low - cur_low)} جنيه"
+            new_reason = f"نزل من {money(prev_low)} لـ {money(cur_low)} — وفّرت {money(prev_low - cur_low)} جنيه"
             if p["verdict"] != "buy" or p["verdict_reason"] != new_reason:
                 p["verdict"], p["verdict_reason"] = "buy", new_reason
                 p["drop"] = True
                 changed = True
+    # Whether a rule fired or not, the sentence must not keep a number that is
+    # no longer the price.
+    if set_reason_price(p, cur_low):
+        changed = True
     return changed
 
 # ---- price-drop notifications (Web Push) ----------------------------------
@@ -505,6 +560,16 @@ def main():
         if p["id"] in changed_ids:
             if recompute_verdict(p, history):
                 report["verdict_changes"] += 1
+
+    # Every card's sentence must quote today's price, whether or not this run
+    # touched that product. A reason is prose with a price baked in, and one
+    # that keeps a stale number tells a shopper something untrue on a live page.
+    synced = 0
+    for p in data["products"]:
+        cur = lowest_fresh(p)
+        if cur is not None and set_reason_price(p, cur):
+            synced += 1
+    report["reason_price_syncs"] = synced
 
     data["meta"]["updated"] = TODAY
     with open(DATA, "w", encoding="utf-8") as f:
