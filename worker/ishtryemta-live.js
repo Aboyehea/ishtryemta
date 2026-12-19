@@ -1889,27 +1889,38 @@ async function jumiaWarmPass(env, limit) {
   const deepMap = await getJumiaDeep();
   const tried = [];
   let cards = 0, tracked = 0, untracked = 0, stored = 0, challenged = false, lastStatus = null;
-  for (let i = 0; i < top.length && tried.length < max; i++) {
+  /* Pick the due keys first, then fetch three at a time: six sequential
+     fetches at ~3s each would eat most of the cron's 30 second wall clock. */
+  const due = [];
+  for (let i = 0; i < top.length && due.length < max; i++) {
     const row = top[(pos + i) % top.length];
     const nq = normArW(row.q);
     const cur = await jumiaCached(env, nq);
     const age = cur && cur.at ? now - Date.parse(cur.at) : Infinity;
     if (age < JUMIA_FRESH_MS) continue;
-    tried.push(row.q);
-    let r = null;
-    try { r = await searchJumia(row.q, true, deepMap); } catch { r = null; }
-    if (!r) continue;
-    lastStatus = r.status || 0;
-    const d = r.diag || {};
-    if (r.status === 403 || r.status === 429 || r.status === 503 || d.challenge) { challenged = true; break; }
-    if (!r.ok) continue;
-    const trackedRows = trackedOnlyResults(r.results);
-    const parsed = d.parsed || 0;
-    cards += parsed;
-    tracked += trackedRows.length;
-    untracked += Math.max(0, parsed - trackedRows.length);
-    await jumiaPut(env, nq, trackedRows, { cards: parsed, tracked: trackedRows.length, untracked: Math.max(0, parsed - trackedRows.length) });
-    stored++;
+    due.push({ q: row.q, nq });
+  }
+  for (let b = 0; b < due.length && !challenged; b += 3) {
+    const slice = due.slice(b, b + 3);
+    const got = await Promise.all(slice.map(async (item) => {
+      tried.push(item.q);
+      try { return { item, r: await searchJumia(item.q, true, deepMap) }; } catch { return { item, r: null }; }
+    }));
+    for (const pair of got) {
+      const item = pair.item, r = pair.r;
+      if (!r) continue;
+      lastStatus = r.status || 0;
+      const d = r.diag || {};
+      if (r.status === 403 || r.status === 429 || r.status === 503 || d.challenge) { challenged = true; break; }
+      if (!r.ok) continue;
+      const trackedRows = trackedOnlyResults(r.results);
+      const parsed = d.parsed || 0;
+      cards += parsed;
+      tracked += trackedRows.length;
+      untracked += Math.max(0, parsed - trackedRows.length);
+      await jumiaPut(env, item.nq, trackedRows, { cards: parsed, tracked: trackedRows.length, untracked: Math.max(0, parsed - trackedRows.length) });
+      stored++;
+    }
   }
   const nextPos = (pos + Math.max(tried.length, 1)) % Math.max(top.length, 1);
   const run = { at: new Date().toISOString(), tried, stored, cards, tracked, untracked, challenged, last_status: lastStatus, cursor: nextPos };
