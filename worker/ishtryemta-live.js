@@ -1960,7 +1960,17 @@ const WARM_TIERS = [
 // The list the warmer has been using by hand since 2026-12-13. Kept in the
 // universe so a cold start never loses coverage the site already had.
 const WARM_CURATED = ['iphone', 'samsung', 'xiaomi', 'redmi', 'realme', 'infinix', 'honor', 'oppo', 'huawei', 'tecno', 'nokia', 'vivo', 'laptop', 'airpods', 'airpods max', 'apple watch', 'controller', 'keyboard', 'monitor', 'mouse', 'playstation', 'ram', 'router', 'ssd', 'تابلت', 'تكييف', 'ثلاجة', 'ساعة ذكية', 'سماعات', 'شاشة', 'غسالة', 'موبايل', 'بوتاجاز', 'خلاط', 'دفاية', 'سخان', 'قلاية هوائية', 'مروحة', 'مكنسة', 'مكواة', 'أطفال', 'جاكيت', 'حذاء', 'شنطة', 'عطر', 'فستان', 'قهوة', 'مكياج'];
-const WARM_MAX = 500;
+/* DEMAND-DRIVEN WARMING (owner decision 2026-12-19): the account stays on the
+   free plan, so 1,000 KV writes a day is the permanent ceiling. A fixed
+   universe of 500 keys cannot live inside that. What gets warmed now is:
+     1. every term a real visitor actually searched, in volume order;
+     2. a floor of 40 core category words, so a first-time visitor searching
+        something obvious is not cold;
+   and nothing else on a schedule. The seed list stays as a fallback for the
+   on-demand path and costs no writes. */
+const WARM_ACTIVE_MAX = 150;
+const WARM_FLOOR = ["موبايل", "لابتوب", "تلفزيون", "غسالة", "تلاجة", "تكييف", "بوتاجاز", "مروحة", "مكنسة", "خلاط", "كابل شاحن", "كفر موبايل", "اسكرينة", "راوتر", "هارد ديسك", "فلاشة", "كاميرا", "بلايستيشن", "دراع بلايستيشن", "لعبة", "شاشة كمبيوتر", "كيبورد", "ماوس", "طابعة", "حبر طابعة", "راوتر واي فاي", "مكنسة كهربائية", "قلاية هوائية", "عصارة", "محضر طعام", "كريم مرطب", "شامبو", "مكواة شعر", "سشوار", "مكياج", "ماسكرا", "فرش مكياج", "حفاضات", "حليب اطفال", "ببرونة"];
+const WARM_MAX = WARM_ACTIVE_MAX + WARM_FLOOR.length;
 
 function tierFor(rank) {
   for (const t of WARM_TIERS) if (rank < t.upTo) return t;
@@ -2114,28 +2124,24 @@ async function warmIndex(env, force) {
     cursor = page.list_complete ? null : page.cursor;
   } while (cursor);
   scored.sort((a, b) => b.n - a.n || String(b.last || '').localeCompare(String(a.last || '')));
-  const keys = scored.slice(0, WARM_MAX).map((r, i) => ({ q: r.q, n: r.n, tier: tierFor(i).id }));
+  const keys = scored.slice(0, WARM_ACTIVE_MAX).map((r, i) => ({ q: r.q, n: r.n, tier: tierFor(i).id }));
   const have = new Set(keys.map((k) => k.q));
   /* SEEDS from Google Analytics / Search Console: demand we know about before
      a single site search has been logged. They sit after the real queries and
      before the old curated list, and fall out of the index as real searches
      arrive and outrank them. */
-  let seeds = [];
-  try {
-    const sd = await env.PUSH_SUBS.get('wr:seed', 'json');
-    seeds = (sd && sd.queries) || [];
-  } catch { seeds = []; }
-  for (const raw of seeds) {
-    if (keys.length >= WARM_MAX) break;
+  /* The floor: 40 core category words. The 500-term seed list is NOT warmed
+     on a schedule any more - it stays in wr:seed for the on-demand path only,
+     because every warmed key is a KV write and the free plan allows 1,000. */
+  for (const raw of WARM_FLOOR) {
     const q = normArW(raw);
     if (!q || have.has(q)) continue;
-    keys.push({ q, n: 0, tier: tierFor(keys.length).id, seed: true });
+    keys.push({ q, n: 0, tier: tierFor(keys.length).id, floor: true });
     have.add(q);
   }
   for (const q of WARM_CURATED) {
-    if (keys.length >= WARM_MAX) break;
     if (have.has(q)) continue;
-    keys.push({ q, n: 0, tier: tierFor(keys.length).id });
+    keys.push({ q, n: 0, tier: tierFor(keys.length).id, floor: true });
     have.add(q);
   }
   const idx = { at: new Date().toISOString(), keys };
