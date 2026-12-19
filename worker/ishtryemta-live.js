@@ -2785,6 +2785,23 @@ export default {
       await qlog(env, u.searchParams.get('q') || '');
       return new Response(null, { status: 204, headers: CORS });
     }
+    if (u.pathname === '/warmer/keys' && u.searchParams.get('rebuild') === '1') {
+      /* One-off rebuild of the freshness map from the rows themselves, for
+         when the map lives somewhere it can be lost (it moved to the Cache
+         API on 2026-12-19). Costs one KV read per warm key and no writes. */
+      const rOrigin = request.headers.get('Origin') || request.headers.get('Referer') || '';
+      const rTok = u.searchParams.get('token') || '';
+      const rSame = /^https?:\/\/(ishtryemta\.com|www\.ishtryemta\.com|ishtryemta\.pages\.dev|[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev)/i.test(rOrigin);
+      if (!rSame && !(env.NOTIFY_TOKEN && rTok === env.NOTIFY_TOKEN)) return json({ error: 'forbidden' }, 403);
+      const listed = await env.PUSH_SUBS.list({ prefix: 'noonwarm:', limit: 1000 });
+      const map = {};
+      for (const k of listed.keys) {
+        const e = await env.PUSH_SUBS.get(k.name, 'json');
+        if (e && e.at) map[k.name.slice('noonwarm:'.length)] = { at: e.at, n: (e.results || []).length };
+      }
+      await sPut('seen', map, 7 * 24 * 3600);
+      return json({ rebuilt: Object.keys(map).length });
+    }
     if (u.pathname === '/warmer/keys') {
       const idx = await warmIndex(env, u.searchParams.get('refresh') === '1');
       const limit = Math.min(parseInt(u.searchParams.get('limit') || '300', 10) || 300, WARM_MAX);
