@@ -2313,6 +2313,11 @@ async function jumiaPut(env, nq, results, meta) {
    rather than retrying harder. */
 const JUMIA_TIERS = 40;           // the hot tier only
 const JUMIA_PASS_LIMIT = 2;
+
+/* Warming is off until the KV write allowance resets (00:00 UTC on 2026-12-20).
+   The cron is hourly from that deploy, so the resumed rate is about 24 ticks a
+   day instead of 144. */
+const WARM_RESUME_AT = Date.parse('2026-12-20T00:00:00Z');
 const JUMIA_CHALLENGE_BACKOFF_MS = 2 * 3600 * 1000;
 
 async function jumiaStats(env) {
@@ -2590,6 +2595,15 @@ export default {
   async scheduled(event, env, ctx) {
     try {
       await purgeGuardKeys(env);
+      /* 2026-12-19: the KV daily write allowance reached 90 percent with five
+         hours of the UTC day left, and warming was the cause - a warmBatch
+         tick can write a dozen keys (six results, six backoff records, the
+         cursor and the run summary), and at every ten minutes that is over a
+         thousand a day by itself. Warming is paused until the allowance
+         resets, then resumes on the hourly cron below. Nothing a visitor
+         needs is paused: search still reads whatever is warm and falls
+         through to a real search when it is not. */
+      if (Date.now() < WARM_RESUME_AT) return;
       /* Jumia side of the top two tiers: the worker can reach Jumia, so the
          browser runner never spends a slot on it. Never touches Noon keys. */
       try { await jumiaWarmPass(env, JUMIA_PASS_LIMIT); } catch { /* its own failure must not stop Noon */ }
