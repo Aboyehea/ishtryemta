@@ -1,0 +1,36 @@
+# The heartbeat the refresh needs: if no price check has landed for three hours,
+# this job fails, and a failed scheduled job emails the repo owner. A schedule
+# that stops is worse than no schedule, so the silence itself has to speak.
+#
+# Move this file to .github/workflows/refresh-heartbeat.yml — the agent that
+# wrote it could not push there (its token has no `workflow` scope).
+name: refresh heartbeat
+on:
+  schedule:
+    - cron: '15 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  alive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: fail if the price refresh has gone quiet
+        run: |
+          python3 - <<'PY'
+          import json, sys
+          from datetime import datetime, timezone
+          data = json.load(open('products.json', encoding='utf-8'))
+          stamp = (data.get('meta') or {}).get('updated') or ''
+          try:
+              last = datetime.fromisoformat(stamp).replace(tzinfo=timezone.utc)
+          except Exception:
+              print(f'::error::products.json has no usable meta.updated ({stamp!r})')
+              sys.exit(1)
+          age_h = (datetime.now(timezone.utc) - last).total_seconds() / 3600
+          print(f'last price refresh: {stamp} ({age_h:.1f}h ago)')
+          if age_h > 3:
+              print('::error::no price refresh for over 3 hours — price alerts are not being evaluated')
+              sys.exit(1)
+          PY

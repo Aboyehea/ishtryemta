@@ -1,0 +1,61 @@
+# Runs the price check on a schedule so a drop is noticed even when no agent is
+# awake. check_prices.py writes products.json + price_history.json and posts any
+# real drop to the Worker /notify; the commit here triggers rebuild.yml, which
+# regenerates the pages.
+#
+# Needs the repo secret NOTIFY_TOKEN (the same value as the Worker secret).
+# Move this file to .github/workflows/price-refresh.yml — the agent that added
+# it could not push there (its token has no `workflow` scope).
+name: price refresh
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+concurrency:
+  group: price-refresh
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: check prices and notify drops
+        env:
+          NOTIFY_TOKEN: ${{ secrets.NOTIFY_TOKEN }}
+        run: python3 check_prices.py --no-build
+      - name: fail loudly if the sender refused us
+        run: |
+          python3 - <<'PY'
+          import json, sys
+          r = json.load(open('check_report.json', encoding='utf-8'))
+          n = r.get('notify') or {}
+          print('notify:', n)
+          if n.get('ok') is False:
+              print('::error::the notification call failed — drops may not have been sent')
+              sys.exit(1)
+          if n.get('ok') and n.get('fmt') != 2:
+              print('::error::worker built a non-RFC-8291 payload — phones will drop it silently')
+              sys.exit(1)
+          PY
+      - name: commit the refreshed prices
+        run: |
+          git config user.name "ishtryemta price refresh"
+          git config user.email "refresh@ishtryemta.com"
+          git add products.json price_history.json check_report.json
+          if git diff --cached --quiet; then
+            echo "no price change"
+            exit 0
+          fi
+          git commit -m "prices: scheduled refresh $(date -u +%FT%TZ)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          echo "::error::could not push the refreshed prices"
+          exit 1
