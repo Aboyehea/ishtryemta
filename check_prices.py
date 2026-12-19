@@ -363,7 +363,7 @@ def notify_drops(dropped):
     req = urllib.request.Request(
         NOTIFY_URL,
         data=json.dumps({"items": items}, ensure_ascii=False).encode("utf-8"),
-        headers={"Content-Type": "application/json", "Authorization": "Bearer " + token},
+        headers={"Content-Type": "application/json", "User-Agent": JUMIA_UA["User-Agent"], "Authorization": "Bearer " + token},
         method="POST",
     )
     try:
