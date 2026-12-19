@@ -45,15 +45,29 @@ def load_ga4_id():
     except (FileNotFoundError, json.JSONDecodeError):
         return ""
 
+# Third-party libraries are NOT removed, only moved (owner decision 2026-12-19):
+# gtag.js and adsbygoogle.js used to download and run during the paint, where
+# they cost about a second of main-thread time on a phone. They now load once
+# the page is interactive. The inline gtag queue stays at parse time, so events
+# fired before the library arrives are queued and sent when it loads.
+def _deferred_tag_loader(js_body):
+    return ("<script>(function(){var started=false;function load(){if(started)return;started=true;" + js_body + "}"
+            "function later(){if(\"requestIdleCallback\" in window)requestIdleCallback(load,{timeout:2000});"
+            "else setTimeout(load,800);}"
+            "if(document.readyState===\"complete\")later();else window.addEventListener(\"load\",later);"
+            "setTimeout(load,4000);})();</script>")
+
 def ga4_snippet(ga4_id):
     if not ga4_id:
         return ""
     if not re.fullmatch(r"G-[A-Z0-9]{6,}", ga4_id):
         print(f"WARNING: config ga4_measurement_id {ga4_id!r} is not a valid GA4 ID — tag skipped")
         return ""
-    return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={ga4_id}"></script>\n'
-            f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}'
-            f'gtag("js",new Date());gtag("config","{ga4_id}");</script>')
+    queue = (f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}'
+             f'gtag("js",new Date());gtag("config","{ga4_id}");</script>')
+    body = (f'var s=document.createElement("script");s.async=true;'
+            f's.src="https://www.googletagmanager.com/gtag/js?id={ga4_id}";document.head.appendChild(s);')
+    return queue + _deferred_tag_loader(body)
 
 # Cloudflare Web Analytics: free, cookieless page-view + referrer counting.
 # Token comes ONLY from config.json (cf_web_analytics_token). Empty = no-op.
@@ -93,8 +107,10 @@ def adsense_snippet(client_id):
     if not re.fullmatch(r"ca-pub-\d{16}", client_id):
         print(f"WARNING: config adsense_client_id {client_id!r} is not a valid AdSense client ID — tag skipped")
         return ""
-    return (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={client_id}"\n'
-            f'        crossorigin="anonymous"></script>')
+    body = ('var s=document.createElement("script");s.async=true;s.crossOrigin="anonymous";'
+            f's.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={client_id}";'
+            'document.head.appendChild(s);')
+    return _deferred_tag_loader(body)
 
 # Brand detection for JSON-LD: keyword in the Arabic product name -> schema.org brand.
 # First match wins. No match = brand omitted (never invented).
@@ -936,6 +952,13 @@ JS = """<script>
 let PRODUCTS = [];
 let booted = false;
 const CATS = __CATS_JSON__;
+/* First screen (2026-12-19): the first 12 products are inline so the first
+   cards paint before products/catalogue.js arrives; the full catalogue then
+   takes over from card 13 without re-drawing what is already on screen. */
+const FIRST_PRODUCTS = __FIRST_JSON__;
+let totalCount = __TOTAL__;
+let fullLoaded = false;
+let interacted = false;
 const VERDICTS = [
   {id:"all", label:"كل الأحكام"},
   {id:"buy", label:"اشتري دلوقتي"},
@@ -1107,7 +1130,7 @@ function buildFilters(){
     b.className = "chip" + (c.id === activeCat ? " active" : "");
     b.setAttribute("aria-pressed", c.id === activeCat ? "true" : "false");
     b.textContent = c.label;
-    b.onclick = () => { activeCat = c.id; buildFilters(); render(); };
+    b.onclick = () => { activeCat = c.id; interacted = true; buildFilters(); render(); };
     catBox.appendChild(b);
   });
   const vBox = document.getElementById("verdictFilters");
@@ -1117,7 +1140,7 @@ function buildFilters(){
     b.className = "chip gold" + (v.id === activeVerdict ? " active" : "");
     b.setAttribute("aria-pressed", v.id === activeVerdict ? "true" : "false");
     b.textContent = v.label;
-    b.onclick = () => { activeVerdict = v.id; buildFilters(); render(); };
+    b.onclick = () => { activeVerdict = v.id; interacted = true; buildFilters(); render(); };
     vBox.appendChild(b);
   });
 }
@@ -1187,7 +1210,10 @@ function render(keepCount){
      results). The empty state promises nothing below: while the live
      search loads its own loading line shows, and if it comes back empty
      real catalog suggestions appear under «شوف دول عندنا». */
+  const unfiltered = !query.trim() && activeCat === "all" && activeVerdict === "all";
   document.getElementById("resultsCount").textContent = !list.length ? ""
+    : (unfiltered && !fullLoaded)
+    ? "عرض " + totalCount + " منتج — كل الأسعار بالجنيه المصري"
     : list.length === PRODUCTS.length
     ? "عرض " + list.length + " منتج — كل الأسعار بالجنيه المصري"
     : "لقيت " + list.length + " منتج من أصل " + PRODUCTS.length;
@@ -1332,8 +1358,9 @@ function bindGrid(){
     if (a.includes(id)) a = a.filter(x => x !== id); else a.push(id);
     saveAlerts(a);
     syncPushSubscription();
-    const keep = Math.max(shownCount, CHUNK);
-    render(keep); updateBell();
+    if (fullLoaded) { const keep = Math.max(shownCount, CHUNK); render(keep); }
+    else btn.classList.toggle("on", a.includes(id));
+    updateBell();
   });
 }
 
@@ -1572,7 +1599,7 @@ document.addEventListener("click", e => {
 const searchBtn = document.getElementById("searchBtn");
 const searchInput = document.getElementById("searchInput");
 const doSearch = () => {
-  query = searchInput.value; render();
+  query = searchInput.value; interacted = true; render();
   if (!query.trim()) { searchBtn.classList.remove("searched"); searchBtn.textContent = "ابحث"; }
 };
 /* Pressing "ابحث" must FEEL like something happened (the old "دوّر" button
@@ -1595,21 +1622,42 @@ function syncSortOptions(){
     o.textContent = (o.value === sortMode ? "✓ " : "") + (SORT_LABELS[o.value] || o.value);
   });
 }
-sortSelect.onchange = () => { sortMode = sortSelect.value; syncSortOptions(); render(); };
+sortSelect.onchange = () => { sortMode = sortSelect.value; interacted = true; syncSortOptions(); render(); };
 // Deep link: ?cat=<category id> preselects the category filter (used by product pages).
 const _params = new URLSearchParams(location.search);
 const _catParam = _params.get("cat");
 
+let firstPainted = false;
+
 function boot(){
   if (booted) return;
   booted = true;
+  PRODUCTS = window.PDATA.products;
+  totalCount = PRODUCTS.length;
+  fullLoaded = true;
   indexCatalog();
-  if (_catParam && CATS.some(c => c.id === _catParam)) { activeCat = _catParam; }
+  if (_catParam && CATS.some(c => c.id === _catParam)) { activeCat = _catParam; interacted = true; }
+  if (interacted || !firstPainted) { buildFilters(); render(); }
+  else {
+    /* keep the cards already painted; the rest of the catalogue continues
+       from card 13 as the shopper scrolls */
+    currentList = PRODUCTS;
+    shownCount = Math.min(FIRST_PRODUCTS.length, PRODUCTS.length);
+    fillViewport();
+  }
+  updateBell();
+}
+
+/* Paint the first screen from the inline data, right now. */
+function firstScreen(){
+  PRODUCTS = FIRST_PRODUCTS;
+  indexCatalog();
   bindGrid();
   gridMore();
   buildFilters();
   render();
   updateBell();
+  firstPainted = true;
 }
 function catalogFailed(){
   const grid = document.getElementById("grid");
@@ -1619,7 +1667,8 @@ function catalogFailed(){
    the page parses. Start as soon as it is there (or when parsing finishes). */
 (function loadCatalog(){
   const rc = document.getElementById("resultsCount");
-  if (rc && !booted) rc.textContent = "بنحمّل المنتجات…";
+  if (_catParam) { if (rc) rc.textContent = "بنحمّل المنتجات…"; }
+  else firstScreen();
   function start(){
     if (window.PDATA && window.PDATA.products) { PRODUCTS = window.PDATA.products; boot(); }
     else if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
@@ -2593,14 +2642,17 @@ def main():
     # inlined into index.html, which made one document carry all 845 products:
     # 1.25 MB of JSON that every phone had to download and parse before the page
     # could paint. The homepage now fetches it after first paint.
+    payload = js_products(products, history)
     with open(OUT_DATA, "w", encoding="utf-8") as f:
         f.write("/* Generated by build.py from products.json. The homepage fetches this "
                 "after the page is up; never edit by hand. */\n")
         f.write("window.PDATA=")
-        f.write(json.dumps({"products": js_products(products, history)}, ensure_ascii=False))
+        f.write(json.dumps({"products": payload}, ensure_ascii=False))
         f.write(";\n")
 
-    js = (JS.replace("__CATS_JSON__", json.dumps(cats, ensure_ascii=False))
+    js = (JS.replace("__FIRST_JSON__", json.dumps(payload[:12], ensure_ascii=False))
+            .replace("__TOTAL__", str(len(payload)))
+            .replace("__CATS_JSON__", json.dumps(cats, ensure_ascii=False))
             .replace("__VAPID_PUBLIC_KEY__", VAPID_PUBLIC_KEY))
 
     # The first card is the first thing a shopper sees: preload its image and
