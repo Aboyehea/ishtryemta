@@ -711,6 +711,7 @@ CATEGORY_TEMPLATE = """<!doctype html>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
 <link rel="manifest" href="/manifest.json" />
 <meta name="theme-color" content="#0a2540" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -2001,6 +2002,7 @@ HTML_TEMPLATE = """<!doctype html>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
 <link rel="manifest" href="/manifest.json" />
 <meta name="theme-color" content="#0a2540" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -2144,6 +2146,7 @@ PRODUCT_TEMPLATE = """<!doctype html>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
 <link rel="manifest" href="/manifest.json" />
 <meta name="theme-color" content="#0a2540" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -2503,6 +2506,10 @@ def build_partner_view():
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="robots" content="noindex, nofollow" />
 <meta name="theme-color" content="#0a2540" />
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
 <title>حساب الشريك | اشتري إمتى</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
