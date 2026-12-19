@@ -1968,7 +1968,7 @@ const WARM_CURATED = ['iphone', 'samsung', 'xiaomi', 'redmi', 'realme', 'infinix
         something obvious is not cold;
    and nothing else on a schedule. The seed list stays as a fallback for the
    on-demand path and costs no writes. */
-const WARM_ACTIVE_MAX = 150;
+const WARM_ACTIVE_MAX = 100;
 const WARM_FLOOR = ["موبايل", "لابتوب", "تلفزيون", "غسالة", "تلاجة", "تكييف", "بوتاجاز", "مروحة", "مكنسة", "خلاط", "كابل شاحن", "كفر موبايل", "اسكرينة", "راوتر", "هارد ديسك", "فلاشة", "كاميرا", "بلايستيشن", "دراع بلايستيشن", "لعبة", "شاشة كمبيوتر", "كيبورد", "ماوس", "طابعة", "حبر طابعة", "راوتر واي فاي", "مكنسة كهربائية", "قلاية هوائية", "عصارة", "محضر طعام", "كريم مرطب", "شامبو", "مكواة شعر", "سشوار", "مكياج", "ماسكرا", "فرش مكياج", "حفاضات", "حليب اطفال", "ببرونة"];
 const WARM_MAX = WARM_ACTIVE_MAX + WARM_FLOOR.length;
 
@@ -2139,11 +2139,7 @@ async function warmIndex(env, force) {
     keys.push({ q, n: 0, tier: tierFor(keys.length).id, floor: true });
     have.add(q);
   }
-  for (const q of WARM_CURATED) {
-    if (have.has(q)) continue;
-    keys.push({ q, n: 0, tier: tierFor(keys.length).id, floor: true });
-    have.add(q);
-  }
+
   const idx = { at: new Date().toISOString(), keys };
   try { await env.PUSH_SUBS.put('wr:index', JSON.stringify(idx)); } catch { /* index is best effort */ }
   return idx;
