@@ -8,6 +8,7 @@ build.py — يولّد index.html (و sitemap.xml) من products.json.
 """
 import json, html, os, re, sys
 from datetime import datetime, timezone
+from urllib.parse import quote_plus
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -319,7 +320,7 @@ STORE_LABELS = {
 # Amazon therefore stays in UNVERIFIED_STORES forever as the price-eligibility
 # guard (is_tracked -> False, tracked_fresh/lowest_fresh exclude it); the
 # seller ROW still renders below with a tracked buy button and the text
-# «شوف السعر على أمازون» instead of a price. Do not remove "amazon" here.
+# AMAZON_PRICE_TEXT instead of a price. Do not remove "amazon" here.
 UNVERIFIED_STORES = {"amazon"}
 AMAZON_TAG = "ishtryemta-21"
 
@@ -327,13 +328,59 @@ AMAZON_TAG = "ishtryemta-21"
 # بس متمسهاش علشان نقدر نرجعها بسرعة»): False hides every Amazon row,
 # button and link from the whole site (cards, product pages, search) while
 # products.json keeps all Amazon rows and the ishtryemta-21 tag untouched.
-# Flip back to True and rebuild to restore exactly what was there.
-SHOW_AMAZON = False
+# 2026-12-19 12:40 EET: the owner approved showing Amazon again as a link-only
+# retailer («اه اعرضها»), on Amazon.eg's written terms (cs-reply@amazon.ae,
+# 19 Dec 2026): Amazon may sit beside the other retailers, but no Amazon price
+# may be shown until Creators API access (10 qualifying sales in 30 days), no
+# manually entered prices, no scraping, and no Amazon price history in the
+# buy-or-wait verdict. So every product gets an Amazon row, the row says
+# AMAZON_PRICE_TEXT and never a number, and nothing price-derived reads it.
+SHOW_AMAZON = True
+AMAZON_PRICE_TEXT = "اطّلع على السعر الحالي على أمازون"
+# Disclosure line (owner order 2026-12-19): make clear that an Amazon price,
+# when the shopper wants one, is on Amazon itself and never on this site.
+AMAZON_NOTE = ('<p>أسعار أمازون بتظهر على أمازون نفسها، ومش على الموقع ده.</p>'
+               if SHOW_AMAZON else "")
 
 # Jumia's jforce programme hands out one generic shortlink per account, not a
 # per-product deep link. A buy path built on it must fall back to the row's own
 # product URL or the buyer lands on Jumia's front page instead of the product.
 JFORCE_PREFIX = "https://jforce.jumia.com.eg/s/"
+
+def amazon_search_url(p):
+    """A tagged Amazon.eg search link for a product we hold no ASIN for.
+    Honest by construction: it claims no specific Amazon listing and no
+    Amazon price — it sends the shopper to Amazon's own search for the same
+    product name, with our Associates tag on the URL. The name keeps its
+    model/variant words so the search is narrow."""
+    q = (p.get("name") or "").strip()
+    return "https://www.amazon.eg/s?k=" + quote_plus(q) + "&tag=" + AMAZON_TAG
+
+def add_amazon_rows(products):
+    """Owner order 2026-12-19: Amazon appears on every product, not a subset.
+    A product whose data already carries a tagged Amazon.eg product link keeps
+    it (direct ASIN link); every other product gets a tagged search link.
+    No price is ever attached: Amazon.eg forbids us showing one."""
+    direct = search = 0
+    for p in products:
+        rows = p.setdefault("retailers", [])
+        tagged = [r for r in rows
+                  if r.get("store") == "amazon" and not r.get("broken")
+                  and f"tag={AMAZON_TAG}" in (r.get("affiliate_url") or "")]
+        if tagged:
+            # count by the link shape, not just the tag: a tagged search URL
+            # stored in the data is still a search link, not a product link.
+            u = tagged[0].get("affiliate_url") or ""
+            if "/dp/" in u or "/gp/product/" in u:
+                direct += 1
+            else:
+                search += 1
+            continue
+        rows.append({"store": "amazon", "affiliate_url": amazon_search_url(p),
+                     "url": None, "price": None, "in_stock": True,
+                     "search_link": True})
+        search += 1
+    return direct, search
 
 def buy_url(r):
     """The URL a customer should actually land on when they click buy."""
@@ -353,7 +400,7 @@ def is_tracked(r):
     AMAZON POLICY 2026-12-17: Amazon prices are never displayed and never
     count toward lowest/verdict/badge/history/alerts, so is_tracked stays
     False for Amazon via UNVERIFIED_STORES. The row itself renders with a
-    tracked buy button (tag=ishtryemta-21) and «شوف السعر على أمازون»
+    tracked buy button (tag=ishtryemta-21) and AMAZON_PRICE_TEXT
     instead of a price — see js_products and the product-page price rows."""
     s = r.get("store")
     if s in UNVERIFIED_STORES:
@@ -515,7 +562,7 @@ def js_products(products, history):
         for r in p["retailers"]:
             if r.get("store") == "amazon":
                 # AMAZON POLICY 2026-12-17: row shows with a tracked buy
-                # button and «شوف السعر على أمازون», never a price. Only
+                # button and AMAZON_PRICE_TEXT, never a price. Only
                 # rows carrying our tag render; price is null and infoOnly
                 # keeps it out of lowest/verdict/badge/alert math in JS.
                 aff = r.get("affiliate_url") or ""
@@ -701,6 +748,7 @@ __CSS__
 <footer>
   <div class="wrap">
     <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
+    __AMAZON_NOTE__
     <p><a href="../privacy.html">سياسة الخصوصية</a> · <a href="../terms.html">الشروط والأحكام</a></p>
   </div>
 </footer>
@@ -938,11 +986,11 @@ function cmpRowsHtml(p, excludeStore){
   const infoHtml = info.filter(r => !r.amazon).map(r =>
     '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
   ).join("");
-  /* Amazon (policy 2026-12-17): tracked button, «شوف السعر على أمازون», no
+  /* Amazon (policy 2026-12-19): tracked button, «اطّلع على السعر الحالي على أمازون», no
      price, never in lowest/badge/verdict. Shown even when its stored price
      is stale, because no price is displayed at all. */
   const amzHtml = (ex === "أمازون") ? "" : p.prices.filter(x => x.amazon && x.buy).map(r =>
-    '<div class="price-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">شوف السعر على أمازون</a></span></div>'
+    '<div class="price-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div>'
   ).join("");
   return trackedHtml + infoHtml + amzHtml;
 }
@@ -1174,7 +1222,7 @@ function render(){
       '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
     ).join("") + p.prices.filter(x => x.amazon && x.buy).map(r =>
       /* Amazon policy 2026-12-17: tracked button, no price, no badge. */
-      '<div class="price-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">شوف السعر على أمازون</a></span></div>'
+      '<div class="price-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div>'
     ).join("");
     const saveLine = sortedRows.length > 1
       ? '<div class="save-line">وفّر ' + fmt(sortedRows[sortedRows.length - 1].price - sortedRows[0].price) + ' جنيه عن أغلى سعر (' + esc(sortedRows[sortedRows.length - 1].store) + ')</div>'
@@ -1798,6 +1846,7 @@ __CSS__
       <p><b>أسعار التصنيفات في مصر:</b> __CAT_NAV__</p>
     </nav>
     <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
+    __AMAZON_NOTE__
     <p><a href="privacy.html">سياسة الخصوصية</a> · <a href="terms.html">الشروط والأحكام</a></p>
   </div>
 </footer>
@@ -1894,6 +1943,7 @@ __CSS__
 <footer>
   <div class="wrap">
     <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
+    __AMAZON_NOTE__
     <p><a href="../privacy.html">سياسة الخصوصية</a> · <a href="../terms.html">الشروط والأحكام</a></p>
   </div>
 </footer>
@@ -2368,6 +2418,11 @@ def main():
     visible = [p for p in products if pageable(p)]
     hidden_ids = sorted(p["id"] for p in products if p not in visible)
     products = visible
+    # Owner order 2026-12-19: Amazon sits on EVERY product page, as a link
+    # only (direct ASIN link where the data has one, tagged search link
+    # otherwise). Nothing price-derived ever reads these rows.
+    amazon_direct, amazon_search = add_amazon_rows(products)
+    print(f"amazon rows: {amazon_direct} direct ASIN links, {amazon_search} tagged search links")
     cats, counts = js_cats({"products": products, "categories": data["categories"]})
     history = load_history()
     updated = data["meta"]["updated"]
@@ -2397,7 +2452,9 @@ def main():
             print(f"  ERROR: {e}")
         sys.exit(1)
 
-    stores_txt = "أمازون وجوميا ونون ورنين" if SHOW_AMAZON else "جوميا ونون ورنين"
+    # Amazon is listed as a retailer but its price is never shown or compared
+    # here, so the price-comparison claim names only the priced stores.
+    stores_txt = "جوميا ونون ورنين"
     desc = (f"قارن أسعار كل حاجة في مصر بين {stores_txt} — موبايلات، أجهزة كهربائية، "
             "ملابس، أحذية، ساعات، تجميل، عطور، لابتوبات — واعرف أرخص سعر قبل ما تدفع، "
             "وحكم صريح: اشتري دلوقتي ولا استنى.")
@@ -2424,6 +2481,7 @@ def main():
                 .replace("__KEYWORDS__", html.escape(keywords, quote=True))
                 .replace("__CAT_NAV__", cat_nav)
                 .replace("__SITE__", SITE)
+                .replace("__AMAZON_NOTE__", AMAZON_NOTE)
                 .replace("__JSONLD__", json.dumps(json_ld(products), ensure_ascii=False, indent=2))
                 .replace("__GA4__", ga4)
                 .replace("__ADSENSE__", adsense)
@@ -2630,7 +2688,7 @@ def main():
             oos = ' <span class="tag-stale">(غير متوفر)</span>' if r.get("in_stock") is False else ""
             if r.get("store") == "amazon":
                 # AMAZON POLICY 2026-12-17: seller row with tracked buy
-                # button and «شوف السعر على أمازون» instead of a price;
+                # button and AMAZON_PRICE_TEXT instead of a price;
                 # never lowest/badge/verdict/JSON-LD. Rows without our
                 # tag stay hidden (no untracked click).
                 aff = r.get("affiliate_url") or ""
@@ -2638,7 +2696,7 @@ def main():
                     price_rows.append(
                         f'<div class="price-row"><span class="store">{html.escape(label)}{oos}</span>'
                         f'<span class="val"><a class="buy-btn" href="{html.escape(aff, quote=True)}" '
-                        f'target="_blank" rel="noopener nofollow sponsored">شوف السعر على أمازون</a></span></div>')
+                        f'target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div>')
                 continue
             if not is_tracked(r):
                 # USER DECISION 2026-12-17: an untracked price is shown as a
@@ -2708,6 +2766,7 @@ def main():
                 .replace("__RELATED__", rel_html)
                 .replace("__PID__", p["id"])
                 .replace("__CHECKED_AR__", product_checked_ar(p))
+                .replace("__AMAZON_NOTE__", AMAZON_NOTE)
                 .replace("__HEADER_JS__", header_js({"id": p["id"], "name": p["name"]})))
         with open(os.path.join(PRODUCTS_DIR, p["id"] + ".html"), "w", encoding="utf-8") as f:
             f.write(page)
@@ -2796,6 +2855,7 @@ def main():
                 .replace("__INTRO__", intro)
                 .replace("__ITEMS__", "".join(items))
                 .replace("__OTHERS__", others)
+                .replace("__AMAZON_NOTE__", AMAZON_NOTE)
                 .replace("__HEADER_JS__", header_js(None)))
         with open(os.path.join(CATEGORY_DIR, cid + ".html"), "w", encoding="utf-8") as f:
             f.write(page)

@@ -3,7 +3,8 @@
 // JUMIA TRACKED ONLY (owner order 2026-12-13 18:48, amending 18:35 noon-only:
 // a Jumia result appears ONLY when its jmia.io deep link is already harvested;
 // untracked Jumia is dropped before responding — no display-only in live
-// search. Amazon stays out of live search entirely.)
+// search. Amazon stays out of live search and out of this worker entirely:
+// Amazon.eg forbids scraping its pages, so Amazon is link-only on the site.)
 // GET /go?store=jumia&url=<product-url> -> 302 to the harvested JForce deep link; 404 when none was harvested (never a plain Jumia URL — zero commission).
 // GET / -> status JSON
 // The store (aboyehea.github.io/ishtryemta) calls /search when the local catalog has few/no hits,
@@ -725,71 +726,10 @@ async function searchNoon(q, debug) {
   return out;
 }
 
-// Amazon: results are <div data-asin="B0..."> blocks; the price lives in the
-// .a-offscreen span, the title in the product image alt (h2 / a-link-normal
-// spans as fallbacks), the image in img.s-image. Buy URL carries our
-// Associates tag. FIX 2026-12-13: amazon.eg now writes the offscreen price
-// as «جنيه175» (Arabic, no EGP), so the old EGP-only regex parsed zero of
-// 112 ASINs; accept جنيه and EGP. Each product segment is bounded at the
-// next data-asin (chunks are already split on it) and capped at 20000 chars
-// so a price/title is never borrowed from the following product.
-async function searchAmazon(q, debug) {
-  const url = 'https://www.amazon.eg/s?k=' + encodeURIComponent(q);
-  const res = await fetchHtml(url, 4000); // short timeout: Amazon throttles the edge (503) and must not slow the whole search
-  if (!res.ok) return { store: 'amazon', ok: false, status: res.status, error: res.error || null, attempts: res.attempts, searchUrl: url, results: [] };
-  const html = res.html;
-  const chunks = html.split('data-asin="').slice(1);
-  const results = [];
-  for (const ch of chunks) {
-    const asinM = ch.match(/^(B[A-Z0-9]{9})/);
-    if (!asinM) continue;
-    const asin = asinM[1];
-    const seg = ch.slice(0, 20000);
-    const imgTag = seg.match(/<img[^>]*class="s-image"[^>]*>/);
-    const altM = imgTag ? imgTag[0].match(/alt="([^"]+)"/) : null;
-    const titleM = altM || seg.match(/<h2[^>]*>\s*(?:<a[^>]*>)?\s*<span[^>]*>([^<]+)</) || seg.match(/<a[^>]*class="[^"]*a-link-normal[^"]*"[^>]*>\s*<span[^>]*>([^<]+)</) || seg.match(/<span class="a-size-base-plus[^"]*"[^>]*>([^<]+)</) || seg.match(/<span class="a-size-medium[^"]*"[^>]*>([^<]+)</);
-    const priceM = seg.match(/<span class="a-offscreen">([^<]*(?:EGP|جنيه)[^<]*)<\/span>/);
-    if (!titleM || !priceM) continue;
-    const price = Number(priceM[1].replace(/,/g, '').replace(/[^0-9.]/g, ''));
-    if (!price) continue;
-    const srcM = imgTag ? (imgTag[0].match(/src="(https:[^"]+)"/) || imgTag[0].match(/data-src="(https:[^"]+)"/)) : null;
-    results.push({
-      store: 'amazon',
-      name: titleM[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").trim(),
-      price,
-      oldPrice: null,
-      currency: 'EGP',
-      url: 'https://www.amazon.eg/dp/' + asin,
-      image: srcM ? srcM[1] : null,
-      inStock: true,
-      buyUrl: 'https://www.amazon.eg/dp/' + asin + '?tag=ishtryemta-20',
-    });
-    if (results.length >= 12) break;
-  }
-  const out = { store: 'amazon', ok: true, status: 200, attempts: res.attempts, searchUrl: url, results };
-  if (debug) {
-    let first = null;
-    for (const ch of chunks) {
-      const asinM = ch.match(/^(B[A-Z0-9]{9})/);
-      if (!asinM) continue;
-      const seg = ch.slice(0, 20000);
-      const imgTag = seg.match(/<img[^>]*class="s-image"[^>]*>/);
-      const egpIdx = seg.indexOf('EGP');
-      first = {
-        asin: asinM[1],
-        has_img_tag: !!imgTag,
-        img_tag_sample: imgTag ? imgTag[0].slice(0, 300) : null,
-        alt_found: imgTag ? !!imgTag[0].match(/alt="([^"]+)"/) : false,
-        egp_at: egpIdx,
-        egp_ctx: egpIdx >= 0 ? seg.slice(Math.max(0, egpIdx - 120), egpIdx + 120) : null,
-        offscreen_ctx: (() => { const m = seg.match(/<span class="a-offscreen">/); return m ? seg.slice(m.index, m.index + 120) : null; })(),
-      };
-      break;
-    }
-    out.diag = { html_len: html.length, asin_chunks: chunks.length, has_captcha: /captcha/i.test(html), head: chunks.length === 0 ? html.slice(0, 800) : null, first };
-  }
-  return out;
-}
+// AMAZON (Amazon.eg written terms, 19 Dec 2026): Amazon pages may not be
+// crawled or scraped for prices, so this worker has no Amazon search or
+// product-page reader at all. Amazon appears on the site only as a tagged
+// link with no price; nothing here fetches amazon.*.
 
 // --- RESOLVE-LINK BEGIN ---
 // GET /resolve-link?url=<product URL> — "ابحث بالرابط" (2026-12-05): a customer
@@ -802,9 +742,8 @@ const RESOLVE_HOSTS = {
   'jumia.com.eg': 'jumia',
   'jumia.com': 'jumia',
   'jmia.io': 'jumia',
-  'amazon.eg': 'amazon',
-  'amazon.com': 'amazon',
-  'amzn.to': 'amazon',
+  // Amazon is deliberately absent: its terms forbid us reading its pages,
+  // so a pasted Amazon link answers unsupported_store instead of scraping.
 };
 function resolveStore(host) {
   host = (host || '').toLowerCase().replace(/^www\./, '');
@@ -937,11 +876,6 @@ function parseProductPage(html, finalUrl, pastedUrl, store) {
     code = cm ? cm[1] : null;
     if (!price && code) price = priceNear(html, code);
   }
-  if (store === 'amazon' && !price) {
-    // Arabic Amazon pages show the price with جنيه, not EGP.
-    const am = html.match(/<span class="a-offscreen">([^<]*(?:EGP|جنيه)[^<]*)<\/span>/);
-    if (am) price = priceFromText(am[1]);
-  }
   let tail = null;
   if (store === 'jumia') {
     const tm2 = finalUrl.match(/\/([^\/]+)\.html(?:[?#]|$)/) || pastedUrl.match(/\/([^\/]+)\.html(?:[?#]|$)/);
@@ -971,9 +905,6 @@ async function resolveLink(rawUrl) {
     const mm = tm ? tm[1].match(/(mpg\d+|\d{6,})$/) : null;
     if (!tm || !mm) return { ok: false, error: 'not_a_product' };
     tail = mm[1];
-  } else if (store === 'amazon') {
-    const am = u.href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})(?:[\/?#]|$)/);
-    if (!am) return { ok: false, error: 'not_a_product' };
   }
   const slugName = slugToName(u, store);
   // Noon product pages hang from datacenter IPs (verified: a plain fetch

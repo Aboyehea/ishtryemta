@@ -6,6 +6,11 @@
 # check_prices.py, make_dist.py, _publish_site.sh, config.json, worker/ and
 # attic/ never reach the web host. New site files (ads.txt, sitemaps, icons,
 # verification files) are published automatically.
+#
+# Amazon.eg written terms (19 Dec 2026): no Amazon price may be shown on the
+# site and no Amazon price history may be published, so price_history.json and
+# affiliate-data.json stay out of the bundle and the published products.json
+# (served for the admin panel) carries no Amazon price.
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -20,8 +25,25 @@ tar -cf - \
   --exclude=./build.py --exclude=./check_prices.py --exclude=./make_dist.py \
   --exclude=./_publish_site.sh --exclude=./config.json --exclude=./PRICES.md \
   --exclude=./team-status.json --exclude=./CNAME --exclude=./.gitignore \
+  --exclude=./price_history.json --exclude=./affiliate-data.json \
   --exclude='*.pyc' \
   . | tar -xf - -C dist
+
+python3 - <<'STRIP'
+import json
+p = "dist/products.json"
+d = json.load(open(p, encoding="utf-8"))
+stripped = 0
+for prod in d.get("products", []):
+    for r in prod.get("retailers", []):
+        if r.get("store") == "amazon":
+            for k in ("price", "old_price"):
+                if k in r:
+                    del r[k]
+                    stripped += 1
+json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False)
+print(f"published products.json: stripped {stripped} Amazon price fields")
+STRIP
 
 # Pages answers /x.html with a 308 to /x. Every canonical, sitemap entry and
 # internal link on this site uses the .html URL, so rewrite those requests back
