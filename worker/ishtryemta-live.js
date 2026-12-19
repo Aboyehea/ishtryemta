@@ -1828,6 +1828,22 @@ async function warmIndex(env, force) {
   try { await env.PUSH_SUBS.put('wr:index', JSON.stringify(idx)); } catch { /* index is best effort */ }
   return idx;
 }
+/* How old a warm entry may be before a search should go and ask Noon again.
+   The tier the key sits in decides it: hot keys are meant to be fresh every
+   few hours, the seeded tail once every two days. Unknown keys fall back to
+   the old 4h rule. */
+async function tierWindowFor(env, nq) {
+  try {
+    const idx = await env.PUSH_SUBS.get('wr:index', 'json');
+    const rows = (idx && idx.keys) || [];
+    for (const row of rows) {
+      if (normArW(row.q) !== nq) continue;
+      const tier = WARM_TIERS.find((t) => t.id === row.tier);
+      return tier ? tier.everyMs : 4 * 3600 * 1000;
+    }
+  } catch { /* fall through */ }
+  return 4 * 3600 * 1000;
+}
 async function warmEntry(env, q) {
   try {
     const e = await env.PUSH_SUBS.get('noonwarm:' + q.slice(0, 100), 'json');
@@ -2114,6 +2130,54 @@ export default {
             return json({ query: q, at: new Date().toISOString(), results: cachedResults, cached: true, cached_at: cached.at, sources: { cache: { ok: true, count: cachedResults.length, status: 200, cached: true } } });
           }
         } catch { /* cache read must never break search */ }
+      }
+      /* CACHE FIRST (owner ask 2026-12-19): a shopper should not wait for a
+         site that refuses this worker on every request. When a warm entry is
+         inside its tier window, Noon is answered from the cache with no
+         network call at all; Jumia is still fetched live because its tracked
+         cards are real results. A missing or stale entry falls through to the
+         live path below, which serves a stale copy only flagged as stale. */
+      if (!dbg && env.PUSH_SUBS) {
+        try {
+          const cands = [];
+          for (const c of [q].concat(queryVariants(q))) {
+            const nq = normArW(c);
+            if (nq && cands.indexOf(nq) < 0) cands.push(nq);
+          }
+          const [entries, deepMap0] = await Promise.all([
+            Promise.all(cands.map((nq) => env.PUSH_SUBS.get('noonwarm:' + nq.slice(0, 100), 'json').catch(() => null))),
+            getJumiaDeep().catch(() => null),
+          ]);
+          let hit = null, hitKey = null;
+          for (let i = 0; i < entries.length; i++) {
+            const e = entries[i];
+            if (e && e.at && (e.results || []).length) { hit = e; hitKey = cands[i]; break; }
+          }
+          if (hit) {
+            const win = await tierWindowFor(env, hitKey);
+            const age = Date.now() - Date.parse(hit.at);
+            const cachedNoon = trackedOnly(hit.results);
+            if (age < win && cachedNoon.length) {
+              let jr = { store: 'jumia', ok: false, status: 0, results: [] };
+              try { jr = await searchJumia(q, false, deepMap0); } catch { /* Jumia must not break the fast path */ }
+              const jumiaFast = trackedOnly(jr.results);
+              const results = [...cachedNoon, ...jumiaFast].sort((a, b) => a.price - b.price);
+              return json({
+                query: q,
+                at: new Date().toISOString(),
+                results,
+                cached: true,
+                stale: false,
+                cached_at: hit.at,
+                sources: {
+                  query: { raw: q, normalised: qNorm, tried: [q], used: q },
+                  noon: { ok: true, count: cachedNoon.length, status: 200, cached: true, stale: false, cache_first: true, cached_at: hit.at, warm_key: hitKey },
+                  jumia: { ok: jr.ok, count: jumiaFast.length, status: jr.status, error: jr.error || null, attempts: jr.attempts },
+                },
+              });
+            }
+          }
+        } catch { /* the fast path must never break search */ }
       }
       const deepMap = await getJumiaDeep();
       /* Try the query variants in order (raw, joined, English alias, Arabic
