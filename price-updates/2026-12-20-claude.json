@@ -698,5 +698,26 @@
   "price": 71000,
   "read_at": "2026-12-20T18:41:00+02:00",
   "url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-white-5g-with-facetime-international-version/N70211556V/p/"
+ },
+ {
+  "productId": "iphone-17-5g-256gb-black-esim-only",
+  "store": "noon",
+  "price": 71111.9,
+  "read_at": "2026-12-20T18:49:00+02:00",
+  "url": "https://www.noon.com/egypt-en/iphone-17-256gb-esim-only-black-5g-with-facetime-international-version/N70211665V/p/"
+ },
+ {
+  "productId": "iphone-17-pro-max-5g-256gb-blue-nano-esim",
+  "store": "noon",
+  "price": 97000,
+  "read_at": "2026-12-20T18:49:00+02:00",
+  "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-deep-blue-5g-nano-sim-e-sim-with-facetime-middle-east-version/N70261591V/p/"
+ },
+ {
+  "productId": "iphone-17-pro-max-5g-256gb-blue-nano-esim",
+  "store": "noon",
+  "price": 97666.65,
+  "read_at": "2026-12-20T18:49:00+02:00",
+  "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-deep-blue-5g-with-facetime-international-version/N70211580V/p/"
  }
 ]
