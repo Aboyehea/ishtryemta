@@ -719,5 +719,26 @@
   "price": 97666.65,
   "read_at": "2026-12-20T18:49:00+02:00",
   "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-deep-blue-5g-with-facetime-international-version/N70211580V/p/"
+ },
+ {
+  "productId": "oppo-reno-16f-5g-8gb-256gb-purple",
+  "store": "noon",
+  "price": 29500,
+  "read_at": "2026-12-20T19:07:00+02:00",
+  "url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-twilight-violet-8gb-ram-256gb-middle-east-version/N70405059V/p/"
+ },
+ {
+  "productId": "oppo-reno-16f-5g-8gb-256gb-white",
+  "store": "noon",
+  "price": 29800,
+  "read_at": "2026-12-20T19:07:00+02:00",
+  "url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-pop-white-8gb-ram-256gb-middle-east-version/N70405058V/p/"
+ },
+ {
+  "productId": "oppo-reno-16f-5g-12gb-256gb-purple",
+  "store": "noon",
+  "price": 32500,
+  "read_at": "2026-12-20T19:05:00+02:00",
+  "url": "https://www.noon.com/egypt-en/reno16-f-ai-phone-dual-sim-5g-twilight-violet-12gb-ram-256gb-middle-east-version/N70405268V/p/"
  }
 ]
