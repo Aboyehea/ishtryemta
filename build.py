@@ -129,6 +129,37 @@ def adsense_snippet(client_id):
     return (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={client_id}"\n'
             f'        crossorigin="anonymous"></script>')
 
+# Ad units (2026-12-20). The loader above only loads the library; a page shows
+# an ad only where an <ins class="adsbygoogle"> unit sits. Slot IDs come from
+# config.json, because AdSense issues them per ad unit created in the account
+# and the account is still under review, so both keys ship empty: with no slot
+# there is no unit, no request and nothing that can break.
+def load_adsense_slots():
+    try:
+        with open(CONFIG, encoding="utf-8") as f:
+            cfg = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+    out = {}
+    for key in ("adsense_slot_product_top", "adsense_slot_product_bottom"):
+        v = str(cfg.get(key) or "").strip()
+        out[key] = v if re.fullmatch(r"\d{6,20}", v) else ""
+    return out
+
+
+def ad_unit(client_id, slot_id, kind=""):
+    """One responsive AdSense unit. Empty client or slot = empty string, which
+    is what keeps the page whole until the account is approved."""
+    if not client_id or not slot_id:
+        return ""
+    ins = (f'<ins class="adsbygoogle" style="display:block" data-ad-client="{client_id}" '
+           f'data-ad-slot="{slot_id}" data-ad-format="auto" data-full-width-responsive="true"></ins>')
+    if os.environ.get("ADS_PREVIEW") == "1":
+        # Local preview only, never a real build: shows where the unit sits.
+        return (f'<div class="ad-wrap ad-preview">{ins}'
+                f'<p class="ad-ph">مكان إعلان AdSense — {html.escape(kind)} (بيتفعّل لما الحساب يتوافق عليه)</p></div>')
+    return f'<div class="ad-wrap">{ins}</div>'
+
 # Brand detection for JSON-LD: keyword in the Arabic product name -> schema.org brand.
 # First match wins. No match = brand omitted (never invented).
 BRANDS = [
@@ -1089,6 +1120,29 @@ a{color:var(--gold-strong)}
 .related li a{text-decoration:none;color:var(--ink);font-weight:700}
 .related li a:hover{color:var(--gold-strong)}
 .related li span{display:block;color:var(--muted);font-size:.85rem}
+/* «قارن قبل ما تدفع» (2026-12-20): the comparison a shopper is actually making,
+   side by side, with one link out to the nearest alternative product. */
+.vs{margin:26px 0 4px;max-width:760px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.vs h2{font-family:"Cairo",sans-serif;font-size:1.15rem;margin:0 0 12px}
+.vs-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:stretch}
+.vs-card{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:12px;padding:12px;text-decoration:none;color:var(--ink);background:var(--surface-2)}
+.vs-card:hover{border-color:var(--gold)}
+.vs-card .vs-tag{font-size:.72rem;font-weight:800;color:var(--muted)}
+.vs-card b{font-size:.98rem;line-height:1.4}
+.vs-card .vs-price{font-weight:800}
+.vs-card .verdict-badge{align-self:flex-start;margin-top:2px}
+.vs-mid{align-self:center;font-weight:800;color:var(--muted);font-size:.85rem}
+.vs-note{margin:12px 0 0;font-size:.9rem;color:var(--muted)}
+@media(max-width:560px){.vs-grid{grid-template-columns:1fr}.vs-mid{justify-self:center}}
+/* Ad units (2026-12-20): a slot renders nothing until AdSense fills it, so a
+   page never shows a hole while the account is still under review. */
+.ad-wrap{margin:0;max-width:100%;overflow:hidden}
+.ad-wrap ins{display:block;width:100%;max-width:100%}
+.ad-wrap ins[data-ad-status="filled"]{margin:24px 0}
+.ad-wrap:has(ins[data-ad-status="unfilled"]){display:none}
+.ad-preview{height:auto!important;border:2px dashed var(--gold);border-radius:12px;padding:10px;margin:24px 0}
+.ad-preview ins{min-height:250px}
+.ad-preview .ad-ph{margin:0;font-size:.8rem;font-weight:700;color:var(--gold-strong);text-align:center}
 .prod-page{padding-top:22px;padding-bottom:10px}  /* was `padding:22px 0 10px`, which wiped .wrap's 20px side padding and pushed the price rows (and the Amazon button) flush to the screen edge on phones */
 .prod-page h1{font-family:"Cairo",sans-serif;font-size:1.6rem;line-height:1.4;margin:0 0 6px}
 /* Long Arabic headings were getting cut off at both ends on phone width on
@@ -2425,10 +2479,13 @@ __CSS__
   __ANSWER__
   __VERDICT__
   <p class="checked">__CHECKED_AR__ • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>
+  __AD_TOP__
+  __VS__
   <section class="related">
     <h2>منتجات مشابهة</h2>
     __RELATED__
   </section>
+  __AD_BOTTOM__
   <p><a href="../category/__CAT__.html">← شوف كل __CAT_LABEL__</a> | <a href="../index.html">← رجوع للمتجر</a></p>
 </main>
 <footer>
@@ -2454,6 +2511,24 @@ __CSS__
 })();
 </script>
 __HEADER_JS__
+<script>
+/* AdSense units (2026-12-20). One push per <ins>, and the wrapper only opens
+   when AdSense says the unit filled, so an unfilled slot leaves no hole. */
+(function(){
+  var units = document.querySelectorAll(".ad-wrap ins.adsbygoogle");
+  if (!units.length) return;
+  units.forEach(function(ins){
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch(e){}
+    var tries = 0;
+    var t = setInterval(function(){
+      tries++;
+      var st = ins.getAttribute("data-ad-status");
+      if (st === "filled") { ins.parentNode.setAttribute("data-filled", ""); clearInterval(t); }
+      else if (st === "unfilled" || tries > 20) { clearInterval(t); }
+    }, 400);
+  });
+})();
+</script>
 <script src="../pwa-prompt.js" defer></script>
 <script src="../ref-partner.js" defer></script>
 </body>
@@ -3171,6 +3246,11 @@ def main():
     ga4_id = load_ga4_id()
     ga4 = ga4_snippet(ga4_id) + cfwa_snippet(load_cfwa_token())
     adsense = adsense_snippet(load_adsense_id())
+    ad_slots = load_adsense_slots()
+    ad_top = ad_unit(load_adsense_id(), ad_slots.get("adsense_slot_product_top", ""),
+                     "فوق، بعد جدول الأسعار")
+    ad_bottom = ad_unit(load_adsense_id(), ad_slots.get("adsense_slot_product_bottom", ""),
+                        "تحت، بعد المنتجات المشابهة")
 
     # Header widget for the non-homepage page types (see HEADER_JS). Both sit
     # one directory deep, so the service worker and product links are "../".
@@ -3542,37 +3622,141 @@ def main():
             note = null_verdict_note(p) or "لسه مفيش سعر متتبّع للمنتج ده"
             verdict = f'<div class="verdict note"><span class="why">{html.escape(note)}</span></div>'
 
-        # Related products (2026-12-19 internal linking): these used to be
-        # whatever came first in the category, which read as random. Rank by
-        # what actually makes two products comparable - same brand first, then
-        # the same price band - and show the cheapest price so the link says
-        # why it is worth a click. Only products with a confirmed price can
-        # appear: a link to a card with no number wastes the click.
+        # Related products (2026-12-19 internal linking; reworked 2026-12-20):
+        # ranked by what actually makes two products comparable - the same price
+        # band first, then the same brand - and now ONE entry per model. The
+        # colour/storage variants of a single phone used to fill three of the
+        # six slots, so half of every click landed on a near-identical page.
+        # Only products with a confirmed price can appear: a link to a card
+        # with no number wastes the click.
         low_p = lowest_fresh(p)
         pbrand = brand_of(p["name"])
+        pshort = short_name(p)
 
-        def rel_key(q):
+        # Model key: the same phone is listed under «ريلمي C85 برو» and
+        # «ريلمي C85 Pro», and «ريدمي نوت 17» vs «شاومي ريدمي نوت 17». Comparing
+        # the raw short name kept them apart, so the dedupe has to normalise the
+        # brand word, the Arabic/Latin spelling and the spacing first.
+        MODEL_WORDS = (("برو", "pro"), ("بلس", "plus"), ("ماكس", "max"),
+                       ("ألترا", "ultra"), ("الترا", "ultra"), ("لايت", "lite"),
+                       ("نوت", "note"), ("ايدج", "edge"), ("فولد", "fold"),
+                       ("فليب", "flip"), ("جالاكسي", " "))
+
+        def model_key(q):
+            s = short_name(q).replace("أ", "ا").replace("إ", "ا").replace("آ", "ا")
+            s = s.replace("ى", "ي").replace("ة", "ه")
+            for kw, _b in BRANDS:
+                s = s.replace(kw, " ")
+            for a, b in MODEL_WORDS:
+                s = s.replace(a, b)
+            s = s.lower()
+            s = re.sub(r"[^0-9a-z\u0621-\u064A]+", " ", s)
+            return " ".join(s.split())
+
+        pkey = model_key(p)
+        model_best = {}
+        for q in by_cat.get(p["category"], []):
+            if q["id"] == p["id"]:
+                continue
             qlow = lowest_fresh(q)
-            same_brand = 0 if (pbrand and brand_of(q["name"]) == pbrand) else 1
-            if qlow is None or low_p is None:
-                return (1, same_brand, 1, 99, q["name"])
-            ratio = qlow / low_p if low_p else 99
-            band = 0 if 0.6 <= ratio <= 1.6 else 1
-            return (0, same_brand, band, abs(ratio - 1), q["name"])
+            if qlow is None:
+                continue
+            key = model_key(q)
+            if key == pkey:
+                continue
+            cur = model_best.get(key)
+            if cur is None or qlow < cur[0]:
+                model_best[key] = (qlow, q)
 
-        related = sorted((q for q in by_cat.get(p["category"], [])
-                          if q["id"] != p["id"] and lowest_fresh(q) is not None),
-                         key=rel_key)[:6]
+        def rel_key(item):
+            qlow, q = item
+            same_brand = bool(pbrand and brand_of(q["name"]) == pbrand)
+            if low_p:
+                ratio = qlow / low_p
+                band = 0 if 0.6 <= ratio <= 1.6 else 1
+                close = abs(ratio - 1)
+            else:
+                band, close = 1, 99
+            return (band, 0 if same_brand else 1, close, q["name"])
+
+        ranked = sorted(model_best.values(), key=rel_key)
+        # Brand balance (2026-12-20): price band alone filled all eight slots
+        # with Samsung phones for a Samsung page. Four per brand, then the rest
+        # of the band gets its turn — that is the comparison a shopper makes.
+        related, per_brand = [], {}
+        for item in ranked:
+            b = brand_of(item[1]["name"]) or ""
+            if per_brand.get(b, 0) >= 4:
+                continue
+            per_brand[b] = per_brand.get(b, 0) + 1
+            related.append(item)
+            if len(related) >= 8:
+                break
         if related:
             rel_items = []
-            for q in related:
-                qlow = lowest_fresh(q)
+            for qlow, q in related:
+                why = []
+                if pbrand and brand_of(q["name"]) == pbrand:
+                    why.append("نفس الماركة")
+                if low_p and 0.6 <= qlow / low_p <= 1.6:
+                    why.append("قريب في السعر")
+                reason = (" · " + "، ".join(why)) if why else ""
                 rel_items.append(
                     f'<li><a href="{q["id"]}.html">{html.escape(short_name(q))}</a>'
-                    f'<span>من {fmt_price(qlow)} جنيه</span></li>')
+                    f'<span>من {fmt_price(qlow)} جنيه{reason}</span></li>')
             rel_html = "<ul>" + "".join(rel_items) + "</ul>"
         else:
             rel_html = f'<p>شوف كل <a href="../index.html?cat={p["category"]}">{html.escape(cat_label.get(p["category"], ""))}</a>.</p>'
+
+        # «قارن قبل ما تدفع» (2026-12-20): the product page used to end at a list
+        # of similar items with no answer to the question the visitor arrived
+        # with — «ده ولا ده؟». The nearest alternative in the same price band
+        # now sits next to this product with both prices and both verdicts, and
+        # one link opens its comparison. Facts only, from the same data the
+        # price rows and the verdict come from.
+        def vbadge(q):
+            v = q.get("verdict")
+            if v == "buy":
+                return '<span class="verdict-badge buy">✓ اشتري</span>'
+            if v == "wait":
+                return '<span class="verdict-badge wait">استنى</span>'
+            return '<span class="verdict-badge none">لسه من غير حكم</span>'
+
+        vs_html = ""
+        if ranked and low_p is not None:
+            qlow, q = ranked[0]
+            diff = abs(qlow - low_p)
+            # «البديل الأقرب» only when the two products share a model family
+            # word (A17/A26, Note 15/Note 17). Two things that merely cost the
+            # same — a serum and a micellar water — get the honest label, so the
+            # block never claims a substitute that is not one.
+            def family_tokens(qq):
+                out = set()
+                for w in model_key(qq).split():
+                    stem = re.sub(r"\d+", "", w)
+                    if len(stem) >= 2 or (len(stem) == 1 and re.search(r"\d", w)):
+                        out.add(stem)
+                return out
+
+            close_label = "البديل الأقرب" if (family_tokens(p) & family_tokens(q)) else "أقرب حاجة في نفس السعر"
+            if diff == 0:
+                vs_note = "الاتنين بنفس أقل سعر معروض — افتح التاني وشوف مقارنة المتاجر بتاعته."
+            else:
+                vs_note = (f"{'التاني' if close_label != 'البديل الأقرب' else 'البديل'} "
+                           f"{'أرخص' if qlow < low_p else 'أغلى'} بـ{fmt_price(diff)} جنيه "
+                           "— افتحه وشوف مقارنة المتاجر بتاعته.")
+            vs_html = (
+                '<section class="vs"><h2>قارن قبل ما تدفع</h2><div class="vs-grid">'
+                '<div class="vs-card"><span class="vs-tag">اللي في الصفحة دي</span>'
+                f'<b>{html.escape(short_name(p))}</b>'
+                f'<span class="vs-price">من {fmt_price(low_p)} جنيه</span>{vbadge(p)}</div>'
+                '<div class="vs-mid">ضد</div>'
+                f'<a class="vs-card" href="{q["id"]}.html"><span class="vs-tag">{close_label}</span>'
+                f'<b>{html.escape(short_name(q))}</b>'
+                f'<span class="vs-price">من {fmt_price(qlow)} جنيه</span>{vbadge(q)}</a>'
+                '</div>'
+                f'<p class="vs-note">{vs_note}</p></section>'
+            )
         img_html = (f'<img class="card-img" style="max-width:100%;width:auto;height:auto" src="{html.escape(p["image"], quote=True)}" alt="{html.escape(p["name"], quote=True)}" loading="lazy" />'
                     if p.get("image") else "")
         og_image = (f'<meta property="og:image" content="{html.escape(p["image"], quote=True)}" />'
@@ -3597,6 +3781,9 @@ def main():
                 .replace("__PRICE_ROWS__", "".join(price_rows))
                 .replace("__VERDICT__", verdict)
                 .replace("__RELATED__", rel_html)
+                .replace("__VS__", vs_html)
+                .replace("__AD_TOP__", ad_top)
+                .replace("__AD_BOTTOM__", ad_bottom)
                 .replace("__PID__", p["id"])
                 .replace("__CHECKED_AR__", product_checked_ar(p))
                 .replace("__AMAZON_NOTE__", AMAZON_NOTE)
