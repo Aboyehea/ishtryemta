@@ -145,5 +145,47 @@
   "price": 2367,
   "read_at": "2026-12-20T05:20:00+02:00",
   "url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/ZFE519CB682D5910EF0C5Z/p/"
+ },
+ {
+  "productId": "breaknet-sleek-shoes",
+  "store": "noon",
+  "price": 2658,
+  "read_at": "2026-12-20T05:34:00+02:00",
+  "url": "https://www.noon.com/egypt-en/breaknet-sleek-shoes/Z45016C5A03E58529D1A8Z/p/"
+ },
+ {
+  "productId": "vl-court-base-shoes",
+  "store": "noon",
+  "price": 2700,
+  "read_at": "2026-12-20T05:35:00+02:00",
+  "url": "https://www.noon.com/egypt-en/vl-court-base-shoes/Z160E68BA63D58206893DZ/p/"
+ },
+ {
+  "productId": "breaknet-3-0-shoes",
+  "store": "noon",
+  "price": 2835,
+  "read_at": "2026-12-20T05:30:00+02:00",
+  "url": "https://www.noon.com/egypt-en/breaknet-3-0-shoes/ZE0457A1CE99FBBE51EE3Z/p/"
+ },
+ {
+  "productId": "dropset-base-training-shoes",
+  "store": "noon",
+  "price": 3190,
+  "read_at": "2026-12-20T05:36:00+02:00",
+  "url": "https://www.noon.com/egypt-en/dropset-base-training-shoes/Z5B1B70AB2849C222E560Z/p/"
+ },
+ {
+  "productId": "vl-court-3-0-shoes",
+  "store": "noon",
+  "price": 3402,
+  "read_at": "2026-12-20T05:31:00+02:00",
+  "url": "https://www.noon.com/egypt-en/vl-court-3-0-shoes/ZC26369A4D7912CC962DCZ/p/"
+ },
+ {
+  "productId": "response-pace-running-shoes",
+  "store": "noon",
+  "price": 2445,
+  "read_at": "2026-12-20T05:32:00+02:00",
+  "url": "https://www.noon.com/egypt-en/response-pace-running-shoes/ZB60A240D9AEAF01AD73BZ/p/"
  }
 ]
