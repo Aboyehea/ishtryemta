@@ -2095,6 +2095,13 @@ const WARM_CURATED = ['iphone', 'samsung', 'xiaomi', 'redmi', 'realme', 'infinix
    on-demand path and costs no writes. */
 const WARM_ACTIVE_MAX = 100;
 const WARM_FLOOR = ["موبايل", "لابتوب", "تلفزيون", "غسالة", "تلاجة", "تكييف", "بوتاجاز", "مروحة", "مكنسة", "خلاط", "كابل شاحن", "كفر موبايل", "اسكرينة", "راوتر", "هارد ديسك", "فلاشة", "كاميرا", "بلايستيشن", "دراع بلايستيشن", "لعبة", "شاشة كمبيوتر", "كيبورد", "ماوس", "طابعة", "حبر طابعة", "راوتر واي فاي", "مكنسة كهربائية", "قلاية هوائية", "عصارة", "محضر طعام", "كريم مرطب", "شامبو", "مكواة شعر", "سشوار", "مكياج", "ماسكرا", "فرش مكياج", "حفاضات", "حليب اطفال", "ببرونة"];
+
+/* Terms the runner must never warm even though the query log has them: Noon
+   stocks no matching product, so each run searches, finds nothing genuine and
+   leaves the key empty - which idles the runner and would serve a wrong row if
+   it were ever filled. Warm-only: the query-log row stays, the search page and
+   every price are untouched. */
+const WARM_SKIP = new Set(['honor 500']);
 const WARM_MAX = WARM_ACTIVE_MAX + WARM_FLOOR.length;
 
 function tierFor(rank) {
@@ -2254,7 +2261,8 @@ async function warmIndex(env, force) {
     cursor = page.list_complete ? null : page.cursor;
   } while (cursor);
   scored.sort((a, b) => b.n - a.n || String(b.last || '').localeCompare(String(a.last || '')));
-  const keys = scored.slice(0, WARM_ACTIVE_MAX).map((r, i) => ({ q: r.q, n: r.n, tier: tierFor(i).id }));
+  const wanted = scored.filter((r) => !WARM_SKIP.has(r.q));
+  const keys = wanted.slice(0, WARM_ACTIVE_MAX).map((r, i) => ({ q: r.q, n: r.n, tier: tierFor(i).id }));
   const have = new Set(keys.map((k) => k.q));
   /* SEEDS from Google Analytics / Search Console: demand we know about before
      a single site search has been logged. They sit after the real queries and
