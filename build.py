@@ -254,11 +254,6 @@ def variant_key(p):
     toks = [t for t in re.split(r"[^0-9a-z\u0621-\u064A]+", s) if t]
     return (p.get("category"), " ".join(t for t in toks if t not in COLOR_WORDS))
 
-# Categories where the product page itself is the thing people search for
-# («سعر سامسونج A17 في مصر»): a single store offer still answers the query.
-SEARCH_CORE_CATEGORIES = {"phones", "laptops"}
-
-
 def _pick(seed, options):
     """Deterministic variation: the same page always reads the same way, and
     two products with different ids read differently. Never random, so a
@@ -3321,14 +3316,13 @@ def main():
 
     # ---- Index policy (owner-approved 2026-12-20) ---------------------------
     # Two days on the new domain: 990 URLs known to Google, 37 indexed, 0
-    # impressions. A product page earns a place in the index when it gives the
-    # shopper something a store page does not: two stores to compare, or a
-    # price history that says something. A page with no live price has nothing
-    # to compare, and the colour variants of a model are the same page to
-    # Google, so each model+RAM+storage keeps one page and the rest point their
-    # canonical at it. Nothing is deleted: every URL still answers for a
-    # shopper, and the rule is recomputed on every build, so a page that gains
-    # a second store walks back into the index on its own.
+    # impressions. The first cut indexed only the pages that showed a
+    # comparison or a price drop; the owner widened it the same night to every
+    # page that shows a live price (see _substantial). What stays out is a page
+    # with nothing to buy, and the colour variants of a model, which are the
+    # same page to Google: each colour group keeps one canonical page and the
+    # rest point their canonical at it. Nothing is deleted: every URL still
+    # answers for a shopper, and the rule is recomputed on every build.
     variant_groups = {}
     for p in products:
         variant_groups.setdefault(variant_key(p), []).append(p)
@@ -3344,15 +3338,13 @@ def main():
             canonical_id[q["id"]] = best["id"]
 
     def _substantial(p):
-        shown = shown_rows(p)
-        if not shown:
-            return False
-        if len(shown) >= 2:
-            return True
-        low = lowest_fresh(p)
-        if low is not None and drop_pct_for(p["id"], low, history):
-            return True
-        return p["category"] in SEARCH_CORE_CATEGORIES
+        # OWNER DECISION 2026-12-21, the morning after the first cut: every
+        # product page that shows a live price is in the index, whatever its
+        # category and however many stores it has. One rule, no category
+        # exceptions: a page with a price you can act on belongs in the index;
+        # a page with nothing to buy does not, and the colour duplicates point
+        # at the page they duplicate.
+        return bool(shown_rows(p))
 
     indexable = {p["id"] for p in products
                  if canonical_id[p["id"]] == p["id"] and _substantial(p)}
