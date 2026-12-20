@@ -285,5 +285,26 @@
   "price": 26307,
   "read_at": "2026-12-20T10:53:00+02:00",
   "url": "https://www.jumia.com.eg/xiaomi-redmi-note-15-pro-5g-512gb12gb-black-134217471.html"
+ },
+ {
+  "productId": "samsung-galaxy-s25-fe-5g-8gb-512gb-navy",
+  "store": "noon",
+  "price": 46442,
+  "read_at": "2026-12-20T10:59:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-s25-fe-dual-sim-navy-8gb-512gb-5g-middle-east-version/N70208798V/p/?o=ee3b4fa2bec0de4a"
+ },
+ {
+  "productId": "samsung-galaxy-a27-5g-6gb-128gb-light-pink",
+  "store": "noon",
+  "price": 17000,
+  "read_at": "2026-12-20T10:57:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-light-pink-6gb-ram-128gb-middle-east-version/N70379498V/p/?o=ebebea38bd86428b"
+ },
+ {
+  "productId": "samsung-galaxy-a57-5g-12gb-512gb-awesome-gray",
+  "store": "jumia",
+  "price": 35588,
+  "read_at": "2026-12-20T10:59:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/galaxy-a57-dual-sim-5g-12gb-512gb-awesome-gray-samsung-mpg3966526.html"
  }
 ]
