@@ -1017,6 +1017,7 @@ __CSS__
   <ul class="cat-list">__ITEMS__</ul>
   __AD_CAT__
   <p class="catnav"><b>تصنيفات تانية:</b> __OTHERS__</p>
+  __SEO_HUB__
   <p><a href="../index.html">← رجوع للمتجر</a></p>
 </main>
 <footer>
@@ -2455,6 +2456,9 @@ __CSS__
     <nav class="catnav" aria-label="تصنيفات الأسعار">
       <p><b>أسعار التصنيفات في مصر:</b> __CAT_NAV__</p>
     </nav>
+    <nav class="catnav" aria-label="أسعار الماركات والمقارنات">
+      <p><b>الأسعار واحدة واحدة:</b> <a href="cheapest.html">أرخص الأسعار في كل قسم</a> · <a href="drops.html">أسعار نزلت</a> · <a href="brand/index.html">أسعار الماركات</a> · <a href="compare/index.html">مقارنات بين المنتجات</a></p>
+    </nav>
     <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
     __AMAZON_NOTE__
     <p><a href="about.html">من نحن</a> · <a href="contact.html">اتصل بنا</a> · <a href="privacy.html">سياسة الخصوصية</a> · <a href="terms.html">الشروط والأحكام</a></p>
@@ -2570,6 +2574,7 @@ __CSS__
   <p class="checked">__CHECKED_AR__ • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>
   __AD_TOP__
   __VS__
+  __SEO_MODEL_LINK__
   <section class="related">
     <h2>منتجات مشابهة</h2>
     __RELATED__
@@ -3469,6 +3474,14 @@ def main():
     by_cat = {}
     for p in products:
         by_cat.setdefault(p["category"], []).append(p)
+    # ---- Programmatic long-tail pages (2026-12-21): planned here so the
+    # product and category pages rendered below can link into the new tree,
+    # written just before the sitemap so it can list every new URL.
+    import seo_pages
+    seo_pl = seo_pages.plan(products, history, cat_label, updated)
+    print(f"seo plan: {len(seo_pl['families'])} model pages, "
+          f"{len(seo_pl['compares'])} comparisons, {len(seo_pl['brands'])} brands, "
+          f"{len(seo_pl['cats'])} cheapest pages, {len(seo_pl['drops'])} price drops")
     os.makedirs(PRODUCTS_DIR, exist_ok=True)
     # Remove stale generated pages (only files build.py owns in products/).
     for fn in os.listdir(PRODUCTS_DIR):
@@ -3899,6 +3912,7 @@ def main():
                 .replace("__VERDICT__", verdict)
                 .replace("__RELATED__", rel_html)
                 .replace("__VS__", vs_html)
+                .replace("__SEO_MODEL_LINK__", seo_pages.model_link_html(seo_pl, p))
                 .replace("__AD_TOP__", ad_top)
                 .replace("__AD_BOTTOM__", ad_bottom)
                 .replace("__AD_PUSH__", AD_PUSH)
@@ -4010,6 +4024,7 @@ def main():
                 .replace("__ITEMS__", items_html)
                 .replace("__AD_CAT__", ad_cat_html)
                 .replace("__AD_PUSH__", AD_PUSH)
+                .replace("__SEO_HUB__", seo_pages.hub_html(seo_pl, cid))
                 .replace("__OTHERS__", others)
                 .replace("__AMAZON_NOTE__", AMAZON_NOTE)
                 .replace("__HEADER_JS__", header_js(None)))
@@ -4025,6 +4040,25 @@ def main():
         for pr in redirect_problems:
             print(f"  * {pr}")
         sys.exit(1)
+
+    # Programmatic pages are written here: after the product and category
+    # pages that link to them, before the sitemap that lists them.
+    seo_rows = seo_pages.render(seo_pl, {"ga4": ga4, "adsense": adsense})
+    print(f"seo pages written: {len(seo_rows)}")
+    # The rebuild job commits whatever this build wrote, but its `git add` list
+    # lives in the workflow file and the deploy token may not edit workflows.
+    # Staging the programmatic folders here keeps them inside that same commit,
+    # so a price update refreshes these pages too. A local build never touches
+    # the index: this runs only inside GitHub Actions.
+    if os.environ.get("GITHUB_ACTIONS"):
+        try:
+            import subprocess
+            subprocess.run(["git", "add", "--", "price", "brand", "cheapest",
+                            "compare", "drops.html", "cheapest.html",
+                            "sitemap-seo.xml"], cwd=HERE, check=False,
+                           capture_output=True)
+        except Exception as exc:  # a staging miss must not fail the build
+            print(f"WARNING: could not stage the seo pages: {exc!r}")
 
     # ---- Sitemap: homepage + category pages + every product page. lastmod is    # the real last check date per URL (a frozen lastmod stops Google
     # recrawling, which is fatal for a price site).
@@ -4082,6 +4116,14 @@ def main():
                 continue
             if n > len(chunks):
                 os.remove(os.path.join(HERE, fn))
+
+    # The programmatic pages get their own small file: one more fetch for
+    # Googlebot, and a change in the catalogue can never hide the product URLs.
+    if seo_rows:
+        with open(os.path.join(HERE, "sitemap-seo.xml"), "w", encoding="utf-8") as f:
+            f.write(urlset(seo_rows))
+        parts.append((SITE + "sitemap-seo.xml",
+                      max((lm for _, lm, _, _ in seo_rows), default=updated)))
 
     index = ('<?xml version="1.0" encoding="UTF-8"?>\n'
              '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
