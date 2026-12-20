@@ -20915,7 +20915,9 @@
      "price": 991.62,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005012238682780.html"
+     "url": "https://www.aliexpress.com/item/1005012238682780.html",
+     "unavailable": true,
+     "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-20); row kept, page withdrawn"
     }
    ],
    "spec": "شاشة 1.83 بوصة • GPS • بلوتوث 5.0 • بطارية 300-450mAh • مقاومة مياه IP68",
@@ -20941,7 +20943,9 @@
      "price": 308.96,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005012727198344.html"
+     "url": "https://www.aliexpress.com/item/1005012727198344.html",
+     "unavailable": true,
+     "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-20); row kept, page withdrawn"
     }
    ],
    "spec": "صوت 360 درجة • تصميم كروي • قماش شبكي • بلوتوث لاسلكي • USB",
@@ -21071,7 +21075,9 @@
      "price": 60.32,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005010373956403.html"
+     "url": "https://www.aliexpress.com/item/1005010373956403.html",
+     "unavailable": true,
+     "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-20); row kept, page withdrawn"
     }
    ],
    "spec": "شحن لاسلكي مغناطيسي 15 واط • آيفون 12–17 برو ماكس وآيربودز • شهادة RoHS, CE",
@@ -21299,7 +21305,9 @@
      "price": 271.15,
      "stale": true,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005007129507289.html"
+     "url": "https://www.aliexpress.com/item/1005007129507289.html",
+     "unavailable": true,
+     "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-20); row kept, page withdrawn"
     }
    ],
    "spec": "مقبس ذكي WiFi/Zigbee • 16/20 أمبير • مراقبة طاقة • مؤقت • تحكم صوتي أليكسا/جوجل",
@@ -21325,7 +21333,9 @@
      "price": 2089.56,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005007604710891.html"
+     "url": "https://www.aliexpress.com/item/1005007604710891.html",
+     "unavailable": true,
+     "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-20); row kept, page withdrawn"
     }
    ],
    "spec": "شاحن 65 واط GaN • 3 منافذ • قابس EU • شحن سريع",
