@@ -2101,7 +2101,7 @@ const WARM_FLOOR = ["موبايل", "لابتوب", "تلفزيون", "غسال�
    leaves the key empty - which idles the runner and would serve a wrong row if
    it were ever filled. Warm-only: the query-log row stays, the search page and
    every price are untouched. */
-const WARM_SKIP = new Set(['honor 500']);
+const WARM_SKIP = new Set(['honor 500', 'معطر فنادق']);
 const WARM_MAX = WARM_ACTIVE_MAX + WARM_FLOOR.length;
 
 function tierFor(rank) {
