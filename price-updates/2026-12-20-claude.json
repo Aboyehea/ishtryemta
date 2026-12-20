@@ -761,5 +761,19 @@
   "price": 15999,
   "read_at": "2026-12-20T19:33:00+02:00",
   "url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/"
+ },
+ {
+  "productId": "infinix-smart-20-4g-8gb-128gb-black",
+  "store": "noon",
+  "price": 8699,
+  "read_at": "2026-12-20T19:42:00+02:00",
+  "url": "https://www.noon.com/egypt-en/smart-20-dual-sim-shadow-black-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70357053V/p/"
+ },
+ {
+  "productId": "infinix-smart-20-4g-8gb-128gb-orange",
+  "store": "noon",
+  "price": 8709.28,
+  "read_at": "2026-12-20T19:42:00+02:00",
+  "url": "https://www.noon.com/egypt-en/smart-20-dual-sim-sunlike-orange-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70357052V/p/"
  }
 ]
