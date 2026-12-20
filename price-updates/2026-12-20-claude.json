@@ -404,5 +404,12 @@
   "price": 850,
   "read_at": "2026-12-20T13:46:00+02:00",
   "url": "https://www.jumia.com.eg/generic-20-inch-polypropylene-hard-shell-cabin-carry-on-luggage-silver-134856471.html"
+ },
+ {
+  "productId": "xiaomi-redmi-a7-4g-3gb-64gb-black",
+  "store": "jumia",
+  "price": 7499,
+  "read_at": "2026-12-20T14:02:00+02:00",
+  "url": "https://www.jumia.com.eg/xiaomi-redmi-a7-3g-ram-64g-rom-4g-6.8-inch-mobile-phone-black-134804648.html"
  }
 ]
