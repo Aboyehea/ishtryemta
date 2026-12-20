@@ -747,5 +747,19 @@
   "price": 9200,
   "read_at": "2026-12-20T19:20:00+02:00",
   "url": "https://www.noon.com/egypt-en/c100i-dual-sim-4gb-ram-64gb-dusk-gray-4g-middle-east-version/N70405458V/p/"
+ },
+ {
+  "productId": "realme-c85-4g-8gb-256gb-blue",
+  "store": "noon",
+  "price": 15175,
+  "read_at": "2026-12-20T19:32:00+02:00",
+  "url": "https://www.noon.com/egypt-en/c85-dual-sim-4g-kingfisher-blue-8gb-ram-256gb-international-version/N70278167V/p/"
+ },
+ {
+  "productId": "realme-c85-pro-4g-8gb-256gb-green",
+  "store": "noon",
+  "price": 15999,
+  "read_at": "2026-12-20T19:33:00+02:00",
+  "url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/"
  }
 ]
