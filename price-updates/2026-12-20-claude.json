@@ -810,5 +810,33 @@
   "price": 9800,
   "read_at": "2026-12-20T20:00:00+02:00",
   "url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-midnight-black-4gb-ram-128gb-middle-east-version/N70434314V/p/"
+ },
+ {
+  "productId": "honor-x7e-4g-6gb-128gb-orange",
+  "store": "noon",
+  "price": 12150,
+  "read_at": "2026-12-20T20:10:00+02:00",
+  "url": "https://www.noon.com/egypt-en/x7e-dual-sim-4g-sunrise-orange-6gb-ram-128gb-middle-east-version/N70372357V/p/"
+ },
+ {
+  "productId": "honor-x8d-4g-8gb-256gb-gray",
+  "store": "noon",
+  "price": 18835,
+  "read_at": "2026-12-20T20:10:00+02:00",
+  "url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/"
+ },
+ {
+  "productId": "honor-x9d-5g-12gb-256gb-gold",
+  "store": "noon",
+  "price": 24656,
+  "read_at": "2026-12-20T20:10:00+02:00",
+  "url": "https://www.noon.com/egypt-en/x9d-5g-dual-sim-12gb-ram-256gb-sunrise-gold-middle-east-version/N70245191V/p/"
+ },
+ {
+  "productId": "honor-x9e-pro-5g-8gb-256gb-black",
+  "store": "noon",
+  "price": 26930,
+  "read_at": "2026-12-20T20:10:00+02:00",
+  "url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8gb-ram-256gb-midnight-black-with-free-honor-earbuds-e6i-color-of-gift-may-vary-middle-east-version/N72566365V/p/"
  }
 ]
