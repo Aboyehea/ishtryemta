@@ -509,5 +509,19 @@
   "price": 11999,
   "read_at": "2026-12-20T15:37:00+02:00",
   "url": "https://www.jumia.com.eg/realme-c75x-dual-sim-6gb-ram-128gb-4g-middle-east-version-coral-pink-135137213.html"
+ },
+ {
+  "productId": "samsung-50-u8000h",
+  "store": "noon",
+  "price": 18799,
+  "read_at": "2026-12-20T16:13:00+02:00",
+  "url": "https://www.noon.com/egypt-en/50-inch-crystal-uhd-4k-smart-tv-vision-ai-hdr10-crystal-processor-4k-motion-xcelerator-tizen-os-2026-ua50u8000huxeg-ua50u8000huxeg-black/N70369505V/p/"
+ },
+ {
+  "productId": "samsung-55-m70h-mini-led",
+  "store": "noon",
+  "price": 22999,
+  "read_at": "2026-12-20T16:13:00+02:00",
+  "url": "https://www.noon.com/egypt-en/55-inch-mini-led-4k-smart-tv-advanced-ai-picture-engine-hdr10-smart-tizen-os-2026-black-ua55m70hauxeg-ua55m70hauxeg-black/N70373636V/p/?o=d3af9c40a1e58b5b"
  }
 ]
