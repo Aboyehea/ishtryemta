@@ -150,6 +150,8 @@ def plan(products, history, cat_label, updated):
         used.add(sl)
         key_slug[key] = sl
 
+    variants = {k: len(g) for k, g in groups.items()}
+
     families = []
     for key, g in groups.items():
         priced = [q for q in g if B.shown_lowest(q) is not None]
@@ -296,8 +298,17 @@ def plan(products, history, cat_label, updated):
                       "pct": round((base - low) / base * 100, 1),
                       "since": h[0]["date"]})
     drops.sort(key=lambda d: -d["pct"])
+    # One row per model: three colours of the same phone dropping together is
+    # one line on a page called «أسعار نزلت», not three. The row keeps the
+    # biggest drop among the variants and says how many it covers.
+    best = {}
+    for d in drops:
+        k = B.model_key(d["p"])
+        if k not in best:
+            best[k] = d
+    drops = list(best.values())
 
-    return {"_history": history, "families": families, "fam_by_key": fam_by_key, "fam_by_cat": fam_by_cat,
+    return {"_history": history, "variants": variants, "families": families, "fam_by_key": fam_by_key, "fam_by_cat": fam_by_cat,
             "brands": brands, "brand_slugs": brand_slugs,
             "cats": cats, "compares": compares, "drops": drops,
             "cat_label": cat_label, "updated": updated}
@@ -759,7 +770,9 @@ def cheapest_page(c, pl, ctx):
         drop_html = f' <span class="badge-lowest">نزل {drop:g}%</span>' if drop else ""
         fam = pl["fam_by_key"].get(B.model_key(q))
         href = f"/price/{fam['slug']}.html" if fam else f"/products/{q['id']}.html"
-        rows.append(f'<tr><td>{i}</td><td class="prod"><a href="{href}">{e(brief(B.short_name(q)))}</a></td>'
+        nvar = pl["variants"].get(B.model_key(q), 1)
+        sub = (f'<span class="sub">{nvar} نسخ، الأرخص فيهم هنا</span>' if nvar > 1 else "")
+        rows.append(f'<tr><td>{i}</td><td class="prod"><a href="{href}">{e(brief(B.short_name(q)))}</a>{sub}</td>'
                     f'<td class="num">{money(qlow)} جنيه{drop_html}</td>'
                     f'<td>{e(qstore or "—")}</td><td class="hide-s">{badges(q)}</td></tr>')
     body.append('<h2>ترتيب ' + e(catname) + ' من الأرخص</h2>'
@@ -977,7 +990,9 @@ def drops_page(pl, ctx):
             p = d["p"]
             fam = pl["fam_by_key"].get(B.model_key(p))
             href = f"/price/{fam['slug']}.html" if fam else f"/products/{p['id']}.html"
-            rows.append(f'<tr><td class="prod"><a href="{href}">{e(brief(B.short_name(p)))}</a></td>'
+            nvar = pl["variants"].get(B.model_key(p), 1)
+            sub = (f'<span class="sub">{nvar} نسخ، ده أكبر نزول فيهم</span>' if nvar > 1 else "")
+            rows.append(f'<tr><td class="prod"><a href="{href}">{e(brief(B.short_name(p)))}</a>{sub}</td>'
                         f'<td class="num">{money(d["base"])} جنيه</td>'
                         f'<td class="num">{money(d["now"])} جنيه</td>'
                         f'<td class="num"><span class="badge-lowest">−{d["pct"]:g}%</span></td></tr>')
