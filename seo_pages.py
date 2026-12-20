@@ -345,7 +345,7 @@ def _family_tokens(p):
 
 TABLE_CSS = """<style>
 .tbl{width:100%;max-width:100%;border-collapse:collapse;margin:10px 0 22px;font-size:.95rem}
-.tbl td,.tbl th{overflow-wrap:anywhere}
+.tbl td,.tbl th{overflow-wrap:break-word}
 .tbl .txt{font-weight:500;font-size:.9rem;line-height:1.6}
 /* the comparison table is always three columns: label, A, B */
 .tbl.cmp{table-layout:fixed}
