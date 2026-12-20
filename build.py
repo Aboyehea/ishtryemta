@@ -288,6 +288,26 @@ def product_intro(p, low, low_store_label, drop, cat_txt):
             ]
         parts.append(_pick(p["id"] + "p", today))
 
+    # SHIPPING TO EGYPT (2026-12-20): a row carries shipping only when the
+    # destination was set to Egypt on the store's own site and the cost was
+    # read there. AliExpress rows proved it in the cart, so the page says the
+    # delivery is free rather than leaving the reader to discover it.
+    for r in fresh:
+        sh = r.get("shipping") or {}
+        if sh.get("to") == "EG" and sh.get("free"):
+            label = STORE_LABELS.get(r["store"], r["store"])
+            when2 = ""
+            chk = sh.get("checked") or ""
+            if chk:
+                try:
+                    _d = datetime.strptime(chk, "%Y-%m-%d")
+                    when2 = f"{_d.day} {AR_MONTHS[f'{_d.month:02d}']} {_d.year}"
+                except Exception:
+                    when2 = chk
+            tail = f" (اتأكدنا منه يوم {when2})" if when2 else ""
+            parts.append(f"التوصيل لمصر مجاني على {label}{tail}.")
+            break
+
     if len(prices) >= 2:
         diff = int(round(prices[-1] - prices[0]))
         parts.append(_pick(p["id"] + "c", [

@@ -4042,7 +4042,14 @@
      "price": 2124.18,
      "stale": true,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/3256812654104769.html"
+     "url": "https://www.aliexpress.com/item/3256812654104769.html",
+     "shipping": {
+      "to": "EG",
+      "cost": 0,
+      "free": true,
+      "checked": "2026-12-20",
+      "source": "aliexpress cart"
+     }
     }
    ],
    "spec": "حساس HERO 25K • 25,600 DPI • 11 زر قابل للبرمجة • إضاءة RGB • أوزان قابلة للتعديل",
@@ -20889,7 +20896,14 @@
      "price": 90.84,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005012011173209.html"
+     "url": "https://www.aliexpress.com/item/1005012011173209.html",
+     "shipping": {
+      "to": "EG",
+      "cost": 0,
+      "free": true,
+      "checked": "2026-12-20",
+      "source": "aliexpress cart"
+     }
     }
    ],
    "spec": "شاشة 2.0 بوصة AMOLED لمس كامل • دقة 302×385 • بطارية +450mAh • بلوتوث 5.3 • موديل ET571",
@@ -20971,7 +20985,14 @@
      "price": 1140.17,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005006678070473.html"
+     "url": "https://www.aliexpress.com/item/1005006678070473.html",
+     "shipping": {
+      "to": "EG",
+      "cost": 0,
+      "free": true,
+      "checked": "2026-12-20",
+      "source": "aliexpress cart"
+     }
     }
    ],
    "spec": "تسارع 30G • سرعة 300 IPS • لليدين الاتنين • ماوس سلكي بإضاءة قابلة للتخصيص",
@@ -20997,7 +21018,14 @@
      "price": 1824.34,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005009916209766.html"
+     "url": "https://www.aliexpress.com/item/1005009916209766.html",
+     "shipping": {
+      "to": "EG",
+      "cost": 0,
+      "free": true,
+      "checked": "2026-12-20",
+      "source": "aliexpress cart"
+     }
     }
    ],
    "spec": "مفاتيح قابلة للتبديل Hot-swappable • إضاءة RGB • 61 زر • كيبورد ميكانيكي سلكي",
@@ -21023,7 +21051,14 @@
      "price": 60.32,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005013438448221.html"
+     "url": "https://www.aliexpress.com/item/1005013438448221.html",
+     "shipping": {
+      "to": "EG",
+      "cost": 0,
+      "free": true,
+      "checked": "2026-12-20",
+      "source": "aliexpress cart"
+     }
     }
    ],
    "spec": "سيليكون سائل • مقاوم للصدمات • ضد بصمات الأصابع • قابل للغسل • آيفون 17/16 برو ماكس",
@@ -21049,7 +21084,14 @@
      "price": 60.32,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005013270362263.html"
+     "url": "https://www.aliexpress.com/item/1005013270362263.html",
+     "shipping": {
+      "to": "EG",
+      "cost": 0,
+      "free": true,
+      "checked": "2026-12-20",
+      "source": "aliexpress cart"
+     }
     }
    ],
    "spec": "شحن سريع 240 واط • نايلون • تيار 5 أمبير • شاشة LED رقمية • أطوال 1 / 1.5 / 2 متر",
@@ -21102,7 +21144,14 @@
      "price": 733.78,
      "stale": true,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005010285499484.html"
+     "url": "https://www.aliexpress.com/item/1005010285499484.html",
+     "shipping": {
+      "to": "EG",
+      "cost": 0,
+      "free": true,
+      "checked": "2026-12-20",
+      "source": "aliexpress cart"
+     }
     }
    ],
    "spec": "30 واط • شحن USB-C • قابلة لإعادة الشحن • للثوم واللحوم والبصل",
@@ -21128,7 +21177,14 @@
      "price": 571.56,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005007499830997.html"
+     "url": "https://www.aliexpress.com/item/1005007499830997.html",
+     "shipping": {
+      "to": "EG",
+      "cost": 0,
+      "free": true,
+      "checked": "2026-12-20",
+      "source": "aliexpress cart"
+     }
     }
    ],
    "spec": "سعة 10/5 كجم • دقة 1 جرام • شاشة LED • سطح ستانلس ستيل • يعمل بالبطارية",
@@ -21154,7 +21210,14 @@
      "price": 97.06,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005009116445500.html"
+     "url": "https://www.aliexpress.com/item/1005009116445500.html",
+     "shipping": {
+      "to": "EG",
+      "cost": 0,
+      "free": true,
+      "checked": "2026-12-20",
+      "source": "aliexpress cart"
+     }
     }
    ],
    "spec": "شريط 5050 RGB • طول 5 متر • 5 فولت • USB • خلفية تلفزيون",
@@ -21179,7 +21242,14 @@
      "price": 249.17,
      "stale": true,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005008248103251.html"
+     "url": "https://www.aliexpress.com/item/1005008248103251.html",
+     "shipping": {
+      "to": "EG",
+      "cost": 0,
+      "free": true,
+      "checked": "2026-12-20",
+      "source": "aliexpress cart"
+     }
     }
    ],
    "spec": "سعة 250 مل • ترطيب 30 مل/ساعة • ضوضاء أقل من 36dB • USB-C • إضاءة RGB ليلية",
@@ -21204,7 +21274,14 @@
      "price": 124.11,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005007038328076.html"
+     "url": "https://www.aliexpress.com/item/1005007038328076.html",
+     "shipping": {
+      "to": "EG",
+      "cost": 0,
+      "free": true,
+      "checked": "2026-12-20",
+      "source": "aliexpress cart"
+     }
     }
    ],
    "spec": "مستشعر حركة ذكي • LED • فيشة EU • 90-260 فولت • إضاءة ليلية",
@@ -21229,7 +21306,14 @@
      "price": 60.32,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005013380955350.html"
+     "url": "https://www.aliexpress.com/item/1005013380955350.html",
+     "shipping": {
+      "to": "EG",
+      "cost": 0,
+      "free": true,
+      "checked": "2026-12-20",
+      "source": "aliexpress cart"
+     }
     }
    ],
    "spec": "مغناطيسي قوي • دوران 360° • آيفون وسامسونج وريدمي • أسود وفضي",
@@ -21254,7 +21338,14 @@
      "price": 545.65,
      "stale": true,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005007096660981.html"
+     "url": "https://www.aliexpress.com/item/1005007096660981.html",
+     "shipping": {
+      "to": "EG",
+      "cost": 0,
+      "free": true,
+      "checked": "2026-12-20",
+      "source": "aliexpress cart"
+     }
     }
    ],
    "spec": "شفرة ستانلس ستيل • بطارية 51-90 دقيقة • شحن حتى ساعتين • قابل للغسل بالكامل • جاف ورطب",
@@ -21280,7 +21371,14 @@
      "price": 495.49,
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005012011293002.html"
+     "url": "https://www.aliexpress.com/item/1005012011293002.html",
+     "shipping": {
+      "to": "EG",
+      "cost": 0,
+      "free": true,
+      "checked": "2026-12-20",
+      "source": "aliexpress cart"
+     }
     }
    ],
    "spec": "لمبة E27 RGB ذكية • 10/15/20 واط • WiFi Tuya • قابلة للتعتيم • تحكم صوتي",
@@ -21361,7 +21459,14 @@
      "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005009642438607.html",
-     "old_price": null
+     "old_price": null,
+     "shipping": {
+      "to": "EG",
+      "cost": 0,
+      "free": true,
+      "checked": "2026-12-20",
+      "source": "aliexpress cart"
+     }
     }
    ],
    "spec": "جراب ضد الصدمات • سامسونج جالاكسي Z Flip 7 • وردي",
@@ -21387,7 +21492,14 @@
      "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005009123287178.html",
-     "old_price": null
+     "old_price": null,
+     "shipping": {
+      "to": "EG",
+      "cost": 0,
+      "free": true,
+      "checked": "2026-12-20",
+      "source": "aliexpress cart"
+     }
     }
    ],
    "spec": "شاحن سيارة 6 منافذ • PD و QC3.0 • شاشة عرض فولت",
