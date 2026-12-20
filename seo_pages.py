@@ -229,7 +229,8 @@ def plan(products, history, cat_label, updated):
     # the same category when both have already moved in price.
     pairs = {}
     for key, g in groups.items():
-        priced = [q for q in g if B.shown_lowest(q) is not None]
+        priced = [q for q in g
+                  if B.shown_lowest(q) is not None and not is_accessory(q)]
         if not priced:
             continue
         me = min(priced, key=lambda q: B.shown_lowest(q))
@@ -240,7 +241,8 @@ def plan(products, history, cat_label, updated):
         for okey, og in groups.items():
             if okey == key:
                 continue
-            opriced = [q for q in og if B.shown_lowest(q) is not None]
+            opriced = [q for q in og
+                       if B.shown_lowest(q) is not None and not is_accessory(q)]
             if not opriced:
                 continue
             other = min(opriced, key=lambda q: B.shown_lowest(q))
