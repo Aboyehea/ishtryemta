@@ -12570,17 +12570,18 @@
      "affiliate_url": "https://www.noon.com/egypt-en/soundcore-by-anker-r50i-true-wireless-black/N53409767A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-20",
      "old_price": 1332,
-     "price": 805.1,
+     "price": 798.75,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/soundcore-by-anker-r50i-true-wireless-black/N53409767A/p/"
+     "url": "https://www.noon.com/egypt-en/soundcore-by-anker-r50i-true-wireless-black/N53409767A/p/",
+     "read_at": "2026-12-20T03:12:00+02:00"
     }
    ],
    "spec": "سماعات أذن لاسلكية • بلوتوث 5.3 • أسود",
    "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 805.1 جنيه — السعر طلع، استنى نزول"
+   "verdict_reason": "نون أرخص سعر حالي 798.75 جنيه"
   },
   {
    "category": "audio",
@@ -12666,17 +12667,18 @@
      "affiliate_url": "https://www.noon.com/egypt-en/r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-white/N70083252V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-20",
      "old_price": 1547.28,
-     "price": 1209.25,
+     "price": 1190.75,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-white/N70083252V/p/"
+     "url": "https://www.noon.com/egypt-en/r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-white/N70083252V/p/",
+     "read_at": "2026-12-20T03:12:00+02:00"
     }
    ],
    "spec": "سماعات أذن لاسلكية • إلغاء ضوضاء • 45 ساعة تشغيل • بلوتوث 5.4 • أبيض",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,225.3 لـ 1,209.25 — وفّرت 16.05 جنيه"
+   "verdict_reason": "نزل من 1,209.25 لـ 1,190.75 — وفّرت 18.5 جنيه"
   },
   {
    "category": "audio",
@@ -12714,17 +12716,18 @@
      "affiliate_url": "https://www.noon.com/egypt-en/soundcore-r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-blue/N70093623V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-20",
      "old_price": 1550,
-     "price": 1209.2,
+     "price": 1190.75,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/soundcore-r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-blue/N70093623V/p/"
+     "url": "https://www.noon.com/egypt-en/soundcore-r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-blue/N70093623V/p/",
+     "read_at": "2026-12-20T03:19:00+02:00"
     }
    ],
    "spec": "سماعات أذن لاسلكية • إلغاء ضوضاء • 45 ساعة تشغيل • بلوتوث 5.4 • أزرق",
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,277 لـ 1,209.2 — وفّرت 67.8 جنيه"
+   "verdict_reason": "نزل من 1,209.2 لـ 1,190.75 — وفّرت 18.45 جنيه"
   },
   {
    "category": "audio",
@@ -12824,7 +12827,7 @@
   },
   {
    "category": "audio",
-   "drop": false,
+   "drop": true,
    "id": "select-4-go-ultra-portable-bluetooth-speaker-by",
    "image": "https://f.nooncdn.com/p/pzsku/ZA8062682821091F243C4Z/45/_/1780466850/716f00af-9604-44a4-b241-7a3453daeb93.jpg",
    "last_checked": "2026-12-19",
@@ -12834,12 +12837,13 @@
      "affiliate_url": "https://www.noon.com/egypt-en/select-4-go-ultra-portable-bluetooth-speaker-by-anker-20h-playtime-ip67-waterproof-and-dustproof-floatable-customisable-pro-eq-wireless-stereo-pairing-ideal-for-home-outdoors-hiking-black/N70118933V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-20",
      "old_price": 1432.41,
-     "price": 1349.95,
+     "price": 1304.35,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/select-4-go-ultra-portable-bluetooth-speaker-by-anker-20h-playtime-ip67-waterproof-and-dustproof-floatable-customisable-pro-eq-wireless-stereo-pairing-ideal-for-home-outdoors-hiking-black/N70118933V/p/"
+     "url": "https://www.noon.com/egypt-en/select-4-go-ultra-portable-bluetooth-speaker-by-anker-20h-playtime-ip67-waterproof-and-dustproof-floatable-customisable-pro-eq-wireless-stereo-pairing-ideal-for-home-outdoors-hiking-black/N70118933V/p/",
+     "read_at": "2026-12-20T03:20:00+02:00"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/soundcore-select-4-go-bluetooth-speaker-by-anker-ultra-portable-up-to-20-h-playtime-ip67-waterproof-and-dustproof-floatable-powerful-sound-ideal-for-indoors-and-outdoors-hiking-and-biking-black/N70126359V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -12855,7 +12859,7 @@
    ],
    "spec": "سماعة بلوتوث محمولة • 20 ساعة تشغيل • مقاومة للماء والغبار IP67 • أسود",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,349.95 جنيه"
+   "verdict_reason": "نزل من 1,349.95 لـ 1,304.35 — وفّرت 45.6 جنيه"
   },
   {
    "category": "audio",
@@ -13243,7 +13247,7 @@
   },
   {
    "category": "audio",
-   "drop": false,
+   "drop": true,
    "id": "wh-ch720-noise-cancelling-wireless-headphones",
    "image": "https://f.nooncdn.com/p/pzsku/Z687172834FF77B876673Z/45/_/1780467296/0bcbafa3-9f03-4d78-89ed-79e4ef1728a1.jpg",
    "last_checked": "2026-12-19",
@@ -13253,17 +13257,18 @@
      "affiliate_url": "https://www.noon.com/egypt-en/wh-ch720-noise-cancelling-wireless-headphones-bluetooth-over-the-ear-with-mic-for-phone-call-white/N53391762A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-20",
      "old_price": 6500,
-     "price": 5199,
+     "price": 4900,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/wh-ch720-noise-cancelling-wireless-headphones-bluetooth-over-the-ear-with-mic-for-phone-call-white/N53391762A/p/"
+     "url": "https://www.noon.com/egypt-en/wh-ch720-noise-cancelling-wireless-headphones-bluetooth-over-the-ear-with-mic-for-phone-call-white/N53391762A/p/",
+     "read_at": "2026-12-20T03:42:00+02:00"
     }
    ],
    "spec": "سماعات رأس لاسلكية • إلغاء ضوضاء • ميكروفون للمكالمات • أبيض",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 4,900 لـ 5,199 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 5,199 لـ 4,900 — وفّرت 299 جنيه"
   },
   {
    "category": "audio",
@@ -13483,7 +13488,7 @@
   },
   {
    "category": "watches",
-   "drop": false,
+   "drop": true,
    "id": "redmi-watch-5-lite-stylish-smartwatch-with",
    "image": "https://f.nooncdn.com/p/pzsku/ZD368C91D766E3E84C91BZ/45/_/1792413675/b43ba3e6-cbba-428f-922e-8c27d856790d.jpg",
    "last_checked": "2026-12-19",
@@ -13493,17 +13498,18 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-watch-5-lite-stylish-smartwatch-with-fitness-tracking-health-monitoring-black-lite-black/N70103817V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-20",
      "old_price": null,
-     "price": 2699.1,
+     "price": 2649,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/redmi-watch-5-lite-stylish-smartwatch-with-fitness-tracking-health-monitoring-black-lite-black/N70103817V/p/"
+     "url": "https://www.noon.com/egypt-en/redmi-watch-5-lite-stylish-smartwatch-with-fitness-tracking-health-monitoring-black-lite-black/N70103817V/p/",
+     "read_at": "2026-12-20T03:59:00+02:00"
     }
    ],
    "spec": "ساعة ذكية • تتبع لياقة وصحة • أسود",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 2,562.3 لـ 2,699.1 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,699.1 لـ 2,649 — وفّرت 50.1 جنيه"
   },
   {
    "category": "watches",
@@ -14330,7 +14336,7 @@
   },
   {
    "category": "beauty",
-   "drop": false,
+   "drop": true,
    "id": "eva-hair-clinic-gold-argan-hair-shampoo-230-ml",
    "image": "https://f.nooncdn.com/p/pzsku/Z0669FCEE2694A67BC28DZ/45/_/1771849798/b0aeec4a-30cd-4a70-a26a-9cf03008e26e.jpg",
    "last_checked": "2026-12-19",
@@ -14340,17 +14346,18 @@
      "affiliate_url": "https://www.noon.com/egypt-en/eva-hair-clinic-gold-argan-hair-shampoo-230-ml-packaging-may-vary/Z0669FCEE2694A67BC28DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-20",
      "old_price": null,
-     "price": 227,
+     "price": 204.3,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/eva-hair-clinic-gold-argan-hair-shampoo-230-ml-packaging-may-vary/Z0669FCEE2694A67BC28DZ/p/"
+     "url": "https://www.noon.com/egypt-en/eva-hair-clinic-gold-argan-hair-shampoo-230-ml-packaging-may-vary/Z0669FCEE2694A67BC28DZ/p/",
+     "read_at": "2026-12-20T04:40:00+02:00"
     }
    ],
    "spec": "شامبو • بزيت الأرجان الذهبي • 230 مل",
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 227 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 227 لـ 204.3 — وفّرت 22.7 جنيه"
   },
   {
    "category": "beauty",
@@ -14594,7 +14601,7 @@
   },
   {
    "category": "beauty",
-   "drop": false,
+   "drop": true,
    "id": "dermaelle-hyaluronic-acid-cleansing-gel-200ml",
    "image": "https://f.nooncdn.com/p/pzsku/Z7959883FE3B5C58871CFZ/45/_/1787476245/adfc3492-57b0-4ac1-9b81-aa5a68e575bd.jpg",
    "last_checked": "2026-12-19",
@@ -14604,17 +14611,18 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-hyaluronic-acid-cleansing-gel-200ml-packaging-may-vary/Z7959883FE3B5C58871CFZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": 507,
-     "price": 222,
+     "last_checked": "2026-12-20",
+     "old_price": null,
+     "price": 199.8,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/dermaelle-hyaluronic-acid-cleansing-gel-200ml-packaging-may-vary/Z7959883FE3B5C58871CFZ/p/"
+     "url": "https://www.noon.com/egypt-en/dermaelle-hyaluronic-acid-cleansing-gel-200ml-packaging-may-vary/Z7959883FE3B5C58871CFZ/p/",
+     "read_at": "2026-12-20T04:57:00+02:00"
     }
    ],
    "spec": "غسول وجه جل • هيالورونيك أسيد • 200 مل",
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 222 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 222 لـ 199.8 — وفّرت 22.2 جنيه"
   },
   {
    "category": "beauty",
@@ -14642,7 +14650,7 @@
   },
   {
    "category": "beauty",
-   "drop": false,
+   "drop": true,
    "id": "dermaelle-hyalu-balance-hydra-gel-cream-hydra-oil",
    "image": "https://f.nooncdn.com/p/pzsku/Z74673C17D2E8BE0441DCZ/45/_/1787400202/cb50b260-fda4-435c-9088-c5adcdf38a1f.jpg",
    "last_checked": "2026-12-19",
@@ -14652,17 +14660,18 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-hyalu-balance-hydra-gel-cream-hydra-oil-free-60-ml-packaging-may-vary/Z74673C17D2E8BE0441DCZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-20",
      "old_price": 497,
-     "price": 282,
+     "price": 253.8,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/dermaelle-hyalu-balance-hydra-gel-cream-hydra-oil-free-60-ml-packaging-may-vary/Z74673C17D2E8BE0441DCZ/p/"
+     "url": "https://www.noon.com/egypt-en/dermaelle-hyalu-balance-hydra-gel-cream-hydra-oil-free-60-ml-packaging-may-vary/Z74673C17D2E8BE0441DCZ/p/",
+     "read_at": "2026-12-20T05:05:00+02:00"
     }
    ],
    "spec": "جل كريم مرطب • خالٍ من الزيوت • 60 مل",
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 282 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 282 لـ 253.8 — وفّرت 28.2 جنيه"
   },
   {
    "category": "beauty",
@@ -15002,7 +15011,7 @@
   },
   {
    "category": "shoes",
-   "drop": false,
+   "drop": true,
    "id": "grand-court-base-3-0-shoes",
    "image": "https://f.nooncdn.com/p/pzsku/Z6421C54B97AB17417BDBZ/45/_/1771830228/e1f0bf14-18e2-4ff9-9091-7e471c05fd59.jpg",
    "last_checked": "2026-12-19",
@@ -15012,21 +15021,22 @@
      "affiliate_url": "https://www.noon.com/egypt-en/grand-court-base-3-0-shoes/Z6421C54B97AB17417BDBZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-20",
      "old_price": 5499,
-     "price": 2457,
+     "price": 2416,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/grand-court-base-3-0-shoes/Z6421C54B97AB17417BDBZ/p/"
+     "url": "https://www.noon.com/egypt-en/grand-court-base-3-0-shoes/Z6421C54B97AB17417BDBZ/p/",
+     "read_at": "2026-12-20T05:21:00+02:00"
     }
    ],
    "spec": "حذاء رياضي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 2,457 جنيه"
+   "verdict_reason": "نزل من 2,457 لـ 2,416 — وفّرت 41 جنيه"
   },
   {
    "category": "shoes",
-   "drop": false,
+   "drop": true,
    "id": "cloudfoam-flex-laces",
    "image": "https://f.nooncdn.com/p/pzsku/ZFE519CB682D5910EF0C5Z/45/_/1784137324/ef874181-d716-4f28-9b86-c254a2b3c55c.jpg",
    "last_checked": "2026-12-19",
@@ -15036,12 +15046,13 @@
      "affiliate_url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/ZFE519CB682D5910EF0C5Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-20",
      "old_price": 4199,
-     "price": 2507,
+     "price": 2367,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/ZFE519CB682D5910EF0C5Z/p/"
+     "url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/ZFE519CB682D5910EF0C5Z/p/",
+     "read_at": "2026-12-20T05:20:00+02:00"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/Z86EBDBB2937A897E6AC5Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -15056,12 +15067,12 @@
     }
    ],
    "spec": "حذاء رياضي",
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 2,507 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,507 لـ 2,367 — وفّرت 140 جنيه"
   },
   {
    "category": "shoes",
-   "drop": false,
+   "drop": true,
    "id": "breaknet-sleek-shoes",
    "image": "https://f.nooncdn.com/p/pzsku/Z45016C5A03E58529D1A8Z/45/_/1788859651/c90678af-6515-40fe-8e20-54b20197c895.jpg",
    "last_checked": "2026-12-19",
@@ -15072,21 +15083,22 @@
      "affiliate_url": "https://www.noon.com/egypt-en/breaknet-sleek-shoes/Z45016C5A03E58529D1A8Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-20",
      "old_price": 4999,
-     "price": 2750,
+     "price": 2658,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/breaknet-sleek-shoes/Z45016C5A03E58529D1A8Z/p/"
+     "url": "https://www.noon.com/egypt-en/breaknet-sleek-shoes/Z45016C5A03E58529D1A8Z/p/",
+     "read_at": "2026-12-20T05:34:00+02:00"
     }
    ],
    "spec": "حذاء رياضي",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 2,750 جنيه"
+   "verdict_reason": "نزل من 2,750 لـ 2,658 — وفّرت 92 جنيه"
   },
   {
    "category": "shoes",
-   "drop": false,
+   "drop": true,
    "id": "vl-court-base-shoes",
    "image": "https://f.nooncdn.com/p/pzsku/Z160E68BA63D58206893DZ/45/_/1791710293/cec3d943-29ce-4230-9de9-d4a42f417e7e.jpg",
    "last_checked": "2026-12-19",
@@ -15097,21 +15109,22 @@
      "affiliate_url": "https://www.noon.com/egypt-en/vl-court-base-shoes/Z160E68BA63D58206893DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-20",
      "old_price": 4999,
-     "price": 3000,
+     "price": 2700,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/vl-court-base-shoes/Z160E68BA63D58206893DZ/p/"
+     "url": "https://www.noon.com/egypt-en/vl-court-base-shoes/Z160E68BA63D58206893DZ/p/",
+     "read_at": "2026-12-20T05:35:00+02:00"
     }
    ],
    "spec": "حذاء رياضي",
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 3,000 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,000 لـ 2,700 — وفّرت 300 جنيه"
   },
   {
    "category": "shoes",
-   "drop": false,
+   "drop": true,
    "id": "breaknet-3-0-shoes",
    "image": "https://f.nooncdn.com/p/pzsku/ZE0457A1CE99FBBE51EE3Z/45/_/1771830519/83fe0b4c-7c63-4586-9c6d-160cd6d3266b.jpg",
    "last_checked": "2026-12-19",
@@ -15121,21 +15134,22 @@
      "affiliate_url": "https://www.noon.com/egypt-en/breaknet-3-0-shoes/ZE0457A1CE99FBBE51EE3Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-20",
      "old_price": 4999,
-     "price": 3150,
+     "price": 2835,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/breaknet-3-0-shoes/ZE0457A1CE99FBBE51EE3Z/p/"
+     "url": "https://www.noon.com/egypt-en/breaknet-3-0-shoes/ZE0457A1CE99FBBE51EE3Z/p/",
+     "read_at": "2026-12-20T05:30:00+02:00"
     }
    ],
    "spec": "حذاء رياضي",
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 3,150 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,150 لـ 2,835 — وفّرت 315 جنيه"
   },
   {
    "category": "shoes",
-   "drop": false,
+   "drop": true,
    "id": "dropset-base-training-shoes",
    "image": "https://f.nooncdn.com/p/pzsku/Z5B1B70AB2849C222E560Z/45/_/1771830221/69abdf77-3e8e-4a44-9a98-f48a3f12e96a.jpg",
    "last_checked": "2026-12-19",
@@ -15146,21 +15160,22 @@
      "affiliate_url": "https://www.noon.com/egypt-en/dropset-base-training-shoes/Z5B1B70AB2849C222E560Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-20",
      "old_price": null,
-     "price": 5499,
+     "price": 3190,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/dropset-base-training-shoes/Z5B1B70AB2849C222E560Z/p/"
+     "url": "https://www.noon.com/egypt-en/dropset-base-training-shoes/Z5B1B70AB2849C222E560Z/p/",
+     "read_at": "2026-12-20T05:36:00+02:00"
     }
    ],
    "spec": "حذاء تدريب",
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 5,499 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 5,499 لـ 3,190 — وفّرت 2,309 جنيه"
   },
   {
    "category": "shoes",
-   "drop": false,
+   "drop": true,
    "id": "vl-court-3-0-shoes",
    "image": "https://f.nooncdn.com/p/pzsku/ZC26369A4D7912CC962DCZ/45/_/1738243274/a0d7b080-9b16-47ca-a8de-16a2727bba11.jpg",
    "last_checked": "2026-12-19",
@@ -15171,12 +15186,13 @@
      "affiliate_url": "https://www.noon.com/egypt-en/vl-court-3-0-shoes/ZC26369A4D7912CC962DCZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-20",
      "old_price": 6999,
-     "price": 3780,
+     "price": 3402,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/vl-court-3-0-shoes/ZC26369A4D7912CC962DCZ/p/"
+     "url": "https://www.noon.com/egypt-en/vl-court-3-0-shoes/ZC26369A4D7912CC962DCZ/p/",
+     "read_at": "2026-12-20T05:31:00+02:00"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/vl-court-3-0-shoes/Z5D9004A18CD4E9A46CC2Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -15213,12 +15229,12 @@
     }
    ],
    "spec": "حذاء رياضي",
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 3,780 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,780 لـ 3,402 — وفّرت 378 جنيه"
   },
   {
    "category": "shoes",
-   "drop": false,
+   "drop": true,
    "id": "response-pace-running-shoes",
    "image": "https://f.nooncdn.com/p/pzsku/ZB60A240D9AEAF01AD73BZ/45/_/1771830485/26109f99-04de-40ce-a6e6-7faf235843b4.jpg",
    "last_checked": "2026-12-19",
@@ -15228,12 +15244,13 @@
      "affiliate_url": "https://www.noon.com/egypt-en/response-pace-running-shoes/ZB60A240D9AEAF01AD73BZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-20",
      "old_price": 4599,
-     "price": 2484,
+     "price": 2445,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/response-pace-running-shoes/ZB60A240D9AEAF01AD73BZ/p/"
+     "url": "https://www.noon.com/egypt-en/response-pace-running-shoes/ZB60A240D9AEAF01AD73BZ/p/",
+     "read_at": "2026-12-20T05:32:00+02:00"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/response-pace-running/Z2A2B3BB150BF50F48E2FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -15282,11 +15299,11 @@
    ],
    "spec": "حذاء جري",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 2,484 جنيه"
+   "verdict_reason": "نزل من 2,484 لـ 2,445 — وفّرت 39 جنيه"
   },
   {
    "category": "shoes",
-   "drop": false,
+   "drop": true,
    "id": "runfalcon-6-cloudfoam-running-shoes",
    "image": "https://f.nooncdn.com/p/pzsku/ZCD59008B2D73333D4724Z/45/_/1791710292/3d8eb01a-e0f7-4202-89d3-b1df0b136b36.jpg",
    "last_checked": "2026-12-19",
@@ -15296,17 +15313,18 @@
      "affiliate_url": "https://www.noon.com/egypt-en/runfalcon-6-cloudfoam-running-shoes/ZCD59008B2D73333D4724Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-20",
      "old_price": null,
-     "price": 5499,
+     "price": 3025,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/runfalcon-6-cloudfoam-running-shoes/ZCD59008B2D73333D4724Z/p/"
+     "url": "https://www.noon.com/egypt-en/runfalcon-6-cloudfoam-running-shoes/ZCD59008B2D73333D4724Z/p/",
+     "read_at": "2026-12-20T05:48:00+02:00"
     }
    ],
    "spec": "حذاء جري • كلاود فوم",
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 5,499 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 5,499 لـ 3,025 — وفّرت 2,474 جنيه"
   },
   {
    "category": "shoes",
