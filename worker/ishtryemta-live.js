@@ -2602,11 +2602,157 @@ async function warmStatus(env) {
 }
 // ===== END WARM CACHE CONTROL PLANE =====
 
+/* ===== D1 store: prices, alert subscriptions, search map (2026-12-20) =====
+   The 2026-12-19 usage email was about KV key writes: 997 of the free plan's
+   1,000 a day. The write-heavy classes are the Noon/Jumia price caches
+   (noonwarm:, scj:), the alert subscriptions (sub:) and the bounded search
+   map (sc:map, up to 288 writes a day by itself). They now live in D1, whose
+   free plan allows 100,000 row writes and 5 million row reads a day.
+
+   Everything else in this namespace is untouched and still runs on KV: rate
+   limits, partner auth and reset codes, admin logs, the query counter and the
+   first-party source counter. Their KV rows for the moved keys are left in
+   place, never deleted, so a rollback needs no data restore.
+
+   Modes live in D1 table d1mode (one row, changed with one SQL statement):
+     shadow - read KV, write both, compare, serve KV  (migration + proof)
+     d1     - read/write D1, fall back to KV on a miss (rollback stays open)
+   The mode is cached in the isolate for 30 seconds. */
+const D1_PREFIXES = ['sub:', 'noonwarm:', 'scj:'];
+const D1_EXACT = { 'sc:map': 1 };
+const D1_MODE_TTL_MS = 30000;
+let D1_MODE = { mode: 'shadow', at: 0 };
+let D1_MISS_AT = 0;
+
+function d1Owns(key) {
+  if (typeof key !== 'string') return false;
+  if (D1_EXACT[key]) return true;
+  for (let i = 0; i < D1_PREFIXES.length; i++) {
+    const p = D1_PREFIXES[i];
+    if (key.slice(0, p.length) === p) return true;
+  }
+  return false;
+}
+
+async function d1ModeOf(db) {
+  if (!db) return 'kv';
+  if (D1_MODE.at && Date.now() - D1_MODE.at < D1_MODE_TTL_MS) return D1_MODE.mode;
+  try {
+    const row = await db.prepare('SELECT mode FROM d1mode WHERE id = 1').first();
+    D1_MODE = { mode: (row && row.mode) || 'shadow', at: Date.now() };
+  } catch (e) {
+    D1_MODE = { mode: D1_MODE.mode || 'shadow', at: Date.now() };
+  }
+  return D1_MODE.mode;
+}
+
+function d1Like(prefix) {
+  return String(prefix).replace(/[\\%_]/g, (c) => '\\' + c) + '%';
+}
+
+function d1Store(kv, db) {
+  async function rowGet(key) {
+    const r = await db.prepare('SELECT value, expires_at FROM kv_store WHERE key = ?1').bind(key).first();
+    if (!r) return null;
+    if (r.expires_at && Number(r.expires_at) <= Date.now()) return null;
+    return r.value;
+  }
+  async function rowPut(key, value, opts) {
+    const ttl = opts && opts.expirationTtl ? Number(opts.expirationTtl) : 0;
+    const exp = ttl > 0 ? Date.now() + ttl * 1000 : null;
+    await db.prepare(
+      'INSERT INTO kv_store (key, value, expires_at, updated_at) VALUES (?1, ?2, ?3, ?4) ' +
+      'ON CONFLICT(key) DO UPDATE SET value = excluded.value, expires_at = excluded.expires_at, updated_at = excluded.updated_at'
+    ).bind(key, String(value), exp, Date.now()).run();
+  }
+  function cast(v, type) {
+    if (v === null || v === undefined) return null;
+    if (type === 'json') { try { return JSON.parse(v); } catch (e) { return null; } }
+    return v;
+  }
+  async function miss(key) {
+    if (Date.now() - D1_MISS_AT < 300000) return;
+    D1_MISS_AT = Date.now();
+    try {
+      await db.prepare('UPDATE d1stats SET mismatches = mismatches + 1, last_mismatch = ?1, updated_at = ?2 WHERE id = 1')
+        .bind(String(key).slice(0, 90), new Date().toISOString()).run();
+    } catch (e) { /* proof bookkeeping must never break a read */ }
+  }
+  return {
+    async get(key, type) {
+      if (!d1Owns(key)) return kv.get(key, type);
+      const mode = await d1ModeOf(db);
+      if (mode !== 'd1') {
+        const kvRaw = await kv.get(key);
+        try {
+          const d1Raw = await rowGet(key);
+          if (kvRaw !== null && d1Raw !== null && kvRaw !== d1Raw) await miss(key);
+        } catch (e) { await miss(key); }
+        return cast(kvRaw, type);
+      }
+      let raw = null;
+      try { raw = await rowGet(key); } catch (e) { raw = null; }
+      if (raw === null) {
+        raw = await kv.get(key);
+        if (raw !== null) await miss(key);
+      }
+      return cast(raw, type);
+    },
+    async put(key, value, opts) {
+      if (!d1Owns(key)) return kv.put(key, value, opts);
+      const mode = await d1ModeOf(db);
+      if (mode !== 'd1') {
+        await kv.put(key, value, opts);
+        try { await rowPut(key, value, opts); } catch (e) { /* shadow write is proof only */ }
+        return;
+      }
+      await rowPut(key, value, opts);
+    },
+    async delete(key) {
+      if (!d1Owns(key)) return kv.delete(key);
+      const mode = await d1ModeOf(db);
+      if (mode !== 'd1') { try { await kv.delete(key); } catch (e) { /* snapshot */ } }
+      try { await db.prepare('DELETE FROM kv_store WHERE key = ?1').bind(key).run(); } catch (e) { /* ignore */ }
+    },
+    async list(opts) {
+      const o = opts || {};
+      const prefix = o.prefix || '';
+      const limit = Math.max(1, Math.min(Number(o.limit) || 1000, 1000));
+      if (!prefix || !d1Owns(prefix)) return kv.list(opts);
+      const mode = await d1ModeOf(db);
+      if (mode !== 'd1') return kv.list(opts);
+      const rows = await db.prepare(
+        "SELECT key FROM kv_store WHERE key LIKE ?1 ESCAPE '\\' AND (expires_at IS NULL OR expires_at > ?2) ORDER BY key LIMIT ?3"
+      ).bind(d1Like(prefix), Date.now(), limit).all();
+      const keys = ((rows && rows.results) || []).map((r) => ({ name: r.key }));
+      return { keys: keys, list_complete: true };
+    },
+  };
+}
+
+function withD1Store(env) {
+  if (!env || !env.DB || !env.PUSH_SUBS) return env;
+  if (env.__d1wrapped) return env;
+  let store = null;
+  return new Proxy(env, {
+    get(target, prop) {
+      if (prop === '__d1wrapped') return true;
+      if (prop === 'PUSH_SUBS') {
+        if (!store) store = d1Store(target.PUSH_SUBS, target.DB);
+        return store;
+      }
+      const v = target[prop];
+      return typeof v === 'function' ? v.bind(target) : v;
+    },
+  });
+}
+
 export default {
   /* Cron: keep the warm cache moving. Noon answers this worker with 520, so
      most ticks record a failure and back off; the day it answers, the batch
      lands in KV and the site serves it. See WARM CACHE CONTROL PLANE. */
   async scheduled(event, env, ctx) {
+    env = withD1Store(env);
     try {
       await purgeGuardKeys(env);
       /* 2026-12-19: the KV daily write allowance reached 90 percent with five
@@ -2626,6 +2772,7 @@ export default {
   },
 
   async fetch(request, env, ctx) {
+    env = withD1Store(env);
     const u = new URL(request.url);
     if (request.method === 'OPTIONS') return new Response(null, { headers: CORS });
 
