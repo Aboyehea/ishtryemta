@@ -628,5 +628,26 @@
   "price": 1169,
   "read_at": "2026-12-20T17:05:00+02:00",
   "url": "https://www.noon.com/egypt-en/classic-3-bar-logo-backpack/Z0F52E85A3F01B7060839Z/p/?o=b9b803b017a9ba8d"
+ },
+ {
+  "productId": "cerave-blemish-control-cleanser-236ml",
+  "store": "noon",
+  "price": 468.89,
+  "read_at": "2026-12-20T17:20:00+02:00",
+  "url": "https://www.noon.com/egypt-en/blemish-control-cleanser-for-acne-skin-and-blemish-prone-skin-236ml/N53417489A/p/?o=ada0a09cd7aadc6e"
+ },
+ {
+  "productId": "cerave-hydrating-cleanser-473ml",
+  "store": "noon",
+  "price": 672.86,
+  "read_at": "2026-12-20T17:22:00+02:00",
+  "url": "https://www.noon.com/egypt-en/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-clear-473ml/N47570895A/p/"
+ },
+ {
+  "productId": "cerave-moisturizing-lotion-473ml",
+  "store": "noon",
+  "price": 764.07,
+  "read_at": "2026-12-20T17:22:00+02:00",
+  "url": "https://www.noon.com/egypt-en/moisturising-lotion-473ml/N51083231A/p/"
  }
 ]
