@@ -263,9 +263,12 @@ a{color:var(--gold-strong)}
 .ad-wrap ins{display:block;width:100%;max-width:100%}
 .ad-wrap ins[data-ad-status="filled"]{margin:24px 0}
 .ad-wrap:has(ins[data-ad-status="unfilled"]){display:none}
-.ad-preview{height:auto!important;border:2px dashed var(--gold);border-radius:12px;padding:10px;margin:24px 0}
+.ad-preview{display:block!important;height:auto!important;border:2px dashed var(--gold);border-radius:12px;padding:10px;margin:24px 0}
 .ad-preview ins{min-height:250px}
 .ad-preview .ad-ph{margin:0;font-size:.8rem;font-weight:700;color:var(--gold-strong);text-align:center}
+/* In-grid ad card: spans the grid so it reads as a break in the list, not as
+   one more product. */
+.grid .ad-wrap{grid-column:1/-1}
 .prod-page{padding-top:22px;padding-bottom:10px}  /* was `padding:22px 0 10px`, which wiped .wrap's 20px side padding and pushed the price rows (and the Amazon button) flush to the screen edge on phones */
 .prod-page h1{font-family:"Cairo",sans-serif;font-size:1.6rem;line-height:1.4;margin:0 0 6px}
 /* Long Arabic headings were getting cut off at both ends on phone width on
@@ -533,8 +536,6 @@ footer p{margin:0}
 })();
 </script>
 <script>
-/* AdSense units (2026-12-20). One push per <ins>, and the wrapper only opens
-   when AdSense says the unit filled, so an unfilled slot leaves no hole. */
 (function(){
   var units = document.querySelectorAll(".ad-wrap ins.adsbygoogle");
   if (!units.length) return;

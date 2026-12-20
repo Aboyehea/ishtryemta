@@ -19644,9 +19644,12 @@ a{color:var(--gold-strong)}
 .ad-wrap ins{display:block;width:100%;max-width:100%}
 .ad-wrap ins[data-ad-status="filled"]{margin:24px 0}
 .ad-wrap:has(ins[data-ad-status="unfilled"]){display:none}
-.ad-preview{height:auto!important;border:2px dashed var(--gold);border-radius:12px;padding:10px;margin:24px 0}
+.ad-preview{display:block!important;height:auto!important;border:2px dashed var(--gold);border-radius:12px;padding:10px;margin:24px 0}
 .ad-preview ins{min-height:250px}
 .ad-preview .ad-ph{margin:0;font-size:.8rem;font-weight:700;color:var(--gold-strong);text-align:center}
+/* In-grid ad card: spans the grid so it reads as a break in the list, not as
+   one more product. */
+.grid .ad-wrap{grid-column:1/-1}
 .prod-page{padding-top:22px;padding-bottom:10px}  /* was `padding:22px 0 10px`, which wiped .wrap's 20px side padding and pushed the price rows (and the Amazon button) flush to the screen edge on phones */
 .prod-page h1{font-family:"Cairo",sans-serif;font-size:1.6rem;line-height:1.4;margin:0 0 6px}
 /* Long Arabic headings were getting cut off at both ends on phone width on
@@ -19744,6 +19747,7 @@ footer p{margin:0}
   </div>
   <p class="results-count" id="resultsCount"></p>
   <div class="grid" id="grid"></div>
+  
   <div id="liveWrap" hidden>
     <h2 class="live-title" id="liveTitle">نتائج مباشرة من نون وجوميا</h2>
     <div class="grid" id="liveGrid"></div>
@@ -19775,6 +19779,44 @@ footer p{margin:0}
 <script src="share.js" defer></script>
 <!-- «تثبيت الموقع والإشعارات» (2026-12-18): كارت تنبيهات الأسعار + بار التثبيت، منطقهم في pwa-prompt.js -->
 <script src="pwa-prompt.js" defer></script>
+<script>
+(function(){
+  var units = document.querySelectorAll(".ad-wrap ins.adsbygoogle");
+  if (!units.length) return;
+  units.forEach(function(ins){
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch(e){}
+    var tries = 0;
+    var t = setInterval(function(){
+      tries++;
+      var st = ins.getAttribute("data-ad-status");
+      if (st === "filled") { ins.parentNode.setAttribute("data-filled", ""); clearInterval(t); }
+      else if (st === "unfilled" || tries > 20) { clearInterval(t); }
+    }, 400);
+  });
+})();
+</script>
+<script>
+/* Homepage ad card (2026-12-20): the catalogue is an endless grid, so a unit
+   parked after it is never reached. The same slot moves itself into the grid
+   after the eighth card instead - on a search the grid holds the results, so
+   the same unit serves the search page too. It is moved, never re-created, so
+   a filled unit keeps its frame. */
+(function(){
+  var g = document.getElementById("grid"), w = document.getElementById("adHome");
+  if (!g || !w) return;
+  function place(){
+    var kids = Array.prototype.filter.call(g.children, function(c){ return c !== w; });
+    if (!kids.length) return;
+    if (kids.length > 8) {
+      if (w.nextElementSibling !== kids[8]) g.insertBefore(w, kids[8]);
+    } else if (w.parentNode !== g) {
+      g.appendChild(w);
+    }
+  }
+  place();
+  try { new MutationObserver(place).observe(g, { childList: true }); } catch(e){}
+})();
+</script>
 <script>
 /* مولّد آليًا من products.json بواسطة build.py — لا تعدل الأسعار هنا، عدّل products.json ثم شغّل build.py.
    stale:true = آخر سعر مسجل للمتجر (زحف قديم) وليس سعرًا حيًا مؤكدًا اليوم. */

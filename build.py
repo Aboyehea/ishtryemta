@@ -141,24 +141,47 @@ def load_adsense_slots():
     except (FileNotFoundError, json.JSONDecodeError):
         return {}
     out = {}
-    for key in ("adsense_slot_product_top", "adsense_slot_product_bottom"):
+    for key in ("adsense_slot_product_top", "adsense_slot_product_bottom",
+                "adsense_slot_home", "adsense_slot_category"):
         v = str(cfg.get(key) or "").strip()
         out[key] = v if re.fullmatch(r"\d{6,20}", v) else ""
     return out
 
 
-def ad_unit(client_id, slot_id, kind=""):
+def ad_unit(client_id, slot_id, kind="", wrap_id=""):
     """One responsive AdSense unit. Empty client or slot = empty string, which
     is what keeps the page whole until the account is approved."""
     if not client_id or not slot_id:
         return ""
     ins = (f'<ins class="adsbygoogle" style="display:block" data-ad-client="{client_id}" '
            f'data-ad-slot="{slot_id}" data-ad-format="auto" data-full-width-responsive="true"></ins>')
+    idattr = f' id="{wrap_id}"' if wrap_id else ""
     if os.environ.get("ADS_PREVIEW") == "1":
         # Local preview only, never a real build: shows where the unit sits.
-        return (f'<div class="ad-wrap ad-preview">{ins}'
+        return (f'<div class="ad-wrap ad-preview"{idattr}>{ins}'
                 f'<p class="ad-ph">مكان إعلان AdSense — {html.escape(kind)} (بيتفعّل لما الحساب يتوافق عليه)</p></div>')
-    return f'<div class="ad-wrap">{ins}</div>'
+    return f'<div class="ad-wrap"{idattr}>{ins}</div>'
+
+
+# AdSense units, shared by every page type (2026-12-20). One push per <ins>,
+# and the wrapper only opens when AdSense says the unit filled, so a slot that
+# does not serve leaves no hole and no gap.
+AD_PUSH = """<script>
+(function(){
+  var units = document.querySelectorAll(".ad-wrap ins.adsbygoogle");
+  if (!units.length) return;
+  units.forEach(function(ins){
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch(e){}
+    var tries = 0;
+    var t = setInterval(function(){
+      tries++;
+      var st = ins.getAttribute("data-ad-status");
+      if (st === "filled") { ins.parentNode.setAttribute("data-filled", ""); clearInterval(t); }
+      else if (st === "unfilled" || tries > 20) { clearInterval(t); }
+    }, 400);
+  });
+})();
+</script>"""
 
 # Brand detection for JSON-LD: keyword in the Arabic product name -> schema.org brand.
 # First match wins. No match = brand omitted (never invented).
@@ -955,6 +978,7 @@ __CSS__
   <h1>أسعار __LABEL__ في مصر</h1>
   <p class="cat-intro">__INTRO__</p>
   <ul class="cat-list">__ITEMS__</ul>
+  __AD_CAT__
   <p class="catnav"><b>تصنيفات تانية:</b> __OTHERS__</p>
   <p><a href="../index.html">← رجوع للمتجر</a></p>
 </main>
@@ -966,6 +990,7 @@ __CSS__
   </div>
 </footer>
 __HEADER_JS__
+__AD_PUSH__
 <script src="../pwa-prompt.js" defer></script>
 <script src="../ref-partner.js" defer></script>
 </body>
@@ -1140,9 +1165,12 @@ a{color:var(--gold-strong)}
 .ad-wrap ins{display:block;width:100%;max-width:100%}
 .ad-wrap ins[data-ad-status="filled"]{margin:24px 0}
 .ad-wrap:has(ins[data-ad-status="unfilled"]){display:none}
-.ad-preview{height:auto!important;border:2px dashed var(--gold);border-radius:12px;padding:10px;margin:24px 0}
+.ad-preview{display:block!important;height:auto!important;border:2px dashed var(--gold);border-radius:12px;padding:10px;margin:24px 0}
 .ad-preview ins{min-height:250px}
 .ad-preview .ad-ph{margin:0;font-size:.8rem;font-weight:700;color:var(--gold-strong);text-align:center}
+/* In-grid ad card: spans the grid so it reads as a break in the list, not as
+   one more product. */
+.grid .ad-wrap{grid-column:1/-1}
 .prod-page{padding-top:22px;padding-bottom:10px}  /* was `padding:22px 0 10px`, which wiped .wrap's 20px side padding and pushed the price rows (and the Amazon button) flush to the screen edge on phones */
 .prod-page h1{font-family:"Cairo",sans-serif;font-size:1.6rem;line-height:1.4;margin:0 0 6px}
 /* Long Arabic headings were getting cut off at both ends on phone width on
@@ -2369,6 +2397,7 @@ __CSS__
   </div>
   <p class="results-count" id="resultsCount"></p>
   <div class="grid" id="grid"></div>
+  __AD_HOME__
   <div id="liveWrap" hidden>
     <h2 class="live-title" id="liveTitle">نتائج مباشرة من نون وجوميا</h2>
     <div class="grid" id="liveGrid"></div>
@@ -2400,6 +2429,29 @@ __CSS__
 <script src="share.js" defer></script>
 <!-- «تثبيت الموقع والإشعارات» (2026-12-18): كارت تنبيهات الأسعار + بار التثبيت، منطقهم في pwa-prompt.js -->
 <script src="pwa-prompt.js" defer></script>
+__AD_PUSH__
+<script>
+/* Homepage ad card (2026-12-20): the catalogue is an endless grid, so a unit
+   parked after it is never reached. The same slot moves itself into the grid
+   after the eighth card instead - on a search the grid holds the results, so
+   the same unit serves the search page too. It is moved, never re-created, so
+   a filled unit keeps its frame. */
+(function(){
+  var g = document.getElementById("grid"), w = document.getElementById("adHome");
+  if (!g || !w) return;
+  function place(){
+    var kids = Array.prototype.filter.call(g.children, function(c){ return c !== w; });
+    if (!kids.length) return;
+    if (kids.length > 8) {
+      if (w.nextElementSibling !== kids[8]) g.insertBefore(w, kids[8]);
+    } else if (w.parentNode !== g) {
+      g.appendChild(w);
+    }
+  }
+  place();
+  try { new MutationObserver(place).observe(g, { childList: true }); } catch(e){}
+})();
+</script>
 __JS__
 </body>
 </html>
@@ -2511,24 +2563,7 @@ __CSS__
 })();
 </script>
 __HEADER_JS__
-<script>
-/* AdSense units (2026-12-20). One push per <ins>, and the wrapper only opens
-   when AdSense says the unit filled, so an unfilled slot leaves no hole. */
-(function(){
-  var units = document.querySelectorAll(".ad-wrap ins.adsbygoogle");
-  if (!units.length) return;
-  units.forEach(function(ins){
-    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch(e){}
-    var tries = 0;
-    var t = setInterval(function(){
-      tries++;
-      var st = ins.getAttribute("data-ad-status");
-      if (st === "filled") { ins.parentNode.setAttribute("data-filled", ""); clearInterval(t); }
-      else if (st === "unfilled" || tries > 20) { clearInterval(t); }
-    }, 400);
-  });
-})();
-</script>
+__AD_PUSH__
 <script src="../pwa-prompt.js" defer></script>
 <script src="../ref-partner.js" defer></script>
 </body>
@@ -3251,6 +3286,13 @@ def main():
                      "فوق، بعد جدول الأسعار")
     ad_bottom = ad_unit(load_adsense_id(), ad_slots.get("adsense_slot_product_bottom", ""),
                         "تحت، بعد المنتجات المشابهة")
+    # Site-wide placements (2026-12-20): the homepage/search grid and the
+    # category lists carry most of the traffic, so they get one unit each, in
+    # the flow where the visitor is reading - not stacked, not on top.
+    ad_home = ad_unit(load_adsense_id(), ad_slots.get("adsense_slot_home", ""),
+                      "وسط شبكة المنتجات، بعد الكارت التامن", wrap_id="adHome")
+    ad_cat = ad_unit(load_adsense_id(), ad_slots.get("adsense_slot_category", ""),
+                     "وسط قايمة التصنيف، بعد 10 منتجات")
 
     # Header widget for the non-homepage page types (see HEADER_JS). Both sit
     # one directory deep, so the service worker and product links are "../".
@@ -3328,6 +3370,8 @@ def main():
                 .replace("__KEYWORDS__", html.escape(keywords, quote=True))
                 .replace("__CAT_NAV__", cat_nav)
                 .replace("__CAT_PILLS__", cat_pills)
+                .replace("__AD_HOME__", ad_home)
+                .replace("__AD_PUSH__", AD_PUSH)
                 .replace("__SITE__", SITE)
                 .replace("__AMAZON_NOTE__", AMAZON_NOTE)
                 .replace("__JSONLD__", json.dumps(json_ld(products), ensure_ascii=False, indent=2))
@@ -3784,6 +3828,7 @@ def main():
                 .replace("__VS__", vs_html)
                 .replace("__AD_TOP__", ad_top)
                 .replace("__AD_BOTTOM__", ad_bottom)
+                .replace("__AD_PUSH__", AD_PUSH)
                 .replace("__PID__", p["id"])
                 .replace("__CHECKED_AR__", product_checked_ar(p))
                 .replace("__AMAZON_NOTE__", AMAZON_NOTE)
@@ -3867,6 +3912,17 @@ def main():
                              "item": cat_url}]}
         others = " ".join(f'<a href="{o["id"]}.html">{html.escape(o["label"])}</a>'
                           for o in cats if o["id"] not in ("all", cid))
+        # The category list gets its unit after the tenth product: far enough
+        # down not to sit over the list like a banner, close enough to be seen
+        # on a long one. A short list puts it at the end instead.
+        if ad_cat and len(items) > 12:
+            ad_cat_html = ad_cat + '<ul class="cat-list">' + "".join(items[10:]) + "</ul>"
+            items_html = "".join(items[:10])
+        else:
+            # No slot configured (or a short list): the whole list renders and
+            # the unit, if any, sits after it. Never drop items to make room.
+            ad_cat_html = ad_cat
+            items_html = "".join(items)
         page = (CATEGORY_TEMPLATE
                 .replace("__TITLE__", html.escape(ctitle, quote=True))
                 .replace("__DESC__", html.escape(cdesc, quote=True))
@@ -3878,7 +3934,9 @@ def main():
                 .replace("__CSS__", CSS)
                 .replace("__LABEL__", html.escape(hlabel))
                 .replace("__INTRO__", intro)
-                .replace("__ITEMS__", "".join(items))
+                .replace("__ITEMS__", items_html)
+                .replace("__AD_CAT__", ad_cat_html)
+                .replace("__AD_PUSH__", AD_PUSH)
                 .replace("__OTHERS__", others)
                 .replace("__AMAZON_NOTE__", AMAZON_NOTE)
                 .replace("__HEADER_JS__", header_js(None)))
