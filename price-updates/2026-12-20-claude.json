@@ -495,5 +495,19 @@
   "price": 13222,
   "read_at": "2026-12-20T15:29:00+02:00",
   "url": "https://www.jumia.com.eg/ar/infinix-hot-70-dual-sim-4g-8gb-256gb-silver-dancer-135261448.html"
+ },
+ {
+  "productId": "realme-c71",
+  "store": "jumia",
+  "price": 11650,
+  "read_at": "2026-12-20T15:39:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/realme-c71-dual-sim-4gb-ram-256gb-4g-forest-owi-135136946.html"
+ },
+ {
+  "productId": "realme-c75x",
+  "store": "jumia",
+  "price": 11999,
+  "read_at": "2026-12-20T15:37:00+02:00",
+  "url": "https://www.jumia.com.eg/realme-c75x-dual-sim-6gb-ram-128gb-4g-middle-east-version-coral-pink-135137213.html"
  }
 ]
