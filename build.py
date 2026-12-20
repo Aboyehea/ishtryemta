@@ -3418,7 +3418,7 @@ def main():
                 offer["shippingDetails"] = {
                     "@type": "OfferShippingDetails",
                     "shippingRate": {"@type": "MonetaryAmount",
-                                     "value": "0", "currency": "EGP"},
+                                     "value": 0, "currency": "EGP"},
                     "shippingDestination": {"@type": "DefinedRegion",
                                             "addressCountry": "EG"},
                 }
