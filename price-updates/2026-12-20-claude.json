@@ -313,5 +313,19 @@
   "price": 16619.9,
   "read_at": "2026-12-20T11:04:00+02:00",
   "url": "https://www.noon.com/egypt-en/redmi-note-17-dual-sim-celestial-purple-8gb-ram-256gb-4g-middle-east-version/N72642770V/p/?o=e533b07fde1c424b"
+ },
+ {
+  "productId": "honor-x9e-pro-5g-8gb-256gb-deep-purple",
+  "store": "noon",
+  "price": 25835.15,
+  "read_at": "2026-12-20T11:14:00+02:00",
+  "url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8-gb-ram-256gb-deep-purple-middle-east-version/N70861360V/p/?o=c63c1f3f8b1fb3b0"
+ },
+ {
+  "productId": "honor-x9e-pro-5g-8gb-256gb-reddish-brown",
+  "store": "noon",
+  "price": 26399,
+  "read_at": "2026-12-20T11:15:00+02:00",
+  "url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8-gb-ram-256gb-reddish-brown-middle-east-version/N70861362V/p/?o=d3a721d51177dcbb"
  }
 ]
