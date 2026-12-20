@@ -217,6 +217,48 @@ def short_name(p):
     return head or name
 
 
+# ---- Index policy helpers (2026-12-20) -----------------------------------
+# The model key answers «are these two pages the same product?». The brand word,
+# the Arabic/Latin spelling and the spacing are normalised first: «ريلمي C85
+# برو» and «ريلمي C85 Pro» are one model, not two.
+MODEL_WORDS = (("برو", "pro"), ("بلس", "plus"), ("ماكس", "max"),
+               ("ألترا", "ultra"), ("الترا", "ultra"), ("لايت", "lite"),
+               ("نوت", "note"), ("ايدج", "edge"), ("فولد", "fold"),
+               ("فليب", "flip"), ("جالاكسي", " "))
+
+def model_key(p):
+    s = short_name(p).replace("أ", "ا").replace("إ", "ا").replace("آ", "ا")
+    s = s.replace("ى", "ي").replace("ة", "ه")
+    for kw, _b in BRANDS:
+        s = s.replace(kw, " ")
+    for a, b in MODEL_WORDS:
+        s = s.replace(a, b)
+    s = s.lower()
+    s = re.sub(r"[^0-9a-z\u0621-\u064A]+", " ", s)
+    return " ".join(s.split())
+
+# Colour words carry no product difference: «أسود» and «أزرق فاتح» are the same
+# phone with the same RAM and storage, so they are one page to a shopper and to
+# Google. Every other word in the name counts, including «(4G)» vs «(5G)», the
+# RAM, the storage and a laptop's CPU - those are different products at
+# different prices and keep their own pages.
+COLOR_WORDS = {"اسود", "ابيض", "ازرق", "اخضر", "رمادي", "فضي", "فضى", "ذهبي",
+               "ذهبى", "بنفسجي", "وردي", "احمر", "بيج", "تيتانيوم", "كحلي",
+               "موف", "سماوي", "برتقالي", "جرافيت", "فاتح", "غامق", "داكن",
+               "جري", "شامبانيا", "متعدد", "الالوان", "الوان", "سيلفر", "oak",
+               "ازرق", "بينك", "نبيتي", "زيتي", "كريمي"}
+
+def variant_key(p):
+    s = (p.get("name") or "").replace("أ", "ا").replace("إ", "ا")
+    s = s.replace("آ", "ا").replace("ى", "ي").replace("ة", "ه").lower()
+    toks = [t for t in re.split(r"[^0-9a-z\u0621-\u064A]+", s) if t]
+    return (p.get("category"), " ".join(t for t in toks if t not in COLOR_WORDS))
+
+# Categories where the product page itself is the thing people search for
+# («سعر سامسونج A17 في مصر»): a single store offer still answers the query.
+SEARCH_CORE_CATEGORIES = {"phones", "laptops"}
+
+
 def _pick(seed, options):
     """Deterministic variation: the same page always reads the same way, and
     two products with different ids read differently. Never random, so a
@@ -2468,7 +2510,7 @@ PRODUCT_TEMPLATE = """<!doctype html>
 <meta name="theme-color" content="#0a2540" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <meta name="description" content="__DESC__" />
-<meta name="robots" content="index, follow" />
+<meta name="robots" content="__ROBOTS__" />
 <link rel="canonical" href="__CANONICAL__" />
 <meta property="og:type" content="product" />
 <meta property="og:locale" content="ar_EG" />
@@ -3276,6 +3318,47 @@ def main():
     print(f"amazon rows: {amazon_direct} direct ASIN links, {amazon_search} tagged search links")
     cats, counts = js_cats({"products": products, "categories": data["categories"]})
     history = load_history()
+
+    # ---- Index policy (owner-approved 2026-12-20) ---------------------------
+    # Two days on the new domain: 990 URLs known to Google, 37 indexed, 0
+    # impressions. A product page earns a place in the index when it gives the
+    # shopper something a store page does not: two stores to compare, or a
+    # price history that says something. A page with no live price has nothing
+    # to compare, and the colour variants of a model are the same page to
+    # Google, so each model+RAM+storage keeps one page and the rest point their
+    # canonical at it. Nothing is deleted: every URL still answers for a
+    # shopper, and the rule is recomputed on every build, so a page that gains
+    # a second store walks back into the index on its own.
+    variant_groups = {}
+    for p in products:
+        variant_groups.setdefault(variant_key(p), []).append(p)
+
+    def _variant_rank(q):
+        low = lowest_fresh(q)
+        return (-len(shown_rows(q)), low if low is not None else 10 ** 12, q["id"])
+
+    canonical_id = {}
+    for group in variant_groups.values():
+        best = sorted(group, key=_variant_rank)[0]
+        for q in group:
+            canonical_id[q["id"]] = best["id"]
+
+    def _substantial(p):
+        shown = shown_rows(p)
+        if not shown:
+            return False
+        if len(shown) >= 2:
+            return True
+        low = lowest_fresh(p)
+        if low is not None and drop_pct_for(p["id"], low, history):
+            return True
+        return p["category"] in SEARCH_CORE_CATEGORIES
+
+    indexable = {p["id"] for p in products
+                 if canonical_id[p["id"]] == p["id"] and _substantial(p)}
+    print(f"index policy: {len(indexable)} product pages indexable, "
+          f"{len(products) - len(indexable)} noindex, "
+          f"{sum(1 for a, b in canonical_id.items() if a != b)} colour variants merged")
     updated = data["meta"]["updated"]
     updated_ar = ar_date(updated)
     ga4_id = load_ga4_id()
@@ -3497,7 +3580,18 @@ def main():
                 low_buy = buy_url(lr)
         title = seo_titles[p["id"]]
         pdesc = product_seo_desc(p, low, low_store_label)
-        canonical = SITE + f"products/{p['id']}.html"
+        # Index policy: a colour variant of an indexed model points its
+        # canonical at that model's page, so Google reads the group as one
+        # page. A page outside the index keeps its own canonical and says
+        # noindex, follow: shoppers still land on it, and the links it carries
+        # still count.
+        canon_id = canonical_id.get(p["id"], p["id"])
+        if canon_id in indexable:
+            canonical = SITE + f"products/{canon_id}.html"
+            robots = "index, follow"
+        else:
+            canonical = SITE + f"products/{p['id']}.html"
+            robots = "noindex, follow"
         cat_url = SITE + f"category/{p['category']}.html"
         # Product JSON-LD (SEO 2026-12-17): sku/url/brand + one Offer per
         # verified store, so Google can show the comparison instead of one
@@ -3681,22 +3775,6 @@ def main():
         # «ريلمي C85 Pro», and «ريدمي نوت 17» vs «شاومي ريدمي نوت 17». Comparing
         # the raw short name kept them apart, so the dedupe has to normalise the
         # brand word, the Arabic/Latin spelling and the spacing first.
-        MODEL_WORDS = (("برو", "pro"), ("بلس", "plus"), ("ماكس", "max"),
-                       ("ألترا", "ultra"), ("الترا", "ultra"), ("لايت", "lite"),
-                       ("نوت", "note"), ("ايدج", "edge"), ("فولد", "fold"),
-                       ("فليب", "flip"), ("جالاكسي", " "))
-
-        def model_key(q):
-            s = short_name(q).replace("أ", "ا").replace("إ", "ا").replace("آ", "ا")
-            s = s.replace("ى", "ي").replace("ة", "ه")
-            for kw, _b in BRANDS:
-                s = s.replace(kw, " ")
-            for a, b in MODEL_WORDS:
-                s = s.replace(a, b)
-            s = s.lower()
-            s = re.sub(r"[^0-9a-z\u0621-\u064A]+", " ", s)
-            return " ".join(s.split())
-
         pkey = model_key(p)
         model_best = {}
         for q in by_cat.get(p["category"], []):
@@ -3709,7 +3787,9 @@ def main():
             if key == pkey:
                 continue
             cur = model_best.get(key)
-            if cur is None or qlow < cur[0]:
+            if (cur is None
+                    or (q["id"] in indexable, -qlow)
+                    > (cur[1]["id"] in indexable, -cur[0])):
                 model_best[key] = (qlow, q)
 
         def rel_key(item):
@@ -3809,6 +3889,7 @@ def main():
                 .replace("__TITLE__", html.escape(title, quote=True))
                 .replace("__DESC__", html.escape(pdesc, quote=True))
                 .replace("__CANONICAL__", canonical)
+                .replace("__ROBOTS__", robots)
                 .replace("__OG_IMAGE__", og_image)
                 .replace("__JSONLD__", json.dumps(ld_product, ensure_ascii=False, indent=2))
                 .replace("__JSONLD2__", json.dumps(ld_crumb, ensure_ascii=False, indent=2))
@@ -3962,7 +4043,11 @@ def main():
     # Trust pages: real pages with real content, so they belong in the index.
     for trust in ("about.html", "contact.html"):
         sitemap_urls.append((SITE + trust, updated, "monthly", "0.5"))
+    # The sitemap lists what we want indexed, not everything the database
+    # holds: the noindexed pages are left out (2026-12-20).
     for p in products:
+        if p["id"] not in indexable:
+            continue
         latest = product_latest_check(p)
         sitemap_urls.append((SITE + f"products/{p['id']}.html",
                              latest.date().isoformat() if latest else updated,
