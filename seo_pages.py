@@ -357,7 +357,7 @@ TABLE_CSS = """<style>
 .tbl a{color:var(--ink);text-decoration:none;font-weight:700}
 .tbl a:hover{color:var(--gold-strong)}
 .tbl .num{white-space:nowrap;font-weight:800}
-.tbl th:first-child,.tbl td:first-child{width:2.4em}
+.tbl.rank th:first-child,.tbl.rank td:first-child{width:2.4em;text-align:center}
 .tbl .prod{min-width:0;overflow-wrap:anywhere}
 @media(max-width:600px){
   .tbl{font-size:.9rem}
@@ -763,7 +763,7 @@ def cheapest_page(c, pl, ctx):
                     f'<td class="num">{money(qlow)} جنيه{drop_html}</td>'
                     f'<td>{e(qstore or "—")}</td><td class="hide-s">{badges(q)}</td></tr>')
     body.append('<h2>ترتيب ' + e(catname) + ' من الأرخص</h2>'
-                '<table class="tbl"><thead><tr><th>#</th><th>المنتج</th><th>أرخص سعر</th>'
+                '<table class="tbl rank"><thead><tr><th>#</th><th>المنتج</th><th>أرخص سعر</th>'
                 '<th>المتجر</th><th class="hide-s">الحكم</th></tr></thead><tbody>'
                 + "".join(rows) + "</tbody></table>")
 
@@ -981,7 +981,7 @@ def drops_page(pl, ctx):
                         f'<td class="num">{money(d["base"])} جنيه</td>'
                         f'<td class="num">{money(d["now"])} جنيه</td>'
                         f'<td class="num"><span class="badge-lowest">−{d["pct"]:g}%</span></td></tr>')
-        body.append('<table class="tbl"><thead><tr><th>المنتج</th><th>أول سعر سجّلناه</th>'
+        body.append('<table class="tbl"><thead><tr><th class="prod">المنتج</th><th>أول سعر سجّلناه</th>'
                     '<th>السعر دلوقتي</th><th>النزول</th></tr></thead><tbody>'
                     + "".join(rows) + "</tbody></table>")
         body.append('<ul class="also"><li><a href="/cheapest.html">أرخص الأسعار في كل قسم</a></li>'
