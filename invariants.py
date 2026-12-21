@@ -70,6 +70,7 @@ NON_PAYING_STORES = {"raneen", "sharafdg", "carrefour"}
 STORE_NAMES = {"jumia": "جوميا", "noon": "نون", "aliexpress": "علي إكسبريس",
                "noracora": "نوراكورا", "stylewe": "ستايلوي", "justfashionnow": "جست فاشون ناو",
                "noracora": "نوراكورا", "stylewe": "ستايلوي", "justfashionnow": "جست فاشون ناو",
+               "noracora": "نوراكورا", "stylewe": "ستايلوي", "justfashionnow": "جست فاشون ناو",
                "raneen": "رنين", "sharafdg": "شرف دي جي", "carrefour": "كارفور"}
 
 
@@ -105,6 +106,12 @@ def _is_tracked(r):
     if store == "noon":
         return "utm_medium=AFF5ba6fa48ec76" in aff
     if store == "aliexpress":
+        return aff.startswith("https://rzekl.com/")
+    if store == "noracora":
+        return aff.startswith("https://qwpeg.com/")
+    if store == "stylewe":
+        return aff.startswith("https://codeaven.com/")
+    if store == "justfashionnow":
         return aff.startswith("https://rzekl.com/")
     if store == "noracora":
         return aff.startswith("https://qwpeg.com/")
