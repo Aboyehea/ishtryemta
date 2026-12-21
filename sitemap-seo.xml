@@ -5474,18 +5474,24 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/offers/jumia-watches.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/offers/jumia-big.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/offers/jumia-screens.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://ishtryemta.com/offers/jumia-audio.html</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/offers/jumia-screens.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -5612,7 +5618,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/offers/index.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
