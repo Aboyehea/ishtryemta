@@ -27848,8 +27848,10 @@ function cmpRowsHtml(p, excludeStore){
     const warn = r.note ? '<details class="ship-warn"><summary>الشحن غالي</summary><div class="ship-warn-body">' + esc(r.note) + (r.usd ? ' • السعر محوّل من ' + esc(String(+r.usd)) + '$ بسعر ' + esc(r.fx ? String((+r.fx).toFixed(2)) : '') : '') + '</div></details>' : "";
     return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small>' + condBadge(p) + '</span></div>' + warn;
   }).join("");
+  /* OWNER RULE 2026-12-21: an untracked price is information, not an exit. The
+     store name is plain text - no href, no target, nothing to click. */
   const infoHtml = info.filter(r => !r.amazon).map(r =>
-    '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + ((shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "") + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
+    '<div class="price-row"><span class="store">' + esc(r.store) + ((shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "") + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
   ).join("");
   /* Amazon (policy 2026-12-19): tracked button, «اطّلع على السعر الحالي على أمازون», no
      price, never in lowest/badge/verdict. Shown even when its stored price
@@ -28258,7 +28260,8 @@ function buildCard(p, alerts){
       const warn = r.note ? '<details class="ship-warn"><summary>الشحن غالي</summary><div class="ship-warn-body">' + esc(r.note) + (r.usd ? ' • السعر محوّل من ' + esc(String(+r.usd)) + '$ بسعر ' + esc(r.fx ? String((+r.fx).toFixed(2)) : '') : '') + '</div></details>' : "";
       return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small>' + condBadge(p) + '</span></div>' + warn;
     }).join("") + infoRows.map(r =>
-      '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + ((shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "") + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
+      /* untracked = plain text, never an exit (owner rule 2026-12-21) */
+      '<div class="price-row"><span class="store">' + esc(r.store) + ((shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "") + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
     ).join("") + p.prices.filter(x => x.amazon && x.buy && !x.unavailable).map(r =>
       /* Amazon policy 2026-12-17: tracked button, no price, no badge. */
       '<div class="price-row amz-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn amz" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div>'

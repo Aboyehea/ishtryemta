@@ -814,11 +814,21 @@ def add_amazon_rows(products):
     return direct, search
 
 def buy_url(r):
-    """The URL a customer should actually land on when they click buy."""
+    """The URL a customer should actually land on when they click buy.
+
+    OWNER RULE 2026-12-21, absolute: no button on this site may send a customer
+    to a store without our affiliate link. So this returns the affiliate link and
+    nothing else - the old fallback to the plain product URL, taken when a row's
+    only JForce link was the generic shortlink, was exactly the free exit the
+    rule forbids. The generic jforce.jumia.com.eg/s/ shortlink is also refused:
+    it lands on a Jumia landing page, not on this product, so it is not a buy
+    link for a specific item. Three rows hold only that link; they show their
+    price with no exit until the mint queue gives them their own.
+    """
     aff = r.get("affiliate_url") or ""
-    if aff.startswith(JFORCE_PREFIX):
-        return r.get("url") or aff
-    return aff or r.get("url")
+    if aff.startswith("https://jforce.jumia.com.eg/s/"):
+        return ""
+    return aff
 
 def is_tracked(r):
     """USER RULE 2026-12-05: a retailer row may only be shown to customers
@@ -1623,8 +1633,10 @@ function cmpRowsHtml(p, excludeStore){
     const warn = r.note ? '<details class="ship-warn"><summary>الشحن غالي</summary><div class="ship-warn-body">' + esc(r.note) + (r.usd ? ' • السعر محوّل من ' + esc(String(+r.usd)) + '$ بسعر ' + esc(r.fx ? String((+r.fx).toFixed(2)) : '') : '') + '</div></details>' : "";
     return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small>' + condBadge(p) + '</span></div>' + warn;
   }).join("");
+  /* OWNER RULE 2026-12-21: an untracked price is information, not an exit. The
+     store name is plain text - no href, no target, nothing to click. */
   const infoHtml = info.filter(r => !r.amazon).map(r =>
-    '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + ((shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "") + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
+    '<div class="price-row"><span class="store">' + esc(r.store) + ((shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "") + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
   ).join("");
   /* Amazon (policy 2026-12-19): tracked button, «اطّلع على السعر الحالي على أمازون», no
      price, never in lowest/badge/verdict. Shown even when its stored price
@@ -2033,7 +2045,8 @@ function buildCard(p, alerts){
       const warn = r.note ? '<details class="ship-warn"><summary>الشحن غالي</summary><div class="ship-warn-body">' + esc(r.note) + (r.usd ? ' • السعر محوّل من ' + esc(String(+r.usd)) + '$ بسعر ' + esc(r.fx ? String((+r.fx).toFixed(2)) : '') : '') + '</div></details>' : "";
       return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small>' + condBadge(p) + '</span></div>' + warn;
     }).join("") + infoRows.map(r =>
-      '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + ((shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "") + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
+      /* untracked = plain text, never an exit (owner rule 2026-12-21) */
+      '<div class="price-row"><span class="store">' + esc(r.store) + ((shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "") + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
     ).join("") + p.prices.filter(x => x.amazon && x.buy && !x.unavailable).map(r =>
       /* Amazon policy 2026-12-17: tracked button, no price, no badge. */
       '<div class="price-row amz-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn amz" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div>'
@@ -3661,6 +3674,52 @@ def check_old_prefix_redirect():
     return problems
 
 
+
+# ---- no free exits (owner rule 2026-12-21) --------------------------------
+# "There will never be a buy button on the site that sends a customer somewhere
+# without our affiliate link, under any circumstance." A rule that lives in a
+# memory drifts back within a month, so it lives here: every anchor this build
+# writes is scanned before anything is published, and an untracked exit to a
+# store fails the build. Prices from stores we do not track stay on the page as
+# plain text - information, not an exit.
+STORE_HOSTS = ("jumia.com.eg", "noon.com", "amazon.eg", "raneen.com",
+               "sharafdg.com", "carrefouregypt.com", "aliexpress.com",
+               "stylewe.com", "justfashionnow.com", "noracora.com",
+               "aliyun", "jmia.io", "codeaven.com", "rzekl.com", "qwpeg.com")
+TRACKED_MARKERS = ("jmia.io/", "utm_medium=AFF5ba6fa48ec76", "tag=ishtryemta-21",
+                   "codeaven.com/g/", "rzekl.com/g/", "qwpeg.com/g/")
+
+
+def untracked_store_links(text):
+    """Every href in `text` that points at a store without our tracking."""
+    bad = []
+    for m in re.finditer(r'href="([^"]+)"', text):
+        href = m.group(1).replace("&amp;", "&")
+        if not href.startswith("http"):
+            continue
+        host = href.split("//", 1)[-1].split("/", 1)[0].lower()
+        if not any(h in host for h in STORE_HOSTS):
+            continue
+        if any(mk in href for mk in TRACKED_MARKERS):
+            continue
+        bad.append(href[:120])
+    return bad
+
+
+def assert_no_untracked_store_links(pages):
+    """pages: iterable of (name, html). Fails the build on the first page that
+    sends a shopper to a store for free."""
+    problems = []
+    for name, text in pages:
+        bad = untracked_store_links(text)
+        if bad:
+            problems.append((name, bad[:3]))
+    if problems:
+        for name, bad in problems[:10]:
+            for href in bad:
+                print(f"ERROR: untracked store link on {name}: {href}", file=sys.stderr)
+        raise SystemExit(f"FATAL: {len(problems)} page(s) send a shopper to a store without our affiliate link")
+
 def main():
     with open(DATA, encoding="utf-8") as f:
         data = json.load(f)
@@ -4093,8 +4152,11 @@ def main():
                 # send the visitor to, so the store shows as plain text.
                 plain = r.get("url") or ("" if (r.get("affiliate_url") or "").startswith(JFORCE_PREFIX)
                                          else r.get("affiliate_url"))
-                plain_html = (f'<a href="{html.escape(plain, quote=True)}" target="_blank" rel="noopener nofollow">{html.escape(label)}</a>'
-                              if plain else html.escape(label))
+                # OWNER RULE 2026-12-21, absolute: nothing on this site may send a
+                # customer to a store without our affiliate link. An untracked
+                # price is still shown as information, but as plain text - it is
+                # no longer a link to anywhere.
+                plain_html = html.escape(label)
                 plain_badge = ('<span class="badge-lowest">أقل سعر معروض</span>'
                                if shown_low is not None and not r.get("stale")
                                and r.get("in_stock", True) and r["price"] == shown_low else "")
@@ -4529,6 +4591,21 @@ def main():
         with open(os.path.join(HERE, "partner.html"), "w", encoding="utf-8") as f:
             f.write(view)
 
+        # ---- no free exits, checked against the files just written -------------
+    import glob
+    built = [("index.html", os.path.join(HERE, "index.html"))]
+    built += [(os.path.relpath(f, HERE), f) for f in glob.glob(os.path.join(PRODUCTS_DIR, "*.html"))]
+    built += [(os.path.relpath(f, HERE), f) for f in glob.glob(os.path.join(HERE, "category", "*.html"))]
+    pages = []
+    for name, path in built:
+        try:
+            with open(path, encoding="utf-8") as fh:
+                pages.append((name, fh.read()))
+        except OSError:
+            continue
+    assert_no_untracked_store_links(pages)
+    print(f"no free exits: {len(pages)} pages scanned, every store link carries our tag")
+
     print(f"OK: {len(products)} products, {len(cats)-1} categories with products, "
           f"{len(products)} product pages -> {OUT_HTML} ({len(html_out)} bytes)"
           + (f" [GA4 {ga4_id}]" if ga4_id else " [no GA4]")
@@ -4552,3 +4629,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
