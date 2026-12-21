@@ -1237,5 +1237,26 @@
   "price": 45245,
   "read_at": "2026-12-21T13:33:00+02:00",
   "url": "https://www.jumia.com.eg/ar/hp-laptop-ai-15-fd2003ne-intel-core-ultra-5-225u16gb-ram-512-gb-ssd-intel-graphics-15.6-fhd-backlit-dos-natural-silver-135115067.html"
+ },
+ {
+  "productId": "honor-x7d",
+  "store": "jumia",
+  "price": 16350,
+  "read_at": "2026-12-21T14:05:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/x7d-dual-sim-4g-8gb-256gb-desert-gold-honor-mpg3970101.html"
+ },
+ {
+  "productId": "infinix-hot-70",
+  "store": "jumia",
+  "price": 13222,
+  "read_at": "2026-12-21T14:05:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/infinix-hot-70-dual-sim-4g-8gb-256gb-silver-dancer-135261448.html"
+ },
+ {
+  "productId": "oppo-reno-16f-5g",
+  "store": "jumia",
+  "price": 28776,
+  "read_at": "2026-12-21T14:05:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/reno-16f-dual-sim-5g-8gb-256gb-pop-white-oppo-mpg3970089.html"
  }
 ]
