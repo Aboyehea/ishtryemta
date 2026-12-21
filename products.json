@@ -45252,6 +45252,2906 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-284603849",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/17/4c77486d3db547e644398617da2a53dc.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان كاجوال Women Floral Long Sleeve Spring/Fall Dress Crew — جست فاشون ناو",
+   "spec": "فستان كاجوال • أكمام طويلة • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-long-sleeve-spring-fall-dress-crew-neck-daily-casual-midi-t-shirt-dress-a-line-dress-16890757%3Fsku%3DDR9H9F9F730A",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1622,
+     "price_usd": 29.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-long-sleeve-spring-fall-dress-crew-neck-daily-casual-midi-t-shirt-dress-a-line-dress-16890757?sku=DR9H9F9F730A"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-287437754",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-06/29/01187593d36a2a456d3ee96b3e2d743d.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان كاجوال Women Floral Short Sleeve Crew Neck Printing — جست فاشون ناو",
+   "spec": "فستان كاجوال • أكمام قصيرة • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-short-sleeve-crew-neck-printing-dress-daily-casual-maxi-t-shirt-dress-h-line-summer-dress-17059258%3Fsku%3DDR30C243E592",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1730,
+     "price_usd": 31.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-short-sleeve-crew-neck-printing-dress-daily-casual-maxi-t-shirt-dress-h-line-summer-dress-17059258?sku=DR30C243E592"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-285931202",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-12/12/798356a909c56a235a28a778d5ad0fdf.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان كاجوال Women Floral Long Sleeve Spring/Fall Printing — جست فاشون ناو",
+   "spec": "فستان كاجوال • أكمام طويلة • رقبة V • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-long-sleeve-spring-fall-printing-dress-v-neck-daily-vintage-maxi-h-line-dress-16965528%3Fsku%3DDRCC30B1003D",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1947,
+     "price_usd": 35.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-long-sleeve-spring-fall-printing-dress-v-neck-daily-vintage-maxi-h-line-dress-16965528?sku=DRCC30B1003D"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-280919479",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-01/24/7f8f181901fa33f865564afb670ba549.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان كاجوال Women's Short Sleeve Summer Floral Printing — جست فاشون ناو",
+   "spec": "فستان كاجوال • أكمام قصيرة • رقبة V • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-s-short-sleeve-summer-floral-printing-dress-v-neck-daily-going-out-casual-maxi-t-shirt-dress-h-line-dress-16653473%3Fsku%3DDR1OF9D0B3C8",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1839,
+     "price_usd": 33.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-s-short-sleeve-summer-floral-printing-dress-v-neck-daily-going-out-casual-maxi-t-shirt-dress-h-line-dress-16653473?sku=DR1OF9D0B3C8"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-289762802",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/27/e042c8efd08fa4e29486398ca8b72dd4.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Floral Half Sleeve Crew Neck Dress Daily Casual — جست فاشون ناو",
+   "spec": "فستان • أكمام نصف • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-half-sleeve-crew-neck-dress-daily-casual-maxi-t-shirt-dress-a-line-summer-dress-17187905%3Fsku%3DDR8R57FDE953",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1947,
+     "price_usd": 35.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-half-sleeve-crew-neck-dress-daily-casual-maxi-t-shirt-dress-a-line-summer-dress-17187905?sku=DR8R57FDE953"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-287367180",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-03/26/ea601d7a2c615187c5f26ac3ab1896c9.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان كاجوال Women Floral Short Sleeve Crew Neck Printing — جست فاشون ناو",
+   "spec": "فستان كاجوال • أكمام قصيرة • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-short-sleeve-crew-neck-printing-dress-daily-casual-midi-t-shirt-dress-a-line-summer-dress-17054824%3Fsku%3DDR3QD71BC862",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1622,
+     "price_usd": 29.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-short-sleeve-crew-neck-printing-dress-daily-casual-midi-t-shirt-dress-a-line-summer-dress-17054824?sku=DR3QD71BC862"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-279663002",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-11/25/f0c4c05a63054c32115a24c532eafbf9.jpg",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Floral V Neck Long Sleeve Comfy Casual Maxi Dress — نوراكورا",
+   "spec": "فستان • أكمام طويلة • رقبة V • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-v-neck-long-sleeve-comfy-casual-maxi-dress-16573824%3Fsku%3DDRBPFA7A1D43",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2542,
+     "price_usd": 47.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-floral-v-neck-long-sleeve-comfy-casual-maxi-dress-16573824?sku=DRBPFA7A1D43"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-284126700",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-08/19/bdcee223acdabc7403faff32cb7de3bd.jpg",
+   "last_checked": "2026-12-21",
+   "name": "فستان ماكسي Women Floral Spring/Fall Dress V Neck Long Sleeve — نوراكورا",
+   "spec": "فستان ماكسي • أكمام طويلة • رقبة V • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-spring-fall-dress-v-neck-long-sleeve-shirt-dress-a-line-dress-16861872%3Fsku%3DDR8J68C0FEE5",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2434,
+     "price_usd": 45.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-floral-spring-fall-dress-v-neck-long-sleeve-shirt-dress-a-line-dress-16861872?sku=DR8J68C0FEE5"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-288938511",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/13/cab2d614a1f272f463c50e4858be1680.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Floral Spring/Fall Dress Crew Neck Long Sleeve — نوراكورا",
+   "spec": "فستان • أكمام طويلة • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-spring-fall-dress-crew-neck-long-sleeve-linen-h-line-dress-17146813%3Fsku%3DDR7D9FF903EB",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2001,
+     "price_usd": 37.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-floral-spring-fall-dress-crew-neck-long-sleeve-linen-h-line-dress-17146813?sku=DR7D9FF903EB"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-288861190",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/09/8494b364820176d06c78e4e71e51a066.jpg",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Plain Long Sleeve V Neck Dress Party Casual Midi — جست فاشون ناو",
+   "spec": "فستان • أكمام طويلة • رقبة V • سادة",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-plain-long-sleeve-v-neck-dress-party-casual-midi-sweater-a-line-spring-fall-dress-17142943%3Fsku%3DDR796CF668D8",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2434,
+     "price_usd": 44.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-plain-long-sleeve-v-neck-dress-party-casual-midi-sweater-a-line-spring-fall-dress-17142943?sku=DR796CF668D8"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-281918541",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/16/6cbd52c525ca5086cb2462ab49582608.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان ميدي Women Floral Shirt Collar Short Sleeve Comfy — نوراكورا",
+   "spec": "فستان ميدي • أكمام قصيرة • بياقة • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-shirt-collar-short-sleeve-comfy-casual-midi-dress-16741197%3Fsku%3DDR4G182744FE",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1893,
+     "price_usd": 35.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-floral-shirt-collar-short-sleeve-comfy-casual-midi-dress-16741197?sku=DR4G182744FE"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-284378015",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/03/737db3d085ff0b741ddb0ccc3cb165b5.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Floral Spring/Fall Dress Crew Neck Long Sleeve — نوراكورا",
+   "spec": "فستان • أكمام طويلة • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-spring-fall-dress-crew-neck-long-sleeve-t-shirt-dress-a-line-dress-16877685%3Fsku%3DDR932440C349",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1677,
+     "price_usd": 31.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-floral-spring-fall-dress-crew-neck-long-sleeve-t-shirt-dress-a-line-dress-16877685?sku=DR932440C349"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-278840045",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-10/10/b288b9924c3f500871c48f15f9377421.jpg",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Plain Hoodie Long Sleeve Comfy Casual Midi Dress — نوراكورا",
+   "spec": "فستان • أكمام طويلة • سادة • ميدي",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-plain-hoodie-long-sleeve-comfy-casual-midi-dress-16522307%3Fsku%3DDRAA327CDA0C",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1839,
+     "price_usd": 34.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-plain-hoodie-long-sleeve-comfy-casual-midi-dress-16522307?sku=DRAA327CDA0C"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-288358953",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-05/29/bc02e78cc863da14230ec88a545aeabb.png",
+   "last_checked": "2026-12-21",
+   "name": "بلوزة Women 4th of July Patriotic Floral Shirt V Neck Long — جست فاشون ناو",
+   "spec": "بلوزة • أكمام طويلة • رقبة V • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-v-neck-long-sleeve-blouse-printing-vintage-daily-spring-fall-top-17114812%3Fsku%3DBL5T7139637F",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1676,
+     "price_usd": 30.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-v-neck-long-sleeve-blouse-printing-vintage-daily-spring-fall-top-17114812?sku=BL5T7139637F"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-287022783",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/05/59d59304b384806545bc755c37a43ec2.png",
+   "last_checked": "2026-12-21",
+   "name": "بلوزة V Neck Long Sleeve Floral Printing Regular — نوراكورا",
+   "spec": "بلوزة • أكمام طويلة • رقبة V • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fv-neck-long-sleeve-floral-printing-regular-micro-elasticity-loose-graphic-tee-blouse-for-women-17032863%3Fsku%3DBL6530FA8E9A",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1569,
+     "price_usd": 29.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/v-neck-long-sleeve-floral-printing-regular-micro-elasticity-loose-graphic-tee-blouse-for-women-17032863?sku=BL6530FA8E9A"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289040900",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/20/72b4923b98ce3a40dead0899e58618ae.png",
+   "last_checked": "2026-12-21",
+   "name": "بلوزة Crew Neck Long Sleeve Floral Printing Lightweight — نوراكورا",
+   "spec": "بلوزة • أكمام طويلة • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcrew-neck-long-sleeve-floral-printing-lightweight-micro-elasticity-loose-blouse-for-women-17145412%3Fsku%3DBL7AC51D18B7",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1731,
+     "price_usd": 32.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/crew-neck-long-sleeve-floral-printing-lightweight-micro-elasticity-loose-blouse-for-women-17145412?sku=BL7AC51D18B7"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-275790743",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/prod/images/2024-05-31/ca4334ff689d9ab8e0cbadadbf2a6d29.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بلوزة Shirt Collar Long Sleeve Striped Regular Loose Blouse — نوراكورا",
+   "spec": "بلوزة • أكمام طويلة • بياقة • مخطط",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fshirt-collar-long-sleeve-striped-regular-loose-blouse-for-women-16323003%3Fsku%3DBL31C6D7CA23",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1893,
+     "price_usd": 35.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/shirt-collar-long-sleeve-striped-regular-loose-blouse-for-women-16323003?sku=BL31C6D7CA23"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-283466619",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-07/16/50cb894786d813b1e4736071066c6d81.png",
+   "last_checked": "2026-12-21",
+   "name": "قميص Stand Collar Long Sleeve Plain Split Joint Regular — نوراكورا",
+   "spec": "قميص • أكمام طويلة • بياقة • سادة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fstand-collar-long-sleeve-plain-split-joint-regular-micro-elasticity-loose-tunic-shirt-for-women-16828406%3Fsku%3DSH7G8BB95E34",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1460,
+     "price_usd": 27.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/stand-collar-long-sleeve-plain-split-joint-regular-micro-elasticity-loose-tunic-shirt-for-women-16828406?sku=SH7G8BB95E34"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-290512164",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/16/4ea7ea8fa909c0ddedd9a48b8ace6faf.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Geometric Long Sleeve Turtleneck Printing Dress — جست فاشون ناو",
+   "spec": "فستان • أكمام طويلة • رقبة عالية • مطبوع",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-geometric-long-sleeve-turtleneck-printing-dress-daily-casual-maxi-shift-dress-h-line-spring-fall-dress-17231159%3Fsku%3DDRAG1C366C7F",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2488,
+     "price_usd": 45.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-geometric-long-sleeve-turtleneck-printing-dress-daily-casual-maxi-shift-dress-h-line-spring-fall-dress-17231159?sku=DRAG1C366C7F"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-284620491",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/17/9d0521825678068012c2cef8ba231e1a.png",
+   "last_checked": "2026-12-21",
+   "name": "تيشيرت Women Floral Long Sleeve Tee T-shirt Crew Neck Casual — جست فاشون ناو",
+   "spec": "تيشيرت • أكمام طويلة • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-long-sleeve-tee-t-shirt-crew-neck-casual-spring-fall-tunic-top-16891563%3Fsku%3DT-9HCFCC2835",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1406,
+     "price_usd": 25.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-long-sleeve-tee-t-shirt-crew-neck-casual-spring-fall-tunic-top-16891563?sku=T-9HCFCC2835"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-281517034",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-03/10/f270f17623d24bc158a4b7c246801d07.png",
+   "last_checked": "2026-12-21",
+   "name": "بلوزة V Neck Long Sleeve Floral Printing Regular Loose Blouse — نوراكورا",
+   "spec": "بلوزة • أكمام طويلة • رقبة V • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fv-neck-long-sleeve-floral-printing-regular-loose-blouse-for-women-16708347%3Fsku%3DBL3AB1415368",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1677,
+     "price_usd": 31.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/v-neck-long-sleeve-floral-printing-regular-loose-blouse-for-women-16708347?sku=BL3AB1415368"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-285929520",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-12/12/2471b2fb3176a1b159a41d52ea79dec3.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان كاجوال Women Abstract Long Sleeve Spring/Fall Printing — جست فاشون ناو",
+   "spec": "فستان كاجوال • أكمام طويلة • رقبة V • مطبوع",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-abstract-long-sleeve-spring-fall-printing-dress-v-neck-daily-vintage-maxi-h-line-dress-16965300%3Fsku%3DDRCCFAC5998F",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1947,
+     "price_usd": 35.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-abstract-long-sleeve-spring-fall-printing-dress-v-neck-daily-vintage-maxi-h-line-dress-16965300?sku=DRCCFAC5998F"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-287945257",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/24/94641db1a5c4b5b36a3496417b47d751.png",
+   "last_checked": "2026-12-21",
+   "name": "تيشيرت Women Floral Long Sleeve Tee T-shirt Crew Neck Casual — جست فاشون ناو",
+   "spec": "تيشيرت • أكمام طويلة • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-long-sleeve-tee-t-shirt-crew-neck-casual-tunic-spring-fall-top-17087818%3Fsku%3DT-4O6956110C",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1244,
+     "price_usd": 22.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-long-sleeve-tee-t-shirt-crew-neck-casual-tunic-spring-fall-top-17087818?sku=T-4O6956110C"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-287800323",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/17/03c6a787d65e6325704bde2120b76a1c.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان كاجوال Women Abstract Short Sleeve Crew Neck Printing — جست فاشون ناو",
+   "spec": "فستان كاجوال • أكمام قصيرة • رقبة دائرية • مطبوع",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-abstract-short-sleeve-crew-neck-printing-dress-daily-casual-maxi-t-shirt-dress-h-line-summer-dress-17080807%3Fsku%3DDR4HDCCA54F5",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1730,
+     "price_usd": 31.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-abstract-short-sleeve-crew-neck-printing-dress-daily-casual-maxi-t-shirt-dress-h-line-summer-dress-17080807?sku=DR4HDCCA54F5"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-286039718",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-12/19/5ad788834aec138980b9b1aefc459afc.jpg",
+   "last_checked": "2026-12-21",
+   "name": "قميص Shawl Collar Long Sleeve Plain Split Joint Regular — نوراكورا",
+   "spec": "قميص • أكمام طويلة • بياقة • سادة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fshawl-collar-long-sleeve-plain-split-joint-regular-micro-elasticity-loose-tunic-shirt-for-women-16970792%3Fsku%3DSHCJC8A5B00B",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2110,
+     "price_usd": 39.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/shawl-collar-long-sleeve-plain-split-joint-regular-micro-elasticity-loose-tunic-shirt-for-women-16970792?sku=SHCJC8A5B00B"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-215107816",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2021-12-21/f93664fc7b2cda1175b5d2f6efc58d14.jpeg",
+   "last_checked": "2026-12-21",
+   "name": "فستان ماكسي Boho U-Neck Cotton Long Sleeve Blends Knitting — نوراكورا",
+   "spec": "فستان ماكسي • أكمام طويلة • قطن • تريكو",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fboho-u-neck-cotton-blends-dresses%3Fsku%3DDRCL9F598570",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2218,
+     "price_usd": 41.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/boho-u-neck-cotton-blends-dresses?sku=DRCL9F598570"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-283122239",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-12/09/4f07cc850bbb5af3f22202589f1cfdcc.png",
+   "last_checked": "2026-12-21",
+   "name": "طقم Women Floral Printing Two-Piece Set Daily Long Sleeve — جست فاشون ناو",
+   "spec": "طقم • أكمام طويلة • مشجر • مطبوع",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-printing-two-piece-set-daily-long-sleeve-casual-spring-fall-coat-with-pants-matching-set-16810830%3Fsku%3DTW6U6314F961",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 3029,
+     "price_usd": 55.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-printing-two-piece-set-daily-long-sleeve-casual-spring-fall-coat-with-pants-matching-set-16810830?sku=TW6U6314F961"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-281596958",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-02/04/f13521fd5fcde64ed36ad8c17b9fdfaf.jpeg",
+   "last_checked": "2026-12-21",
+   "name": "فستان Summer Denim Dress Casual Cotton Buckle Loose Shirt — نوراكورا",
+   "spec": "فستان • بياقة • قطن • دنيم",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-buckle-loose-shirt-collar-denim-dress-16714505%3Fsku%3DDE24DC17105C",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2921,
+     "price_usd": 54.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-buckle-loose-shirt-collar-denim-dress-16714505?sku=DE24DC17105C"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-277491625",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-09/09/a0b7d62689721cc9d6ebcbca2ca6db39.jpg",
+   "last_checked": "2026-12-21",
+   "name": "طقم Women Floral Hoodie Long Sleeve Comfy Casual Coat With — نوراكورا",
+   "spec": "طقم • أكمام طويلة • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-hoodie-long-sleeve-comfy-casual-coat-with-pants-two-piece-set-16441273%3Fsku%3DTW8GA575C5E7",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 3408,
+     "price_usd": 63.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-floral-hoodie-long-sleeve-comfy-casual-coat-with-pants-two-piece-set-16441273?sku=TW8GA575C5E7"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-264766181",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-05/11/fb63e571981eb26d0d31bd68c040b340.jpg",
+   "last_checked": "2026-12-21",
+   "name": "فستان ماكسي Loose Cotton And Linen Casual Plain Dress — نوراكورا",
+   "spec": "فستان ماكسي • سادة • كتان • قطن",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-plain-summer-linen-square-neck-natural-daily-midi-cotton-h-line-dresses-15397237%3Fsku%3DDR3323F0932F",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2650,
+     "price_usd": 49.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-plain-summer-linen-square-neck-natural-daily-midi-cotton-h-line-dresses-15397237?sku=DR3323F0932F"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-283010652",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/24/cd2a3067945b75725caac4c631ff496d.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان كاجوال Women Abstract Short Sleeve Summer Printing — جست فاشون ناو",
+   "spec": "فستان كاجوال • أكمام قصيرة • رقبة دائرية • مطبوع",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-abstract-short-sleeve-summer-printing-dress-crew-neck-daily-vintage-midi-tunic-h-line-dress-16804639%3Fsku%3DDR6O0E5CCAAB",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1460,
+     "price_usd": 26.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-abstract-short-sleeve-summer-printing-dress-crew-neck-daily-vintage-midi-tunic-h-line-dress-16804639?sku=DR6O0E5CCAAB"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-286696008",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-02/03/449e50c4f8f5c9ffabbee0335aee25b6.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بلوزة V Neck Long Sleeve Plain Split Joint Regular — نوراكورا",
+   "spec": "بلوزة • أكمام طويلة • رقبة V • سادة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fv-neck-long-sleeve-plain-split-joint-regular-micro-elasticity-loose-tunic-shirt-for-women-17010709%3Fsku%3DSH237929222C",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/v-neck-long-sleeve-plain-split-joint-regular-micro-elasticity-loose-tunic-shirt-for-women-17010709?sku=SH237929222C"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-277491257",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-08/16/210cfa6023655d9994d000e1020712c9.png",
+   "last_checked": "2026-12-21",
+   "name": "طقم Women Polka Dots Hoodie Long Sleeve Comfy Casual Coat — نوراكورا",
+   "spec": "طقم • أكمام طويلة • منقط",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-polka-dots-hoodie-long-sleeve-comfy-casual-coat-with-pants-two-piece-set-16441212%3Fsku%3DTW8G9628C913",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 3191,
+     "price_usd": 59.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-polka-dots-hoodie-long-sleeve-comfy-casual-coat-with-pants-two-piece-set-16441212?sku=TW8G9628C913"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-189198279",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2020-10-19/2dd3afba3f9374eee6fb06e482b5cbd2-1603093613902.jpeg",
+   "last_checked": "2026-12-21",
+   "name": "بلوفر Color-Block Shift Long Sleeve Casual Tunic Sweater Knit — نوراكورا",
+   "spec": "بلوفر • أكمام طويلة • تريكو",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcolor-block-shift-long-sleeve-casual-sweater%3Fsku%3DSWAJB4F22FD2",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2326,
+     "price_usd": 43.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/color-block-shift-long-sleeve-casual-sweater?sku=SWAJB4F22FD2"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-277489067",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-08/16/823dce4415e79603109366952329507d.png",
+   "last_checked": "2026-12-21",
+   "name": "طقم Women Geometric Hoodie Long Sleeve Comfy Casual Coat With — نوراكورا",
+   "spec": "طقم • أكمام طويلة • هندسي",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-geometric-hoodie-long-sleeve-comfy-casual-coat-with-pants-two-piece-set-16441031%3Fsku%3DTW8G61E27523",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 3083,
+     "price_usd": 57.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-geometric-hoodie-long-sleeve-comfy-casual-coat-with-pants-two-piece-set-16441031?sku=TW8G61E27523"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-282307210",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/15/6525210d792d23b249aaebb1dade4799.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان كاجوال Women Floral Cap Sleeve Summer Printing Dress — جست فاشون ناو",
+   "spec": "فستان كاجوال • مشجر • مطبوع • ماكسي",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-cap-sleeve-summer-printing-dress-cold-shoulder-daily-vintage-maxi-h-line-dress-16767731%3Fsku%3DDR5FFE89DED7",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1839,
+     "price_usd": 33.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-cap-sleeve-summer-printing-dress-cold-shoulder-daily-vintage-maxi-h-line-dress-16767731?sku=DR5FFE89DED7"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-282046850",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/25/fcdb55d08c0d12dd69d6839c63c2b31f.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان كاجوال Women Floral Short Sleeve Summer Printing Dress — جست فاشون ناو",
+   "spec": "فستان كاجوال • أكمام قصيرة • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-short-sleeve-summer-printing-dress-crew-neck-daily-casual-maxi-fit-flare-dress-a-line-dress-16750080%3Fsku%3DDR4P80A5EE81",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1839,
+     "price_usd": 33.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-short-sleeve-summer-printing-dress-crew-neck-daily-casual-maxi-fit-flare-dress-a-line-dress-16750080?sku=DR4P80A5EE81"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-281415259",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-03/07/03a15e97cd966f2394c8d20eb359da81.png",
+   "last_checked": "2026-12-21",
+   "name": "طقم Women Floral Printing Two-Piece Set Daily Half Sleeve — جست فاشون ناو",
+   "spec": "طقم • أكمام نصف • مشجر • مطبوع",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-printing-two-piece-set-daily-half-sleeve-casual-summer-coat-with-skirt-matching-set-16697680%3Fsku%3DTW3767F1CEAD",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2866,
+     "price_usd": 52.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-printing-two-piece-set-daily-half-sleeve-casual-summer-coat-with-skirt-matching-set-16697680?sku=TW3767F1CEAD"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-281180082",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-02/17/05432c3b75207934d1acde7cc0aded0b.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Floral Crew Neck Three Quarter Sleeve Comfy — نوراكورا",
+   "spec": "فستان • رقبة دائرية • مشجر • مطبوع",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-crew-neck-three-quarter-sleeve-comfy-casual-printing-coat-with-skirt-two-piece-set-16675952%3Fsku%3DTW2H5414737C",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2380,
+     "price_usd": 44.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-floral-crew-neck-three-quarter-sleeve-comfy-casual-printing-coat-with-skirt-two-piece-set-16675952?sku=TW2H5414737C"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-279685051",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-11/25/71527769516251be4d86254b9005f32b.jpg",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Botanical Pattern V Neck Long Sleeve Comfy Casual — نوراكورا",
+   "spec": "فستان • أكمام طويلة • رقبة V • ماكسي",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-botanical-pattern-v-neck-long-sleeve-comfy-casual-maxi-dress-16575313%3Fsku%3DDRBP24B13B42",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2542,
+     "price_usd": 47.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-botanical-pattern-v-neck-long-sleeve-comfy-casual-maxi-dress-16575313?sku=DRBP24B13B42"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-290764260",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/30/68ace3148307eb00c0c914cca6f60249.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Plain Long Sleeve Turtleneck Dress Daily Casual — جست فاشون ناو",
+   "spec": "فستان • أكمام طويلة • رقبة عالية • سادة",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-plain-long-sleeve-turtleneck-dress-daily-casual-maxi-shift-dress-h-line-spring-fall-dress-17231165%3Fsku%3DDRAG23C74AE9",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2488,
+     "price_usd": 45.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-plain-long-sleeve-turtleneck-dress-daily-casual-maxi-shift-dress-h-line-spring-fall-dress-17231165?sku=DRAG23C74AE9"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-290722568",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/28/7a168196c5dce8665fbce5eae975c1cf.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Striped Long Sleeve Turtleneck Dress Daily Casual — جست فاشون ناو",
+   "spec": "فستان • أكمام طويلة • رقبة عالية • مخطط",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-striped-long-sleeve-turtleneck-dress-daily-casual-maxi-shift-dress-h-line-spring-fall-dress-17241800%3Fsku%3DDRAS1177D8D7",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2488,
+     "price_usd": 45.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-striped-long-sleeve-turtleneck-dress-daily-casual-maxi-shift-dress-h-line-spring-fall-dress-17241800?sku=DRAS1177D8D7"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-275065426",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/prod/images/2024-04-06/382d58a9131b8f006873d7be26e93d6e.jpg",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Plain Shirt Collar Half Sleeve Comfy Casual Maxi — نوراكورا",
+   "spec": "فستان • أكمام نصف • بياقة • سادة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-plain-shirt-collar-half-sleeve-comfy-casual-maxi-dress-16251088%3Fsku%3DDRC895E8ACB5",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 3083,
+     "price_usd": 57.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-plain-shirt-collar-half-sleeve-comfy-casual-maxi-dress-16251088?sku=DRC895E8ACB5"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-291147618",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/21/5c2a0fbe4765d28fbeb8d144913f08c9.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان كاجوال Women Floral Half Sleeve Crew Neck Printing — جست فاشون ناو",
+   "spec": "فستان كاجوال • أكمام نصف • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-half-sleeve-crew-neck-printing-dress-daily-casual-maxi-h-line-summer-dress-17265771%3Fsku%3DDRBLA0A70AAC",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1947,
+     "price_usd": 35.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-half-sleeve-crew-neck-printing-dress-daily-casual-maxi-h-line-summer-dress-17265771?sku=DRBLA0A70AAC"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-277884406",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-09/02/9c9e9b258905dad647c097e83670da31.jpg",
+   "last_checked": "2026-12-21",
+   "name": "فستان ماكسي Women Ombre Crew Neck Long Sleeve Comfy Casual — نوراكورا",
+   "spec": "فستان ماكسي • أكمام طويلة • رقبة دائرية • بجيب",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-ombre-crew-neck-long-sleeve-comfy-casual-pocket-stitching-maxi-dress-16468058%3Fsku%3DDR92F2AE310D",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2759,
+     "price_usd": 51.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-ombre-crew-neck-long-sleeve-comfy-casual-pocket-stitching-maxi-dress-16468058?sku=DR92F2AE310D"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-290506555",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/16/9defd866bd0fc8d7ba6ceace491c1d79.png",
+   "last_checked": "2026-12-21",
+   "name": "طقم Women Floral Two-Piece Set Daily Long Sleeve Vintage — جست فاشون ناو",
+   "spec": "طقم • أكمام طويلة • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-two-piece-set-daily-long-sleeve-vintage-spring-fall-coat-with-skirt-matching-set-17230351%3Fsku%3DTWAGB1F9DE80",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2271,
+     "price_usd": 41.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-two-piece-set-daily-long-sleeve-vintage-spring-fall-coat-with-skirt-matching-set-17230351?sku=TWAGB1F9DE80"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-282113804",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/27/6df37b013f036d399b832d13dbf20fe8.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان كاجوال Women Floral Short Sleeve Summer Printing Dress (موديل 113804) — جست فاشون ناو",
+   "spec": "فستان كاجوال • أكمام قصيرة • رقبة V • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-short-sleeve-summer-printing-dress-v-neck-daily-casual-maxi-fit-flare-dress-h-line-dress-16754255%3Fsku%3DDR4RF3AC55A2",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1839,
+     "price_usd": 33.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-short-sleeve-summer-printing-dress-v-neck-daily-casual-maxi-fit-flare-dress-h-line-dress-16754255?sku=DR4RF3AC55A2"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-265196208",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2022-04-26/269ed94cd19e0be0b8063c1e5a4f7975.jpg",
+   "last_checked": "2026-12-21",
+   "name": "طقم Cotton Blends Casual Floral Short Sleeve Knit Dress — جست فاشون ناو",
+   "spec": "طقم • أكمام قصيرة • مشجر • قطن",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-spring-fall-casual-lightweight-daily-jersey-standard-three-quarter-coat-with-skirt-two-piece-sets-15441729%3Fsku%3DDR2EDE342EEF",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1725,
+     "price_usd": 31.89,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-spring-fall-casual-lightweight-daily-jersey-standard-three-quarter-coat-with-skirt-two-piece-sets-15441729?sku=DR2EDE342EEF"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-279005085",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-10/21/2c6ce145dca8741757399a3dab362532.png",
+   "last_checked": "2026-12-21",
+   "name": "قميص Women's Shirt Cotton Button Up Floral Geometric Basic — نوراكورا",
+   "spec": "قميص • مشجر • هندسي • بأزرار",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fshirt-collar-long-sleeve-floral-regular-loose-shirt-for-women-16482258%3Fsku%3DSH9783754F16",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2110,
+     "price_usd": 39.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/shirt-collar-long-sleeve-floral-regular-loose-shirt-for-women-16482258?sku=SH9783754F16"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-282203459",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/27/647da74d118ab843ac2cff2c71c08da2.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Floral Crew Neck Short Sleeve Comfy Casual — نوراكورا",
+   "spec": "فستان • أكمام قصيرة • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-crew-neck-short-sleeve-comfy-casual-printing-maxi-dress-16760363%3Fsku%3DDR4RFD0A65AF",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1947,
+     "price_usd": 36.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-floral-crew-neck-short-sleeve-comfy-casual-printing-maxi-dress-16760363?sku=DR4RFD0A65AF"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-288706839",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/01/7fd879e2b360a10be56f377220207e5a.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بلوزة Crew Neck Long Sleeve Floral Lightweight — نوراكورا",
+   "spec": "بلوزة • أكمام طويلة • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcrew-neck-long-sleeve-floral-lightweight-micro-elasticity-loose-blouse-for-women-17134826%3Fsku%3DBL7156C4B31D",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1731,
+     "price_usd": 32.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/crew-neck-long-sleeve-floral-lightweight-micro-elasticity-loose-blouse-for-women-17134826?sku=BL7156C4B31D"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-279838335",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-11/27/b67577b25e896419cf4312dbd769cb93.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Floral Pattern 3D Printing Crew Neck Half Sleeve — نوراكورا",
+   "spec": "فستان • أكمام نصف • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-3d-printing-crew-neck-half-sleeve-comfy-vintage-maxi-dress-16588730%3Fsku%3DDRBREE3C8060",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2218,
+     "price_usd": 41.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-3d-printing-crew-neck-half-sleeve-comfy-vintage-maxi-dress-16588730?sku=DRBREE3C8060"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-250293629",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/prod/images/22198f1ef14a0206ee1b50a00bd6bea0.jpg",
+   "last_checked": "2026-12-21",
+   "name": "فستان ميدي Women's A Line Dress Maxi long Dress blue Short — نوراكورا",
+   "spec": "فستان ميدي • أكمام قصيرة • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Ffloral-short-sleeve-woven-dress-13762447%3Fsku%3DDR5J0C3588B6",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2001,
+     "price_usd": 37.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/floral-short-sleeve-woven-dress-13762447?sku=DR5J0C3588B6"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-288073999",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/30/b70b7522ed73e85ff8c9399fd4bcf3db.png",
+   "last_checked": "2026-12-21",
+   "name": "بلوزة V Neck Long Sleeve Floral Regular Loose Blouse For Women — نوراكورا",
+   "spec": "بلوزة • أكمام طويلة • رقبة V • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fv-neck-long-sleeve-floral-regular-loose-blouse-for-women-17096795%3Fsku%3DBL4U143E1399",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1677,
+     "price_usd": 31.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/v-neck-long-sleeve-floral-regular-loose-blouse-for-women-17096795?sku=BL4U143E1399"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-290722536",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/28/d534336d3665e09c25b1a699c5c19822.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Abstract Stripes Long Sleeve Turtleneck Dress — جست فاشون ناو",
+   "spec": "فستان • أكمام طويلة • رقبة عالية • مخطط",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-abstract-stripes-long-sleeve-turtleneck-dress-daily-casual-maxi-shift-dress-h-line-spring-fall-dress-17241794%3Fsku%3DDRAS7EA2C9A2",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2488,
+     "price_usd": 45.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-abstract-stripes-long-sleeve-turtleneck-dress-daily-casual-maxi-shift-dress-h-line-spring-fall-dress-17241794?sku=DRAS7EA2C9A2"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-282113472",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/27/be667b8207c03c56286e5426631d6688.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان كاجوال Women Floral Short Sleeve Summer Printing Dress — جست فاشون ناو",
+   "spec": "فستان كاجوال • أكمام قصيرة • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-short-sleeve-summer-printing-dress-crew-neck-daily-casual-maxi-shift-dress-h-line-dress-16754219%3Fsku%3DDR4R72B2BDD6",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1947,
+     "price_usd": 35.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-short-sleeve-summer-printing-dress-crew-neck-daily-casual-maxi-shift-dress-h-line-dress-16754219?sku=DR4R72B2BDD6"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-276811406",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-07/23/67c73ce0c3ff1091448305fc93a48bd9.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان ماكسي Women Geometric Crew Neck Long Sleeve Comfy — نوراكورا",
+   "spec": "فستان ماكسي • أكمام طويلة • رقبة دائرية • هندسي",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-geometric-crew-neck-long-sleeve-comfy-casual-buckle-maxi-dress-16401748%3Fsku%3DDR7N2E9189A8",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2326,
+     "price_usd": 43.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-geometric-crew-neck-long-sleeve-comfy-casual-buckle-maxi-dress-16401748?sku=DR7N2E9189A8"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-242542158",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2022-05-19/2bc2673789dc6b0101b9787246fe2bae.jpg",
+   "last_checked": "2026-12-21",
+   "name": "فستان ماكسي Women's A Line Dress Maxi Dress blue Short Sleeve — نوراكورا",
+   "spec": "فستان ماكسي • أكمام قصيرة • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Ffloral-short-sleeve-woven-dress-13555049%3Fsku%3DDR5J0C3588B6",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2001,
+     "price_usd": 37.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/floral-short-sleeve-woven-dress-13555049?sku=DR5J0C3588B6"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-277487550",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-08/16/0cd79fda46e49a63dcbddd062e0f95dc.png",
+   "last_checked": "2026-12-21",
+   "name": "طقم Women Abstract Hoodie Long Sleeve Comfy Casual Coat With — نوراكورا",
+   "spec": "طقم • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-abstract-hoodie-long-sleeve-comfy-casual-coat-with-pants-two-piece-set-16440859%3Fsku%3DTW8G1B204070",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 3083,
+     "price_usd": 57.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-abstract-hoodie-long-sleeve-comfy-casual-coat-with-pants-two-piece-set-16440859?sku=TW8G1B204070"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-277488563",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-09/09/86d0f82e5870ecda5b7b0cc542d01f70.jpg",
+   "last_checked": "2026-12-21",
+   "name": "طقم Women Plaid Hoodie Long Sleeve Comfy Casual Coat With — نوراكورا",
+   "spec": "طقم • أكمام طويلة • كاروهات",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-plaid-hoodie-long-sleeve-comfy-casual-coat-with-pants-two-piece-set-16440964%3Fsku%3DTW8GF4061667",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 3083,
+     "price_usd": 57.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-plaid-hoodie-long-sleeve-comfy-casual-coat-with-pants-two-piece-set-16440964?sku=TW8GF4061667"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-282022650",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/24/3a1e1b9bd812768a4f8620e6ad56e60d.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان كاجوال Women Floral Short Sleeve Summer Printing Dress (موديل 022650) — جست فاشون ناو",
+   "spec": "فستان كاجوال • أكمام قصيرة • رقبة V • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-short-sleeve-summer-printing-dress-v-neck-daily-casual-maxi-a-line-dress-16748233%3Fsku%3DDR4O214366A0",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2434,
+     "price_usd": 44.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-short-sleeve-summer-printing-dress-v-neck-daily-casual-maxi-a-line-dress-16748233?sku=DR4O214366A0"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-266430487",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-06/07/1007ee818e6b115bb7cf2ca421cb4efe.png",
+   "last_checked": "2026-12-21",
+   "name": "بنطلون Cotton Casual Plain Paperbag Waist Wide Leg Pants — نوراكورا",
+   "spec": "بنطلون • سادة • قطن • واسع من تحت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcotton-casual-plain-paperbag-waist-wide-leg-pants-15575317%3Fsku%3DPA5O7846876A",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1839,
+     "price_usd": 34.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/cotton-casual-plain-paperbag-waist-wide-leg-pants-15575317?sku=PA5O7846876A"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-281337734",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-02/28/256ddbe5e7d010f820d75764560dcbe0.png",
+   "last_checked": "2026-12-21",
+   "name": "طقم Women Floral Printing Two-Piece Set Daily Three Quarter — جست فاشون ناو",
+   "spec": "طقم • مشجر • مطبوع",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-s-floral-printing-two-piece-set-daily-three-quarter-sleeve-casual-spring-fall-coat-with-skirt-matching-set-16689625%3Fsku%3DTW2S2AC559B3",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2325,
+     "price_usd": 42.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-s-floral-printing-two-piece-set-daily-three-quarter-sleeve-casual-spring-fall-coat-with-skirt-matching-set-16689625?sku=TW2S2AC559B3"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-280719926",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-01/14/d2d6c8c0dd530fc4723d0f4da778b2a9.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Ethnic Crew Neck Long Sleeve Comfy Vintage Maxi — نوراكورا",
+   "spec": "فستان • أكمام طويلة • رقبة دائرية • ماكسي",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-ethnic-crew-neck-long-sleeve-comfy-vintage-maxi-dress-16637800%3Fsku%3DDR1EE7B90533",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2218,
+     "price_usd": 41.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-ethnic-crew-neck-long-sleeve-comfy-vintage-maxi-dress-16637800?sku=DR1EE7B90533"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-281798897",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/29/52c346abefab3fe5d416a3be4401cf3a.jpg",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Floral Crew Neck Three Quarter Sleeve Comfy — نوراكورا",
+   "spec": "فستان • رقبة دائرية • مشجر • مطبوع",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-crew-neck-three-quarter-sleeve-comfy-casual-printing-dress-with-coat-two-piece-set-16731611%3Fsku%3DTW2S22C95B82",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2434,
+     "price_usd": 45.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-floral-crew-neck-three-quarter-sleeve-comfy-casual-printing-dress-with-coat-two-piece-set-16731611?sku=TW2S22C95B82"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-265288669",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2022-04-29/beae21d9fc9a84bdc9f25c7ef4060ad9.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان ميدي Cotton Blends Floral Loose Short Sleeve Woven Dress — نوراكورا",
+   "spec": "فستان ميدي • أكمام قصيرة • مشجر • قطن",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-summer-casual-floral-pattern-midi-pullover-short-sleeve-loose-regular-nl-dresses-15452725%3Fsku%3DDR5D805ADCDD",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2434,
+     "price_usd": 45.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-summer-casual-floral-pattern-midi-pullover-short-sleeve-loose-regular-nl-dresses-15452725?sku=DR5D805ADCDD"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-288707735",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/01/13bc14010e471807b680f375ef452626.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بلوزة Crew Neck Long Sleeve Floral Regular Micro-Elasticity — نوراكورا",
+   "spec": "بلوزة • أكمام طويلة • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcrew-neck-long-sleeve-floral-regular-micro-elasticity-loose-blouse-for-women-17134862%3Fsku%3DBL7178667FEF",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1731,
+     "price_usd": 32.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/crew-neck-long-sleeve-floral-regular-micro-elasticity-loose-blouse-for-women-17134862?sku=BL7178667FEF"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-281442864",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-03/07/eb841675cfdfd1e60c5de958d249f500.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Floral V Neck Short Sleeve Comfy Casual Printing — نوراكورا",
+   "spec": "فستان • أكمام قصيرة • رقبة V • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-v-neck-short-sleeve-comfy-casual-printing-maxi-dress-16700779%3Fsku%3DDR3748B17F86",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1839,
+     "price_usd": 34.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-floral-v-neck-short-sleeve-comfy-casual-printing-maxi-dress-16700779?sku=DR3748B17F86"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-267670428",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-06/29/4be315026c411f5a884e6a1ced40b5f1.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بلوزة Women Summer Shirt V Neck Short Sleeve Floral Regular — نوراكورا",
+   "spec": "بلوزة • أكمام قصيرة • رقبة V • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fv-neck-short-sleeve-floral-regular-loose-shirt-for-women-2023-15698166%3Fsku%3DSH6T5D8F2662",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1677,
+     "price_usd": 31.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/v-neck-short-sleeve-floral-regular-loose-shirt-for-women-2023-15698166?sku=SH6T5D8F2662"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-287472327",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/01/035ed01fe00d05a86dbc1e946170427b.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان كاجوال Women Floral Short Sleeve Crew Neck Printing — جست فاشون ناو",
+   "spec": "فستان كاجوال • أكمام قصيرة • رقبة دائرية • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-short-sleeve-crew-neck-printing-dress-daily-casual-maxi-shift-dress-h-line-summer-dress-17062065%3Fsku%3DDR41ACD921FD",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2109,
+     "price_usd": 38.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-short-sleeve-crew-neck-printing-dress-daily-casual-maxi-shift-dress-h-line-summer-dress-17062065?sku=DR41ACD921FD"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-276890308",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-07/25/c01052ca5a77a2ce29ac0ea6b8743bce.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بلوزة Long Sleeve Floral Regular Loose Blouse For Women — نوراكورا",
+   "spec": "بلوزة • أكمام طويلة • مشجر • واسع",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Flong-sleeve-floral-regular-loose-blouse-for-women-16405877%3Fsku%3DSH7P71257996",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1677,
+     "price_usd": 31.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/long-sleeve-floral-regular-loose-blouse-for-women-16405877?sku=SH7P71257996"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-277316909",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-08/09/43e31ae4069748678a86c299873eff09.png",
+   "last_checked": "2026-12-21",
+   "name": "بلوزة V Neck Long Sleeve Floral Lace Regular Loose Blouse For — نوراكورا",
+   "spec": "بلوزة • أكمام طويلة • رقبة V • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fv-neck-long-sleeve-floral-lace-regular-loose-blouse-for-women-16429471%3Fsku%3DBL8994FC24A8",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1839,
+     "price_usd": 34.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/v-neck-long-sleeve-floral-lace-regular-loose-blouse-for-women-16429471?sku=BL8994FC24A8"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-277139577",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-08/02/269f63cf68b3f5745e0c914c12aa1d44.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بلوزة Long Sleeve Floral Regular Micro-Elasticity Loose Mock — نوراكورا",
+   "spec": "بلوزة • أكمام طويلة • مشجر • واسع",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Flong-sleeve-floral-regular-micro-elasticity-loose-mock-two-piece-blouse-for-women-16420277%3Fsku%3DBL82F3F0E33C",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1460,
+     "price_usd": 27.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/long-sleeve-floral-regular-micro-elasticity-loose-mock-two-piece-blouse-for-women-16420277?sku=BL82F3F0E33C"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-273204380",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-03/05/cba7ad24a4ca4c7bf6c2f71c48087dab.png",
+   "last_checked": "2026-12-21",
+   "name": "بلوزة Shirt Collar Short Sleeve Floral Regular Loose Blouse — نوراكورا",
+   "spec": "بلوزة • أكمام قصيرة • بياقة • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fshirt-collar-short-sleeve-floral-regular-loose-blouse-for-women-16218803%3Fsku%3DBL35E264D5DB",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2110,
+     "price_usd": 39.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/shirt-collar-short-sleeve-floral-regular-loose-blouse-for-women-16218803?sku=BL35E264D5DB"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-282372512",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/21/9c5313991b0a9947a81dfcde1aa82ffe.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان كاجوال Women Floral Short Sleeve Summer Printing Dress (موديل 372512) — جست فاشون ناو",
+   "spec": "فستان كاجوال • أكمام قصيرة • رقبة V • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-short-sleeve-summer-printing-dress-v-neck-daily-casual-maxi-x-line-dress-16772517%3Fsku%3DDR5L9173CABB",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1839,
+     "price_usd": 33.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-short-sleeve-summer-printing-dress-v-neck-daily-casual-maxi-x-line-dress-16772517?sku=DR5L9173CABB"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-289106468",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/23/30a1c38aa423fff0f2f8f12440ad6d63.png",
+   "last_checked": "2026-12-21",
+   "name": "فستان Women Abstract Plaid Half Sleeve Crew Neck Dress Daily — جست فاشون ناو",
+   "spec": "فستان • أكمام نصف • رقبة دائرية • كاروهات",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-abstract-plaid-half-sleeve-crew-neck-dress-daily-casual-maxi-t-shirt-dress-a-line-summer-dress-17155127%3Fsku%3DDR7N75ABFE93",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1947,
+     "price_usd": 35.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-abstract-plaid-half-sleeve-crew-neck-dress-daily-casual-maxi-t-shirt-dress-a-line-summer-dress-17155127?sku=DR7N75ABFE93"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-266197272",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-06/15/b1c363e65d09b3aa1103a2d8e0a9a1e1.jpg",
+   "last_checked": "2026-12-21",
+   "name": "قميص Women's Cotton Shirt Spring Loose Plain Shirt Collar — نوراكورا",
+   "spec": "قميص • بياقة • سادة • قطن",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Floose-plain-shirt-collar-casual-blouse-15552555%3Fsku%3DBL6F2F016145",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/loose-plain-shirt-collar-casual-blouse-15552555?sku=BL6F2F016145"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-276988435",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-07/29/cbec09ad9669db805cbdc020a53f8a2f.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بلوزة Notched Long Sleeve Floral Regular Loose Blouse For — نوراكورا",
+   "spec": "بلوزة • أكمام طويلة • مشجر • واسع",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fnotched-long-sleeve-floral-regular-loose-blouse-for-women-16411412%3Fsku%3DBL7TF321B928",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/notched-long-sleeve-floral-regular-loose-blouse-for-women-16411412?sku=BL7TF321B928"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-275202899",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-04/19/f88c827bc39a467b930326d6bf10366b.jpg",
+   "last_checked": "2026-12-21",
+   "name": "قميص Shirt Collar Short Sleeve Floral Lace Regular Loose — نوراكورا",
+   "spec": "قميص • أكمام قصيرة • بياقة • مشجر",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fshirt-collar-short-sleeve-floral-lace-regular-loose-blouse-for-women-16267917%3Fsku%3DBL4I512915D6",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1893,
+     "price_usd": 35.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/shirt-collar-short-sleeve-floral-lace-regular-loose-blouse-for-women-16267917?sku=BL4I512915D6"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "bags",
+   "drop": false,
+   "id": "stylewe-288716147",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-06/24/13f86d64f6f28ee255b59056a64e6bcb.png",
+   "last_checked": "2026-12-21",
+   "name": "كلاتش Urban Clutch Bag — ستايلوي",
+   "spec": "كلاتش",
+   "retailers": [
+    {
+     "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Furban-clutch-bag-17135078%3Fsku%3DCL6O9F358392",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1569,
+     "price_usd": 29.0,
+     "stale": false,
+     "store": "stylewe",
+     "url": "https://www.stylewe.com/products/urban-clutch-bag-17135078?sku=CL6O9F358392"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-275086470",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-04/08/33cb6118e7c0185855dc7677f1a6ecd7.jpg",
+   "last_checked": "2026-12-21",
+   "name": "صندل Women's Leisure Sandals Casual Bowknot Hollow out Comfy — نوراكورا",
+   "spec": "صندل • كعب",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-bowknot-hollow-out-comfy-wedge-heel-slide-sandals-15555943%3Fsku%3DSL6FD8F2AC0F",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1785,
+     "price_usd": 33.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-bowknot-hollow-out-comfy-wedge-heel-slide-sandals-15555943?sku=SL6FD8F2AC0F"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "justfashionnow-268090286",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-07/17/9d0b9e27334d4c5dd815a54a1d1b46e6.jpg",
+   "last_checked": "2026-12-21",
+   "name": "حذاء فلات Women's Breathable Mesh Fabric Flat Shoes — جست فاشون ناو",
+   "spec": "حذاء فلات • تريكو • فلات",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-casual-plain-all-season-non-slip-flat-heel-round-toe-fabric-standard-slip-on-deep-mouth-single-shoes-14883494%3Fsku%3DDE29696051A7",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1731,
+     "price_usd": 32.0,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-casual-plain-all-season-non-slip-flat-heel-round-toe-fabric-standard-slip-on-deep-mouth-single-shoes-14883494?sku=DE29696051A7"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-275424189",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-03/14/c8685d8af9d7a5b6cc8199f502087257.jpg",
+   "last_checked": "2026-12-21",
+   "name": "حذاء Casual Plain Slip On Low Heel Slide Sandals — نوراكورا",
+   "spec": "حذاء • سادة • كعب",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-plain-slip-on-low-heel-slide-sandals-16279764%3Fsku%3DSL3EF13BCB8A",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1569,
+     "price_usd": 29.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-plain-slip-on-low-heel-slide-sandals-16279764?sku=SL3EF13BCB8A"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-282353305",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/19/6fe67f832e61d458bce27c250689b606.png",
+   "last_checked": "2026-12-21",
+   "name": "شبشب Vintage Color Block Breathable Slip On Flat Heel Slide — نوراكورا",
+   "spec": "شبشب • فلات • كعب",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-color-block-breathable-slip-on-flat-heel-slide-sandals-split-joint-16771391%3Fsku%3DSL5JE93A398D",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1406,
+     "price_usd": 26.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-color-block-breathable-slip-on-flat-heel-slide-sandals-split-joint-16771391?sku=SL5JE93A398D"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-222863783",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/prod/images/2023-04-25/eeda2c96675adbaf8545fa11a5df2771.jpg",
+   "last_checked": "2026-12-21",
+   "name": "صندل Women's Lace Romantic Flower Decorative Summer Wedding — نوراكورا",
+   "spec": "صندل • دانتيل",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-s-romantic-white-flower-decorative-wedding-sandals%3Fsku%3DSA1KEA9C5822",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1406,
+     "price_usd": 26.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-s-romantic-white-flower-decorative-wedding-sandals?sku=SA1KEA9C5822"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-263456451",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/prod/images/2023-06-06/b6c35b7a92b13492a91f3038c0a220ef.jpg",
+   "last_checked": "2026-12-21",
+   "name": "صندل Soft Comfortable Fashion Party Rhinestone Flip Sandals — نوراكورا",
+   "spec": "صندل",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-plain-summer-vacation-wearable-flat-heel-pu-pu-best-sell-slip-on-sandals-15238743%3Fsku%3DSA4C3405E1DD",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2001,
+     "price_usd": 37.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-plain-summer-vacation-wearable-flat-heel-pu-pu-best-sell-slip-on-sandals-15238743?sku=SA4C3405E1DD"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-215812294",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2022-01-11/a195aa547f26345f5943b0ae4abf983a.jpg",
+   "last_checked": "2026-12-21",
+   "name": "شبشب Resort Hemp Rope Sole Wedge Sandals — نوراكورا",
+   "spec": "شبشب",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fresort-hemp-rope-sole-wedge-sandals%3Fsku%3DSL1BE04C797F",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1406,
+     "price_usd": 26.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/resort-hemp-rope-sole-wedge-sandals?sku=SL1BE04C797F"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-282237041",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/16/5680fbf85820bb677ff25759207e6f8d.jpg",
+   "last_checked": "2026-12-21",
+   "name": "صندل Vintage Geometric Slip On Flat Heel Thong Sandals — نوراكورا",
+   "spec": "صندل • هندسي • فلات • كعب",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-geometric-slip-on-flat-heel-thong-sandals-16762975%3Fsku%3DGL4GAA18645A",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-geometric-slip-on-flat-heel-thong-sandals-16762975?sku=GL4GAA18645A"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-263912293",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-07/18/d9c3934b8b07b36559d4a310cc80acc1.jpg",
+   "last_checked": "2026-12-21",
+   "name": "صندل Denim Blue Straps Comfy Slide Sandals — نوراكورا",
+   "spec": "صندل • دنيم",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-casual-plain-summer-daily-flat-heel-denim-fabric-slip-on-tpr-slide-sandals-15297092%3Fsku%3DSL4PEE76BE65",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1947,
+     "price_usd": 36.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-casual-plain-summer-daily-flat-heel-denim-fabric-slip-on-tpr-slide-sandals-15297092?sku=SL4PEE76BE65"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-286385988",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-01/16/00ee2ab0bdf8e726e7e37f277d4f046b.png",
+   "last_checked": "2026-12-21",
+   "name": "صندل Elegant Plain Slip On Flat Heel Slide Sandals — نوراكورا",
+   "spec": "صندل • سادة • فلات • كعب",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Felegant-plain-slip-on-flat-heel-slide-sandals-16991278%3Fsku%3DSL1GDE38925B",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1190,
+     "price_usd": 22.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/elegant-plain-slip-on-flat-heel-slide-sandals-16991278?sku=SL1GDE38925B"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-275678514",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-04/12/ca5d359a2c3a66ae96782c7270431c39.jpg",
+   "last_checked": "2026-12-21",
+   "name": "صندل Elegant Plain Slip On Low Heel Wedge Sandals — نوراكورا",
+   "spec": "صندل • سادة • كعب",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Felegant-plain-slip-on-low-heel-wedge-sandals-16309898%3Fsku%3DST440D2A7415",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/elegant-plain-slip-on-low-heel-wedge-sandals-16309898?sku=ST440D2A7415"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-262364890",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-03/13/64bcde24972ba8f739b2b66c8e201264.jpg",
+   "last_checked": "2026-12-21",
+   "name": "صندل Rivet Hook and Loop Wedge Heel Sandals — نوراكورا",
+   "spec": "صندل • كعب",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-plain-summer-hook-and-loop-daily-open-top-standard-pu-rubber-wedge-sandals-for-women-15115072%3Fsku%3DWE3D65D4712E",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-plain-summer-hook-and-loop-daily-open-top-standard-pu-rubber-wedge-sandals-for-women-15115072?sku=WE3D65D4712E"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-282905111",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/18/f0e29ebc22d922f92cbb944ae44ecb82.jpg",
+   "last_checked": "2026-12-21",
+   "name": "صندل Vintage Plain Adjustable Buckle Block Heel Peep-toe — نوراكورا",
+   "spec": "صندل • سادة • كعب",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-plain-adjustable-buckle-block-heel-peep-toe-sandals-16799093%3Fsku%3DSA6I32387928",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-plain-adjustable-buckle-block-heel-peep-toe-sandals-16799093?sku=SA6I32387928"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-282714569",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/07/f909a97bd78760a39655c4bdcf5e146e.jpg",
+   "last_checked": "2026-12-21",
+   "name": "صندل Vintage Plain Zipper Low Heel Slide Sandals — نوراكورا",
+   "spec": "صندل • سادة • بسوستة • كعب",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-plain-zipper-low-heel-slide-sandals-16787830%3Fsku%3DSA67F9DB8126",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1190,
+     "price_usd": 22.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-plain-zipper-low-heel-slide-sandals-16787830?sku=SA67F9DB8126"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-282087459",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/17/df7ce513d7708b699779488d4302f547.png",
+   "last_checked": "2026-12-21",
+   "name": "شبشب Ladies Spot Flip Flops Pu Shoes Metal Buckle Sandals — نوراكورا",
+   "spec": "شبشب • فلات",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fladies-spot-flip-flops-pu-shoes-metal-buckle-sandals-hardware-buckle-summer-flat-slippers-16752798%3Fsku%3DFL4P7B41F0BE",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1352,
+     "price_usd": 25.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/ladies-spot-flip-flops-pu-shoes-metal-buckle-sandals-hardware-buckle-summer-flat-slippers-16752798?sku=FL4P7B41F0BE"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-261343222",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-03/01/0d13f5a07c26ef20a4464909655a34a7.jpg",
+   "last_checked": "2026-12-21",
+   "name": "صندل Applique Beaded Decor Comfy Sole Vacation Thong Sandals — نوراكورا",
+   "spec": "صندل",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-summer-vacation-daily-flip-flops-pu-slip-on-polyurethane-best-sell-sandals-15005394%3Fsku%3DSA319ADD4736",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1569,
+     "price_usd": 29.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-floral-summer-vacation-daily-flip-flops-pu-slip-on-polyurethane-best-sell-sandals-15005394?sku=SA319ADD4736"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-263842063",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-07/18/f593793f2fba8a55fdc9b582785c2b14.jpg",
+   "last_checked": "2026-12-21",
+   "name": "صندل Blue Denim Stitching Design Flat Sandals — نوراكورا",
+   "spec": "صندل • دنيم • فلات",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-plain-summer-non-slip-flat-heel-round-toe-denim-fabric-slip-on-slide-sandals-for-women-15289217%3Fsku%3DSL4O3BED315C",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1569,
+     "price_usd": 29.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-plain-summer-non-slip-flat-heel-round-toe-denim-fabric-slip-on-slide-sandals-for-women-15289217?sku=SL4O3BED315C"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-282877522",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/30/3684b36f9d9f602b8a5a499e00fd8047.png",
+   "last_checked": "2026-12-21",
+   "name": "صندل Vintage Color Block Breathable Adjustable Buckle Flat — نوراكورا",
+   "spec": "صندل • فلات • كعب",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-color-block-breathable-adjustable-buckle-flat-heel-thong-sandals-metal-16797823%3Fsku%3DGL4U8057722B",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1244,
+     "price_usd": 23.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-color-block-breathable-adjustable-buckle-flat-heel-thong-sandals-metal-16797823?sku=GL4U8057722B"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-282174438",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/30/32a506a4a916cbae63085301b78de851.jpg",
+   "last_checked": "2026-12-21",
+   "name": "صندل Vintage Geometric Breathable Slip On Flat Heel Thong — نوراكورا",
+   "spec": "صندل • هندسي • فلات • كعب",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-geometric-breathable-slip-on-flat-heel-thong-sandals-glitter-16758021%3Fsku%3DGL4U819C3640",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2110,
+     "price_usd": 39.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-geometric-breathable-slip-on-flat-heel-thong-sandals-glitter-16758021?sku=GL4U819C3640"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-282799172",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/12/5351655aa1ff6aa740cb1715e55e0213.png",
+   "last_checked": "2026-12-21",
+   "name": "شبشب New large size slippers, retro stitching, non-slip round — نوراكورا",
+   "spec": "شبشب • فلات • كعب",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fnew-large-size-slippers-retro-stitching-non-slip-round-toe-wedge-heel-comfortable-flat-sandals-for-women-16748084%3Fsku%3DOX4GE922226F",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1190,
+     "price_usd": 22.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/new-large-size-slippers-retro-stitching-non-slip-round-toe-wedge-heel-comfortable-flat-sandals-for-women-16748084?sku=OX4GE922226F"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
   }
  ]
 }
