@@ -3032,8 +3032,9 @@ export default {
       // environment every 30 min into KV 'noonwarm:<query>'; when live
       // Noon returns nothing, serve that (max 4.5h old, flagged cached with
       // its fetch time) instead of zero Noon cards. Exact query first,
-      // then the longest warmed query whose tokens are a subset of (or
-      // superset containing) the visitor query.
+      // then the warmed query that contains every token the visitor typed.
+      // Never the other direction: a broader entry is not an answer to a
+      // narrower question (see the guard below).
       let noonCache = null;
       if (!noonResults.length && env.PUSH_SUBS) {
         try {
@@ -3057,9 +3058,15 @@ export default {
                    the shopper types «تلاجة», and the two must still meet. */
                 const wq = normArW(k.name.slice('noonwarm:'.length));
                 const wTokens = wq.split(' ');
-                const subset = wTokens.every((t) => qTokens.has(t));
+                /* GUARD (2026-12-21): only a neighbour that contains every
+                   token the visitor typed may stand in for the query. The old
+                   subset direction mapped «honor 500» onto «honor» and served
+                   other models as if they were the answer to the model the
+                   shopper asked for. A narrower question with no entry of its
+                   own now returns nothing from Noon, which is honest, instead
+                   of the brand's other products. */
                 const superset = [...qTokens].every((t) => wTokens.includes(t));
-                const score = subset ? wTokens.length * 2 : (superset ? wTokens.length : 0);
+                const score = superset ? wTokens.length : 0;
                 if (score > bestScore) { bestScore = score; bestKey = k.name; }
               }
               if (bestKey) entry = await env.PUSH_SUBS.get(bestKey, 'json');
