@@ -859,5 +859,47 @@
   "price": 9570,
   "read_at": "2026-12-21T09:26:00+02:00",
   "url": "https://www.noon.com/egypt-en/redmi-a7-pro-dual-sim-sunset-orange-4gb-ram-128gb-4g-middle-east-version/N70371829V/p/?o=cca316ab5463d39d"
+ },
+ {
+  "productId": "honor-t10-4g-4gb-64gb-silver",
+  "store": "jumia",
+  "price": 6966,
+  "read_at": "2026-12-21T09:35:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/honor-t10-ai-translator-phone-64gb-4gb-4g-dual-sim-silver-135133927.html"
+ },
+ {
+  "productId": "honor-t10-4g-4gb-64gb-silver",
+  "store": "noon",
+  "price": 7015,
+  "read_at": "2026-12-21T09:35:00+02:00",
+  "url": "https://www.noon.com/egypt-en/choice-t10-4g-dual-sim-silver-4gb-ram-64gb-middle-east-version/N70407683V/p/?o=dc239241066b6e8e"
+ },
+ {
+  "productId": "infinix-smart-10-4g-4gb-128gb-twilight-gold",
+  "store": "jumia",
+  "price": 8900,
+  "read_at": "2026-12-21T09:35:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/infinix-smart-10-dual-sim-4g-128gb4gb-mobile-phone-twilight-gold-134038827.html"
+ },
+ {
+  "productId": "xiaomi-redmi-note-17-5g-8gb-256gb-sky-teal",
+  "store": "noon",
+  "price": 17740,
+  "read_at": "2026-12-21T09:35:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-17-note-dual-sim-sky-teal-8gb-ram-256gb-5g-middle-east-version/N72965092V/p/?o=db10fd6b5e80674b"
+ },
+ {
+  "productId": "samsung-galaxy-s26-ultra-5g-12gb-256gb-white",
+  "store": "jumia",
+  "price": 73555,
+  "read_at": "2026-12-21T09:35:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/galaxy-s26-ultra-dual-sim-5g-12gb-256gb-white-samsung-mpg3967933.html"
+ },
+ {
+  "productId": "samsung-galaxy-s26-ultra-5g-12gb-256gb-white",
+  "store": "noon",
+  "price": 72699,
+  "read_at": "2026-12-21T09:35:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-s26-ultra-dual-sim-white-12gb-ram-256gb-5g-middle-east-version/N70283857V/p/?o=cee26c731e93ac3e"
  }
 ]
