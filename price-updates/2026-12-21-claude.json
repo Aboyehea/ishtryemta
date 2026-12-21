@@ -1503,5 +1503,26 @@
   "price": 8650,
   "read_at": "2026-12-21T17:49:00+02:00",
   "url": "https://www.noon.com/egypt-en/smart-20-dual-sim-sunlike-orange-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70357052V/p/"
+ },
+ {
+  "productId": "infinix-hot-70-4g-8gb-128gb-black",
+  "store": "noon",
+  "price": 9599,
+  "read_at": "2026-12-21T17:57:00+02:00",
+  "url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-night-pulse-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70379182V/p/"
+ },
+ {
+  "productId": "infinix-hot-70-4g-8gb-128gb-silver",
+  "store": "noon",
+  "price": 9599,
+  "read_at": "2026-12-21T17:57:00+02:00",
+  "url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-silver-dancer-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70379184V/p/"
+ },
+ {
+  "productId": "infinix-hot-70-4g-12gb-128gb-silver",
+  "store": "noon",
+  "price": 11199,
+  "read_at": "2026-12-21T17:57:00+02:00",
+  "url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-silver-dancer-12gb-6-6-ram-128gb-4g-lte-middle-east-version/N70380850V/p/"
  }
 ]
