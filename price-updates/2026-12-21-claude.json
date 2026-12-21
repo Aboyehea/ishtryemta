@@ -1384,5 +1384,19 @@
   "price": 9192,
   "read_at": "2026-12-21T16:47:00+02:00",
   "url": "https://www.noon.com/egypt-en/redmi-a7-pro-dual-sim-black-4gb-ram-128gb-4g-middle-east-version/N70371745V/p/"
+ },
+ {
+  "productId": "redmi-17-4g-4gb-256gb-black",
+  "store": "noon",
+  "price": 11595,
+  "read_at": "2026-12-21T16:54:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-black-4gb-ram-256gb-4g-with-free-xiaomi-power-bank-lite-10-000-mah-22-5w-fast-charging-color-of-gift-may-vary/N70431086V/p/"
+ },
+ {
+  "productId": "redmi-17-4g-6gb-256gb-black",
+  "store": "noon",
+  "price": 12599,
+  "read_at": "2026-12-21T16:53:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-black-6gb-ram-256gb-4g-middle-east-version/N70431090V/p/"
  }
 ]
