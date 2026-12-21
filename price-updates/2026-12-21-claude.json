@@ -1524,5 +1524,19 @@
   "price": 11199,
   "read_at": "2026-12-21T17:57:00+02:00",
   "url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-silver-dancer-12gb-6-6-ram-128gb-4g-lte-middle-east-version/N70380850V/p/"
+ },
+ {
+  "productId": "honor-play-20a-4g-4gb-64gb-blue",
+  "store": "noon",
+  "price": 7890,
+  "read_at": "2026-12-21T18:06:00+02:00",
+  "url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-64gb-light-blue-middle-east-version/N70407562V/p/"
+ },
+ {
+  "productId": "honor-x5c-plus-4g-4gb-128gb-cyan",
+  "store": "noon",
+  "price": 8666,
+  "read_at": "2026-12-21T18:06:00+02:00",
+  "url": "https://www.noon.com/egypt-en/x5c-plus-4g-dual-sim-4gb-ram-128gb-ocean-cyan-middle-east-version/N70221571V/p/"
  }
 ]
