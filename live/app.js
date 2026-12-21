@@ -284,6 +284,7 @@
       var cmpOnly = compareMatches(state.lastQuery);
       if (cmpOnly.length) {
         empty.hidden = true;
+        shipNote([]);
         status.innerHTML = '<b>' + cmpOnly.length + '</b> مقارنة بين محلات';
         box.innerHTML = '<div class="ghead">نفس المنتج في أكتر من محل — الأرخص الأول</div>' + cmpOnly.map(compareCard).join('');
         return;
@@ -291,6 +292,7 @@
       box.innerHTML = '';
       status.textContent = '';
       empty.hidden = false;
+      shipNote([]);
       empty.innerHTML = '<div class="empty"><p><b>مفيش نتائج للبحث ده.</b></p>' +
         '<p>جرّب كلمة أوسع (فستان، هودي، بنطلون) أو اختار قسم من فوق.</p>' +
         '<div class="sugg">' + ['فستان', 'هودي', 'بنطلون جينز', 'كوتشي', 'شنطة', 'بلوزة']
@@ -299,6 +301,7 @@
       return;
     }
     empty.hidden = true;
+    shipNote(list);
     var cmp = compareMatches(state.lastQuery);
     var head = cmp.length
       ? '<div class="ghead">نفس المنتج في أكتر من محل — الأرخص الأول</div>' + cmp.map(compareCard).join('')
@@ -314,6 +317,18 @@
         if (card) card.remove();
       });
     });
+  }
+
+  /* The shipping and conversion facts belong to the stores we measured them
+     in: the three dollar-priced fashion feeds. A phone from Jumia or Noon must
+     never sit under a banner saying "about $30 shipping, 25-35 days", so the
+     banner appears only when the results actually come from those stores. */
+  function shipNote(list) {
+    var el = document.getElementById('shipNote');
+    if (!el) return;
+    var measured = {};
+    (state.meta.stores || []).forEach(function (s) { measured[s.label] = 1; });
+    el.hidden = !list.some(function (p) { return measured[p.store]; });
   }
 
   function setUrl(q) {
@@ -473,6 +488,7 @@
     if (!query || query.trim().length < 2) {
       document.getElementById('results').innerHTML = '';
       empty.hidden = true;
+      shipNote([]);
       status.textContent = 'اكتب كلمة واحدة على الأقل، أو اختار قسم من فوق.';
       return;
     }
