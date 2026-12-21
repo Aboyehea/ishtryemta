@@ -1191,6 +1191,53 @@ def js_cats(data):
             cats.append({"id": c["id"], "label": c["label"]})
     return cats, counts
 
+def site_ld():
+    """WebSite + Organization for the homepage.
+
+    Google takes the site name it prints above a result from the WebSite
+    entity, and ties a brand query to the home page through it. alternateName
+    carries both spellings of the name (with and without hamza) plus the
+    «موقع» form people search with; logo is the 512px icon of the favicon set
+    and sameAs lists only accounts the brand actually runs.
+    """
+    return {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": SITE + "#website",
+                "url": SITE,
+                "name": "اشتري إمتى",
+                "alternateName": ["اشتري امتى", "موقع اشتري امتى",
+                                  "موقع اشتري إمتى", "ishtryemta"],
+                "inLanguage": "ar-EG",
+                "publisher": {"@id": SITE + "#organization"},
+            },
+            {
+                "@type": "Organization",
+                "@id": SITE + "#organization",
+                "name": "اشتري إمتى",
+                "alternateName": ["اشتري امتى", "ishtryemta"],
+                "url": SITE,
+                "email": "contact@ishtryemta.com",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": SITE + "icon-512.png",
+                    "width": 512,
+                    "height": 512,
+                },
+                "sameAs": [
+                    "https://www.facebook.com/ishtryemta",
+                    "https://www.instagram.com/ishtryemta/",
+                    "https://www.tiktok.com/@ishtryemta",
+                    "https://www.threads.net/@ishtryemta",
+                    "https://github.com/Aboyehea/ishtryemta",
+                ],
+            },
+        ],
+    }
+
+
 def json_ld(products):
     """Homepage ItemList. Google read every item here as an invalid merchant
     listing because the Product carried no image (2026-12-19: 776 of 805 items,
@@ -1273,7 +1320,11 @@ CATEGORY_TEMPLATE = """<!doctype html>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png" />
+<link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+<link rel="icon" type="image/svg+xml" href="/icon.svg" />
 <link rel="manifest" href="/manifest.json" />
 <meta name="theme-color" content="#0a2540" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -2706,7 +2757,11 @@ HTML_TEMPLATE = """<!doctype html>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png" />
+<link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+<link rel="icon" type="image/svg+xml" href="/icon.svg" />
 <link rel="manifest" href="/manifest.json" />
 <meta name="theme-color" content="#0a2540" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -2735,6 +2790,9 @@ __PRELOAD__
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <script type="application/ld+json">
 __JSONLD__
+</script>
+<script type="application/ld+json">
+__SITEJSONLD__
 </script>
 __GA4__
 __ADSENSE__
@@ -2893,7 +2951,11 @@ PRODUCT_TEMPLATE = """<!doctype html>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png" />
+<link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+<link rel="icon" type="image/svg+xml" href="/icon.svg" />
 <link rel="manifest" href="/manifest.json" />
 <meta name="theme-color" content="#0a2540" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -3126,6 +3188,10 @@ def build_partners_page():
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="robots" content="noindex, nofollow" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <title>الشركاء | اشتري إمتى</title>
 <style>
 body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;background:#f4f6f9;color:#0a2540;margin:0;padding:24px}
@@ -3259,11 +3325,14 @@ def build_partner_view():
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="robots" content="noindex, nofollow" />
-<meta name="theme-color" content="#0a2540" />
-<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png" />
+<link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png" />
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="icon" type="image/svg+xml" href="/icon.svg" />
 <link rel="manifest" href="/manifest.json" />
+<meta name="theme-color" content="#0a2540" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <title>حساب الشريك | اشتري إمتى</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -3836,7 +3905,8 @@ def main():
     desc = (f"اشتري إمتى (اشتري امتى): قارن أسعار كل حاجة في مصر بين {stores_txt} — موبايلات، أجهزة كهربائية، "
             "ملابس، أحذية، ساعات، تجميل، عطور، لابتوبات — واعرف أرخص سعر قبل ما تدفع، "
             "وحكم صريح: اشتري دلوقتي ولا استنى.")
-    kw_parts = ["اشتري إمتى", "مقارنة أسعار", "أرخص سعر في مصر"]
+    kw_parts = ["اشتري إمتى", "اشتري امتى", "موقع اشتري امتى",
+                "مقارنة أسعار", "أرخص سعر في مصر"]
     for c in sorted(data["categories"], key=lambda x: x["sort"]):
         if counts.get(c["id"]):
             kw_parts.append("أسعار " + c["label"] + " في مصر")
@@ -3890,6 +3960,7 @@ def main():
                 .replace("__SITE__", SITE)
                 .replace("__AMAZON_NOTE__", AMAZON_NOTE)
                 .replace("__JSONLD__", json.dumps(json_ld(products), ensure_ascii=False, indent=2))
+                .replace("__SITEJSONLD__", json.dumps(site_ld(), ensure_ascii=False, indent=2))
                 .replace("__GA4__", ga4)
                 .replace("__ADSENSE__", adsense)
                 .replace("__CSS__", CSS)
