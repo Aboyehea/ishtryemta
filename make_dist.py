@@ -45,6 +45,7 @@ ROOT_FILES = [
     "partners.html",
     "partner.html",
     "partners.json",
+    "store_commissions.json",
 ]
 # Every sitemap file (the index plus its core and product chunks).
 ROOT_FILES += sorted(
@@ -52,7 +53,7 @@ ROOT_FILES += sorted(
 )
 ROOT_FILES = sorted(set(ROOT_FILES))
 # Folders copied whole.
-DIRS = ["products", "category"]
+DIRS = ["products", "category", "admin"]
 # Anything with these names must never end up in dist/.
 FORBIDDEN = {
     "build.py",
