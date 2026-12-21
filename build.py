@@ -616,10 +616,15 @@ def product_intro(p, low, low_store_label, drop, cat_txt):
 
     if len(prices) >= 2:
         diff = int(round(prices[-1] - prices[0]))
-        parts.append(_pick(p["id"] + "c", [
-            f"بينه وبين أغلى متجر عندنا فرق {diff:,} جنيه، و{len(prices)} متاجر عندها سعر متتبَّع للمنتج ده.",
-            f"أغلى متجر بيبيعه بـ{fmt_price(prices[-1])} جنيه، يعني فرق {diff:,} جنيه عن أرخص واحد.",
-        ]))
+        if saving_is_real(diff, prices[0]):
+            parts.append(_pick(p["id"] + "c", [
+                f"بينه وبين أغلى متجر عندنا فرق {diff:,} جنيه، و{len(prices)} متاجر عندها سعر متتبَّع للمنتج ده.",
+                f"أغلى متجر بيبيعه بـ{fmt_price(prices[-1])} جنيه، يعني فرق {diff:,} جنيه عن أرخص واحد.",
+            ]))
+        else:
+            parts.append(
+                f"{len(prices)} متاجر عندها سعر متتبَّع للمنتج ده، وأغلاها بـ{fmt_price(prices[-1])} جنيه — "
+                "الأسعار كلها قريبة من بعضها، فاختار على التوصيل أو الضمان مش على فرق السعر.")
     elif len(prices) == 1:
         parts.append("المتجر ده هو الوحيد اللي عندنا منه سعر متتبَّع دلوقتي، فقارن بنفسك قبل ما تدفع.")
 
@@ -692,6 +697,30 @@ def validate(data):
     return errors, warnings
 
 NON_PAYING_STORES = {"raneen", "sharafdg", "carrefour"}
+
+# OWNER RULE 2026-12-21 (evening): a store that pays us nothing on Egyptian
+# orders must never take a click. Noon's affiliate programme covers the UAE and
+# Saudi Arabia only, so a noon click earns zero: its price stays on the page as
+# information, but its name is plain text, never a link.
+NO_PAY_EGYPT = {"noon"}
+
+# OWNER RULE 2026-12-21 (evening): a «وفّر X» claim is only made when the gap
+# is worth acting on. 258 products have two or more fresh tracked prices; with
+# both tests at 100 EGP and 3% of the cheaper price, 108 of those claims stop
+# being made (22% of the set has a gap under 100 EGP, 15% under 1%), and 150
+# keep it. Below the line the page says the truth instead: the stores are
+# about the same price, so pick on delivery or warranty.
+SAVE_MIN_EGP = 100
+SAVE_MIN_PCT = 3.0
+
+
+def saving_is_real(gap, base):
+    """True when a cross-store gap is worth calling a saving."""
+    try:
+        gap = float(gap); base = float(base)
+    except (TypeError, ValueError):
+        return False
+    return base > 0 and gap >= SAVE_MIN_EGP and (gap / base) * 100 >= SAVE_MIN_PCT
 
 # Dollar-priced stores (2026-12-21). Their product feeds carry Admitad
 # campaign links, and the prices are USD: the row stores an EGP figure
@@ -1142,7 +1171,7 @@ def js_products(products, history):
                 if SHOW_AMAZON and f"tag={AMAZON_TAG}" in aff and not r.get("broken") and not r.get("unavailable"):
                     prices.append({
                         "store": STORE_LABELS["amazon"], "price": None,
-                        "url": None, "buy": aff, "amazon": True,
+                        "url": None, "buy": aff, "amazon": True, "pays": True,
                         "stale": bool(r.get("stale")),
                         "inStock": bool(r.get("in_stock", True)),
                         "shipIncl": False, "infoOnly": True,
@@ -1159,6 +1188,7 @@ def js_products(products, history):
                 "price": None if r.get("unavailable") else r.get("price"),
                 "url": None if r.get("unavailable") else r.get("url"),
                 "buy": None if r.get("unavailable") else (buy_url(r) if tracked else None),
+                "pays": r["store"] not in NO_PAY_EGYPT,
                 "stale": bool(r.get("stale")),
                 "unavailable": bool(r.get("unavailable")),
                 "inStock": bool(r.get("in_stock", True)),
@@ -1522,6 +1552,7 @@ a{color:var(--gold-strong)}
 .verdict-badge.none{background:var(--surface-2);color:var(--muted)}
 .prices{display:flex;flex-direction:column;gap:6px;border-top:1px dashed var(--line);padding-top:10px}
 .save-line{font-size:.8rem;color:var(--green);font-weight:700;margin-top:6px}
+.same-line{font-size:.78rem;color:var(--muted);font-weight:600;margin-top:6px}
 .price-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.95rem;flex-wrap:wrap}
 .price-row .store{font-weight:600;min-width:0}
 .price-row .store a{color:inherit;text-decoration:none;border-bottom:1px dotted var(--gold-strong)}
@@ -1644,7 +1675,20 @@ const WORKER_URL = "https://ishtryemta-live.ishtryemta.workers.dev";
    every generated Noon affiliate link (custom product link + UAE/KSA homepages). */
 const NOON_UTM = "utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L";
 
+const SAVE_MIN_EGP = 100, SAVE_MIN_PCT = 3;   /* keep in sync with build.py saving_is_real */
 const fmt = n => Math.round(n).toLocaleString("en-US");
+/* TITLES CLAMP AT A WORD BOUNDARY (2026-12-21). The card headline used to be
+   cut by CSS mid-word («...جيجا رام 256 + جيجا...»), which reads as broken
+   text. The full name is always on the product page the card links to; the
+   card only ever shows a whole-word prefix. */
+const clampName = (s, n) => {
+  s = String(s || "");
+  if (s.length <= n) return s;
+  let cut = s.slice(0, n);
+  const sp = cut.lastIndexOf(" ");
+  if (sp > n * 0.6) cut = cut.slice(0, sp);
+  return cut.replace(/[\s—\-،,]+$/, "") + "…";
+};
 /* Bell icon (inline SVG — no emoji as UI icons). */
 const BELL_SVG = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z"/></svg>';
 /* Share icon (inline SVG — no emoji as UI icons). The button itself lives in
@@ -1685,7 +1729,7 @@ function cmpRowsHtml(p, excludeStore){
   const tracked = fresh.filter(x => !x.infoOnly).sort((a, b) => a.price - b.price);
   const info = fresh.filter(x => x.infoOnly && !x.amazon).sort((a, b) => a.price - b.price);
   const trackedHtml = tracked.map((r, i) => {
-    const storeHtml = r.buy
+    const storeHtml = (r.buy && r.pays !== false)
       ? '<a href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">' + esc(r.store) + '</a>'
       : esc(r.store);
     const lowBadge = (shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "";
@@ -2105,7 +2149,9 @@ function buildCard(p, alerts){
     const shownAll = sortedRows.concat(infoRows).filter(x => !x.amazon);
     const shownLow = shownAll.length ? Math.min(...shownAll.map(x => x.price)) : null;
     const cmpRows = sortedRows.map((r, i) => {
-      const storeHtml = r.buy
+      /* A store that pays us nothing in Egypt never takes a click: its name is
+         plain text and only the price stays. */
+      const storeHtml = (r.buy && r.pays !== false)
         ? '<a href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">' + esc(r.store) + '</a>'
         : esc(r.store);
       const lowBadge = (shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "";
@@ -2119,15 +2165,19 @@ function buildCard(p, alerts){
       /* Amazon policy 2026-12-17: tracked button, no price, no badge. */
       '<div class="price-row amz-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn amz" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">شوف السعر على أمازون</a></span></div>'
     ).join("");
-    const saveLine = sortedRows.length > 1
-      ? '<div class="save-line">وفّر ' + fmt(sortedRows[sortedRows.length - 1].price - sortedRows[0].price) + ' جنيه عن أغلى سعر (' + esc(sortedRows[sortedRows.length - 1].store) + ')</div>'
-      : "";
+    const saveLine = (() => {
+      if (sortedRows.length < 2) return "";
+      const lo = sortedRows[0].price, hiRow = sortedRows[sortedRows.length - 1], gap = hiRow.price - lo;
+      if (gap >= SAVE_MIN_EGP && lo > 0 && (gap / lo) * 100 >= SAVE_MIN_PCT)
+        return '<div class="save-line">وفّر ' + fmt(gap) + ' جنيه عن أغلى سعر (' + esc(hiRow.store) + ')</div>';
+      return '<div class="same-line">الفرق ' + fmt(gap) + ' جنيه بس بين أرخص وأغلى متجر — الأسعار قريبة، فاختار على التوصيل أو الضمان.</div>';
+    })();
     card.innerHTML =
       imgHtml +
       '<div class="card-top"><span class="cat">' + esc(catLabel) + '</span>' +
       '<button class="watch-btn' + (watched ? " on" : "") + '" data-id="' + esc(p.id) + '" title="نبّهني لو السعر نزل" aria-label="تنبيه سعر">' + BELL_SVG + '</button>' +
       '<button class="share-btn" type="button" data-id="' + esc(p.id) + '" data-name="' + esc(p.name) + '" data-price="' + (isFinite(low) ? fmt(low) : "") + '" data-store="' + (lowRow ? esc(lowRow.store) : "") + '" data-verdict="' + esc(p.verdict) + '" title="شارك المنتج" aria-label="شارك المنتج">' + SHARE_SVG + '</button></div>' +
-      '<h2><a class="card-name" href="products/' + esc(p.id) + '.html">' + esc(p.name) + '</a></h2>' +
+      '<h2><a class="card-name" href="products/' + esc(p.id) + '.html" title="' + esc(p.name) + '">' + esc(clampName(p.name, 62)) + '</a></h2>' +
       '<div class="price-line"><b>' + lowTxt + ' <small>جنيه</small></b>' + condBadge(p) + '<span class="store">' + esc(headlineStore) + '</span></div>' +
       '<div class="prices">' + cmpRows + '</div>' + saveLine +
       '<div class="card-actions">' + buyBtn + badge + '</div>';
@@ -2274,7 +2324,7 @@ function showSuggestions(q, failed){
     card.dataset.pid = p.id;
     card.innerHTML = imgHtml +
       '<div class="card-top"><span class="cat">' + esc(catLabel) + '</span></div>' +
-      '<h2><a class="card-name" href="products/' + esc(p.id) + '.html">' + esc(p.name) + '</a></h2>' +
+      '<h2><a class="card-name" href="products/' + esc(p.id) + '.html" title="' + esc(p.name) + '">' + esc(clampName(p.name, 62)) + '</a></h2>' +
       '<div class="price-line"><b>' + fmt(low) + ' <small>جنيه</small></b>' + condBadge(p) + '<span class="store">' + (lowRow ? esc(lowRow.store) : "") + '</span></div>' +
       (cmp ? '<div class="prices">' + cmp + '</div>' : "") +
       '<div class="card-actions">' + buyBtn + badge + '</div>';
@@ -3792,6 +3842,20 @@ def untracked_store_links(text):
     return bad
 
 
+def unpaid_store_name_links(text):
+    """Anchors whose text is the name of a store that pays us nothing in Egypt.
+
+    Noon's programme is UAE/KSA only, so a noon click earns zero: its name must
+    be plain text wherever it appears, and only its price stays on the page."""
+    labels = {STORE_LABELS.get(s, s) for s in NO_PAY_EGYPT}
+    bad = []
+    for m in re.finditer(r"<a\s[^>]*>(.*?)</a>", text, re.S):
+        label = re.sub(r"<[^>]+>", "", m.group(1)).strip()
+        if label in labels:
+            bad.append(m.group(0)[:120])
+    return bad
+
+
 def assert_no_untracked_store_links(pages):
     """pages: iterable of (name, html). Fails the build on the first page that
     sends a shopper to a store for free."""
@@ -3800,6 +3864,9 @@ def assert_no_untracked_store_links(pages):
         bad = untracked_store_links(text)
         if bad:
             problems.append((name, bad[:3]))
+        unpaid = unpaid_store_name_links(text)
+        if unpaid:
+            problems.append((name, ["store-name link to a non-paying store: " + u for u in unpaid[:3]]))
     if problems:
         for name, bad in problems[:10]:
             for href in bad:
@@ -4255,7 +4322,7 @@ def main():
                 continue
             row_buy = buy_url(r)
             store_html = (f'<a href="{html.escape(row_buy, quote=True)}" target="_blank" rel="noopener nofollow sponsored">{html.escape(label)}</a>'
-                          if row_buy else html.escape(label))
+                          if (row_buy and r.get("store") not in NO_PAY_EGYPT) else html.escape(label))
             ship = ' <span class="tag-ship">شامل الشحن لمصر</span>' if r.get("free_shipping_egypt") else ""
             is_badge = (shown_low is not None and not r.get("stale") and not r.get("unavailable")
                         and r.get("in_stock", True) and r["price"] == shown_low)
@@ -4391,9 +4458,12 @@ def main():
             if diff == 0:
                 vs_note = "الاتنين بنفس أقل سعر معروض — افتح التاني وشوف مقارنة المتاجر بتاعته."
             else:
-                vs_note = (f"{'التاني' if close_label != 'البديل الأقرب' else 'البديل'} "
-                           f"{'أرخص' if qlow < low_p else 'أغلى'} بـ{fmt_price(diff)} جنيه "
-                           "— افتحه وشوف مقارنة المتاجر بتاعته.")
+                if not saving_is_real(diff, min(qlow, low_p)):
+                    vs_note = ("الاتنين في نفس حدود السعر — افتح التاني وشوف مقارنة المتاجر بتاعته.")
+                else:
+                    vs_note = (f"{'التاني' if close_label != 'البديل الأقرب' else 'البديل'} "
+                               f"{'أرخص' if qlow < low_p else 'أغلى'} بـ{fmt_price(diff)} جنيه "
+                               "— افتحه وشوف مقارنة المتاجر بتاعته.")
             vs_html = (
                 '<section class="vs"><h2>قارن قبل ما تدفع</h2><div class="vs-grid">'
                 '<div class="vs-card"><span class="vs-tag">اللي في الصفحة دي</span>'
