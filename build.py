@@ -1413,8 +1413,6 @@ a{color:var(--gold-strong)}
 .ship-warn summary::-webkit-details-marker{display:none}
 .ship-warn[open] summary{background:#ffe9b8}
 .ship-warn-body{color:var(--muted);margin-top:3px;line-height:1.5}
-.price-sub{font-size:.72rem;color:var(--muted);margin:-2px 0 6px;line-height:1.5}
-.price-sub{font-size:.72rem;color:var(--muted);margin:-2px 0 6px;line-height:1.5}
 .badge-lowest{background:var(--gold);color:var(--navy);font-size:.7rem;font-weight:800;border-radius:999px;padding:2px 8px;margin-inline-start:6px;white-space:nowrap}
 .tag-stale{font-size:.72rem;color:var(--muted);font-weight:600}
 .tag-info{font-size:.72rem;color:var(--gold-strong);font-weight:700}
@@ -4023,9 +4021,17 @@ def main():
                               and r.get("in_stock", True) and r["price"] == low)
             buy_btn = (f'<a class="buy-btn" href="{html.escape(buy, quote=True)}" target="_blank" rel="noopener nofollow sponsored">اشتري</a>'
                        if is_tracked_low and buy else "")
+            warn = ""
+            if r.get("note"):
+                conv = (f' • السعر محوّل من {html.escape(str(r["price_usd"]))}$ بسعر '
+                        f'{html.escape(str(r.get("fx_rate", "")))}'
+                        if r.get("price_usd") else "")
+                warn = ('<details class="ship-warn"><summary>الشحن غالي</summary>'
+                        f'<div class="ship-warn-body">{html.escape(r["note"])}{conv}</div></details>')
             price_rows.append(
                 f'<div class="price-row"><span class="store">{store_html}{ship}{stale}{oos}</span>'
-                f'<span class="val">{fmt_price(r["price"])} <small>جنيه</small>{cond_badge}{badge}{buy_btn}</span></div>')
+                f'<span class="val">{fmt_price(r["price"])} <small>جنيه</small>{cond_badge}{badge}{buy_btn}</span></div>'
+                + warn)
         if p["verdict"] == "buy":
             verdict = f'<div class="verdict buy"><b>✓ اشتري دلوقتي</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>'
         elif p["verdict"] == "wait":
