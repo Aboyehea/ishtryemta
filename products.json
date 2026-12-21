@@ -43406,6 +43406,1540 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-ed133z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z6A3F9932CBFE12AED133Z/45/_/1795320143/734c56e3-8b9f-484d-b61b-d8aec244429e.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت رجالي بياقة دائرية وأكمام قصيرة — نون",
+   "spec": "قطعة شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/men-round-neck-short-sleeve-sweatshirt/Z6A3F9932CBFE12AED133Z/p/?o=f54067e778a1024e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 150,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/men-round-neck-short-sleeve-sweatshirt/Z6A3F9932CBFE12AED133Z/p/?o=f54067e778a1024e"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-5320cz",
+   "image": "https://f.nooncdn.com/p/pzsku/ZF0DD2081C7D29135320CZ/45/_/1727876436/a139ed6c-0585-49cc-9c83-44526a5368a8.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هودي رجالي مقفول — نون",
+   "spec": "قطعة شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/mens-closed-hoodie/ZF0DD2081C7D29135320CZ/p/?o=zf0dd2081c7d29135320cz-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 286,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/mens-closed-hoodie/ZF0DD2081C7D29135320CZ/p/?o=zf0dd2081c7d29135320cz-1"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-2daa5z",
+   "image": "https://f.nooncdn.com/p/pzsku/ZD34ACC7E45A641E2DAA5Z/45/_/1797281498/e8d28f4848b041b0bf88074c4e44fe25_1.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت رجالي بياقة بولو وسحاب نصفي — نون",
+   "spec": "بسوستة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/men-half-zip-polo-collar-sweatshirt/ZD34ACC7E45A641E2DAA5Z/p/?o=df0013640f51ad1e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 300,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/men-half-zip-polo-collar-sweatshirt/ZD34ACC7E45A641E2DAA5Z/p/?o=df0013640f51ad1e"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-0376ez",
+   "image": "https://f.nooncdn.com/p/pzsku/ZBB3D39B0EF943500376EZ/45/_/1663408861/073900ba-4201-45b1-b7a5-be6cfd5f7158.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هودي رجالي مطبوع مزود بجيوب أمامية — نون",
+   "spec": "مطبوع",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/mens-printed-rethink-hoodie-with-front-pockets/ZBB3D39B0EF943500376EZ/p/?o=zbb3d39b0ef943500376ez-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 319,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/mens-printed-rethink-hoodie-with-front-pockets/ZBB3D39B0EF943500376EZ/p/?o=zbb3d39b0ef943500376ez-1"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-979b4z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z9962580C4FE2387979B4Z/45/_/1664370408/8c7d5741-7e73-42df-b50b-f366362aca97.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت رجالي بتصميمات خطية علي الكتف — نون",
+   "spec": "قطعة شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/sweatshirts-round-with-line-on-the-shoulder/Z9962580C4FE2387979B4Z/p/?o=z9962580c4fe2387979b4z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 329,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/sweatshirts-round-with-line-on-the-shoulder/Z9962580C4FE2387979B4Z/p/?o=z9962580c4fe2387979b4z-1"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-d922ez",
+   "image": "https://f.nooncdn.com/p/pzsku/Z700BBD4221DE86ED922EZ/45/1758802165/e427995d-be3f-4467-ae71-75c0726ff27c.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هودي رجالي مقفول بجيب أمامي — نون",
+   "spec": "قطعة شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/men-s-closed-hoodie-with-front-pocket/Z700BBD4221DE86ED922EZ/p/?o=ae908ffd1deb63cf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 381,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/men-s-closed-hoodie-with-front-pocket/Z700BBD4221DE86ED922EZ/p/?o=ae908ffd1deb63cf"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-acdaez",
+   "image": "https://f.nooncdn.com/p/pzsku/ZF0615573452625CACDAEZ/45/_/1797277973/f081f3a4eca54067b27869fda1d2a756_1.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت رجالي مطبوع بنصف سحاب — نون",
+   "spec": "بسوستة • مطبوع",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/men-half-zip-printed-sweatshirt/ZF0615573452625CACDAEZ/p/?o=b8daa47b9917cbaa&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 400,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/men-half-zip-printed-sweatshirt/ZF0615573452625CACDAEZ/p/?o=b8daa47b9917cbaa"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-5e43ez",
+   "image": "https://f.nooncdn.com/p/pzsku/ZFAB2C6FA1112B085E43EZ/45/_/1678788988/3fdff68a-f9f1-449b-9458-a4040d9c0a8c.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت بيج سايز رجالي مقلم — نون",
+   "spec": "مقلم",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/ZFAB2C6FA1112B085E43EZ/p/?o=zfab2c6fa1112b085e43ez-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 417,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/ZFAB2C6FA1112B085E43EZ/p/?o=zfab2c6fa1112b085e43ez-1"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-9abd6z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z1EFAFBC507DB2B89ABD6Z/45/_/1663410082/4b990df9-21f6-484c-8d0d-a9c9f7d87a4e.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هودي رجالي ساده مزود بجيوب وسوستة — نون",
+   "spec": "بسوستة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/Z1EFAFBC507DB2B89ABD6Z/p/?o=z1efafbc507db2b89abd6z-4&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 431,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/Z1EFAFBC507DB2B89ABD6Z/p/?o=z1efafbc507db2b89abd6z-4"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-857c5z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z829D3669C902ED3857C5Z/45/_/1663844717/d0ccd184-8e50-46bf-9ec9-d4a5cba34251.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هودي رجالي سادة ومزود بسوستة وجيوب أمامية — نون",
+   "spec": "بسوستة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/mens-plain-hoodie-with-front-pockets-and-through-zipper/Z829D3669C902ED3857C5Z/p/?o=z829d3669c902ed3857c5z-3&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 433,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/mens-plain-hoodie-with-front-pockets-and-through-zipper/Z829D3669C902ED3857C5Z/p/?o=z829d3669c902ed3857c5z-3"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-e2843z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z9FBACB25E309DC2E2843Z/45/_/1791183490/717c0c01-1ca3-492e-9bae-1ed803957d25.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هودي رجالي ميلتون شتوي مقفول من الأمام ومزود بغطاء للراس — نون",
+   "spec": "ميلتون • شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/men-s-winter-milton-hoodie-pullover-style-with-a-hood/Z9FBACB25E309DC2E2843Z/p/?o=cc547a155e1079bf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 519,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/men-s-winter-milton-hoodie-pullover-style-with-a-hood/Z9FBACB25E309DC2E2843Z/p/?o=cc547a155e1079bf"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-efd2fz",
+   "image": "https://f.nooncdn.com/p/pzsku/Z513E1427F199FCAEFD2FZ/45/_/1792995438/1b6c6a6f-6ad8-45e5-8129-ffa3b5caf10a.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هودي رجالي سادة شتوي مزود بغطاء للرأس — نون",
+   "spec": "بكابوشة • شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/men-s-plain-winter-hoodie-with-a-hood/Z513E1427F199FCAEFD2FZ/p/?o=effdd385be146f3b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 519,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/men-s-plain-winter-hoodie-with-a-hood/Z513E1427F199FCAEFD2FZ/p/?o=effdd385be146f3b"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-b0825z",
+   "image": "https://f.nooncdn.com/p/pzsku/ZA82C2F01B323B26B0825Z/45/_/1794836481/13261223-8b38-4d59-8019-3302ba3b378d.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت رجالي بياقة بنصف سوستة وجيب أمامي من فوج - لون بيج — نون",
+   "spec": "بسوستة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/fogwear-men-s-half-zip-collar-and-front-pocket-sweatshirt-beige/ZA82C2F01B323B26B0825Z/p/?o=a18ddde94a99eebb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 619,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/fogwear-men-s-half-zip-collar-and-front-pocket-sweatshirt-beige/ZA82C2F01B323B26B0825Z/p/?o=a18ddde94a99eebb"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-feae3z",
+   "image": "https://f.nooncdn.com/p/pzsku/ZA0F5F2C23F00A41FEAE3Z/45/_/1791182695/7c2e8ea5-d1ff-4f19-b25e-5e851320ef8c.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هودي رجالي ميلتون بوكس فيت مزود بسوستة من الأمام وغطاء للرأس — نون",
+   "spec": "بسوستة • بكابوشة • ميلتون",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/men-s-winter-box-fit-zip-up-hoodie-with-a-hood/ZA0F5F2C23F00A41FEAE3Z/p/?nav_ctx=eyJucCI6dHJ1ZX0.jLK_IP_rWA9B8jQmn_ne-A&o=e0c0209770e1f8fb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 624,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/men-s-winter-box-fit-zip-up-hoodie-with-a-hood/ZA0F5F2C23F00A41FEAE3Z/p/?nav_ctx=eyJucCI6dHJ1ZX0.jLK_IP_rWA9B8jQmn_ne-A&o=e0c0209770e1f8fb"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-2e1ffz",
+   "image": "https://f.nooncdn.com/p/pzsku/Z43CC9F67DF119702E1FFZ/45/_/1792994309/1bfccb9f-ebb2-463f-bd6a-fbc19bbab188.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت رجالي ميلتون شتوي مزود بياقة وتطريز علي الصدر — نون",
+   "spec": "ميلتون • شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/men-s-winter-melton-sweatshirt-with-a-collar-and-embroidery-on-the-chest/Z43CC9F67DF119702E1FFZ/p/?o=b740b976dae5803f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 641,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/men-s-winter-melton-sweatshirt-with-a-collar-and-embroidery-on-the-chest/Z43CC9F67DF119702E1FFZ/p/?o=b740b976dae5803f"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-fa61bz",
+   "image": "https://f.nooncdn.com/p/pzsku/ZE6E88F695C2E3C0FA61BZ/45/_/1729008666/5d5cb626-aabd-4358-a886-5e8b43cf4843.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "جاكيت رجالي جبردين ببطانة داخلية وسوستة — نون",
+   "spec": "بسوستة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/mens-jabardine-lining-jacket-with-zipper-and-front-pockets/ZE6E88F695C2E3C0FA61BZ/p/?o=ze6e88f695c2e3c0fa61bz-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 655,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/mens-jabardine-lining-jacket-with-zipper-and-front-pockets/ZE6E88F695C2E3C0FA61BZ/p/?o=ze6e88f695c2e3c0fa61bz-1"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-dad9fz",
+   "image": "https://f.nooncdn.com/p/pzsku/Z4439B762AD79F07DAD9FZ/45/_/1729008735/1161d2b1-6467-4ec7-a818-4940abcf1cc9.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "جاكيت رجالي شمواه ببطانة داخلية وسوستة — نون",
+   "spec": "شمواه • بسوستة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/mens-chmois-lining-jacket-with-zipper-and-front-pockets/Z4439B762AD79F07DAD9FZ/p/?o=z4439b762ad79f07dad9fz-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 730,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/mens-chmois-lining-jacket-with-zipper-and-front-pockets/Z4439B762AD79F07DAD9FZ/p/?o=z4439b762ad79f07dad9fz-1"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-9417fz",
+   "image": "https://f.nooncdn.com/p/pzsku/Z2B3CA59E8892CC59417FZ/45/_/1795280534/eb139c1a-397b-4ade-8f22-d51f39400ea2.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت رجالي من قماش بيكيه قطني مع خامة خلفية مُدمجة – جودة عالية وراحة ممتازة للاستخدام اليومي — نون",
+   "spec": "قطن",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/men-s-cotton-piqu-sweatshirt-with-mixed-back-fabric/Z2B3CA59E8892CC59417FZ/p/?o=b5fbf75b3afba9aa&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 799,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/men-s-cotton-piqu-sweatshirt-with-mixed-back-fabric/Z2B3CA59E8892CC59417FZ/p/?o=b5fbf75b3afba9aa"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-fbbb8z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z2EE57A113EEBF27FBBB8Z/45/1758795820/7a3d3b82-f286-4a1b-a5a3-f767f6360b3a.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "جاكيت رجالي — نون",
+   "spec": "قطعة شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/men-s-jacket/Z2EE57A113EEBF27FBBB8Z/p/?o=ec1ecb9af605923f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 870,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/men-s-jacket/Z2EE57A113EEBF27FBBB8Z/p/?o=ec1ecb9af605923f"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-8d9e1z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z60CBEB04E60B8F18D9E1Z/45/_/1794832342/f9d4d44b-cdad-48d0-ac8a-05652707d4e7.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت رجالي قطن بغطاء رأس وسوستة أمامية. — نون",
+   "spec": "قطن • بسوستة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/Z60CBEB04E60B8F18D9E1Z/p/?o=b6f7bae1a985a56d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 960,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/Z60CBEB04E60B8F18D9E1Z/p/?o=b6f7bae1a985a56d"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-1de9bz",
+   "image": "https://f.nooncdn.com/p/pzsku/Z5CD37390B26B5EF1DE9BZ/45/_/1797358885/6e11fdfe-65bc-48fb-a6bf-ac40dba683c1.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت رجالي من \"أولد نيفي\" (Old Navy)، بياقة مرتفعة وسحاب قصير، بقصة مريحة وأكمام طويلة — نون",
+   "spec": "بسوستة • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/old-navy-mens-sweatshirt-quarte-relaxed-fit-long-sleever-zip-dusk-navy/Z5CD37390B26B5EF1DE9BZ/p/?o=cfbfd4d15d8b069b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 1050,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/old-navy-mens-sweatshirt-quarte-relaxed-fit-long-sleever-zip-dusk-navy/Z5CD37390B26B5EF1DE9BZ/p/?o=cfbfd4d15d8b069b"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-8b511z",
+   "image": "https://f.nooncdn.com/p/pzsku/ZFBFCA698A82CE878B511Z/45/_/1796317794/98de04fc-7664-462d-815c-2977cd98e252.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "جاكيت رجالي جوخ بأزرار أمامية من وايت رابيت. — نون",
+   "spec": "قطعة شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/ZFBFCA698A82CE878B511Z/p/?o=a4f0d9983f1b1dbc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 1220,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/ZFBFCA698A82CE878B511Z/p/?o=a4f0d9983f1b1dbc"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-70424z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z40517AAD679C60370424Z/45/_/1797678628/742ac7ce-c46a-4d89-a94a-724b9512add4.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "جاكيت وتربروف رجالي بني — نون",
+   "spec": "قطعة شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/zipper-closure-hooded-neck-puffer-jacket-chocolate-brown/Z40517AAD679C60370424Z/p/?o=z40517aad679c60370424z-3&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 1440,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/zipper-closure-hooded-neck-puffer-jacket-chocolate-brown/Z40517AAD679C60370424Z/p/?o=z40517aad679c60370424z-3"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-4e472z",
+   "image": "https://f.nooncdn.com/p/pzsku/ZCBF788970C1E4C64E472Z/45/_/1697356991/d5a17dc1-bb74-486a-991e-4c9c6d8d4826.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "جاكيت بوبمبر رجالي اسود — نون",
+   "spec": "قطعة شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/quilted-full-black-front-zipper-closure-bomber-jacket/ZCBF788970C1E4C64E472Z/p/?o=zcbf788970c1e4c64e472z-4&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 1699,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/quilted-full-black-front-zipper-closure-bomber-jacket/ZCBF788970C1E4C64E472Z/p/?o=zcbf788970c1e4c64e472z-4"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-ccd17z",
+   "image": "https://f.nooncdn.com/p/pzsku/ZE0A3E742864E976CCD17Z/45/_/1797081103/f3414a55-ca14-4f2b-abf4-e6b6dfa8c5da.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "جاكيت رجالى بوكس فيت جلد ياقه بولو سوسته طويله قصات على الصدر 2جيب كباسين فوق السوسته مبطن — نون",
+   "spec": "جلد • مبطن",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/2/ZE0A3E742864E976CCD17Z/p/?o=dcf34ed3c1db656f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 2000,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/2/ZE0A3E742864E976CCD17Z/p/?o=dcf34ed3c1db656f"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-b956dz",
+   "image": "https://f.nooncdn.com/p/pzsku/ZBFA1C34F29E64FEB956DZ/45/_/1797353483/a1c3408a39754ea49a197d9f2b4a31c1_1.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "جاكيت رجالي بياقة قميص — نون",
+   "spec": "قطعة شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/shirt-collar-men-s-jacket/ZBFA1C34F29E64FEB956DZ/p/?o=e03578a5a0fee5bc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 3249,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/shirt-collar-men-s-jacket/ZBFA1C34F29E64FEB956DZ/p/?o=e03578a5a0fee5bc"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-men",
+   "drop": false,
+   "id": "noon-men-896f4z",
+   "image": "https://f.nooncdn.com/p/pzsku/ZD84974677C4B79A896F4Z/45/1759918794/be05f597-e85d-42ff-b7d0-40002208edc7.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "جاكيت نايك ريبيل ميلر للرجال — نون",
+   "spec": "قطعة شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/men-s-nike-repel-miler-jacket/ZD84974677C4B79A896F4Z/p/?o=a9015296f43fe78b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 3713,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/men-s-nike-repel-miler-jacket/ZD84974677C4B79A896F4Z/p/?o=a9015296f43fe78b"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noon-boots-1b233z",
+   "image": "https://f.nooncdn.com/p/pzsku/ZF3B45C115102E8F1B233Z/45/1758552098/2b795ba7-3cbf-4ab0-9216-a7496aa80f8e.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هاف بوت رجالي مميز مصنوع من شمواه أنيق ونعل رابر مقاوم للإنزلاق — نون",
+   "spec": "شمواه • نعل رابر",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/men-s-half-boots-premium-suede-elegant-non-slip-rubber-sole/ZF3B45C115102E8F1B233Z/p/?o=f2b1b1656262392d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 607,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/men-s-half-boots-premium-suede-elegant-non-slip-rubber-sole/ZF3B45C115102E8F1B233Z/p/?o=f2b1b1656262392d"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noon-boots-10ebez",
+   "image": "https://f.nooncdn.com/p/pzsku/ZC9579746F0D0E5210EBEZ/45/1766782896/42c27f7b-b8d8-43c7-b241-b5afc857d218.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هاف بوت رجالي انيق مميز مصنوع من الشمواه ونعل رابر مقاوم للإنزلاق — نون",
+   "spec": "شمواه • نعل رابر",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/stylish-and-distinctive-men-s-half-boots-made-of-suede-with-a-slip-resistant-rubber-sole/ZC9579746F0D0E5210EBEZ/p/?o=bd53724076c670af&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 765,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/stylish-and-distinctive-men-s-half-boots-made-of-suede-with-a-slip-resistant-rubber-sole/ZC9579746F0D0E5210EBEZ/p/?o=bd53724076c670af"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noon-boots-d8d1ez",
+   "image": "https://f.nooncdn.com/p/pzsku/ZAE5F0BA1D1B73A4D8D1EZ/45/_/1771420655/37b966cf-2e0a-4879-8a7f-b36e29ff383e.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هاف بوت رجالي تشيلسي أسود جلد مع جوانب مطاطية — نون",
+   "spec": "جلد • تشيلسي • مطاطي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/men-s-black-leather-chelsea-boots-with-elastic-sides/ZAE5F0BA1D1B73A4D8D1EZ/p/?o=e92d6c8d8645887e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 899,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/men-s-black-leather-chelsea-boots-with-elastic-sides/ZAE5F0BA1D1B73A4D8D1EZ/p/?o=e92d6c8d8645887e"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noon-boots-06fcbz",
+   "image": "https://f.nooncdn.com/p/pzsku/Z7F91B9046912AE106FCBZ/45/_/1771422894/4b7be8c0-8c42-44bc-bdd5-a54e2999ce4a.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هاف بوت رجالي كلاسيك بني من الجلد - مريح بمطاط جانبي — نون",
+   "spec": "جلد • كلاسيك",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/men-s-classic-brown-leather-chelsea-boots-comfortable-elastic-side-ankle-boots/Z7F91B9046912AE106FCBZ/p/?o=b8a9ecdd449c3dfd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 899,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/men-s-classic-brown-leather-chelsea-boots-comfortable-elastic-side-ankle-boots/Z7F91B9046912AE106FCBZ/p/?o=b8a9ecdd449c3dfd"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noon-boots-00ed9z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z3F8161C51C6053600ED9Z/45/_/1793178181/45b30d45-9a11-4f3f-9eb8-8e9e99008d0b.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "حذاء شيلسي كلاسيكي بسوستة جانبية للرجال من جلد طبيعي مع نعل مطاطي مريح، أنيق ودائم للاستخدام اليومي — نون",
+   "spec": "جلد طبيعي • جلد • بسوستة • كلاسيك",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/men-s-chelsea-zip-up-ankel-boot-in-genuine-leather-with-comfortable-rubber-sole-stylish-durable-for-daily-wear/Z3F8161C51C6053600ED9Z/p/?o=afb8f3cde54985cd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 1120,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/men-s-chelsea-zip-up-ankel-boot-in-genuine-leather-with-comfortable-rubber-sole-stylish-durable-for-daily-wear/Z3F8161C51C6053600ED9Z/p/?o=afb8f3cde54985cd"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noon-boots-68495z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z8DA11D5DB8D04EC68495Z/45/_/1794860749/b1b02eb1-81a2-43ea-be8e-b8383e772088.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "حذاء رجالي فاخر يصل للكاحل بتصميم ضخم، مزود بسحاب جانبي ونعل ذي بروزات — نون",
+   "spec": "بسوستة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/men-s-premium-chunky-ankle-boots-with-side-zip-and-lug-sole/Z8DA11D5DB8D04EC68495Z/p/?o=eba2bff02d44a7bd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 1440,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/men-s-premium-chunky-ankle-boots-with-side-zip-and-lug-sole/Z8DA11D5DB8D04EC68495Z/p/?o=eba2bff02d44a7bd"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noon-boots-67292z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z785F7522BEB490967292Z/45/1766858535/fe4e6723-9235-40d8-b557-862782682a83.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هاف بوت سيفتي كاجوال رجالي جلد طبيعي - هافان — نون",
+   "spec": "جلد طبيعي • جلد",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/genuine-leather-working-style-half-boot-havan/Z785F7522BEB490967292Z/p/?o=aa776ad42bd8cbde&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 2080,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/genuine-leather-working-style-half-boot-havan/Z785F7522BEB490967292Z/p/?o=aa776ad42bd8cbde"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noon-boots-029faz",
+   "image": "https://f.nooncdn.com/p/pzsku/ZAF585A69EA304BC029FAZ/45/_/1734615835/f75b1bd8-4d68-4747-b3e1-b13ca2c5a4ec.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "بوت رجالي جلد طبيعي أسود — نون",
+   "spec": "جلد طبيعي • جلد",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/genuine-leather-chelsea-boots-black/ZAF585A69EA304BC029FAZ/p/?o=zaf585a69ea304bc029faz-3&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 2399,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/genuine-leather-chelsea-boots-black/ZAF585A69EA304BC029FAZ/p/?o=zaf585a69ea304bc029faz-3"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-82a20z",
+   "image": "https://f.nooncdn.com/p/pzsku/ZDC400588FBF2E3F82A20Z/45/_/1696284197/194f0df7-fbf0-44a3-bb04-aa473fb117e0.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "تيشيرت هاي كول بيسك اطفال ولادي وبناتي شتوي برقبة مرتفعة واكمام طويلة صوف مبطن بوبره،أسود — نون",
+   "spec": "صوف • أكمام طويلة • مبطن • شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/high-cool-basic-children-s-t-shirt-for-boys-and-girls-winter-high-neck-and-long-sleeves-wool-lined-with-pillow-black/ZDC400588FBF2E3F82A20Z/p/?o=zdc400588fbf2e3f82a20z-6&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 179,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/high-cool-basic-children-s-t-shirt-for-boys-and-girls-winter-high-neck-and-long-sleeves-wool-lined-with-pillow-black/ZDC400588FBF2E3F82A20Z/p/?o=zdc400588fbf2e3f82a20z-6"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-541a8z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z4BE6E8C491CAB8F541A8Z/45/1767808168/ab5624d2-d209-4dd4-abc5-ecf4166ab9a5.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هود ي شتوي أولادي بسوستة من الأمام — نون",
+   "spec": "بسوستة • شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/boys-winter-hoodie-with-front-zipper/Z4BE6E8C491CAB8F541A8Z/p/?o=z4be6e8c491cab8f541a8z-6&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 337,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/boys-winter-hoodie-with-front-zipper/Z4BE6E8C491CAB8F541A8Z/p/?o=z4be6e8c491cab8f541a8z-6"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-f8a30z",
+   "image": "https://f.nooncdn.com/p/pzsku/ZC93136AA5FC20D0F8A30Z/45/1763017569/5bc9bfb5-75ea-4efc-8685-1a244fddf18d.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هودي بناتي ميلتون شتوي مزود بطباعات علي الصدر والضهر — نون",
+   "spec": "ميلتون • شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/milton-girls-winter-hoodie-with-prints-on-the-chest-and-back/ZC93136AA5FC20D0F8A30Z/p/?o=d4231f593eb9309e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 373,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/milton-girls-winter-hoodie-with-prints-on-the-chest-and-back/ZC93136AA5FC20D0F8A30Z/p/?o=d4231f593eb9309e"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-4a5f7z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z0036FFDCFF967084A5F7Z/45/_/1785414250/90b5f5a8-d906-433a-bc9c-bc42ecb7f39d.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هودي ميلتون بناتي شتوي مزود بطباعات علي الصدر وغطاء للرأس — نون",
+   "spec": "بكابوشة • ميلتون • شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/girls-winter-melton-hoodie-featuring-a-chest-print-and-a-hood/Z0036FFDCFF967084A5F7Z/p/?o=a9c0ae743592f0fd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 430,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/girls-winter-melton-hoodie-featuring-a-chest-print-and-a-hood/Z0036FFDCFF967084A5F7Z/p/?o=a9c0ae743592f0fd"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-3e827z",
+   "image": "https://f.nooncdn.com/p/pzsku/ZF392EF92703D2103E827Z/45/1761821880/28a51e45-222f-4f96-bf91-a6261086c0c0.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هودي أولادي ميلتون شتوي مزود بطباعات علي الصدر والضهر — نون",
+   "spec": "ميلتون • شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/milton-boys-winter-hoodie-with-prints-on-the-chest-and-back/ZF392EF92703D2103E827Z/p/?o=f4d9f9657de9e47b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 430,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/milton-boys-winter-hoodie-with-prints-on-the-chest-and-back/ZF392EF92703D2103E827Z/p/?o=f4d9f9657de9e47b"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-476fcz",
+   "image": "https://f.nooncdn.com/p/pzsku/Z2411E29BE973FF0476FCZ/45/_/1784819960/6b15752d-b019-4486-be74-fb365e26ceae.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت اولادي مطبوع اوفر سايز — نون",
+   "spec": "مطبوع",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/green-babyboy-oversize-fit-printed-sweatshirt-casual/Z2411E29BE973FF0476FCZ/p/?o=bf444dd04fcf3bed&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 499,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/green-babyboy-oversize-fit-printed-sweatshirt-casual/Z2411E29BE973FF0476FCZ/p/?o=bf444dd04fcf3bed"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-b1074z",
+   "image": "https://f.nooncdn.com/p/pzsku/ZE36EB358DD59C82B1074Z/45/_/1784819863/01762dcc-6bc6-4cc4-919f-af980a267d74.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت اولادي قصة عادية — نون",
+   "spec": "قطعة شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/red-boy-boy-regular-fit-printed-college-crew-neck-sweatshirt-casual/ZE36EB358DD59C82B1074Z/p/?o=c34d03fd4ae9c0fe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 499,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/red-boy-boy-regular-fit-printed-college-crew-neck-sweatshirt-casual/ZE36EB358DD59C82B1074Z/p/?o=c34d03fd4ae9c0fe"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-82579z",
+   "image": "https://f.nooncdn.com/p/pzsku/ZCD24471DAAA165482579Z/45/_/1795897189/de88981e-f05f-47d6-9dda-aec000098ac8.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هاف بوت بناتى بفرو ناعم — نون",
+   "spec": "قطعة شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/girls-half-boots-with-soft-fur/ZCD24471DAAA165482579Z/p/?o=f75e7faefd84efbc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 502,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/girls-half-boots-with-soft-fur/ZCD24471DAAA165482579Z/p/?o=f75e7faefd84efbc"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-12f12z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z5E9473AF7B202B112F12Z/45/_/1737894039/a48e27aa-8122-4052-970f-03f2fea0a9f9.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "ترنج شتوي أولادي مكون من قطعتين — نون",
+   "spec": "شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/boys-wintertraining-suit/Z5E9473AF7B202B112F12Z/p/?o=z5e9473af7b202b112f12z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 546,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/boys-wintertraining-suit/Z5E9473AF7B202B112F12Z/p/?o=z5e9473af7b202b112f12z-1"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-76661z",
+   "image": "https://f.nooncdn.com/p/dd853989340951dc91dbca5db11e33af|pzsku/ZCD3C6B19B8CB9EC76661Z/45/1769619220/ffd3d9ab-629a-425f-8e53-243c897ff370.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "بيجاما اطفال شتوي — نون",
+   "spec": "شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/girls-winter-pajama-and-thermal-set/ZCD3C6B19B8CB9EC76661Z/p/?o=bb6b6edd7dfaf71f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 550,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/girls-winter-pajama-and-thermal-set/ZCD3C6B19B8CB9EC76661Z/p/?o=bb6b6edd7dfaf71f"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-82c34z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z520CDE20975CB6082C34Z/45/_/1788535864/22498301-97b1-40fc-ada5-998d495443e6.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت اولادي مطبوع قصة عادية — نون",
+   "spec": "مطبوع",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/green-boy-boy-warm-crew-neck-effect-print-sweatshirt-casual/Z520CDE20975CB6082C34Z/p/?o=d5fd6d17b01798eb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 599,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/green-boy-boy-warm-crew-neck-effect-print-sweatshirt-casual/Z520CDE20975CB6082C34Z/p/?o=d5fd6d17b01798eb"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-e171bz",
+   "image": "https://f.nooncdn.com/p/pzsku/ZC333932EC1E418BE171BZ/45/_/1792951609/1d080ef5-a4ed-48dc-98a1-14dd2583e7fb.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "هاف بوت بناتي بطبقة فرو دافئة — نون",
+   "spec": "قطعة شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/girls-half-boots-with-a-warm-fur-lining/ZC333932EC1E418BE171BZ/p/?o=b9252adaae2eb4ee&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 688,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/girls-half-boots-with-a-warm-fur-lining/ZC333932EC1E418BE171BZ/p/?o=b9252adaae2eb4ee"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-467b2z",
+   "image": "https://f.nooncdn.com/p/pzsku/ZD9C460E3EDD4B95467B2Z/45/_/1793446611/fdbe91e4-c71e-45c9-8df5-743d6bb26359.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "طقم ملابس شتوي أولادي 3 قطع متعدد الألوان – فيست مبطن بغطاء رأس وسحاب وتيشيرت أبيض وبنطلون رياضي – ملابس أطفال صبي مناسب — نون",
+   "spec": "بسوستة • مبطن • شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/boys-winter-clothing-set-3-pieces-multi-color-hooded-padded-vest-with-zipper-plain-white-long-sleeve-t-shirt-and-matching-jogger-pants-cute-bear-design-outfit-for-boys-ages-3/ZD9C460E3EDD4B95467B2Z/p/?o=cbd31f9f0a9518ec&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 706,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/boys-winter-clothing-set-3-pieces-multi-color-hooded-padded-vest-with-zipper-plain-white-long-sleeve-t-shirt-and-matching-jogger-pants-cute-bear-design-outfit-for-boys-ages-3/ZD9C460E3EDD4B95467B2Z/p/?o=cbd31f9f0a9518ec"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-9fbabz",
+   "image": "https://f.nooncdn.com/p/pzsku/Z1C02AC45D6BFB039FBABZ/45/_/1791184974/f9084c1f-2e2b-4cd5-abb8-8baffe9f1697.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "ترنج أولادي خامة هاشيرا شتوي مقفول من الأمام ومزود بغطاء للرأس — نون",
+   "spec": "بكابوشة • شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/boys-winter-tracksuit-in-hashira-fabric-featuring-a-closed-front-and-a-hood/Z1C02AC45D6BFB039FBABZ/p/?o=d63aa5da31fe13ae&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 727,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/boys-winter-tracksuit-in-hashira-fabric-featuring-a-closed-front-and-a-hood/Z1C02AC45D6BFB039FBABZ/p/?o=d63aa5da31fe13ae"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-09b26z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z969842708DD9F0F09B26Z/45/_/1784720342/8837cf07-599b-4d43-8454-24b6085ca0af.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "طقم سويت شيرت وبنطال بناتي من القطن الميلتون متعدد الألوان — نون",
+   "spec": "قطن • ميلتون",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/girls-multicolour-cotton-melton-sweatshirt-and-pants-set/Z969842708DD9F0F09B26Z/p/?o=z969842708dd9f0f09b26z-2&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 750,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/girls-multicolour-cotton-melton-sweatshirt-and-pants-set/Z969842708DD9F0F09B26Z/p/?o=z969842708dd9f0f09b26z-2"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-efdd3z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z1D70CA4ED2990ECEFDD3Z/45/_/1788794681/f694bbe4-8072-441e-abde-bb0d22d1e097.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت اولادي تطريز اوفر سايز — نون",
+   "spec": "قطعة شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/blue-boy-boy-oversize-fit-crew-neck-embroidered-sweatshirt-casual/Z1D70CA4ED2990ECEFDD3Z/p/?o=c6deafc9c4eb1e8b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 799,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/blue-boy-boy-oversize-fit-crew-neck-embroidered-sweatshirt-casual/Z1D70CA4ED2990ECEFDD3Z/p/?o=c6deafc9c4eb1e8b"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-15902z",
+   "image": "https://f.nooncdn.com/p/pzsku/ZC27F75635B0139B15902Z/45/1761823809/93fb30d9-523a-498b-a06c-d5989923dda9.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "ترنج أولادي شتوي ضهر قطيفة من الداخل وسستة علي الصدر — نون",
+   "spec": "شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/boys-winter-tracksuit-velvet-lining-on-the-back-and-a-zipper-on-the-chest/ZC27F75635B0139B15902Z/p/?o=dea94792de216b8d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 811,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/boys-winter-tracksuit-velvet-lining-on-the-back-and-a-zipper-on-the-chest/ZC27F75635B0139B15902Z/p/?o=dea94792de216b8d"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-eb005z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z11EFBA881494549EB005Z/45/_/1795592658/d8d0390a-ecb8-44a7-a4a1-99fdd3e5abfb.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "ترنج بناتي شتوي ضهر فرو مزود بفيونكات علي الكم — نون",
+   "spec": "شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/girls-winter-tracksuit-with-a-fur-back-and-bows-on-the-sleeves/Z11EFBA881494549EB005Z/p/?o=cc4edfc1c35075fc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 812,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/girls-winter-tracksuit-with-a-fur-back-and-bows-on-the-sleeves/Z11EFBA881494549EB005Z/p/?o=cc4edfc1c35075fc"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-a7ba3z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z084D3D0C12D12ABA7BA3Z/45/_/1787486376/2bcc04ea-b9be-4728-8233-16e5f2cf9e0f.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "ترنج بناتي خامة شتوي ضهر فرو بنصف سوستة علي الصدر — نون",
+   "spec": "بسوستة • شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/girls-winter-tracksuit-featuring-a-fur-lined-back-and-a-half-zip-closure-on-the-chest/Z084D3D0C12D12ABA7BA3Z/p/?o=bd8a4b75d83ff90a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 812,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/girls-winter-tracksuit-featuring-a-fur-lined-back-and-a-half-zip-closure-on-the-chest/Z084D3D0C12D12ABA7BA3Z/p/?o=bd8a4b75d83ff90a"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-36b12z",
+   "image": "https://f.nooncdn.com/p/pzsku/ZC50446975A0840236B12Z/45/_/1785237005/e298e5a9-9945-4502-a354-c7e2cfe8bb92.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "ترنج أولادي خامة شتوي ضهر فرو مزود بطباعات الصدر ونصف سوستة — نون",
+   "spec": "بسوستة • شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/boys-winter-tracksuit-featuring-a-fur-lined-back-chest-prints-and-a-half-zip-design/ZC50446975A0840236B12Z/p/?o=f6804f8d23da64ea&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 812,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/boys-winter-tracksuit-featuring-a-fur-lined-back-chest-prints-and-a-half-zip-design/ZC50446975A0840236B12Z/p/?o=f6804f8d23da64ea"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-09b95z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z45BDBBB0B3F9D0509B95Z/45/_/1791985283/69eca02b-0daa-48da-9ae7-b48b1e39e850.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "ترنج أولادي ميلتون شتوي قطعتين بتصميمات خطية وسوستة من الأمام — نون",
+   "spec": "بسوستة • ميلتون • شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/boys-two-piece-winter-tracksuit-in-milton-fabric-featuring-linear-designs-and-a-front-zipper/Z45BDBBB0B3F9D0509B95Z/p/?o=a3fe9b382cd605fa&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 844,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/boys-two-piece-winter-tracksuit-in-milton-fabric-featuring-linear-designs-and-a-front-zipper/Z45BDBBB0B3F9D0509B95Z/p/?o=a3fe9b382cd605fa"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-c9393z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z3494689CDF30D17C9393Z/45/1763019831/749b9ced-4687-4c81-b0f4-761eed4d9879.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "ترنج بناتي شتوي بببطانة قطيفة من الداخل ومزود بتصمميم شرائط — نون",
+   "spec": "شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/girls-winter-tracksuit-with-velvet-lining-and-striped-design/Z3494689CDF30D17C9393Z/p/?o=bdcf93d41efecd0f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 855,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/girls-winter-tracksuit-with-velvet-lining-and-striped-design/Z3494689CDF30D17C9393Z/p/?o=bdcf93d41efecd0f"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-989b5z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z2E6261CA1DD0CDB989B5Z/45/_/1791185754/be7930e8-c065-47d7-a783-7d4d88bec7f9.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "ترنج أولادي خامة ميلتون شتوي مقفول من الأمام ومزود بغطاء للرأس — نون",
+   "spec": "بكابوشة • ميلتون • شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/boys-winter-tracksuit-in-melton-fabric-featuring-a-hooded-design/Z2E6261CA1DD0CDB989B5Z/p/?o=b259830dea5e3f3b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 866,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/boys-winter-tracksuit-in-melton-fabric-featuring-a-hooded-design/Z2E6261CA1DD0CDB989B5Z/p/?o=b259830dea5e3f3b"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "baby",
+   "drop": false,
+   "id": "noon-kids-a2ff1z",
+   "image": "https://f.nooncdn.com/p/pzsku/Z7E20BCE314F58E0A2FF1Z/45/_/1791184378/9a9292e3-cbda-40fe-ad43-86b9cc877aa7.jpg?width=800",
+   "last_checked": "2026-12-21",
+   "name": "ترنج بناتي خامة ميلتون شتوي ومزود بقصات علي الأكمام — نون",
+   "spec": "ميلتون • شتوي",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/girls-tracksuit-made-of-winter-weight-melton-fabric-featuring-cut-and-sew-detailing-on-the-sleeves/Z7E20BCE314F58E0A2FF1Z/p/?o=d81b0d18f050443c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 872,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/girls-tracksuit-made-of-winter-weight-melton-fabric-featuring-cut-and-sew-detailing-on-the-sleeves/Z7E20BCE314F58E0A2FF1Z/p/?o=d81b0d18f050443c"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
   }
  ]
 }
