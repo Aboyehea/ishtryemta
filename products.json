@@ -141,12 +141,13 @@
      "url": "https://www.jumia.com.eg/ar/redmi-note-15-dual-sim-4g-8gb-256gb-glacier-blue-xiaomi-mpg3968142.html"
     },
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://www.amazon.eg/s?k=%D8%B1%D9%8A%D8%AF%D9%85%D9%8A+%D9%86%D9%88%D8%AA+15+%284G%29+%E2%80%94+8+%D8%AC%D9%8A%D8%AC%D8%A7+%D8%B1%D8%A7%D9%85+%2B+256+%D8%AC%D9%8A%D8%AC%D8%A7&tag=ishtryemta-21",
      "in_stock": true,
      "last_checked": "2026-12-04",
      "stale": true,
      "store": "amazon",
-     "url": null
+     "url": null,
+     "search_link": true
     }
    ],
    "spec": "النسخة الـ 4G • الألوان المتاحة حسب البائع",
@@ -166,12 +167,13 @@
    "old_price": 18888,
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://www.amazon.eg/s?k=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC+%D8%AC%D8%A7%D9%84%D8%A7%D9%83%D8%B3%D9%8A+A17+%284G%29+%E2%80%94+8+%D8%AC%D9%8A%D8%AC%D8%A7+%D8%B1%D8%A7%D9%85+%2B+256+%D8%AC%D9%8A%D8%AC%D8%A7&tag=ishtryemta-21",
      "in_stock": true,
      "last_checked": "2026-12-04",
      "stale": true,
      "store": "amazon",
-     "url": null
+     "url": null,
+     "search_link": true
     },
     {
      "affiliate_url": "https://jmia.io/8qjyMLC",
@@ -258,12 +260,13 @@
      "url": "https://www.jumia.com.eg/realme-c85-pro-dual-sim-4g-256gb8gb-parrot-purple-134253797.html"
     },
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://www.amazon.eg/s?k=%D8%B1%D9%8A%D9%84%D9%85%D9%8A+C85+%D8%A8%D8%B1%D9%88+%E2%80%94+8+%D8%AC%D9%8A%D8%AC%D8%A7+%D8%B1%D8%A7%D9%85+%2B+256+%D8%AC%D9%8A%D8%AC%D8%A7&tag=ishtryemta-21",
      "in_stock": true,
      "last_checked": "2026-12-04",
      "stale": true,
      "store": "amazon",
-     "url": null
+     "url": null,
+     "search_link": true
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/?o=fe1244a5601ce9cb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -342,12 +345,13 @@
      "url": "https://www.jumia.com.eg/xiaomi-redmi-17-dual-sim-5g-6gb-256gb-black-135175152.html"
     },
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://www.amazon.eg/s?k=%D8%B1%D9%8A%D8%AF%D9%85%D9%8A+17+%285G%29+%E2%80%94+6+%D8%AC%D9%8A%D8%AC%D8%A7+%D8%B1%D8%A7%D9%85+%2B+256+%D8%AC%D9%8A%D8%AC%D8%A7&tag=ishtryemta-21",
      "in_stock": true,
      "last_checked": "2026-12-04",
      "stale": true,
      "store": "amazon",
-     "url": null
+     "url": null,
+     "search_link": true
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-black-middle-east-version/N70437687V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -376,12 +380,13 @@
    "name": "ريدمي نوت 14 برو (4G) — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://www.amazon.eg/s?k=%D8%B1%D9%8A%D8%AF%D9%85%D9%8A+%D9%86%D9%88%D8%AA+14+%D8%A8%D8%B1%D9%88+%284G%29+%E2%80%94+8+%D8%AC%D9%8A%D8%AC%D8%A7+%D8%B1%D8%A7%D9%85+%2B+256+%D8%AC%D9%8A%D8%AC%D8%A7&tag=ishtryemta-21",
      "in_stock": true,
      "last_checked": "2026-12-04",
      "stale": true,
      "store": "amazon",
-     "url": null
+     "url": null,
+     "search_link": true
     },
     {
      "affiliate_url": "https://jmia.io/ggnaPN3",
@@ -463,16 +468,6 @@
      "stale": true,
      "store": "amazon",
      "url": "https://www.amazon.eg/dp/B0BD5WX5RL/ref=cm_sw_r_cso_cp_apin_dp_9E7DK51XJY8NN20J4WHY_1"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": 11249,
-     "price": 10449,
-     "stale": false,
-     "store": "raneen",
-     "url": "https://www.raneen.com/ar/el1145351bns-conf"
     }
    ],
    "spec": "نصف أمان + مروحة • ستانلس ستيل",
@@ -534,16 +529,6 @@
      "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/350-urn420lbl/ZF2276CB88E857E8166B5Z/p/?o=zf2276cb88e857e8166b5z-1"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": 23009,
-     "price": 20999,
-     "stale": false,
-     "store": "raneen",
-     "url": "https://www.raneen.com/ar/el1141268blk-conf"
     }
    ],
    "spec": "ديجيتال • موتور انفرتر • 2 باب",
@@ -762,16 +747,6 @@
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/olympic-hero-50-l-electric-water-heater-oye05061wn-945105411/ZCB9158241D435AC328CCZ/p/"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": null,
-     "price": 3999,
-     "stale": false,
-     "store": "raneen",
-     "url": "https://www.raneen.com/ar/el1094896wit-1"
     }
    ],
    "spec": "ميكانيكي • 1500 وات • أبيض",
@@ -828,12 +803,13 @@
    "name": "شاشة سامسونج 43 بوصة — Full HD سمارت، UA43F6000",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://www.amazon.eg/s?k=%D8%B4%D8%A7%D8%B4%D8%A9+%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC+43+%D8%A8%D9%88%D8%B5%D8%A9+%E2%80%94+Full+HD+%D8%B3%D9%85%D8%A7%D8%B1%D8%AA%D8%8C+UA43F6000&tag=ishtryemta-21",
      "in_stock": true,
      "last_checked": "2026-12-04",
      "stale": true,
      "store": "amazon",
-     "url": null
+     "url": null,
+     "search_link": true
     },
     {
      "affiliate_url": "https://jmia.io/HQUt4ju",
@@ -967,16 +943,6 @@
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/men-rubber-digital-watch-ae-1500wh-1avdf/N49497117A/p/?o=b5142b2eb42763ee"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": 3521,
-     "price": 3149,
-     "stale": false,
-     "store": "raneen",
-     "url": "https://www.raneen.com/ar/casio-ae-1500wh-1avdf-digital-watch-for-men-black-4549526296932blk"
     }
    ],
    "spec": "كوارتز • حزام مطاطي • مقاومة للماء 100 متر • بطارية 10 سنوات • كيس 54 مم",
@@ -994,16 +960,6 @@
    "last_checked": "2026-12-18",
    "name": "ساعة كاسيو MTP-V001GL-9BUDF — أنالوج جلد ذهبي",
    "retailers": [
-    {
-     "affiliate_url": null,
-     "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": 2146,
-     "price": 1919,
-     "stale": false,
-     "store": "raneen",
-     "url": "https://www.raneen.com/ar/4971850082644brn-conf"
-    },
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/leather-analog-wrist-watch-mtp-v001gl-9budf/Z96A16C1472ED0EB43991Z/p/?o=abf3465cd9aecabb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
@@ -2865,15 +2821,6 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/samsung-nofrost-top-freezer-refrigerator-396-liter-silver-rt40a3010sa-mr-134270679.html"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": false,
-     "last_checked": "2026-12-13",
-     "price": 25198,
-     "stale": true,
-     "store": "raneen",
-     "url": "https://www.raneen.com/en/samsung-rt40a3010sa-mr-no-frost-refrigerator-2-doors-freezer-on-top-capacity-396-litres-silver"
     }
    ],
    "spec": "نوفروست • انفرتر رقمي • Twin Cooling • 2 باب • فضي",
@@ -3042,16 +2989,6 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/braun-powerblend-countertop-blender-1.25-liter-600-watt-black-jb-1023-133563621.html"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": false,
-     "last_checked": "2026-12-14",
-     "old_price": 4718,
-     "price": 3750,
-     "stale": true,
-     "store": "carrefour",
-     "url": "https://www.carrefouregypt.com/mafegy/en/blender/braun-powerblend-1-jug-blender-600-watts-1-2l-capacity-chopper-and-grinder-included-black-jb-1023-bk/p/1780745000121"
     }
    ],
    "spec": "600 وات • دورق زجاج 1.2 لتر • سرعتان + نبض • مفرمة + مطحنة • تقنية TriAction • أسود",
@@ -3080,16 +3017,6 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/braun-hand-blender-600-ml-600-watts-white-and-blue-mq20001mwh-134272592.html"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": true,
-     "last_checked": "2026-12-17",
-     "old_price": 3369,
-     "price": 2175,
-     "stale": false,
-     "store": "sharafdg",
-     "url": "https://egypt.sharafdg.com/product/braun-hand-blender-with-beaker-600ml-600-watt-white-and-blue-mq20001mwh/"
     }
    ],
    "spec": "600 وات • سرعتان • كوب 600 مل • شفرات ستانلس • نظام EasyTwist • أبيض وأزرق",
@@ -3117,15 +3044,6 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/fresh-air-fryer-1500-watt-5-liters-digital-black-faf-d1500b-135107257.html"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": true,
-     "last_checked": "2026-12-14",
-     "price": 3089,
-     "stale": false,
-     "store": "raneen",
-     "url": "https://www.raneen.com/en/el1143517blk-conf#1009=3346"
     }
    ],
    "spec": "1500 وات • 5 لتر • تحكم ديجيتال • 8 برامج طهي • تايمر 60 دقيقة • وظيفة تجفيف وتدفئة • أسود",
@@ -3281,16 +3199,6 @@
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-50-liters-rubis-pro-50-v-eg-1-white/N70154614V/p/?o=d38adddfd413169d"
-    },
-    {
-     "store": "raneen",
-     "price": 4499,
-     "url": "https://www.rayashop.com/ar/ariston-electric-water-heater-50-liters-white-rubis-pro-50-v-eg-250105",
-     "affiliate_url": null,
-     "last_checked": "2026-12-19",
-     "read_at": "2026-12-19T20:00:00+02:00",
-     "stale": false,
-     "old_price": 5624
     }
    ],
    "spec": "RUBIS PRO 50 V EG • 50 لتر • تيتانيوم • عنصر نحاس • 1500 وات • أبيض",
@@ -3356,16 +3264,6 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/fresh-10-liter-gas-water-heater-silver-natural-gas-135231614.html"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": 6830,
-     "price": 6210,
-     "stale": false,
-     "store": "raneen",
-     "url": "https://www.raneen.com/en/el1145627slv-conf"
     }
    ],
    "spec": "10 لتر • غاز طبيعي • شاشة ديجيتال • إشعال إلكتروني • ضمان 3 سنوات • رمادي",
@@ -3391,16 +3289,6 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/electric-water-heater-relax-50-liters-fresh-mpg3966375.html"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": 4001,
-     "price": 3369,
-     "stale": false,
-     "store": "raneen",
-     "url": "https://www.raneen.com/en/fresh-relax-electric-water-heater-50-liters-white-2"
     }
    ],
    "spec": "50 لتر • 1500 وات • عزل بولي يوريثان • ترمومتر تناظري • أمان مزدوج • أبيض",
@@ -5099,16 +4987,6 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/casio-resin-round-watch-for-men-digital-water-resistance-orange-ae-1000w-4bvdf-134180273.html"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": 3107,
-     "price": 2779,
-     "stale": false,
-     "store": "raneen",
-     "url": "https://www.raneen.com/en/casio-ae-1000w-4bvdf-digital-resin-band-sport-watch-for-men-orange"
     }
    ],
    "spec": "ديجيتال • وقت العالم 31 منطقة زمنية • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.2 مم",
@@ -5134,16 +5012,6 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/casio-men-watch-digital-clear-dial-resin-band-ae-1100w-1avdf-134163219.html"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": 3119,
-     "price": 2789,
-     "stale": false,
-     "store": "raneen",
-     "url": "https://www.raneen.com/en/casio-ae-1100w-1av-digital-sports-watch-for-men-resin-band-black-4971850934431blk"
     }
    ],
    "spec": "ديجيتال • وقت العالم 31 منطقة زمنية • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.1 مم",
@@ -5244,16 +5112,6 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/casio-mens-quartz-watch-analog-digital-display-and-resin-strap-hdc-700-1avdf-134070533.html"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": 4875,
-     "price": 4359,
-     "stale": false,
-     "store": "raneen",
-     "url": "https://www.raneen.com/en/casio-hdc-700-1avdf-casual-watch-for-men-resin-band-black-4549526176395blk"
     }
    ],
    "spec": "أنالوج-ديجيتال • تيليميمو 30 • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.8 مم",
@@ -5319,16 +5177,6 @@
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/men-resin-digital-wrist-watch-w-218h-4bvdf/N40717826A/p/?o=e50b2f401ce15c8e",
      "read_at": "2026-12-19T21:06:00+02:00"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": 2325,
-     "price": 2079,
-     "stale": false,
-     "store": "raneen",
-     "url": "https://www.raneen.com/en/casio-w-218h-4bvdf-digital-resin-band-watch-for-unisex-red"
     }
    ],
    "spec": "ديجيتال • بطارية 7 سنوات • مقاومة للماء 50 متر • 44.4 مم",
@@ -6097,15 +5945,6 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/jac-oil-filled-radiator-heater-11-fins-2000w-powerful-safe-heating-black-model-ngh-3211b-134097102.html"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": false,
-     "last_checked": "2026-12-13",
-     "price": 4250,
-     "stale": true,
-     "store": "raneen",
-     "url": "https://www.raneen.com/en/el1019392blk-conf"
     }
    ],
    "spec": "11 ريشة • 2000 وات • زيت • 3 مستويات حرارة • حماية من السخونة الزائدة • عجلات • أسود",
@@ -6132,15 +5971,6 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/tefal-vg4110ee-silence-force-desk-fan-16-inch-3-speeds-6-blades-plaes-black-3-years-warranty.-135073628.html"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": false,
-     "last_checked": "2026-12-13",
-     "price": 2424,
-     "stale": true,
-     "store": "raneen",
-     "url": "https://www.raneen.com/en/el1103266blk"
     }
    ],
    "spec": "16 بوصة • 75 وات • 3 سرعات • 6 ريش • تدفق 100 م³/دقيقة • تذبذب تلقائي • أسود",
@@ -6319,15 +6149,6 @@
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/compact-power-vacuum-cleaner-bagless-1-5l-capacity-2000-w-tw3751eg-black-blue/N70014588V/p/?o=dcdbc38133f6c95e"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": false,
-     "last_checked": "2026-12-13",
-     "price": 4998,
-     "stale": true,
-     "store": "sharafdg",
-     "url": "http://egypt.sharafdg.com/product/tefal-compact-power-vacuum-cleaner-bagless-750w2000w-15l-capacity-black-turquoise-tw3751eg/"
     }
    ],
    "spec": "750 وات (قوة 2000 وات) • بدون كيس • سعة 1.5 لتر • فلترة 99.98% • كابل 8.8 م • أسود/أزرق",
@@ -6354,16 +6175,6 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/toshiba-liter-vacuum-cleaner-with-precise-and-adjustable-airflow-21-liter-capacity-2000-watts-blackaqua-blue-vc-dr200acmeb-134481323.html"
-    },
-    {
-     "affiliate_url": null,
-     "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": 9230,
-     "price": 7029,
-     "stale": false,
-     "store": "raneen",
-     "url": "https://www.raneen.com/en/vc-dr200acme-b-rofaeeltrade-conf"
     }
    ],
    "spec": "2000 وات • سعة 21 لتر • شفط 21,000 باسكال • فلتر HEPA • كابل 6 م • أسود/أزرق مائي",
@@ -12796,16 +12607,6 @@
      "stale": false,
      "old_price": 3850,
      "affiliate_todo": "mint jmia.io short link"
-    },
-    {
-     "store": "raneen",
-     "price": 2886,
-     "url": "https://www.rayashop.com/ar/fresh-relax-electric-water-heater-30-liters-white-fresh-500014261-500014261-white-althouraya-ha-1-4e52234c-043fc75d",
-     "affiliate_url": null,
-     "last_checked": "2026-12-19",
-     "read_at": "2026-12-19T20:00:00+02:00",
-     "stale": false,
-     "old_price": 3608
     }
    ],
    "spec": "سخان كهرباء • 30 لتر • أبيض",
@@ -12843,16 +12644,6 @@
      "stale": false,
      "old_price": 3664,
      "affiliate_todo": "mint jmia.io short link"
-    },
-    {
-     "store": "raneen",
-     "price": 3299,
-     "url": "https://www.rayashop.com/ar/fresh-relax-electric-water-heater-40-liters-white-fresh-500014263-250117",
-     "affiliate_url": null,
-     "last_checked": "2026-12-19",
-     "read_at": "2026-12-19T20:00:00+02:00",
-     "stale": false,
-     "old_price": 4124
     }
    ],
    "spec": "سخان كهرباء • 40 لتر • أبيض",
@@ -13143,15 +12934,6 @@
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/horizontal-water-heater-rubis-pro-50-h-white-silver/N70251728V/p/"
-    },
-    {
-     "store": "raneen",
-     "price": 8320,
-     "url": "https://www.rayashop.com/ar/ariston-rubis-pro-50-h-eg-electric-water-heater-50-liters-white",
-     "affiliate_url": null,
-     "last_checked": "2026-12-19",
-     "read_at": "2026-12-19T20:00:00+02:00",
-     "stale": false
     }
    ],
    "spec": "سخان كهرباء أفقي • 50 لتر • أبيض/فضي",
