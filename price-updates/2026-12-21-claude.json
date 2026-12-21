@@ -964,5 +964,47 @@
   "price": 17665,
   "read_at": "2026-12-21T09:52:00+02:00",
   "url": "https://www.noon.com/egypt-en/redmi-note-17-dual-sim-celestial-purple-8gb-ram-256gb-5g-middle-east-version/N72965323V/p/?o=bd611ba42e5b295e"
+ },
+ {
+  "productId": "samsung-galaxy-a18-4g-6gb-128gb-black",
+  "store": "noon",
+  "price": 13999,
+  "read_at": "2026-12-21T10:02:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-a18-dual-sim-4g-black-6gb-ram-128gb-middle-east-version/N72469334V/p/"
+ },
+ {
+  "productId": "tecno-spark-50-4g-6gb-128gb-ink-black",
+  "store": "noon",
+  "price": 10319,
+  "read_at": "2026-12-21T10:02:00+02:00",
+  "url": "https://www.noon.com/egypt-en/spark-50-dual-sim-ink-black-6gb-ram-128gb-4g-middle-east-version/N70384426V/p/"
+ },
+ {
+  "productId": "huawei-nova-y74-4g-8gb-256gb-black",
+  "store": "noon",
+  "price": 11430,
+  "read_at": "2026-12-21T10:02:00+02:00",
+  "url": "https://www.noon.com/egypt-en/nova-y74-dual-sim-smartphone-black-8gb-256gb-middle-east-version/N70400543V/p/"
+ },
+ {
+  "productId": "joyroom-jr-w050-magnetic-power-bank-10000mah-ring-holder-black",
+  "store": "noon",
+  "price": 1040,
+  "read_at": "2026-12-21T10:02:00+02:00",
+  "url": "https://www.noon.com/egypt-en/10000-mah-magnetic-wireless-10000mah-fast-charging-power-bank-20w-pd-fast-charging-15w-wireless-strong-ring-grip-kickstand-feature-3-device-charging-at-once-smart-temp-control-certified-safe-black/N53411591A/p/"
+ },
+ {
+  "productId": "xiaomi-poco-c95-pro-4g-8gb-256gb-blue",
+  "store": "noon",
+  "price": 14300,
+  "read_at": "2026-12-21T10:02:00+02:00",
+  "url": "https://www.noon.com/egypt-en/poco-c95-pro-dual-sim-blue-8gb-256g-4g-global-version/N70434118V/p/"
+ },
+ {
+  "productId": "vivo-y21-5g-4gb-128gb-black",
+  "store": "noon",
+  "price": 12970,
+  "read_at": "2026-12-21T10:02:00+02:00",
+  "url": "https://www.noon.com/egypt-en/y21-ai-5g-dual-sim-black-4gb-ram-128gb-middle-east-version/N70405323V/p/"
  }
 ]
