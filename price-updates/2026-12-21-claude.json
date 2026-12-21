@@ -1398,5 +1398,26 @@
   "price": 12599,
   "read_at": "2026-12-21T16:53:00+02:00",
   "url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-black-6gb-ram-256gb-4g-middle-east-version/N70431090V/p/"
+ },
+ {
+  "productId": "iphone-17-5g-256gb-black-esim-only",
+  "store": "noon",
+  "price": 71111.9,
+  "read_at": "2026-12-21T17:11:00+02:00",
+  "url": "https://www.noon.com/egypt-en/iphone-17-256gb-esim-only-black-5g-with-facetime-international-version/N70211665V/p/"
+ },
+ {
+  "productId": "iphone-17-pro-max-5g-256gb-blue-nano-esim",
+  "store": "noon",
+  "price": 97000,
+  "read_at": "2026-12-21T17:11:00+02:00",
+  "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-deep-blue-5g-nano-sim-e-sim-with-facetime-middle-east-version/N70261591V/p/"
+ },
+ {
+  "productId": "iphone-17-pro-max-5g-256gb-blue-nano-esim",
+  "store": "noon",
+  "price": 97666.65,
+  "read_at": "2026-12-21T17:11:00+02:00",
+  "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-deep-blue-5g-with-facetime-international-version/N70211580V/p/"
  }
 ]
