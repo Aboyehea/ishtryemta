@@ -1279,5 +1279,19 @@
   "price": 11999,
   "read_at": "2026-12-21T14:15:00+02:00",
   "url": "https://www.jumia.com.eg/realme-c75x-dual-sim-6gb-ram-128gb-4g-middle-east-version-coral-pink-135137213.html"
+ },
+ {
+  "productId": "ariston-heater-rubis-pro-50",
+  "store": "noon",
+  "price": 3939,
+  "read_at": "2026-12-21T14:35:00+02:00",
+  "url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-50-liters-rubis-pro-50-v-eg-1-white/N70154614V/p/?o=d38adddfd413169d"
+ },
+ {
+  "productId": "ariston-heater-speed-evo-10ng-gas",
+  "store": "noon",
+  "price": 5892.95,
+  "read_at": "2026-12-21T14:35:00+02:00",
+  "url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-with-adaptor-speed-evo-10-l-ng-adpt-white/N70249482V/p/?o=ae49bd8e43f24bfe"
  }
 ]
