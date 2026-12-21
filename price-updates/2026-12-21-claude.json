@@ -320,5 +320,19 @@
         "price": 1936.35,
         "read_at": "2026-12-21T05:24:00+02:00",
         "url": "https://www.noon.com/egypt-en/electric-kettle-1-7-l-2200-w-zjm01-a0bk-stainless-steel/N53370354A/p/"
+    },
+    {
+        "productId": "20000-mah-power-bank-30w-2type-c-1-usb-a-battery-pack-fast-c",
+        "store": "noon",
+        "price": 1559,
+        "read_at": "2026-12-21T05:33:00+02:00",
+        "url": "https://www.noon.com/egypt-en/20000-mah-power-bank-30w-2type-c-1-usb-a-battery-pack-fast-charging-portable-charger-safe-certificate-led-display-portable-size-compatible-with-iphone-18-pro-iphone-18-pro-max-iphone-duo-ipad-iphone-16-galaxy-s25-s24-ultra-airpods-20000mah-30w/N70193451V/p/"
+    },
+    {
+        "productId": "20000-mah-anker-zolo-power-bank-45w-max-fast-charging-20-000",
+        "store": "noon",
+        "price": 1800,
+        "read_at": "2026-12-21T05:34:00+02:00",
+        "url": "https://www.noon.com/egypt-en/20000-mah-anker-zolo-power-bank-45w-max-fast-charging-20-000mah-battery-pack-with-dual-built-in-cables-1-usb-c-and-1-usb-a-port-for-iphone-18-17-16-15-series-samsung-macbook-ipad-and-more-blue-blue/N70246520V/p/"
     }
 ]
