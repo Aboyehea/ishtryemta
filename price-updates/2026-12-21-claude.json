@@ -1608,5 +1608,26 @@
   "price": 19890,
   "read_at": "2026-12-21T21:00:00+02:00",
   "url": "https://www.noon.com/egypt-en/mission-pro-cool-only-12k-1-5-hp-m1sct-12crn-q8-white/N53401322A/p/"
+ },
+ {
+  "productId": "haier-ac-1-5hp-hsu-12kcric",
+  "store": "noon",
+  "price": 18992.16,
+  "read_at": "2026-12-21T21:10:00+02:00",
+  "url": "https://www.noon.com/egypt-en/haier-1-5-hp-cooling-only-smart-eco-inverter-hsu-12kcric-1-5-m-1000-w-hsu-12kcric-hsu-12kcrica-hsu-12kcroc-r32a-white/N70103858V/p/"
+ },
+ {
+  "productId": "carrier-ac-1-5hp-m1seft-12crn8f-q8",
+  "store": "noon",
+  "price": 19368.25,
+  "read_at": "2026-12-21T21:10:00+02:00",
+  "url": "https://www.noon.com/egypt-en/xtreme-pro-1-5hp-cool-only-m1seft-12crn8f-q8-m0seft-12cn8-x2q8-white/N70371023V/p/"
+ },
+ {
+  "productId": "midea-ac-1-5hp-msct-12cr",
+  "store": "noon",
+  "price": 19500,
+  "read_at": "2026-12-21T21:10:00+02:00",
+  "url": "https://www.noon.com/egypt-en/split-air-conditioner-1-5-horse-power-cooling-only-msct-12cr-white/N52080682A/p/"
  }
 ]
