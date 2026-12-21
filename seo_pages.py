@@ -1523,7 +1523,6 @@ def hub_html(pl, cid):
             f'<a href="/brand/{pl["brand_slugs"][b]}.html">أسعار {e(b)}</a>'
             for b in brands_here[:8])
         top += " · " + links
-    bits.append(top + "</p>")
     gift_links = [g for g in GIFT_PAGES if cid in g["cats"]]
     if gift_links:
         top += " · " + " ".join(
@@ -1533,6 +1532,7 @@ def hub_html(pl, cid):
         top += " · " + " ".join(
             f'<a href="/offers/{o["store"]}-{o["cat"]}.html">عروض '
             f'{e(B.STORE_LABELS.get(o["store"], o["store"]))}</a>' for o in store_links)
+    bits.append(top + "</p>")
     if fams:
         bits.append('<ul class="also">' + "".join(
             f'<li><a href="/price/{f["slug"]}.html">{e(f["short"])} — من {money(f["low"])} جنيه</a></li>'
