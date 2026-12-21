@@ -458,7 +458,7 @@
    "drop": false,
    "id": "unionair-cooker-max11",
    "image": "https://media.btech.com/catalogs/9/a/b/c/9abc2c57266a61fac697471f9aefdc9e176aaa83_unionaire_gas_cookers_5_burners_2_.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-21",
    "name": "بوتاجاز يونيون إير ماكس 11 — 5 شعلة، 60×80 سم",
    "retailers": [
     {
@@ -468,13 +468,25 @@
      "stale": true,
      "store": "amazon",
      "url": "https://www.amazon.eg/dp/B0BD5WX5RL/ref=cm_sw_r_cso_cp_apin_dp_9E7DK51XJY8NN20J4WHY_1"
+    },
+    {
+     "affiliate_url": null,
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 11999,
+     "read_at": "2026-12-21T17:55:00+02:00",
+     "sku": "UN045HA1TLMPFNAFAMZ",
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/unionaire-gas-cooker-5-burners-6080-cm-digital-with-fan-half-safety-stainless-c68ss-gc-447-fd-so-m13-2w-al-134248101.html"
     }
    ],
    "spec": "نصف أمان + مروحة • ستانلس ستيل",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
+   "verdict": null,
+   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع",
    "stores_priced": 1,
-   "stores_tracked": 0,
+   "stores_tracked": 1,
    "compare": false
   },
   {
@@ -517,25 +529,37 @@
    "drop": false,
    "id": "unionair-fridge-440",
    "image": "https://elghazawy.b-cdn.net/198525/1-1_wedty3eyb3k2m2il.webp",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-21",
    "name": "ثلاجة يونيون إير نوفروست — 440 لتر، URN-600",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/350-urn420lbl/ZF2276CB88E857E8166B5Z/p/?o=zf2276cb88e857e8166b5z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-17",
-     "price": 18999,
+     "last_checked": "2026-12-21",
      "stale": true,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/350-urn420lbl/ZF2276CB88E857E8166B5Z/p/?o=zf2276cb88e857e8166b5z-1"
+     "url": "https://www.noon.com/egypt-en/350-urn420lbl/ZF2276CB88E857E8166B5Z/p/?o=zf2276cb88e857e8166b5z-1",
+     "unavailable": true
+    },
+    {
+     "affiliate_url": null,
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 21249,
+     "read_at": "2026-12-21T17:55:00+02:00",
+     "sku": "UN045HA2YN3O7NAFAMZ",
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/unionaire-refrigerator-440l-2-doors-digital-black-urn-600lbg1a-dthr-134171197.html"
     }
    ],
    "spec": "ديجيتال • موتور انفرتر • 2 باب",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
+   "verdict": null,
+   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع",
    "stores_priced": 1,
-   "stores_tracked": 0,
+   "stores_tracked": 1,
    "compare": false
   },
   {
@@ -752,7 +776,7 @@
    "spec": "ميكانيكي • 1500 وات • أبيض",
    "verdict": "wait",
    "verdict_reason": "السعر طلع من 4,241.35 لـ 4,699 جنيه على نون — استنى نزول",
-   "stores_priced": 3,
+   "stores_priced": 2,
    "stores_tracked": 2,
    "compare": true
   },
@@ -948,7 +972,7 @@
    "spec": "كوارتز • حزام مطاطي • مقاومة للماء 100 متر • بطارية 10 سنوات • كيس 54 مم",
    "verdict": "buy",
    "verdict_reason": "نون أرخص سعر حالي 3,105 جنيه",
-   "stores_priced": 2,
+   "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
   },
@@ -957,25 +981,38 @@
    "drop": false,
    "id": "casio-mtp-v001gl-9budf",
    "image": "https://www.stylebud.com/cdn/shop/files/CasioMTP-V001GL-9BUDFWatch_1_2f99b44e-9907-48f1-983b-559e9d631362.jpg?v=1724658596&width=3840",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-21",
    "name": "ساعة كاسيو MTP-V001GL-9BUDF — أنالوج جلد ذهبي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/leather-analog-wrist-watch-mtp-v001gl-9budf/Z96A16C1472ED0EB43991Z/p/?o=abf3465cd9aecabb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-17",
+     "last_checked": "2026-12-21",
      "price": 1990,
      "stale": true,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-ar/leather-analog-wrist-watch-mtp-v001gl-9budf/Z96A16C1472ED0EB43991Z/p/?o=abf3465cd9aecabb"
+     "url": "https://www.noon.com/egypt-ar/leather-analog-wrist-watch-mtp-v001gl-9budf/Z96A16C1472ED0EB43991Z/p/?o=abf3465cd9aecabb",
+     "unavailable": true
+    },
+    {
+     "affiliate_url": null,
+     "deep_link_todo": true,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 2065,
+     "read_at": "2026-12-21T17:55:00+02:00",
+     "sku": "CA616FC2U7THNNAFAMZ",
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/casio-mens-gold-dial-leather-band-watch-mtp-v001gl-9b-analog-134658617.html"
     }
    ],
    "spec": "كوارتز • حزام جلد بني • ميناء ذهبي • كيس 38 مم • مقاومة للماء",
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
+   "verdict": null,
+   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع",
    "stores_priced": 1,
-   "stores_tracked": 0,
+   "stores_tracked": 1,
    "compare": false
   },
   {
@@ -3022,7 +3059,7 @@
    "spec": "600 وات • سرعتان • كوب 600 مل • شفرات ستانلس • نظام EasyTwist • أبيض وأزرق",
    "verdict": "buy",
    "verdict_reason": "نزل من 2,269 لـ 2,190 — وفّرت 79 جنيه",
-   "stores_priced": 2,
+   "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
   },
@@ -3049,7 +3086,7 @@
    "spec": "1500 وات • 5 لتر • تحكم ديجيتال • 8 برامج طهي • تايمر 60 دقيقة • وظيفة تجفيف وتدفئة • أسود",
    "verdict": "wait",
    "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
-   "stores_priced": 1,
+   "stores_priced": 0,
    "stores_tracked": 0,
    "compare": false
   },
@@ -3204,7 +3241,7 @@
    "spec": "RUBIS PRO 50 V EG • 50 لتر • تيتانيوم • عنصر نحاس • 1500 وات • أبيض",
    "verdict": "buy",
    "verdict_reason": "نزل من 3,998.95 لـ 3,949 — وفّرت 49.95 جنيه",
-   "stores_priced": 3,
+   "stores_priced": 2,
    "stores_tracked": 2,
    "compare": true
   },
@@ -3269,7 +3306,7 @@
    "spec": "10 لتر • غاز طبيعي • شاشة ديجيتال • إشعال إلكتروني • ضمان 3 سنوات • رمادي",
    "verdict": "buy",
    "verdict_reason": "جوميا أرخص سعر حالي 6,399 جنيه",
-   "stores_priced": 2,
+   "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
   },
@@ -3294,7 +3331,7 @@
    "spec": "50 لتر • 1500 وات • عزل بولي يوريثان • ترمومتر تناظري • أمان مزدوج • أبيض",
    "verdict": "buy",
    "verdict_reason": "نزل من 3,540 لـ 3,299 — وفّرت 241 جنيه",
-   "stores_priced": 2,
+   "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
   },
@@ -4992,7 +5029,7 @@
    "spec": "ديجيتال • وقت العالم 31 منطقة زمنية • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.2 مم",
    "verdict": "buy",
    "verdict_reason": "جوميا أرخص سعر حالي 2,549 جنيه",
-   "stores_priced": 2,
+   "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
   },
@@ -5017,7 +5054,7 @@
    "spec": "ديجيتال • وقت العالم 31 منطقة زمنية • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.1 مم",
    "verdict": "buy",
    "verdict_reason": "جوميا أرخص سعر حالي 2,750 جنيه",
-   "stores_priced": 2,
+   "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
   },
@@ -5117,7 +5154,7 @@
    "spec": "أنالوج-ديجيتال • تيليميمو 30 • بطارية 10 سنوات • مقاومة للماء 100 متر • 48.8 مم",
    "verdict": "buy",
    "verdict_reason": "جوميا أرخص سعر حالي 4,300 جنيه",
-   "stores_priced": 2,
+   "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
   },
@@ -5182,7 +5219,7 @@
    "spec": "ديجيتال • بطارية 7 سنوات • مقاومة للماء 50 متر • 44.4 مم",
    "verdict": "buy",
    "verdict_reason": "نزل من 2,150 لـ 1,472 — وفّرت 678 جنيه",
-   "stores_priced": 2,
+   "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
   },
@@ -6180,7 +6217,7 @@
    "spec": "2000 وات • سعة 21 لتر • شفط 21,000 باسكال • فلتر HEPA • كابل 6 م • أسود/أزرق مائي",
    "verdict": "buy",
    "verdict_reason": "جوميا أرخص سعر حالي 6,449 جنيه (اتفحص 19 ديسمبر 2026)",
-   "stores_priced": 2,
+   "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
   },
@@ -12612,7 +12649,7 @@
    "spec": "سخان كهرباء • 30 لتر • أبيض",
    "verdict": "buy",
    "verdict_reason": "نون أرخص سعر متتبّع حالي 2,997.75 جنيه",
-   "stores_priced": 3,
+   "stores_priced": 2,
    "stores_tracked": 2,
    "compare": true
   },
@@ -12649,7 +12686,7 @@
    "spec": "سخان كهرباء • 40 لتر • أبيض",
    "verdict": "wait",
    "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
-   "stores_priced": 2,
+   "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
   },
@@ -12939,7 +12976,7 @@
    "spec": "سخان كهرباء أفقي • 50 لتر • أبيض/فضي",
    "verdict": "buy",
    "verdict_reason": "نون أرخص سعر حالي 7,498.95 جنيه — السعر نازل، اشتري دلوقتي",
-   "stores_priced": 2,
+   "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
   },
