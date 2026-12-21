@@ -1048,5 +1048,40 @@
   "price": 112251.51,
   "read_at": "2026-12-21T10:15:00+02:00",
   "url": "https://www.jumia.com.eg/apple-iphone-18-pro-256gb-nano-sim-esim-5g-with-facetime-glacier-135235595.html"
+ },
+ {
+  "productId": "xiaomi-redmi-note-17-pro-max-5g-12gb-256gb-black",
+  "store": "jumia",
+  "price": 31499,
+  "read_at": "2026-12-21T10:27:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-note-17-pro-max-dual-sim-5g-12gb-256gb-black-free-buds-8-active-watch-5-active-135346450.html"
+ },
+ {
+  "productId": "xiaomi-redmi-note-15-pro-plus-5g-12gb-512gb-glacier-blue",
+  "store": "noon",
+  "price": 29326,
+  "read_at": "2026-12-21T10:28:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-glacier-blue-12gb-ram-512-5g-middle-east-version/N70286294V/p/?o=eb585b4aae1d43ad"
+ },
+ {
+  "productId": "apple-iphone-18-pro-max-5g-12gb-256gb-glacier",
+  "store": "noon",
+  "price": 114499,
+  "read_at": "2026-12-21T10:29:00+02:00",
+  "url": "https://www.noon.com/egypt-en/iphone-18-pro-max-256gb-nano-sim-esim-glacier-5g-with-facetime-international-version/N70434548V/p/?o=c50fb9778aaf846c"
+ },
+ {
+  "productId": "samsung-galaxy-s26-5g-12gb-256gb-cobalt-violet",
+  "store": "noon",
+  "price": 51483,
+  "read_at": "2026-12-21T10:30:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-s26-dual-sim-cobalt-violet-12gb-ram-256gb-5g-middle-east-version/N70283840V/p/?o=e812786fa14f682c"
+ },
+ {
+  "productId": "huawei-nova-15-max-4g-8gb-256gb-lake-cyan",
+  "store": "noon",
+  "price": 18099,
+  "read_at": "2026-12-21T10:31:00+02:00",
+  "url": "https://www.noon.com/egypt-en/nova-15-max-dual-sim-lake-cyan-256gb-8gb-4g-middle-east-version/N70395847V/p/?o=ff94ce7217dd936c"
  }
 ]
