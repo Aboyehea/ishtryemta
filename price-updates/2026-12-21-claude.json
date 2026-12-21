@@ -600,5 +600,47 @@
   "price": 40937,
   "read_at": "2026-12-21T08:24:00+02:00",
   "url": "https://www.noon.com/egypt-en/reno-16-5g-dual-sim-and-esim-pop-white-12gb-ram-256gb-middle-east-version/N70408747V/p/?o=c6c2f8f94a1bf5ec"
+ },
+ {
+  "productId": "honor-600-5g-8gb-256gb-orange",
+  "store": "noon",
+  "price": 28770,
+  "read_at": "2026-12-21T08:33:00+02:00",
+  "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-orange-middle-east-version/N70350074V/p/?o=ece56f4dc1dce34d"
+ },
+ {
+  "productId": "infinix-note-60-pro-5g-12gb-256gb-mist-titanium",
+  "store": "jumia",
+  "price": 23999,
+  "read_at": "2026-12-21T08:33:00+02:00",
+  "url": "https://www.jumia.com.eg/infinix-note-60-pro-dual-sim-256gb-12gb-5g-mist-titanium-135037034.html"
+ },
+ {
+  "productId": "samsung-galaxy-a18-4g-6gb-128gb-silver",
+  "store": "noon",
+  "price": 13999,
+  "read_at": "2026-12-21T08:34:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-a18-dual-sim-4g-silver-6gb-ram-128gb-middle-east-version/N72469328V/p/?o=cedf89e570aab1cc"
+ },
+ {
+  "productId": "honor-600-lite-5g-8gb-256gb-velvet-black",
+  "store": "noon",
+  "price": 23716,
+  "read_at": "2026-12-21T08:35:00+02:00",
+  "url": "https://www.noon.com/egypt-en/600-lite-dual-sim-5g-velvet-black-8gb-ram-256gb-middle-east-version/N70306363V/p/?o=bfb8b9d2ccc5badc"
+ },
+ {
+  "productId": "samsung-galaxy-a37-5g-8gb-256gb-awesome-gray-green",
+  "store": "jumia",
+  "price": 25055,
+  "read_at": "2026-12-21T08:37:00+02:00",
+  "url": "https://www.jumia.com.eg/galaxy-a37-dual-sim-5g-8gb-256gb-awesome-gray-green-samsung-mpg3968008.html"
+ },
+ {
+  "productId": "samsung-galaxy-a37-5g-8gb-256gb-awesome-gray-green",
+  "store": "noon",
+  "price": 24499,
+  "read_at": "2026-12-21T08:37:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-a37-dual-sim-awesome-graygreen-8gb-ram-256gb-5g-middle-east-version/N70320354V/p/?o=e3918ca04abf060e"
  }
 ]
