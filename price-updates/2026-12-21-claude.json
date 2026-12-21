@@ -1006,5 +1006,47 @@
   "price": 12970,
   "read_at": "2026-12-21T10:02:00+02:00",
   "url": "https://www.noon.com/egypt-en/y21-ai-5g-dual-sim-black-4gb-ram-128gb-middle-east-version/N70405323V/p/"
+ },
+ {
+  "productId": "huawei-nova-16s-5g-12gb-256gb-starry-black",
+  "store": "noon",
+  "price": 28673,
+  "read_at": "2026-12-21T10:15:00+02:00",
+  "url": "https://www.noon.com/egypt-en/nova-16s-dual-sim-smartphone-black-12gb-ram-256gb-middle-east-version/N70652273V/p/"
+ },
+ {
+  "productId": "honor-play20a-4g-4gb-64gb-light-blue",
+  "store": "jumia",
+  "price": 7966,
+  "read_at": "2026-12-21T10:15:00+02:00",
+  "url": "https://www.jumia.com.eg/play-20a-dual-sim-4g-4gb-64gb-light-blue-honor-mpg3968173.html"
+ },
+ {
+  "productId": "honor-play20a-4g-4gb-64gb-light-blue",
+  "store": "noon",
+  "price": 7890,
+  "read_at": "2026-12-21T10:15:00+02:00",
+  "url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-64gb-light-blue-middle-east-version/N70407562V/p/"
+ },
+ {
+  "productId": "xiaomi-redmi-17-4g-6gb-256gb-oak-green",
+  "store": "noon",
+  "price": 13030,
+  "read_at": "2026-12-21T10:15:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-oak-green-6gb-ram-256gb-4g-middle-east-version/N70431091V/p/"
+ },
+ {
+  "productId": "tecno-spark-slim-4g-8gb-256gb-cool-black",
+  "store": "jumia",
+  "price": 14432,
+  "read_at": "2026-12-21T10:15:00+02:00",
+  "url": "https://www.jumia.com.eg/tecno-spark-slim-256gb8gb-cool-black-134224994.html"
+ },
+ {
+  "productId": "apple-iphone-18-pro-5g-12gb-256gb-glacier",
+  "store": "jumia",
+  "price": 112251.51,
+  "read_at": "2026-12-21T10:15:00+02:00",
+  "url": "https://www.jumia.com.eg/apple-iphone-18-pro-256gb-nano-sim-esim-5g-with-facetime-glacier-135235595.html"
  }
 ]
