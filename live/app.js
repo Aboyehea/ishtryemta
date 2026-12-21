@@ -287,6 +287,7 @@
         shipNote([]);
         status.innerHTML = '<b>' + cmpOnly.length + '</b> مقارنة بين محلات';
         box.innerHTML = '<div class="ghead">نفس المنتج في أكتر من محل — الأرخص الأول</div>' + cmpOnly.map(compareCard).join('');
+        nudgeImages();
         return;
       }
       box.innerHTML = '';
@@ -310,6 +311,7 @@
     status.innerHTML = (cmp.length ? '<b>' + cmp.length + '</b> مقارنة بين محلات' + (feedCount ? ' و' : '') : '') +
       (feedCount ? '<b>' + feedCount + '</b> نتيجة' + (note ? ' — ' + esc(note) : '') : '');
     box.innerHTML = head + list.map(function (p) { return cardHtml(p, fx); }).join('');
+    nudgeImages();
     // A card whose image fails to load is removed rather than shown broken.
     Array.prototype.forEach.call(box.querySelectorAll('img'), function (img) {
       img.addEventListener('error', function () {
@@ -426,13 +428,39 @@
     out.sort(function (a, b) { return a.offers[0][1] - b.offers[0][1]; });
     return out.slice(0, 12);
   }
+  /* A catalogue image can be a 1.2 MB 800px JPEG. The card shows it at
+     120px, so ask the CDN for 240px: the same picture for a twentieth of the
+     bytes, which is what matters on an Egyptian mobile connection. */
+  function smallImage(url) {
+    if (!url) return '';
+    if (url.indexOf('f.nooncdn.com') >= 0) return url.replace(/([?&])width=\d+/, '$1width=240');
+    if (url.indexOf('?') < 0) return url + '?width=240';
+    return url;
+  }
+
+  /* Chrome sometimes leaves a lazily-loaded image unloaded when the cards were
+     inserted after the page had already been scrolled - the box stays empty.
+     A visible image that has not started after a moment is told to load. */
+  function nudgeImages() {
+    setTimeout(function () {
+      Array.prototype.forEach.call(document.querySelectorAll('#results img'), function (img) {
+        if (img.complete && img.naturalWidth > 0) return;
+        var r = img.getBoundingClientRect();
+        if (r.bottom < -200 || r.top > (window.innerHeight + 400)) return;
+        var src = img.getAttribute('src');
+        img.removeAttribute('loading');
+        img.src = src;
+      });
+    }, 900);
+  }
+
   function compareCard(it) {
     var best = it.offers[0];
     var rows = it.offers.map(function (o, i) {
       return '<li' + (i === 0 ? ' class="best"' : '') + '><span class="ostore">' + esc(o[0]) + '</span>' +
         '<b>' + fmtEgp(o[1]) + ' جنيه</b>' + (i === 0 ? '<em>أرخص سعر</em>' : '') + '</li>';
     }).join('');
-    var img = it.img ? '<img src="' + esc(it.img) + '" alt="' + esc(it.name) + '" width="200" height="200" loading="lazy" decoding="async">' : '';
+    var img = it.img ? '<img src="' + esc(smallImage(it.img)) + '" alt="' + esc(it.name) + '" width="200" height="200" loading="lazy" decoding="async">' : '';
     return '<article class="card gcard">' +
       '<div class="gwrap">' +
       '<a class="gimg" href="' + esc(best[2]) + '" target="_blank" rel="sponsored nofollow noopener">' + img + '</a>' +
@@ -620,6 +648,7 @@
     empty.hidden = true;
     status.innerHTML = '<b>' + items.length + '</b> مقارنة بين محلات في ' + esc(label) + ' — الأرخص الأول';
     box.innerHTML = items.map(compareCard).join('');
+    nudgeImages();
   }
 
   function boot() {
