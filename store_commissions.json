@@ -49,8 +49,31 @@
       "status": "active",
       "status_label": "شغال",
       "rate": {
-        "kind": "unknown",
-        "note": "نسب أمازون بتختلف بالقسم ومحتاجة تأكيد من حساب Associates"
+        "kind": "category",
+        "categories": {
+          "fashion-men": 14,
+          "fashion-women": 14,
+          "shoes": 14,
+          "bags": 14,
+          "watches": 12,
+          "car": 8,
+          "beauty": 8,
+          "sports": 8,
+          "perfumes": 8,
+          "baby": 5,
+          "home": 5,
+          "kitchen": 5,
+          "big": 5,
+          "tools": 5,
+          "screens": 5,
+          "audio": 5,
+          "heaters": 5,
+          "laptops": 4,
+          "gaming": 4,
+          "phones": 2,
+          "power-banks": 2
+        },
+        "note": "جدول عمولة Amazon.eg الرسمي (affiliate-program.amazon.eg/help/node/topic/GRXPHT8U84RAYDXZ، اتقرأ 21 ديسمبر): ملابس وأحذية وشنط ونظارات 14% · ساعات 12% · سيارات وتجميل ورياضة 8% · أطفال وأثاث وبيت ومطبخ وأجهزة كبيرة وعدد 5% · كمبيوتر وألعاب فيديو 4% · موبايلات وكاميرات 2% · أي قسم تاني 5%."
       }
     },
     {
@@ -61,7 +84,7 @@
       "status_label": "شغال",
       "rate": {
         "kind": "unknown",
-        "note": "نسب بالقسم في Admitad، محتاجة قراءة من صفحة البرنامج"
+        "note": "نسبة برنامج AliExpress WW في Admitad لسه ما اتقرأتش: API مش بيطلّعها (rate_of_approve بس) وصفحة البرنامج في الكابينت ما فتحتش. المصادر العامة بتقول 0-9% حسب القسم، ودي مش حجة كفاية لرقم في اللوحة."
       }
     },
     {
