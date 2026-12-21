@@ -1096,15 +1096,23 @@ def home_lead(payload, per_cat=2, total=24, seed=None):
     def has_price(p):
         return any(x.get("price") for x in (p.get("prices") or []))
 
-    picks, seen = [], set()
+    picks, seen, pools = [], set(), {}
     for cat in HOME_CATS:
         pool = [p for p in payload if p.get("cat") == cat and has_price(p)]
         cmp_ = sorted([p for p in pool if p.get("compare")], key=lambda p: h(p["id"]))
         rest = sorted([p for p in pool if not p.get("compare")], key=lambda p: h(p["id"]))
-        for p in (cmp_ + rest)[:per_cat]:
-            if p["id"] not in seen:
-                seen.add(p["id"])
-                picks.append(p)
+        pools[cat] = (cmp_ + rest)[:per_cat]
+    # Interleave: one card per category before any category gets its second, so
+    # the first row a visitor sees is a phone, a laptop, a screen, a fridge and
+    # so on - not two phones in a row. Owner 2026-12-21.
+    for round_ in range(per_cat):
+        for cat in HOME_CATS:
+            row = pools.get(cat) or []
+            if round_ < len(row) and row[round_]["id"] not in seen:
+                seen.add(row[round_]["id"])
+                picks.append(row[round_])
+            if len(picks) >= total:
+                break
         if len(picks) >= total:
             break
     if len(picks) < total:
@@ -1980,12 +1988,20 @@ function homeLead(list, perCat, total){
   perCat = perCat || 2; total = total || 24;
   const hasPrice = p => (p.prices || []).some(x => x.price);
   const picks = [], seen = new Set();
+  const pools = {};
   for (const cat of HOME_CATS){
     const pool = list.filter(p => p.cat === cat && hasPrice(p));
     const cmp = pool.filter(p => p.compare).sort((a,b) => homeHash(a.id) - homeHash(b.id));
     const rest = pool.filter(p => !p.compare).sort((a,b) => homeHash(a.id) - homeHash(b.id));
-    for (const p of cmp.concat(rest).slice(0, perCat)){
-      if (!seen.has(p.id)){ seen.add(p.id); picks.push(p); }
+    pools[cat] = cmp.concat(rest).slice(0, perCat);
+  }
+  /* one per category before any category gets its second, so the first row is
+     twelve different things (owner 2026-12-21) */
+  for (let round = 0; round < perCat; round++){
+    for (const cat of HOME_CATS){
+      const row = pools[cat] || [];
+      if (round < row.length && !seen.has(row[round].id)){ seen.add(row[round].id); picks.push(row[round]); }
+      if (picks.length >= total) break;
     }
     if (picks.length >= total) break;
   }
