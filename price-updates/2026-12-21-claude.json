@@ -1202,5 +1202,33 @@
   "price": 3110,
   "read_at": "2026-12-21T13:00:00+02:00",
   "url": "https://www.noon.com/egypt-en/runfalcon-6-shoes/ZDF613B613056458FC501Z/p/?o=c8098c39c96aa83c"
+ },
+ {
+  "productId": "adidas-lite-racer-4-0",
+  "store": "noon",
+  "price": 2445,
+  "read_at": "2026-12-21T13:11:00+02:00",
+  "url": "https://www.noon.com/egypt-ar/lite-racer-4-0/ZEC60956632E567EDF845Z/p/?o=d3bdf2efbbc3e06e"
+ },
+ {
+  "productId": "adidas-galaxy-7",
+  "store": "noon",
+  "price": 2232,
+  "read_at": "2026-12-21T13:11:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-7-running-shoes/ZF74997778F5FE7452071Z/p/?o=b4443d81d7a7e26b"
+ },
+ {
+  "productId": "cerave-foaming-cleanser-236ml",
+  "store": "noon",
+  "price": 419.05,
+  "read_at": "2026-12-21T13:11:00+02:00",
+  "url": "https://www.noon.com/egypt-ar/~cerave/foaming-cleanser-for-normal-to-oily-skin-with-hyaluronic-acid-236ml/N47570894A/p/"
+ },
+ {
+  "productId": "lattafa-khamrah-edp-100ml",
+  "store": "jumia",
+  "price": 1480,
+  "read_at": "2026-12-21T13:11:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/lattafa-khamrah-perfume-edp-100ml-116159564.html"
  }
 ]
