@@ -461,6 +461,7 @@ tr.clickable:hover{background:#f4f8ff}
   function storeRateText(rate, cat) {
     if (!rate || rate.kind === "unknown") return '<span class="muted">غير محدد</span>';
     if (rate.kind === "flat") return (rate.value === 0 ? "0%" : rate.value + "%") + ' <span class="muted">(نسبة واحدة)</span>';
+    if (rate.kind === "range") return rate.min + "%–" + rate.max + "%" + ' <span class="muted">(نطاق حسب القسم)</span>';
     if (rate.kind === "category") {
       var v = rate.categories && rate.categories[cat];
       return (v === undefined || v === null) ? '<span class="muted">غير محدد</span>' : v + "%";

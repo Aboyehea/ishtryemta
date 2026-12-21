@@ -71,8 +71,9 @@
       "status": "active",
       "status_label": "شغال",
       "rate": {
-        "kind": "unknown",
-        "note": "لسه ما اتقرأتش من Admitad"
+        "kind": "flat",
+        "value": 10.7,
+        "note": "Admitad 24287 — نسبة واحدة على الكتالوج كله"
       }
     },
     {
@@ -82,8 +83,9 @@
       "status": "active",
       "status_label": "شغال",
       "rate": {
-        "kind": "unknown",
-        "note": "لسه ما اتقرأتش من Admitad"
+        "kind": "flat",
+        "value": 12,
+        "note": "Admitad 24295 — نسبة واحدة على الكتالوج كله"
       }
     },
     {
@@ -93,8 +95,10 @@
       "status": "active",
       "status_label": "شغال",
       "rate": {
-        "kind": "unknown",
-        "note": "لسه ما اتقرأتش من Admitad"
+        "kind": "range",
+        "min": 8,
+        "max": 12,
+        "note": "Admitad 24286 — نطاق 8-12% حسب القسم"
       }
     },
     {
@@ -104,8 +108,9 @@
       "status": "active",
       "status_label": "شغال",
       "rate": {
-        "kind": "unknown",
-        "note": "لسه ما اتقرأتش من Admitad"
+        "kind": "flat",
+        "value": 1.69,
+        "note": "Admitad 20543 — نسبة واحدة"
       }
     },
     {
@@ -115,8 +120,9 @@
       "status": "active",
       "status_label": "شغال",
       "rate": {
-        "kind": "unknown",
-        "note": "لسه ما اتقرأتش من Admitad"
+        "kind": "flat",
+        "value": 2.4,
+        "note": "Admitad 24118 — نسبة واحدة"
       }
     },
     {
@@ -126,8 +132,9 @@
       "status": "pending",
       "status_label": "قيد المراجعة",
       "rate": {
-        "kind": "unknown",
-        "note": "البرنامج موجود في Admitad والتسجيل لسه ما اكتملش"
+        "kind": "flat",
+        "value": 4,
+        "note": "Admitad 17044 — نسبة واحدة"
       }
     },
     {
@@ -137,8 +144,9 @@
       "status": "pending",
       "status_label": "قيد المراجعة",
       "rate": {
-        "kind": "unknown",
-        "note": "البرنامج موجود في Admitad والتسجيل لسه ما اكتملش"
+        "kind": "flat",
+        "value": 3.5,
+        "note": "Admitad 33090 — نسبة واحدة"
       }
     },
     {
