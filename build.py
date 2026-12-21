@@ -1570,7 +1570,7 @@ function cmpRowsHtml(p, excludeStore){
       : esc(r.store);
     const lowBadge = (shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "";
     const shipTag = r.shipIncl ? ' <span class="tag-ship">شامل الشحن لمصر</span>' : "";
-    const warn = r.note ? '<details class="ship-warn"><summary>الشحن غالي</summary><div class="ship-warn-body">' + esc(r.note) + (r.usd ? ' • السعر محوّل من ' + esc(String(r.usd)) + '$ بسعر ' + esc(String(r.fx || '')) : '') + '</div></details>' : "";
+    const warn = r.note ? '<details class="ship-warn"><summary>الشحن غالي</summary><div class="ship-warn-body">' + esc(r.note) + (r.usd ? ' • السعر محوّل من ' + esc(String(+r.usd)) + '$ بسعر ' + esc(r.fx ? String((+r.fx).toFixed(2)) : '') : '') + '</div></details>' : "";
     return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small>' + condBadge(p) + '</span></div>' + warn;
   }).join("");
   const infoHtml = info.filter(r => !r.amazon).map(r =>
@@ -1941,7 +1941,7 @@ function buildCard(p, alerts){
         : esc(r.store);
       const lowBadge = (shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "";
       const shipTag = r.shipIncl ? ' <span class="tag-ship">شامل الشحن لمصر</span>' : "";
-      const warn = r.note ? '<details class="ship-warn"><summary>الشحن غالي</summary><div class="ship-warn-body">' + esc(r.note) + (r.usd ? ' • السعر محوّل من ' + esc(String(r.usd)) + '$ بسعر ' + esc(String(r.fx || '')) : '') + '</div></details>' : "";
+      const warn = r.note ? '<details class="ship-warn"><summary>الشحن غالي</summary><div class="ship-warn-body">' + esc(r.note) + (r.usd ? ' • السعر محوّل من ' + esc(String(+r.usd)) + '$ بسعر ' + esc(r.fx ? String((+r.fx).toFixed(2)) : '') : '') + '</div></details>' : "";
       return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small>' + condBadge(p) + '</span></div>' + warn;
     }).join("") + infoRows.map(r =>
       '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + ((shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "") + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
@@ -4023,8 +4023,8 @@ def main():
                        if is_tracked_low and buy else "")
             warn = ""
             if r.get("note"):
-                conv = (f' • السعر محوّل من {html.escape(str(r["price_usd"]))}$ بسعر '
-                        f'{html.escape(str(r.get("fx_rate", "")))}'
+                conv = (f' • السعر محوّل من {html.escape(("%g" % float(r["price_usd"])))}$ بسعر '
+                        f'{html.escape(("%.2f" % float(r["fx_rate"])) if r.get("fx_rate") else "")}'
                         if r.get("price_usd") else "")
                 warn = ('<details class="ship-warn"><summary>الشحن غالي</summary>'
                         f'<div class="ship-warn-body">{html.escape(r["note"])}{conv}</div></details>')
