@@ -1058,6 +1058,55 @@ def noon_code(url):
     m = re.search(r"/([A-Z0-9]{10,})/p/", url)
     return m.group(1) if m else None
 
+HOME_CATS = ("phones", "laptops", "screens", "big", "home", "kitchen", "tools",
+             "fashion-women", "fashion-men", "shoes", "bags", "beauty", "gaming")
+
+
+def home_lead(payload, per_cat=2, total=24, seed=None):
+    """The first cards a visitor sees, spread across the catalogue.
+
+    Owner order 2026-12-21: the homepage must not look like a phone shop. A
+    visitor landing from outside should see a phone next to a laptop next to
+    clothes next to shoes, so the site reads as a lot of things at a glance.
+    Catalogue order put twelve phones on the first screen because phones are the
+    biggest category.
+
+    One or two cards per main category, comparison rows first (they are what the
+    card design shows off), and the choice is seeded with the date so the grid
+    rotates daily instead of showing the same twelve cards every day. Pure
+    function of the payload and the seed: a rebuild on the same day is stable.
+    """
+    import hashlib
+    import datetime as _dt
+    seed = seed or _dt.date.today().isoformat()
+
+    def h(pid):
+        return hashlib.md5((seed + "|" + pid).encode()).hexdigest()
+
+    def has_price(p):
+        return any(x.get("price") for x in (p.get("prices") or []))
+
+    picks, seen = [], set()
+    for cat in HOME_CATS:
+        pool = [p for p in payload if p.get("cat") == cat and has_price(p)]
+        cmp_ = sorted([p for p in pool if p.get("compare")], key=lambda p: h(p["id"]))
+        rest = sorted([p for p in pool if not p.get("compare")], key=lambda p: h(p["id"]))
+        for p in (cmp_ + rest)[:per_cat]:
+            if p["id"] not in seen:
+                seen.add(p["id"])
+                picks.append(p)
+        if len(picks) >= total:
+            break
+    if len(picks) < total:
+        for p in sorted(payload, key=lambda p: h(p["id"])):
+            if p["id"] not in seen and has_price(p):
+                seen.add(p["id"])
+                picks.append(p)
+            if len(picks) >= total:
+                break
+    return picks[:total]
+
+
 def js_products(products, history):
     out = []
     for p in products:
@@ -1106,6 +1155,7 @@ def js_products(products, history):
             "id": p["id"], "cat": p["category"], "name": p["name"],
             "spec": p.get("spec", ""), "image": p.get("image"),
             "prices": prices, "verdict": p["verdict"],
+            "compare": bool(p.get("compare")),
             "reason": null_verdict_note(p), "drop": bool(p.get("drop")),
             "dropPct": drop_pct_for(p["id"], lowest_fresh(p), history),
             "brand": brand_of(p["name"]),
@@ -1890,7 +1940,7 @@ function render(keepCount){
      phone. The first chunk paints, the sentinel after the grid pulls the next
      one in as the shopper scrolls. Search, filters, sort and the verdict all
      still run over every product — they work on the data, not on the DOM. */
-  currentList = list;
+  currentList = unfiltered ? homeOrder(list) : list;
   shownCount = 0;
   grid.innerHTML = "";
   const chunk = "IntersectionObserver" in window ? Math.min(keepCount || CHUNK, list.length) : list.length;
@@ -1901,6 +1951,45 @@ function render(keepCount){
 let currentList = [], shownCount = 0;
 const CHUNK = 24;
 let gridSentinel = null;
+
+/* The homepage reads as variety, not as a phone shop (owner 2026-12-21):
+   one or two cards per category, comparison rows first, rotating daily from a
+   date seed. Same rule as home_lead() in build.py, which paints the first
+   screen before this ever runs. */
+const HOME_CATS = ["phones","laptops","screens","big","home","kitchen","tools","fashion-women","fashion-men","shoes","bags","beauty","gaming"];
+function homeSeed(){ const d = new Date(); return d.getFullYear() + "-" + (d.getMonth()+1) + "-" + d.getDate(); }
+function homeHash(id){
+  const s = homeSeed() + "|" + id;
+  let h = 0;
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+  return h;
+}
+function homeLead(list, perCat, total){
+  perCat = perCat || 2; total = total || 24;
+  const hasPrice = p => (p.prices || []).some(x => x.price);
+  const picks = [], seen = new Set();
+  for (const cat of HOME_CATS){
+    const pool = list.filter(p => p.cat === cat && hasPrice(p));
+    const cmp = pool.filter(p => p.compare).sort((a,b) => homeHash(a.id) - homeHash(b.id));
+    const rest = pool.filter(p => !p.compare).sort((a,b) => homeHash(a.id) - homeHash(b.id));
+    for (const p of cmp.concat(rest).slice(0, perCat)){
+      if (!seen.has(p.id)){ seen.add(p.id); picks.push(p); }
+    }
+    if (picks.length >= total) break;
+  }
+  if (picks.length < total){
+    for (const p of list.slice().sort((a,b) => homeHash(a.id) - homeHash(b.id))){
+      if (!seen.has(p.id) && hasPrice(p)){ seen.add(p.id); picks.push(p); }
+      if (picks.length >= total) break;
+    }
+  }
+  return picks;
+}
+function homeOrder(list){
+  const lead = homeLead(list);
+  const ids = new Set(lead.map(p => p.id));
+  return lead.concat(list.filter(p => !ids.has(p.id)));
+}
 
 function buildCard(p, alerts){
   {
@@ -2315,7 +2404,7 @@ function boot(){
   else {
     /* keep the cards already painted; the rest of the catalogue continues
        from card 13 as the shopper scrolls */
-    currentList = PRODUCTS;
+    currentList = homeOrder(PRODUCTS);
     shownCount = Math.min(FIRST_PRODUCTS.length, PRODUCTS.length);
     fillViewport();
   }
@@ -3699,7 +3788,7 @@ def main():
         f.write(json.dumps({"products": payload}, ensure_ascii=False))
         f.write(";\n")
 
-    js = (JS.replace("__FIRST_JSON__", json.dumps(payload[:12], ensure_ascii=False))
+    js = (JS.replace("__FIRST_JSON__", json.dumps(home_lead(payload), ensure_ascii=False))
             .replace("__TOTAL__", str(len(payload)))
             .replace("__CATS_JSON__", json.dumps(cats, ensure_ascii=False))
             .replace("__SEARCH_GROUPS__", json.dumps(search_groups(), ensure_ascii=False))
