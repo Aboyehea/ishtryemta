@@ -796,5 +796,68 @@
   "price": 17390,
   "read_at": "2026-12-21T09:18:00+02:00",
   "url": "https://www.jumia.com.eg/ar/vivo-y500-6.83-6gb256gb-4g-mobile-phone-white-134869405.html"
+ },
+ {
+  "productId": "xiaomi-redmi-17-5g-6gb-256gb-deep-blue",
+  "store": "noon",
+  "price": 14999,
+  "read_at": "2026-12-21T09:26:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-deep-blue-middle-east-version/N70437685V/p/?o=b448b7a1ea3a602e"
+ },
+ {
+  "productId": "xiaomi-redmi-note-15-pro-5g-12gb-512gb-titanium",
+  "store": "noon",
+  "price": 26939,
+  "read_at": "2026-12-21T09:26:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-titanium-12gb-ram-512-5g-middle-east-version/N70286290V/p/?o=f7c8afe300b12e7a"
+ },
+ {
+  "productId": "oppo-reno-15-5g-12gb-256gb-twilight-blue",
+  "store": "noon",
+  "price": 35975,
+  "read_at": "2026-12-21T09:26:00+02:00",
+  "url": "https://www.noon.com/egypt-en/reno-15-dual-sim-twilight-blue-12gb-ram-256gb-5g-middle-east-version/N70275515V/p/?o=b03a9b55b85af3fb"
+ },
+ {
+  "productId": "xiaomi-redmi-note-17-4g-8gb-256gb-celestial-purple",
+  "store": "jumia",
+  "price": 16180,
+  "read_at": "2026-12-21T09:26:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-note-17-dual-sim-4g-8gb-256gb-celestial-purple-135351386.html"
+ },
+ {
+  "productId": "xiaomi-redmi-note-17-4g-8gb-256gb-celestial-purple",
+  "store": "noon",
+  "price": 16792,
+  "read_at": "2026-12-21T09:26:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-note-17-dual-sim-celestial-purple-8gb-ram-256gb-4g-middle-east-version/N72642770V/p/?o=e533b07fde1c424b"
+ },
+ {
+  "productId": "infinix-smart-20-4g-4gb-64gb-sunlike-orange",
+  "store": "jumia",
+  "price": 7499,
+  "read_at": "2026-12-21T09:26:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/infinix-smart-20-dual-sim-4g-4gb-64gb-sunlike-orange-135261429.html"
+ },
+ {
+  "productId": "infinix-smart-20-4g-4gb-64gb-sunlike-orange",
+  "store": "noon",
+  "price": 7889,
+  "read_at": "2026-12-21T09:26:00+02:00",
+  "url": "https://www.noon.com/egypt-en/smart-20-dual-sim-sunlike-orange-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70371795V/p/?o=b2a397bb8cdff5eb"
+ },
+ {
+  "productId": "xiaomi-redmi-a7-pro-4g-4gb-128gb-sunset-orange",
+  "store": "jumia",
+  "price": 8899,
+  "read_at": "2026-12-21T09:26:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/xiaomi-redmia7-pro-4g-ram-128g-rom-mobile-phone-sunset-orange-134447143.html"
+ },
+ {
+  "productId": "xiaomi-redmi-a7-pro-4g-4gb-128gb-sunset-orange",
+  "store": "noon",
+  "price": 9570,
+  "read_at": "2026-12-21T09:26:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-a7-pro-dual-sim-sunset-orange-4gb-ram-128gb-4g-middle-east-version/N70371829V/p/?o=cca316ab5463d39d"
  }
 ]
