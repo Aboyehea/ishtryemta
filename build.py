@@ -703,6 +703,17 @@ FOREIGN_USD_STORES = {
     "justfashionnow": "https://rzekl.com/",
 }
 
+# Dollar-priced stores (2026-12-21). Their product feeds carry Admitad
+# campaign links, and the prices are USD: the row stores an EGP figure
+# converted at a stated rate, and every surface that shows it must say so.
+# The price refresh skips these rows (check_prices.py) so a converted number
+# can never be overwritten by the dollar figure the store serves.
+FOREIGN_USD_STORES = {
+    "noracora": "https://qwpeg.com/",
+    "stylewe": "https://codeaven.com/",
+    "justfashionnow": "https://rzekl.com/",
+}
+
 STORE_LABELS = {
     "jumia": "جوميا",
     "amazon": "أمازون",
@@ -829,6 +840,8 @@ def is_tracked(r):
         return "utm_medium=AFF5ba6fa48ec76" in aff
     if s == "aliexpress":
         return aff.startswith("https://rzekl.com/")
+    if s in FOREIGN_USD_STORES:
+        return aff.startswith(FOREIGN_USD_STORES[s])
     if s in FOREIGN_USD_STORES:
         return aff.startswith(FOREIGN_USD_STORES[s])
     if s == "amazon":
@@ -1383,6 +1396,7 @@ a{color:var(--gold-strong)}
 .price-row .val{font-weight:800;white-space:nowrap}
 .price-row .val small{font-weight:500;color:var(--muted);font-size:.78rem}
 .price-sub{font-size:.72rem;color:var(--muted);margin:-2px 0 6px;line-height:1.5}
+.price-sub{font-size:.72rem;color:var(--muted);margin:-2px 0 6px;line-height:1.5}
 .badge-lowest{background:var(--gold);color:var(--navy);font-size:.7rem;font-weight:800;border-radius:999px;padding:2px 8px;margin-inline-start:6px;white-space:nowrap}
 .tag-stale{font-size:.72rem;color:var(--muted);font-weight:600}
 .tag-info{font-size:.72rem;color:var(--gold-strong);font-weight:700}
@@ -1911,7 +1925,8 @@ function buildCard(p, alerts){
         : esc(r.store);
       const lowBadge = (shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "";
       const shipTag = r.shipIncl ? ' <span class="tag-ship">شامل الشحن لمصر</span>' : "";
-      return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small>' + condBadge(p) + '</span></div>';
+      const sub = r.note ? '<div class="price-sub">' + esc(r.note) + (r.usd ? ' • السعر محوّل من ' + esc(String(r.usd)) + '$ بسعر ' + esc(String(r.fx || '')) : '') + '</div>' : "";
+      return '<div class="price-row"><span class="store">' + storeHtml + lowBadge + shipTag + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small>' + condBadge(p) + '</span></div>' + sub;
     }).join("") + infoRows.map(r =>
       '<div class="price-row"><span class="store">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener nofollow">' + esc(r.store) + '</a>' : esc(r.store)) + ((shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "") + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
     ).join("") + p.prices.filter(x => x.amazon && x.buy && !x.unavailable).map(r =>
