@@ -684,5 +684,61 @@
   "price": 29450,
   "read_at": "2026-12-21T08:50:00+02:00",
   "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-golden-white-middle-east-version/N70350059V/p/?o=b5c16478dc80f73e"
+ },
+ {
+  "productId": "honor-x7e-4g-6gb-256gb-sunrise-orange",
+  "store": "jumia",
+  "price": 12999,
+  "read_at": "2026-12-21T09:00:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/honor-x7e-6gb-256gb-4g-sunrise-orange-135063099.html"
+ },
+ {
+  "productId": "honor-x7e-4g-6gb-256gb-sunrise-orange",
+  "store": "noon",
+  "price": 14068,
+  "read_at": "2026-12-21T09:00:00+02:00",
+  "url": "https://www.noon.com/egypt-en/x7e-dual-sim-4g-sunrise-orange-6gb-ram-256gb-middle-east-version/N70372360V/p/?o=f9a4ba1e3c0faa6f"
+ },
+ {
+  "productId": "honor-x7e-4g-6gb-128gb-midnight-black",
+  "store": "jumia",
+  "price": 12174,
+  "read_at": "2026-12-21T09:01:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/honor-x7e-6gb-128gb-4g-midnight-black-135063092.html"
+ },
+ {
+  "productId": "honor-600-pro-5g-12gb-512gb-orange",
+  "store": "jumia",
+  "price": 50485,
+  "read_at": "2026-12-21T09:02:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/honor-600-pro-dual-sim-5g-512gb12gb-orange-fit-active-free-135009290.html"
+ },
+ {
+  "productId": "xiaomi-redmi-note-15-pro-5g-12gb-512gb-black",
+  "store": "jumia",
+  "price": 26307,
+  "read_at": "2026-12-21T09:02:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-note-15-pro-5g-512gb12gb-black-134217471.html"
+ },
+ {
+  "productId": "xiaomi-redmi-note-15-pro-5g-12gb-512gb-black",
+  "store": "noon",
+  "price": 26668,
+  "read_at": "2026-12-21T09:03:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-black-12gb-ram-512-5g-middle-east-version/N70286286V/p/?o=da3f84da08d243cb"
+ },
+ {
+  "productId": "xiaomi-redmi-note-15-pro-5g-12gb-256gb-black",
+  "store": "noon",
+  "price": 23688,
+  "read_at": "2026-12-21T09:03:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-black-12gb-ram-256-5g-middle-east-version/N70286285V/p/?o=e03417c77ac8ebcc"
+ },
+ {
+  "productId": "samsung-galaxy-s25-fe-5g-8gb-512gb-navy",
+  "store": "noon",
+  "price": 46442,
+  "read_at": "2026-12-21T09:04:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-s25-fe-dual-sim-navy-8gb-512gb-5g-middle-east-version/N70208798V/p/?o=ee3b4fa2bec0de4a"
  }
 ]
