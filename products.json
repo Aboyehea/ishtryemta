@@ -24879,7 +24879,7 @@
    "name": "بنطلون جوجر رجالي إل سي وايكيكي، رمادي غامق",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/Y8qMbZe",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "price": 1559,
@@ -24887,12 +24887,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lc-waikiki-regular-fit-mens-jogger-trousers-135244357.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "قصة عادية، موديل W6J086Z8-HLC",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,559 جنيه"
   },
   {
    "category": "fashion-men",
@@ -25122,7 +25123,7 @@
    "name": "بلوفر تريكو رجالي إل سي وايكيكي، نبيتي غامق",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/jIFp67e",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": 1699,
@@ -25131,12 +25132,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-mens-knitwear-sweater-135472837.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "ياقة دائرية، موديل W5BR77Z8-P10",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,449 جنيه"
   },
   {
    "category": "fashion-men",
@@ -25546,7 +25548,7 @@
    "name": "بنطلون كارجو حريمي فوريفر 21 وايد ليج، أسود",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/VYufEJg",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": null,
@@ -25555,12 +25557,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/forever-21-womens-high-waisted-wide-leg-cargo-pants-134663940.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "خصر عالي ورجل واسعة",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,597.5 جنيه"
   },
   {
    "category": "fashion-women",
@@ -25621,7 +25624,7 @@
    "name": "بنطلون جينز حريمي كارينا وسط عالي",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/sexBYKs",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": null,
@@ -25630,12 +25633,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/carina-high-rise-denim-pants-135254708.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "دينم بخصر مرتفع",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,440 جنيه"
   },
   {
    "category": "fashion-women",
@@ -26046,7 +26050,7 @@
    "name": "كوتشي رجالي أكتيف كومفي، رمادي غامق",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/FcFyNr3",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": null,
@@ -26055,12 +26059,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/activ-comfy-lace-up-textile-sneakers-dark-grey-135130542.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "خامة نسيج ورباط، موديل 20261085",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,499 جنيه"
   },
   {
    "category": "shoes",
@@ -26508,7 +26513,7 @@
    "name": "بوت حريمي ليفنت جلد، أسود",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/JAlJmvC",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": null,
@@ -26517,12 +26522,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/levent-women-leather-boot-black-134248198.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "الجلد بحسب وصف المتجر",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,600 جنيه"
   },
   {
    "category": "shoes",
@@ -26808,7 +26814,7 @@
    "name": "شنطة سفر أمريكان توريستر سكاي تراك 55 سم، كحلي",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/wm19eN3",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": null,
@@ -26817,12 +26823,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/american-tourister-skytrac-55-cm-navy-blue-134263650.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "American Tourister SKYTRAC",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 2,750 جنيه"
   },
   {
    "category": "bags",
@@ -26833,7 +26840,7 @@
    "name": "شنطة سفر جورني توكيو 55 سم، أسود وأخضر فوسفوري",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/Ik7yVvS",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": null,
@@ -26842,12 +26849,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/journey-journey-tokyo-black-x-neon-green-55-cm-134460323.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "Journey Tokyo",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,500 جنيه"
   },
   {
    "category": "bags",
@@ -26883,7 +26891,7 @@
    "name": "طقم حزام وحافظة كروت رجالي إل سي وايكيكي، بني",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/U0uXMlK",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": null,
@@ -26892,12 +26900,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lc-waikiki-mens-belt-and-card-holder-set-135532284.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "موديل W6FI73Z8-1MW",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,559 جنيه"
   },
   {
    "category": "bags",
@@ -26958,7 +26967,7 @@
    "name": "محفظة رجالي كاربيسا، بني",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/k7j0ejv",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": null,
@@ -26967,12 +26976,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/carpisa-mens-wallet-135423953.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "Carpisa",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 3,200 جنيه"
   },
   {
    "category": "bags",
