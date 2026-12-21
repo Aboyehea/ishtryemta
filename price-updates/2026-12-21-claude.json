@@ -1,338 +1,352 @@
 [
-    {
-        "productId": "grill-microwave-oven-with-smart-inverter-and",
-        "store": "noon",
-        "price": 12849,
-        "read_at": "2026-12-21T00:08:00+02:00",
-        "url": "https://www.noon.com/egypt-en/grill-microwave-oven-with-smart-inverter-and-antibacterial-easy-clean-coating-42-l-1200-w-mh8265dis-black/N52484432A/p/"
-    },
-    {
-        "productId": "soundcore-k20i-by-anker-semi-in-ear-earbuds",
-        "store": "noon",
-        "price": 697,
-        "read_at": "2026-12-21T00:08:00+02:00",
-        "url": "https://www.noon.com/egypt-en/soundcore-k20i-by-anker-semi-in-ear-earbuds-bluetooth-wireless-36h-playtime-fast-charge-clear-sound-comfortable-fit-enc-2-mic-clear-calls-custom-eq-ipx5-bluetooth-5-3-app-control-white/N70106567V/p/"
-    },
-    {
-        "productId": "soundcore-by-anker-r50i-true-wireless-black",
-        "store": "noon",
-        "price": 791,
-        "read_at": "2026-12-21T00:08:00+02:00",
-        "url": "https://www.noon.com/egypt-en/soundcore-by-anker-r50i-true-wireless-black/N53409767A/p/"
-    },
-    {
-        "productId": "r50i-nc-by-anker-noise-cancelling-earbuds-strong-3",
-        "store": "noon",
-        "price": 1214.45,
-        "read_at": "2026-12-21T00:24:00+02:00",
-        "url": "https://www.noon.com/egypt-en/r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-green-green/N70101845V/p/"
-    },
-    {
-        "productId": "freebuds-7i-wireless-bluetooth-earbuds-2",
-        "store": "noon",
-        "price": 3998,
-        "read_at": "2026-12-21T00:36:00+02:00",
-        "url": "https://www.noon.com/egypt-en/freebuds-7i-wireless-bluetooth-earbuds-intelligent-active-noise-cancellation-4-0-unlimited-spatial-audio-ios-and-android-stable-clear-calls-fast-charging-white/N70210649V/p/"
-    },
-    {
-        "productId": "select-4-go-ultra-portable-bluetooth-speaker-by",
-        "store": "noon",
-        "price": 1285.03,
-        "read_at": "2026-12-21T00:36:00+02:00",
-        "url": "https://www.noon.com/egypt-en/select-4-go-ultra-portable-bluetooth-speaker-by-anker-20h-playtime-ip67-waterproof-and-dustproof-floatable-customisable-pro-eq-wireless-stereo-pairing-ideal-for-home-outdoors-hiking-black/N70118933V/p/"
-    },
-    {
-        "productId": "soundcore-select-4-go-bluetooth-speaker-by-anker-2",
-        "store": "noon",
-        "price": 1319,
-        "read_at": "2026-12-21T00:36:00+02:00",
-        "url": "https://www.noon.com/egypt-en/soundcore-select-4-go-bluetooth-speaker-by-anker-ultra-portable-up-to-20-h-playtime-ip67-waterproof-and-dustproof-floatable-powerful-sound-ideal-for-indoors-and-outdoors-black-golden/N70126361V/p/"
-    },
-    {
-        "productId": "go4-portable-waterproof-speaker-multicolor",
-        "store": "noon",
-        "price": 1950,
-        "read_at": "2026-12-21T00:50:00+02:00",
-        "url": "https://www.noon.com/egypt-en/go4-portable-waterproof-speaker-multicolor/N70056568V/p/"
-    },
-    {
-        "productId": "boom-go-3i-portable-bluetooth-speaker-by-anker",
-        "store": "noon",
-        "price": 3600,
-        "read_at": "2026-12-21T00:50:00+02:00",
-        "url": "https://www.noon.com/egypt-en/boom-go-3i-portable-bluetooth-speaker-by-anker-24h-playtime-15w-punchy-sound-emergency-power-bank-powerful-bassup-2-0-bluetooth-6-0-ip68-waterproof-for-hiking-cycling-camping-pink-pink/N70356815V/p/"
-    },
-    {
-        "productId": "boom-go-3i-portable-bluetooth-speaker-by-anker-2",
-        "store": "noon",
-        "price": 3699,
-        "read_at": "2026-12-21T00:50:00+02:00",
-        "url": "https://www.noon.com/egypt-en/boom-go-3i-portable-bluetooth-speaker-by-anker-24h-playtime-15w-punchy-sound-emergency-power-bank-powerful-bassup-2-0-bluetooth-6-0-ip68-waterproof-for-hiking-cycling-camping-black/N70356814V/p/"
-    },
-    {
-        "productId": "wireless-over-ear-headphone-black",
-        "store": "noon",
-        "price": 340,
-        "read_at": "2026-12-21T01:06:00+02:00",
-        "url": "https://www.noon.com/egypt-en/wireless-over-ear-headphone-black/N42683500A/p/"
-    },
-    {
-        "productId": "q11i-wireless-over-ear-bluetooth-headphones-by",
-        "store": "noon",
-        "price": 1949,
-        "read_at": "2026-12-21T01:06:00+02:00",
-        "url": "https://www.noon.com/egypt-en/q11i-wireless-over-ear-bluetooth-headphones-by-anker-deep-bass-60h-playtime-hi-res-audio-detachable-ear-cushions-multipoint-connection-white-white/N70139122V/p/"
-    },
-    {
-        "productId": "q11i-wireless-over-ear-bluetooth-headphones-by-2",
-        "store": "noon",
-        "price": 1998,
-        "read_at": "2026-12-21T01:06:00+02:00",
-        "url": "https://www.noon.com/egypt-en/q11i-wireless-over-ear-bluetooth-headphones-by-anker-deep-bass-60h-playtime-hi-res-audio-detachable-ear-cushions-multipoint-connection-grey-1/N70139123V/p/"
-    },
-    {
-        "productId": "soundcore-by-anker-q20i-hybrid-active-noise",
-        "store": "noon",
-        "price": 3239,
-        "read_at": "2026-12-21T01:17:00+02:00",
-        "url": "https://www.noon.com/egypt-en/soundcore-by-anker-q20i-hybrid-active-noise-cancelling-foldable-headphones-wireless-over-ear-bluetooth-40h-long-anc-playtime-hi-res-audio-big-bass-customize-via-an-app-transparency-mode-blue/N53421113A/p/"
-    },
-    {
-        "productId": "soundcore-c50i-by-anker-open-ear-headphones-clip",
-        "store": "noon",
-        "price": 3499,
-        "read_at": "2026-12-21T01:17:00+02:00",
-        "url": "https://www.noon.com/egypt-en/soundcore-c50i-by-anker-open-ear-headphones-clip-on-earbuds-ultra-comfort-flexiclip-design-12mm-drivers-for-powerful-bass-ai-clear-calls-28h-playtime-secure-fit-hi-res-ip55-bluetooth-6-0-white/N70278484V/p/"
-    },
-    {
-        "productId": "wh-ch720-noise-cancelling-wireless-headphones-2",
-        "store": "noon",
-        "price": 5199,
-        "read_at": "2026-12-21T01:17:00+02:00",
-        "url": "https://www.noon.com/egypt-en/wh-ch720-noise-cancelling-wireless-headphones-bluetooth-over-the-ear-with-mic-for-phone-call-black-black/N53391621A/p/"
-    },
-    {
-        "productId": "340-mah-fit-o18-smart-watch-2-01-hd-touch-screen-2",
-        "store": "noon",
-        "price": 666,
-        "read_at": "2026-12-21T01:26:00+02:00",
-        "url": "https://www.noon.com/egypt-en/340-mah-fit-o18-smart-watch-2-01-hd-touch-screen-with-bluetooth-calling-ip68-waterproof-15-day-battery-beige/N70439768V/p/"
-    },
-    {
-        "productId": "watch-fit4-smart-watch-1-82-display-100-sports",
-        "store": "noon",
-        "price": 5999,
-        "read_at": "2026-12-21T01:35:00+02:00",
-        "url": "https://www.noon.com/egypt-en/watch-fit4-smart-watch-1-82-display-100-sports-modes-fitness-and-sleep-tracker-heart-rate-monitor-emotional-wellbeing-assistant-up-to-10-day-battery-life-ios-android-black/N70172420V/p/"
-    },
-    {
-        "productId": "diala-eau-de-perfume-alrehab-50ml",
-        "store": "noon",
-        "price": 165.9,
-        "read_at": "2026-12-21T01:54:00+02:00",
-        "url": "https://www.noon.com/egypt-en/diala-eau-de-perfume-alrehab-50ml/Z77E05682AA147D2A2A79Z/p/"
-    },
-    {
-        "productId": "moist-1-cica-cream-50g",
-        "store": "noon",
-        "price": 174.8,
-        "read_at": "2026-12-21T02:22:00+02:00",
-        "url": "https://www.noon.com/egypt-en/moist-1-cica-cream-50g/ZC266954B937271C4A72FZ/p/"
-    },
-    {
-        "productId": "80-piece-diapers-medium-size-3-4-9-kg",
-        "store": "noon",
-        "price": 456.2,
-        "read_at": "2026-12-21T02:37:00+02:00",
-        "url": "https://www.noon.com/egypt-en/80-piece-diapers-medium-size-3-4-9-kg/N53363115A/p/"
-    },
-    {
-        "productId": "cloudfoam-flex-laces",
-        "store": "noon",
-        "price": 2381,
-        "read_at": "2026-12-21T02:43:00+02:00",
-        "url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/Z86EBDBB2937A897E6AC5Z/p/"
-    },
-    {
-        "productId": "vl-court-3-0-shoes",
-        "store": "noon",
-        "price": 3959,
-        "read_at": "2026-12-21T02:51:00+02:00",
-        "url": "https://www.noon.com/egypt-en/vl-court-3-0-shoes/Z5D9004A18CD4E9A46CC2Z/p/"
-    },
-    {
-        "productId": "vl-court-3-0-shoes",
-        "store": "noon",
-        "price": 4168,
-        "read_at": "2026-12-21T02:51:00+02:00",
-        "url": "https://www.noon.com/egypt-en/vl-court-3-0-shoes/Z47A405BEF22ACAD1E96AZ/p/"
-    },
-    {
-        "productId": "vl-court-3-0-shoes",
-        "store": "noon",
-        "price": 3850,
-        "read_at": "2026-12-21T02:51:00+02:00",
-        "url": "https://www.noon.com/egypt-en/vl-court-3-0-shoes/Z6E2F374450568A583871Z/p/"
-    },
-    {
-        "productId": "response-pace-running-shoes",
-        "store": "noon",
-        "price": 2560,
-        "read_at": "2026-12-21T02:51:00+02:00",
-        "url": "https://www.noon.com/egypt-en/response-pace-running-shoes/Z8B622EA0835127DC9731Z/p/"
-    },
-    {
-        "productId": "response-pace-running-shoes",
-        "store": "noon",
-        "price": 2700,
-        "read_at": "2026-12-21T02:51:00+02:00",
-        "url": "https://www.noon.com/egypt-en/response-pace-running-shoes/ZE19352F88DB8A729969EZ/p/"
-    },
-    {
-        "productId": "playstation-5-uae-version-console-digital-version",
-        "store": "noon",
-        "price": 51300,
-        "read_at": "2026-12-21T02:58:00+02:00",
-        "url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-digital-version-with-controller-new-model-2023/N70023443V/p/"
-    },
-    {
-        "productId": "playstation-5-slim-console-international-version",
-        "store": "noon",
-        "price": 50500,
-        "read_at": "2026-12-21T02:58:00+02:00",
-        "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/"
-    },
-    {
-        "productId": "playstation-5-pro-international-version-console",
-        "store": "noon",
-        "price": 93699,
-        "read_at": "2026-12-21T03:04:00+02:00",
-        "url": "https://www.noon.com/egypt-en/playstation-5-pro-international-version-console-with-controller/N70126156V/p/"
-    },
-    {
-        "productId": "gaming-controller-for-xbox-360",
-        "store": "noon",
-        "price": 402,
-        "read_at": "2026-12-21T03:10:00+02:00",
-        "url": "https://www.noon.com/egypt-en/gaming-controller-for-xbox-360/N36193967A/p/"
-    },
-    {
-        "productId": "k1-kaleid-flux-enhanced-wired-controller-for-xbox",
-        "store": "noon",
-        "price": 2190,
-        "read_at": "2026-12-21T03:11:00+02:00",
-        "url": "https://www.noon.com/egypt-en/k1-kaleid-flux-enhanced-wired-controller-for-xbox-rgb-lighting-and-hall-effect-joystick-compatible-with-xbox-series-x-s-xbox-one-windows-10-11-pc/N70098161V/p/"
-    },
-    {
-        "productId": "icon-2-in-1-foldable-treadmill-with-crazy-fit-vibration-plat",
-        "store": "noon",
-        "price": 14269,
-        "read_at": "2026-12-21T03:26:00+02:00",
-        "url": "https://www.noon.com/egypt-en/icon-2-in-1-foldable-treadmill-with-crazy-fit-vibration-plate-side-massage-running-walking-machine-adjustable-incline-8-shock-absorbers-110kg-capacity/Z1EF1E175E0618BE46DEEZ/p/"
-    },
-    {
-        "productId": "wp400f4-foldable-walkingpad-z1f-compact-and-foldable-ultra-q",
-        "store": "noon",
-        "price": 21999,
-        "read_at": "2026-12-21T03:32:00+02:00",
-        "url": "https://www.noon.com/egypt-en/wp400f4-foldable-walkingpad-z1f-compact-and-foldable-ultra-quiet-motor-ks-fit-app-handheld-remote-control/Z716B947A95087478DEABZ/p/"
-    },
-    {
-        "productId": "4-channel-car-dash-cam-with-3-built-in-cameras-separate-rear",
-        "store": "noon",
-        "price": 1699,
-        "read_at": "2026-12-21T04:07:00+02:00",
-        "url": "https://www.noon.com/egypt-en/4-channel-car-dash-cam-with-3-built-in-cameras-separate-rear-camera-full-hd-1080p-recording-integrated-display-suction-mount-black/Z9AA8CCE8547CF602BFE2Z/p/"
-    },
-    {
-        "productId": "bissell-bissell-featherweight-2-in-1-upright-vacuum-cleaner",
-        "store": "noon",
-        "price": 3094,
-        "read_at": "2026-12-21T04:18:00+02:00",
-        "url": "https://www.noon.com/egypt-en/bissell-bissell-featherweight-2-in-1-upright-vacuum-cleaner-lightweight-0-5l-capacity-450w-power-converts-to-handheld-ideal-for-hard-floors-0-5-l-450-w-2024e-black-titanium-blue-0-5-l-450-w-2024e-black-titanium-blue/N14453328A/p/"
-    },
-    {
-        "productId": "electric-canister-vacuum-1-3-l-2000-w-vc5420nntr-multicolour",
-        "store": "noon",
-        "price": 6200,
-        "read_at": "2026-12-21T04:19:00+02:00",
-        "url": "https://www.noon.com/egypt-en/electric-canister-vacuum-1-3-l-2000-w-vc5420nntr-multicolour/N52064457A/p/"
-    },
-    {
-        "productId": "ceramic-steam-iron-300-ml-2200-w-stp60-blue",
-        "store": "noon",
-        "price": 1499,
-        "read_at": "2026-12-21T04:27:00+02:00",
-        "url": "https://www.noon.com/egypt-en/ceramic-steam-iron-300-ml-2200-w-stp60-blue/N41112608A/p/"
-    },
-    {
-        "productId": "powerful-boost-steam-iron-300-ml-2200-w-dst3020-20-blue",
-        "store": "noon",
-        "price": 3248,
-        "read_at": "2026-12-21T04:34:00+02:00",
-        "url": "https://www.noon.com/egypt-en/powerful-boost-steam-iron-300-ml-2200-w-dst3020-20-blue/N53408781A/p/"
-    },
-    {
-        "productId": "natural-sky-stand-fan-18-inch-5-blades-3-speed-levels",
-        "store": "noon",
-        "price": 949,
-        "read_at": "2026-12-21T04:35:00+02:00",
-        "url": "https://www.noon.com/egypt-en/natural-sky-stand-fan-18-inch-5-blades-3-speed-levels/ZD700E08E680BF5602CDCZ/p/"
-    },
-    {
-        "productId": "sokany-sk-6630-stainless-steel-handheld-electric-egg-beater",
-        "store": "noon",
-        "price": 895.89,
-        "read_at": "2026-12-21T04:45:00+02:00",
-        "url": "https://www.noon.com/egypt-en/sokany-sk-6630-stainless-steel-handheld-electric-egg-beater-800w-with-egg-whisk-and-pastry-maker-5-adjustable-speeds-pure-copper-motor-silver-and-black/Z08D15EC6F94C17FFE1E8Z/p/"
-    },
-    {
-        "productId": "hand-mixer-electric-whisk-450-w-hmp30-a0-white",
-        "store": "noon",
-        "price": 1997,
-        "read_at": "2026-12-21T04:55:00+02:00",
-        "url": "https://www.noon.com/egypt-en/hand-mixer-electric-whisk-450-w-hmp30-a0-white/N44412726A/p/"
-    },
-    {
-        "productId": "hand-mixer-electric-whisk-with-5-speeds-turbo-button-twin-st",
-        "store": "noon",
-        "price": 2787.25,
-        "read_at": "2026-12-21T05:04:00+02:00",
-        "url": "https://www.noon.com/egypt-en/hand-mixer-electric-whisk-with-5-speeds-turbo-button-twin-stainless-steel-kneader-and-beater-for-mixing-whipping-whisking-kneading-450-w-hmp30-a0wh-white/N48624843A/p/"
-    },
-    {
-        "productId": "mixer-mill-1000-w-blm45-240ss-clear",
-        "store": "noon",
-        "price": 2899,
-        "read_at": "2026-12-21T05:10:00+02:00",
-        "url": "https://www.noon.com/egypt-en/mixer-mill-1000-w-blm45-240ss-clear/N53381073A/p/"
-    },
-    {
-        "productId": "glass-jar-blender-with-grinder-and-chopper-mills-2-l-1000-w",
-        "store": "noon",
-        "price": 3329,
-        "read_at": "2026-12-21T05:15:00+02:00",
-        "url": "https://www.noon.com/egypt-en/glass-jar-blender-with-grinder-and-chopper-mills-2-l-1000-w-blm45-720ss-silver-clear-black/N41645928A/p/"
-    },
-    {
-        "productId": "electric-kettle-1-7-l-2200-w-zjm01-a0bk-stainless-steel",
-        "store": "noon",
-        "price": 1936.35,
-        "read_at": "2026-12-21T05:24:00+02:00",
-        "url": "https://www.noon.com/egypt-en/electric-kettle-1-7-l-2200-w-zjm01-a0bk-stainless-steel/N53370354A/p/"
-    },
-    {
-        "productId": "20000-mah-power-bank-30w-2type-c-1-usb-a-battery-pack-fast-c",
-        "store": "noon",
-        "price": 1559,
-        "read_at": "2026-12-21T05:33:00+02:00",
-        "url": "https://www.noon.com/egypt-en/20000-mah-power-bank-30w-2type-c-1-usb-a-battery-pack-fast-charging-portable-charger-safe-certificate-led-display-portable-size-compatible-with-iphone-18-pro-iphone-18-pro-max-iphone-duo-ipad-iphone-16-galaxy-s25-s24-ultra-airpods-20000mah-30w/N70193451V/p/"
-    },
-    {
-        "productId": "20000-mah-anker-zolo-power-bank-45w-max-fast-charging-20-000",
-        "store": "noon",
-        "price": 1800,
-        "read_at": "2026-12-21T05:34:00+02:00",
-        "url": "https://www.noon.com/egypt-en/20000-mah-anker-zolo-power-bank-45w-max-fast-charging-20-000mah-battery-pack-with-dual-built-in-cables-1-usb-c-and-1-usb-a-port-for-iphone-18-17-16-15-series-samsung-macbook-ipad-and-more-blue-blue/N70246520V/p/"
-    }
+ {
+  "productId": "grill-microwave-oven-with-smart-inverter-and",
+  "store": "noon",
+  "price": 12849,
+  "read_at": "2026-12-21T00:08:00+02:00",
+  "url": "https://www.noon.com/egypt-en/grill-microwave-oven-with-smart-inverter-and-antibacterial-easy-clean-coating-42-l-1200-w-mh8265dis-black/N52484432A/p/"
+ },
+ {
+  "productId": "soundcore-k20i-by-anker-semi-in-ear-earbuds",
+  "store": "noon",
+  "price": 697,
+  "read_at": "2026-12-21T00:08:00+02:00",
+  "url": "https://www.noon.com/egypt-en/soundcore-k20i-by-anker-semi-in-ear-earbuds-bluetooth-wireless-36h-playtime-fast-charge-clear-sound-comfortable-fit-enc-2-mic-clear-calls-custom-eq-ipx5-bluetooth-5-3-app-control-white/N70106567V/p/"
+ },
+ {
+  "productId": "soundcore-by-anker-r50i-true-wireless-black",
+  "store": "noon",
+  "price": 791,
+  "read_at": "2026-12-21T00:08:00+02:00",
+  "url": "https://www.noon.com/egypt-en/soundcore-by-anker-r50i-true-wireless-black/N53409767A/p/"
+ },
+ {
+  "productId": "r50i-nc-by-anker-noise-cancelling-earbuds-strong-3",
+  "store": "noon",
+  "price": 1214.45,
+  "read_at": "2026-12-21T00:24:00+02:00",
+  "url": "https://www.noon.com/egypt-en/r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-green-green/N70101845V/p/"
+ },
+ {
+  "productId": "freebuds-7i-wireless-bluetooth-earbuds-2",
+  "store": "noon",
+  "price": 3998,
+  "read_at": "2026-12-21T00:36:00+02:00",
+  "url": "https://www.noon.com/egypt-en/freebuds-7i-wireless-bluetooth-earbuds-intelligent-active-noise-cancellation-4-0-unlimited-spatial-audio-ios-and-android-stable-clear-calls-fast-charging-white/N70210649V/p/"
+ },
+ {
+  "productId": "select-4-go-ultra-portable-bluetooth-speaker-by",
+  "store": "noon",
+  "price": 1285.03,
+  "read_at": "2026-12-21T00:36:00+02:00",
+  "url": "https://www.noon.com/egypt-en/select-4-go-ultra-portable-bluetooth-speaker-by-anker-20h-playtime-ip67-waterproof-and-dustproof-floatable-customisable-pro-eq-wireless-stereo-pairing-ideal-for-home-outdoors-hiking-black/N70118933V/p/"
+ },
+ {
+  "productId": "soundcore-select-4-go-bluetooth-speaker-by-anker-2",
+  "store": "noon",
+  "price": 1319,
+  "read_at": "2026-12-21T00:36:00+02:00",
+  "url": "https://www.noon.com/egypt-en/soundcore-select-4-go-bluetooth-speaker-by-anker-ultra-portable-up-to-20-h-playtime-ip67-waterproof-and-dustproof-floatable-powerful-sound-ideal-for-indoors-and-outdoors-black-golden/N70126361V/p/"
+ },
+ {
+  "productId": "go4-portable-waterproof-speaker-multicolor",
+  "store": "noon",
+  "price": 1950,
+  "read_at": "2026-12-21T00:50:00+02:00",
+  "url": "https://www.noon.com/egypt-en/go4-portable-waterproof-speaker-multicolor/N70056568V/p/"
+ },
+ {
+  "productId": "boom-go-3i-portable-bluetooth-speaker-by-anker",
+  "store": "noon",
+  "price": 3600,
+  "read_at": "2026-12-21T00:50:00+02:00",
+  "url": "https://www.noon.com/egypt-en/boom-go-3i-portable-bluetooth-speaker-by-anker-24h-playtime-15w-punchy-sound-emergency-power-bank-powerful-bassup-2-0-bluetooth-6-0-ip68-waterproof-for-hiking-cycling-camping-pink-pink/N70356815V/p/"
+ },
+ {
+  "productId": "boom-go-3i-portable-bluetooth-speaker-by-anker-2",
+  "store": "noon",
+  "price": 3699,
+  "read_at": "2026-12-21T00:50:00+02:00",
+  "url": "https://www.noon.com/egypt-en/boom-go-3i-portable-bluetooth-speaker-by-anker-24h-playtime-15w-punchy-sound-emergency-power-bank-powerful-bassup-2-0-bluetooth-6-0-ip68-waterproof-for-hiking-cycling-camping-black/N70356814V/p/"
+ },
+ {
+  "productId": "wireless-over-ear-headphone-black",
+  "store": "noon",
+  "price": 340,
+  "read_at": "2026-12-21T01:06:00+02:00",
+  "url": "https://www.noon.com/egypt-en/wireless-over-ear-headphone-black/N42683500A/p/"
+ },
+ {
+  "productId": "q11i-wireless-over-ear-bluetooth-headphones-by",
+  "store": "noon",
+  "price": 1949,
+  "read_at": "2026-12-21T01:06:00+02:00",
+  "url": "https://www.noon.com/egypt-en/q11i-wireless-over-ear-bluetooth-headphones-by-anker-deep-bass-60h-playtime-hi-res-audio-detachable-ear-cushions-multipoint-connection-white-white/N70139122V/p/"
+ },
+ {
+  "productId": "q11i-wireless-over-ear-bluetooth-headphones-by-2",
+  "store": "noon",
+  "price": 1998,
+  "read_at": "2026-12-21T01:06:00+02:00",
+  "url": "https://www.noon.com/egypt-en/q11i-wireless-over-ear-bluetooth-headphones-by-anker-deep-bass-60h-playtime-hi-res-audio-detachable-ear-cushions-multipoint-connection-grey-1/N70139123V/p/"
+ },
+ {
+  "productId": "soundcore-by-anker-q20i-hybrid-active-noise",
+  "store": "noon",
+  "price": 3239,
+  "read_at": "2026-12-21T01:17:00+02:00",
+  "url": "https://www.noon.com/egypt-en/soundcore-by-anker-q20i-hybrid-active-noise-cancelling-foldable-headphones-wireless-over-ear-bluetooth-40h-long-anc-playtime-hi-res-audio-big-bass-customize-via-an-app-transparency-mode-blue/N53421113A/p/"
+ },
+ {
+  "productId": "soundcore-c50i-by-anker-open-ear-headphones-clip",
+  "store": "noon",
+  "price": 3499,
+  "read_at": "2026-12-21T01:17:00+02:00",
+  "url": "https://www.noon.com/egypt-en/soundcore-c50i-by-anker-open-ear-headphones-clip-on-earbuds-ultra-comfort-flexiclip-design-12mm-drivers-for-powerful-bass-ai-clear-calls-28h-playtime-secure-fit-hi-res-ip55-bluetooth-6-0-white/N70278484V/p/"
+ },
+ {
+  "productId": "wh-ch720-noise-cancelling-wireless-headphones-2",
+  "store": "noon",
+  "price": 5199,
+  "read_at": "2026-12-21T01:17:00+02:00",
+  "url": "https://www.noon.com/egypt-en/wh-ch720-noise-cancelling-wireless-headphones-bluetooth-over-the-ear-with-mic-for-phone-call-black-black/N53391621A/p/"
+ },
+ {
+  "productId": "340-mah-fit-o18-smart-watch-2-01-hd-touch-screen-2",
+  "store": "noon",
+  "price": 666,
+  "read_at": "2026-12-21T01:26:00+02:00",
+  "url": "https://www.noon.com/egypt-en/340-mah-fit-o18-smart-watch-2-01-hd-touch-screen-with-bluetooth-calling-ip68-waterproof-15-day-battery-beige/N70439768V/p/"
+ },
+ {
+  "productId": "watch-fit4-smart-watch-1-82-display-100-sports",
+  "store": "noon",
+  "price": 5999,
+  "read_at": "2026-12-21T01:35:00+02:00",
+  "url": "https://www.noon.com/egypt-en/watch-fit4-smart-watch-1-82-display-100-sports-modes-fitness-and-sleep-tracker-heart-rate-monitor-emotional-wellbeing-assistant-up-to-10-day-battery-life-ios-android-black/N70172420V/p/"
+ },
+ {
+  "productId": "diala-eau-de-perfume-alrehab-50ml",
+  "store": "noon",
+  "price": 165.9,
+  "read_at": "2026-12-21T01:54:00+02:00",
+  "url": "https://www.noon.com/egypt-en/diala-eau-de-perfume-alrehab-50ml/Z77E05682AA147D2A2A79Z/p/"
+ },
+ {
+  "productId": "moist-1-cica-cream-50g",
+  "store": "noon",
+  "price": 174.8,
+  "read_at": "2026-12-21T02:22:00+02:00",
+  "url": "https://www.noon.com/egypt-en/moist-1-cica-cream-50g/ZC266954B937271C4A72FZ/p/"
+ },
+ {
+  "productId": "80-piece-diapers-medium-size-3-4-9-kg",
+  "store": "noon",
+  "price": 456.2,
+  "read_at": "2026-12-21T02:37:00+02:00",
+  "url": "https://www.noon.com/egypt-en/80-piece-diapers-medium-size-3-4-9-kg/N53363115A/p/"
+ },
+ {
+  "productId": "cloudfoam-flex-laces",
+  "store": "noon",
+  "price": 2381,
+  "read_at": "2026-12-21T02:43:00+02:00",
+  "url": "https://www.noon.com/egypt-en/cloudfoam-flex-laces/Z86EBDBB2937A897E6AC5Z/p/"
+ },
+ {
+  "productId": "vl-court-3-0-shoes",
+  "store": "noon",
+  "price": 3959,
+  "read_at": "2026-12-21T02:51:00+02:00",
+  "url": "https://www.noon.com/egypt-en/vl-court-3-0-shoes/Z5D9004A18CD4E9A46CC2Z/p/"
+ },
+ {
+  "productId": "vl-court-3-0-shoes",
+  "store": "noon",
+  "price": 4168,
+  "read_at": "2026-12-21T02:51:00+02:00",
+  "url": "https://www.noon.com/egypt-en/vl-court-3-0-shoes/Z47A405BEF22ACAD1E96AZ/p/"
+ },
+ {
+  "productId": "vl-court-3-0-shoes",
+  "store": "noon",
+  "price": 3850,
+  "read_at": "2026-12-21T02:51:00+02:00",
+  "url": "https://www.noon.com/egypt-en/vl-court-3-0-shoes/Z6E2F374450568A583871Z/p/"
+ },
+ {
+  "productId": "response-pace-running-shoes",
+  "store": "noon",
+  "price": 2560,
+  "read_at": "2026-12-21T02:51:00+02:00",
+  "url": "https://www.noon.com/egypt-en/response-pace-running-shoes/Z8B622EA0835127DC9731Z/p/"
+ },
+ {
+  "productId": "response-pace-running-shoes",
+  "store": "noon",
+  "price": 2700,
+  "read_at": "2026-12-21T02:51:00+02:00",
+  "url": "https://www.noon.com/egypt-en/response-pace-running-shoes/ZE19352F88DB8A729969EZ/p/"
+ },
+ {
+  "productId": "playstation-5-uae-version-console-digital-version",
+  "store": "noon",
+  "price": 51300,
+  "read_at": "2026-12-21T02:58:00+02:00",
+  "url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-digital-version-with-controller-new-model-2023/N70023443V/p/"
+ },
+ {
+  "productId": "playstation-5-slim-console-international-version",
+  "store": "noon",
+  "price": 50500,
+  "read_at": "2026-12-21T02:58:00+02:00",
+  "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/"
+ },
+ {
+  "productId": "playstation-5-pro-international-version-console",
+  "store": "noon",
+  "price": 93699,
+  "read_at": "2026-12-21T03:04:00+02:00",
+  "url": "https://www.noon.com/egypt-en/playstation-5-pro-international-version-console-with-controller/N70126156V/p/"
+ },
+ {
+  "productId": "gaming-controller-for-xbox-360",
+  "store": "noon",
+  "price": 402,
+  "read_at": "2026-12-21T03:10:00+02:00",
+  "url": "https://www.noon.com/egypt-en/gaming-controller-for-xbox-360/N36193967A/p/"
+ },
+ {
+  "productId": "k1-kaleid-flux-enhanced-wired-controller-for-xbox",
+  "store": "noon",
+  "price": 2190,
+  "read_at": "2026-12-21T03:11:00+02:00",
+  "url": "https://www.noon.com/egypt-en/k1-kaleid-flux-enhanced-wired-controller-for-xbox-rgb-lighting-and-hall-effect-joystick-compatible-with-xbox-series-x-s-xbox-one-windows-10-11-pc/N70098161V/p/"
+ },
+ {
+  "productId": "icon-2-in-1-foldable-treadmill-with-crazy-fit-vibration-plat",
+  "store": "noon",
+  "price": 14269,
+  "read_at": "2026-12-21T03:26:00+02:00",
+  "url": "https://www.noon.com/egypt-en/icon-2-in-1-foldable-treadmill-with-crazy-fit-vibration-plate-side-massage-running-walking-machine-adjustable-incline-8-shock-absorbers-110kg-capacity/Z1EF1E175E0618BE46DEEZ/p/"
+ },
+ {
+  "productId": "wp400f4-foldable-walkingpad-z1f-compact-and-foldable-ultra-q",
+  "store": "noon",
+  "price": 21999,
+  "read_at": "2026-12-21T03:32:00+02:00",
+  "url": "https://www.noon.com/egypt-en/wp400f4-foldable-walkingpad-z1f-compact-and-foldable-ultra-quiet-motor-ks-fit-app-handheld-remote-control/Z716B947A95087478DEABZ/p/"
+ },
+ {
+  "productId": "4-channel-car-dash-cam-with-3-built-in-cameras-separate-rear",
+  "store": "noon",
+  "price": 1699,
+  "read_at": "2026-12-21T04:07:00+02:00",
+  "url": "https://www.noon.com/egypt-en/4-channel-car-dash-cam-with-3-built-in-cameras-separate-rear-camera-full-hd-1080p-recording-integrated-display-suction-mount-black/Z9AA8CCE8547CF602BFE2Z/p/"
+ },
+ {
+  "productId": "bissell-bissell-featherweight-2-in-1-upright-vacuum-cleaner",
+  "store": "noon",
+  "price": 3094,
+  "read_at": "2026-12-21T04:18:00+02:00",
+  "url": "https://www.noon.com/egypt-en/bissell-bissell-featherweight-2-in-1-upright-vacuum-cleaner-lightweight-0-5l-capacity-450w-power-converts-to-handheld-ideal-for-hard-floors-0-5-l-450-w-2024e-black-titanium-blue-0-5-l-450-w-2024e-black-titanium-blue/N14453328A/p/"
+ },
+ {
+  "productId": "electric-canister-vacuum-1-3-l-2000-w-vc5420nntr-multicolour",
+  "store": "noon",
+  "price": 6200,
+  "read_at": "2026-12-21T04:19:00+02:00",
+  "url": "https://www.noon.com/egypt-en/electric-canister-vacuum-1-3-l-2000-w-vc5420nntr-multicolour/N52064457A/p/"
+ },
+ {
+  "productId": "ceramic-steam-iron-300-ml-2200-w-stp60-blue",
+  "store": "noon",
+  "price": 1499,
+  "read_at": "2026-12-21T04:27:00+02:00",
+  "url": "https://www.noon.com/egypt-en/ceramic-steam-iron-300-ml-2200-w-stp60-blue/N41112608A/p/"
+ },
+ {
+  "productId": "powerful-boost-steam-iron-300-ml-2200-w-dst3020-20-blue",
+  "store": "noon",
+  "price": 3248,
+  "read_at": "2026-12-21T04:34:00+02:00",
+  "url": "https://www.noon.com/egypt-en/powerful-boost-steam-iron-300-ml-2200-w-dst3020-20-blue/N53408781A/p/"
+ },
+ {
+  "productId": "natural-sky-stand-fan-18-inch-5-blades-3-speed-levels",
+  "store": "noon",
+  "price": 949,
+  "read_at": "2026-12-21T04:35:00+02:00",
+  "url": "https://www.noon.com/egypt-en/natural-sky-stand-fan-18-inch-5-blades-3-speed-levels/ZD700E08E680BF5602CDCZ/p/"
+ },
+ {
+  "productId": "sokany-sk-6630-stainless-steel-handheld-electric-egg-beater",
+  "store": "noon",
+  "price": 895.89,
+  "read_at": "2026-12-21T04:45:00+02:00",
+  "url": "https://www.noon.com/egypt-en/sokany-sk-6630-stainless-steel-handheld-electric-egg-beater-800w-with-egg-whisk-and-pastry-maker-5-adjustable-speeds-pure-copper-motor-silver-and-black/Z08D15EC6F94C17FFE1E8Z/p/"
+ },
+ {
+  "productId": "hand-mixer-electric-whisk-450-w-hmp30-a0-white",
+  "store": "noon",
+  "price": 1997,
+  "read_at": "2026-12-21T04:55:00+02:00",
+  "url": "https://www.noon.com/egypt-en/hand-mixer-electric-whisk-450-w-hmp30-a0-white/N44412726A/p/"
+ },
+ {
+  "productId": "hand-mixer-electric-whisk-with-5-speeds-turbo-button-twin-st",
+  "store": "noon",
+  "price": 2787.25,
+  "read_at": "2026-12-21T05:04:00+02:00",
+  "url": "https://www.noon.com/egypt-en/hand-mixer-electric-whisk-with-5-speeds-turbo-button-twin-stainless-steel-kneader-and-beater-for-mixing-whipping-whisking-kneading-450-w-hmp30-a0wh-white/N48624843A/p/"
+ },
+ {
+  "productId": "mixer-mill-1000-w-blm45-240ss-clear",
+  "store": "noon",
+  "price": 2899,
+  "read_at": "2026-12-21T05:10:00+02:00",
+  "url": "https://www.noon.com/egypt-en/mixer-mill-1000-w-blm45-240ss-clear/N53381073A/p/"
+ },
+ {
+  "productId": "glass-jar-blender-with-grinder-and-chopper-mills-2-l-1000-w",
+  "store": "noon",
+  "price": 3329,
+  "read_at": "2026-12-21T05:15:00+02:00",
+  "url": "https://www.noon.com/egypt-en/glass-jar-blender-with-grinder-and-chopper-mills-2-l-1000-w-blm45-720ss-silver-clear-black/N41645928A/p/"
+ },
+ {
+  "productId": "electric-kettle-1-7-l-2200-w-zjm01-a0bk-stainless-steel",
+  "store": "noon",
+  "price": 1936.35,
+  "read_at": "2026-12-21T05:24:00+02:00",
+  "url": "https://www.noon.com/egypt-en/electric-kettle-1-7-l-2200-w-zjm01-a0bk-stainless-steel/N53370354A/p/"
+ },
+ {
+  "productId": "20000-mah-power-bank-30w-2type-c-1-usb-a-battery-pack-fast-c",
+  "store": "noon",
+  "price": 1559,
+  "read_at": "2026-12-21T05:33:00+02:00",
+  "url": "https://www.noon.com/egypt-en/20000-mah-power-bank-30w-2type-c-1-usb-a-battery-pack-fast-charging-portable-charger-safe-certificate-led-display-portable-size-compatible-with-iphone-18-pro-iphone-18-pro-max-iphone-duo-ipad-iphone-16-galaxy-s25-s24-ultra-airpods-20000mah-30w/N70193451V/p/"
+ },
+ {
+  "productId": "20000-mah-anker-zolo-power-bank-45w-max-fast-charging-20-000",
+  "store": "noon",
+  "price": 1800,
+  "read_at": "2026-12-21T05:34:00+02:00",
+  "url": "https://www.noon.com/egypt-en/20000-mah-anker-zolo-power-bank-45w-max-fast-charging-20-000mah-battery-pack-with-dual-built-in-cables-1-usb-c-and-1-usb-a-port-for-iphone-18-17-16-15-series-samsung-macbook-ipad-and-more-blue-blue/N70246520V/p/"
+ },
+ {
+  "productId": "20000-mah-anker-zolo-power-bank-20-000mah-30w-max-fast-porta",
+  "store": "noon",
+  "price": 1830,
+  "read_at": "2026-12-21T05:43:00+02:00",
+  "url": "https://www.noon.com/egypt-en/20000-mah-anker-zolo-power-bank-20-000mah-30w-max-fast-portable-charger-with-built-in-usb-c-and-mfi-certified-lightning-cables-1-usb-c-1-usb-a-battery-pack-for-iphone-18-17-16-15-14-13-series-galaxy-and-more-black-black/N70111970V/p/"
+ },
+ {
+  "productId": "20000-mah-nexode-20000mah-130w-power-bank-fast-charger-porta",
+  "store": "noon",
+  "price": 2828,
+  "read_at": "2026-12-21T05:44:00+02:00",
+  "url": "https://www.noon.com/egypt-en/20000-mah-nexode-20000mah-130w-power-bank-fast-charger-portable-powerbank-with-2-usb-c-and-1-usb-a-ports-100w-laptop-power-bank-pd3-1-fast-charging-65w-fast-input-tft-smart-digital-display-3-device-charging-72wh-battery-pack-for-iphone-18-pro-iphone-/N70098036V/p/"
+ }
 ]
