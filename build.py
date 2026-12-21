@@ -2721,11 +2721,11 @@ HTML_TEMPLATE = """<!doctype html>
 <meta property="og:description" content="__DESC__" />
 <meta property="og:url" content="__SITE__" />
 <meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="اشتري إمتى | مقارنة أسعار كل حاجة في مصر — أرخص سعر" />
+<meta name="twitter:title" content="اشتري إمتى | اشتري امتى — مقارنة أسعار كل حاجة في مصر" />
 <meta name="twitter:description" content="__DESC__" />
 <meta name="mitgo-verification" content="84295fd1-ceb0-4038-a4b8-a4fc69963697" />
 <meta name="mitgo-verification" content="593e5503-2aa3-4390-934a-456d9db3e7a0" />
-<title>اشتري إمتى | مقارنة أسعار كل حاجة في مصر — أرخص سعر</title>
+<title>اشتري إمتى | اشتري امتى — مقارنة أسعار كل حاجة في مصر</title>
 <!-- Speed (2026-12-19): the catalogue is fetched by the preload scanner as soon
      as the document starts parsing, not after it. -->
 <script src="products/catalogue.js" defer></script>
@@ -3833,7 +3833,7 @@ def main():
     # Amazon is listed as a retailer but its price is never shown or compared
     # here, so the price-comparison claim names only the priced stores.
     stores_txt = "جوميا ونون ورنين"
-    desc = (f"قارن أسعار كل حاجة في مصر بين {stores_txt} — موبايلات، أجهزة كهربائية، "
+    desc = (f"اشتري إمتى (اشتري امتى): قارن أسعار كل حاجة في مصر بين {stores_txt} — موبايلات، أجهزة كهربائية، "
             "ملابس، أحذية، ساعات، تجميل، عطور، لابتوبات — واعرف أرخص سعر قبل ما تدفع، "
             "وحكم صريح: اشتري دلوقتي ولا استنى.")
     kw_parts = ["اشتري إمتى", "مقارنة أسعار", "أرخص سعر في مصر"]

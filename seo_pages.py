@@ -299,6 +299,28 @@ def plan(products, history, cat_label, updated):
         drops.append({"p": p, "base": base, "now": low,
                       "pct": round((base - low) / base * 100, 1),
                       "since": h[0]["date"]})
+    # ---- «عروض <متجر> على <فئة>»: the phrase people type when they are
+    # already shopping in one store. Only a store that actually carries enough
+    # of a category gets a page; the numbers are that store's own prices.
+    offers = []
+    for sid in ("noon", "jumia", "aliexpress"):
+        for cid in {q["category"] for q in products}:
+            items = []
+            for q in products:
+                if q["category"] != cid or is_accessory(q):
+                    continue
+                rows = [r for r in B.shown_rows(q) if r["store"] == sid]
+                if not rows:
+                    continue
+                r = min(rows, key=lambda x: x["price"])
+                items.append((q, r))
+            if len(items) < 8:
+                continue
+            items.sort(key=lambda t: t[1]["price"])
+            offers.append({"store": sid, "cat": cid, "items": items,
+                           "low": B.norm_price(items[0][1]["price"])})
+    offers.sort(key=lambda o: (o["store"], -len(o["items"])))
+
     drops.sort(key=lambda d: -d["pct"])
     # One row per model: three colours of the same phone dropping together is
     # one line on a page called «أسعار نزلت», not three. The row keeps the
@@ -310,7 +332,7 @@ def plan(products, history, cat_label, updated):
             best[k] = d
     drops = list(best.values())
 
-    return {"_history": history, "variants": variants, "families": families, "fam_by_key": fam_by_key, "fam_by_cat": fam_by_cat,
+    return {"_history": history, "variants": variants, "offers": offers, "families": families, "fam_by_key": fam_by_key, "fam_by_cat": fam_by_cat,
             "brands": brands, "brand_slugs": brand_slugs,
             "cats": cats, "compares": compares, "drops": drops,
             "cat_label": cat_label, "updated": updated}
@@ -406,7 +428,7 @@ def footer_html():
     return ('<footer><div class="wrap">'
             '<p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>'
             + B.AMAZON_NOTE +
-            '<p><a href="/cheapest.html">أرخص الأسعار</a> · <a href="/drops.html">أسعار نزلت</a> · '
+            '<p><a href="/cheapest.html">أرخص الأسعار</a> · <a href="/offers/index.html">عروض المتاجر</a> · <a href="/drops.html">أسعار نزلت</a> · '
             '<a href="/brand/index.html">أسعار الماركات</a> · <a href="/compare/index.html">المقارنات</a></p>'
             '<p><a href="/about.html">من نحن</a> · <a href="/contact.html">اتصل بنا</a> · '
             '<a href="/privacy.html">سياسة الخصوصية</a> · <a href="/terms.html">الشروط والأحكام</a></p>'
@@ -535,11 +557,11 @@ def family_page(f, pl, ctx):
     cheapest_variant = f["items"][0]
     vlabel = variant_label(cheapest_variant)
     diff = int(round(high - low))
-    title = f"أسعار {short} في مصر — {n} نسخ من {money(low)} جنيه"
+    title = f"سعر {short} في مصر — من {money(low)} جنيه"
     if len(title) + len(B.BRAND_SUFFIX) > 62:
-        title = f"أسعار {short} في مصر من {money(low)} جنيه"
+        title = f"سعر {short} في مصر من {money(low)} جنيه"
     if len(title) + len(B.BRAND_SUFFIX) > 62:
-        title = f"أسعار {short} في مصر"
+        title = f"سعر {short} في مصر"
     desc = (f"{short}: {n} نسخ، أرخصها {money(low)} جنيه"
             + (f" على {store}" if store else "")
             + (f"، وآخر فحص {when}" if when else "")
@@ -549,9 +571,12 @@ def family_page(f, pl, ctx):
 
     catname = cat_seo(f["cat"], pl["cat_label"])
     body = [crumb([(catname, f"/category/{f['cat']}.html"), (short, "")]),
-            f'<h1>أسعار {e(short)} في مصر</h1>']
+            f'<h1>سعر {e(short)} في مصر</h1>']
 
-    intro = [f"{e(short)} عندنا بـ{e(str(n))} نسخ، من {money(low)} جنيه لـ{money(high)} جنيه."]
+    intro = [f"سعر {e(short)} في مصر النهارده يبدأ من <b>{money(low)} جنيه</b>"
+             + (f" على {e(store)}" if store else "")
+             + (f"، وآخر فحص للأسعار يوم {when}" if when else "") + "."]
+    intro.append(f"الموديل موجود عندنا بـ{e(str(n))} نسخ، من {money(low)} جنيه لـ{money(high)} جنيه.")
     intro.append(f"أرخص نسخة دلوقتي هي <b>{e(vlabel)}</b> بـ{money(low)} جنيه"
                  + (f" على {e(store)}" if store else "") + ".")
     if diff > 0:
@@ -576,9 +601,19 @@ def family_page(f, pl, ctx):
             intro.append(f"حكمنا على أرخص نسخة: {verdict_txt} — {e(reason)}.")
         else:
             intro.append(f"حكمنا على أرخص نسخة: {verdict_txt}.")
-    if when:
-        intro.append(f"آخر فحص للأسعار يوم {when}. السعر النهائي هو سعر المتجر وقت الشراء.")
+    intro.append("السعر النهائي هو سعر المتجر وقت الشراء.")
     body.append('<p class="lead">' + " ".join(intro) + "</p>")
+
+    # The two other ways Egyptians ask this, answered in their own words.
+    answers = [f'<h2>{e(short)} بكام؟</h2><p class="lead">أقل سعر متتبَّع للموديل '
+               f'{money(low)} جنيه' + (f" على {e(store)}" if store else "")
+               + (f"، آخر فحص يوم {when}" if when else "") + ".</p>"]
+    cheap_label = vlabel if n > 1 else short
+    answers.append(f'<h2>أرخص سعر {e(short)} في مصر</h2><p class="lead">أرخص نسخة عندنا '
+                   f'<b>{e(cheap_label)}</b> بـ{money(low)} جنيه'
+                   + (f" على {e(store)}" if store else "")
+                   + (f"، والأغلى {money(high)} جنيه" if high > low else "") + ".</p>")
+    body.extend(answers)
 
     # variants
     rows = []
@@ -1022,6 +1057,116 @@ def drops_page(pl, ctx):
     return page, (url, pl["updated"], "daily", "0.8")
 
 
+def offers_page(o, pl, ctx):
+    sid, cid = o["store"], o["cat"]
+    store_ar = B.STORE_LABELS.get(sid, sid)
+    catname = cat_seo(cid, pl["cat_label"])
+    n = len(o["items"])
+    low = o["low"]
+    checked = max((B.product_latest_check(q) for q, _r in o["items"]), default=None)
+    when = when_ar(checked)
+    url = B.SITE + f"offers/{sid}-{cid}.html"
+    title = f"عروض {store_ar} على {catname} في مصر — من {money(low)} جنيه"
+    if len(title) + len(B.BRAND_SUFFIX) > 62:
+        title = f"عروض {store_ar} على {catname} في مصر"
+    desc = (f"{n} منتج من {catname} بسعر متتبَّع على {store_ar}، أرخصهم "
+            f"{B.short_name(o['items'][0][0])} بـ{money(low)} جنيه"
+            + (f". آخر فحص {when}" if when else "") + ".")
+    if len(desc) > 160:
+        desc = desc[:157].rsplit(" ", 1)[0] + "…"
+    body = [crumb([(catname, f"/category/{cid}.html"), (f"عروض {store_ar}", "")]),
+            f"<h1>عروض {e(store_ar)} على {e(catname)} في مصر</h1>"]
+    intro = [f"عندنا {n} منتج من {e(catname)} بسعر متتبَّع على {e(store_ar)}."]
+    intro.append(f"أرخصهم <b>{e(brief(B.short_name(o['items'][0][0])))}</b> بـ{money(low)} جنيه.")
+    if n > 40:
+        intro.append("الجدول تحت بيعرض أول 40 منهم من الأرخص.")
+    if when:
+        intro.append(f"آخر فحص للأسعار يوم {when}، والسعر النهائي هو سعر {e(store_ar)} وقت الشراء.")
+    body.append('<p class="lead">' + " ".join(intro) + "</p>")
+
+    rows = []
+    seen_names = set()
+    for q, r in o["items"]:
+        name_key = brief(B.short_name(q), 60)
+        if name_key in seen_names:
+            continue
+        seen_names.add(name_key)
+        if len(rows) >= 40:
+            break
+        qlow = B.shown_lowest(q)
+        price = B.norm_price(r["price"])
+        badge = ('<span class="badge-lowest">أرخص سعر</span>'
+                 if qlow is not None and price <= qlow else "")
+        drop = B.drop_pct_for(q["id"], price, pl["_history"])
+        fam = pl["fam_by_key"].get(B.model_key(q))
+        href = f"/price/{fam['slug']}.html" if fam else f"/products/{q['id']}.html"
+        nvar = pl["variants"].get(B.model_key(q), 1)
+        sub = (f'<span class="sub">{nvar} نسخ، الأرخص فيهم هنا</span>' if nvar > 1 else "")
+        rows.append(f'<tr><td class="prod"><a href="{href}">{e(brief(B.short_name(q)))}</a>{sub}</td>'
+                    f'<td class="num">{money(price)} جنيه {badge}</td>'
+                    f'<td class="num">{"−" + format(drop, "g") + "%" if drop else "—"}</td></tr>')
+    body.append(f'<h2>أسعار {e(store_ar)} في {e(catname)}</h2>'
+                '<table class="tbl"><thead><tr><th class="prod">المنتج</th>'
+                f'<th>السعر على {e(store_ar)}</th><th>نزل عن أول سعر</th>'
+                '</tr></thead><tbody>' + "".join(rows) + "</tbody></table>")
+
+    others = [x for x in pl["offers"] if x["cat"] == cid and x["store"] != sid]
+    if others:
+        body.append('<h2>نفس الفئة في متاجر تانية</h2><ul class="also">' + "".join(
+            f'<li><a href="/offers/{x["store"]}-{x["cat"]}.html">عروض '
+            f'{e(B.STORE_LABELS.get(x["store"], x["store"]))} على {e(catname)}</a></li>'
+            for x in others) + "</ul>")
+    tail_links = [f'<li><a href="/category/{cid}.html">كل {e(catname)}</a></li>']
+    if any(c["cat"] == cid for c in pl["cats"]):
+        tail_links.insert(0, f'<li><a href="/cheapest/{cid}.html">أرخص {e(catname)} في مصر</a></li>')
+    tail_links.append('<li><a href="/offers/index.html">عروض كل المتاجر</a></li>')
+    body.append('<ul class="also">' + "".join(tail_links) + "</ul>")
+
+    ld = {"@context": "https://schema.org", "@type": "ItemList",
+          "name": f"عروض {store_ar} على {catname}",
+          "itemListElement": [
+              {"@type": "ListItem", "position": i, "name": B.short_name(q),
+               "url": B.SITE + (f"price/{pl['fam_by_key'][B.model_key(q)]['slug']}.html"
+                                if B.model_key(q) in pl["fam_by_key"]
+                                else f"products/{q['id']}.html")}
+              for i, (q, _r) in enumerate(o["items"][:40], 1)]}
+    ld_crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": B.SITE},
+                    {"@type": "ListItem", "position": 2, "name": "عروض المتاجر",
+                     "item": B.SITE + "offers/index.html"},
+                    {"@type": "ListItem", "position": 3,
+                     "name": f"عروض {store_ar} على {catname}", "item": url}]}
+    page = shell(title, desc, url, [ld, ld_crumb], "\n".join(body), ctx)
+    lm = iso_date(checked) or pl["updated"]
+    return page, (url, lm, "daily", "0.7")
+
+
+def offers_index(pl, ctx):
+    url = B.SITE + "offers/index.html"
+    title = "عروض المتاجر في مصر — نون وجوميا وعلي إكسبريس"
+    desc = "كل عروض المتاجر اللي بنتابعها، فئة فئة: أرخص سعر على نون، جوميا وعلي إكسبريس من آخر فحص."
+    body = [crumb([("عروض المتاجر", "")]), "<h1>عروض المتاجر في مصر</h1>"]
+    body.append('<p class="lead">اختار المتجر والفئة: كل صفحة فيها أسعار المتجر ده على المنتجات '
+                'اللي بنتابعها فيه، من الأرخص للأغلى.</p>')
+    by_store = {}
+    for o in pl["offers"]:
+        by_store.setdefault(o["store"], []).append(o)
+    for sid in ("noon", "jumia", "aliexpress"):
+        rows = by_store.get(sid)
+        if not rows:
+            continue
+        store_ar = B.STORE_LABELS.get(sid, sid)
+        body.append(f'<h2>عروض {e(store_ar)}</h2><ul class="also">' + "".join(
+            f'<li><a href="/offers/{o["store"]}-{o["cat"]}.html">'
+            f'{e(cat_seo(o["cat"], pl["cat_label"]))} — من {money(o["low"])} جنيه</a></li>'
+            for o in rows) + "</ul>")
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage",
+          "name": "عروض المتاجر", "url": url}
+    page = shell(title, desc, url, [ld], "\n".join(body), ctx)
+    return page, (url, pl["updated"], "daily", "0.7")
+
+
 def cheapest_index(pl, ctx):
     url = B.SITE + "cheapest.html"
     label = pl["cat_label"]
@@ -1169,6 +1314,20 @@ def render(pl, ctx):
         rows.append(row)
     _clean(cmp_dir, keep)
 
+    off_dir = os.path.join(HERE, "offers")
+    keep = set()
+    for o in pl["offers"]:
+        page, row = offers_page(o, pl, ctx)
+        _write(os.path.join(off_dir, f"{o['store']}-{o['cat']}.html"), page)
+        keep.add(f"{o['store']}-{o['cat']}")
+        rows.append(row)
+    if pl["offers"]:
+        page, row = offers_index(pl, ctx)
+        _write(os.path.join(off_dir, "index.html"), page)
+        keep.add("index")
+        rows.append(row)
+    _clean(off_dir, keep)
+
     page, row = drops_page(pl, ctx)
     _write(os.path.join(HERE, "drops.html"), page)
     rows.append(row)
@@ -1190,7 +1349,9 @@ def hub_html(pl, cid):
             'text-decoration:none;color:var(--ink);font-weight:700;font-size:.9rem}'
             '.seo-hub .also li a:hover{border-color:var(--gold)}</style>'
             '<h2>أسعار موديلات ' + e(catname) + ' واحدة واحدة</h2>']
-    top = f'<p><a href="/cheapest/{cid}.html"><b>أرخص {e(catname)} في مصر</b></a>'
+    has_cheap = any(c["cat"] == cid for c in pl["cats"])
+    top = ('<p>' + (f'<a href="/cheapest/{cid}.html"><b>أرخص {e(catname)} في مصر</b></a>'
+                    if has_cheap else f'<b>أسعار {e(catname)} في مصر</b>'))
     brands_here = sorted({f["brand"] for f in fams if f["brand"] in pl["brands"]})
     if brands_here:
         links = " ".join(
@@ -1198,6 +1359,11 @@ def hub_html(pl, cid):
             for b in brands_here[:8])
         top += " · " + links
     bits.append(top + "</p>")
+    store_links = [o for o in pl["offers"] if o["cat"] == cid]
+    if store_links:
+        top += " · " + " ".join(
+            f'<a href="/offers/{o["store"]}-{o["cat"]}.html">عروض '
+            f'{e(B.STORE_LABELS.get(o["store"], o["store"]))}</a>' for o in store_links)
     if fams:
         bits.append('<ul class="also">' + "".join(
             f'<li><a href="/price/{f["slug"]}.html">{e(f["short"])} — من {money(f["low"])} جنيه</a></li>'
