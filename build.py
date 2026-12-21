@@ -670,7 +670,7 @@ def validate(data):
                 warnings.append(f"{pid}: no price from a store that pays us")
             elif not any(r.get("store") == "amazon" for r in p["retailers"]):
                 # An Amazon row carries no price by owner rule (2026-12-17):
-                # the page shows the tagged «اطّلع على السعر الحالي على أمازون»
+                # the page shows the tagged «شوف السعر على أمازون»
                 # button instead. A product whose only row is Amazon is
                 # therefore complete, not broken - three of them were added on
                 # 2026-12-19 for products the owner picked himself.
@@ -767,7 +767,7 @@ AMAZON_TAG = "ishtryemta-21"
 # buy-or-wait verdict. So every product gets an Amazon row, the row says
 # AMAZON_PRICE_TEXT and never a number, and nothing price-derived reads it.
 SHOW_AMAZON = True
-AMAZON_PRICE_TEXT = "اطّلع على السعر الحالي على أمازون"
+AMAZON_PRICE_TEXT = "شوف السعر على أمازون"
 # Disclosure line (owner order 2026-12-19): make clear that an Amazon price,
 # when the shopper wants one, is on Amazon itself and never on this site.
 AMAZON_NOTE = ('<p>أسعار أمازون بتظهر على أمازون نفسها، ومش على الموقع ده.</p>'
@@ -1646,11 +1646,11 @@ function cmpRowsHtml(p, excludeStore){
   const infoHtml = info.filter(r => !r.amazon).map(r =>
     '<div class="price-row"><span class="store">' + esc(r.store) + ((shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "") + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
   ).join("");
-  /* Amazon (policy 2026-12-19): tracked button, «اطّلع على السعر الحالي على أمازون», no
+  /* Amazon (policy 2026-12-19): tracked button, «شوف السعر على أمازون», no
      price, never in lowest/badge/verdict. Shown even when its stored price
      is stale, because no price is displayed at all. */
   const amzHtml = (ex === "أمازون") ? "" : p.prices.filter(x => x.amazon && x.buy && !x.unavailable).map(r =>
-    '<div class="price-row amz-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn amz" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div>'
+    '<div class="price-row amz-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn amz" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">شوف السعر على أمازون</a></span></div>'
   ).join("");
   return trackedHtml + infoHtml + amzHtml;
 }
@@ -2065,7 +2065,7 @@ function buildCard(p, alerts){
       '<div class="price-row"><span class="store">' + esc(r.store) + ((shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "") + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
     ).join("") + p.prices.filter(x => x.amazon && x.buy && !x.unavailable).map(r =>
       /* Amazon policy 2026-12-17: tracked button, no price, no badge. */
-      '<div class="price-row amz-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn amz" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div>'
+      '<div class="price-row amz-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn amz" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">شوف السعر على أمازون</a></span></div>'
     ).join("");
     const saveLine = sortedRows.length > 1
       ? '<div class="save-line">وفّر ' + fmt(sortedRows[sortedRows.length - 1].price - sortedRows[0].price) + ' جنيه عن أغلى سعر (' + esc(sortedRows[sortedRows.length - 1].store) + ')</div>'
@@ -4154,7 +4154,7 @@ def main():
                     price_rows.append(
                         f'<div class="price-row amz-row"><span class="store">{html.escape(label)}{oos}</span>'
                         f'<span class="val"><a class="buy-btn amz" href="{html.escape(aff, quote=True)}" '
-                        f'target="_blank" rel="noopener nofollow sponsored">اطّلع على السعر الحالي على أمازون</a></span></div>')
+                        f'target="_blank" rel="noopener nofollow sponsored">شوف السعر على أمازون</a></span></div>')
                 continue
             if not is_tracked(r):
                 # USER DECISION 2026-12-17: an untracked price is shown as a
