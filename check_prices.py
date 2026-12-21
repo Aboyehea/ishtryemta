@@ -486,7 +486,15 @@ def recompute_verdict(p, history):
                 p["drop"] = False
                 changed = True
         elif cur_low < prev_low:
-            new_reason = f"نزل من {money(prev_low)} لـ {money(cur_low)} — وفّرت {money(prev_low - cur_low)} جنيه"
+            # OWNER RULE 2026-12-21 (evening): a few pounds off a five-thousand
+            # pound item is not a saving, so it is not called one. Same bar as
+            # build.py's cross-store claim: 100 EGP and 3%.
+            _gap = prev_low - cur_low
+            if _gap >= 100 and prev_low > 0 and (_gap / prev_low) * 100 >= 3:
+                new_reason = f"نزل من {money(prev_low)} لـ {money(cur_low)} — وفّرت {money(_gap)} جنيه"
+            else:
+                new_reason = (f"نزل من {money(prev_low)} لـ {money(cur_low)} — نزول بسيط، "
+                              "مش فرق يستاهل تغيّر قرارك")
             if p["verdict"] != "buy" or p["verdict_reason"] != new_reason:
                 p["verdict"], p["verdict_reason"] = "buy", new_reason
                 p["drop"] = True
