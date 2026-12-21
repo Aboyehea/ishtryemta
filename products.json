@@ -104,6 +104,11 @@
    "id": "power-banks",
    "label": "باور بانك",
    "sort": 21
+  },
+  {
+   "id": "room-heaters",
+   "label": "دفايات",
+   "sort": 4.5
   }
  ],
  "meta": {
@@ -39995,6 +40000,3405 @@
      "stale": false,
      "store": "noracora",
      "url": "https://noracora.com/products/woven-bag-large-capacity-straw-bag-new-style-fire-woven-holiday-style-beach-versatile-shoulder-messenger-bag-16862559?sku=SH6D87C33AED"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-290617304",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/22/f18bdde2255982236ec2fe74175f39eb.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Maple Leaf Hoodie Long Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-maple-leaf-hoodie-long-sleeve-hoodie-17236488%3Fsku%3DHOAMC809FE34",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-maple-leaf-hoodie-long-sleeve-hoodie-17236488?sku=HOAMC809FE34"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289388249",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/07/974cb529b02ceaa29b435bf95c5adfe6.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Vintage Text Letters Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-text-letters-hoodie-half-sleeve-hoodie-17168768%3Fsku%3DHO87C7E4223F",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-text-letters-hoodie-half-sleeve-hoodie-17168768?sku=HO87C7E4223F"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-279551539",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-11/18/b4157428dbdc169101038d2249366b45.jpg",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Vintage Crew Neck 3D Printing Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-crew-neck-3d-printing-sweatshirt-16565873%3Fsku%3DSWBIEF1872C0",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-crew-neck-3d-printing-sweatshirt-16565873?sku=SWBIEF1872C0"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-288562774",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-06/16/ebdd827d4fc5e52d08d56e14368701c7.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Casual Crew Neck Leaf Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-crew-neck-leaf-sweatshirt-17127119%3Fsku%3DSW6GF9707136",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-crew-neck-leaf-sweatshirt-17127119?sku=SW6GF9707136"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289056729",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/20/bc4246d162537351e8d375728cdc02c0.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Hoodie Jesus Copy Hoodie Printing — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-hoodie-jesus-copy-hoodie-printing-17152906%3Fsku%3DHO7K1AF064F7",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-hoodie-jesus-copy-hoodie-printing-17152906?sku=HO7K1AF064F7"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289632310",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/21/6b2ef88cf6e8a328d02556ef26b71ee9.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Vintage Geometric Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-geometric-hoodie-half-sleeve-hoodie-17168762%3Fsku%3DHO8743C6F2F8",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-geometric-hoodie-half-sleeve-hoodie-17168762?sku=HO8743C6F2F8"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-291062521",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/17/03219b61af2fe7774c6493beb6ed9ce2.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Vintage Butterfly Crew Neck Long Sleeve Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-butterfly-crew-neck-long-sleeve-sweatshirt-17260624%3Fsku%3DSWBH890AC83D",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-butterfly-crew-neck-long-sleeve-sweatshirt-17260624?sku=SWBH890AC83D"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289671656",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/22/c6510021533b0a02fd016176f719d0b9.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Casual Faux Denim Print Graphic Crew Neck Long Sleeve Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت • صناعي • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-faux-denim-print-graphic-crew-neck-long-sleeve-sweatshirt-17183417%3Fsku%3DSW8MA4F513F4",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-faux-denim-print-graphic-crew-neck-long-sleeve-sweatshirt-17183417?sku=SW8MA4F513F4"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289456270",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/11/a9a927a36f57f0bb3ef18af55161380c.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Vintage Plain Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-plain-hoodie-half-sleeve-hoodie-17172323%3Fsku%3DHO8BB14870E4",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-plain-hoodie-half-sleeve-hoodie-17172323?sku=HO8BB14870E4"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289592009",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/19/ce3d4c2fe93dbfd186696fb45035be1b.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Cute Ghost Print Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-text-letters-hoodie-half-sleeve-hoodie-17174895%3Fsku%3DHO8D7763C8C5",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-text-letters-hoodie-half-sleeve-hoodie-17174895?sku=HO8D7763C8C5"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-270613457",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-08/21/12acec3d5c7b3f2d1bf02f9e5beb7ce9.jpg",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Casual V Neck Geometric Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-v-neck-geometric-sweatshirt-15935141%3Fsku%3DSW8L3DCDC8BD",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-v-neck-geometric-sweatshirt-15935141?sku=SW8L3DCDC8BD"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289865551",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/03/5acf33f382437ddbb51239866a9cea2f.jpg",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Leaf Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-leaf-hoodie-half-sleeve-hoodie-17193161%3Fsku%3DHO938485692E",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-leaf-hoodie-half-sleeve-hoodie-17193161?sku=HO938485692E"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-290711652",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/27/bb3608642473dae587177ca9c0c342ac.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Casual Maple Leaf Crew Neck Long Sleeve Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-maple-leaf-crew-neck-long-sleeve-sweatshirt-17241435%3Fsku%3DSWARDA239693",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-maple-leaf-crew-neck-long-sleeve-sweatshirt-17241435?sku=SWARDA239693"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-288939370",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/13/088789421a64fcba260969ef84bc2ded.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Casual Crew Neck Dog Sweatshirt Printing — نوراكورا",
+   "spec": "سويت شيرت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-crew-neck-dog-sweatshirt-printing-17146887%3Fsku%3DSW7D9E6A125F",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-crew-neck-dog-sweatshirt-printing-17146887?sku=SW7D9E6A125F"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289055868",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/21/f356b06402918b738e8d7268e0b289b6.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Hoodie Abstract Stripes Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-hoodie-abstract-stripes-hoodie-17152814%3Fsku%3DHO7L33D9658D",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-hoodie-abstract-stripes-hoodie-17152814?sku=HO7L33D9658D"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-290224522",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/24/2426eb9295b9da713fde891e17579f3a.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Maple Leaf Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-maple-leaf-hoodie-half-sleeve-hoodie-17211936%3Fsku%3DHO9M19E336C1",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-maple-leaf-hoodie-half-sleeve-hoodie-17211936?sku=HO9M19E336C1"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-288697741",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/01/02bcb08f80658bec0c6959e8e6219447.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Hoodie Striped Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-hoodie-striped-hoodie-17134222%3Fsku%3DHO7160230724",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-hoodie-striped-hoodie-17134222?sku=HO7160230724"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-284524851",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/11/9d6ae4a62227c363a4c048de57d6b30b.jpg",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Vintage Crew Neck Plain Sweatshirt Jacquard — نوراكورا",
+   "spec": "سويت شيرت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-crew-neck-plain-sweatshirt-jacquard-16885816%3Fsku%3DSW9B6FFB6C43",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-crew-neck-plain-sweatshirt-jacquard-16885816?sku=SW9B6FFB6C43"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-291416759",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/10/f5780a8850406734be8891569e20c6fb.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Vintage Striped Crew Neck Long Sleeve Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-striped-crew-neck-long-sleeve-sweatshirt-17282558%3Fsku%3DSWCA1383B457",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-striped-crew-neck-long-sleeve-sweatshirt-17282558?sku=SWCA1383B457"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289917985",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/05/c36fe085b03e234979c8058399c4b3b8.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Sunflower Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-sunflower-hoodie-half-sleeve-hoodie-17196335%3Fsku%3DHO95C0CDAF34",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-sunflower-hoodie-half-sleeve-hoodie-17196335?sku=HO95C0CDAF34"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289338426",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/05/3fff3c7b418a479382a37309c3801a64.jpg",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Heart/Cordate Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-heart-cordate-hoodie-half-sleeve-hoodie-17165682%3Fsku%3DHO8407BCD5D7",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-heart-cordate-hoodie-half-sleeve-hoodie-17165682?sku=HO8407BCD5D7"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-272581251",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-08/10/245d83ba0e3c4eef4fa449117520dad9.jpg",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Casual Crew Neck Plain Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-crew-neck-plain-sweatshirt-16147233%3Fsku%3DSW847E378369",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-crew-neck-plain-sweatshirt-16147233?sku=SW847E378369"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289184155",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/28/9e1710fdbe21d8e8628f76a3c4acef66.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Hoodie Plain Hoodie Printing — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-hoodie-plain-hoodie-printing-17134648%3Fsku%3DHO71C61A81AB",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-hoodie-plain-hoodie-printing-17134648?sku=HO71C61A81AB"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289363457",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/06/7c835ef56cd30a398ffe486042b19b03.jpg",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Leopard Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-leopard-hoodie-half-sleeve-hoodie-17167593%3Fsku%3DHO86CEAA8FCD",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-leopard-hoodie-half-sleeve-hoodie-17167593?sku=HO86CEAA8FCD"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289851964",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/02/628bd3566bd84b2550eecb0b82cee449.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Plaid Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-plaid-hoodie-half-sleeve-hoodie-17192718%3Fsku%3DHO928627430F",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-plaid-hoodie-half-sleeve-hoodie-17192718?sku=HO928627430F"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-291557356",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/19/001ba3b81b5ab94bbb9730035b693c61.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Casual Floral Pattern Henley Collar Long Sleeve Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-floral-pattern-henley-collar-long-sleeve-sweatshirt-17291934%3Fsku%3DSWCJ5251F15A",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-floral-pattern-henley-collar-long-sleeve-sweatshirt-17291934?sku=SWCJ5251F15A"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-291558776",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/19/4b203005df903c569423239841b0012d.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Vintage Cat Crew Neck Long Sleeve Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-cat-crew-neck-long-sleeve-sweatshirt-17292013%3Fsku%3DSWCJB4BB1D25",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-cat-crew-neck-long-sleeve-sweatshirt-17292013?sku=SWCJB4BB1D25"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-283416492",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-07/17/554075630879d861e1662e7607709eb9.jpg",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Vintage Crew Neck Color Block Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-crew-neck-color-block-sweatshirt-16826074%3Fsku%3DSW7HEFC11863",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-crew-neck-color-block-sweatshirt-16826074?sku=SW7HEFC11863"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-291515081",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/16/34bb7360dd72934880295e76db873c31.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Casual Abstract Stripes Henley Collar Long Sleeve Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-abstract-stripes-henley-collar-long-sleeve-sweatshirt-17288948%3Fsku%3DSWCG4829AB4D",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-abstract-stripes-henley-collar-long-sleeve-sweatshirt-17288948?sku=SWCG4829AB4D"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-288697615",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/01/168abf12a500ee3f76951f113c970856.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Hoodie Striped Hoodie Printing — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-hoodie-striped-hoodie-printing-17134210%3Fsku%3DHO713453D29C",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-hoodie-striped-hoodie-printing-17134210?sku=HO713453D29C"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-290392322",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/10/b6e6be90eb8a60cddbdf4bfe7e8fe1f6.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Vintage Striped V Neck Long Sleeve Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-striped-v-neck-long-sleeve-sweatshirt-17223655%3Fsku%3DSWAAC046E65B",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-striped-v-neck-long-sleeve-sweatshirt-17223655?sku=SWAAC046E65B"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289113654",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/23/c5c7563379039b33e2b4e78319c7bc35.jpg",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Hoodie Plaid Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-hoodie-plaid-hoodie-17155811%3Fsku%3DHO7ND48B3C1A",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-hoodie-plaid-hoodie-17155811?sku=HO7ND48B3C1A"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289341927",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/05/ac4d784b63d60f9c1405ce46426b1410.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Abstract Graphic Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-abstract-graphic-hoodie-half-sleeve-hoodie-17166663%3Fsku%3DHO85A0CF1D4E",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-abstract-graphic-hoodie-half-sleeve-hoodie-17166663?sku=HO85A0CF1D4E"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-291334600",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/04/8fafac47b7f92fbda7c704bfaa102e1a.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Casual Snowflake Crew Neck Long Sleeve Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-snowflake-crew-neck-long-sleeve-sweatshirt-17276911%3Fsku%3DSWC4BF05AB11",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-snowflake-crew-neck-long-sleeve-sweatshirt-17276911?sku=SWC4BF05AB11"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289456093",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/19/4a58b45957c3575531ccced16cea9d95.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Vintage Floral Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-floral-hoodie-half-sleeve-hoodie-17172317%3Fsku%3DHO8B0C2BAEBB",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-floral-hoodie-half-sleeve-hoodie-17172317?sku=HO8B0C2BAEBB"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-290752626",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/29/6051c4f25bd8b6950c4ac835220235c0.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Casual Turkey Crew Neck Long Sleeve Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-turkey-crew-neck-long-sleeve-sweatshirt-17243289%3Fsku%3DSWATD2284EB7",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-turkey-crew-neck-long-sleeve-sweatshirt-17243289?sku=SWATD2284EB7"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-290228448",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/24/c01fef05508d31c6dc8e188fe2d21d2d.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Text Letters Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-text-letters-hoodie-half-sleeve-hoodie-17213765%3Fsku%3DHO9O7D368051",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-text-letters-hoodie-half-sleeve-hoodie-17213765?sku=HO9O7D368051"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-270646288",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-08/10/6952e0cc06725dfb8f56e842c1528296.jpg",
+   "last_checked": "2026-12-21",
+   "name": "جاكيت نسائي Long Sleeve Plain Zipper Regular High Elasticity Loose Pilot Jacket For Women — نوراكورا",
+   "spec": "جاكيت • بسوستة • واسع • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Flong-sleeve-plain-zipper-regular-high-elasticity-loose-pilot-jacket-for-women-15921954%3Fsku%3DHO8A5C425D65",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/long-sleeve-plain-zipper-regular-high-elasticity-loose-pilot-jacket-for-women-15921954?sku=HO8A5C425D65"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-290995407",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/12/9e4648167b17282cd7ea1727b1d382ce.jpg",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Geometric Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-geometric-hoodie-half-sleeve-hoodie-17256283%3Fsku%3DHOBCD7C050D7",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-geometric-hoodie-half-sleeve-hoodie-17256283?sku=HOBCD7C050D7"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-277573321",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-08/20/a4ea653508a1a1510b7850ac8fcaba30.jpg",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Hooded Geometric Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-hooded-geometric-hoodie-16447495%3Fsku%3DHO8K573951A5",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-hooded-geometric-hoodie-16447495?sku=HO8K573951A5"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289456254",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/11/429f9311de6586b644a9953d48ac7241.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Vintage Plaid Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-plaid-hoodie-half-sleeve-hoodie-17172329%3Fsku%3DHO8BDF825080",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-plaid-hoodie-half-sleeve-hoodie-17172329?sku=HO8BDF825080"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289256109",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/31/286a9d7a0a2f10cd6a1d83142d244d82.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Hoodie Floral Hoodie Printing — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-hoodie-floral-hoodie-printing-17152918%3Fsku%3DHO7KE7195DCD",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-hoodie-floral-hoodie-printing-17152918?sku=HO7KE7195DCD"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-291552262",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/18/db64ca412416c1ffa32ae312c61d2ded.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Vintage Floral Crew Neck Long Sleeve Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-floral-crew-neck-long-sleeve-sweatshirt-17291618%3Fsku%3DSWCI738DC9FD",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-floral-crew-neck-long-sleeve-sweatshirt-17291618?sku=SWCI738DC9FD"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-291346225",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/04/552d4f2ff568ee421219309ac0d954ac.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Vintage Plaid Crew Neck Long Sleeve Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-plaid-crew-neck-long-sleeve-sweatshirt-17277725%3Fsku%3DSWC47D66E49F",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-plaid-crew-neck-long-sleeve-sweatshirt-17277725?sku=SWC47D66E49F"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289507040",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/13/6b3924808ec1e8bd6fbae90d3b55f595.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Hoodie Plain Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-hoodie-plain-hoodie-17139437%3Fsku%3DHO7739D087A0",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-hoodie-plain-hoodie-17139437?sku=HO7739D087A0"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-291134851",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/20/d084324df551899405aa702e82c77ea2.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Casual Wild West Crew Neck Long Sleeve Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-wild-west-crew-neck-long-sleeve-sweatshirt-17264906%3Fsku%3DSWBK467CBE3B",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-wild-west-crew-neck-long-sleeve-sweatshirt-17264906?sku=SWBK467CBE3B"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-288738752",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/08/30d5339520aa6c49dbd994fd2db46119.jpg",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Vintage Loose Fit Drawstring Hoodie for Women — نوراكورا",
+   "spec": "هودي • بكابوشة • واسع",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-hoodie-plain-hoodie-17132432%3Fsku%3DHO6T652548B8",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-hoodie-plain-hoodie-17132432?sku=HO6T652548B8"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-290617384",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/22/4d24f235788c2241a09a70be5d5b2390.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Leopard Hoodie Long Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-leopard-hoodie-long-sleeve-hoodie-17236494%3Fsku%3DHOAMC03EFF42",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-leopard-hoodie-long-sleeve-hoodie-17236494?sku=HOAMC03EFF42"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289812261",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/02/a53216741f0af7ff2b78cfff43b2bdcc.jpg",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Pumpkin Pattern Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-pumpkin-pattern-hoodie-half-sleeve-hoodie-17190199%3Fsku%3DHO80BADBB675",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-pumpkin-pattern-hoodie-half-sleeve-hoodie-17190199?sku=HO80BADBB675"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-278460449",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-10/24/a8e7f94a9a2f04ba30d10a7496e689f6.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Women's Contrast Stitching Zip Up Hoodie Split Joint Thicken Loose Teddy Jacket — نوراكورا",
+   "spec": "هودي • تيدي • بسوستة • بكابوشة • واسع",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-s-contrast-stitching-zip-up-hoodie-split-joint-thicken-loose-teddy-jacket-16498478%3Fsku%3DTE9C8B2058B9",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-s-contrast-stitching-zip-up-hoodie-split-joint-thicken-loose-teddy-jacket-16498478?sku=TE9C8B2058B9"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-286411840",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-01/15/103886a8546bd316644c32f6625d393b.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Vintage Crew Neck Leopard Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-crew-neck-leopard-sweatshirt-16993090%3Fsku%3DSW1FDD3164A8",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-crew-neck-leopard-sweatshirt-16993090?sku=SW1FDD3164A8"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289064876",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/21/a1c9a465fa3240f7e23d8306fd151819.jpg",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Hoodie Floral Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-hoodie-floral-hoodie-17153478%3Fsku%3DHO7L2E732608",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-hoodie-floral-hoodie-17153478?sku=HO7L2E732608"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-291558752",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/19/29d7dc100859adb1ae5acb85528a6de8.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Vintage Horse Crew Neck Long Sleeve Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-horse-crew-neck-long-sleeve-sweatshirt-17292019%3Fsku%3DSWCJ8710053F",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-horse-crew-neck-long-sleeve-sweatshirt-17292019?sku=SWCJ8710053F"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-291106979",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/19/5447839849cc2f428234f39d301dce0b.jpg",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Floral Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-floral-hoodie-half-sleeve-hoodie-17263080%3Fsku%3DHOBJ07EC775A",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-floral-hoodie-half-sleeve-hoodie-17263080?sku=HOBJ07EC775A"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-290398165",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/10/b43fd6a558a21569c9e955e08479840a.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Casual Text Letters Mock Neck Long Sleeve Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-text-letters-mock-neck-long-sleeve-sweatshirt-17224083%3Fsku%3DSWAAF5AE4EF7",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-text-letters-mock-neck-long-sleeve-sweatshirt-17224083?sku=SWAAF5AE4EF7"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-289849346",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/02/6f8a14767809b07c76472cbad495ecfd.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Skull Hoodie Half Sleeve Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-skull-hoodie-half-sleeve-hoodie-17192576%3Fsku%3DHO924ECDD721",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-skull-hoodie-half-sleeve-hoodie-17192576?sku=HO924ECDD721"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-291085307",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/18/d47b0e293c1603c16a66a87c520c143c.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Vintage Polka Dots Crew Neck Long Sleeve Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-polka-dots-crew-neck-long-sleeve-sweatshirt-17262037%3Fsku%3DSWBI57D0AA79",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-polka-dots-crew-neck-long-sleeve-sweatshirt-17262037?sku=SWBI57D0AA79"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-288937579",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/31/c02afe59ea4bbcb1d3e9588f6cec7cfa.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Casual Hoodie Abstract Hoodie Printing — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-hoodie-abstract-hoodie-printing-17146729%3Fsku%3DHO7D15E3E930",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-hoodie-abstract-hoodie-printing-17146729?sku=HO7D15E3E930"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-286223757",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-01/07/d601b4ee354975450943224cef231dd3.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Vintage Crew Neck Heart/Cordate Sweatshirt — نوراكورا",
+   "spec": "سويت شيرت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-crew-neck-heart-cordate-sweatshirt-16961454%3Fsku%3DSWC863648555",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-crew-neck-heart-cordate-sweatshirt-16961454?sku=SWC863648555"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "noracora-288850108",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/20/afa4a0ea43ed62e6bb16f7d2e791c976.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Vintage Hoodie Horse Hoodie — نوراكورا",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-hoodie-horse-hoodie-17142273%3Fsku%3DHO79AE7F5061",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-hoodie-horse-hoodie-17142273?sku=HO79AE7F5061"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-291345615",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/04/552d4f2ff568ee421219309ac0d954ac.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Women Plaid Crew Neck Printing Vintage Spring/Fall Long Sleeve Sweatshirt — جست فاشون ناو",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-plaid-crew-neck-printing-vintage-spring-fall-long-sleeve-sweatshirt-17277651%3Fsku%3DSWC47D66E49F",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1622,
+     "price_usd": 29.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-plaid-crew-neck-printing-vintage-spring-fall-long-sleeve-sweatshirt-17277651?sku=SWC47D66E49F"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-280116314",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-09/27/7020aba2b5955ad7f8028574ab5ab906.png",
+   "last_checked": "2026-12-21",
+   "name": "بلوفر نسائي Women's Winter 3D Printing Casual Long Sleeve Crew Neck Knitted Sweater — جست فاشون ناو",
+   "spec": "بلوفر • تريكو • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-s-winter-3d-printing-casual-long-sleeve-crew-neck-knitted-sweater-16603817%3Fsku%3DSW9R9DB7529B",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1622,
+     "price_usd": 29.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-s-winter-3d-printing-casual-long-sleeve-crew-neck-knitted-sweater-16603817?sku=SW9R9DB7529B"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-289453369",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/11/429f9311de6586b644a9953d48ac7241.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Women Plaid Printing Half Sleeve Vintage Daily Spring/Fall Hoodie — جست فاشون ناو",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-plaid-printing-half-sleeve-vintage-daily-spring-fall-hoodie-17172183%3Fsku%3DHO8BDF825080",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1622,
+     "price_usd": 29.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-plaid-printing-half-sleeve-vintage-daily-spring-fall-hoodie-17172183?sku=HO8BDF825080"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-291082373",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/18/73db8b92997f95bc13d590e47ca84276.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Women Floral Pattern Henley Collar Casual Spring/Fall Long Sleeve Sweatshirt — جست فاشون ناو",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-pattern-henley-collar-casual-spring-fall-long-sleeve-sweatshirt-17261812%3Fsku%3DSWBI593CDB67",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1622,
+     "price_usd": 29.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-pattern-henley-collar-casual-spring-fall-long-sleeve-sweatshirt-17261812?sku=SWBI593CDB67"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-291084661",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/18/d47b0e293c1603c16a66a87c520c143c.png",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Women Polka Dots Crew Neck Printing Vintage Spring/Fall Long Sleeve Sweatshirt — جست فاشون ناو",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-polka-dots-crew-neck-printing-vintage-spring-fall-long-sleeve-sweatshirt-17261991%3Fsku%3DSWBI57D0AA79",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1622,
+     "price_usd": 29.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-polka-dots-crew-neck-printing-vintage-spring-fall-long-sleeve-sweatshirt-17261991?sku=SWBI57D0AA79"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-290226936",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/24/c01fef05508d31c6dc8e188fe2d21d2d.png",
+   "last_checked": "2026-12-21",
+   "name": "هودي نسائي Women Text Letters Half Sleeve Casual Daily Spring/Fall Hoodie — جست فاشون ناو",
+   "spec": "هودي • بكابوشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-text-letters-half-sleeve-casual-daily-spring-fall-hoodie-17213623%3Fsku%3DHO9O7D368051",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1622,
+     "price_usd": 29.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-text-letters-half-sleeve-casual-daily-spring-fall-hoodie-17213623?sku=HO9O7D368051"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-281825997",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/09/4eaa83c21135fd017312ccd56fa38695.png",
+   "last_checked": "2026-12-21",
+   "name": "تريكو نسائي Casual Printing Regular Fit V Neck Knit Top — جست فاشون ناو",
+   "spec": "تريكو • تريكو",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fcasual-printing-regular-fit-v-neck-knit-top-16733969%3Fsku%3DKN4978000A16",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1622,
+     "price_usd": 29.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/casual-printing-regular-fit-v-neck-knit-top-16733969?sku=KN4978000A16"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-291075687",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/17/ee711be6fa9c99807a84360fac9b39e0.png",
+   "last_checked": "2026-12-21",
+   "name": "جاكيت فليس نسائي ?? Winter Red Cardinal & Snowy Pine Plush Fleece Triangle Scarf — جست فاشون ناو",
+   "spec": "جاكيت فليس • فليس",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2F-winter-red-cardinal-snowy-pine-plush-fleece-triangle-scarf-17261348%3Fsku%3DSCBH1FC9684A",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1622,
+     "price_usd": 29.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/-winter-red-cardinal-snowy-pine-plush-fleece-triangle-scarf-17261348?sku=SCBH1FC9684A"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-283641976",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-07/28/34d9ed1e5a1d46854d527a3817bd91d4.jpg",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Women Floral Crew Neck Jacquard Vintage Spring/Fall Long Sleeve Sweatshirt — جست فاشون ناو",
+   "spec": "سويت شيرت • أكمام طويلة",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-crew-neck-jacquard-vintage-spring-fall-long-sleeve-sweatshirt-16836306%3Fsku%3DSW7S720A6BD4",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1622,
+     "price_usd": 29.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-floral-crew-neck-jacquard-vintage-spring-fall-long-sleeve-sweatshirt-16836306?sku=SW7S720A6BD4"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "fashion-women",
+   "drop": false,
+   "id": "justfashionnow-270188776",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-08/10/eac80dc496acd5f243b37a6e3c714745.jpg",
+   "last_checked": "2026-12-21",
+   "name": "سويت شيرت نسائي Loose Casual Plain Crew Neck Sweatshirt — جست فاشون ناو",
+   "spec": "سويت شيرت • واسع",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Floose-casual-plain-crew-neck-sweatshirt-15873100%3Fsku%3DSW847E37AB3B",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1622,
+     "price_usd": 29.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/loose-casual-plain-crew-neck-sweatshirt-15873100?sku=SW847E37AB3B"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-259106006",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-01-16/cb78b6cd8e6dae8872040c9f6fcf0c64.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Resort Cutout Lace-Up Sandal Boots — نوراكورا",
+   "spec": "بوت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fplain-autumn-urban-zipper-lace-up-commuting-round-toe-rubber-sandals-boots-fashion-boots-for-women-14752934%3Fsku%3DFA1GA15E84E9",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/plain-autumn-urban-zipper-lace-up-commuting-round-toe-rubber-sandals-boots-fashion-boots-for-women-14752934?sku=FA1GA15E84E9"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-285048702",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/24/513a533f68a2008eec7a6152ee9b41d4.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Vintage Plain Zipper Low Heel Chelsea Boots — نوراكورا",
+   "spec": "بوت • بسوستة • تشيلسي",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-plain-zipper-low-heel-chelsea-boots-16917735%3Fsku%3DCH9O59B9E9B4",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1623,
+     "price_usd": 30.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-plain-zipper-low-heel-chelsea-boots-16917735?sku=CH9O59B9E9B4"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "justfashionnow-279433050",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-11/01/0cac4745759e9ef7a5472d416b4ca563.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Suede Autumn Casual Plain Riding Boots — جست فاشون ناو",
+   "spec": "بوت",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fsuede-autumn-casual-plain-riding-boots-16558562%3Fsku%3DRIB1D4BF3FD8",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1622,
+     "price_usd": 29.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/suede-autumn-casual-plain-riding-boots-16558562?sku=RIB1D4BF3FD8"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-253283070",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2022-09-03/e1e7c6147e643ad30b26706ef9ad9113.jpeg",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Women Casual Plain All Season Commuting Closed Toe PU Vintage Style Rubber Classic Boots Boots — نوراكورا",
+   "spec": "بوت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-casual-plain-all-season-commuting-closed-toe-pu-vintage-style-rubber-classic-boots-boots-14046259%3Fsku%3DSA8AE34728BF",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1677,
+     "price_usd": 31.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-casual-plain-all-season-commuting-closed-toe-pu-vintage-style-rubber-classic-boots-boots-14046259?sku=SA8AE34728BF"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-278963446",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-10/14/9b259682fc02825fb420b2f16227f3e6.png",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Casual Plain Plush Slip On Flat Heel Comfy Snow Boots — نوراكورا",
+   "spec": "بوت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-plain-slip-on-flat-heel-snow-boots-16530163%3Fsku%3DCOAEB0E57A57",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1677,
+     "price_usd": 31.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-plain-slip-on-flat-heel-snow-boots-16530163?sku=COAEB0E57A57"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "justfashionnow-280872950",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-11/01/c8a27278932002130cd3253c523db13b.png",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Plain Casual Autumn Suede Riding Boots — جست فاشون ناو",
+   "spec": "بوت",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fplain-casual-autumn-suede-riding-boots-16648716%3Fsku%3DRIB114D0DE7F",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1730,
+     "price_usd": 31.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/plain-casual-autumn-suede-riding-boots-16648716?sku=RIB114D0DE7F"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-279226213",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-11/01/c8a27278932002130cd3253c523db13b.png",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Casual Plain Zipper Block Heel Riding Boots — نوراكورا",
+   "spec": "بوت • بسوستة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-plain-zipper-block-heel-riding-boots-16546778%3Fsku%3DRIB114D0DE7F",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1731,
+     "price_usd": 32.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-plain-zipper-block-heel-riding-boots-16546778?sku=RIB114D0DE7F"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-285770048",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-10/28/032a2ce39b228ef492f8c9063621f288.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Casual Plain Slip On Block Heel Snow Boots — نوراكورا",
+   "spec": "بوت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-plain-slip-on-block-heel-snow-boots-16956535%3Fsku%3DCOAS01A93E12",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1515,
+     "price_usd": 28.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-plain-slip-on-block-heel-snow-boots-16956535?sku=COAS01A93E12"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "justfashionnow-290522998",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/16/ed0b77f727477420b52c09a83604dd45.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Women's Winter Warm Flat-Soled Snow Boots — جست فاشون ناو",
+   "spec": "بوت",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-s-winter-warm-flat-soled-snow-boots-17231539%3Fsku%3DCOAGD0648A8E",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1784,
+     "price_usd": 32.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/women-s-winter-warm-flat-soled-snow-boots-17231539?sku=COAGD0648A8E"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-284976473",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-10/15/ae261144a36669168a1f23e570bc22d4.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Vintage Plain Zipper Low Heel Classic Boots Split Joint — نوراكورا",
+   "spec": "بوت • بسوستة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-plain-zipper-low-heel-classic-boots-split-joint-16912815%3Fsku%3DBOAFEF2FFCD8",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1785,
+     "price_usd": 33.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-plain-zipper-low-heel-classic-boots-split-joint-16912815?sku=BOAFEF2FFCD8"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-290522847",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/16/ed0b77f727477420b52c09a83604dd45.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Casual Plain Slip On Flat Heel Snow Boots — نوراكورا",
+   "spec": "بوت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-plain-slip-on-flat-heel-snow-boots-17231533%3Fsku%3DCOAGD0648A8E",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1785,
+     "price_usd": 33.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-plain-slip-on-flat-heel-snow-boots-17231533?sku=COAGD0648A8E"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "justfashionnow-73591599",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2021-09-07/afb5c33068a7e426fb388d421df5b00e.jpeg",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Ankle Boots for Women Lace up Slip on Round Toe  Casual Fashion Low Heel Cowboy Boots — جست فاشون ناو",
+   "spec": "بوت • قصير",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fflat-heel--boots-3836213%3Fsku%3DBO8C8F1E4ECB",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1839,
+     "price_usd": 33.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/flat-heel--boots-3836213?sku=BO8C8F1E4ECB"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-77294667",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2021-09-07/908fc7f9a981eb908b9fc66d0868947e.jpeg",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Women Lether Fall Flat Heel PU Boots — نوراكورا",
+   "spec": "بوت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Ffall-brown-flat-heel-boots%3Fvariant%3D30432007356497",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1352,
+     "price_usd": 25.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/fall-brown-flat-heel-boots?variant=30432007356497"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-278947046",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-10/09/64d91ba092a00a5dee10dcab292dbc95.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Vintage Plain Wearable Lace-Up Block Heel Snow Boots — نوراكورا",
+   "spec": "بوت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-plain-wearable-lace-up-block-heel-snow-boots-16529465%3Fsku%3DCHA94EDED894",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1893,
+     "price_usd": 35.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-plain-wearable-lace-up-block-heel-snow-boots-16529465?sku=CHA94EDED894"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "justfashionnow-290554085",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-11/18/7c0a9734903c200a94aa4e139ce73997.png",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Casual Autumn Boots — جست فاشون ناو",
+   "spec": "بوت",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fcasual-autumn-boots-17233033%3Fsku%3DBOBI8493B787",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2055,
+     "price_usd": 37.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/casual-autumn-boots-17233033?sku=BOBI8493B787"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-279810537",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-10/28/2216aa7a555a03c3dcf21cc2bef427d7.png",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Vintage Plain Zipper Flat Heel Classic Boots — نوراكورا",
+   "spec": "بوت • بسوستة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-plain-zipper-flat-heel-classic-boots-16586008%3Fsku%3DCOASA4177FB3",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2055,
+     "price_usd": 38.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-plain-zipper-flat-heel-classic-boots-16586008?sku=COASA4177FB3"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-285497333",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-11/18/7c0a9734903c200a94aa4e139ce73997.png",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Casual Plain Lace-Up Low Heel Snow Boots — نوراكورا",
+   "spec": "بوت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-plain-lace-up-low-heel-snow-boots-16942635%3Fsku%3DBOBI8493B787",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2055,
+     "price_usd": 38.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-plain-lace-up-low-heel-snow-boots-16942635?sku=BOBI8493B787"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-284374686",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/03/f650bf3fb76ea24755e87a99f163d3df.png",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Vintage Plain Slip On Flat Heel Straight Boots — نوراكورا",
+   "spec": "بوت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-plain-slip-on-flat-heel-straight-boots-16877363%3Fsku%3DBO9319C3821F",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2055,
+     "price_usd": 38.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-plain-slip-on-flat-heel-straight-boots-16877363?sku=BO9319C3821F"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-289286972",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/31/69d033bfcee888c63c7cf921c41485b5.png",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Women's High Waisted Waist Shaping Leggings Booty Lift Gym Yoga Pants — نوراكورا",
+   "spec": "بوت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fhigh-waisted-butt-lifting-yoga-pants-17164481%3Fsku%3DYO70ADFAC468",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2163,
+     "price_usd": 39.99,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/high-waisted-butt-lifting-yoga-pants-17164481?sku=YO70ADFAC468"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-253776414",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2022-08-22/f595887ad12dd601c45ad8b64aa15c85.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي British Style Round Toe Comfortable Zip Low Heel Booties — نوراكورا",
+   "spec": "بوت • بسوستة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-plain-all-season-urban-zipper-wearable-daily-round-toe-faux-suede-standard-boots-14098958%3Fsku%3DBO8MB9FE90AB",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 1082,
+     "price_usd": 20.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/women-plain-all-season-urban-zipper-wearable-daily-round-toe-faux-suede-standard-boots-14098958?sku=BO8MB9FE90AB"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-276370091",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-11/07/83120fd47f70b82aa4c771ffc8db3bca.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Casual Plain Plush Slip On Flat Heel Classic Boots — نوراكورا",
+   "spec": "بوت",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-plain-slip-on-flat-heel-classic-boots-16372451%3Fsku%3DCOA7504B88B5",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2434,
+     "price_usd": 45.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/casual-plain-slip-on-flat-heel-classic-boots-16372451?sku=COA7504B88B5"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "justfashionnow-277781215",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-11/07/83120fd47f70b82aa4c771ffc8db3bca.jpg",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Casual Winter Cotton-Padded Boots — جست فاشون ناو",
+   "spec": "بوت • مبطن",
+   "retailers": [
+    {
+     "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fcasual-winter-cotton-padded-boots-16460678%3Fsku%3DCOA7504B88B5",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 2596,
+     "price_usd": 47.99,
+     "stale": false,
+     "store": "justfashionnow",
+     "url": "https://www.justfashionnow.com/products/casual-winter-cotton-padded-boots-16460678?sku=COA7504B88B5"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "shoes",
+   "drop": false,
+   "id": "noracora-279135475",
+   "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-10/28/2e6a0c44a1db574070687474564af0e1.png",
+   "last_checked": "2026-12-21",
+   "name": "بوت نسائي Vintage Plain Wearable Zipper Block Heel Combat Boots — نوراكورا",
+   "spec": "بوت • بسوستة",
+   "retailers": [
+    {
+     "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-plain-wearable-zipper-block-heel-combat-boots-16541272%3Fsku%3DOUAS11B3BAA3",
+     "currency": "USD",
+     "fx_rate": 54.090705,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "price": 3300,
+     "price_usd": 61.0,
+     "stale": false,
+     "store": "noracora",
+     "url": "https://noracora.com/products/vintage-plain-wearable-zipper-block-heel-combat-boots-16541272?sku=OUAS11B3BAA3"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-oil-8bab9z",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "دفاية زيت جاك، 7 ريشة، 1200 واط، اسود - NGH-327B — نون",
+   "spec": "1200 وات • 7 ريشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/jac-oil-heater-7-fins-1200-watt-black-ngh-327b/Z5F504943A1CA2578BAB9Z/p/?o=f6bdf99cda0a92aa&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 3999,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/jac-oil-heater-7-fins-1200-watt-black-ngh-327b/Z5F504943A1CA2578BAB9Z/p/?o=f6bdf99cda0a92aa"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-oil-c71f9z",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "دفاية زيت 7ريشه معدن لون اسود 1200واط من جاك — نون",
+   "spec": "1200 وات • 7 ريشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/oil-heater-7-metal-fins-black-1200-watts-from-jac/Z8E06F054E4C1A19C71F9Z/p/?o=z8e06f054e4c1a19c71f9z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 4150,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/oil-heater-7-metal-fins-black-1200-watts-from-jac/Z8E06F054E4C1A19C71F9Z/p/?o=z8e06f054e4c1a19c71f9z-1"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-oil-98011a",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "دفاية زيت 9 ريشة 10 متر 2000 W MAV 2009 بيج — نون",
+   "spec": "2000 وات • 9 ريشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/oil-heater-9-fins-10-meter-2000-w-mav-2009-beige/N43898011A/p/?o=c62121bdba0f64fb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 7999,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/oil-heater-9-fins-10-meter-2000-w-mav-2009-beige/N43898011A/p/?o=c62121bdba0f64fb"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-oil-21223v",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "دفاية زيت ، 7 ريش 1500 W TRRS0715 — نون",
+   "spec": "1500 وات • 7 ريشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/oil-heater-7-fins-1500-w-trrs0715-white/N70021223V/p/?o=cc5bd27ff0c4601b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 8637,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/oil-heater-7-fins-1500-w-trrs0715-white/N70021223V/p/?o=cc5bd27ff0c4601b"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-oil-22568v",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "دفاية غرفة راديا اس 9 ريشة غطاء 60 م 3 سرعات مملوءة بالزيت — نون",
+   "spec": "9 ريشة • مستويات حرارة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/radia-s-room-heater-9-fin-cover-60-m-3-speeds-oil-filled-radiator-2000-w-trrs0920-white/N70022568V/p/?o=e5aa578a718f37bf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 9399,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/radia-s-room-heater-9-fin-cover-60-m-3-speeds-oil-filled-radiator-2000-w-trrs0920-white/N70022568V/p/?o=e5aa578a718f37bf"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-oil-56844v",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "دفاية زيت 7 ريشة — نون",
+   "spec": "7 ريشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/oil-heater-7-fins-1500-w-trrs0715-white/N70056844V/p/?o=f0b0fa99f608db6c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 9799,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/oil-heater-7-fins-1500-w-trrs0715-white/N70056844V/p/?o=f0b0fa99f608db6c"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-oil-30011a",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "دفاية زيت 13 ريشة 2 14 متر مروحة 2500 W MAV 2513 T بيج — نون",
+   "spec": "2500 وات • 13 ريشة • بمروحة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/oil-heater-13-fins-14-meter-fan-2500-w-mav-2513-t-beige/N35330011A/p/?o=d93ffead04d69fea&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 10865,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/oil-heater-13-fins-14-meter-fan-2500-w-mav-2513-t-beige/N35330011A/p/?o=d93ffead04d69fea"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-oil-95308v",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "مدفأة زيتية مملوءة بالزيت بقوة 2500 وات و13 ريشة — نون",
+   "spec": "2500 وات • 13 ريشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/2500w-13-fins-oil-filled-radiator-heater-2500-w-or013fd-b5-black-gold/N70095308V/p/?o=c070ff24c53395af&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 11150,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/2500w-13-fins-oil-filled-radiator-heater-2500-w-or013fd-b5-black-gold/N70095308V/p/?o=c070ff24c53395af"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-oil-21226v",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "دفاية زيت 12 ريشة 2500 W TRRS1225 — نون",
+   "spec": "2500 وات • 12 ريشة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/oil-heater-12-fins-2500-w-trrs1225-white/N70021226V/p/?o=d9fe7f2d017c318a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 12302,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/oil-heater-12-fins-2500-w-trrs1225-white/N70021226V/p/?o=d9fe7f2d017c318a"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-bed-fd79fz",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "بطانية كهربائية من الألياف الدقيقة (مايكروفايبر) خفيفة الوزن، مقاس 130×180 سم، فائقة النعومة وعالية الجودة — نون",
+   "spec": "دفاية",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/lightweight-microfiber-heated-blanket-130x180-cm-extra-soft-premium/Z98663E3349DAB2CFD79FZ/p/?o=a3c504b51a208e8d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 359,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/lightweight-microfiber-heated-blanket-130x180-cm-extra-soft-premium/Z98663E3349DAB2CFD79FZ/p/?o=a3c504b51a208e8d"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-bed-02a2dz",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "بطانية تدفئة سرير كبير سادة مقاس 220*240سم — نون",
+   "spec": "دفاية",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/large-bed-heating-blanket-plain-size-220-240-cm/Z52E6A93695DEBDC02A2DZ/p/?o=a0e62b3e561f902b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 450,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/large-bed-heating-blanket-plain-size-220-240-cm/Z52E6A93695DEBDC02A2DZ/p/?o=a0e62b3e561f902b"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-bed-a5bc8z",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "بطانيه دفا الكهربائيه (فردي) — نون",
+   "spec": "دفاية",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/dafa-electric-blanket-single/Z40D089CF55FFEA5A5BC8Z/p/?o=caa863214727739d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 3550,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/dafa-electric-blanket-single/Z40D089CF55FFEA5A5BC8Z/p/?o=caa863214727739d"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-bed-5e0cdz",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "بطانية تدفئة كهربائية (130×180 سم) بـ 10 مستويات حرارة ومؤقت ذكي - تسخين سريع وقابلة للغسل في الغسالة لشتاء دافئ ومريح — نون",
+   "spec": "مستويات حرارة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/electric-heating-blanket-130x180cm-with-10-heat-levels-and-smart-timer-heats-up-quickly-and-is-machine-washable-for-a-warm-and-cozy-winter/ZF06F7BC195D3ACE5E0CDZ/p/?o=b1c1f3177640ce9e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 5398,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/electric-heating-blanket-130x180cm-with-10-heat-levels-and-smart-timer-heats-up-quickly-and-is-machine-washable-for-a-warm-and-cozy-winter/ZF06F7BC195D3ACE5E0CDZ/p/?o=b1c1f3177640ce9e"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-elec-18f9dz",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "مدفأة صغيرة مستديرة لفيشة الحائط — نون",
+   "spec": "دفاية",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/circular-handy-heater-for-wall-outlet/ZF2E2B8E860F4A0918F9DZ/p/?o=zf2e2b8e860f4a0918f9dz-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 450,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/circular-handy-heater-for-wall-outlet/ZF2E2B8E860F4A0918F9DZ/p/?o=zf2e2b8e860f4a0918f9dz-1"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-elec-f56b9z",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "دفاية 3 شمعة كوميتال لون اسود 1800 وات — نون",
+   "spec": "1800 وات • 3 شمعة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/electric-heater-kumetel-3-candles-1800watt-kh-2820/Z3EB36A5E5707908F56B9Z/p/?o=z3eb36a5e5707908f56b9z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 575,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/electric-heater-kumetel-3-candles-1800watt-kh-2820/Z3EB36A5E5707908F56B9Z/p/?o=z3eb36a5e5707908f56b9z-1"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-elec-63628z",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "مدفأة قابلة للحمل من اوربات 2 شموع تدفئة 2 إعدادات للحرارة زر أمان 800 وات - هندي - ابيض — نون",
+   "spec": "800 وات • صمام أمان • مستويات حرارة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/orbat-portable-heater-2-heating-candles-2-heat-settings-safety-button-800-watt-indian-white/ZE8386E8A4A7E18163628Z/p/?o=ze8386e8a4a7e18163628z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 599,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/orbat-portable-heater-2-heating-candles-2-heat-settings-safety-button-800-watt-indian-white/ZE8386E8A4A7E18163628Z/p/?o=ze8386e8a4a7e18163628z-1"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-elec-d7a42z",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "دفاية لهب صغيرة بتقنية إيطالية، تسخين سيراميك PTC، دفاية مدفأة محمولة 1000 وات للغرف والمكاتب والمنزل (قابس الاتحاد الأوروبي 220 فولت) مؤقت — نون",
+   "spec": "1000 وات • سيراميك",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/flame-heater-mini-with-italian-technology-ptc-ceramic-heating-1000w-portable-fireplace-heater-for-rooms-office-and-home-eu-plug-220v-fast-heating-built-in-timer-remote-control/Z8F4426264AF7E42D7A42Z/p/?o=z8f4426264af7e42d7a42z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 790,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/flame-heater-mini-with-italian-technology-ptc-ceramic-heating-1000w-portable-fireplace-heater-for-rooms-office-and-home-eu-plug-220v-fast-heating-built-in-timer-remote-control/Z8F4426264AF7E42D7A42Z/p/?o=z8f4426264af7e42d7a42z-1"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-elec-9da3fz",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "دفاية 4 شمعة معدن 2000 وات من زادا ZQH-175 — نون",
+   "spec": "2000 وات • 4 شمعة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/zada-zqh-175-metal-heater-4-candles-2000-watts/ZA075914F63DEB5E9DA3FZ/p/?o=za075914f63deb5e9da3fz-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 799,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/zada-zqh-175-metal-heater-4-candles-2000-watts/ZA075914F63DEB5E9DA3FZ/p/?o=za075914f63deb5e9da3fz-1"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-elec-db1b1z",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "دفاية كهربائية آي هوم (iHome) 4 شمعة، 2000 وات صمام أمان ضد السقوط، قدرة تسخين عالية، - أسود — نون",
+   "spec": "2000 وات • 4 شمعة • صمام أمان",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/ihome-electric-heater-4-element-2000w-with-tip-over-safety-switch-high-heating-capacity-black/Z0734D21644E679ADB1B1Z/p/?o=e3f912d02c857ced&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 899,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/ihome-electric-heater-4-element-2000w-with-tip-over-safety-switch-high-heating-capacity-black/Z0734D21644E679ADB1B1Z/p/?o=e3f912d02c857ced"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-elec-56888a",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "مدفأة كهربائية للغرف بقدرة 2200 وات 2200.0 W KH2760 أسود — نون",
+   "spec": "2200 وات",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/electric-room-heater-2200w-2200-0-w-kh2760-black/N39756888A/p/?o=dd935327b99c02cd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 999,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/electric-room-heater-2200w-2200-0-w-kh2760-black/N39756888A/p/?o=dd935327b99c02cd"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-elec-01946a",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "سخان بمروحة 2000.0 W SH910 أسود — نون",
+   "spec": "بمروحة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/fan-heater-2000-0-w-sh910-black/N52101946A/p/?o=b02ca5ccbc17ee2a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 1149,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/fan-heater-2000-0-w-sh910-black/N52101946A/p/?o=b02ca5ccbc17ee2a"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-elec-b0978z",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "سخان سيراميك كهربائي مفرد تاتش الزنوكي، تسخين فوري بحرارة تصل إلى 500 مئوية، مفتاح تحكم بالحرارة، - أسود — نون",
+   "spec": "سيراميك",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/el-zanouki-single-electric-ceramic-heater-with-touch-control-instant-heating-up-to-500-c-temperature-control-switch-black/Z650248F621C3E4CB0978Z/p/?o=be0a42aa36403bbe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 1399,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/el-zanouki-single-electric-ceramic-heater-with-touch-control-instant-heating-up-to-500-c-temperature-control-switch-black/Z650248F621C3E4CB0978Z/p/?o=be0a42aa36403bbe"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-elec-f0c1fz",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "دفاية شمع فريش، 5 شمعة، ثلاثية الأبعاد، 2000 وات - أسود — نون",
+   "spec": "2000 وات • 5 شمعة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/fresh-3d-candle-heater-2000w-5-candles-black/Z1D4D33A88C9315EF0C1FZ/p/?o=cd4c1b0bf7b792ea&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 1779,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/fresh-3d-candle-heater-2000w-5-candles-black/Z1D4D33A88C9315EF0C1FZ/p/?o=cd4c1b0bf7b792ea"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-elec-62101a",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "مدفأة 2100 W PSM - 210 أبيض — نون",
+   "spec": "2100 وات",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/heater-2100-w-psm-210-white/N47962101A/p/?o=f13971f267dcbb9c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 1999,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/heater-2100-w-psm-210-white/N47962101A/p/?o=f13971f267dcbb9c"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-elec-26775v",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "مدفأة عمودية 1 مروحة صفراء 2000 واط - HFS50B20.YE — نون",
+   "spec": "2000 وات • بمروحة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/vertical-edge-1-fan-heater-yellow-2000w-hfs50b20-ye-2000-w-hfs50b20-ye-yellow/N70126775V/p/?o=a723cce3430ea14a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 2800,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/vertical-edge-1-fan-heater-yellow-2000w-hfs50b20-ye-2000-w-hfs50b20-ye-yellow/N70126775V/p/?o=a723cce3430ea14a"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-elec-23e96z",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "دفاية كهربائية ميديا تيك مايكا، مزودة بمروحة، 2000 وات، شاشة، ريموت كنترول، MT-CH200 - ابيض — نون",
+   "spec": "2000 وات • ريموت • بمروحة",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/mediatek-maica-electric-heater-with-fan-2000-watts-display-remote-control-mt-ch200-white/ZD47545542994BFF23E96Z/p/?o=dfaab2d25bcb905d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 4750,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/mediatek-maica-electric-heater-with-fan-2000-watts-display-remote-control-mt-ch200-white/ZD47545542994BFF23E96Z/p/?o=dfaab2d25bcb905d"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "room-heaters",
+   "drop": false,
+   "id": "noon-elec-67753z",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "last_checked": "2026-12-21",
+   "name": "دفاية تورنادو كهربائية سيراميك، قوة 2000 واط، تغطية 16 متر، مع ريموت كنترول، شاشة ديجيتال، لون أسود - موديل TPH-2000DF — نون",
+   "spec": "2000 وات • سيراميك • ريموت",
+   "retailers": [
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/tornado-ceramic-electric-heater-2000w-power-16m-coverage-with-remote-control-digital-display-black-model-tph-2000df/Z201872848430A2567753Z/p/?o=f85a7724f0b0893a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 6900,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/tornado-ceramic-electric-heater-2000w-power-16m-coverage-with-remote-control-digital-display-black-model-tph-2000df/Z201872848430A2567753Z/p/?o=f85a7724f0b0893a"
     }
    ],
    "verdict": null,
