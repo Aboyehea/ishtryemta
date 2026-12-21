@@ -446,5 +446,26 @@
   "price": 6999,
   "read_at": "2026-12-21T07:08:00+02:00",
   "url": "https://www.noon.com/egypt-en/spark-go-3-dual-sim-ink-black-4gb-ram-64gb-4g-middle-east-version/N70372335V/p/?o=d6a60a15ac89c0bb"
+ },
+ {
+  "productId": "black-decker-airfryer-saf80w-b5-8l",
+  "store": "noon",
+  "price": 5349,
+  "read_at": "2026-12-21T07:22:00+02:00",
+  "url": "https://www.noon.com/egypt-en/air-fryer-1700w-8l-large-capacity-digital-touch-control-7-preset-functions-adjustable-temperature-80-200-c-timer-rapid-air-convection-removable-crisper-plate-8-l-1700-w-saf80w-b5-black/N70125692V/p/?o=b460627adb77c89e"
+ },
+ {
+  "productId": "honor-x7e-plus-5g-6gb-128gb-velvet-black",
+  "store": "jumia",
+  "price": 14999,
+  "read_at": "2026-12-21T07:22:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/honor-x7e-plus5g-6gb128gb-velvet-blackx7eactive-134894667.html"
+ },
+ {
+  "productId": "infinix-gtwatch-5-pro-silver",
+  "store": "noon",
+  "price": 3078,
+  "read_at": "2026-12-21T07:22:00+02:00",
+  "url": "https://www.noon.com/egypt-en/gtwatch-5-pro-smartwatch-amoled-display-multi-gnss-bluetooth-calling-5atm-swim-proof-silver-silver/N70385886V/p/?o=c139865db50f0edc"
  }
 ]
