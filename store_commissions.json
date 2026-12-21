@@ -1,187 +1,210 @@
 {
-  "updated": "2026-12-21",
-  "note": "العمولة هنا بس اللي عارفينها من مصدر مكتوب. أي متجر أو قسم مش متأكدين منه بيظهر «غير محدد» — مفيش رقم متخيل. المتاجر اللي ملهاش برنامج عمولة اتشالت من الموقع بقرار صاحب الموقع يوم 21 ديسمبر.",
-  "stores": [
-    {
-      "key": "jumia",
-      "name": "جوميا",
-      "platform": "JForce (شبكة العمولة الرسمية)",
-      "status": "active",
-      "status_label": "شغال",
-      "rate": {
-        "kind": "category",
-        "categories": {
-          "fashion-men": 7,
-          "fashion-women": 7,
-          "shoes": 7,
-          "sports": 7,
-          "bags": 4,
-          "watches": 4,
-          "laptops": 4,
-          "car": 4,
-          "big": 2,
-          "kitchen": 2,
-          "heaters": 2,
-          "home": 2,
-          "screens": 1.33,
-          "audio": 1.33,
-          "phones": 1
-        },
-        "note": "شبكة عمولة JForce لمصر (JForceCommissions.pdf من لوحة تحكمه، اتقرأت 21 ديسمبر): ملابس وحُدية ورياضة 7% · إكسسوارات وأجهزة كمبيوتر وإكسسوارات سيارات 4% · أجهزة منزلية وأثاث 2% · شاشات وصوتيات 1.33% · موبايلات 1%. الأقسام اللي مش مذكورة صراحة في الشبكة بتفضل «غير محدد»."
-      }
+ "updated": "2026-12-21",
+ "note": "العمولة هنا بس اللي عارفينها من مصدر مكتوب. أي متجر أو قسم مش متأكدين منه بيظهر «غير محدد» — مفيش رقم متخيل. المتاجر اللي ملهاش برنامج عمولة اتشالت من الموقع بقرار صاحب الموقع يوم 21 ديسمبر.",
+ "stores": [
+  {
+   "key": "jumia",
+   "name": "جوميا",
+   "platform": "JForce (شبكة العمولة الرسمية)",
+   "status": "active",
+   "status_label": "شغال",
+   "rate": {
+    "kind": "category",
+    "categories": {
+     "fashion-men": 7,
+     "fashion-women": 7,
+     "shoes": 7,
+     "sports": 7,
+     "bags": 4,
+     "watches": 4,
+     "laptops": 4,
+     "car": 4,
+     "big": 2,
+     "kitchen": 2,
+     "heaters": 2,
+     "home": 2,
+     "screens": 1.33,
+     "audio": 1.33,
+     "phones": 1
     },
-    {
-      "key": "noon",
-      "name": "نون",
-      "platform": "Noon Affiliate",
-      "status": "active",
-      "status_label": "شغال",
-      "rate": {
-        "kind": "flat",
-        "value": 0,
-        "note": "برنامج مصر مش متاح للعمولة — رد affiliate.support يوم 21 ديسمبر: طلبات noon.com/egypt-en غير مؤهلة"
-      }
+    "note": "شبكة عمولة JForce لمصر (JForceCommissions.pdf من لوحة تحكمه، اتقرأت 21 ديسمبر): ملابس وحُدية ورياضة 7% · إكسسوارات وأجهزة كمبيوتر وإكسسوارات سيارات 4% · أجهزة منزلية وأثاث 2% · شاشات وصوتيات 1.33% · موبايلات 1%. الأقسام اللي مش مذكورة صراحة في الشبكة بتفضل «غير محدد»."
+   }
+  },
+  {
+   "key": "noon",
+   "name": "نون",
+   "platform": "Noon Affiliate",
+   "status": "active",
+   "status_label": "شغال — النسبة متضاربة على مصر",
+   "rate": {
+    "kind": "category",
+    "categories": {
+     "fashion-men": 10,
+     "fashion-women": 10,
+     "bags": 10,
+     "shoes": 10,
+     "watches": 9,
+     "kitchen": 8,
+     "room-heaters": 8,
+     "sports": 8,
+     "perfumes": 8,
+     "beauty": 8,
+     "baby": 8,
+     "car": 8,
+     "tools": 8,
+     "home": 6,
+     "big": 5,
+     "power-banks": 4,
+     "audio": 3,
+     "laptops": 3,
+     "gaming": 3,
+     "screens": 3,
+     "phones": 2
     },
-    {
-      "key": "amazon",
-      "name": "أمازون",
-      "platform": "Amazon Associates ishtryemta-21",
-      "status": "active",
-      "status_label": "شغال",
-      "rate": {
-        "kind": "category",
-        "categories": {
-          "fashion-men": 14,
-          "fashion-women": 14,
-          "shoes": 14,
-          "bags": 14,
-          "watches": 12,
-          "car": 8,
-          "beauty": 8,
-          "sports": 8,
-          "perfumes": 8,
-          "baby": 5,
-          "home": 5,
-          "kitchen": 5,
-          "big": 5,
-          "tools": 5,
-          "screens": 5,
-          "audio": 5,
-          "heaters": 5,
-          "laptops": 4,
-          "gaming": 4,
-          "phones": 2,
-          "power-banks": 2
-        },
-        "note": "جدول عمولة Amazon.eg الرسمي (affiliate-program.amazon.eg/help/node/topic/GRXPHT8U84RAYDXZ، اتقرأ 21 ديسمبر): ملابس وأحذية وشنط ونظارات 14% · ساعات 12% · سيارات وتجميل ورياضة 8% · أطفال وأثاث وبيت ومطبخ وأجهزة كبيرة وعدد 5% · كمبيوتر وألعاب فيديو 4% · موبايلات وكاميرات 2% · أي قسم تاني 5%."
-      }
+    "cap_aed": 50,
+    "note": "نسب برنامج Noon Affiliate من داخل حساب الناشر (21 ديسمبر): ملابس وشنط وأحذية ومجوهرات 10% · ساعات ونظارات ومكتبة 9% · أجهزة صغيرة ورياضة وعطور وتجميل وأطفال وصحة وسيارات 8% · أثاث وديكور ومطبخ وبيت 6% · بقالة وأجهزة كبيرة 5% · إكسسوارات موبايل ولابتوب 4% · صوتيات وساعات ذكية وكاميرات ولابتوب وأجهزة ألعاب 3% · موبايلات 2% · الحد الأقصى 50 درهم للقطعة. تحذير: رد affiliate.support في نفس اليوم قال إن طلبات noon.com/egypt-en مش مؤهلة للعمولة — الرقمين متضاربين ولسه محتاجين تأكيد من الحساب نفسه قبل ما نبني على النسب."
+   }
+  },
+  {
+   "key": "amazon",
+   "name": "أمازون",
+   "platform": "Amazon Associates ishtryemta-21",
+   "status": "active",
+   "status_label": "شغال",
+   "rate": {
+    "kind": "category",
+    "categories": {
+     "fashion-men": 14,
+     "fashion-women": 14,
+     "shoes": 14,
+     "bags": 14,
+     "watches": 12,
+     "car": 8,
+     "beauty": 8,
+     "sports": 8,
+     "perfumes": 8,
+     "baby": 5,
+     "home": 5,
+     "kitchen": 5,
+     "big": 5,
+     "tools": 5,
+     "screens": 5,
+     "audio": 5,
+     "heaters": 5,
+     "laptops": 4,
+     "gaming": 4,
+     "phones": 2,
+     "power-banks": 2
     },
-    {
-      "key": "aliexpress",
-      "name": "علي إكسبريس",
-      "platform": "Admitad 6115",
-      "status": "active",
-      "status_label": "شغال",
-      "rate": {
-        "kind": "unknown",
-        "note": "نسبة برنامج AliExpress WW في Admitad لسه ما اتقرأتش: API مش بيطلّعها (rate_of_approve بس) وصفحة البرنامج في الكابينت ما فتحتش. المصادر العامة بتقول 0-9% حسب القسم، ودي مش حجة كفاية لرقم في اللوحة."
-      }
-    },
-    {
-      "key": "noracora",
-      "name": "نوراكورا",
-      "platform": "Admitad 24287",
-      "status": "active",
-      "status_label": "شغال",
-      "rate": {
-        "kind": "flat",
-        "value": 10.7,
-        "note": "Admitad 24287 — نسبة واحدة على الكتالوج كله"
-      }
-    },
-    {
-      "key": "stylewe",
-      "name": "ستايلوي",
-      "platform": "Admitad 24295",
-      "status": "active",
-      "status_label": "شغال",
-      "rate": {
-        "kind": "flat",
-        "value": 12,
-        "note": "Admitad 24295 — نسبة واحدة على الكتالوج كله"
-      }
-    },
-    {
-      "key": "justfashionnow",
-      "name": "جست فاشون ناو",
-      "platform": "Admitad 24286",
-      "status": "active",
-      "status_label": "شغال",
-      "rate": {
-        "kind": "range",
-        "min": 8,
-        "max": 12,
-        "note": "Admitad 24286 — نطاق 8-12% حسب القسم"
-      }
-    },
-    {
-      "key": "redmagic",
-      "name": "REDMAGIC",
-      "platform": "Admitad 20543",
-      "status": "active",
-      "status_label": "شغال",
-      "rate": {
-        "kind": "flat",
-        "value": 1.69,
-        "note": "Admitad 20543 — نسبة واحدة"
-      }
-    },
-    {
-      "key": "nubia",
-      "name": "nubia",
-      "platform": "Admitad 24118",
-      "status": "active",
-      "status_label": "شغال",
-      "rate": {
-        "kind": "flat",
-        "value": 2.4,
-        "note": "Admitad 24118 — نسبة واحدة"
-      }
-    },
-    {
-      "key": "iherb",
-      "name": "iHerb",
-      "platform": "Admitad 17044",
-      "status": "pending",
-      "status_label": "قيد المراجعة",
-      "rate": {
-        "kind": "flat",
-        "value": 4,
-        "note": "Admitad 17044 — نسبة واحدة"
-      }
-    },
-    {
-      "key": "casetify",
-      "name": "CASETiFY",
-      "platform": "Admitad 33090",
-      "status": "pending",
-      "status_label": "قيد المراجعة",
-      "rate": {
-        "kind": "flat",
-        "value": 3.5,
-        "note": "Admitad 33090 — نسبة واحدة"
-      }
-    },
-    {
-      "key": "temu",
-      "name": "Temu",
-      "platform": "—",
-      "status": "not_created",
-      "status_label": "لسه ما اتعملش",
-      "rate": {
-        "kind": "unknown",
-        "note": "مفيش حساب لسه"
-      }
-    }
-  ]
+    "note": "جدول عمولة Amazon.eg الرسمي (affiliate-program.amazon.eg/help/node/topic/GRXPHT8U84RAYDXZ، اتقرأ 21 ديسمبر): ملابس وأحذية وشنط ونظارات 14% · ساعات 12% · سيارات وتجميل ورياضة 8% · أطفال وأثاث وبيت ومطبخ وأجهزة كبيرة وعدد 5% · كمبيوتر وألعاب فيديو 4% · موبايلات وكاميرات 2% · أي قسم تاني 5%."
+   }
+  },
+  {
+   "key": "aliexpress",
+   "name": "علي إكسبريس",
+   "platform": "Admitad 6115",
+   "status": "active",
+   "status_label": "شغال",
+   "rate": {
+    "kind": "unknown",
+    "note": "نسبة برنامج AliExpress WW في Admitad لسه ما اتقرأتش: API مش بيطلّعها (rate_of_approve بس) وصفحة البرنامج في الكابينت ما فتحتش. المصادر العامة بتقول 0-9% حسب القسم، ودي مش حجة كفاية لرقم في اللوحة."
+   }
+  },
+  {
+   "key": "noracora",
+   "name": "نوراكورا",
+   "platform": "Admitad 24287",
+   "status": "active",
+   "status_label": "شغال",
+   "rate": {
+    "kind": "flat",
+    "value": 10.7,
+    "note": "Admitad 24287 — نسبة واحدة على الكتالوج كله"
+   }
+  },
+  {
+   "key": "stylewe",
+   "name": "ستايلوي",
+   "platform": "Admitad 24295",
+   "status": "active",
+   "status_label": "شغال",
+   "rate": {
+    "kind": "flat",
+    "value": 12,
+    "note": "Admitad 24295 — نسبة واحدة على الكتالوج كله"
+   }
+  },
+  {
+   "key": "justfashionnow",
+   "name": "جست فاشون ناو",
+   "platform": "Admitad 24286",
+   "status": "active",
+   "status_label": "شغال",
+   "rate": {
+    "kind": "range",
+    "min": 8,
+    "max": 12,
+    "note": "Admitad 24286 — نطاق 8-12% حسب القسم"
+   }
+  },
+  {
+   "key": "redmagic",
+   "name": "REDMAGIC",
+   "platform": "Admitad 20543",
+   "status": "active",
+   "status_label": "شغال",
+   "rate": {
+    "kind": "flat",
+    "value": 1.69,
+    "note": "Admitad 20543 — نسبة واحدة"
+   }
+  },
+  {
+   "key": "nubia",
+   "name": "nubia",
+   "platform": "Admitad 24118",
+   "status": "active",
+   "status_label": "شغال",
+   "rate": {
+    "kind": "flat",
+    "value": 2.4,
+    "note": "Admitad 24118 — نسبة واحدة"
+   }
+  },
+  {
+   "key": "iherb",
+   "name": "iHerb",
+   "platform": "Admitad 17044",
+   "status": "pending",
+   "status_label": "قيد المراجعة",
+   "rate": {
+    "kind": "flat",
+    "value": 4,
+    "note": "Admitad 17044 — نسبة واحدة"
+   }
+  },
+  {
+   "key": "casetify",
+   "name": "CASETiFY",
+   "platform": "Admitad 33090",
+   "status": "pending",
+   "status_label": "قيد المراجعة",
+   "rate": {
+    "kind": "flat",
+    "value": 3.5,
+    "note": "Admitad 33090 — نسبة واحدة"
+   }
+  },
+  {
+   "key": "temu",
+   "name": "Temu",
+   "platform": "—",
+   "status": "not_created",
+   "status_label": "لسه ما اتعملش",
+   "rate": {
+    "kind": "unknown",
+    "note": "مفيش حساب لسه"
+   }
+  }
+ ]
 }
