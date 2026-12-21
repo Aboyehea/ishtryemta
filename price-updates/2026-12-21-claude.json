@@ -558,5 +558,47 @@
   "price": 26112,
   "read_at": "2026-12-21T08:11:00+02:00",
   "url": "https://www.noon.com/egypt-ar/galaxy-a37-dual-sim-awesome-charcoal-12gb-ram-256gb-5g-middle-east-version/N70358188V/p/?o=bf1a680b2d4c9a9f"
+ },
+ {
+  "productId": "samsung-galaxy-a18-4g-8gb-256gb-black",
+  "store": "jumia",
+  "price": 18999,
+  "read_at": "2026-12-21T08:20:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/samsung-galaxy-a18-dual-sim-4g-8gb-256gb-black-135337045.html"
+ },
+ {
+  "productId": "samsung-galaxy-a18-4g-8gb-256gb-black",
+  "store": "noon",
+  "price": 18988,
+  "read_at": "2026-12-21T08:20:00+02:00",
+  "url": "https://www.noon.com/egypt-ar/galaxy-a18-dual-sim-4g-black-8gb-ram-256gb-middle-east-version/N70440080V/p/?o=ca60beb70b074a4b"
+ },
+ {
+  "productId": "samsung-galaxy-a08-4g-4gb-128gb-green",
+  "store": "noon",
+  "price": 10649,
+  "read_at": "2026-12-21T08:21:00+02:00",
+  "url": "https://www.noon.com/egypt-ar/galaxy-a08-dual-sim-green-4gb-ram-128gb-4g-middle-east-version/N70438866V/p/?o=d51fc68e8c23160a"
+ },
+ {
+  "productId": "oppo-a7-pro-5g-6gb-256gb-shine-titanium",
+  "store": "noon",
+  "price": 25626,
+  "read_at": "2026-12-21T08:22:00+02:00",
+  "url": "https://www.noon.com/egypt-ar/a7-pro-dual-sim-6gb-ram-256gb-shine-titanium-5g-middle-east-version/N72965060V/p/?o=f312b912edeba41a"
+ },
+ {
+  "productId": "poco-c71-4g-4gb-128gb-black",
+  "store": "noon",
+  "price": 9360,
+  "read_at": "2026-12-21T08:22:00+02:00",
+  "url": "https://www.noon.com/egypt-ar/poco-c71-dual-sim-black-4gb-128gb-4g-global-version/N70170964V/p/?o=ac6949e9b0ea1e9f"
+ },
+ {
+  "productId": "oppo-reno-16-5g-12gb-256gb-pop-white",
+  "store": "noon",
+  "price": 40937,
+  "read_at": "2026-12-21T08:24:00+02:00",
+  "url": "https://www.noon.com/egypt-en/reno-16-5g-dual-sim-and-esim-pop-white-12gb-ram-256gb-middle-east-version/N70408747V/p/?o=c6c2f8f94a1bf5ec"
  }
 ]
