@@ -15,7 +15,7 @@
   'use strict';
 
   var BASE = '/live/idx/';
-  var state = { meta: null, alias: null, toks: null, compare: [], shards: {}, version: '1', seq: 0, lastQuery: '' };
+  var state = { meta: null, alias: null, toks: null, compare: [], compareCats: [], catView: null, shards: {}, version: '1', seq: 0, lastQuery: '' };
 
   /* ---------- text ---------- */
   /* Same folding the catalogue search uses: أ إ آ ٱ → ا، ة → ه، ى → ي، Arabic
@@ -478,6 +478,7 @@
   }
 
   function search(query) {
+    state.catView = null;
     var mySeq = ++state.seq;
     var fx = state.meta.fx;
     var status = document.getElementById('status');
@@ -581,11 +582,44 @@
   }
 
   /* ---------- page boot ---------- */
+  /* Quick chips come from what the page can actually answer: the catalogue's
+     own categories (only those that really hold comparison rows) first, then
+     the fashion shelves. A chip that leads nowhere would be worse than none. */
   function chipsHtml() {
-    var cats = (state.meta.cats || []).filter(function (c) { return c.n >= 60; }).slice(0, 16);
-    return cats.map(function (c) {
-      return '<button type="button" data-q="' + esc(c.label) + '">' + esc(c.label) + '</button>';
-    }).join('');
+    var out = [];
+    (state.compareCats || []).slice(0, 12).forEach(function (c) {
+      out.push('<button type="button" data-cat="' + esc(c.id) + '">' + esc(c.label) + '</button>');
+    });
+    var shelves = (state.meta.cats || []).filter(function (c) { return c.n >= 60; }).slice(0, 10);
+    shelves.forEach(function (c) {
+      out.push('<button type="button" data-q="' + esc(c.label) + '">' + esc(c.label) + '</button>');
+    });
+    return out.join('');
+  }
+
+  /* A catalogue chip is a category, not a search: it lists every comparison
+     row in that category, cheapest first. */
+  function showCategory(id, label) {
+    var items = (state.compare || []).filter(function (it) { return it.cat === id; });
+    items.sort(function (a, b) { return a.offers[0][1] - b.offers[0][1]; });
+    state.catView = { id: id, label: label };
+    state.lastQuery = '';
+    setUrl('');
+    document.getElementById('q').value = '';
+    var box = document.getElementById('results');
+    var empty = document.getElementById('empty');
+    var status = document.getElementById('status');
+    shipNote([]);
+    if (!items.length) {
+      box.innerHTML = '';
+      status.textContent = '';
+      empty.hidden = false;
+      empty.innerHTML = '<div class="empty"><p><b>مفيش مقارنة في القسم ده دلوقتي.</b></p></div>';
+      return;
+    }
+    empty.hidden = true;
+    status.innerHTML = '<b>' + items.length + '</b> مقارنة بين محلات في ' + esc(label) + ' — الأرخص الأول';
+    box.innerHTML = items.map(compareCard).join('');
   }
 
   function boot() {
@@ -597,6 +631,7 @@
       state.meta = res[0];
       state.alias = buildAlias(res[1]);
       state.compare = (res[2] && res[2].items) || [];
+      state.compareCats = (res[2] && res[2].cats) || [];
       state.version = String(state.meta.built || '1').replace(/[^0-9]/g, '').slice(0, 12) || '1';
 
       document.getElementById('fx').textContent = state.meta.fx.toFixed(2);
@@ -609,6 +644,8 @@
       var chips = document.getElementById('chips');
       chips.innerHTML = chipsHtml();
       chips.addEventListener('click', function (e) {
+        var cb = e.target.closest('button[data-cat]');
+        if (cb) { showCategory(cb.getAttribute('data-cat'), cb.textContent); return; }
         var b = e.target.closest('button[data-q]');
         if (!b) return;
         var input = document.getElementById('q');

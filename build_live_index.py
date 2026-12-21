@@ -244,6 +244,21 @@ def mask_to_str(mask, nbits):
     return base64.urlsafe_b64encode(raw).decode().rstrip("=")
 
 
+# Short chip labels for the catalogue's categories, the ones a shopper picks
+# from rather than types.
+CAT_CHIP_AR = {
+    "phones": "موبايلات", "laptops": "لابتوبات", "big": "أجهزة كبيرة",
+    "kitchen": "أجهزة مطبخ", "heaters": "سخانات", "screens": "شاشات",
+    "audio": "سماعات", "gaming": "ألعاب", "home": "مستلزمات البيت",
+    "tools": "عدد وأدوات", "baby": "مستلزمات أطفال", "sports": "رياضة",
+    "car": "إكسسوارات سيارات", "watches": "ساعات", "beauty": "تجميل وعناية",
+    "perfumes": "عطور", "power-banks": "باور بانك", "shoes": "أحذية",
+    "bags": "شنط", "fashion-women": "ملابس حريمي", "fashion-men": "ملابس رجالي",
+}
+# Phones and computers first, then the appliances, then whatever else compares.
+CAT_CHIP_ORDER = ["phones", "laptops", "big", "kitchen", "heaters", "screens",
+                  "audio", "gaming", "home", "tools"]
+
 STORE_LABELS_AR = {
     "jumia": "جوميا", "noon": "نون", "amazon": "أمازون", "aliexpress": "علي إكسبريس",
     "noracora": "نوراكورا", "stylewe": "ستايلوي", "justfashionnow": "جست فاشون ناو",
@@ -288,14 +303,26 @@ def build_compare(products_path, out_path):
                            r.get("affiliate_url") or r.get("url")])
         if len(offers) < 2:
             continue
+        cat = p.get("category", "")
         items.append({
             "id": p["id"],
             "name": p.get("name", ""),
-            "cat": p.get("category", ""),
+            "cat": cat,
+            "catLabel": CAT_CHIP_AR.get(cat, cat),
             "img": p.get("image") or "",
             "offers": offers[:4],
         })
-    out = {"v": 1, "built": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "items": items}
+    # The chips are built from what is actually in here, so a chip can never
+    # lead to an empty page.
+    counts = {}
+    labels = {}
+    for it in items:
+        counts[it["cat"]] = counts.get(it["cat"], 0) + 1
+        labels[it["cat"]] = it["catLabel"]
+    cats = [{"id": c, "label": labels[c], "n": n} for c, n in counts.items() if n >= 3]
+    cats.sort(key=lambda c: (CAT_CHIP_ORDER.index(c["id"]) if c["id"] in CAT_CHIP_ORDER else 99, -c["n"]))
+    out = {"v": 1, "built": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+           "items": items, "cats": cats}
     raw = json.dumps(out, ensure_ascii=False, separators=(",", ":")).encode()
     with open(out_path, "wb") as f:
         f.write(raw)
