@@ -264,16 +264,28 @@ def plan(products, history, cat_label, updated):
             k1, k2, p1, p2 = k2, k1, p2, p1
         pairs[(k1, k2)] = (k1, k2, p1, p2)
     compares = []
+    used_slugs = set()
     for (a, b), (ka, kb, pa, pb) in pairs.items():
         low_a, low_b = B.shown_lowest(pa), B.shown_lowest(pb)
         if low_a is None or low_b is None:
+            continue
+        # Two items a shopper cannot tell apart are not a comparison: the
+        # catalogue holds several «فستان كاجوال» entries, and «X ولا X» is a
+        # page nobody searches and Google reads as a duplicate title.
+        if brief(B.short_name(pa), 30) == brief(B.short_name(pb), 30):
             continue
         sa = _short(key_slug.get(a) or _base_slug([pa]), 40)
         sb = _short(key_slug.get(b) or _base_slug([pb]), 40)
         if sa == sb:
             continue
+        slug_pair = f"{sa}-vs-{sb}"
+        n = 2
+        while slug_pair in used_slugs:
+            slug_pair = f"{sa}-vs-{sb}-{n}"
+            n += 1
+        used_slugs.add(slug_pair)
         compares.append({
-            "slug": f"{sa}-vs-{sb}",
+            "slug": slug_pair,
             "a": pa, "b": pb, "key_a": a, "key_b": b,
             "cat": pa["category"],
             "low_a": low_a, "low_b": low_b,
@@ -332,7 +344,8 @@ def plan(products, history, cat_label, updated):
             best[k] = d
     drops = list(best.values())
 
-    return {"_history": history, "variants": variants, "offers": offers, "families": families, "fam_by_key": fam_by_key, "fam_by_cat": fam_by_cat,
+    return {"_history": history, "_products": products, "variants": variants,
+            "offers": offers, "families": families, "fam_by_key": fam_by_key, "fam_by_cat": fam_by_cat,
             "brands": brands, "brand_slugs": brand_slugs,
             "cats": cats, "compares": compares, "drops": drops,
             "cat_label": cat_label, "updated": updated}
@@ -444,12 +457,7 @@ def shell(title, desc, canonical, jsonld_list, body, ctx):
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<link rel="icon" href="/favicon.ico" sizes="48x48" />
-<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png" />
-<link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png" />
-<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
-<link rel="icon" type="image/svg+xml" href="/icon.svg" />
-<link rel="manifest" href="/manifest.json" />
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
 <meta name="theme-color" content="#0a2540" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <meta name="description" content="{e(desc)}" />
@@ -857,6 +865,13 @@ def _hist_stats(q, history):
             "max": max(r["lowest"] for r in h), "days": len(h)}
 
 
+def _tail(p):
+    """The part of a name after its last dash: the colour, size or capacity
+    that tells two otherwise identical listings apart."""
+    name = p.get("name") or ""
+    return name.split("—")[-1].strip() if "—" in name else ""
+
+
 def compare_page(c, pl, ctx):
     a, b = c["a"], c["b"]
     fa, fb = c["fam_a"], c["fam_b"]
@@ -877,12 +892,18 @@ def compare_page(c, pl, ctx):
     for cand in (f"{na_s} ولا {nb_s}؟ — الفرق {money(diff)} جنيه",
                  f"{na_s} ولا {nb_s}؟",
                  f"{brief(na, 22)} ولا {brief(nb, 22)}؟",
+                 f"{brief(na, 14)} {brief(_tail(a), 9)} ولا {brief(nb, 14)} {brief(_tail(b), 9)}؟",
                  price_form):
         if len(cand) + len(B.BRAND_SUFFIX) <= 70 and cand not in seen_titles:
             title = cand
             break
     if title is None:
-        title = price_form
+        # Last resort: two pairs whose names and prices read the same. The id
+        # tail makes the title unique; it only ever shows on these few.
+        title = (f"{brief(na, 12)} ولا {brief(nb, 12)}؟ "
+                 f"{money(low_a)} ضد {money(low_b)} · {a['id'][-5:]}")
+        if title in seen_titles:  # still tied: the counter settles it
+            title = f"{title} ({len(seen_titles)})" 
     seen_titles.add(title)
     desc = (f"مقارنة بين {na} و{nb}: الأول من {money(low_a)} جنيه والتاني من {money(low_b)} جنيه، "
             f"فرق {money(diff)} جنيه. الأسعار من آخر فحص للمتاجر.")
@@ -1172,6 +1193,124 @@ def offers_index(pl, ctx):
     return page, (url, pl["updated"], "daily", "0.7")
 
 
+# ---- Gift guides (2026-12-21): «هدايا كريسماس», «هدايا راس السنة», «هدية
+# للبنت», «هدية للولد», «هدايا تحت ١٠٠٠ جنيه» are all live Egyptian queries in
+# a ten-day window. Every list here is built from stock the site already
+# tracks, and each card says why it is on the list (its price fell, or more
+# than one store carries it) instead of an opinion the data cannot support.
+GIFT_CATS = ("watches", "perfumes", "audio", "beauty", "bags", "shoes",
+             "fashion-women", "fashion-men", "gaming", "home", "sports")
+HER_CATS = ("fashion-women", "beauty", "bags", "perfumes", "watches", "home")
+HIM_CATS = ("fashion-men", "shoes", "gaming", "audio", "watches", "perfumes", "sports")
+
+GIFT_PAGES = [
+    {"slug": "index", "cats": GIFT_CATS, "lo": 100, "hi": 10 ** 9,
+     "h1": "هدايا كريسماس وراس السنة في مصر",
+     "title": "هدايا كريسماس وراس السنة في مصر — بأرخص سعر",
+     "desc": "هدايا كريسماس وراس السنة من اللي بنتابع أسعارهم: ساعات، عطور، سماعات "
+             "وهدايا للبنت والولد، بأسعار متفحصة وأرخص متجر لكل واحدة."},
+    {"slug": "under-500", "cats": GIFT_CATS, "lo": 50, "hi": 500,
+     "h1": "هدايا تحت 500 جنيه",
+     "title": "هدايا تحت 500 جنيه في مصر — من أرخص سعر",
+     "desc": "هدايا كريسماس وراس السنة بأقل من 500 جنيه، من المنتجات اللي بنتابع "
+             "سعرها فعلاً، وأرخص متجر بيبيع كل واحدة."},
+    {"slug": "under-1000", "cats": GIFT_CATS, "lo": 300, "hi": 1000,
+     "h1": "هدايا تحت 1000 جنيه",
+     "title": "هدايا تحت 1000 جنيه في مصر — بأرخص سعر",
+     "desc": "هدايا تحت 1000 جنيه: ساعات، عطور، سماعات وأكتر، بأرخص سعر متتبَّع "
+             "وأرخص متجر لكل هدية."},
+    {"slug": "under-2000", "cats": GIFT_CATS, "lo": 800, "hi": 2000,
+     "h1": "هدايا تحت 2000 جنيه",
+     "title": "هدايا تحت 2000 جنيه في مصر — بأرخص سعر",
+     "desc": "هدايا كريسماس وراس السنة تحت 2000 جنيه، بأسعار متفحصة من نون وجوميا "
+             "وعلي إكسبريس."},
+    {"slug": "for-her", "cats": HER_CATS, "lo": 100, "hi": 10 ** 9,
+     "h1": "هدية للبنت",
+     "title": "هدية للبنت في مصر — من 100 جنيه",
+     "desc": "أفكار هدايا للبنت من أقسام العطور والتجميل والشنط والساعات، بأرخص "
+             "سعر متتبَّع وأرخص متجر."},
+    {"slug": "for-him", "cats": HIM_CATS, "lo": 100, "hi": 10 ** 9,
+     "h1": "هدية للولد",
+     "title": "هدية للولد في مصر — من 100 جنيه",
+     "desc": "أفكار هدايا للولد من أقسام الساعات والعطور والسماعات والأحذية "
+             "والألعاب، بأرخص سعر متتبَّع."},
+]
+
+
+def _gift_items(spec, pl):
+    out = []
+    for q in pl["_products"]:
+        if q["category"] not in spec["cats"]:
+            continue
+        low = B.shown_lowest(q)
+        if low is None or not (spec["lo"] <= low <= spec["hi"]):
+            continue
+        rows = B.shown_rows(q)
+        stores = {r["store"] for r in rows}
+        drop = B.drop_pct_for(q["id"], low, pl["_history"])
+        out.append({"p": q, "low": low, "store": B.STORE_LABELS.get(
+            min(rows, key=lambda r: r["price"])["store"], ""), "drop": drop,
+            "stores": len(stores)})
+    # the deal first: something that fell in price, then something two stores
+    # compete on, then the cheaper item.
+    out.sort(key=lambda it: (0 if it["drop"] else 1, -it["stores"], it["low"]))
+    return out
+
+
+def gift_page(spec, pl, ctx):
+    items = _gift_items(spec, pl)[:30]
+    url = B.SITE + ("gifts/index.html" if spec["slug"] == "index" else f"gifts/{spec['slug']}.html")
+    if items:
+        low = items[0]["low"]
+        title = spec["title"]
+        desc = spec["desc"]
+    else:
+        title, desc = spec["h1"], spec["h1"]
+    body = [crumb([("هدايا", "/gifts/index.html"), (spec["h1"], "")]),
+            f'<h1>{e(spec["h1"])}</h1>']
+    if not items:
+        body.append('<p class="lead">لسه مفيش منتجات في النطاق ده من اللي بنتابع سعرهم. '
+                    'الصفحة بتتحدث مع كل فحص للأسعار.</p>')
+    else:
+        intro = [f"{len(items)} هدية من اللي بنتابع سعرهم فعلاً، مرتبة: الأول اللي سعره نزل، "
+                 "وبعده اللي أكتر من متجر بيبيعه، وبعدهم الأرخص."]
+        intro.append("كل سعر هنا من آخر فحص للمتاجر، والسعر النهائي هو سعر المتجر وقت الشراء.")
+        body.append('<p class="lead">' + " ".join(intro) + "</p>")
+        rows = []
+        for it in items:
+            q = it["p"]
+            fam = pl["fam_by_key"].get(B.model_key(q))
+            href = f"/price/{fam['slug']}.html" if fam else f"/products/{q['id']}.html"
+            why = []
+            if it["drop"]:
+                why.append(f"سعرها نزل {it['drop']:g}%")
+            if it["stores"] >= 2:
+                why.append(f"{it['stores']} متاجر بتقدمها")
+            rows.append(f'<tr><td class="prod"><a href="{href}">{e(brief(B.short_name(q), 58))}</a>'
+                        f'<span class="sub">{e(" • ".join(why) or "سعر متتبَّع")}</span></td>'
+                        f'<td class="num">{money(it["low"])} جنيه</td>'
+                        f'<td>{e(it["store"] or "—")}</td></tr>')
+        body.append('<table class="tbl"><thead><tr><th class="prod">الهدية</th>'
+                    '<th>أرخص سعر</th><th>المتجر</th></tr></thead><tbody>'
+                    + "".join(rows) + "</tbody></table>")
+        others = [g for g in GIFT_PAGES if g["slug"] != spec["slug"]]
+        body.append('<h2>قوايم تانية</h2><ul class="also">' + "".join(
+            f'<li><a href="/gifts/{g["slug"] if g["slug"] != "index" else "index"}.html">{e(g["h1"])}</a></li>'
+            for g in others) + "</ul>")
+        body.append('<ul class="also"><li><a href="/cheapest.html">أرخص الأسعار في كل قسم</a></li>'
+                    '<li><a href="/offers/index.html">عروض المتاجر</a></li></ul>')
+    ld = {"@context": "https://schema.org", "@type": "ItemList", "name": spec["h1"],
+          "itemListElement": [
+              {"@type": "ListItem", "position": i, "name": B.short_name(it["p"]),
+               "url": B.SITE + (f"price/{pl['fam_by_key'][B.model_key(it['p'])]['slug']}.html"
+                                if B.model_key(it["p"]) in pl["fam_by_key"]
+                                else f"products/{it['p']['id']}.html")}
+              for i, it in enumerate(items, 1)]}
+    page = shell(title, desc, url, [ld], "\n".join(body), ctx)
+    return page, (url, pl["updated"], "daily", "0.8")
+
+
+
 def cheapest_index(pl, ctx):
     url = B.SITE + "cheapest.html"
     label = pl["cat_label"]
@@ -1332,6 +1471,15 @@ def render(pl, ctx):
         keep.add("index")
         rows.append(row)
     _clean(off_dir, keep)
+
+    gift_dir = os.path.join(HERE, "gifts")
+    keep = set()
+    for g in GIFT_PAGES:
+        page, row = gift_page(g, pl, ctx)
+        _write(os.path.join(gift_dir, g["slug"] + ".html"), page)
+        keep.add(g["slug"])
+        rows.append(row)
+    _clean(gift_dir, keep)
 
     page, row = drops_page(pl, ctx)
     _write(os.path.join(HERE, "drops.html"), page)
