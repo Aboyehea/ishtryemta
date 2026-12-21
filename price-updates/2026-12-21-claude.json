@@ -936,5 +936,33 @@
   "price": 1991,
   "read_at": "2026-12-21T09:51:00+02:00",
   "url": "https://www.noon.com/egypt-en/men-water-resistant-analog-watch-mtp-v001gl-9budf/N18850079A/p/?o=b7b4de0b9fa3ad4e"
+ },
+ {
+  "productId": "huawei-nova-16s-pro-12gb-256gb-black",
+  "store": "noon",
+  "price": 40256,
+  "read_at": "2026-12-21T09:52:00+02:00",
+  "url": "https://www.noon.com/egypt-en/nova-16s-pro-dual-sim-smartphone-black-12gb-ram-256gb-middle-east-version/N70652283V/p/?o=f6bb74ce8e4219ce"
+ },
+ {
+  "productId": "oppo-reno-15-5g-12gb-512gb-aurora-white",
+  "store": "noon",
+  "price": 39171,
+  "read_at": "2026-12-21T09:52:00+02:00",
+  "url": "https://www.noon.com/egypt-en/reno-15-dual-sim-aurora-white-12gb-ram-512gb-5g-middle-east-version/N70275517V/p/?o=d84d363a20d3b19d"
+ },
+ {
+  "productId": "honor-play20a-4g-4gb-64gb-midnight-black",
+  "store": "noon",
+  "price": 7825,
+  "read_at": "2026-12-21T09:52:00+02:00",
+  "url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-midnight-black-4gb-ram-64gb-middle-east-version/N70407561V/p/?o=c9ca039632eb9e2d"
+ },
+ {
+  "productId": "xiaomi-redmi-note-17-5g-8gb-256gb-celestial-purple",
+  "store": "noon",
+  "price": 17665,
+  "read_at": "2026-12-21T09:52:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-note-17-dual-sim-celestial-purple-8gb-ram-256gb-5g-middle-east-version/N72965323V/p/?o=bd611ba42e5b295e"
  }
 ]
