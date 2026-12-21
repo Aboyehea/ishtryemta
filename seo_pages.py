@@ -333,6 +333,12 @@ def plan(products, history, cat_label, updated):
                            "low": B.norm_price(items[0][1]["price"])})
     offers.sort(key=lambda o: (o["store"], -len(o["items"])))
 
+    gift_by_pid = {}
+    for g in GIFT_PAGES:
+        for it in _gift_items(g, {"_products": products, "_history": history}):
+            gift_by_pid.setdefault(it["p"]["id"], []).append(g)
+    offer_by_key = {(o["store"], o["cat"]): o for o in offers}
+
     drops.sort(key=lambda d: -d["pct"])
     # One row per model: three colours of the same phone dropping together is
     # one line on a page called «أسعار نزلت», not three. The row keeps the
@@ -345,6 +351,7 @@ def plan(products, history, cat_label, updated):
     drops = list(best.values())
 
     return {"_history": history, "_products": products, "variants": variants,
+            "gift_by_pid": gift_by_pid, "offer_by_key": offer_by_key,
             "offers": offers, "families": families, "fam_by_key": fam_by_key, "fam_by_cat": fam_by_cat,
             "brands": brands, "brand_slugs": brand_slugs,
             "cats": cats, "compares": compares, "drops": drops,
@@ -717,6 +724,7 @@ def family_page(f, pl, ctx):
 
 def brand_page(brand, models, pl, ctx):
     brand_txt = brand_ar(models[0]["items"][0]) or brand
+    brand_pair = brand_txt if brand == brand_txt else f"{brand_txt} ({brand})"
     n = len(models)
     low = models[0]["low"]
     high = models[-1]["low"]
@@ -725,9 +733,11 @@ def brand_page(brand, models, pl, ctx):
         if m["cat"] not in cats:
             cats.append(m["cat"])
     label = pl["cat_label"]
-    title = f"أسعار {brand_txt} في مصر — {n} موديل من {money(low)} جنيه"
+    # The Latin spelling wins the title when the brand has one (people type
+    # «lc waikiki»), the Arabic one carries the H1.
+    title = f"أسعار {brand} في مصر — {n} موديل"
     if len(title) + len(B.BRAND_SUFFIX) > 62:
-        title = f"أسعار {brand_txt} في مصر — {n} موديل"
+        title = f"أسعار {brand} في مصر"
     desc = (f"{brand_txt} في مصر: {n} موديل بسعر متتبَّع، أرخصهم {money(low)} جنيه. "
             "قارن الأسعار والمتاجر قبل ما تدفع.")
     if len(desc) > 160:
@@ -736,8 +746,10 @@ def brand_page(brand, models, pl, ctx):
     url = B.SITE + f"brand/{slug_b}.html"
     cheapest = models[0]
     store, _ = low_and_store(cheapest["items"][0])
+    # Both spellings in the headline when the brand is written in Latin too:
+    # «أسعار LC Waikiki» and «أسعار إل سي وايكيكي» are the same search.
     body = [crumb([("أسعار الماركات", "/brand/index.html"), (brand_txt, "")]),
-            f"<h1>أسعار {e(brand_txt)} في مصر</h1>"]
+            f"<h1>أسعار {e(brand_pair)} في مصر</h1>"]
     intro = [f"عندنا {n} موديل من {e(brand_txt)} بأسعار متتبَّعة في {len(cats)} أقسام."]
     intro.append(f"أرخصهم <b>{e(cheapest['short'])}</b> بـ{money(low)} جنيه"
                  + (f" على {e(store)}" if store else "") + ".")
@@ -1512,6 +1524,10 @@ def hub_html(pl, cid):
             for b in brands_here[:8])
         top += " · " + links
     bits.append(top + "</p>")
+    gift_links = [g for g in GIFT_PAGES if cid in g["cats"]]
+    if gift_links:
+        top += " · " + " ".join(
+            f'<a href="/gifts/{g["slug"]}.html">{e(g["h1"])}</a>' for g in gift_links[:4])
     store_links = [o for o in pl["offers"] if o["cat"] == cid]
     if store_links:
         top += " · " + " ".join(
@@ -1526,15 +1542,33 @@ def hub_html(pl, cid):
 
 
 def model_link_html(pl, p):
-    """The line a product page carries into the model page and its comparison."""
+    """The line a product page carries into the model page, its comparison, and
+    the gift list or store page the product actually appears on - each anchor
+    is the phrase people search, not the internal page name."""
     fam = pl["fam_by_key"].get(B.model_key(p))
-    if not fam:
+    bits = []
+    if fam:
+        bits.append(f'<a href="/price/{fam["slug"]}.html">شوف كل نسخ {e(fam["short"])} وأسعارها</a>')
+        comp = next((c for c in pl["compares"]
+                     if c["key_a"] == fam["key"] or c["key_b"] == fam["key"]), None)
+        if comp:
+            other = comp["b"] if comp["key_a"] == fam["key"] else comp["a"]
+            bits.append(f'<a href="/compare/{comp["slug"]}.html">قارن {e(fam["short"])} بـ'
+                        f'{e(B.short_name(other))}</a>')
+    for g in (pl.get("gift_by_pid") or {}).get(p["id"], [])[:1]:
+        bits.append(f'<a href="/gifts/{g["slug"]}.html">{e(g["h1"])}</a>')
+    o = (pl.get("offer_by_key") or {}).get((_best_store(p), p["category"]))
+    if o:
+        bits.append(f'<a href="/offers/{o["store"]}-{o["cat"]}.html">عروض '
+                    f'{e(B.STORE_LABELS.get(o["store"], o["store"]))} على '
+                    f'{e(cat_seo(o["cat"], pl["cat_label"]))}</a>')
+    if not bits:
         return ""
-    bits = [f'<a href="/price/{fam["slug"]}.html">شوف كل نسخ {e(fam["short"])} وأسعارها</a>']
-    comp = next((c for c in pl["compares"]
-                 if c["key_a"] == fam["key"] or c["key_b"] == fam["key"]), None)
-    if comp:
-        other = comp["b"] if comp["key_a"] == fam["key"] else comp["a"]
-        bits.append(f'<a href="/compare/{comp["slug"]}.html">قارن {e(fam["short"])} بـ'
-                    f'{e(B.short_name(other))}</a>')
     return '<p class="also">' + " · ".join(bits) + "</p>"
+
+
+def _best_store(p):
+    rows = B.shown_rows(p)
+    if not rows:
+        return ""
+    return min(rows, key=lambda r: r["price"])["store"]
