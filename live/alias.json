@@ -1,0 +1,1573 @@
+{
+ "_readme": "Arabic -> English for the live feed search. The feeds only carry English product names, and the shopper types Arabic, so every Arabic term a shopper would use has to resolve to the English words the feed actually prints. Each group: ar = what people type, en = the English tokens in the feed names, cat = the shelf it belongs to when the word is a garment type. Kept separate from search-aliases.json on purpose: that file drives the catalogue search and the worker, this one drives only /live/.",
+ "groups": [
+  {
+   "id": "dress",
+   "ar": [
+    "فستان",
+    "فساتين",
+    "فستاتين",
+    "جونلة",
+    "جونلات",
+    "سواريه",
+    "درেস"
+   ],
+   "en": [
+    "dress",
+    "dresses",
+    "gown",
+    "sundress"
+   ],
+   "cat": "dresses"
+  },
+  {
+   "id": "blouse",
+   "ar": [
+    "بلوزة",
+    "بلوزات",
+    "بلوز",
+    "قميص نسائي"
+   ],
+   "en": [
+    "blouse",
+    "blouses"
+   ],
+   "cat": "blouses"
+  },
+  {
+   "id": "shirt",
+   "ar": [
+    "قميص",
+    "قمصان",
+    "قمصان رجالي"
+   ],
+   "en": [
+    "shirt",
+    "shirts"
+   ],
+   "cat": "shirts"
+  },
+  {
+   "id": "tshirt",
+   "ar": [
+    "تيشيرت",
+    "تي شيرت",
+    "تيشرت",
+    "تشرت",
+    "تي شيرتات",
+    "تيشيرتات"
+   ],
+   "en": [
+    "tshirt",
+    "tshirts",
+    "tee",
+    "tees",
+    "tanktop"
+   ],
+   "cat": "tshirts"
+  },
+  {
+   "id": "hoodie",
+   "ar": [
+    "هودي",
+    "هودي",
+    "هوديز",
+    "سويت شيرت",
+    "سويت شيرتات",
+    "سويتشيرت"
+   ],
+   "en": [
+    "hoodie",
+    "hoodies",
+    "sweatshirt",
+    "sweatshirts",
+    "sweat"
+   ],
+   "cat": "hoodies"
+  },
+  {
+   "id": "sweater",
+   "ar": [
+    "بلوفر",
+    "بلوفرات",
+    "كنزة",
+    "كنزه",
+    "كنزات",
+    "تريكو",
+    "كارديجان",
+    "كاردجان",
+    "بلوفر صوف"
+   ],
+   "en": [
+    "sweater",
+    "sweaters",
+    "pullover",
+    "cardigan",
+    "cardigans",
+    "knit",
+    "knitwear",
+    "knitted",
+    "jumper"
+   ],
+   "cat": "sweaters"
+  },
+  {
+   "id": "jacket",
+   "ar": [
+    "جاكيت",
+    "جاكيتات",
+    "جواكت",
+    "جاكت"
+   ],
+   "en": [
+    "jacket",
+    "jackets",
+    "bomber",
+    "windbreaker"
+   ],
+   "cat": "jackets"
+  },
+  {
+   "id": "coat",
+   "ar": [
+    "بالطو",
+    "بالطو طويل",
+    "معطف",
+    "معاطف",
+    "كوت",
+    "ترنش"
+   ],
+   "en": [
+    "coat",
+    "coats",
+    "overcoat",
+    "trench"
+   ],
+   "cat": "coats"
+  },
+  {
+   "id": "blazer",
+   "ar": [
+    "بليزر",
+    "بليزرات"
+   ],
+   "en": [
+    "blazer",
+    "blazers"
+   ],
+   "cat": "blazers"
+  },
+  {
+   "id": "pants",
+   "ar": [
+    "بنطلون",
+    "بناطيل",
+    "بنطلونات",
+    "سروال",
+    "سروايل"
+   ],
+   "en": [
+    "pants",
+    "pant",
+    "trousers",
+    "trouser",
+    "slacks"
+   ],
+   "cat": "pants"
+  },
+  {
+   "id": "jeans",
+   "ar": [
+    "جينز",
+    "بنطلون جينز",
+    "جينزات"
+   ],
+   "en": [
+    "jeans",
+    "jean",
+    "denim",
+    "jeggings"
+   ],
+   "cat": "jeans"
+  },
+  {
+   "id": "shorts",
+   "ar": [
+    "شورت",
+    "شورتات"
+   ],
+   "en": [
+    "shorts",
+    "short"
+   ],
+   "cat": "shorts"
+  },
+  {
+   "id": "skirt",
+   "ar": [
+    "جيبة",
+    "جيبات",
+    "جيب",
+    "جيبه"
+   ],
+   "en": [
+    "skirt",
+    "skirts",
+    "skort"
+   ],
+   "cat": "skirts"
+  },
+  {
+   "id": "jumpsuit",
+   "ar": [
+    "جمبسوت",
+    "جمبسوتات",
+    "افرول",
+    "أفرول",
+    "اوفرول",
+    "رومبر"
+   ],
+   "en": [
+    "jumpsuit",
+    "jumpsuits",
+    "romper",
+    "rompers",
+    "overall",
+    "overalls"
+   ],
+   "cat": "jumpsuits"
+  },
+  {
+   "id": "set",
+   "ar": [
+    "طقم",
+    "اطقم",
+    "أطقم",
+    "سيت",
+    "سيتات",
+    "طقم كامل"
+   ],
+   "en": [
+    "set",
+    "sets",
+    "matching",
+    "two",
+    "piece"
+   ],
+   "cat": "sets"
+  },
+  {
+   "id": "suit",
+   "ar": [
+    "بدلة",
+    "بدل",
+    "بدلة رسمية"
+   ],
+   "en": [
+    "suit",
+    "suits",
+    "tuxedo"
+   ],
+   "cat": null
+  },
+  {
+   "id": "leggings",
+   "ar": [
+    "ليجنز",
+    "طماق",
+    "طمق"
+   ],
+   "en": [
+    "leggings",
+    "legging",
+    "tights",
+    "jeggings"
+   ],
+   "cat": "leggings"
+  },
+  {
+   "id": "shapewear",
+   "ar": [
+    "مشد",
+    "مشدات",
+    "كورسيه",
+    "كورسيت",
+    "مشد تخسيس",
+    "شيب وير"
+   ],
+   "en": [
+    "shapewear",
+    "shaper",
+    "corset",
+    "cincher",
+    "faja",
+    "waist"
+   ],
+   "cat": "shapewear"
+  },
+  {
+   "id": "lingerie",
+   "ar": [
+    "لانجيري",
+    "لانجري",
+    "حمالة",
+    "حمالات",
+    "حمالة صدر",
+    "برا",
+    "ملابس داخلية"
+   ],
+   "en": [
+    "lingerie",
+    "bra",
+    "bras",
+    "underwear",
+    "panties",
+    "bralette",
+    "briefs"
+   ],
+   "cat": "lingerie"
+  },
+  {
+   "id": "sleepwear",
+   "ar": [
+    "بيجامة",
+    "بيجامات",
+    "ملابس نوم",
+    "قميص نوم",
+    "روبر"
+   ],
+   "en": [
+    "pajama",
+    "pajamas",
+    "nightgown",
+    "nightdress",
+    "sleep"
+   ],
+   "cat": "lingerie"
+  },
+  {
+   "id": "swimwear",
+   "ar": [
+    "مايوه",
+    "مايوهات",
+    "ملابس بحر",
+    "بكيني",
+    "سويم"
+   ],
+   "en": [
+    "swimsuit",
+    "swimwear",
+    "tankini",
+    "swimdress",
+    "swimming",
+    "beach"
+   ],
+   "cat": null
+  },
+  {
+   "id": "top",
+   "ar": [
+    "توب",
+    "توبات",
+    "كامي",
+    "كاميسول",
+    "حمالات علوية",
+    "فستان علوي"
+   ],
+   "en": [
+    "top",
+    "tops",
+    "cami",
+    "camis",
+    "camisole",
+    "tank",
+    "tanks",
+    "vest"
+   ],
+   "cat": "tops"
+  },
+  {
+   "id": "tunic",
+   "ar": [
+    "تونيك",
+    "تونيكات"
+   ],
+   "en": [
+    "tunic"
+   ],
+   "cat": "blouses"
+  },
+  {
+   "id": "scarf",
+   "ar": [
+    "اوشحة",
+    "أوشحة",
+    "ايشارب",
+    "إيشارب",
+    "شال",
+    "طرحه",
+    "طرح",
+    "حجاب",
+    "سكارف"
+   ],
+   "en": [
+    "scarf",
+    "scarves",
+    "shawl",
+    "headscarf",
+    "bandana"
+   ],
+   "cat": "scarves"
+  },
+  {
+   "id": "bag",
+   "ar": [
+    "شنطة",
+    "شنط",
+    "حقيبة",
+    "حقائب",
+    "شنطة كتف",
+    "شنطة يد"
+   ],
+   "en": [
+    "bag",
+    "bags",
+    "handbag",
+    "tote",
+    "clutch",
+    "backpack",
+    "crossbody",
+    "messenger"
+   ],
+   "cat": null
+  },
+  {
+   "id": "shoes",
+   "ar": [
+    "حذاء",
+    "احذية",
+    "أحذية",
+    "جزمة",
+    "جزم",
+    "جزمه",
+    "شوز"
+   ],
+   "en": [
+    "shoes",
+    "shoe",
+    "sneakers",
+    "flats",
+    "heels",
+    "boots",
+    "loafers"
+   ],
+   "cat": null
+  },
+  {
+   "id": "sneakers",
+   "ar": [
+    "كوتشي",
+    "سنيكرز",
+    "كوتشيات",
+    "جزم رياضي",
+    "رياضية"
+   ],
+   "en": [
+    "sneakers",
+    "sneaker",
+    "trainer",
+    "trainers",
+    "running",
+    "skate"
+   ],
+   "cat": "sneakers"
+  },
+  {
+   "id": "heels",
+   "ar": [
+    "كعب",
+    "كعب عالي",
+    "كعب عالى",
+    "هاي هيل"
+   ],
+   "en": [
+    "heel",
+    "heels",
+    "heeled",
+    "pumps",
+    "stiletto"
+   ],
+   "cat": null
+  },
+  {
+   "id": "boots",
+   "ar": [
+    "بوت",
+    "بوتات",
+    "بوط"
+   ],
+   "en": [
+    "boots",
+    "boot",
+    "booties"
+   ],
+   "cat": "boots"
+  },
+  {
+   "id": "sandals",
+   "ar": [
+    "صندل",
+    "صنادل",
+    "شبشب",
+    "شباشب",
+    "سليبر",
+    "خباط"
+   ],
+   "en": [
+    "sandal",
+    "sandals",
+    "slides",
+    "slippers",
+    "flip",
+    "flops",
+    "mules"
+   ],
+   "cat": "sandals"
+  },
+  {
+   "id": "flats",
+   "ar": [
+    "فلات",
+    "لوفر",
+    "باليرينا",
+    "جزمه بدون كعب"
+   ],
+   "en": [
+    "flats",
+    "loafer",
+    "loafers",
+    "ballet",
+    "moccasin"
+   ],
+   "cat": "flats"
+  },
+  {
+   "id": "socks",
+   "ar": [
+    "شراب",
+    "شرابات",
+    "جوارب",
+    "جورب"
+   ],
+   "en": [
+    "socks",
+    "stockings",
+    "stocking",
+    "hosiery"
+   ],
+   "cat": "socks"
+  },
+  {
+   "id": "jewelry",
+   "ar": [
+    "اكسسوار",
+    "إكسسوار",
+    "اكسسوارات",
+    "إكسسوارات",
+    "حلي"
+   ],
+   "en": [
+    "jewelry",
+    "accessories",
+    "accessory",
+    "jewellery"
+   ],
+   "cat": "jewelry"
+  },
+  {
+   "id": "earrings",
+   "ar": [
+    "حلق",
+    "حلقان",
+    "حلقان",
+    "أقراط",
+    "اقراط"
+   ],
+   "en": [
+    "earring",
+    "earrings",
+    "dangle",
+    "hoop"
+   ],
+   "cat": null
+  },
+  {
+   "id": "necklace",
+   "ar": [
+    "سلسلة",
+    "سلسله",
+    "عقد",
+    "قلادة",
+    "تشوكر"
+   ],
+   "en": [
+    "necklace",
+    "necklaces",
+    "pendant",
+    "choker",
+    "chain"
+   ],
+   "cat": null
+  },
+  {
+   "id": "bracelet",
+   "ar": [
+    "غويشة",
+    "اسورة",
+    "أسورة",
+    "اسوارة",
+    "إسوارة",
+    "انسيال",
+    "بناجل"
+   ],
+   "en": [
+    "bracelet",
+    "bracelets",
+    "bangle",
+    "bangles",
+    "anklet"
+   ],
+   "cat": null
+  },
+  {
+   "id": "ring",
+   "ar": [
+    "خاتم",
+    "خواتم",
+    "دبلة"
+   ],
+   "en": [
+    "ring",
+    "rings",
+    "band"
+   ],
+   "cat": null
+  },
+  {
+   "id": "hat",
+   "ar": [
+    "قبعة",
+    "قبعات",
+    "كاب",
+    "طاقية",
+    "برنيطة",
+    "بريمت"
+   ],
+   "en": [
+    "hat",
+    "hats",
+    "cap",
+    "beanie",
+    "beret"
+   ],
+   "cat": "jewelry"
+  },
+  {
+   "id": "sunglasses",
+   "ar": [
+    "نظارة",
+    "نضارة",
+    "نظارة شمس",
+    "سن جلاس"
+   ],
+   "en": [
+    "sunglasses",
+    "glasses",
+    "visor"
+   ],
+   "cat": null
+  },
+  {
+   "id": "gloves",
+   "ar": [
+    "جوانتي",
+    "جوانتيات",
+    "قفاز",
+    "قفازات"
+   ],
+   "en": [
+    "gloves"
+   ],
+   "cat": null
+  },
+  {
+   "id": "belt",
+   "ar": [
+    "حزام",
+    "احزمة",
+    "أحزمة"
+   ],
+   "en": [
+    "belt",
+    "belted"
+   ],
+   "cat": null
+  },
+  {
+   "id": "clothes",
+   "ar": [
+    "هدوم",
+    "لبس",
+    "ملابس",
+    "ملابس حريمي",
+    "اوتفيت"
+   ],
+   "en": [
+    "clothes",
+    "wear",
+    "outfit",
+    "fashion"
+   ],
+   "cat": null
+  },
+  {
+   "id": "maxi",
+   "ar": [
+    "مكسي",
+    "ماكسي",
+    "طويل",
+    "فستان طويل"
+   ],
+   "en": [
+    "maxi",
+    "long",
+    "longline",
+    "floor"
+   ]
+  },
+  {
+   "id": "midi",
+   "ar": [
+    "ميدي",
+    "متوسط",
+    "نص طويل"
+   ],
+   "en": [
+    "midi",
+    "mid",
+    "medium"
+   ]
+  },
+  {
+   "id": "mini",
+   "ar": [
+    "قصير",
+    "ميني",
+    "قصيرة"
+   ],
+   "en": [
+    "mini",
+    "short",
+    "cropped"
+   ]
+  },
+  {
+   "id": "long_sleeve",
+   "ar": [
+    "كم طويل",
+    "اكمام طويلة",
+    "أكمام طويلة",
+    "كم طويله"
+   ],
+   "en": [
+    "long",
+    "sleeved"
+   ]
+  },
+  {
+   "id": "short_sleeve",
+   "ar": [
+    "كم قصير",
+    "اكمام قصيرة",
+    "نص كم",
+    "كم صيفي"
+   ],
+   "en": [
+    "short"
+   ]
+  },
+  {
+   "id": "sleeveless",
+   "ar": [
+    "بدون اكمام",
+    "بدون أكمام",
+    "من غير كم",
+    "حمالات"
+   ],
+   "en": [
+    "sleeveless",
+    "tank",
+    "cami",
+    "strapless"
+   ]
+  },
+  {
+   "id": "puff_sleeve",
+   "ar": [
+    "كم بف",
+    "كم منفوخ"
+   ],
+   "en": [
+    "puff",
+    "balloon",
+    "bishop"
+   ]
+  },
+  {
+   "id": "offshoulder",
+   "ar": [
+    "اوف شولدر",
+    "مكشوف الكتف",
+    "كتف مكشوف"
+   ],
+   "en": [
+    "off",
+    "shoulder",
+    "cold"
+   ]
+  },
+  {
+   "id": "vneck",
+   "ar": [
+    "فتحة V",
+    "في نك",
+    "رقبة V"
+   ],
+   "en": [
+    "v",
+    "neck",
+    "plunge"
+   ]
+  },
+  {
+   "id": "turtleneck",
+   "ar": [
+    "رقبة عالية",
+    "ياقة عالية",
+    "تيرتل"
+   ],
+   "en": [
+    "turtleneck",
+    "mock",
+    "high",
+    "collar"
+   ]
+  },
+  {
+   "id": "collar",
+   "ar": [
+    "ياقة",
+    "ياقه",
+    "كولار"
+   ],
+   "en": [
+    "collar",
+    "lapel",
+    "notched",
+    "mandarin"
+   ]
+  },
+  {
+   "id": "loose",
+   "ar": [
+    "واسع",
+    "فضفاض",
+    "واسعه",
+    "مريح"
+   ],
+   "en": [
+    "loose",
+    "relaxed",
+    "baggy",
+    "oversized",
+    "flowy",
+    "slouch"
+   ]
+  },
+  {
+   "id": "fitted",
+   "ar": [
+    "ضيق",
+    "ملاصق",
+    "جسم",
+    "بودي"
+   ],
+   "en": [
+    "slim",
+    "skinny",
+    "tight",
+    "fitted",
+    "bodycon",
+    "body"
+   ]
+  },
+  {
+   "id": "plus",
+   "ar": [
+    "مقاس كبير",
+    "مقاسات كبيرة",
+    "سايز كبير",
+    "بلس سايز"
+   ],
+   "en": [
+    "plus",
+    "size",
+    "large",
+    "big"
+   ]
+  },
+  {
+   "id": "crop",
+   "ar": [
+    "كروب",
+    "قصير من فوق"
+   ],
+   "en": [
+    "crop",
+    "cropped"
+   ]
+  },
+  {
+   "id": "halter",
+   "ar": [
+    "هالتر",
+    "ربطة رقبة"
+   ],
+   "en": [
+    "halter"
+   ]
+  },
+  {
+   "id": "polo",
+   "ar": [
+    "بولو",
+    "قميص بولو"
+   ],
+   "en": [
+    "polo",
+    "henley"
+   ]
+  },
+  {
+   "id": "cotton",
+   "ar": [
+    "قطن",
+    "قطني"
+   ],
+   "en": [
+    "cotton"
+   ]
+  },
+  {
+   "id": "linen",
+   "ar": [
+    "كتان",
+    "كتاني"
+   ],
+   "en": [
+    "linen",
+    "hemp"
+   ]
+  },
+  {
+   "id": "denim",
+   "ar": [
+    "دنيم",
+    "جينز دنيم"
+   ],
+   "en": [
+    "denim"
+   ]
+  },
+  {
+   "id": "wool",
+   "ar": [
+    "صوف",
+    "صوفي",
+    "جوخ"
+   ],
+   "en": [
+    "wool",
+    "woolen",
+    "wool blend",
+    "knit"
+   ]
+  },
+  {
+   "id": "silk",
+   "ar": [
+    "حرير",
+    "حريري"
+   ],
+   "en": [
+    "silk",
+    "satin",
+    "silky"
+   ]
+  },
+  {
+   "id": "satin",
+   "ar": [
+    "ساتان"
+   ],
+   "en": [
+    "satin"
+   ]
+  },
+  {
+   "id": "chiffon",
+   "ar": [
+    "شيفون"
+   ],
+   "en": [
+    "chiffon",
+    "tulle",
+    "mesh"
+   ]
+  },
+  {
+   "id": "leather",
+   "ar": [
+    "جلد",
+    "جلدي"
+   ],
+   "en": [
+    "leather",
+    "lether",
+    "faux",
+    "pu"
+   ]
+  },
+  {
+   "id": "velvet",
+   "ar": [
+    "مخمل",
+    "قطيفة"
+   ],
+   "en": [
+    "velvet"
+   ]
+  },
+  {
+   "id": "lace",
+   "ar": [
+    "دانتيل",
+    "دانتل"
+   ],
+   "en": [
+    "lace",
+    "guipure",
+    "openwork"
+   ]
+  },
+  {
+   "id": "embroidered",
+   "ar": [
+    "مطرز",
+    "تطريز"
+   ],
+   "en": [
+    "embroidered",
+    "embroidery",
+    "sequin",
+    "sequined",
+    "sequins"
+   ]
+  },
+  {
+   "id": "printed",
+   "ar": [
+    "مطبوع",
+    "طبعات",
+    "طبعة"
+   ],
+   "en": [
+    "print",
+    "printed",
+    "printing",
+    "graphic",
+    "pattern",
+    "patterned"
+   ]
+  },
+  {
+   "id": "floral",
+   "ar": [
+    "مطبوع ورد",
+    "ورد",
+    "زهور"
+   ],
+   "en": [
+    "floral",
+    "flower",
+    "flowers",
+    "rose",
+    "daisy"
+   ]
+  },
+  {
+   "id": "striped",
+   "ar": [
+    "مقلم",
+    "مقلمه",
+    "خطوط",
+    "سترايب"
+   ],
+   "en": [
+    "stripe",
+    "striped",
+    "stripes"
+   ]
+  },
+  {
+   "id": "plaid",
+   "ar": [
+    "كاروهات",
+    "مربعات",
+    "شيكر"
+   ],
+   "en": [
+    "plaid",
+    "checkered",
+    "grid",
+    "checkerboard",
+    "houndstooth"
+   ]
+  },
+  {
+   "id": "dotted",
+   "ar": [
+    "منقط",
+    "نقط"
+   ],
+   "en": [
+    "dot",
+    "dots",
+    "polka"
+   ]
+  },
+  {
+   "id": "plain",
+   "ar": [
+    "سادة",
+    "ساده",
+    "بسيط",
+    "بدون طبعة"
+   ],
+   "en": [
+    "plain",
+    "solid",
+    "basic",
+    "simple"
+   ]
+  },
+  {
+   "id": "ruffle",
+   "ar": [
+    "كشكش",
+    "كشكشة",
+    "بليسيه",
+    "بيليسيه"
+   ],
+   "en": [
+    "ruffle",
+    "ruffled",
+    "pleated",
+    "pleats"
+   ]
+  },
+  {
+   "id": "ribbed",
+   "ar": [
+    "مضلع",
+    "ريب"
+   ],
+   "en": [
+    "ribbed",
+    "rib"
+   ]
+  },
+  {
+   "id": "casual",
+   "ar": [
+    "كاجوال",
+    "يومي",
+    "للبس اليومي"
+   ],
+   "en": [
+    "casual",
+    "daily",
+    "everyday",
+    "basic"
+   ]
+  },
+  {
+   "id": "formal",
+   "ar": [
+    "رسمي",
+    "شيك",
+    "رسمية"
+   ],
+   "en": [
+    "formal",
+    "elegant",
+    "dressy",
+    "chic",
+    "office",
+    "work"
+   ]
+  },
+  {
+   "id": "party",
+   "ar": [
+    "حفلة",
+    "حفلات",
+    "مناسبات",
+    "سواريه",
+    "بوم"
+   ],
+   "en": [
+    "party",
+    "prom",
+    "evening",
+    "banquet",
+    "cocktail",
+    "festive"
+   ]
+  },
+  {
+   "id": "summer",
+   "ar": [
+    "صيف",
+    "صيفي"
+   ],
+   "en": [
+    "summer",
+    "beach",
+    "tropical",
+    "breezy",
+    "cooling"
+   ]
+  },
+  {
+   "id": "winter",
+   "ar": [
+    "شتا",
+    "شتوي",
+    "شتاء"
+   ],
+   "en": [
+    "winter",
+    "warm",
+    "thermal",
+    "fleece",
+    "thick"
+   ]
+  },
+  {
+   "id": "spring",
+   "ar": [
+    "ربيع",
+    "خريف"
+   ],
+   "en": [
+    "spring",
+    "fall",
+    "autumn"
+   ]
+  },
+  {
+   "id": "sport",
+   "ar": [
+    "رياضي",
+    "رياضة",
+    "جيم",
+    "لعب"
+   ],
+   "en": [
+    "sports",
+    "sport",
+    "sporty",
+    "gym",
+    "workout",
+    "athletic",
+    "activewear",
+    "yoga",
+    "running",
+    "cycling"
+   ]
+  },
+  {
+   "id": "wedding",
+   "ar": [
+    "فرح",
+    "زفاف",
+    "عرس",
+    "فستان فرح"
+   ],
+   "en": [
+    "wedding",
+    "bride",
+    "bridesmaid",
+    "gown"
+   ]
+  },
+  {
+   "id": "holiday",
+   "ar": [
+    "اعياد",
+    "أعياد",
+    "كريسماس",
+    "هالوين"
+   ],
+   "en": [
+    "christmas",
+    "holiday",
+    "holidays",
+    "halloween",
+    "valentine",
+    "easter"
+   ]
+  },
+  {
+   "id": "vacation",
+   "ar": [
+    "سفر",
+    "اجازة",
+    "إجازة",
+    "فاكيشن",
+    "مصيف"
+   ],
+   "en": [
+    "vacation",
+    "travel",
+    "resort",
+    "holiday"
+   ]
+  },
+  {
+   "id": "vintage",
+   "ar": [
+    "فينتاج",
+    "ريترو",
+    "كلاسيك"
+   ],
+   "en": [
+    "vintage",
+    "retro",
+    "classic",
+    "classical"
+   ]
+  },
+  {
+   "id": "women",
+   "ar": [
+    "نسائي",
+    "نساء",
+    "حريمي",
+    "بناتي",
+    "ستات"
+   ],
+   "en": [
+    "women",
+    "womens",
+    "female",
+    "ladies",
+    "girl"
+   ]
+  },
+  {
+   "id": "men",
+   "ar": [
+    "رجالي",
+    "رجال"
+   ],
+   "en": [
+    "men",
+    "male"
+   ]
+  },
+  {
+   "id": "basic",
+   "ar": [
+    "اساسي",
+    "أساسي",
+    "اساسيات"
+   ],
+   "en": [
+    "basic",
+    "basics",
+    "essential"
+   ]
+  },
+  {
+   "id": "new",
+   "ar": [
+    "جديد",
+    "احدث"
+   ],
+   "en": [
+    "new",
+    "2026",
+    "2025"
+   ]
+  }
+ ],
+ "colours": {
+  "اسود": [
+   "black"
+  ],
+  "أسود": [
+   "black"
+  ],
+  "سودا": [
+   "black"
+  ],
+  "سوداء": [
+   "black"
+  ],
+  "ابيض": [
+   "white"
+  ],
+  "أبيض": [
+   "white"
+  ],
+  "بيضا": [
+   "white"
+  ],
+  "بيضاء": [
+   "white"
+  ],
+  "احمر": [
+   "red",
+   "wine"
+  ],
+  "أحمر": [
+   "red",
+   "wine"
+  ],
+  "حمرا": [
+   "red",
+   "wine"
+  ],
+  "ازرق": [
+   "blue",
+   "navy",
+   "navyblue"
+  ],
+  "أزرق": [
+   "blue",
+   "navy",
+   "navyblue"
+  ],
+  "زرقه": [
+   "blue"
+  ],
+  "كحلي": [
+   "navy",
+   "navyblue",
+   "blue"
+  ],
+  "اخضر": [
+   "green"
+  ],
+  "أخضر": [
+   "green"
+  ],
+  "اصفر": [
+   "yellow"
+  ],
+  "أصفر": [
+   "yellow"
+  ],
+  "وردي": [
+   "pink",
+   "rose",
+   "apricot"
+  ],
+  "بينك": [
+   "pink"
+  ],
+  "زهري": [
+   "pink",
+   "rose"
+  ],
+  "بنفسجي": [
+   "purple",
+   "violet",
+   "lilac"
+  ],
+  "موف": [
+   "purple",
+   "violet"
+  ],
+  "رمادي": [
+   "gray",
+   "grey",
+   "silver"
+  ],
+  "رصاصي": [
+   "gray",
+   "grey"
+  ],
+  "بني": [
+   "brown",
+   "coffee",
+   "camel"
+  ],
+  "بنى": [
+   "brown",
+   "coffee",
+   "camel"
+  ],
+  "بيج": [
+   "beige",
+   "apricot",
+   "camel",
+   "khaki",
+   "off white"
+  ],
+  "برتقالي": [
+   "orange"
+  ],
+  "اورنج": [
+   "orange"
+  ],
+  "ذهبي": [
+   "gold",
+   "golden"
+  ],
+  "فضي": [
+   "silver"
+  ],
+  "كاكي": [
+   "khaki"
+  ],
+  "زيتي": [
+   "army",
+   "khaki",
+   "olive"
+  ],
+  "كريمي": [
+   "off white",
+   "cream",
+   "beige"
+  ],
+  "ملون": [
+   "multicolor",
+   "colorful",
+   "colorblock",
+   "multi"
+  ]
+ }
+}

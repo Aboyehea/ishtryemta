@@ -197,6 +197,16 @@ def main():
     if not args.dry_run:
         with open(os.path.join(HERE, "feeds_report.json"), "w", encoding="utf-8") as f:
             json.dump(report, f, ensure_ascii=False, indent=1)
+        # Keep the live-search index (/live/) in step with the feeds it is
+        # built from, so a shopper never sees yesterday's catalogue. A failure
+        # here must never fail the price refresh: the two are separate
+        # features and the prices are the one that must land.
+        try:
+            import subprocess
+            subprocess.run([sys.executable, os.path.join(HERE, "build_live_index.py"),
+                            "--feed-dir", args.feed_dir], check=False, timeout=600)
+        except Exception as exc:  # noqa: BLE001 - never break the price refresh
+            print(f"  live index skipped: {exc}")
     return 0
 
 
