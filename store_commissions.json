@@ -5,12 +5,29 @@
     {
       "key": "jumia",
       "name": "جوميا",
-      "platform": "JForce",
+      "platform": "JForce (شبكة العمولة الرسمية)",
       "status": "active",
       "status_label": "شغال",
       "rate": {
-        "kind": "unknown",
-        "note": "شبكة عمولة JForce في لوحة التحكم، لسه ما اتراجعتش هنا"
+        "kind": "category",
+        "categories": {
+          "fashion-men": 7,
+          "fashion-women": 7,
+          "shoes": 7,
+          "sports": 7,
+          "bags": 4,
+          "watches": 4,
+          "laptops": 4,
+          "car": 4,
+          "big": 2,
+          "kitchen": 2,
+          "heaters": 2,
+          "home": 2,
+          "screens": 1.33,
+          "audio": 1.33,
+          "phones": 1
+        },
+        "note": "شبكة عمولة JForce لمصر (JForceCommissions.pdf من لوحة تحكمه، اتقرأت 21 ديسمبر): ملابس وحُدية ورياضة 7% · إكسسوارات وأجهزة كمبيوتر وإكسسوارات سيارات 4% · أجهزة منزلية وأثاث 2% · شاشات وصوتيات 1.33% · موبايلات 1%. الأقسام اللي مش مذكورة صراحة في الشبكة بتفضل «غير محدد»."
       }
     },
     {
