@@ -740,5 +740,61 @@
   "price": 46442,
   "read_at": "2026-12-21T09:04:00+02:00",
   "url": "https://www.noon.com/egypt-en/galaxy-s25-fe-dual-sim-navy-8gb-512gb-5g-middle-east-version/N70208798V/p/?o=ee3b4fa2bec0de4a"
+ },
+ {
+  "productId": "samsung-galaxy-a27-5g-6gb-128gb-light-pink",
+  "store": "noon",
+  "price": 17000,
+  "read_at": "2026-12-21T09:15:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-light-pink-6gb-ram-128gb-middle-east-version/N70379498V/p/?o=ebebea38bd86428b"
+ },
+ {
+  "productId": "xiaomi-redmi-17-5g-4gb-256gb-deep-blue",
+  "store": "jumia",
+  "price": 12999,
+  "read_at": "2026-12-21T09:16:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-17-dual-sim-5g-4gb-256gb-deep-blue-135175153.html"
+ },
+ {
+  "productId": "xiaomi-redmi-17-5g-4gb-256gb-deep-blue",
+  "store": "noon",
+  "price": 13000,
+  "read_at": "2026-12-21T09:16:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-4gb-ram-256gb-deep-blue-middle-east-version/N70437684V/p/?o=a313bf679bdd572d"
+ },
+ {
+  "productId": "samsung-galaxy-a57-5g-12gb-512gb-awesome-gray",
+  "store": "jumia",
+  "price": 35588,
+  "read_at": "2026-12-21T09:16:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/galaxy-a57-dual-sim-5g-12gb-512gb-awesome-gray-samsung-mpg3966526.html"
+ },
+ {
+  "productId": "samsung-galaxy-a57-5g-12gb-512gb-awesome-gray",
+  "store": "noon",
+  "price": 36424.65,
+  "read_at": "2026-12-21T09:17:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-a57-dual-sim-awesome-gray-12gb-ram-512gb-5g-middle-east-version/N70320372V/p/?o=bf6be41b70c7341f"
+ },
+ {
+  "productId": "infinix-hot-70-4g-6gb-128gb-dive-blue",
+  "store": "jumia",
+  "price": 11474,
+  "read_at": "2026-12-21T09:17:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/infinix-hot-70-dual-sim-4g-6gb-128gb-dive-blue-135261441.html"
+ },
+ {
+  "productId": "infinix-hot-70-4g-6gb-128gb-dive-blue",
+  "store": "noon",
+  "price": 11380.45,
+  "read_at": "2026-12-21T09:17:00+02:00",
+  "url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-dive-blue-12gb-6-6-ram-128gb-4g-lte-middle-east-version/N70380848V/p/?o=aa45a792970dcedd"
+ },
+ {
+  "productId": "vivo-y500-4g-6gb-256gb-white",
+  "store": "jumia",
+  "price": 17390,
+  "read_at": "2026-12-21T09:18:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/vivo-y500-6.83-6gb256gb-4g-mobile-phone-white-134869405.html"
  }
 ]
