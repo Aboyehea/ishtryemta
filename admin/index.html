@@ -514,7 +514,7 @@ tr.clickable:hover{background:#f4f8ff}
         });
         var totalRows = Object.keys(counts).reduce(function (a, k) { return a + counts[k]; }, 0);
         var html = '<p class="muted">' + reg.length + ' متجر · ' + products.length + ' منتج · ' + totalRows + ' صف سعر' +
-          (hidden ? ' — وفي ' + hidden + ' منتج مخفي مش ظاهر للزوار (مفيش له لينك شراء متتبّع)' : '') + '</p>';
+          (hidden ? ' — و' + hidden + ' منتجات مخفية مش ظاهرة للزوار (مفيش لها لينك شراء متتبّع)' : '') + '</p>';
         html += '<div class="table-wrap"><table><thead><tr><th>المتجر</th><th>المنصة</th><th>الحالة</th><th>منتجات</th></tr></thead><tbody>';
         reg.forEach(function (st) {
           var n = counts[st.key] || 0;
