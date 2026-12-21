@@ -1092,7 +1092,7 @@ def noon_code(url):
     return m.group(1) if m else None
 
 HOME_CATS = ("phones", "laptops", "screens", "big", "home", "kitchen", "tools",
-             "fashion-women", "fashion-men", "shoes", "bags", "beauty", "gaming")
+             "fashion-women", "fashion-men", "shoes", "bags", "jewellery", "beauty", "gaming")
 
 
 def home_lead(payload, per_cat=2, total=24, seed=None):
@@ -1328,6 +1328,7 @@ CATEGORY_SEO = {
     "shoes": "الأحذية",
     "bags": "الشنط والإكسسوارات",
     "watches": "الساعات",
+    "jewellery": "المجوهرات",
     "beauty": "مستحضرات التجميل والعناية",
     "perfumes": "العطور",
     "home": "مستلزمات البيت والديكور",
@@ -1341,6 +1342,15 @@ CATEGORY_SEO = {
 CATEGORY_TEMPLATE = """<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
+<script>
+/* IN-APP BROWSER FIX (owner 2026-12-22): Facebook, Instagram, Messenger, TikTok and
+   Line webviews block target="_blank" popups, so a store link tapped there did
+   nothing. In those webviews open store links in the same tab instead. */
+(function(){try{var ua=navigator.userAgent||"";if(!/FBAN|FBAV|FB_IAB|Instagram|Messenger|TikTok|Line\//i.test(ua))return;
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(!a)return;
+var h=a.getAttribute("href")||"";if(!/^https?:/i.test(h))return;
+if((a.getAttribute("target")||"")==="_blank"){e.preventDefault();window.location.href=h;}},true);}catch(err){}})();
+</script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
@@ -2064,7 +2074,7 @@ let gridSentinel = null;
    one or two cards per category, comparison rows first, rotating daily from a
    date seed. Same rule as home_lead() in build.py, which paints the first
    screen before this ever runs. */
-const HOME_CATS = ["phones","laptops","screens","big","home","kitchen","tools","fashion-women","fashion-men","shoes","bags","beauty","gaming"];
+const HOME_CATS = ["phones","laptops","screens","big","home","kitchen","tools","fashion-women","fashion-men","shoes","bags","jewellery","beauty","gaming"];
 function homeSeed(){ const d = new Date(); return d.getFullYear() + "-" + (d.getMonth()+1) + "-" + d.getDate(); }
 function homeHash(id){
   const s = homeSeed() + "|" + id;
@@ -2793,6 +2803,15 @@ self.addEventListener("notificationclick", (event) => {
 HTML_TEMPLATE = """<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
+<script>
+/* IN-APP BROWSER FIX (owner 2026-12-22): Facebook, Instagram, Messenger, TikTok and
+   Line webviews block target="_blank" popups, so a store link tapped there did
+   nothing. In those webviews open store links in the same tab instead. */
+(function(){try{var ua=navigator.userAgent||"";if(!/FBAN|FBAV|FB_IAB|Instagram|Messenger|TikTok|Line\//i.test(ua))return;
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(!a)return;
+var h=a.getAttribute("href")||"";if(!/^https?:/i.test(h))return;
+if((a.getAttribute("target")||"")==="_blank"){e.preventDefault();window.location.href=h;}},true);}catch(err){}})();
+</script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
@@ -2906,8 +2925,8 @@ __CSS__
 <main class="wrap">
   <div class="filters cat-strip" id="catFilters" role="group" aria-label="التصنيفات"></div>
   <div class="filters toolbar" role="group" aria-label="تصفية وترتيب">
-    <div class="filters" id="verdictFilters" role="group" aria-label="الحكم">
-      <span class="filters-label">الحكم:</span>
+    <div class="filters" id="verdictFilters" role="group" aria-label="توصيتنا">
+      <span class="filters-label">توصيتنا:</span>
     </div>
     <div class="filters sort-row" role="group" aria-label="الترتيب">
       <span class="filters-label sort-label">ترتيب:</span>
@@ -2928,7 +2947,7 @@ __CSS__
   </div>
 
   <section class="how">
-    <h2>إزاي بيطلع الحكم؟</h2>
+    <h2>إزاي بنطلع توصيتنا؟</h2>
     <div class="steps">
       <div class="step"><b><span>1.</span> بنقارن الأسعار</b><p>سعر نفس المنتج من أكتر من متجر.</p></div>
       <div class="step"><b><span>2.</span> بنشوف اتجاه السعر</b><p>نازل أو في عرض حقيقي؟ اشتري دلوقتي.</p></div>
@@ -2987,6 +3006,15 @@ __JS__
 PRODUCT_TEMPLATE = """<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
+<script>
+/* IN-APP BROWSER FIX (owner 2026-12-22): Facebook, Instagram, Messenger, TikTok and
+   Line webviews block target="_blank" popups, so a store link tapped there did
+   nothing. In those webviews open store links in the same tab instead. */
+(function(){try{var ua=navigator.userAgent||"";if(!/FBAN|FBAV|FB_IAB|Instagram|Messenger|TikTok|Line\//i.test(ua))return;
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(!a)return;
+var h=a.getAttribute("href")||"";if(!/^https?:/i.test(h))return;
+if((a.getAttribute("target")||"")==="_blank"){e.preventDefault();window.location.href=h;}},true);}catch(err){}})();
+</script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
@@ -3224,6 +3252,15 @@ def build_partners_page():
     return """<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
+<script>
+/* IN-APP BROWSER FIX (owner 2026-12-22): Facebook, Instagram, Messenger, TikTok and
+   Line webviews block target="_blank" popups, so a store link tapped there did
+   nothing. In those webviews open store links in the same tab instead. */
+(function(){try{var ua=navigator.userAgent||"";if(!/FBAN|FBAV|FB_IAB|Instagram|Messenger|TikTok|Line\//i.test(ua))return;
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(!a)return;
+var h=a.getAttribute("href")||"";if(!/^https?:/i.test(h))return;
+if((a.getAttribute("target")||"")==="_blank"){e.preventDefault();window.location.href=h;}},true);}catch(err){}})();
+</script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="robots" content="noindex, nofollow" />
@@ -3361,6 +3398,15 @@ def build_partner_view():
     return """<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
+<script>
+/* IN-APP BROWSER FIX (owner 2026-12-22): Facebook, Instagram, Messenger, TikTok and
+   Line webviews block target="_blank" popups, so a store link tapped there did
+   nothing. In those webviews open store links in the same tab instead. */
+(function(){try{var ua=navigator.userAgent||"";if(!/FBAN|FBAV|FB_IAB|Instagram|Messenger|TikTok|Line\//i.test(ua))return;
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(!a)return;
+var h=a.getAttribute("href")||"";if(!/^https?:/i.test(h))return;
+if((a.getAttribute("target")||"")==="_blank"){e.preventDefault();window.location.href=h;}},true);}catch(err){}})();
+</script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="robots" content="noindex, nofollow" />

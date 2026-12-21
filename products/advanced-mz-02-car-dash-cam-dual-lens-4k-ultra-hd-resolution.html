@@ -1,6 +1,15 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
+<script>
+/* IN-APP BROWSER FIX (owner 2026-12-22): Facebook, Instagram, Messenger, TikTok and
+   Line webviews block target="_blank" popups, so a store link tapped there did
+   nothing. In those webviews open store links in the same tab instead. */
+(function(){try{var ua=navigator.userAgent||"";if(!/FBAN|FBAV|FB_IAB|Instagram|Messenger|TikTok|Line\//i.test(ua))return;
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(!a)return;
+var h=a.getAttribute("href")||"";if(!/^https?:/i.test(h))return;
+if((a.getAttribute("target")||"")==="_blank"){e.preventDefault();window.location.href=h;}},true);}catch(err){}})();
+</script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />

@@ -66,49 +66,54 @@
    "sort": 13
   },
   {
+   "id": "jewellery",
+   "label": "مجوهرات",
+   "sort": 14
+  },
+  {
    "id": "beauty",
    "label": "تجميل وعناية شخصية",
-   "sort": 14
+   "sort": 15
   },
   {
    "id": "perfumes",
    "label": "عطور",
-   "sort": 15
+   "sort": 16
   },
   {
    "id": "home",
    "label": "البيت والديكور",
-   "sort": 16
+   "sort": 17
   },
   {
    "id": "baby",
    "label": "أطفال ومواليد",
-   "sort": 17
+   "sort": 18
   },
   {
    "id": "sports",
    "label": "رياضة ولياقة",
-   "sort": 18
+   "sort": 19
   },
   {
    "id": "tools",
    "label": "عدد وأدوات",
-   "sort": 19
+   "sort": 20
   },
   {
    "id": "car",
    "label": "إكسسوارات سيارات",
-   "sort": 20
+   "sort": 21
   },
   {
    "id": "power-banks",
    "label": "باور بانك",
-   "sort": 21
+   "sort": 22
   },
   {
    "id": "room-heaters",
    "label": "دفايات",
-   "sort": 4.5
+   "sort": 5.5
   }
  ],
  "meta": {
@@ -57433,6 +57438,266 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/brand-stores-casual-trendy-backpack-for-girls-dark-blue-134121331.html"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "bags",
+   "drop": false,
+   "id": "bag-GE810SE32CHIVNAFAMZ",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/85/3403431/1.jpg?1266",
+   "last_checked": "2026-12-22",
+   "name": "شنطة كروس بودي ضد الماء بقفل أمان وشحن USB — جوميا",
+   "spec": "شنطة • جوميا",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/qh6uiwe",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-22",
+     "price": 255.73,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/generic-waterproof-crossbody-sling-backpack-anti-theft-usb-charging-fashion-chest-bag-134304358.html"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "bags",
+   "drop": false,
+   "id": "bag-GE810FC28BRNRNAFAMZ",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/34/9183431/1.jpg?1490",
+   "last_checked": "2026-12-22",
+   "name": "حقيبة كروس كلاسيكية للرجال مصنوعة من الجلد الطبيعي، أني — جوميا",
+   "spec": "شنطة • جوميا",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/Hq9gkMj",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-22",
+     "price": 300.0,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/generic-classic-mens-crossbody-bag-made-of-genuine-leather-practical-with-an-adjustable-shoulder-strap-and-multiple-pockets-for-storing-daily-essentials-travel-and-practical-use-code-220287.-134381943.html"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "bags",
+   "drop": false,
+   "id": "bag-AC452FC22VG2FNAFAMZ",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/25/7587431/1.jpg?9379",
+   "last_checked": "2026-12-22",
+   "name": "Activ حقيبة ظهر بسحاب صلب مع جيب أمامي - لون أزرق فاتح — جوميا",
+   "spec": "شنطة • جوميا",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/r7ZhgUO",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-22",
+     "price": 315.0,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/activ-solid-zipper-backpack-with-front-pocket-baby-blue.-134785752.html"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "jewellery",
+   "drop": false,
+   "id": "ring-GE810FC1RSDBXNAFAMZ",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/07/1394531/1.jpg?3992",
+   "last_checked": "2026-12-22",
+   "name": "خاتم \"الثعبان\" الفضي الفاخر استانلس ستيل (التفاف الثعبان — جوميا",
+   "spec": "خاتم • جوميا",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/TlyQ1FP",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-22",
+     "price": 55.0,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/generic-silver-tone-stainless-steel-sculpted-serpent-snake-wrap-ring-sleek-coiled-reptile-band-with-high-mirror-finish-platinum-silver-tarnish-free-statement-ring-135493170.html"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "jewellery",
+   "drop": false,
+   "id": "ring-GE810FC2SOOJLNAFAMZ",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/69/1131531/1.jpg?6596",
+   "last_checked": "2026-12-22",
+   "name": "خاتم فضة إيطالي رجالي عيار 925 بتصميم سيف علي — جوميا",
+   "spec": "خاتم • جوميا",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/jvl0vGT",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-22",
+     "price": 745.0,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/generic-mens-925-italian-sterling-silver-zulfiqar-sword-wrap-ring-with-black-zircon-stones-135131196.html"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "jewellery",
+   "drop": false,
+   "id": "ring-GE810FC14HFMMNAFAMZ",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/67/998046/1.jpg?5701",
+   "last_checked": "2026-12-22",
+   "name": "خاتم فضة سترلينج S925 للنساء — جوميا",
+   "spec": "خاتم • جوميا",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/YyignRt",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-22",
+     "price": 769.0,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/generic-s925-sterling-silver-ring-for-women-64089976.html"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "jewellery",
+   "drop": false,
+   "id": "ring-GE810FC1O61T7NAFAMZ",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/01/0592431/1.jpg?5469",
+   "last_checked": "2026-12-22",
+   "name": "خاتم فضة تركى عيار 925 بحجر الدم الطبيعى — جوميا",
+   "spec": "خاتم • جوميا",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/vdVxHs2",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-22",
+     "price": 1340.0,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/generic-mens-turkish-925-silver-ring-featuring-authentic-natural-bloodstone-134295010.html"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "jewellery",
+   "drop": false,
+   "id": "ring-GE810FC1URMIFNAFAMZ",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/12/1435431/1.jpg?2589",
+   "last_checked": "2026-12-22",
+   "name": "خاتم رجالي فضة إيطالي عيار 925 عريض بنقوش هندسية مميزة — جوميا",
+   "spec": "خاتم • جوميا",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/vUH2l2d",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-22",
+     "price": 1880.0,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/generic-italian-oxidized-silver-vintage-ring-for-men-textured-wide-band-134534121.html"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "watches",
+   "drop": false,
+   "id": "watch-GE810FC20UIJ9NAFAMZ",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/22/3560531/1.jpg?5843",
+   "last_checked": "2026-12-22",
+   "name": "الكربونية السوداء غموض الأسود المطفي بهوية وأرقام عربية — جوميا",
+   "spec": "ساعة • جوميا",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/en3Yext",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-22",
+     "price": 114.0,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/generic-black-carbon-the-mystery-of-matte-black-featuring-a-unique-identity-and-arabic-numerals-the-original-watch.-135065322.html"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "watches",
+   "drop": false,
+   "id": "watch-GE810FC2OJYOFNAFAMZ",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/62/1745431/1.jpg?8108",
+   "last_checked": "2026-12-22",
+   "name": "ساعة رجالية من ألياف الكربون بتصميم عصري متين، خفيفة — جوميا",
+   "spec": "ساعة • جوميا",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/jae4MKE",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-22",
+     "price": 550.0,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/generic-mens-carbon-watch-with-a-modern-armored-design-featherweight-sporty-shock-resistant-134547126.html"
     }
    ],
    "verdict": null,

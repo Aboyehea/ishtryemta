@@ -1,6 +1,15 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
+<script>
+/* IN-APP BROWSER FIX (owner 2026-12-22): Facebook, Instagram, Messenger, TikTok and
+   Line webviews block target="_blank" popups, so a store link tapped there did
+   nothing. In those webviews open store links in the same tab instead. */
+(function(){try{var ua=navigator.userAgent||"";if(!/FBAN|FBAV|FB_IAB|Instagram|Messenger|TikTok|Line\//i.test(ua))return;
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(!a)return;
+var h=a.getAttribute("href")||"";if(!/^https?:/i.test(h))return;
+if((a.getAttribute("target")||"")==="_blank"){e.preventDefault();window.location.href=h;}},true);}catch(err){}})();
+</script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
@@ -321,7 +330,7 @@ footer p{margin:0}
   <p class="also"><a href="/price/bag-111574.html">شوف كل نسخ Brand Stores حقيبة ظهر عصرية كاجوال للبنات - أسود وأسعارها</a> · <a href="/compare/bag-111574-vs-bag-364964.html">قارن Brand Stores حقيبة ظهر عصرية كاجوال للبنات - أسود بـحقيبة توتي قماشية سوداء مع مقبضين باللونين الأسود والأبيض، تصميم صيفي عصري، مثالية للاستخدام اليومي.</a> · <a href="/gifts/index.html">هدايا كريسماس وراس السنة في مصر</a> · <a href="/offers/jumia-bags.html">عروض جوميا على الشنط والإكسسوارات</a></p>
   <section class="related">
     <h2>منتجات مشابهة</h2>
-    <ul><li><a href="bag-517326.html">شنطة كتف وكروس أنيقة ذات سعة كبيرة للجنسين</a><span>من 195 جنيه · قريب في السعر</span></li><li><a href="bag-364964.html">حقيبة توتي قماشية سوداء مع مقبضين باللونين الأسود والأبيض، تصميم صيفي عصري، مثالية للاستخدام اليومي.</a><span>من 172 جنيه · قريب في السعر</span></li><li><a href="bag-115608.html">حقيبة توت بتصميم فاخر مقسمة من الداخل</a><span>من 150 جنيه · قريب في السعر</span></li><li><a href="bag-054353.html">شنطة توت باج متقسمة بتصميم مميز عملية</a><span>من 150 جنيه · قريب في السعر</span></li><li><a href="adidas-classic-3-bar-logo-backpack.html">شنطة ظهر أديداس Classic 3 Bar Logo</a><span>من 1,210 جنيه</span></li><li><a href="fashion-lc-waikiki-mens-belt-and-card-holder-set-135532284.html">طقم حزام وحافظة كروت رجالي إل سي وايكيكي، بني</a><span>من 1,559 جنيه</span></li></ul>
+    <ul><li><a href="bag-517326.html">شنطة كتف وكروس أنيقة ذات سعة كبيرة للجنسين</a><span>من 195 جنيه · قريب في السعر</span></li><li><a href="bag-GE810SE32CHIVNAFAMZ.html">شنطة كروس بودي ضد الماء بقفل أمان وشحن USB</a><span>من 256 جنيه · قريب في السعر</span></li><li><a href="bag-364964.html">حقيبة توتي قماشية سوداء مع مقبضين باللونين الأسود والأبيض، تصميم صيفي عصري، مثالية للاستخدام اليومي.</a><span>من 172 جنيه · قريب في السعر</span></li><li><a href="bag-GE810FC28BRNRNAFAMZ.html">حقيبة كروس كلاسيكية للرجال مصنوعة من الجلد الطبيعي، أني</a><span>من 300 جنيه · قريب في السعر</span></li><li><a href="adidas-classic-3-bar-logo-backpack.html">شنطة ظهر أديداس Classic 3 Bar Logo</a><span>من 1,210 جنيه</span></li><li><a href="fashion-lc-waikiki-mens-belt-and-card-holder-set-135532284.html">طقم حزام وحافظة كروت رجالي إل سي وايكيكي، بني</a><span>من 1,559 جنيه</span></li></ul>
   </section>
   
   <p><a href="../category/bags.html">← شوف كل شنط وإكسسوارات</a> | <a href="../index.html">← رجوع للمتجر</a></p>
