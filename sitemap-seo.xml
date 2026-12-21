@@ -61,6 +61,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/price/bag-364964.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/price/bag-111574.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/price/stylewe-288209316.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
@@ -1129,6 +1141,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/cheapest/bags.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/cheapest/beauty.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
@@ -1136,12 +1154,6 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/cheapest/baby.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/cheapest/bags.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -1448,6 +1460,30 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/noon-kids-efdd3z-vs-noon-kids-09b26z.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/bag-054353-vs-bag-517326.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/bag-111574-vs-bag-364964.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/bag-115608-vs-bag-054353.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/bag-115608-vs-bag-364964.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -8401,6 +8437,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/offers/jumia-bags.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/offers/jumia-laptops.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
@@ -8413,20 +8455,8 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-bags.html</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/offers/jumia-perfumes.html</loc>
-    <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -8437,8 +8467,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-screens.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-perfumes.html</loc>
     <lastmod>2026-12-19</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/offers/jumia-big.html</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -8449,8 +8485,8 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-big.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-screens.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -8515,14 +8551,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-watches.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-sports.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-sports.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-watches.html</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -8551,14 +8587,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-perfumes.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-car.html</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-car.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-perfumes.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>

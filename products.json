@@ -475,8 +475,8 @@
      "url": "https://www.amazon.eg/dp/B0BD5WX5RL/ref=cm_sw_r_cso_cp_apin_dp_9E7DK51XJY8NN20J4WHY_1"
     },
     {
-     "affiliate_url": null,
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/Px5Eosh",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-21",
      "price": 11999,
@@ -488,8 +488,8 @@
     }
    ],
    "spec": "نصف أمان + مروحة • ستانلس ستيل",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع",
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 10,449 لـ 11,999 — استنى نزول",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
@@ -548,8 +548,8 @@
      "unavailable": true
     },
     {
-     "affiliate_url": null,
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/KDEIB3L",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-21",
      "price": 21249,
@@ -562,7 +562,7 @@
    ],
    "spec": "ديجيتال • موتور انفرتر • 2 باب",
    "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع",
+   "verdict_reason": "سعر جوميا هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر.",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
@@ -1001,8 +1001,8 @@
      "unavailable": true
     },
     {
-     "affiliate_url": null,
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/hRbfoW6",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-21",
      "price": 2065,
@@ -1014,8 +1014,8 @@
     }
    ],
    "spec": "كوارتز • حزام جلد بني • ميناء ذهبي • كيس 38 مم • مقاومة للماء",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع",
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 1,919 لـ 2,065 — استنى نزول",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
@@ -57251,6 +57251,188 @@
      "stale": false,
      "store": "noracora",
      "url": "https://noracora.com/products/casual-plain-zipper-block-heel-riding-boots-16546718?sku=RIB1D4BF3FD8"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "bags",
+   "drop": false,
+   "id": "bag-115608",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/80/6511531/1.jpg?1244",
+   "last_checked": "2026-12-21",
+   "name": "حقيبة توت بتصميم فاخر مقسمة من الداخل — جوميا",
+   "spec": "شنطة • جوميا",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/nw5SU6W",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 150,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/generic-premium-design-tote-bag-divided-from-the-inside-135115608.html"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "bags",
+   "drop": false,
+   "id": "bag-054353",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/35/3450531/1.jpg?3730",
+   "last_checked": "2026-12-21",
+   "name": "شنطة توت باج متقسمة بتصميم مميز عملية — جوميا",
+   "spec": "شنطة • جوميا",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/TM3GuaJ",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 150,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/generic-design-tote-bag-divided-from-the-inside-135054353.html"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "bags",
+   "drop": false,
+   "id": "bag-364964",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/46/9463431/1.jpg?5700",
+   "last_checked": "2026-12-21",
+   "name": "حقيبة توتي قماشية سوداء مع مقبضين باللونين الأسود والأبيض، تصميم صيفي عصري، مثالية للاستخدام اليومي. — جوميا",
+   "spec": "شنطة • جوميا",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/UcMFO6I",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 172.5,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/generic-canvas-tote-bag-with-curvy-design-black-134364964.html"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "bags",
+   "drop": false,
+   "id": "bag-364968",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/86/9463431/1.jpg?5835",
+   "last_checked": "2026-12-21",
+   "name": "حقيبة توتي قماشية سوداء مع مقبضين باللونين الأسود والأبيض، تصميم صيفي عصري، مثالية للاستخدام اليومي. — جوميا",
+   "spec": "شنطة • جوميا",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/XxdnNjV",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 172.5,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/generic-canvas-tote-bag-with-curvy-design-beige-134364968.html"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "bags",
+   "drop": false,
+   "id": "bag-517326",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/62/3715431/1.jpg?6580",
+   "last_checked": "2026-12-21",
+   "name": "شنطة كتف وكروس أنيقة ذات سعة كبيرة للجنسين — جوميا",
+   "spec": "شنطة • جوميا",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/P4f3IkT",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 195,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/generic-wayfare-unisex-sling-bag-large-capacity-stylish-crossbody-bag-134517326.html"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "bags",
+   "drop": false,
+   "id": "bag-111574",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/47/511106/1.jpg?1620",
+   "last_checked": "2026-12-21",
+   "name": "Brand Stores حقيبة ظهر عصرية كاجوال للبنات - أسود — جوميا",
+   "spec": "شنطة • جوميا",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/IH4jZo8",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 225,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/brand-stores-casual-trendy-backpack-for-girls-black-60111574.html"
+    }
+   ],
+   "verdict": null,
+   "verdict_reason": "",
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "compare": false
+  },
+  {
+   "category": "bags",
+   "drop": false,
+   "id": "bag-121331",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/13/3121431/1.jpg?5508",
+   "last_checked": "2026-12-21",
+   "name": "Brand Stores حقيبة ظهر عصرية كاجوال للبنات - أسود — جوميا",
+   "spec": "شنطة • جوميا",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/mKUnZwK",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-21",
+     "price": 225,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/brand-stores-casual-trendy-backpack-for-girls-dark-blue-134121331.html"
     }
    ],
    "verdict": null,
