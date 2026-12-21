@@ -1088,7 +1088,14 @@ def drop_pct_for(pid, current_low, history):
     base = entries[0].get("lowest")
     if not isinstance(base, (int, float)) or base <= 0 or current_low >= base:
         return 0
-    return round((base - current_low) / base * 100, 1)
+    gap = base - current_low
+    pct = round(gap / base * 100, 1)
+    # OWNER RULE 2026-12-21 (evening): a drop is only called a drop when it is
+    # worth acting on - the same bar as the cross-store saving claim. Seven
+    # pounds off a 2,439-pound shoe is 0.3% and it is not a saving.
+    if gap < SAVE_MIN_EGP or pct < SAVE_MIN_PCT:
+        return 0
+    return pct
 
 def noon_code(url):
     """Noon product code (Z...Z) from a Noon product URL — the stable key

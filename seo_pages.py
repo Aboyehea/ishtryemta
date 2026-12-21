@@ -308,8 +308,13 @@ def plan(products, history, cat_label, updated):
         base = h[0]["lowest"]
         if base <= 0 or low >= base:
             continue
+        gap = base - low
+        pct = round(gap / base * 100, 1)
+        # Same bar as everywhere else (owner rule 2026-12-21): 100 EGP and 3%.
+        if gap < B.SAVE_MIN_EGP or pct < B.SAVE_MIN_PCT:
+            continue
         drops.append({"p": p, "base": base, "now": low,
-                      "pct": round((base - low) / base * 100, 1),
+                      "pct": pct, "gap": gap,
                       "since": h[0]["date"]})
     # ---- «عروض <متجر> على <فئة>»: the phrase people type when they are
     # already shopping in one store. Only a store that actually carries enough
