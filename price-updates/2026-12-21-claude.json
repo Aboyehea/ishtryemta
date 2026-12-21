@@ -1160,5 +1160,40 @@
   "price": 7580,
   "read_at": "2026-12-21T12:28:00+02:00",
   "url": "https://www.jumia.com.eg/xiaomi-redmi-a7-3g-ram-64g-rom-4g-6.8-inch-mobile-phone-black-134804648.html"
+ },
+ {
+  "productId": "redmi-note-15",
+  "store": "jumia",
+  "price": 18400,
+  "read_at": "2026-12-21T12:39:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/redmi-note-15-dual-sim-4g-8gb-256gb-glacier-blue-xiaomi-mpg3968142.html"
+ },
+ {
+  "productId": "infinix-note-60",
+  "store": "jumia",
+  "price": 19899,
+  "read_at": "2026-12-21T12:39:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/infinix-note-60-mobile-phone-with-charger-256gb8gb-mist-titanium-134515924.html"
+ },
+ {
+  "productId": "realme-c85-pro",
+  "store": "noon",
+  "price": 15999,
+  "read_at": "2026-12-21T12:39:00+02:00",
+  "url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/?o=fe1244a5601ce9cb"
+ },
+ {
+  "productId": "honor-x8d",
+  "store": "noon",
+  "price": 18835,
+  "read_at": "2026-12-21T12:39:00+02:00",
+  "url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?o=e0a7f856414fd16d"
+ },
+ {
+  "productId": "redmi-17-5g",
+  "store": "noon",
+  "price": 14999,
+  "read_at": "2026-12-21T12:39:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-black-middle-east-version/N70437687V/p/"
  }
 ]
