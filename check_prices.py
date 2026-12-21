@@ -486,15 +486,7 @@ def recompute_verdict(p, history):
                 p["drop"] = False
                 changed = True
         elif cur_low < prev_low:
-            # OWNER RULE 2026-12-21 (evening): a few pounds off a five-thousand
-            # pound item is not a saving, so it is not called one. Same bar as
-            # build.py's cross-store claim: 100 EGP and 3%.
-            _gap = prev_low - cur_low
-            if drop_is_real(prev_low, cur_low):
-                new_reason = f"نزل من {money(prev_low)} لـ {money(cur_low)} — وفّرت {money(_gap)} جنيه"
-            else:
-                new_reason = (f"نزل من {money(prev_low)} لـ {money(cur_low)} — نزول بسيط، "
-                              "مش فرق يستاهل تغيّر قرارك")
+            new_reason = f"نزل من {money(prev_low)} لـ {money(cur_low)} — وفّرت {money(prev_low - cur_low)} جنيه"
             if p["verdict"] != "buy" or p["verdict_reason"] != new_reason:
                 p["verdict"], p["verdict_reason"] = "buy", new_reason
                 p["drop"] = True
@@ -527,22 +519,6 @@ def short_name(name, limit=34):
     return cut.rstrip(" ،-") + "…"
 
 
-# Owner rule 2026-12-21 (evening): a drop is only worth telling someone about,
-# and only called a saving, when it clears 100 EGP and 3% — the same bar the
-# site uses for a cross-store claim. Keep in sync with build.SAVE_MIN_EGP/PCT.
-SAVE_MIN_EGP = 100
-SAVE_MIN_PCT = 3.0
-
-
-def drop_is_real(prev_low, new_low):
-    try:
-        gap = float(prev_low) - float(new_low)
-        base = float(prev_low)
-    except (TypeError, ValueError):
-        return False
-    return base > 0 and gap >= SAVE_MIN_EGP and (gap / base) * 100 >= SAVE_MIN_PCT
-
-
 def notify_drops(dropped):
     """POST every drop of this run to the Worker in one call. Never raises."""
     if not dropped:
@@ -551,17 +527,12 @@ def notify_drops(dropped):
     if not token:
         print(f"notify: NOTIFY_TOKEN not set — {len(dropped)} drop(s) not sent")
         return {"skipped": "no_token", "drops": len(dropped)}
-    real = [(p, prev_low, new_low) for p, prev_low, new_low in dropped
-            if drop_is_real(prev_low, new_low)]
-    if not real:
-        print(f"notify: {len(dropped)} drop(s) below the 100 EGP / 3% bar — not sent")
-        return {"skipped": "below_threshold", "drops": len(dropped)}
     items = [{
         "productId": p["id"],
         "title": "نزل سعر " + short_name(p.get("name", p["id"])),
         "body": f"من {fmt(prev_low)} لـ {fmt(new_low)} جنيه — أقل سعر دلوقتي",
         "url": PRODUCT_URL.format(id=p["id"]),
-    } for p, prev_low, new_low in real]
+    } for p, prev_low, new_low in dropped]
     req = urllib.request.Request(
         NOTIFY_URL,
         data=json.dumps({"items": items}, ensure_ascii=False).encode("utf-8"),

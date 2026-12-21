@@ -616,15 +616,10 @@ def product_intro(p, low, low_store_label, drop, cat_txt):
 
     if len(prices) >= 2:
         diff = int(round(prices[-1] - prices[0]))
-        if saving_is_real(diff, prices[0]):
-            parts.append(_pick(p["id"] + "c", [
-                f"بينه وبين أغلى متجر عندنا فرق {diff:,} جنيه، و{len(prices)} متاجر عندها سعر متتبَّع للمنتج ده.",
-                f"أغلى متجر بيبيعه بـ{fmt_price(prices[-1])} جنيه، يعني فرق {diff:,} جنيه عن أرخص واحد.",
-            ]))
-        else:
-            parts.append(
-                f"{len(prices)} متاجر عندها سعر متتبَّع للمنتج ده، وأغلاها بـ{fmt_price(prices[-1])} جنيه — "
-                "الأسعار كلها قريبة من بعضها، فاختار على التوصيل أو الضمان مش على فرق السعر.")
+        parts.append(_pick(p["id"] + "c", [
+            f"بينه وبين أغلى متجر عندنا فرق {diff:,} جنيه، و{len(prices)} متاجر عندها سعر متتبَّع للمنتج ده.",
+            f"أغلى متجر بيبيعه بـ{fmt_price(prices[-1])} جنيه، يعني فرق {diff:,} جنيه عن أرخص واحد.",
+        ]))
     elif len(prices) == 1:
         parts.append("المتجر ده هو الوحيد اللي عندنا منه سعر متتبَّع دلوقتي، فقارن بنفسك قبل ما تدفع.")
 
@@ -704,23 +699,16 @@ NON_PAYING_STORES = {"raneen", "sharafdg", "carrefour"}
 # information, but its name is plain text, never a link.
 NO_PAY_EGYPT = {"noon"}
 
-# OWNER RULE 2026-12-21 (evening): a «وفّر X» claim is only made when the gap
-# is worth acting on. 258 products have two or more fresh tracked prices; with
-# both tests at 100 EGP and 3% of the cheaper price, 108 of those claims stop
-# being made (22% of the set has a gap under 100 EGP, 15% under 1%), and 150
-# keep it. Below the line the page says the truth instead: the stores are
-# about the same price, so pick on delivery or warranty.
-SAVE_MIN_EGP = 100
-SAVE_MIN_PCT = 3.0
+# OWNER DECISION 2026-12-21 20:48: noon is information only until we establish
+# whether it pays in Egypt. With this flag off, a noon row keeps its name and
+# its price on every page but takes no click: no buy button and no store-name
+# link. Flip it to True and the noon buy path comes back exactly as it was -
+# nothing else in the build depends on it.
+NOON_BUY_ENABLED = False
 
-
-def saving_is_real(gap, base):
-    """True when a cross-store gap is worth calling a saving."""
-    try:
-        gap = float(gap); base = float(base)
-    except (TypeError, ValueError):
-        return False
-    return base > 0 and gap >= SAVE_MIN_EGP and (gap / base) * 100 >= SAVE_MIN_PCT
+# OWNER DECISION 2026-12-21 20:48: «وفّر X جنيه» and «نزل X%» stay exactly as they
+# were. A threshold that hid small differences was added here and then removed
+# at his instruction: the difference is stated as it is, whatever its size.
 
 # Dollar-priced stores (2026-12-21). Their product feeds carry Admitad
 # campaign links, and the prices are USD: the row stores an EGP figure
@@ -855,6 +843,8 @@ def buy_url(r):
     link for a specific item. Three rows hold only that link; they show their
     price with no exit until the mint queue gives them their own.
     """
+    if r.get("store") in NO_PAY_EGYPT and not NOON_BUY_ENABLED:
+        return ""      # noon: price information only, no click (owner 2026-12-21)
     aff = r.get("affiliate_url") or ""
     if aff.startswith("https://jforce.jumia.com.eg/s/"):
         return ""
@@ -1088,14 +1078,7 @@ def drop_pct_for(pid, current_low, history):
     base = entries[0].get("lowest")
     if not isinstance(base, (int, float)) or base <= 0 or current_low >= base:
         return 0
-    gap = base - current_low
-    pct = round(gap / base * 100, 1)
-    # OWNER RULE 2026-12-21 (evening): a drop is only called a drop when it is
-    # worth acting on - the same bar as the cross-store saving claim. Seven
-    # pounds off a 2,439-pound shoe is 0.3% and it is not a saving.
-    if gap < SAVE_MIN_EGP or pct < SAVE_MIN_PCT:
-        return 0
-    return pct
+    return round((base - current_low) / base * 100, 1)
 
 def noon_code(url):
     """Noon product code (Z...Z) from a Noon product URL — the stable key
@@ -1682,7 +1665,6 @@ const WORKER_URL = "https://ishtryemta-live.ishtryemta.workers.dev";
    every generated Noon affiliate link (custom product link + UAE/KSA homepages). */
 const NOON_UTM = "utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L";
 
-const SAVE_MIN_EGP = 100, SAVE_MIN_PCT = 3;   /* keep in sync with build.py saving_is_real */
 const fmt = n => Math.round(n).toLocaleString("en-US");
 /* TITLES CLAMP AT A WORD BOUNDARY (2026-12-21). The card headline used to be
    cut by CSS mid-word («...جيجا رام 256 + جيجا...»), which reads as broken
@@ -2172,13 +2154,9 @@ function buildCard(p, alerts){
       /* Amazon policy 2026-12-17: tracked button, no price, no badge. */
       '<div class="price-row amz-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn amz" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">شوف السعر على أمازون</a></span></div>'
     ).join("");
-    const saveLine = (() => {
-      if (sortedRows.length < 2) return "";
-      const lo = sortedRows[0].price, hiRow = sortedRows[sortedRows.length - 1], gap = hiRow.price - lo;
-      if (gap >= SAVE_MIN_EGP && lo > 0 && (gap / lo) * 100 >= SAVE_MIN_PCT)
-        return '<div class="save-line">وفّر ' + fmt(gap) + ' جنيه عن أغلى سعر (' + esc(hiRow.store) + ')</div>';
-      return '<div class="same-line">الفرق ' + fmt(gap) + ' جنيه بس بين أرخص وأغلى متجر — الأسعار قريبة، فاختار على التوصيل أو الضمان.</div>';
-    })();
+    const saveLine = sortedRows.length > 1
+      ? '<div class="save-line">وفّر ' + fmt(sortedRows[sortedRows.length - 1].price - sortedRows[0].price) + ' جنيه عن أغلى سعر (' + esc(sortedRows[sortedRows.length - 1].store) + ')</div>'
+      : "";
     card.innerHTML =
       imgHtml +
       '<div class="card-top"><span class="cat">' + esc(catLabel) + '</span>' +
@@ -4465,12 +4443,9 @@ def main():
             if diff == 0:
                 vs_note = "الاتنين بنفس أقل سعر معروض — افتح التاني وشوف مقارنة المتاجر بتاعته."
             else:
-                if not saving_is_real(diff, min(qlow, low_p)):
-                    vs_note = ("الاتنين في نفس حدود السعر — افتح التاني وشوف مقارنة المتاجر بتاعته.")
-                else:
-                    vs_note = (f"{'التاني' if close_label != 'البديل الأقرب' else 'البديل'} "
-                               f"{'أرخص' if qlow < low_p else 'أغلى'} بـ{fmt_price(diff)} جنيه "
-                               "— افتحه وشوف مقارنة المتاجر بتاعته.")
+                vs_note = (f"{'التاني' if close_label != 'البديل الأقرب' else 'البديل'} "
+                           f"{'أرخص' if qlow < low_p else 'أغلى'} بـ{fmt_price(diff)} جنيه "
+                           "— افتحه وشوف مقارنة المتاجر بتاعته.")
             vs_html = (
                 '<section class="vs"><h2>قارن قبل ما تدفع</h2><div class="vs-grid">'
                 '<div class="vs-card"><span class="vs-tag">اللي في الصفحة دي</span>'
