@@ -1323,6 +1323,107 @@ def gift_page(spec, pl, ctx):
 
 
 
+# ---- Customs explainer (2026-12-21, owner-approved). The rule comes from the
+# customs authority's own page; the price comes from our data; no duty rate is
+# printed anywhere, because the rate the press quotes is not in the tariff.
+CUSTOMS_SRC = "https://www.customs.gov.eg/Home/NewsDetail/161"
+CUSTOMS_SRC_AR = "مصلحة الجمارك المصرية — بيان ٢٠ يناير ٢٠٢٦"
+
+
+def _iphone_price(products):
+    """The local price we actually track for the iPhone 17 Pro Max, or None."""
+    best = None
+    for q in products:
+        name = q.get("name") or ""
+        # a 60-pound case carries the same words in its name; the phone's price
+        # has to come from the phones category, and not from an accessory.
+        if q.get("category") != "phones" or is_accessory(q):
+            continue
+        if "17" not in name or not ("برو ماكس" in name or "pro max" in name.lower()):
+            continue
+        if "آيفون" not in name and "ايفون" not in name:
+            continue
+        low = B.shown_lowest(q)
+        if low is None:
+            continue
+        if best is None or low < best[0]:
+            rows = B.shown_rows(q)
+            store = B.STORE_LABELS.get(min(rows, key=lambda r: r["price"])["store"], "")
+            best = (low, store, q)
+    return best
+
+
+def customs_page(pl, ctx):
+    url = B.SITE + "iphone-customs.html"
+    ip = _iphone_price(pl["_products"])
+    title = "ضريبة آيفون 17 برو ماكس — جمارك الموبايلات من الخارج 2026"
+    if len(title) + len(B.BRAND_SUFFIX) > 70:
+        title = "جمارك آيفون 17 برو ماكس القادم من الخارج 2026"
+    desc = ("اللي اتغير في جمارك الموبايلات القادمة مع الراكب من ٢١ يناير ٢٠٢٦، "
+            "ومين لسه معفي، وإزاي تدفع من تطبيق تليفوني — بمصدر رسمي.")
+    if len(desc) > 160:
+        desc = desc[:157].rsplit(" ", 1)[0] + "…"
+    body = [crumb([("جمارك الموبايلات", "")]),
+            "<h1>ضريبة آيفون 17 برو ماكس — جمارك الموبايلات القادمة من الخارج</h1>"]
+
+    lead = ["لو جاي من بره مصر ومعاك آيفون 17 برو ماكس أو أي موبايل جديد، القاعدة اتغيرت في يناير ٢٠٢٦."]
+    if ip:
+        low, store, q = ip
+        when = when_ar(B.product_latest_check(q))
+        lead.append(f"وسعره جوه مصر دلوقتي بيبدأ من <b>{money(low)} جنيه</b>"
+                    + (f" على {e(store)}" if store else "")
+                    + (f"، وآخر فحص للأسعار يوم {when}" if when else "") + ".")
+    body.append('<p class="lead">' + " ".join(lead) + "</p>")
+
+    body.append('<h2>اللي اتغير في ٢١ يناير ٢٠٢٦</h2>'
+                '<p class="lead">مصلحة الجمارك المصرية والجهاز القومي لتنظيم الاتصالات أعلنوا انتهاء '
+                'فترة الإعفاء الاستثنائي لجهاز هاتف محمول واحد بييجي مع الراكب، وده من الساعة ١٢ الظهر '
+                'يوم الأربعاء ٢١ يناير ٢٠٢٦. يعني الإعفاء التلقائي لموبايل المسافر خلص.</p>'
+                f'<p class="lead">المصدر الرسمي: <a href="{CUSTOMS_SRC}" rel="nofollow noopener" '
+                f'target="_blank">{CUSTOMS_SRC_AR}</a>.</p>')
+
+    body.append('<h2>مين لسه معفي</h2>'
+                '<p class="lead">حسب نفس البيان، أجهزة الهاتف الخاصة بالمصريين المقيمين في الخارج '
+                'والسائحين لسه معفية لمدة ٩٠ يوم. الإعفاء ده بيتعلق بإقامتك، مش بنوع الجهاز.</p>')
+
+    body.append('<h2>إزاي تدفع</h2>'
+                '<p class="lead">الضرائب والرسوم على الأجهزة الواردة من الخارج بتتسدد من خلال تطبيق '
+                '«تليفوني» التابع للجهاز القومي لتنظيم الاتصالات، وده اللي بيذكر في بيان المصلحة.</p>')
+
+    body.append('<h2>الضريبة كام بالظبط؟</h2>'
+                '<p class="lead">الرقم بيتحدد على قيمة الجهاز وقت التطبيق، ومفيش نسبة ثابتة نقدر نأكدها '
+                'من مصدر رسمي منشور، فمش بنكتب رقم من عندنا. التأكيد النهائي من تطبيق تليفوني أو من '
+                'مصلحة الجمارك نفسها.</p>')
+
+    if ip:
+        low, store, q = ip
+        fam = pl["fam_by_key"].get(B.model_key(q))
+        href = f"/price/{fam['slug']}.html" if fam else f"/products/{q['id']}.html"
+        body.append('<h2>سعر آيفون 17 برو ماكس جوه مصر</h2>'
+                    f'<p class="lead">أرخص سعر متتبَّع عندنا <b>{money(low)} جنيه</b>'
+                    + (f" على {e(store)}" if store else "")
+                    + f'. <a href="{href}">شوف كل النسخ والمتاجر</a>.</p>')
+
+    body.append('<ul class="also">'
+                '<li><a href="/cheapest/phones.html">أرخص الموبايلات في مصر</a></li>'
+                '<li><a href="/offers/index.html">عروض المتاجر</a></li></ul>')
+
+    ld = {"@context": "https://schema.org", "@type": "Article",
+          "headline": "ضريبة آيفون 17 برو ماكس — جمارك الموبايلات القادمة من الخارج",
+          "datePublished": "2026-12-21", "dateModified": "2026-12-21",
+          "inLanguage": "ar",
+          "mainEntityOfPage": url,
+          "publisher": {"@type": "Organization", "name": "اشتري إمتى",
+                        "alternateName": "اشتري امتى", "url": B.SITE},
+          "citation": {"@type": "CreativeWork", "name": CUSTOMS_SRC_AR, "url": CUSTOMS_SRC}}
+    ld_crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": B.SITE},
+                    {"@type": "ListItem", "position": 2, "name": "جمارك الموبايلات", "item": url}]}
+    page = shell(title, desc, url, [ld, ld_crumb], "\n".join(body), ctx)
+    return page, (url, pl["updated"], "monthly", "0.7")
+
+
 def cheapest_index(pl, ctx):
     url = B.SITE + "cheapest.html"
     label = pl["cat_label"]
@@ -1492,6 +1593,10 @@ def render(pl, ctx):
         keep.add(g["slug"])
         rows.append(row)
     _clean(gift_dir, keep)
+
+    page, row = customs_page(pl, ctx)
+    _write(os.path.join(HERE, "iphone-customs.html"), page)
+    rows.append(row)
 
     page, row = drops_page(pl, ctx)
     _write(os.path.join(HERE, "drops.html"), page)
