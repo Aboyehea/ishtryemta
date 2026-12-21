@@ -1070,8 +1070,11 @@ def drop_pct_for(pid, current_low, history):
     holds six November points against thousands of December ones, so 844 of 845
     products scored 0 and the «أكبر نزول في السعر» sort came out empty. The
     baseline is now the earliest recorded point whatever its month."""
+    # OWNER RULE 2026-12-22: a baseline must come from a store we still track.
+    GONE = {"raneen", "sharafdg", "carrefour"}
     entries = sorted((e for e in (history.get(pid) or [])
-                      if isinstance(e.get("date"), str)),
+                      if isinstance(e.get("date"), str)
+                      and (e.get("store") or "") not in GONE),
                      key=lambda e: e["date"])
     if not entries or current_low is None:
         return 0

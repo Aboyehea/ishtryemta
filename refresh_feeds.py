@@ -172,7 +172,7 @@ def main():
         last_valid = bool(hist and isinstance(hist[-1], dict)
                           and cp.usable_price(hist[-1].get("lowest")))
         if not last_valid or hist[-1]["lowest"] != cur:
-            hist.append({"date": today, "lowest": cur})
+            hist.append({"date": today, "lowest": cur, "store": store})
             report["history_points"] += 1
 
     if not args.dry_run:

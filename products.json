@@ -488,8 +488,8 @@
     }
    ],
    "spec": "نصف أمان + مروحة • ستانلس ستيل",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 10,449 لـ 11,999 — استنى نزول",
+   "verdict": null,
+   "verdict_reason": "",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
@@ -779,8 +779,8 @@
     }
    ],
    "spec": "ميكانيكي • 1500 وات • أبيض",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 4,241.35 لـ 4,699 جنيه على نون — استنى نزول",
+   "verdict": null,
+   "verdict_reason": "",
    "stores_priced": 2,
    "stores_tracked": 2,
    "compare": true
@@ -1014,8 +1014,8 @@
     }
    ],
    "spec": "كوارتز • حزام جلد بني • ميناء ذهبي • كيس 38 مم • مقاومة للماء",
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 1,919 لـ 2,065 — استنى نزول",
+   "verdict": null,
+   "verdict_reason": "",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
@@ -3062,8 +3062,8 @@
     }
    ],
    "spec": "600 وات • سرعتان • كوب 600 مل • شفرات ستانلس • نظام EasyTwist • أبيض وأزرق",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 2,269 لـ 2,190 جنيه — وفّرت 79 جنيه",
+   "verdict": null,
+   "verdict_reason": "",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
@@ -3244,8 +3244,8 @@
     }
    ],
    "spec": "RUBIS PRO 50 V EG • 50 لتر • تيتانيوم • عنصر نحاس • 1500 وات • أبيض",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 3,998.95 لـ 3,949 — وفّرت 49.95 جنيه",
+   "verdict": null,
+   "verdict_reason": "",
    "stores_priced": 2,
    "stores_tracked": 2,
    "compare": true
@@ -3334,8 +3334,8 @@
     }
    ],
    "spec": "50 لتر • 1500 وات • عزل بولي يوريثان • ترمومتر تناظري • أمان مزدوج • أبيض",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 3,540 لـ 3,299 — وفّرت 241 جنيه",
+   "verdict": null,
+   "verdict_reason": "",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
@@ -5222,8 +5222,8 @@
     }
    ],
    "spec": "ديجيتال • بطارية 7 سنوات • مقاومة للماء 50 متر • 44.4 مم",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 2,150 لـ 1,472 — وفّرت 678 جنيه",
+   "verdict": null,
+   "verdict_reason": "",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
@@ -6016,8 +6016,8 @@
     }
    ],
    "spec": "16 بوصة • 75 وات • 3 سرعات • 6 ريش • تدفق 100 م³/دقيقة • تذبذب تلقائي • أسود",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 2,199 لـ 2,085 — وفّرت 114 جنيه",
+   "verdict": null,
+   "verdict_reason": "",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false

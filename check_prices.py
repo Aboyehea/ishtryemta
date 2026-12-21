@@ -233,12 +233,29 @@ def sanitize_old_prices(data):
     return removed
 
 
+# OWNER RULE 2026-12-22: a price history only counts if it is a store we still
+# track. When a store leaves the catalogue its points stop being a baseline, so
+# a page never prints a rise or a drop against a price from a store we no longer
+# list. Points written before this rule carry no store and stay usable.
+GONE_STORES = {"raneen", "sharafdg", "carrefour"}
+
+
+def history_point_counts(row):
+    if not isinstance(row, dict):
+        return False
+    st = row.get("store")
+    if st and st in GONE_STORES:
+        return False
+    return usable_price(row.get("lowest"))
+
+
 def latest_history_low(history_rows):
-    """Return the newest usable historical low, skipping malformed entries."""
+    """Return the newest usable historical low, skipping malformed entries and
+    any point recorded at a store we no longer track."""
     if not isinstance(history_rows, list):
         return None
     for row in reversed(history_rows):
-        if isinstance(row, dict) and usable_price(row.get("lowest")):
+        if history_point_counts(row):
             return row["lowest"]
     return None
 
