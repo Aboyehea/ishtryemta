@@ -540,7 +540,7 @@ def product_seo_desc(p, low, low_store_label):
     if len(spec) < 12 or spec.lower() in (p.get("name") or "").lower():
         spec = ""  # a spec that just repeats the model adds nothing
     latest = product_latest_check(p)
-    checked = (f"آخر فحص {latest.day} {AR_MONTHS[f'{latest.month:02d}']}."
+    checked = (f"آخر تحديث {latest.day} {AR_MONTHS[f'{latest.month:02d}']}."
                if latest else "")
     if low is not None:
         on = f" على {low_store_label}" if low_store_label else ""
@@ -590,7 +590,7 @@ def product_intro(p, low, low_store_label, drop, cat_txt):
         if when:
             today = [
                 f"أرخص سعر ليه النهارده {fmt_price(low)} جنيه{on}، وآخر تحديث للسعر يوم {when}.",
-                f"النهارده أرخص سعر ليه {fmt_price(low)} جنيه{on}، والسعر ده من آخر فحص يوم {when}.",
+                f"النهارده أرخص سعر ليه {fmt_price(low)} جنيه{on}، والسعر ده من آخر تحديث يوم {when}.",
             ]
         parts.append(_pick(p["id"] + "p", today))
 
@@ -4277,7 +4277,7 @@ def main():
         # from a price we actually verified (low) and its real check date.
         if low is not None:
             latest = product_latest_check(p)
-            when = ("آخر فحص للسعر يوم "
+            when = ("آخر تحديث للسعر يوم "
                     f"{latest.day} {AR_MONTHS[f'{latest.month:02d}']} {latest.year}."
                     if latest else "وقت آخر فحص للسعر غير معروف.")
             on_store = f" على {html.escape(low_store_label)}" if low_store_label else ""
@@ -4581,17 +4581,16 @@ def main():
         if len(ctitle) > 60:
             ctitle = f"أسعار {hlabel} في مصر — {len(plist)} منتج"
         latest = max((c for c in (product_latest_check(q) for q in plist) if c), default=None)
-        when = (f"آخر فحص للأسعار يوم {latest.day} {AR_MONTHS[f'{latest.month:02d}']} {latest.year}."
+        when = (f"آخر تحديث للأسعار يوم {latest.day} {AR_MONTHS[f'{latest.month:02d}']} {latest.year}."
                 if latest else "")
         if cheapest:
             cdesc = (f"أسعار {hlabel} في مصر: {len(plist)} منتج، وأرخصهم "
                      f"{short_name(cheapest[1])} بـ{cheapest[0]:,} جنيه. {when} قارن قبل ما تدفع.")
         else:
-            cdesc = (f"أسعار {hlabel} في مصر: {len(plist)} منتج بنقارن سعرهم من المتاجر "
-                     f"اللي بنتابعها. {when}")
+            cdesc = (f"أسعار {hlabel} في مصر: {len(plist)} منتج بنقارن سعرهم في أكتر من متجر. {when}")
         if len(cdesc) > 160:
             cdesc = cdesc[:157].rsplit(" ", 1)[0] + "…"
-        intro = (f"دي كل {hlabel} اللي بنتابع أسعارهم في مصر: {len(plist)} منتج، ولكل واحد "
+        intro = (f"دي كل {hlabel} اللي عندنا أسعارها في مصر: {len(plist)} منتج، ولكل واحد "
                  f"أرخص سعر من متجر بنشتغل معاه. {when}")
         if cheapest:
             cq = cheapest[1]
