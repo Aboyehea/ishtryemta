@@ -426,6 +426,15 @@ def is_tracked(r):
         return "utm_medium=AFF5ba6fa48ec76" in aff
     if s_ == "aliexpress":
         return aff.startswith("https://rzekl.com/")
+    # The three Admitad fashion feeds (2026-12-21): each campaign has its own
+    # network short domain, and these rows are tracked-only - the same test
+    # build.py uses, so the refresh and the page agree on what a tracked price is.
+    if s_ == "stylewe":
+        return aff.startswith("https://codeaven.com/")
+    if s_ == "justfashionnow":
+        return aff.startswith("https://rzekl.com/")
+    if s_ == "noracora":
+        return aff.startswith("https://qwpeg.com/")
     return False  # raneen/sharafdg/carrefour: info-only, never the lowest
 
 def lowest_fresh(p):

@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-21",
+ "feed_dir": "/tmp",
+ "dry_run": false,
+ "stores": {
+  "stylewe": {
+   "feed_rows": 1569,
+   "rows": 114,
+   "changed": 0
+  },
+  "justfashionnow": {
+   "feed_rows": 9570,
+   "rows": 113,
+   "changed": 0
+  },
+  "noracora": {
+   "feed_rows": 11934,
+   "rows": 115,
+   "changed": 0
+  }
+ },
+ "moves": [],
+ "history_points": 342,
+ "verdict_changes": 0,
+ "missing_from_feed": [],
+ "no_rate": []
+}
