@@ -476,7 +476,27 @@ tr.clickable:hover{background:#f4f8ff}
     Promise.all([fetch("/store_commissions.json", { cache: "no-cache" }).then(function (r) { return r.json(); }), pData])
       .then(function (res) {
         var reg = (res[0] && res[0].stores) || [];
-        var products = (res[1] && res[1].products) || [];
+        var allProducts = (res[1] && res[1].products) || [];
+        /* Count what a visitor actually sees. build.py publishes a product only
+           when it has a real price from a store we can link to; five rows in
+           products.json are held back for having no tracked buy link, and the
+           headline must be the number the visitor gets, not the file's length. */
+        function isLiveProduct(p) {
+          var rows = p.retailers || [];
+          for (var i = 0; i < rows.length; i++) {
+            var r = rows[i];
+            if (r.store === "amazon") {
+              if (r.url && (r.affiliate_url || "").indexOf("tag=ishtryemta-21") >= 0) return true;
+              continue;
+            }
+            if (r.broken || r.unavailable) continue;
+            if (typeof r.price !== "number" || r.price <= 0) continue;
+            if (r.url || r.affiliate_url) return true;
+          }
+          return false;
+        }
+        var products = allProducts.filter(isLiveProduct);
+        var hidden = allProducts.length - products.length;
         var counts = {}, byCat = {};
         products.forEach(function (p) {
           (p.retailers || []).forEach(function (r) {
@@ -493,7 +513,8 @@ tr.clickable:hover{background:#f4f8ff}
           if (!known[k]) reg.push({ key: k, name: k, platform: "—", status: "unknown", status_label: "مش معروف", rate: { kind: "unknown" } });
         });
         var totalRows = Object.keys(counts).reduce(function (a, k) { return a + counts[k]; }, 0);
-        var html = '<p class="muted">' + reg.length + ' متجر · ' + products.length + ' منتج · ' + totalRows + ' صف سعر</p>';
+        var html = '<p class="muted">' + reg.length + ' متجر · ' + products.length + ' منتج · ' + totalRows + ' صف سعر' +
+          (hidden ? ' — وفي ' + hidden + ' منتج مخفي مش ظاهر للزوار (مفيش له لينك شراء متتبّع)' : '') + '</p>';
         html += '<div class="table-wrap"><table><thead><tr><th>المتجر</th><th>المنصة</th><th>الحالة</th><th>منتجات</th></tr></thead><tbody>';
         reg.forEach(function (st) {
           var n = counts[st.key] || 0;
