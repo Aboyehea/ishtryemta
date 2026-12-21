@@ -642,5 +642,47 @@
   "price": 24499,
   "read_at": "2026-12-21T08:37:00+02:00",
   "url": "https://www.noon.com/egypt-en/galaxy-a37-dual-sim-awesome-graygreen-8gb-ram-256gb-5g-middle-east-version/N70320354V/p/?o=e3918ca04abf060e"
+ },
+ {
+  "productId": "xiaomi-redmi-17-5g-6gb-256gb-black",
+  "store": "noon",
+  "price": 14999,
+  "read_at": "2026-12-21T08:47:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-black-middle-east-version/N70437687V/p/?o=ac9190e4b6f14cec"
+ },
+ {
+  "productId": "samsung-galaxy-a08-4g-6gb-128gb-silver",
+  "store": "noon",
+  "price": 12425.57,
+  "read_at": "2026-12-21T08:48:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-a08-dual-sim-silver-6gb-ram-128gb-4g-middle-east-version/N70438870V/p/?o=c8b039f5b27dd60d"
+ },
+ {
+  "productId": "samsung-galaxy-s26-ultra-5g-12gb-512gb-black",
+  "store": "jumia",
+  "price": 79999,
+  "read_at": "2026-12-21T08:49:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/samsung-s26-ultra-12gb-512gb-black-5g-dual-sim-134237295.html"
+ },
+ {
+  "productId": "samsung-galaxy-s26-ultra-5g-12gb-512gb-black",
+  "store": "noon",
+  "price": 79990,
+  "read_at": "2026-12-21T08:49:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-s26-ultra-dual-sim-black-12gb-ram-512gb-5g-middle-east-version/N70283859V/p/?o=db68190f929f1a0b"
+ },
+ {
+  "productId": "honor-600-lite-5g-8gb-128gb-desert-gold",
+  "store": "jumia",
+  "price": 21190,
+  "read_at": "2026-12-21T08:50:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/600-lite-dual-sim-5g-8gb-128gb-desert-gold-honor-mpg3974937.html"
+ },
+ {
+  "productId": "honor-600-5g-8gb-256gb-golden-white",
+  "store": "noon",
+  "price": 29450,
+  "read_at": "2026-12-21T08:50:00+02:00",
+  "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-golden-white-middle-east-version/N70350059V/p/?o=b5c16478dc80f73e"
  }
 ]
