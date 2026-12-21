@@ -432,5 +432,19 @@
   "price": 219,
   "read_at": "2026-12-21T06:57:00+02:00",
   "url": "https://www.jumia.com.eg/favelin-miracle-revive-hijab-essentials-shampoo-300-ml-134784237.html"
+ },
+ {
+  "productId": "favelin-miracle-revive-co-wash-300ml",
+  "store": "noon",
+  "price": 309,
+  "read_at": "2026-12-21T07:08:00+02:00",
+  "url": "https://www.noon.com/egypt-en/favelin-miracle-revive-co-wash-300ml/ZA6FD00474B54FC8C13CAZ/p/"
+ },
+ {
+  "productId": "tecno-spark-go-3-4g-4gb-64gb-black",
+  "store": "noon",
+  "price": 6999,
+  "read_at": "2026-12-21T07:08:00+02:00",
+  "url": "https://www.noon.com/egypt-en/spark-go-3-dual-sim-ink-black-4gb-ram-64gb-4g-middle-east-version/N70372335V/p/?o=d6a60a15ac89c0bb"
  }
 ]
