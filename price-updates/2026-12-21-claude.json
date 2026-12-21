@@ -901,5 +901,19 @@
   "price": 72699,
   "read_at": "2026-12-21T09:35:00+02:00",
   "url": "https://www.noon.com/egypt-en/galaxy-s26-ultra-dual-sim-white-12gb-ram-256gb-5g-middle-east-version/N70283857V/p/?o=cee26c731e93ac3e"
+ },
+ {
+  "productId": "honor-x9e-pro-5g-8gb-256gb-deep-purple",
+  "store": "noon",
+  "price": 25999,
+  "read_at": "2026-12-21T09:44:00+02:00",
+  "url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8-gb-ram-256gb-deep-purple-middle-east-version/N70861360V/p/?o=c63c1f3f8b1fb3b0"
+ },
+ {
+  "productId": "honor-x9e-pro-5g-8gb-256gb-reddish-brown",
+  "store": "noon",
+  "price": 26000,
+  "read_at": "2026-12-21T09:44:00+02:00",
+  "url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8-gb-ram-256gb-reddish-brown-middle-east-version/N70861362V/p/?o=d3a721d51177dcbb"
  }
 ]
