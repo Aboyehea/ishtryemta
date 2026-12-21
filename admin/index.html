@@ -184,6 +184,7 @@ tr.clickable:hover{background:#f4f8ff}
       <button role="tab" aria-selected="true" data-tab="overview">نظرة عامة</button>
       <button role="tab" aria-selected="false" data-tab="traffic">الزيارات</button>
       <button role="tab" aria-selected="false" data-tab="products">المنتجات</button>
+      <button role="tab" aria-selected="false" data-tab="stores">المتاجر</button>
       <button role="tab" aria-selected="false" data-tab="partners">الشركاء</button>
       <button role="tab" aria-selected="false" data-tab="seo">السيو</button>
       <button role="tab" aria-selected="false" data-tab="app">التطبيق</button>
@@ -245,6 +246,11 @@ tr.clickable:hover{background:#f4f8ff}
       </section>
 
       <!-- PARTNERS -->
+      <section class="panel" id="panel-stores">
+        <h2>المتاجر</h2>
+        <p class="muted" id="stores-note">كل متجر مشترك فيه، وحالته، وعدد منتجاته من الكتالوج نفسه. اضغط على متجر يفتح تفصيل الأقسام.</p>
+        <div id="stores-body"><p class="muted">بيحمّل…</p></div>
+      </section>
       <section class="panel" id="panel-partners">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
           <h2 class="section-title" style="margin:0">الشركاء</h2>
@@ -372,6 +378,7 @@ tr.clickable:hover{background:#f4f8ff}
       p.classList.toggle("active", p.id === "panel-" + name);
     });
     if (name === "partners") renderPartners();
+    if (name === "stores") renderStores();
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
   Array.prototype.forEach.call(tabs, function (b) {
@@ -429,8 +436,101 @@ tr.clickable:hover{background:#f4f8ff}
       state.products = data;
       renderProducts();
       renderRefreshState();
+      if (document.getElementById("panel-stores").classList.contains("active")) renderStores();
       if (state.data) renderOverview();
     });
+  }
+
+  /* ---------------- stores (المتاجر) ----------------
+     Owner request 2026-12-21. Every store we are subscribed to, its real state,
+     and how many catalogue products come from it. Clicking a store opens a table
+     of category / commission / product count. Commission is only ever shown from
+     a source we actually have: a flat rate says it is flat, a category rate shows
+     per category, and anything unverified says «غير محدد» - a dashboard that
+     invents a commission number is worse than one with gaps. Counts are counted
+     from products.json, never estimated. */
+  var STORE_CAT_AR = {
+    phones: "الموبايلات", big: "الأجهزة الكبيرة", kitchen: "أجهزة المطبخ", heaters: "السخانات",
+    screens: "الشاشات", laptops: "اللابتوبات", audio: "السماعات", gaming: "أجهزة الألعاب",
+    "fashion-men": "ملابس رجالي", "fashion-women": "ملابس حريمي", shoes: "أحذية", bags: "شنط",
+    watches: "ساعات", beauty: "تجميل وعناية", perfumes: "عطور", home: "البيت والديكور",
+    baby: "الأطفال", sports: "رياضة", tools: "عدد وأدوات", car: "السيارات", "power-banks": "باور بانك"
+  };
+  var storesOpen = null;
+
+  function storeRateText(rate, cat) {
+    if (!rate || rate.kind === "unknown") return '<span class="muted">غير محدد</span>';
+    if (rate.kind === "flat") return (rate.value === 0 ? "0%" : rate.value + "%") + ' <span class="muted">(نسبة واحدة)</span>';
+    if (rate.kind === "category") {
+      var v = rate.categories && rate.categories[cat];
+      return (v === undefined || v === null) ? '<span class="muted">غير محدد</span>' : v + "%";
+    }
+    return '<span class="muted">غير محدد</span>';
+  }
+
+  function renderStores() {
+    var box = document.getElementById("stores-body");
+    if (!box) return;
+    var pData = state.products ? Promise.resolve(state.products)
+      : fetch("/products.json", { cache: "no-cache" }).then(function (r) { return r.json(); });
+    Promise.all([fetch("/store_commissions.json", { cache: "no-cache" }).then(function (r) { return r.json(); }), pData])
+      .then(function (res) {
+        var reg = (res[0] && res[0].stores) || [];
+        var products = (res[1] && res[1].products) || [];
+        var counts = {}, byCat = {};
+        products.forEach(function (p) {
+          (p.retailers || []).forEach(function (r) {
+            var st = r.store;
+            if (!st) return;
+            counts[st] = (counts[st] || 0) + 1;
+            byCat[st] = byCat[st] || {};
+            byCat[st][p.category] = (byCat[st][p.category] || 0) + 1;
+          });
+        });
+        var known = {};
+        reg.forEach(function (st) { known[st.key] = true; });
+        Object.keys(counts).forEach(function (k) {
+          if (!known[k]) reg.push({ key: k, name: k, platform: "—", status: "unknown", status_label: "مش معروف", rate: { kind: "unknown" } });
+        });
+        var totalRows = Object.keys(counts).reduce(function (a, k) { return a + counts[k]; }, 0);
+        var html = '<p class="muted">' + reg.length + ' متجر · ' + products.length + ' منتج · ' + totalRows + ' صف سعر</p>';
+        html += '<div class="table-wrap"><table><thead><tr><th>المتجر</th><th>المنصة</th><th>الحالة</th><th>منتجات</th></tr></thead><tbody>';
+        reg.forEach(function (st) {
+          var n = counts[st.key] || 0;
+          var open = storesOpen === st.key;
+          html += '<tr data-store="' + st.key + '" style="cursor:pointer">' +
+            '<td><b>' + st.name + '</b>' + (open ? " ▾" : " ▸") + '</td>' +
+            '<td class="muted">' + st.platform + '</td>' +
+            '<td>' + st.status_label + '</td>' +
+            '<td>' + nf(n) + '</td></tr>';
+          if (open) {
+            var cats = byCat[st.key] || {};
+            var rows = Object.keys(cats).sort(function (a, b) { return cats[b] - cats[a]; });
+            html += '<tr><td colspan="4"><div class="table-wrap"><table><thead><tr><th>القسم</th><th>العمولة</th><th>منتجات</th></tr></thead><tbody>';
+            if (!rows.length) {
+              html += '<tr><td colspan="3" class="muted">مفيش منتجات من المتجر ده في الكتالوج لسه.</td></tr>';
+            } else {
+              rows.forEach(function (c) {
+                html += '<tr><td>' + (STORE_CAT_AR[c] || c) + '</td><td>' + storeRateText(st.rate, c) + '</td><td>' + nf(cats[c]) + '</td></tr>';
+              });
+            }
+            html += '</tbody></table></div>';
+            if (st.rate && st.rate.note) html += '<p class="muted">' + st.rate.note + '</p>';
+            html += '</td></tr>';
+          }
+        });
+        html += '</tbody></table></div>';
+        html += '<p class="muted">العمولة بتظهر بس لما نكون عارفينها من مصدر. «غير محدد» معناها إننا مش متأكدين — مش صفر.</p>';
+        box.innerHTML = html;
+        Array.prototype.forEach.call(box.querySelectorAll("tr[data-store]"), function (tr) {
+          tr.addEventListener("click", function () {
+            var k = tr.getAttribute("data-store");
+            storesOpen = (storesOpen === k) ? null : k;
+            renderStores();
+          });
+        });
+      })
+      .catch(function () { box.innerHTML = '<p class="muted">تعذر تحميل بيانات المتاجر.</p>'; });
   }
 
   /* ---------------- overview ---------------- */
