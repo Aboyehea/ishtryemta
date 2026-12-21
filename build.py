@@ -586,10 +586,10 @@ def product_intro(p, low, low_store_label, drop, cat_txt):
 
     if low is not None:
         on = f" على {html.escape(low_store_label)}" if low_store_label else ""
-        today = [f"أرخص سعر متتبَّع عندنا النهارده {fmt_price(low)} جنيه{on}."]
+        today = [f"أرخص سعر ليه النهارده {fmt_price(low)} جنيه{on}."]
         if when:
             today = [
-                f"أرخص سعر متتبَّع عندنا النهارده {fmt_price(low)} جنيه{on}، وآخر فحص للسعر يوم {when}.",
+                f"أرخص سعر ليه النهارده {fmt_price(low)} جنيه{on}، وآخر تحديث للسعر يوم {when}.",
                 f"النهارده أرخص سعر ليه {fmt_price(low)} جنيه{on}، والسعر ده من آخر فحص يوم {when}.",
             ]
         parts.append(_pick(p["id"] + "p", today))
@@ -617,24 +617,24 @@ def product_intro(p, low, low_store_label, drop, cat_txt):
     if len(prices) >= 2:
         diff = int(round(prices[-1] - prices[0]))
         parts.append(_pick(p["id"] + "c", [
-            f"بينه وبين أغلى متجر عندنا فرق {diff:,} جنيه، و{len(prices)} متاجر عندها سعر متتبَّع للمنتج ده.",
+            f"بينه وبين أغلى متجر فرق {diff:,} جنيه، و{len(prices)} متاجر عندها سعر للمنتج ده.",
             f"أغلى متجر بيبيعه بـ{fmt_price(prices[-1])} جنيه، يعني فرق {diff:,} جنيه عن أرخص واحد.",
         ]))
     elif len(prices) == 1:
-        parts.append("المتجر ده هو الوحيد اللي عندنا منه سعر متتبَّع دلوقتي، فقارن بنفسك قبل ما تدفع.")
+        parts.append("المنتج ده متاح في متجر واحد دلوقتي. بص على الشحن قبل ما تقرر.")
 
     if drop:
-        parts.append(f"سعره نزل {drop:g}% عن أول سعر سجّلناه للمنتج ده.")
+        parts.append(f"سعره نزل {drop:g}% عن أول سعر شفناه للمنتج ده.")
 
     # Three states (2026-12-19): buy, wait, and no verdict at all. A product we
     # carry a price for but cannot recommend - its only price sits at a store
     # that earns nothing - must not be dressed up as «استنى».
     if p.get("verdict") in ("buy", "wait"):
         verdict_txt = "اشتري دلوقتي" if p["verdict"] == "buy" else "استنى"
-        parts.append(f"حكمنا: {verdict_txt} — {html.escape(p['verdict_reason'].rstrip('.'))}.")
+        parts.append(f"الخلاصة: {verdict_txt} — {html.escape(p['verdict_reason'].rstrip('.'))}.")
     else:
         note = null_verdict_note(p).rstrip(".")
-        parts.append(html.escape(note) + "." if note else "المنتج ده لسه من غير حكم.")
+        parts.append(html.escape(note) + "." if note else "شوف السعر فوق وقارن قبل ما تشتري.")
 
     return ('<h2 class="ask">سعر ' + html.escape(short_name(p)) + ' في مصر</h2>'
             '<p class="answer">' + " ".join(parts) + '</p>')
@@ -1044,12 +1044,12 @@ def null_verdict_note(p):
         # wired (2026-12-19).
         cheapest = min(tracked, key=lambda r: r["price"])
         label = STORE_LABELS.get(cheapest["store"], cheapest["store"])
-        return (f"سعر {label} هو السعر المتتبّع اللي عندنا حاليًا. "
-                f"لسه مفيش سجل كفاية نحكم منه على السعر.")
+        return (f"سعر {label} النهارده. "
+                f"ملقيناهوش في متجر تاني، فبص على الشحن قبل ما تقرر.")
     if rows:
         cheapest = min(rows, key=lambda r: r["price"])
         label = STORE_LABELS.get(cheapest["store"], cheapest["store"])
-        return f"السعر من {label}، لسه من غير لينك متتبّع"
+        return f"السعر من {label}"
     return (p.get("verdict_reason") or "").strip()
 
 
@@ -4337,7 +4337,7 @@ def main():
             verdict = f'<div class="verdict wait"><b>استنى شوية</b><span class="why">{html.escape(p["verdict_reason"])}</span></div>'
         else:
             # No verdict: say why, in the same place, with no buy or wait label.
-            note = null_verdict_note(p) or "لسه مفيش سعر متتبّع للمنتج ده"
+            note = null_verdict_note(p) or "مفيش سعر للمنتج ده دلوقتي"
             verdict = f'<div class="verdict note"><span class="why">{html.escape(note)}</span></div>'
 
         # Related products (2026-12-19 internal linking; reworked 2026-12-20):
@@ -4424,7 +4424,7 @@ def main():
                 return '<span class="verdict-badge buy">✓ اشتري</span>'
             if v == "wait":
                 return '<span class="verdict-badge wait">استنى</span>'
-            return '<span class="verdict-badge none">لسه من غير حكم</span>'
+            return '<span class="verdict-badge none">قارن بنفسك</span>'
 
         vs_html = ""
         if ranked and low_p is not None:
@@ -4546,7 +4546,7 @@ def main():
         if len(cdesc) > 160:
             cdesc = cdesc[:157].rsplit(" ", 1)[0] + "…"
         intro = (f"دي كل {hlabel} اللي بنتابع أسعارهم في مصر: {len(plist)} منتج، ولكل واحد "
-                 f"أرخص سعر متتبَّع من متجر بنشتغل معاه. {when}")
+                 f"أرخص سعر من متجر بنشتغل معاه. {when}")
         if cheapest:
             cq = cheapest[1]
             cstore = ""
