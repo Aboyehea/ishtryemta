@@ -24928,7 +24928,7 @@
    "name": "بنطلون جينز باجي رجالي ديفاكتو، أزرق فاتح",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/Z0Jmf0g",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": 3006,
@@ -24937,12 +24937,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/defacto-baggy-fit-regular-waist-wide-leg-five-pocket-jeans-135305729.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "رجل واسعة وخمس جيوب، موديل I9312AX.NM39",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,369 جنيه"
   },
   {
    "category": "fashion-men",
@@ -24953,7 +24954,7 @@
    "name": "بنطلون جينز رجالي إل سي وايكيكي 779، أسود",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/BACHwfV",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "price": 1319,
@@ -24961,12 +24962,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lc-waikiki-779-regular-fit-mens-jeans-134834478.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "قصة عادية، موديل S6CT28Z8-326",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,319 جنيه"
   },
   {
    "category": "fashion-men",
@@ -25002,7 +25004,7 @@
    "name": "بنطلون جينز رجالي إل سي وايكيكي 700 مستقيم",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/n1uvYpf",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "price": 1319,
@@ -25010,12 +25012,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lc-waikiki-700-straight-mens-jeans-134838211.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "دينم رمادي فحمي، موديل S6KS29Z8-M0U",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,319 جنيه"
   },
   {
    "category": "fashion-men",
@@ -25099,7 +25102,7 @@
    "name": "بلوفر تريكو رجالي ديفاكتو أوفر سايز",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/NyHa4v6",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "price": 1299,
@@ -25107,12 +25110,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/defacto-oversize-fit-crew-neck-knitwear-pullover-135484153.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "ياقة دائرية، قصة واسعة",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,299 جنيه"
   },
   {
    "category": "fashion-men",
@@ -25675,7 +25679,7 @@
    "name": "بنطلون جينز كولوت حريمي ديفاكتو",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/t39ir6K",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": null,
@@ -25684,12 +25688,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/defacto-high-waist-wide-leg-culotte-jeans-135340302.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "وسط عالي وقصة واسعة",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,299 جنيه"
   },
   {
    "category": "fashion-women",
@@ -25700,7 +25705,7 @@
    "name": "بنطلون جينز باجي حريمي إل سي وايكيكي، أسود",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/3ALTg1b",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": null,
@@ -25709,12 +25714,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lc-waikiki-baggy-fit-womens-jeans-135273330.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "قصة فضفاضة، موديل W5MS62Z8-327",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,299 جنيه"
   },
   {
    "category": "fashion-women",
@@ -25825,7 +25831,7 @@
    "name": "بلوزة حريمي إسلا برقبة عالية",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/eGGmNd3",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": null,
@@ -25834,12 +25840,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/esla-womens-turtleneck-camel-long-sleeves-top-135534332.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "أكمام طويلة",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,350 جنيه"
   },
   {
    "category": "fashion-women",
@@ -26301,7 +26308,7 @@
    "name": "بوت كاحل رجالي جلد طبيعي",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/M6HDrI1",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": null,
@@ -26310,12 +26317,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/generic-genuine-leather-lace-up-ankle-boot-130163446.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "خامة الجلد بحسب وصف المتجر",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,200 جنيه"
   },
   {
    "category": "shoes",
@@ -26463,7 +26471,7 @@
    "name": "بوت حريمي لايف ستيلاش R-9، أسود",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/UOsDH8q",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": null,
@@ -26472,12 +26480,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/life-stylish-womens-block-heel-ankle-boots-leather-and-suede-with-dual-side-zippers-r-9-black-49297991.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "كعب عريض وسوستتان جانبيتان",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,150 جنيه"
   },
   {
    "category": "shoes",
@@ -26488,7 +26497,7 @@
    "name": "بوت كاحل حريمي لايف ستيلاش E-131، أسود",
    "retailers": [
     {
-     "affiliate_url": null,
+     "affiliate_url": "https://jmia.io/ZJRlbV8",
      "in_stock": true,
      "last_checked": "2026-12-19",
      "old_price": null,
@@ -26497,12 +26506,13 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/life-stylish-ankle-boot-leather-heel-elastic-on-the-side-e-131-black-135572054.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": false
     }
    ],
    "spec": "كعب وجانب مطاطي، موديل E-131",
-   "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 1,334 جنيه"
   },
   {
    "category": "shoes",
