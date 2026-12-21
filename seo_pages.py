@@ -158,7 +158,7 @@ def plan(products, history, cat_label, updated):
         if len(priced) < 2:
             continue
         g = sorted(priced, key=lambda q: (B.shown_lowest(q), q["id"]))
-        brand = B.brand_of(g[0]["name"]) or ""
+        brand = B.product_brand(g[0]["name"], g[0]["id"]) or ""
         sl = key_slug[key]
         lows = [B.shown_lowest(q) for q in g]
         families.append({
@@ -643,6 +643,7 @@ def family_page(f, pl, ctx):
 
     ld_product = {"@context": "https://schema.org", "@type": "Product",
                   "name": f["short"],
+                  "sku": B.sku_of(f["slug"]),
                   "url": B.SITE + f"price/{f['slug']}.html",
                   "offers": {"@type": "AggregateOffer", "priceCurrency": "EGP",
                              "lowPrice": int(round(low)), "highPrice": int(round(high)),
@@ -950,9 +951,13 @@ def compare_page(c, pl, ctx):
     for pos, (q, nm, lo, fam) in enumerate([(a, na, low_a, fa), (b, nb, low_b, fb)], 1):
         item = {"@type": "Product", "name": nm,
                 "url": B.SITE + (f"price/{fam['slug']}.html" if fam else f"products/{q['id']}.html"),
+                "sku": B.sku_of(fam["slug"] if fam else q["id"]),
                 "offers": {"@type": "AggregateOffer", "priceCurrency": "EGP",
                            "lowPrice": int(round(lo)), "offerCount": 1,
                            "availability": "https://schema.org/InStock"}}
+        brand = B.product_brand(q.get("name") or nm, q.get("id") or "")
+        if brand:
+            item["brand"] = {"@type": "Brand", "name": brand}
         ld_items.append({"@type": "ListItem", "position": pos, "item": item})
     ld = {"@context": "https://schema.org", "@type": "ItemList",
           "name": f"{na} ولا {nb}؟", "itemListElement": ld_items}

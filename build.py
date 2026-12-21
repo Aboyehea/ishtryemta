@@ -6,7 +6,7 @@ build.py — يولّد index.html (و sitemap.xml) من products.json.
 المصدر الوحيد للبيانات هو products.json — لا أسعار ولا روابط هنا.
 التصميم: هوية كحلي #0a2540 + ذهبي #e8a90c، RTL، خطا Cairo + IBM Plex Sans Arabic — شريط تصنيفات أفقي، كروت مبسطة (سعر واحد + زر شراء + شارة حكم)، المقارنة الكاملة في صفحة المنتج.
 """
-import json, html, os, re, sys
+import json, hashlib, html, os, re, sys
 from datetime import datetime, timezone
 from urllib.parse import quote_plus
 from zoneinfo import ZoneInfo
@@ -204,6 +204,217 @@ def brand_of(name):
         if kw in name:
             return brand
     return None
+
+
+# ---- Brand for the JSON-LD, from the catalogue's own two fields (2026-12-21)
+# Search Console's merchant listings report came back for products with no
+# global identifier: the narrow list above missed most of the catalogue. The
+# catalogue does know the brand for most products, in two places it already
+# carries: the product id opens with the brand as a Latin token
+# («toshiba-fridge-gr-…», «anker-soundcore-…»), and the Arabic name carries it
+# as a word («ثلاجة توشيبا», «عطر لطافة»). Both are read here.
+#
+# A name matches only on a whole word, so «مورا» cannot fire inside a longer
+# word; the id matches only on its first token, so «2-5hp» in a treadmill id is
+# never read as HP and «galaxy-7-running-shoes» is never read as Samsung. Where
+# neither field names a brand, no brand is emitted at all: Google's rule for
+# product identifiers is to leave the field out rather than guess, and a
+# product that carries no brand in our data must not carry a made-up one in the
+# markup.
+BRAND_AR = {
+    "Samsung": ("سامسونج",),
+    "Xiaomi": ("شاومي", "ريدمي", "ريدمى"),
+    "Honor": ("هونر",),
+    "Infinix": ("إنفينكس", "إنفينيكس"),
+    "Oppo": ("أوبو",),
+    "Realme": ("ريلمي",),
+    "Tecno": ("تكنو",),
+    "Vivo": ("فيفو",),
+    "Huawei": ("هواوي",),
+    "Apple": ("آبل", "ابل"),
+    "Toshiba": ("توشيبا",),
+    "LG": ("إل جي",),
+    "Fresh": ("فريش",),
+    "Zanussi": ("زانوسي",),
+    "Haier": ("هاير",),
+    "Sharp": ("شارب",),
+    "Ariston": ("أريستون",),
+    "Carrier": ("كاريير",),
+    "Midea": ("ميديا",),
+    "Unionaire": ("يونيون إير",),
+    "Tornado": ("تورنيدو",),
+    "Olympic Electric": ("أوليمبيك",),
+    "Bosch": ("بوش",),
+    "Philips": ("فيليبس",),
+    "Tefal": ("تيفال",),
+    "Braun": ("براون",),
+    "Kenwood": ("كينوود",),
+    "Black+Decker": ("بلاك أند ديكر",),
+    "Sokany": ("سوكاني",),
+    "Global": ("جلوبال",),
+    "Universal": ("يونيفرسال",),
+    "Asus": ("أسوس",),
+    "Dell": ("ديل",),
+    "Lenovo": ("لينوفو",),
+    "HP": ("إتش بي",),
+    "Microsoft": ("مايكروسوفت",),
+    "Sony": ("سوني", "بلايستيشن"),
+    "JBL": ("جي بي إل",),
+    "Anker": ("أنكر", "ساوندكور"),
+    "Joyroom": ("جوي روم",),
+    "Casio": ("كاسيو",),
+    "Nike": ("نايك",),
+    "Adidas": ("أديداس",),
+    "Puma": ("بوما",),
+    "Lattafa": ("لطافة",),
+    "Rasasi": ("رصاصي",),
+    "L'Oréal": ("لوريال",),
+    "Garnier": ("غارنييه",),
+    "CeraVe": ("سيرافي",),
+    "Maybelline": ("مايبلين",),
+    "Johnson's": ("جونسون",),
+    "Pampers": ("بامبرز",),
+    "Molfix": ("مولفيكس",),
+    "Fine Baby": ("فاين بيبي",),
+    "Dermaelle": ("ديرمايل",),
+    "Eva": ("إيفا",),
+    "La Roche-Posay": ("لاروش بوزيه",),
+    "Mora": ("مورا",),
+    "Bissell": ("بيسيل",),
+    "Karcher": ("كارشر",),
+    "Hikvision": ("هيكفيجن",),
+    "TP-Link": ("تابو",),
+    "Yesido": ("يسيدو",),
+    "Logitech": ("لوجيتك",),
+    "Nintendo": ("نينتندو",),
+    "Grouhy": ("جروهي",),
+    "Evolve": ("إيفولف",),
+    "Hisense": ("هايسنس",),
+    "Skyline": ("سكاي لاين",),
+    "Mijia": ("ميجيا",),
+    "Orca": ("أوركا",),
+    "Wiwu": ("ويوو",),
+    "Fekra": ("فكرة",),
+    "Akane": ("أكان",),
+    "SportQ": ("سبورت كيو",),
+    "Hulk": ("هالك",),
+    "Faveline": ("فافلين",),
+    "Defenscalp": ("ديفينسكالب",),
+    "Panasonic": ("باناسونيك",),
+    "York": ("يورك",),
+    "ZTE": ("زد تي إي",),
+}
+
+# First token of a product id -> brand. Only the first token, because later
+# tokens are model codes and units («…-2-5hp-motor», «…-1080p»).
+BRAND_ID = {
+    "samsung": "Samsung", "honor": "Honor", "toshiba": "Toshiba",
+    "infinix": "Infinix", "xiaomi": "Xiaomi", "redmi": "Xiaomi",
+    "fresh": "Fresh", "oppo": "Oppo", "lg": "LG", "realme": "Realme",
+    "lenovo": "Lenovo", "asus": "Asus", "dell": "Dell", "casio": "Casio",
+    "haier": "Haier", "adidas": "Adidas", "hp": "HP", "total": "Total",
+    "playstation": "Sony", "iphone": "Apple", "apple": "Apple",
+    "soundcore": "Anker", "anker": "Anker", "cerave": "CeraVe",
+    "lattafa": "Lattafa", "ariston": "Ariston", "dermaelle": "Dermaelle",
+    "nike": "Nike", "zanussi": "Zanussi", "philips": "Philips",
+    "bosch": "Bosch", "loreal": "L'Oréal", "rasasi": "Rasasi",
+    "sokany": "Sokany", "pampers": "Pampers", "kenwood": "Kenwood",
+    "tecno": "Tecno", "vivo": "Vivo", "huawei": "Huawei",
+    "tornado": "Tornado", "maybelline": "Maybelline", "mora": "Mora",
+    "sony": "Sony", "jbl": "JBL", "braun": "Braun", "joyroom": "Joyroom",
+    "hisense": "Hisense", "carrier": "Carrier", "olympic": "Olympic Electric",
+    "garnier": "Garnier", "johnsons": "Johnson's", "unionair": "Unionaire",
+    "xbox": "Microsoft", "tefal": "Tefal", "70mai": "70mai", "hulk": "Hulk",
+    "sharp": "Sharp", "microsoft": "Microsoft", "nintendo": "Nintendo",
+    "logitech": "Logitech", "puma": "Puma", "areon": "Areon",
+    "cellularline": "Cellularline", "bipow": "Bipow", "skyline": "Skyline",
+    "arion": "Arion", "midea": "Midea", "molfix": "Molfix",
+    "bissell": "Bissell", "karcher": "Karcher", "hikvision": "Hikvision",
+    "tapo": "TP-Link", "yesido": "Yesido", "mijia": "Mijia",
+    "orca": "Orca", "wiwu": "Wiwu", "fekra": "Fekra", "akane": "Akane",
+    "superdrive": "SuperDrive", "grouhy": "Grouhy", "evolve": "Evolve",
+    "sportq": "SportQ", "eva": "Eva", "favelin": "Faveline",
+    "defenscalp": "Defenscalp", "elvive": "L'Oréal", "global": "Global",
+    "universal": "Universal", "fine": "Fine Baby", "panasonic": "Panasonic",
+    "york": "York", "zte": "ZTE",
+}
+
+# Arabic letters are folded the same way the site's own search folds them
+# (hamza forms to alef, ة to ه, ى to ي), so one written form matches every way
+# the catalogue spells it.
+_AR_FOLD = str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ى": "ي",
+                          "ة": "ه", "ـ": ""})
+
+
+def _ar_words(text):
+    t = (text or "").translate(_AR_FOLD)
+    t = re.sub(r"[^\w\s]+", " ", t)
+    return t.split()
+
+
+def _brand_forms():
+    forms = []
+    for brand, spellings in BRAND_AR.items():
+        for spelling in spellings:
+            forms.append((tuple(_ar_words(spelling)), brand))
+    forms.sort(key=lambda f: -len(f[0]))
+    return forms
+
+
+BRAND_FORMS = _brand_forms()
+
+
+def _has_words(words, seq):
+    n = len(seq)
+    if not n or n > len(words):
+        return False
+    return any(tuple(words[i:i + n]) == seq for i in range(len(words) - n + 1))
+
+
+# A case, a cover, a charger: the phone maker's name in such a name says what
+# the item FITS, not who made it, and Google's product data forbids passing an
+# OEM brand as the brand of a compatible product. Those names get no brand
+# rather than the phone maker's.
+ACCESSORY_HEADS = {"كفر", "جراب", "غطاء", "حافظه", "حافظة", "سكرين", "فيلم",
+                   "شاحن", "كابل", "وصله", "وصلة", "ستاند", "حامل"}
+PHONE_MAKERS = {"Samsung", "Apple", "Xiaomi", "Honor", "Oppo", "Realme",
+                "Infinix", "Vivo", "Tecno", "Huawei"}
+
+
+def product_brand(name, pid=""):
+    """The brand the catalogue itself states for this product, or None."""
+    words = _ar_words(name)
+    brand = None
+    for seq, cand in BRAND_FORMS:
+        if _has_words(words, seq):
+            brand = cand
+            break
+    if brand is None:
+        brand = BRAND_ID.get((pid or "").split("-")[0].strip().lower())
+    if brand in PHONE_MAKERS and words and words[0] in ACCESSORY_HEADS:
+        return None
+    return brand
+
+
+# Google's product data allows at most 50 characters in the id/sku field, and
+# no whitespace. Product ids are already Latin slugs; the long ones (261 of
+# 971 on 2026-12-21, up to 93 characters) were what Search Console flagged.
+SKU_MAX = 50
+
+
+def sku_of(pid):
+    """The catalogue's own identifier, inside Google's 50-character limit.
+    A short id is emitted unchanged, so a sku Google has already read never
+    moves; a long one is cut at a word boundary and given a short hash of the
+    whole id, which keeps every sku unique and stable."""
+    if len(pid) <= SKU_MAX:
+        return pid
+    digest = hashlib.sha1(pid.encode("utf-8")).hexdigest()[:8]
+    stem = pid[:SKU_MAX - 9]
+    cut = stem.rfind("-")
+    if cut >= 20:
+        stem = stem[:cut]
+    return stem + "-" + digest
 
 
 def short_name(p):
@@ -880,7 +1091,7 @@ def json_ld(products):
         if low is None:
             continue
         image = p.get("image")
-        brand = brand_of(p["name"])
+        brand = product_brand(p["name"], p["id"])
         if not image:
             skipped_no_image += 1
             continue
@@ -888,7 +1099,7 @@ def json_ld(products):
             "@type": "Product", "name": p["name"],
             "description": p.get("spec", ""),
             "image": image,
-            "sku": p["id"],
+            "sku": sku_of(p["id"]),
             "url": SITE + f"products/{p['id']}.html",
             "offers": {
                 "@type": "Offer", "priceCurrency": "EGP",
@@ -3479,6 +3690,8 @@ def main():
     # written just before the sitemap so it can list every new URL.
     import seo_pages
     seo_pl = seo_pages.plan(products, history, cat_label, updated)
+    print(f"json-ld brand: {sum(1 for p in products if product_brand(p['name'], p['id']))} "
+          f"of {len(products)} products name a brand; the rest carry none")
     print(f"seo plan: {len(seo_pl['families'])} model pages, "
           f"{len(seo_pl['compares'])} comparisons, {len(seo_pl['brands'])} brands, "
           f"{len(seo_pl['cats'])} cheapest pages, {len(seo_pl['drops'])} price drops")
@@ -3604,8 +3817,8 @@ def main():
         # a customer may buy through. Never an unverified price.
         ld_product = {"@context": "https://schema.org", "@type": "Product",
                       "name": p["name"], "description": p.get("spec", ""),
-                      "sku": p["id"], "url": canonical}
-        brand = brand_of(p["name"])
+                      "sku": sku_of(p["id"]), "url": canonical}
+        brand = product_brand(p["name"], p["id"])
         if brand:
             ld_product["brand"] = {"@type": "Brand", "name": brand}
         if p.get("image"):
