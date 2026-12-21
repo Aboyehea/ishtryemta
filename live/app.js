@@ -15,7 +15,7 @@
   'use strict';
 
   var BASE = '/live/idx/';
-  var state = { meta: null, alias: null, toks: null, shards: {}, version: '1', seq: 0, lastQuery: '' };
+  var state = { meta: null, alias: null, toks: null, compare: [], shards: {}, version: '1', seq: 0, lastQuery: '' };
 
   /* ---------- text ---------- */
   /* Same folding the catalogue search uses: أ إ آ ٱ → ا، ة → ه، ى → ي، Arabic
@@ -171,6 +171,10 @@
       // a made-up one, and it keeps the index small.
       url: storeBase + encodeURIComponent(p[4]),
       store: storeLabel, cat: catLabel, colours: (p[6] || '').toLowerCase().split('|').filter(Boolean),
+      // Same item, other stores: each keeps its own price and its own link.
+      offers: (p[7] || []).map(function (o) {
+        return { store: state.meta.stores[o[0]].label, usd: o[1] / 100, url: state.meta.stores[o[0]].base + encodeURIComponent(o[2]) };
+      }),
       toks: toks
     };
   }
@@ -251,6 +255,13 @@
   function cardHtml(p, fx) {
     var egp = p.usd * fx;
     var link = esc(p.url);
+    var more = '';
+    if (p.offers && p.offers.length > 1) {
+      more = '<ul class="offers small">' + p.offers.map(function (o, i) {
+        return '<li' + (i === 0 ? ' class="best"' : '') + '><span class="ostore">' + esc(o.store) + '</span>' +
+          '<b>' + fmtEgp(o.usd * fx) + ' جنيه</b>' + (i === 0 ? '<em>أرخص</em>' : '') + '</li>';
+      }).join('') + '</ul>';
+    }
     return '<article class="card">' +
       '<a class="card-img" href="' + link + '" target="_blank" rel="sponsored nofollow noopener">' +
       '<img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" width="450" height="600" loading="lazy" decoding="async"></a>' +
@@ -259,6 +270,7 @@
       '<div class="store-line"><span class="store-chip">' + esc(p.store) + '</span>' +
       (p.cat ? '<span class="cat-chip">' + esc(p.cat) + '</span>' : '') + '</div>' +
       '<div class="price-line"><b>' + fmtEgp(egp) + '</b><span>جنيه</span></div>' +
+      more +
       '<div class="conv">محوّل من ' + p.usd.toFixed(2) + '$ · الدولار = ' + fx.toFixed(2) + ' جنيه</div>' +
       '<a class="buy" href="' + link + '" target="_blank" rel="sponsored nofollow noopener">اشتري من ' + esc(p.store) + '</a>' +
       '</div></article>';
@@ -269,6 +281,13 @@
     var empty = document.getElementById('empty');
     var status = document.getElementById('status');
     if (!list.length) {
+      var cmpOnly = compareMatches(state.lastQuery);
+      if (cmpOnly.length) {
+        empty.hidden = true;
+        status.innerHTML = '<b>' + cmpOnly.length + '</b> مقارنة بين محلات';
+        box.innerHTML = '<div class="ghead">نفس المنتج في أكتر من محل — الأرخص الأول</div>' + cmpOnly.map(compareCard).join('');
+        return;
+      }
       box.innerHTML = '';
       status.textContent = '';
       empty.hidden = false;
@@ -280,8 +299,14 @@
       return;
     }
     empty.hidden = true;
-    status.innerHTML = '<b>' + list.length + '</b> نتيجة' + (note ? ' — ' + esc(note) : '');
-    box.innerHTML = list.map(function (p) { return cardHtml(p, fx); }).join('');
+    var cmp = compareMatches(state.lastQuery);
+    var head = cmp.length
+      ? '<div class="ghead">نفس المنتج في أكتر من محل — الأرخص الأول</div>' + cmp.map(compareCard).join('')
+      : '';
+    var feedCount = list.length;
+    status.innerHTML = (cmp.length ? '<b>' + cmp.length + '</b> مقارنة بين محلات' + (feedCount ? ' و' : '') : '') +
+      (feedCount ? '<b>' + feedCount + '</b> نتيجة' + (note ? ' — ' + esc(note) : '') : '');
+    box.innerHTML = head + list.map(function (p) { return cardHtml(p, fx); }).join('');
     // A card whose image fails to load is removed rather than shown broken.
     Array.prototype.forEach.call(box.querySelectorAll('img'), function (img) {
       img.addEventListener('error', function () {
@@ -317,6 +342,91 @@
     });
     if (!hard.length && soft.length) { hard = soft; soft = []; }
     return { hard: hard, soft: soft, cats: cats };
+  }
+
+  /* ---------- the catalogue's own comparisons ----------
+     A feed row can only group with an identical name in another feed. The
+     catalogue already holds the same product at Jumia, Noon and others with a
+     tracked link each, so a phone query gets a real comparison row: one
+     product, every store's price, cheapest first.
+
+     Identity is strict on purpose. Every word the shopper typed has to appear
+     in the product's name, a number has to appear as its own token (so "9"
+     never matches "19"), and a product that IS an accessory is skipped unless
+     the shopper asked for one - searching a phone must not answer with a
+     phone case. If identity is not certain, nothing is grouped. */
+  var ACCESSORY_WORDS = ['كفر','جراب','غطاء','حمايه','حمايه','سكرين','فيلم','كابل','محول','ادابتر',
+    'حامل','ستاند','لاصق','حافظه','قلم','شاحن','case','cover','protector','tempered','glass',
+    'film','cable','charger','holder','stand','strap','pouch','skin','bumper','adapter'];
+  /* The catalogue names are Arabic and the shopper may type either. */
+  var BRAND_MAP = {
+    xiaomi: ['شاومي','شياومي'], redmi: ['ريدمي'], poco: ['بوكو'], samsung: ['سامسونج'],
+    galaxy: ['جالاكسي'], note: ['نوت'], iphone: ['ايفون'], apple: ['ابل'], realme: ['ريلمي'],
+    oppo: ['اوبو'], infinix: ['انفينكس'], honor: ['هونر'], nokia: ['نوكيا'], huawei: ['هواوي'],
+    tecno: ['تكنو'], itel: ['ايتل'], toshiba: ['توشيبا'], fresh: ['فريش'], haier: ['هاير'],
+    lg: ['ال جي'], lenovo: ['لينوفو'], hp: ['اتش بي'], dell: ['ديل'], asus: ['اسوس'],
+    acer: ['ايسر'], toshiba2: ['توشيبا'], airpods: ['ايربودز'], anker: ['انكر'],
+    jbl: ['جيه بي ال'], playstation: ['بلايستيشن'], ps5: ['بلايستيشن'], canon: ['كانون']
+  };
+  function compareTokens(s) {
+    return normAr(s).split(/[^a-z0-9\u0600-\u06FF]+/).filter(Boolean);
+  }
+  function isAccessory(name) {
+    var n = normAr(name);
+    return ACCESSORY_WORDS.some(function (w) { return n.indexOf(normAr(w)) >= 0; });
+  }
+  function matchCompare(item, words, wantsAccessory) {
+    if (!item || !item.offers || item.offers.length < 2) return false;
+    if (!wantsAccessory && isAccessory(item.name)) return false;
+    var name = normAr(item.name);
+    var toks = compareTokens(item.name);
+    for (var i = 0; i < words.length; i++) {
+      var w = words[i];
+      if (!w) continue;
+      if (/^[0-9]+$/.test(w)) {
+        if (toks.indexOf(w) < 0) return false;
+        continue;
+      }
+      if (name.indexOf(w) >= 0) continue;
+      var alt = BRAND_MAP[w];
+      if (alt && alt.some(function (x) { return name.indexOf(normAr(x)) >= 0; })) continue;
+      // The other way round: an Arabic word for a brand the name spells in Latin.
+      var latin = Object.keys(BRAND_MAP).filter(function (k) {
+        return BRAND_MAP[k].some(function (x) { return normAr(x) === w; });
+      })[0];
+      if (latin && name.indexOf(latin) >= 0) continue;
+      return false;
+    }
+    return true;
+  }
+  function compareMatches(query) {
+    var words = normAr(query).split(/[^a-z0-9\u0600-\u06FF]+/).filter(function (w) { return w.length > 0; });
+    if (!words.length) return [];
+    var wantsAccessory = words.some(function (w) { return ACCESSORY_WORDS.indexOf(w) >= 0; });
+    var out = [];
+    for (var i = 0; i < state.compare.length; i++) {
+      var it = state.compare[i];
+      if (matchCompare(it, words, wantsAccessory)) out.push(it);
+    }
+    out.sort(function (a, b) { return a.offers[0][1] - b.offers[0][1]; });
+    return out.slice(0, 12);
+  }
+  function compareCard(it) {
+    var best = it.offers[0];
+    var rows = it.offers.map(function (o, i) {
+      return '<li' + (i === 0 ? ' class="best"' : '') + '><span class="ostore">' + esc(o[0]) + '</span>' +
+        '<b>' + fmtEgp(o[1]) + ' جنيه</b>' + (i === 0 ? '<em>أرخص سعر</em>' : '') + '</li>';
+    }).join('');
+    var img = it.img ? '<img src="' + esc(it.img) + '" alt="' + esc(it.name) + '" width="200" height="200" loading="lazy" decoding="async">' : '';
+    return '<article class="card gcard">' +
+      '<div class="gwrap">' +
+      '<a class="gimg" href="' + esc(best[2]) + '" target="_blank" rel="sponsored nofollow noopener">' + img + '</a>' +
+      '<div class="gbody">' +
+      '<span class="gflag">مقارنة بين ' + it.offers.length + ' محلات</span>' +
+      '<h3>' + esc(it.name) + '</h3>' +
+      '<ul class="offers">' + rows + '</ul>' +
+      '<a class="buy" href="' + esc(best[2]) + '" target="_blank" rel="sponsored nofollow noopener">اشتري من ' + esc(best[0]) + '</a>' +
+      '</div></div></article>';
   }
 
   /* Which shelf files to download. The shopper's first garment word decides,
@@ -463,9 +573,14 @@
   }
 
   function boot() {
-    Promise.all([jget(BASE + 'meta.json'), jget('/live/alias.json')]).then(function (res) {
+    Promise.all([
+      jget(BASE + 'meta.json'),
+      jget('/live/alias.json'),
+      jget(BASE + 'compare.json').catch(function () { return { items: [] }; })
+    ]).then(function (res) {
       state.meta = res[0];
       state.alias = buildAlias(res[1]);
+      state.compare = (res[2] && res[2].items) || [];
       state.version = String(state.meta.built || '1').replace(/[^0-9]/g, '').slice(0, 12) || '1';
 
       document.getElementById('fx').textContent = state.meta.fx.toFixed(2);

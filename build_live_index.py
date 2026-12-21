@@ -244,6 +244,66 @@ def mask_to_str(mask, nbits):
     return base64.urlsafe_b64encode(raw).decode().rstrip("=")
 
 
+STORE_LABELS_AR = {
+    "jumia": "جوميا", "noon": "نون", "amazon": "أمازون", "aliexpress": "علي إكسبريس",
+    "noracora": "نوراكورا", "stylewe": "ستايلوي", "justfashionnow": "جست فاشون ناو",
+    "raneen": "رنين", "sharafdg": "شرف دي جي", "carrefour": "كارفور",
+}
+
+
+def build_compare(products_path, out_path):
+    """The catalogue's own comparisons, for the live search.
+
+    A feed row can only ever group with an identical name in another feed. The
+    catalogue is different: it already holds the same product at Jumia, Noon and
+    others with a tracked link each, and that is the comparison the shopper
+    asked for - one row, several stores, cheapest first. Only products with two
+    or more live prices go in: a single-store row would add nothing the
+    catalogue's own page does not already say.
+    """
+    data = json.load(open(products_path, encoding="utf-8"))
+    items = []
+    for p in data.get("products", []):
+        rows = []
+        for r in p.get("retailers", []):
+            price = r.get("price")
+            if not isinstance(price, (int, float)) or price <= 0:
+                continue
+            if r.get("stale") or r.get("unavailable") or r.get("in_stock") is False:
+                continue
+            link = r.get("affiliate_url") or r.get("url")
+            if not link:
+                continue
+            rows.append(r)
+        if len(rows) < 2:
+            continue
+        rows.sort(key=lambda r: r["price"])
+        offers, seen = [], set()
+        for r in rows:
+            store = r.get("store")
+            if store in seen:
+                continue
+            seen.add(store)
+            offers.append([STORE_LABELS_AR.get(store, store), r["price"],
+                           r.get("affiliate_url") or r.get("url")])
+        if len(offers) < 2:
+            continue
+        items.append({
+            "id": p["id"],
+            "name": p.get("name", ""),
+            "cat": p.get("category", ""),
+            "img": p.get("image") or "",
+            "offers": offers[:4],
+        })
+    out = {"v": 1, "built": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "items": items}
+    raw = json.dumps(out, ensure_ascii=False, separators=(",", ":")).encode()
+    with open(out_path, "wb") as f:
+        f.write(raw)
+    print("compare.json: %d products with 2+ live store prices, %.1f KB raw, %.1f KB gzip"
+          % (len(items), len(raw) / 1024, len(gzip.compress(raw, 9)) / 1024))
+    return len(items)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--feed-dir", default="/tmp/feeds")
@@ -288,25 +348,47 @@ def main():
 
     # One card per garment, not per colour variant: the feeds list the same
     # sweatshirt once per colour with its own page, which would bury a shopper
-    # in identical cards. Keep the cheapest variant as the card, remember every
-    # colour it comes in, and let a colour word in the query match that list.
+    # in identical cards. Colours are pooled on the card, and every store that
+    # sells the exact same item stays on it as its own price - that is the
+    # comparison, and it only ever uses an identical name, never a guess.
     by_name = {}
     for r in rows:
         k = r["name"].strip().lower()
         cur = by_name.get(k)
         if cur is None:
-            by_name[k] = dict(r)
+            by_name[k] = {"name": r["name"], "cat": r["cat"], "colours": set(r["colours"]),
+                          "offers": [{"store": r["store"], "usd": r["usd"], "img": r["img"],
+                                      "url": r["url"], "id": r["id"], "cat": r["cat"]}]}
             continue
-        cur["colours"] = sorted(set(cur["colours"]) | set(r["colours"]))
-        if r["usd"] < cur["usd"]:
-            keep_id, keep_colours = r["id"], cur["colours"]
-            cur.update(r)
-            cur["colours"] = keep_colours
-        # Same garment at two stores: the cheaper store is the card's link,
-        # which is the whole point of the site.
-    products = list(by_name.values())
+        cur["colours"].update(r["colours"])
+        cur["offers"].append({"store": r["store"], "usd": r["usd"], "img": r["img"],
+                              "url": r["url"], "id": r["id"], "cat": r["cat"]})
+    products = []
+    for p in by_name.values():
+        p["offers"].sort(key=lambda o: o["usd"])
+        # One price per store, cheapest first; three stores is as many as a
+        # card can show without becoming a page of its own.
+        seen, keep = set(), []
+        for o in p["offers"]:
+            if o["store"] in seen:
+                continue
+            seen.add(o["store"])
+            keep.append(o)
+            if len(keep) >= 3:
+                break
+        p["offers"] = keep
+        # The shelf comes from the offer the card shows, so a stray category on
+        # a colour variant cannot file a dress under shorts.
+        p["cat"] = keep[0]["cat"]
+        p["colours"] = sorted(p["colours"])
+        products.append(p)
 
     for p in products:
+        p["usd"] = p["offers"][0]["usd"]
+        p["id"] = p["offers"][0]["id"]
+        p["img"] = p["offers"][0]["img"]
+        p["url"] = p["offers"][0]["url"]
+        p["store"] = p["offers"][0]["store"]
         cid, clabel = canonical_category(p["cat"])
         p["cid"], p["clabel"] = cid, clabel
         p["tokens"] = tokens_of(p["name"])
@@ -324,7 +406,7 @@ def main():
             shelves.setdefault("other", []).append(p)
     shards = []          # [(cid, label, [products])]
     for cid, items in shelves.items():
-        items.sort(key=lambda p: (p["usd"], p["name"]))
+        items.sort(key=lambda p: (p["offers"][0]["usd"], p["name"]))
         label = items[0]["clabel"]
         if len(items) <= SHARD_SIZE:
             shards.append([cid, label, items])
@@ -351,10 +433,14 @@ def main():
                            "n": len(items), "part": part})
         packed = []
         for p in items:
+            best = p["offers"][0]
+            offers = []
+            if len(p["offers"]) > 1:
+                offers = [[o["store"], int(round(o["usd"] * 100)), o["url"]] for o in p["offers"]]
             packed.append([
-                p["id"], p["name"][:110], int(round(p["usd"] * 100)),
-                p["img"][len(IMG_PREFIX):] if p["img"].startswith(IMG_PREFIX) else p["img"],
-                p["url"], p["store"], "|".join(p["colours"]),
+                best["id"], p["name"][:110], int(round(best["usd"] * 100)),
+                best["img"][len(IMG_PREFIX):] if best["img"].startswith(IMG_PREFIX) else best["img"],
+                best["url"], best["store"], "|".join(p["colours"]), offers,
             ])
             for t in p["tokens"]:
                 tok_masks[t] = tok_masks.get(t, 0) | (1 << si)
@@ -394,6 +480,11 @@ def main():
     meta_raw = json.dumps(meta, ensure_ascii=False, separators=(",", ":")).encode()
     with open(os.path.join(args.out_dir, "meta.json"), "wb") as f:
         f.write(meta_raw)
+
+    compare_path = os.path.join(args.out_dir, "compare.json")
+    products_json = os.path.join(HERE, "products.json")
+    if os.path.exists(products_json):
+        build_compare(products_json, compare_path)
 
     shard_sizes = []
     for s in shard_meta:
