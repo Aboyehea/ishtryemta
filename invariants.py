@@ -65,9 +65,10 @@ def _lowest(product):
 # Both are checks now, so whoever writes products.json next cannot put them
 # back, and the self-test below fails the build if the sentence parser loses a
 # shape it used to read.
-TRACKED_STORES = ("jumia", "noon", "aliexpress")
+TRACKED_STORES = ("jumia", "noon", "aliexpress", "noracora", "stylewe", "justfashionnow")
 NON_PAYING_STORES = {"raneen", "sharafdg", "carrefour"}
 STORE_NAMES = {"jumia": "جوميا", "noon": "نون", "aliexpress": "علي إكسبريس",
+               "noracora": "نوراكورا", "stylewe": "ستايلوي", "justfashionnow": "جست فاشون ناو",
                "raneen": "رنين", "sharafdg": "شرف دي جي", "carrefour": "كارفور"}
 
 
@@ -103,6 +104,12 @@ def _is_tracked(r):
     if store == "noon":
         return "utm_medium=AFF5ba6fa48ec76" in aff
     if store == "aliexpress":
+        return aff.startswith("https://rzekl.com/")
+    if store == "noracora":
+        return aff.startswith("https://qwpeg.com/")
+    if store == "stylewe":
+        return aff.startswith("https://codeaven.com/")
+    if store == "justfashionnow":
         return aff.startswith("https://rzekl.com/")
     return False
 

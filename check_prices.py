@@ -605,6 +605,12 @@ def main():
     jobs = []
     for p in data["products"]:
         for r in p["retailers"]:
+            # Dollar-priced rows (Noracora/Stylewe/Justfashionnow, 2026-12-21):
+            # the stored price is an EGP figure converted at a stated rate, so
+            # the refresh must never overwrite it with the dollar figure the
+            # store serves. Skipped, not refreshed.
+            if r.get("currency") and r.get("currency") != "EGP":
+                continue
             if r.get("url"):
                 jobs.append((p, r))
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
