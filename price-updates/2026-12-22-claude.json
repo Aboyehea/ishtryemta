@@ -474,5 +474,33 @@
   "price": 26399,
   "read_at": "2026-12-22T09:05:00+02:00",
   "url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8-gb-ram-256gb-reddish-brown-middle-east-version/N70861362V/p/?o=d3a721d51177dcbb"
+ },
+ {
+  "productId": "honor-play20a-4g-4gb-64gb-midnight-black",
+  "store": "noon",
+  "price": 7833,
+  "read_at": "2026-12-22T09:19:00+02:00",
+  "url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-midnight-black-4gb-ram-64gb-middle-east-version/N70407561V/p/?o=c9ca039632eb9e2d"
+ },
+ {
+  "productId": "xiaomi-redmi-note-17-5g-8gb-256gb-celestial-purple",
+  "store": "jumia",
+  "price": 17804,
+  "read_at": "2026-12-22T09:19:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/redmi-note-17-dual-sim-5g-8gb-256gb-celestial-purple-xiaomi-mpg3976369.html"
+ },
+ {
+  "productId": "xiaomi-redmi-note-17-5g-8gb-256gb-celestial-purple",
+  "store": "noon",
+  "price": 17650,
+  "read_at": "2026-12-22T09:19:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-note-17-dual-sim-celestial-purple-8gb-ram-256gb-5g-middle-east-version/N72965323V/p/?o=bd611ba42e5b295e"
+ },
+ {
+  "productId": "samsung-galaxy-a18-4g-6gb-128gb-black",
+  "store": "noon",
+  "price": 13999,
+  "read_at": "2026-12-22T09:19:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-a18-dual-sim-4g-black-6gb-ram-128gb-middle-east-version/N72469334V/p/?o=dd8a0b6547dd383a"
  }
 ]
