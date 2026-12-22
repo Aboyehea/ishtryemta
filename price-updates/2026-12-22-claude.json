@@ -502,5 +502,26 @@
   "price": 13999,
   "read_at": "2026-12-22T09:19:00+02:00",
   "url": "https://www.noon.com/egypt-en/galaxy-a18-dual-sim-4g-black-6gb-ram-128gb-middle-east-version/N72469334V/p/?o=dd8a0b6547dd383a"
+ },
+ {
+  "productId": "huawei-nova-y74-4g-8gb-256gb-black",
+  "store": "noon",
+  "price": 11430,
+  "read_at": "2026-12-22T09:27:00+02:00",
+  "url": "https://www.noon.com/egypt-en/nova-y74-dual-sim-smartphone-black-8gb-256gb-middle-east-version/N70400543V/p/?o=dacbe74f1a72077a"
+ },
+ {
+  "productId": "xiaomi-poco-c95-pro-4g-8gb-256gb-blue",
+  "store": "noon",
+  "price": 14465.45,
+  "read_at": "2026-12-22T09:27:00+02:00",
+  "url": "https://www.noon.com/egypt-en/poco-c95-pro-dual-sim-blue-8gb-256g-4g-global-version/N70434118V/p/?o=b00a7bd88985e96a"
+ },
+ {
+  "productId": "vivo-y21-5g-4gb-128gb-black",
+  "store": "noon",
+  "price": 12965,
+  "read_at": "2026-12-22T09:27:00+02:00",
+  "url": "https://www.noon.com/egypt-en/y21-ai-5g-dual-sim-black-4gb-ram-128gb-middle-east-version/N70405323V/p/?o=b9e8559beff6161c"
  }
 ]
