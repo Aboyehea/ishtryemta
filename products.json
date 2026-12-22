@@ -128,7 +128,7 @@
   "currency": "EGP",
   "notes": "المصدر الوحيد للأسعار. لا أسعار مخترعة: كل سعر من صفحة متجر أو زحف موثّق بتاريخ فحص. stale=true يعني آخر سعر مسجل قديم وليس سعرًا حيًا.",
   "site": "https://ishtryemta.com/",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "version": 2
  },
  "products": [
@@ -19840,27 +19840,27 @@
   },
   {
    "category": "home",
-   "drop": false,
+   "drop": true,
    "id": "steam-iron-150-ml-1400-w-dt7130g0-dt7130e1-multicolour",
    "image": "https://f.nooncdn.com/p/pzsku/ZA8F68A5A0BEAF147E9F5Z/45/_/1779711079/e0abd9fc-5965-4ae2-b3b2-69ed25d327f9.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "مكواة بخار DT7130G0 — متعدد الألوان • 1400 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/steam-iron-150-ml-1400-w-dt7130g0-dt7130e1-multicolour/N53407798A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 4999,
+     "price": 2941.45,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/steam-iron-150-ml-1400-w-dt7130g0-dt7130e1-multicolour/N53407798A/p/"
     }
    ],
    "spec": "DT7130G0",
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 4,999 جنيه — السعر طلع، استنى نزول",
+   "verdict": "buy",
+   "verdict_reason": "نزل من 4,999 لـ 2,941.45 — وفّرت 2,057.55 جنيه",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
@@ -21071,28 +21071,28 @@
   },
   {
    "category": "kitchen",
-   "drop": true,
+   "drop": false,
    "id": "electric-kettle-1-7-l-2200-w-zjm01-a0bk-stainless-steel",
    "image": "https://f.nooncdn.com/p/pzsku/ZBB0C78B8D4A263B410B4Z/45/_/1778748090/a46157d8-568a-476d-95e2-c83af432c63a.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "غلاية ZJM01.A0BK — 2200 وات • 1.7 لتر",
-   "old_price": 2330,
+   "old_price": null,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/electric-kettle-1-7-l-2200-w-zjm01-a0bk-stainless-steel/N53370354A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": 2330,
-     "price": 1938.6,
+     "last_checked": "2026-12-23",
+     "old_price": null,
+     "price": 2999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/electric-kettle-1-7-l-2200-w-zjm01-a0bk-stainless-steel/N53370354A/p/"
     }
    ],
    "spec": "ستانلس ستيل • ZJM01.A0BK",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 2,074 لـ 1,938.60 على نون — وفّرت 135.40 جنيه",
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 1,938.6 لـ 2,999 — استنى نزول",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
