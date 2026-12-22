@@ -439,5 +439,33 @@
   "price": 6966,
   "read_at": "2026-12-22T08:38:00+02:00",
   "url": "https://www.jumia.com.eg/ar/honor-t10-ai-translator-phone-64gb-4gb-4g-dual-sim-silver-135133927.html"
+ },
+ {
+  "productId": "infinix-smart-10-4g-4gb-128gb-twilight-gold",
+  "store": "jumia",
+  "price": 8900,
+  "read_at": "2026-12-22T08:53:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/infinix-smart-10-dual-sim-4g-128gb4gb-mobile-phone-twilight-gold-134038827.html"
+ },
+ {
+  "productId": "xiaomi-redmi-note-17-5g-8gb-256gb-sky-teal",
+  "store": "jumia",
+  "price": 17804,
+  "read_at": "2026-12-22T08:53:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/redmi-note-17-dual-sim-5g-8gb-256gb-sky-teal-xiaomi-mpg3976391.html"
+ },
+ {
+  "productId": "samsung-galaxy-s26-ultra-5g-12gb-256gb-white",
+  "store": "jumia",
+  "price": 70315,
+  "read_at": "2026-12-22T08:54:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/galaxy-s26-ultra-dual-sim-5g-12gb-256gb-white-samsung-mpg3967933.html"
+ },
+ {
+  "productId": "samsung-galaxy-a07s-4g-4gb-64gb-green",
+  "store": "jumia",
+  "price": 8899,
+  "read_at": "2026-12-22T08:54:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/galaxy-a07s-dual-sim-4g-4gb-64gb-green-samsung-mpg3974698.html"
  }
 ]
