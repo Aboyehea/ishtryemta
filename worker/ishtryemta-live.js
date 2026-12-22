@@ -1,6 +1,3 @@
---a346e110153a83ed956db4b8d612261b9be02118ed2d75d921745d93fa34
-Content-Disposition: form-data; name="worker.js"
-
 // ishtryemta live-search worker — Cloudflare Workers (free tier, 100k req/day)
 // GET /search?q=...  -> live results: NOON (buyUrl = product URL + our UTM) +
 // JUMIA TRACKED ONLY (owner order 2026-12-13 18:48, amending 18:35 noon-only:
@@ -3370,7 +3367,4 @@ export default {
   },
 };
 
-
-
---a346e110153a83ed956db4b8d612261b9be02118ed2d75d921745d93fa34--
 
