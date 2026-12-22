@@ -299,5 +299,26 @@
   "price": 24499,
   "read_at": "2026-12-22T07:55:00+02:00",
   "url": "https://www.noon.com/egypt-en/galaxy-a37-dual-sim-awesome-graygreen-8gb-ram-256gb-5g-middle-east-version/N70320354V/p/?o=e3918ca04abf060e"
+ },
+ {
+  "productId": "samsung-galaxy-s26-ultra-5g-12gb-512gb-black",
+  "store": "jumia",
+  "price": 79999,
+  "read_at": "2026-12-22T08:05:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/samsung-s26-ultra-12gb-512gb-black-5g-dual-sim-134237295.html"
+ },
+ {
+  "productId": "honor-600-lite-5g-8gb-128gb-desert-gold",
+  "store": "jumia",
+  "price": 20155,
+  "read_at": "2026-12-22T08:05:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/600-lite-dual-sim-5g-8gb-128gb-desert-gold-honor-mpg3974937.html"
+ },
+ {
+  "productId": "honor-x7e-4g-6gb-256gb-sunrise-orange",
+  "store": "jumia",
+  "price": 12999,
+  "read_at": "2026-12-22T08:06:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/honor-x7e-6gb-256gb-4g-sunrise-orange-135063099.html"
  }
 ]
