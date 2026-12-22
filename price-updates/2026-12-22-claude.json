@@ -523,5 +523,40 @@
   "price": 12965,
   "read_at": "2026-12-22T09:27:00+02:00",
   "url": "https://www.noon.com/egypt-en/y21-ai-5g-dual-sim-black-4gb-ram-128gb-middle-east-version/N70405323V/p/?o=b9e8559beff6161c"
+ },
+ {
+  "productId": "honor-play20a-4g-4gb-64gb-light-blue",
+  "store": "jumia",
+  "price": 7966,
+  "read_at": "2026-12-22T09:37:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/play-20a-dual-sim-4g-4gb-64gb-light-blue-honor-mpg3968173.html"
+ },
+ {
+  "productId": "honor-play20a-4g-4gb-64gb-light-blue",
+  "store": "noon",
+  "price": 7870,
+  "read_at": "2026-12-22T09:37:00+02:00",
+  "url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-64gb-light-blue-middle-east-version/N70407562V/p/?o=f6c1a2fac54148ee"
+ },
+ {
+  "productId": "tecno-spark-slim-4g-8gb-256gb-cool-black",
+  "store": "jumia",
+  "price": 14432,
+  "read_at": "2026-12-22T09:37:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/tecno-spark-slim-256gb8gb-cool-black-134224994.html"
+ },
+ {
+  "productId": "apple-iphone-18-pro-5g-12gb-256gb-glacier",
+  "store": "jumia",
+  "price": 114452.52,
+  "read_at": "2026-12-22T09:37:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/apple-iphone-18-pro-256gb-nano-sim-esim-5g-with-facetime-glacier-135235595.html"
+ },
+ {
+  "productId": "xiaomi-redmi-note-17-pro-max-5g-12gb-256gb-black",
+  "store": "jumia",
+  "price": 31499,
+  "read_at": "2026-12-22T09:37:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-note-17-pro-max-dual-sim-5g-12gb-256gb-black-free-buds-8-active-watch-5-active-135346450.html"
  }
 ]
