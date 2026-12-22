@@ -257,5 +257,19 @@
   "price": 18999,
   "read_at": "2026-12-22T07:28:00+02:00",
   "url": "https://www.jumia.com.eg/ar/samsung-galaxy-a18-dual-sim-4g-8gb-256gb-black-135337045.html"
+ },
+ {
+  "productId": "poco-c71-4g-4gb-128gb-black",
+  "store": "noon",
+  "price": 9399,
+  "read_at": "2026-12-22T07:44:00+02:00",
+  "url": "https://www.noon.com/egypt-ar/poco-c71-dual-sim-black-4gb-ram-128gb-4g-global-version/N70170964V/p/?o=ac6949e9b0ea1e9f"
+ },
+ {
+  "productId": "samsung-galaxy-a27-5g-8gb-256gb-black",
+  "store": "noon",
+  "price": 21499,
+  "read_at": "2026-12-22T07:45:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-black-8gb-ram-256gb-middle-east-version/N70379503V/p/?o=e230f0df004fae5a"
  }
 ]
