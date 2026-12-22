@@ -1,3 +1,6 @@
+--a346e110153a83ed956db4b8d612261b9be02118ed2d75d921745d93fa34
+Content-Disposition: form-data; name="worker.js"
+
 // ishtryemta live-search worker — Cloudflare Workers (free tier, 100k req/day)
 // GET /search?q=...  -> live results: NOON (buyUrl = product URL + our UTM) +
 // JUMIA TRACKED ONLY (owner order 2026-12-13 18:48, amending 18:35 noon-only:
@@ -37,6 +40,26 @@ function normArW(s) {
     .replace(/[\u064B-\u0655\u0640\u200B-\u200F]/g, '')
     .replace(/\s+/g, ' ').trim();
 }
+
+/* Noon warm-cache keys: writers historically stored the raw query («قهوة»)
+   while search reads the normalised form («قهوه»), so fresh seeds were
+   shadowed by a stale normalised entry. Read both spellings and take the
+   newest; all writers below now store the normalised key. */
+async function noonWarmGet(env, cand) {
+  const keys = [];
+  for (const k of [normArW(cand), String(cand || '').toLowerCase().replace(/\s+/g, ' ').trim()]) {
+    if (k && keys.indexOf(k) < 0) keys.push(k);
+  }
+  let best = null;
+  for (const k of keys) {
+    try {
+      const e = await env.PUSH_SUBS.get('noonwarm:' + k.slice(0, 100), 'json');
+      if (e && e.at && (!best || Date.parse(e.at) > Date.parse(best.at))) best = e;
+    } catch { /* a missing spelling is fine */ }
+  }
+  return best;
+}
+
 const ALIAS_TOKENS = {};
 const ALIAS_PHRASES = [];
 const ALIAS_GROUPS = {};
@@ -2436,7 +2459,7 @@ async function tierWindowFor(env, nq) {
 }
 async function warmEntry(env, q) {
   try {
-    const e = await env.PUSH_SUBS.get('noonwarm:' + q.slice(0, 100), 'json');
+    const e = await noonWarmGet(env, q);
     return e && e.at ? e : null;
   } catch { return null; }
 }
@@ -2533,7 +2556,7 @@ async function warmBatch(env, limit) {
       const r = await searchNoon(row.q, false);
       const tracked = trackedOnlyResults(r.results);
       if (r.ok && tracked.length) {
-        await env.PUSH_SUBS.put('noonwarm:' + row.q.slice(0, 100), JSON.stringify({ at: new Date().toISOString(), query: row.q, results: tracked }));
+        await env.PUSH_SUBS.put('noonwarm:' + normArW(row.q).slice(0, 100), JSON.stringify({ at: new Date().toISOString(), query: row.q, results: tracked }));
         await sPut('st:' + row.q.slice(0, 100), { fails: 0, next: 0, ok: Date.now() });
         await seenPut(env, row.q, new Date().toISOString(), tracked.length);
         good = true;
@@ -2703,6 +2726,17 @@ function d1Store(kv, db) {
       if (raw === null) {
         raw = await kv.get(key);
         if (raw !== null) await miss(key);
+      } else if (key.slice(0, 9) === 'noonwarm:') {
+        /* The external Noon warmer seeds KV directly (it cannot use
+           /warmer/save), so a fresh KV seed must not be shadowed by the
+           older D1 copy: serve whichever copy is newer. */
+        try {
+          const kvRaw = await kv.get(key);
+          if (kvRaw !== null && kvRaw !== raw) {
+            const atOf = (s) => { try { return Date.parse(JSON.parse(s).at) || 0; } catch (e) { return 0; } };
+            if (atOf(kvRaw) > atOf(raw)) raw = kvRaw;
+          }
+        } catch (e) { /* D1 copy still served */ }
       }
       return cast(raw, type);
     },
@@ -2946,12 +2980,13 @@ export default {
       if (!dbg && env.PUSH_SUBS) {
         try {
           const cands = [];
+          const rawCands = [];
           for (const c of [q].concat(queryVariants(q))) {
             const nq = normArW(c);
-            if (nq && cands.indexOf(nq) < 0) cands.push(nq);
+            if (nq && cands.indexOf(nq) < 0) { cands.push(nq); rawCands.push(c); }
           }
           const [entries, deepMap0] = await Promise.all([
-            Promise.all(cands.map((nq) => env.PUSH_SUBS.get('noonwarm:' + nq.slice(0, 100), 'json').catch(() => null))),
+            Promise.all(rawCands.map((c) => noonWarmGet(env, c).catch(() => null))),
             getJumiaDeep().catch(() => null),
           ]);
           let hit = null, hitKey = null;
@@ -3047,7 +3082,7 @@ export default {
             const nq = normArW(cand);
             if (!nq || seenQ.indexOf(nq) >= 0) continue;
             seenQ.push(nq);
-            let entry = await env.PUSH_SUBS.get('noonwarm:' + nq.slice(0, 100), 'json');
+            let entry = await noonWarmGet(env, cand);
             if (!entry || !entry.results || !entry.results.length) {
               const listed = await env.PUSH_SUBS.list({ prefix: 'noonwarm:', limit: 100 });
               const qTokens = new Set(nq.split(' '));
@@ -3094,7 +3129,7 @@ export default {
           for (const cand of [q].concat(variants)) {
             const nq = normArW(cand);
             if (!nq) continue;
-            const e = await env.PUSH_SUBS.get('noonwarm:' + nq.slice(0, 100), 'json');
+            const e = await noonWarmGet(env, cand);
             if (!e || !e.at || !e.results || !e.results.length) continue;
             if (!best || Date.parse(e.at) > Date.parse(best.at)) best = e;
           }
@@ -3251,7 +3286,7 @@ export default {
       if (!tracked.length) return json({ error: 'no_tracked_results', note: 'every row needs a tracked buyUrl (Noon UTM or jmia.io)' }, 400);
       const at = new Date().toISOString();
       try {
-        await env.PUSH_SUBS.put('noonwarm:' + q, JSON.stringify({ at, query: q, results: tracked }), { expirationTtl: 30 * 24 * 3600 });
+        await env.PUSH_SUBS.put('noonwarm:' + normArW(q).slice(0, 100), JSON.stringify({ at, query: q, results: tracked }), { expirationTtl: 30 * 24 * 3600 });
       } catch (e) {
         /* The free plan's 1,000 writes a day can run out. Say so plainly so
            the runner backs off instead of hammering, and never pretend the
@@ -3334,4 +3369,8 @@ export default {
     return json({ service: 'ishtryemta-live', ok: true, endpoints: ['/search?q=...', '/qlog?q=...', '/warmer/keys', '/warmer/status', '/resolve-link?url=...', '/go?store=jumia&url=...', 'POST /subscribe', 'POST /notify', 'GET /subs'] });
   },
 };
+
+
+
+--a346e110153a83ed956db4b8d612261b9be02118ed2d75d921745d93fa34--
 
