@@ -187,5 +187,19 @@
   "price": 14999,
   "read_at": "2026-12-22T06:42:00+02:00",
   "url": "https://www.jumia.com.eg/ar/honor-x7e-plus5g-6gb128gb-velvet-blackx7eactive-134894667.html"
+ },
+ {
+  "productId": "ae-tuya-bulb",
+  "store": "aliexpress",
+  "price": 493.56,
+  "read_at": "2026-12-22T07:05:00+02:00",
+  "url": "https://www.aliexpress.com/item/1005012011293002.html"
+ },
+ {
+  "productId": "ugreen-65w-gan-charger",
+  "store": "aliexpress",
+  "price": 1794.91,
+  "read_at": "2026-12-22T07:05:00+02:00",
+  "url": "https://www.aliexpress.com/item/1005007604710891.html"
  }
 ]
