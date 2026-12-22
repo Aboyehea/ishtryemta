@@ -558,5 +558,19 @@
   "price": 31499,
   "read_at": "2026-12-22T09:37:00+02:00",
   "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-note-17-pro-max-dual-sim-5g-12gb-256gb-black-free-buds-8-active-watch-5-active-135346450.html"
+ },
+ {
+  "productId": "apple-iphone-18-pro-max-5g-12gb-256gb-glacier",
+  "store": "noon",
+  "price": 115000,
+  "read_at": "2026-12-22T09:48:00+02:00",
+  "url": "https://www.noon.com/egypt-en/iphone-18-pro-max-256gb-nano-sim-esim-glacier-5g-with-facetime-international-version/N70434548V/p/?o=c50fb9778aaf846c"
+ },
+ {
+  "productId": "samsung-galaxy-s26-5g-12gb-256gb-cobalt-violet",
+  "store": "jumia",
+  "price": 46280,
+  "read_at": "2026-12-22T09:48:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/galaxy-s26-dual-sim-5g-12gb-256gb-cobalt-violet-samsung-mpg3979933.html"
  }
 ]
