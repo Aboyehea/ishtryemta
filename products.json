@@ -128,7 +128,7 @@
   "currency": "EGP",
   "notes": "المصدر الوحيد للأسعار. لا أسعار مخترعة: كل سعر من صفحة متجر أو زحف موثّق بتاريخ فحص. stale=true يعني آخر سعر مسجل قديم وليس سعرًا حيًا.",
   "site": "https://ishtryemta.com/",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "version": 2
  },
  "products": [
@@ -3726,7 +3726,7 @@
    ],
    "spec": "شاشة 65 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 25,999 جنيه",
+   "verdict_reason": "نون أرخص سعر حالي 25,999 جنيه",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
@@ -9025,7 +9025,8 @@
      "read_at": "2026-12-19T21:37:00+02:00",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/hp-laptop-15-fd1062ne-ultra-7-155h-8g-512gb-bagmouse-d41p1ea-135054278.html"
+     "url": "https://www.jumia.com.eg/ar/hp-laptop-15-fd1062ne-ultra-7-155h-8g-512gb-bagmouse-d41p1ea-135054278.html",
+     "deep_link_todo": true
     }
    ],
    "spec": "شاشة 15.6 بوصة • كارت Intel Arc • 8GB رام • 512GB تخزين",
@@ -9062,7 +9063,8 @@
      "read_at": "2026-12-19T21:37:00+02:00",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/hp-victus-15-fa2013dx-intel-core-i5-13420h-nvidia-rtx-3050-6gb-8gb-ddr4-3200mhz-512gb-ssd-15.6-fhd-144hz-win-11-134253752.html"
+     "url": "https://www.jumia.com.eg/ar/hp-victus-15-fa2013dx-intel-core-i5-13420h-nvidia-rtx-3050-6gb-8gb-ddr4-3200mhz-512gb-ssd-15.6-fhd-144hz-win-11-134253752.html",
+     "deep_link_todo": true
     }
    ],
    "spec": "شاشة 15.6 بوصة • كارت RTX 3050 • 8GB رام • 512GB تخزين",
@@ -9154,7 +9156,8 @@
      "read_at": "2026-12-19T21:37:00+02:00",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/hp-victus-15-fa2025nia-gaming-laptop-intel-core-i5-13420h-512gb-pcie-gen4-nvme-m.2-ssd-8gb-ddr4-ram-nvidia-geforce-rtx-2050-15.6-inch-fhd-mica-silver-135234026.html"
+     "url": "https://www.jumia.com.eg/ar/hp-victus-15-fa2025nia-gaming-laptop-intel-core-i5-13420h-512gb-pcie-gen4-nvme-m.2-ssd-8gb-ddr4-ram-nvidia-geforce-rtx-2050-15.6-inch-fhd-mica-silver-135234026.html",
+     "deep_link_todo": true
     }
    ],
    "spec": "شاشة 15.6 بوصة • كارت RTX 2050 • 8GB رام • 512GB تخزين",
@@ -9689,7 +9692,8 @@
      "read_at": "2026-12-19T21:37:00+02:00",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/dell-pro-15-essential-pv15250-intel-core-i5-1334u-512gb-ssd-8gb-ram-intel-uhd-graphics-15.6-inch-fhd-carbon-black-135274080.html"
+     "url": "https://www.jumia.com.eg/ar/dell-pro-15-essential-pv15250-intel-core-i5-1334u-512gb-ssd-8gb-ram-intel-uhd-graphics-15.6-inch-fhd-carbon-black-135274080.html",
+     "deep_link_todo": true
     }
    ],
    "spec": "شاشة 15.6 بوصة • كارت Intel UHD • 8GB رام • 512GB تخزين",
@@ -9942,7 +9946,8 @@
      "read_at": "2026-12-19T21:37:00+02:00",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/asus-vivobook-x1607qa-mb155w-snapdragon-x-x1-26-100-512gb-ssd-16gb-ram-qualcomm-adreno-gpu-16.0-inch-wuxga-win.11-silver-135272682.html"
+     "url": "https://www.jumia.com.eg/ar/asus-vivobook-x1607qa-mb155w-snapdragon-x-x1-26-100-512gb-ssd-16gb-ram-qualcomm-adreno-gpu-16.0-inch-wuxga-win.11-silver-135272682.html",
+     "deep_link_todo": true
     }
    ],
    "spec": "شاشة 16 بوصة • 16GB رام • 1TB تخزين",
@@ -9979,7 +9984,8 @@
      "read_at": "2026-12-19T21:37:00+02:00",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/asus-tuf-gaming-f16-2024-fx607vjr-tu855w-gaming-laptop-intel-core-5-205h-512gb-ssd8gb-ram-16-inchwuxga-ips-nvidia-geforce-rtx-3050-6gb-gddr6-windows-11-mecha-grey-135590067.html"
+     "url": "https://www.jumia.com.eg/ar/asus-tuf-gaming-f16-2024-fx607vjr-tu855w-gaming-laptop-intel-core-5-205h-512gb-ssd8gb-ram-16-inchwuxga-ips-nvidia-geforce-rtx-3050-6gb-gddr6-windows-11-mecha-grey-135590067.html",
+     "deep_link_todo": true
     }
    ],
    "spec": "شاشة 16 بوصة • كارت RTX 3050 • 8GB رام • 512GB تخزين",
@@ -10016,7 +10022,8 @@
      "read_at": "2026-12-19T21:37:00+02:00",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/asua-tuf-gaming-f16-2024-fx607vu-rl167w-gaming-laptop-intel-core-7-240h-512gb-ssd-16gb-ram-16-inch-wuxga-ips-nvidia-geforce-rtx-4050-6gb-gddr6-windows-11-mecha-grey-134601816.html"
+     "url": "https://www.jumia.com.eg/ar/asua-tuf-gaming-f16-2024-fx607vu-rl167w-gaming-laptop-intel-core-7-240h-512gb-ssd-16gb-ram-16-inch-wuxga-ips-nvidia-geforce-rtx-4050-6gb-gddr6-windows-11-mecha-grey-134601816.html",
+     "deep_link_todo": true
     }
    ],
    "spec": "شاشة 16 بوصة • كارت RTX 4050 • 16GB رام • 512GB تخزين",
@@ -10107,7 +10114,8 @@
      "read_at": "2026-12-19T21:37:00+02:00",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/asus-tuf-gaming-f16-fx608jhi-tu657w-gaming-laptop-intel-core-i7-14650hx-512gb-pcie-4.0-nvme-m.2-ssd-16gb-ddr5-ram-nvidia-geforce-rtx-5050-16-inch-fhd-1920-x-1200-wuxga-ips-level-anti-glareag-display-windows-11-jaeger-gray-90nr0na1-m00bm0-135402608.html"
+     "url": "https://www.jumia.com.eg/ar/asus-tuf-gaming-f16-fx608jhi-tu657w-gaming-laptop-intel-core-i7-14650hx-512gb-pcie-4.0-nvme-m.2-ssd-16gb-ddr5-ram-nvidia-geforce-rtx-5050-16-inch-fhd-1920-x-1200-wuxga-ips-level-anti-glareag-display-windows-11-jaeger-gray-90nr0na1-m00bm0-135402608.html",
+     "deep_link_todo": true
     }
    ],
    "spec": "شاشة 16 بوصة • كارت RTX 5050 • 16GB رام • 512GB تخزين",
@@ -10171,7 +10179,8 @@
      "read_at": "2026-12-19T21:37:00+02:00",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/asus-tuf-gaming-f16-fx608jmi-tu657w-core-i7-14650hx-16g-ram-ddr5-512g-nvme-vga-nvidia-8g-rtx5060-16-wuxga-144hz-win-11-90nr0nb1-m00d50-135214256.html"
+     "url": "https://www.jumia.com.eg/ar/asus-tuf-gaming-f16-fx608jmi-tu657w-core-i7-14650hx-16g-ram-ddr5-512g-nvme-vga-nvidia-8g-rtx5060-16-wuxga-144hz-win-11-90nr0nb1-m00d50-135214256.html",
+     "deep_link_todo": true
     }
    ],
    "spec": "شاشة 16 بوصة • كارت RTX 5060 • 16GB رام • 512GB تخزين",
@@ -10235,7 +10244,8 @@
      "read_at": "2026-12-19T21:37:00+02:00",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/asus-rog-strix-g16-g614ph-rv161w-amd-ryzen-9-8940hx-nvidia-geforce-rtx-5050-8gb-16gb-ddr5-5200-1tb-pcier-4.0-nvme-16-fhd-1920-x-1200-wuxga-ips-165hz-100-srgb-windows-11-134412187.html"
+     "url": "https://www.jumia.com.eg/ar/asus-rog-strix-g16-g614ph-rv161w-amd-ryzen-9-8940hx-nvidia-geforce-rtx-5050-8gb-16gb-ddr5-5200-1tb-pcier-4.0-nvme-16-fhd-1920-x-1200-wuxga-ips-165hz-100-srgb-windows-11-134412187.html",
+     "deep_link_todo": true
     }
    ],
    "spec": "شاشة 16 بوصة • كارت RTX 5050 • 16GB رام • 512GB تخزين",
@@ -10272,7 +10282,8 @@
      "read_at": "2026-12-19T21:37:00+02:00",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/asus-laptop-rog-strix-g16-g614pm-ts659w-cpu-r9-8940hx-ram-ddr5-16gb-hd-512gb-nvme-m.2-ssd-vga-rtx-5060-8gb-gddr7-16-inch-2.5k-2560-x-1600-wqxga-3ms-300hz-backlit-chiclet-keyboard-1-zone-rgb-with-copilot-key-rog-backpack-win-90nr0kw7-m00cz0-135094180.html"
+     "url": "https://www.jumia.com.eg/ar/asus-laptop-rog-strix-g16-g614pm-ts659w-cpu-r9-8940hx-ram-ddr5-16gb-hd-512gb-nvme-m.2-ssd-vga-rtx-5060-8gb-gddr7-16-inch-2.5k-2560-x-1600-wqxga-3ms-300hz-backlit-chiclet-keyboard-1-zone-rgb-with-copilot-key-rog-backpack-win-90nr0kw7-m00cz0-135094180.html",
+     "deep_link_todo": true
     }
    ],
    "spec": "كارت RTX 5060 • 16GB رام • 512GB تخزين",
@@ -11671,7 +11682,8 @@
      "read_at": "2026-12-19T21:37:00+02:00",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/toshiba-gr-rt624we-pmn06-inverter-refrigerator-463-liters-gray-117591609.html"
+     "url": "https://www.jumia.com.eg/ar/toshiba-gr-rt624we-pmn06-inverter-refrigerator-463-liters-gray-117591609.html",
+     "deep_link_todo": true
     }
    ],
    "spec": "نو فروست • إنفرتر • فلتر بيو • باب زجاج",
@@ -12656,7 +12668,8 @@
      "read_at": "2026-12-19T20:00:00+02:00",
      "stale": false,
      "old_price": 3850,
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "سخان كهرباء • 30 لتر • أبيض",
@@ -12693,7 +12706,8 @@
      "read_at": "2026-12-19T20:00:00+02:00",
      "stale": false,
      "old_price": 3664,
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "سخان كهرباء • 40 لتر • أبيض",
@@ -12758,7 +12772,8 @@
      "read_at": "2026-12-19T20:00:00+02:00",
      "stale": false,
      "old_price": 4985,
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "سخان كهرباء • 35 لتر • أبيض",
@@ -12850,7 +12865,8 @@
      "read_at": "2026-12-19T20:00:00+02:00",
      "stale": false,
      "old_price": 8000,
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "سخان كهرباء • 55 لتر • أبيض",
@@ -23014,8 +23030,8 @@
     }
    ],
    "spec": "شاشة 1.83 بوصة • GPS • بلوتوث 5.0 • بطارية 300-450mAh • مقاومة مياه IP68",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 998.97 لـ 991.62 — وفّرت 7.35 جنيه",
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
    "stores_priced": 0,
    "stores_tracked": 0,
    "compare": false
@@ -23045,8 +23061,8 @@
     }
    ],
    "spec": "صوت 360 درجة • تصميم كروي • قماش شبكي • بلوتوث لاسلكي • USB",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 312.14 لـ 308.96 — وفّرت 3.18 جنيه",
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
    "stores_priced": 0,
    "stores_tracked": 0,
    "compare": false
@@ -23220,8 +23236,8 @@
     }
    ],
    "spec": "شحن لاسلكي مغناطيسي 15 واط • آيفون 12–17 برو ماكس وآيربودز • شهادة RoHS, CE",
-   "verdict": "buy",
-   "verdict_reason": "نزل من 60.39 لـ 60.32 — وفّرت 0.07 جنيه",
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
    "stores_priced": 0,
    "stores_tracked": 0,
    "compare": false
@@ -23565,7 +23581,7 @@
    ],
    "spec": "شاحن 65 واط GaN • 3 منافذ • قابس EU • شحن سريع",
    "verdict": "wait",
-   "verdict_reason": "علي إكسبريس أرخص سعر حالي 2,089.56 جنيه — السعر طلع، استنى نزول",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد",
    "stores_priced": 0,
    "stores_tracked": 0,
    "compare": false
@@ -25083,7 +25099,7 @@
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED+ 120Hz • معالج Exynos 1680 • كاميرا 50+12+5 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 16",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 36,666 جنيه",
+   "verdict_reason": "نون أرخص سعر حالي 36,666 جنيه",
    "stores_priced": 2,
    "stores_tracked": 2,
    "compare": true
@@ -26897,7 +26913,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lc-waikiki-regular-fit-hooded-mens-puffer-coat-135530764.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "قصة عادية، موديل W60640Z8-HNM",
@@ -27037,7 +27054,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/defacto-regular-fit-puffer-jacket-135049529.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "قصة عادية",
@@ -27064,7 +27082,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/abova-mens-winter-puffer-jacket-with-flap-pockets-frontback-print-black-135487165.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "جيوب أمامية بغطاء وطبعة على الصدر والظهر",
@@ -27091,7 +27110,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/alnasser-men-fleece-hoodie-kangaroo-pocket-135309719.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "جيب أمامي، موديل 1004315148",
@@ -27118,7 +27138,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/alnasser-men-full-zip-hoodie-135309684.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "سوستة كاملة، موديل 1004315157",
@@ -27145,7 +27166,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/alnasser-men-printed-hoodie-kangaroo-pocket-135308957.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "جيب أمامي، موديل 1004315147",
@@ -27172,7 +27194,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/alnasser-marine-graphic-pullover-hoodie-135276702.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "هودي بدون سوستة، موديل 1002215483",
@@ -27200,7 +27223,8 @@
      "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/activ-loose-fit-cotton-slip-on-printed-hoodie-light-brown-135262757.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "قصة واسعة، موديل SSHFW26-16775",
@@ -27227,7 +27251,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/alnasser-graphic-crew-neck-sweatshirt-135277295.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "ياقة دائرية، موديل 1004315164",
@@ -27255,7 +27280,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/clover-mens-winter-fleece-lined-plush-cotton-melton-hoodie-135482964.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "ميلتون قطن بحسب وصف المتجر",
@@ -27283,7 +27309,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-mens-conquer-hoodie-burgundy-135570228.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "تصميم Conquer",
@@ -27311,7 +27338,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/defacto-man-denim-trousers-black-134565032.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "دينم، موديل F1872AX.NM40",
@@ -27366,7 +27394,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lc-waikiki-780-jogger-mens-jeans-133745879.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "دينم رمادي فحمي، موديل 780 Jogger",
@@ -27451,7 +27480,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lc-waikiki-slim-fit-twill-mens-cargo-trousers-135083495.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "قصة ضيقة، قماش تويل، موديل S3AD84Z8-S55",
@@ -27507,7 +27537,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-mens-winter-plaid-flannel-overshirt-brown-135507334.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "قميص شتوي خارجي",
@@ -27534,7 +27565,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-plaid-mens-knitwear-sweater-135529793.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "ياقة دائرية، رمادي فحمي ميلانج، موديل W6E368Z8-L8N",
@@ -27561,7 +27593,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lc-waikiki-relaxed-fit-plaid-wool-blend-mens-shirt-134512972.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "قصة مريحة، موديل W5IV34Z8-LKX",
@@ -27757,7 +27790,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-100-cotton-oversized-women-hoodie-black-135622580.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "قصة واسعة، قطن 100٪ بحسب وصف المتجر",
@@ -27785,7 +27819,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/sqap-women-jacket-with-long-sleeves-and-fur-black-135334586.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "أكمام طويلة",
@@ -27897,7 +27932,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/generic-womens-high-waist-puffer-jacket-black-one-size-135498223.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "مقاس موحد بحسب المتجر",
@@ -27925,7 +27961,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/generic-womens-ribbed-knit-pullover-with-front-zipper-and-brown-hood-135507877.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "سوستة أمامية وكابيشو",
@@ -27981,7 +28018,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/defeet-womens-plush-wearable-blanket-hoodie-long-sherpa-fleece-hoodie-with-hood-and-front-pocket-off-white-135580795.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "فليس شيربا، تصميم طويل وجيب أمامي",
@@ -28009,7 +28047,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lc-waikiki-shawl-collar-hole-knitted-oversize-womens-knitwear-cardigan-134856073.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "ياقة شال وتريكو مفرغ، موديل S5ID83Z8-YDZ",
@@ -28037,7 +28076,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/defacto-loose-fit-hooded-modal-cardigan-134216767.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "منسوج بقصة فضفاضة",
@@ -28065,7 +28105,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/generic-womens-hooded-sweatshirt-with-a-modern-design-fits-up-to-80-kg-labneh-135623245.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "سوستة أمامية كاملة",
@@ -28150,7 +28191,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/lantique-womens-wide-leg-cargo-pants-with-contrast-stitching-elastic-waist-summer-melton-blue-135590405.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "سمر ميلتون، أستك عند الخصر",
@@ -28207,7 +28249,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lc-waikiki-wideleg-womens-jeans-133848241.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "قصة Wideleg، غسيل أزرق متوسط",
@@ -28293,7 +28336,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/clue-ribbed-crew-neck-long-sleeve-knit-top-135286905.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "أكمام طويلة وياقة دائرية",
@@ -28321,7 +28365,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-womens-ribbed-knit-mock-neck-top-with-lace-sleeves-black-135543772.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "قماش مضلع وياقة عالية قصيرة",
@@ -28349,7 +28394,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/nileton-ribbed-cotton-knit-mock-neck-top-long-sleeve-t-shirt-women-135554246.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "أكمام طويلة وياقة مرتفعة، موديل 2145",
@@ -28377,7 +28423,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-womens-striped-knit-blouse-in-light-blue-and-off-white-featuring-a-half-zip-and-long-sleeves-135591651.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "أكمام طويلة ونص سوستة",
@@ -28602,7 +28649,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/vinitto-mens-lace-up-microfiber-knit-running-sneakers-black-purple-accent-135399016.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "تصميم برباط، مايكروفايبر محبوك بحسب المتجر",
@@ -28630,7 +28678,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/vinitto-mens-lace-up-mesh-athletic-running-sneakers-black-light-blue-135399014.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "تصميم شبكي برباط",
@@ -28715,7 +28764,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/mintra-mens-knit-lace-up-sneakers-134968382.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "حذاء رياضي برباط",
@@ -28743,7 +28793,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-mk4-womens-casual-sport-sneakers-flat-lightweight-breathable-design-non-slip-rubber-sole-comfortable-daily-walking-shoes-whiteblack-135386363.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "تصميم كاجوال للمشي، نعل مطاط بحسب المتجر",
@@ -28771,7 +28822,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-ab16-womens-sport-sneakers-comfortable-chunky-sole-casual-shoes-for-daily-wear-walking-black-135187368.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "حذاء كاجوال للمشي والاستخدام اليومي",
@@ -28799,7 +28851,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/abova-womens-lightweight-knit-slip-on-walking-sneakers-whiteblue-135444844.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "قماش شبكي، موديل NGHLA156",
@@ -28827,7 +28880,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-mk17-womens-sport-sneakers-comfortable-chunky-sole-casual-shoes-for-daily-wear-walking-whitefuchsia-135395136.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "حذاء كاجوال للمشي والاستخدام اليومي",
@@ -28883,7 +28937,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/vbranda-a-stylish-womens-sneaker-featuring-a-modern-and-eye-catching-design-l-36-dark-green-135253729.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "موديل L-36، تصميم كاجوال",
@@ -28911,7 +28966,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/abova-mens-100-genuine-pebbled-leather-chelsea-ankle-boot-black-135468788.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "بوت للكاحل بجلد محبب بحسب وصف المتجر",
@@ -29092,7 +29148,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/vbranda-womens-black-ankle-boots-with-mixed-leather-and-suede-finish-gold-buckle-strap-side-zipper-b-81-black-135392257.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "جلد وشمواه بحسب المتجر، سوستة جانبية وإبزيم ذهبي",
@@ -29319,7 +29376,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/b.s-collection-soft-canvas-tote-bag-and-shoulder-bag-for-women-havan-46007458.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "كانفاس ناعم، موديل Havan-3043",
@@ -29347,7 +29405,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-womens-leather-shoulder-and-handbag-large-size-small-crossbody-bag-olive-134545274.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "طقم شنطتين، الكبيرة للاستخدام باليد أو على الكتف",
@@ -29375,7 +29434,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/chance-casual-shoulder-handbag-crossbody-bag-cafe-135277018.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "طقم شنطتين، موديل 462",
@@ -29403,7 +29463,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-premium-faux-leather-handbag-crossbody-multi-pocket-design-4-zippers-134240838.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "جلد صناعي بحسب وصف المتجر",
@@ -29431,7 +29492,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-elegant-womens-handbag-with-extra-shoulder-strap-large-capacity-134268992.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "تصميم واسع مع حزام إضافي",
@@ -29459,7 +29521,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/milano-premium-aluminum-and-polycarbonate-pc-travel-suitcase-tsa-combination-lock-360-wheels-and-hydraulic-metal-handles-135187875.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "خليط ألومنيوم وبولي كربونات بحسب وصف المتجر، عجلات دوارة",
@@ -29487,7 +29550,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-20-inch-polypropylene-hard-shell-cabin-carry-on-luggage-silver-134856471.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "هيكل بولي بروبيلين بحسب وصف المتجر",
@@ -29573,7 +29637,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-mens-wallet-for-cards-and-cash-classic-design-with-elegant-stitching-high-quality-leather-havan-135553289.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "تصميم كلاسيكي، موديل 500506-W",
@@ -29630,7 +29695,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-elegant-adjustable-gold-belt-for-women-134533881.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "إكسسوار ملابس قابل للضبط",
@@ -29658,7 +29724,8 @@
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/khan-youssef-belt-natural-leather-handmade-134560030.html",
-     "affiliate_todo": "mint jmia.io short link"
+     "affiliate_todo": "mint jmia.io short link",
+     "deep_link_todo": true
     }
    ],
    "spec": "مصنوع يدوياً من جلد طبيعي بحسب المتجر",
