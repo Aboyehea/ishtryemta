@@ -572,5 +572,19 @@
   "price": 46280,
   "read_at": "2026-12-22T09:48:00+02:00",
   "url": "https://www.jumia.com.eg/ar/galaxy-s26-dual-sim-5g-12gb-256gb-cobalt-violet-samsung-mpg3979933.html"
+ },
+ {
+  "productId": "fashion-anthracite-bow-detail-oversized-loose-fit-thick-fleece-lined-k-z3954e25dc0417bc785d3z",
+  "store": "noon",
+  "price": 1337,
+  "read_at": "2026-12-22T11:35:00+02:00",
+  "url": "https://www.noon.com/egypt-en/anthracite-bow-detail-oversized-loose-fit-thick-fleece-lined-knit-sweatshirt/Z3954E25DC0417BC785D3Z/p/"
+ },
+ {
+  "productId": "fashion-black-oversize-relaxed-fit-basic-crew-neck-thick-inner-fleece-za2d4d7a008e7828bfc74z",
+  "store": "noon",
+  "price": 900,
+  "read_at": "2026-12-22T11:35:00+02:00",
+  "url": "https://www.noon.com/egypt-en/black-oversize-relaxed-fit-basic-crew-neck-thick-inner-fleece-knitted-sweatshirt/ZA2D4D7A008E7828BFC74Z/p/"
  }
 ]
