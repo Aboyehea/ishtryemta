@@ -329,7 +329,7 @@
    ],
    "spec": "نسخة 4G • شاشة 120 هرتز",
    "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 19,999 جنيه — استنى نزول",
+   "verdict_reason": "فرق كبير بين آخر سعر على جوميا (13,737) وسعر نون الحالي (19,999) — راجع جوميا قبل ما تشتري",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
@@ -749,7 +749,7 @@
    ],
    "spec": "900 وات • 8 قوائم طهي • أسود",
    "verdict": "wait",
-   "verdict_reason": "جوميا أرخص سعر حي متتبَّع حاليًا 8,665 جنيه — استنى",
+   "verdict_reason": "السعر طلع من 7,048 لـ 8,665 — استنى نزول",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
@@ -9131,7 +9131,7 @@
   },
   {
    "category": "laptops",
-   "drop": false,
+   "drop": true,
    "id": "hp-victus-15-fa2025nia-core-i5-13420h-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z823917B948368AB1C96DZ/45/_/1792077333/68ecc818-cc9d-4089-88e3-82f4c0597268.jpg",
    "last_checked": "2026-12-18",
@@ -9162,7 +9162,7 @@
    ],
    "spec": "شاشة 15.6 بوصة • كارت RTX 2050 • 8GB رام • 512GB تخزين",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 49,999 جنيه",
+   "verdict_reason": "نزل من 50,499 لـ 49,999 — وفّرت 500 جنيه",
    "stores_priced": 2,
    "stores_tracked": 2,
    "compare": true
@@ -10154,7 +10154,7 @@
   },
   {
    "category": "laptops",
-   "drop": false,
+   "drop": true,
    "id": "asus-tuf-gaming-f16-fx608jmi-core-i7-14650hx-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZE5791DCDD29E2C0B9176Z/45/_/1782992374/a4fdb289-c71b-4ba0-9e88-b6cbdaf73bc2.jpg",
    "last_checked": "2026-12-18",
@@ -10185,7 +10185,7 @@
    ],
    "spec": "شاشة 16 بوصة • كارت RTX 5060 • 16GB رام • 512GB تخزين",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 87,053 جنيه",
+   "verdict_reason": "نزل من 97,777 لـ 87,053 — وفّرت 10,724 جنيه",
    "stores_priced": 2,
    "stores_tracked": 2,
    "compare": true
@@ -10257,7 +10257,7 @@
   },
   {
    "category": "laptops",
-   "drop": false,
+   "drop": true,
    "id": "asus-rog-strix-g16-g614pm-ryzen-9-8940hx-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z6E93B89A53EDBB0564BEZ/45/_/1788264877/014d1f0e-a1d9-49d2-92c7-5252de5db2c1.jpg",
    "last_checked": "2026-12-18",
@@ -10288,7 +10288,7 @@
    ],
    "spec": "كارت RTX 5060 • 16GB رام • 512GB تخزين",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 114,999 جنيه",
+   "verdict_reason": "نزل من 116,999 لـ 114,999 — وفّرت 2,000 جنيه",
    "stores_priced": 2,
    "stores_tracked": 2,
    "compare": true
@@ -30097,7 +30097,7 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "xiaomi-redmi-a7-4g-3gb-64gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z8FB1207C853365196AE1Z/45/_/1785071903/4dfc090f-1a07-42e6-b2d1-61c7aeb25079.jpg?width=800",
    "last_checked": "2026-12-22",
@@ -30127,7 +30127,7 @@
    ],
    "spec": "شاشة 6.8 بوصة • 3 جيجا رام + 64 جيجا تخزين • شريحتين 4G",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 7,580 جنيه",
+   "verdict_reason": "نزل من 7,637.7 لـ 7,580 — وفّرت 57.7 جنيه",
    "stores_priced": 2,
    "stores_tracked": 2,
    "compare": true
@@ -58050,8 +58050,8 @@
     }
    ],
    "spec": "12 جيجا رام + 512 جيجا تخزين، 5G، ثنائي الشريحة، لون Glacier Blue — النسخة Pro العادية (مش Pro Plus) وبدون هدايا في عنوان أي صفحة",
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص بـ2,724 جنيه عن نون لنفس النسخة واللون، فرق يستاهل الشراء دلوقتي.",
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 25,276 لـ 28,000 — استنى نزول",
    "stores_priced": 2,
    "stores_tracked": 1,
    "compare": true
@@ -58126,8 +58126,8 @@
     }
    ],
    "spec": "حامل هاتف وتابلت مكتبي قابل للتعديل 22-41 سم، دوران 360°، قاعدة معدنية ثابتة، لون أسود",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر متتبّع حالي 425 جنيه",
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 290 لـ 425 — استنى نزول",
    "stores_priced": 2,
    "stores_tracked": 1,
    "compare": true
@@ -58164,8 +58164,8 @@
     }
    ],
    "spec": "ساعة ذكية، لون Midnight Black، مكالمات بلوتوث، تتبع نبض وأكسجين وتوتر (حسب عنوان نون)",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر متتبّع حالي 2,999 جنيه",
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 2,599 لـ 2,999 — استنى نزول",
    "stores_priced": 2,
    "stores_tracked": 1,
    "compare": true
@@ -58202,8 +58202,8 @@
     }
    ],
    "spec": "جل مرطب مطفي Image Mattifying Moisturizer Gel، حجم 50 مل",
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر متتبّع حالي 230 جنيه",
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 175 لـ 230 — استنى نزول",
    "stores_priced": 2,
    "stores_tracked": 1,
    "compare": true
