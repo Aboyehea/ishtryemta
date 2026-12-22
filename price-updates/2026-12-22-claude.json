@@ -320,5 +320,33 @@
   "price": 12999,
   "read_at": "2026-12-22T08:06:00+02:00",
   "url": "https://www.jumia.com.eg/ar/honor-x7e-6gb-256gb-4g-sunrise-orange-135063099.html"
+ },
+ {
+  "productId": "honor-x7e-4g-6gb-128gb-midnight-black",
+  "store": "jumia",
+  "price": 12174,
+  "read_at": "2026-12-22T08:13:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/honor-x7e-6gb-128gb-4g-midnight-black-135063092.html"
+ },
+ {
+  "productId": "honor-600-pro-5g-12gb-512gb-orange",
+  "store": "jumia",
+  "price": 50485,
+  "read_at": "2026-12-22T08:13:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/honor-600-pro-dual-sim-5g-512gb12gb-orange-fit-active-free-135009290.html"
+ },
+ {
+  "productId": "samsung-galaxy-s25-fe-5g-8gb-512gb-navy",
+  "store": "noon",
+  "price": 46440,
+  "read_at": "2026-12-22T08:14:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-s25-fe-dual-sim-navy-8gb-512gb-5g-middle-east-version/N70208798V/p/?o=ee3b4fa2bec0de4a"
+ },
+ {
+  "productId": "samsung-galaxy-a27-5g-6gb-128gb-light-pink",
+  "store": "noon",
+  "price": 17000,
+  "read_at": "2026-12-22T08:15:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-light-pink-6gb-ram-128gb-middle-east-version/N70379498V/p/?o=ebebea38bd86428b"
  }
 ]
