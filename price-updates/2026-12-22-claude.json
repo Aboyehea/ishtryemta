@@ -201,5 +201,40 @@
   "price": 1794.91,
   "read_at": "2026-12-22T07:05:00+02:00",
   "url": "https://www.aliexpress.com/item/1005007604710891.html"
+ },
+ {
+  "productId": "samsung-galaxy-s26-fe-5g-8gb-512gb-graphite",
+  "store": "jumia",
+  "price": 45500,
+  "read_at": "2026-12-22T07:14:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/samsung-galaxy-s26-fe-8gb-512gb-mobile-phone-graphite-135051570.html"
+ },
+ {
+  "productId": "samsung-galaxy-s26-fe-5g-8gb-512gb-graphite",
+  "store": "noon",
+  "price": 45500,
+  "read_at": "2026-12-22T07:14:00+02:00",
+  "url": "https://www.noon.com/egypt-en/galaxy-s26-fe-ai-dual-sim-5g-graphite-8gb-ram-512gb-middle-east-version/N70408645V/p/?o=d97f97128acf44de"
+ },
+ {
+  "productId": "xiaomi-redmi-note-17-pro-5g-8gb-256gb-black",
+  "store": "jumia",
+  "price": 25999,
+  "read_at": "2026-12-22T07:14:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-note-17-pro-dual-sim-5g-8gb-256gb-black-free-buds-8-active-band-11-active-135346442.html"
+ },
+ {
+  "productId": "xiaomi-redmi-note-17-4g-8gb-256gb-black",
+  "store": "jumia",
+  "price": 16180,
+  "read_at": "2026-12-22T07:14:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-note-17-dual-sim-4g-8gb-256gb-black-135351388.html"
+ },
+ {
+  "productId": "ariston-heater-rubis-pro-80",
+  "store": "noon",
+  "price": 4651,
+  "read_at": "2026-12-22T07:15:00+02:00",
+  "url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-80-liters-rubis-pro-80-v-eg-rubis-pro-80-v-eg-white/N70152387V/p/?o=e7b754f844cf3cee"
  }
 ]
