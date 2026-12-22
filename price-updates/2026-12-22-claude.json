@@ -236,5 +236,26 @@
   "price": 4651,
   "read_at": "2026-12-22T07:15:00+02:00",
   "url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-80-liters-rubis-pro-80-v-eg-rubis-pro-80-v-eg-white/N70152387V/p/?o=e7b754f844cf3cee"
+ },
+ {
+  "productId": "samsung-galaxy-a37-5g-12gb-256gb-awesome-charcoal",
+  "store": "jumia",
+  "price": 26299,
+  "read_at": "2026-12-22T07:28:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/samsung-galaxy-a37-6.7-12gb-ram256gb-rom-android-16-5g-awesome-charcoal-134327220.html"
+ },
+ {
+  "productId": "samsung-galaxy-a37-5g-12gb-256gb-awesome-charcoal",
+  "store": "noon",
+  "price": 25999,
+  "read_at": "2026-12-22T07:28:00+02:00",
+  "url": "https://www.noon.com/egypt-ar/galaxy-a37-dual-sim-awesome-charcoal-12gb-ram-256gb-5g-middle-east-version/N70358188V/p/?o=bf1a680b2d4c9a9f"
+ },
+ {
+  "productId": "samsung-galaxy-a18-4g-8gb-256gb-black",
+  "store": "jumia",
+  "price": 18999,
+  "read_at": "2026-12-22T07:28:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/samsung-galaxy-a18-dual-sim-4g-8gb-256gb-black-135337045.html"
  }
 ]
