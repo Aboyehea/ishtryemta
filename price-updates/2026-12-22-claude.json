@@ -138,5 +138,33 @@
   "price": 16010,
   "read_at": "2026-12-22T05:59:00+02:00",
   "url": "https://www.noon.com/egypt-en/pad-x9a-11-5-inch-grey-8gb-ram-128gb-lte-with-free-protective-flip-cover-middle-east-version/N70169082V/p/"
+ },
+ {
+  "productId": "clary-fresh-scalp-spray-120ml",
+  "store": "noon",
+  "price": 240,
+  "read_at": "2026-12-22T06:25:00+02:00",
+  "url": "https://www.noon.com/egypt-en/clary-fresh-scalp-spray/Z991880E776E343EFD2B9Z/p/"
+ },
+ {
+  "productId": "favelin-miracle-revive-hijab-shampoo-300ml",
+  "store": "jumia",
+  "price": 219,
+  "read_at": "2026-12-22T06:26:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/favelin-miracle-revive-hijab-essentials-shampoo-300-ml-134784237.html"
+ },
+ {
+  "productId": "favelin-miracle-revive-hijab-shampoo-300ml",
+  "store": "noon",
+  "price": 299,
+  "read_at": "2026-12-22T06:25:00+02:00",
+  "url": "https://www.noon.com/egypt-en/favelin-miracle-revive-hijab-essentials-shampoo-300-ml/ZA70CE0EAD14004B8DEC0Z/p/"
+ },
+ {
+  "productId": "favelin-miracle-revive-co-wash-300ml",
+  "store": "noon",
+  "price": 309,
+  "read_at": "2026-12-22T06:26:00+02:00",
+  "url": "https://www.noon.com/egypt-en/favelin-miracle-revive-co-wash-300ml/ZA6FD00474B54FC8C13CAZ/p/"
  }
 ]
