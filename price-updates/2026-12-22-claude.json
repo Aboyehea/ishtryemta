@@ -397,5 +397,47 @@
   "price": 17061.55,
   "read_at": "2026-12-22T08:26:00+02:00",
   "url": "https://www.noon.com/egypt-en/y500-dual-sim-white-6gb-ram-256gb-middle-east-version/N70401398V/p/?o=c830ef602335213d"
+ },
+ {
+  "productId": "xiaomi-redmi-note-17-4g-8gb-256gb-celestial-purple",
+  "store": "jumia",
+  "price": 16180,
+  "read_at": "2026-12-22T08:38:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-note-17-dual-sim-4g-8gb-256gb-celestial-purple-135351386.html"
+ },
+ {
+  "productId": "xiaomi-redmi-note-17-4g-8gb-256gb-celestial-purple",
+  "store": "noon",
+  "price": 16903.1,
+  "read_at": "2026-12-22T08:38:00+02:00",
+  "url": "https://www.noon.com/egypt-en/redmi-note-17-dual-sim-celestial-purple-8gb-ram-256gb-4g-middle-east-version/N72642770V/p/?o=e533b07fde1c424b"
+ },
+ {
+  "productId": "infinix-smart-20-4g-4gb-64gb-sunlike-orange",
+  "store": "jumia",
+  "price": 7499,
+  "read_at": "2026-12-22T08:38:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/infinix-smart-20-dual-sim-4g-4gb-64gb-sunlike-orange-135261429.html"
+ },
+ {
+  "productId": "infinix-smart-20-4g-4gb-64gb-sunlike-orange",
+  "store": "noon",
+  "price": 7520,
+  "read_at": "2026-12-22T08:38:00+02:00",
+  "url": "https://www.noon.com/egypt-en/smart-20-dual-sim-sunlike-orange-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70371795V/p/?o=b2a397bb8cdff5eb"
+ },
+ {
+  "productId": "xiaomi-redmi-a7-pro-4g-4gb-128gb-sunset-orange",
+  "store": "jumia",
+  "price": 9149,
+  "read_at": "2026-12-22T08:38:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/xiaomi-redmia7-pro-4g-ram-128g-rom-mobile-phone-sunset-orange-134447143.html"
+ },
+ {
+  "productId": "honor-t10-4g-4gb-64gb-silver",
+  "store": "jumia",
+  "price": 6966,
+  "read_at": "2026-12-22T08:38:00+02:00",
+  "url": "https://www.jumia.com.eg/ar/honor-t10-ai-translator-phone-64gb-4gb-4g-dual-sim-silver-135133927.html"
  }
 ]
