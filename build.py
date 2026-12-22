@@ -1179,7 +1179,10 @@ def js_products(products, history):
             prices.append({
                 "store": STORE_LABELS.get(r["store"], r["store"]),
                 "price": None if r.get("unavailable") else r.get("price"),
-                "url": None if r.get("unavailable") else r.get("url"),
+                # Noon (owner 2026-12-22): reference price only - no URL
+                # for it ships in the page payload at all, so nothing on
+                # the page can turn into a noon click.
+                "url": None if (r.get("unavailable") or r["store"] in NO_PAY_EGYPT) else r.get("url"),
                 "buy": None if r.get("unavailable") else (buy_url(r) if tracked else None),
                 "pays": r["store"] not in NO_PAY_EGYPT,
                 "stale": bool(r.get("stale")),
@@ -1674,9 +1677,9 @@ const SORT_LABELS = {default:"الافتراضي", drop:"أكبر نزول في 
 /* Live search (Cloudflare Worker ishtryemta-live): called only when the local
    catalog has zero hits — Noon only, automatic, no external search button. */
 const WORKER_URL = "https://ishtryemta-live.ishtryemta.workers.dev";
-/* Noon affiliate tracking — VERIFIED live 2026-12-05 01:24: identical params on
-   every generated Noon affiliate link (custom product link + UAE/KSA homepages). */
-const NOON_UTM = "utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L";
+/* Noon (owner 2026-12-22): reference price only. Its Egypt orders pay no
+   commission, so no noon link, button or UTM ships in this page - a live
+   noon result renders as a price to compare against, never an exit. */
 
 const fmt = n => Math.round(n).toLocaleString("en-US");
 /* TITLES CLAMP AT A WORD BOUNDARY (2026-12-21). The card headline used to be
@@ -2359,12 +2362,12 @@ function updateLive(localCount, strongCount){
       .then(r => { if (!r.ok) throw new Error("worker " + r.status); return r.json(); })
       .then(data => {
         if (seq !== liveSeq) return; // a newer search superseded this one
-        const res = (data.results || []).filter(x => x.buyUrl && (
-          (x.store === "noon" &&
-            x.buyUrl.indexOf("noon.com") >= 0 &&
-            x.buyUrl.indexOf("utm_campaign=CMP2ce0b63a6a1anoon") >= 0 &&
-            x.buyUrl.indexOf("utm_source=C1000264L") >= 0) ||
-          (x.store === "jumia" && x.buyUrl.indexOf("jmia.io") >= 0)));
+        /* Noon = reference price only (owner 2026-12-22): accepted with
+           no buyUrl and rendered with no button/link. Jumia still needs
+           its tracked jmia.io deep link to appear at all. */
+        const res = (data.results || []).filter(x =>
+          (x.store === "noon" && x.price > 0) ||
+          (x.store === "jumia" && x.buyUrl && x.buyUrl.indexOf("jmia.io") >= 0));
         if (!res.length){ showSuggestions(q); return; }
         res.sort((a, b) => a.price - b.price);
         title.textContent = "نتائج مباشرة من نون وجوميا • أقل سعر لايف: " + fmt(res[0].price) + " جنيه";
@@ -2378,7 +2381,7 @@ function updateLive(localCount, strongCount){
              show the same product's other-platform prices underneath —
              tracked rows link, untracked rows are display-only. */
           const storeLabel = x.store === "jumia" ? "جوميا" : "نون";
-          const match = catalogMatchFor(x.store === "jumia" ? x.url : x.buyUrl);
+          const match = catalogMatchFor(x.url || x.buyUrl);
           const cmp = match ? cmpRowsHtml(match, storeLabel) : "";
           const cmpBlock = cmp ? '<div class="prices">' + cmp + '</div>' : "";
           card.innerHTML = img +
@@ -2386,7 +2389,9 @@ function updateLive(localCount, strongCount){
             '<h2>' + esc(x.name) + '</h2>' +
             '<div class="price-line"><b>' + fmt(x.price) + ' <small>جنيه</small></b><span class="store">' + storeLabel + '</span>' + lowBadge + '</div>' +
             cmpBlock +
-            '<div class="card-actions"><a class="buy-btn big" href="' + esc(x.buyUrl) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a></div>';
+            (x.store === "noon"
+              ? '<div class="card-actions"><span class="store">سعر نون للمقارنة بس</span></div>'
+              : '<div class="card-actions"><a class="buy-btn big" href="' + esc(x.buyUrl) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a></div>');
           liveGrid.appendChild(card);
         });
       })
