@@ -475,12 +475,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/price/fresh-stand-fan-shabah-18-inch-without-remote.html</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/price/vacuum-cleaner-2000-watt-series-4-bagless-hepa-hygienic.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
@@ -5701,6 +5695,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/compare/el-shabah-stand-fan-18-inch-7-5-w-fst-vs-tefal-fan-vg4110ee-16.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/compare/ezviz-h8c-pro-2k-3mp-outdoor-wi-fi-cctv-vs-tapo-c225-pan-tilt-smart-security.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -5713,13 +5713,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/fresh-stand-fan-shabah-18-inch-without-vs-el-shabah-stand-fan-18-inch-7-5-w-fst.html</loc>
+    <loc>https://ishtryemta.com/compare/fresh-stand-fan-shabah-18-inch-without-vs-silence-force-stand-fan-16-inch-3.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/fresh-stand-fan-shabah-18-inch-without-vs-tefal-fan-vg4110ee-16.html</loc>
+    <loc>https://ishtryemta.com/compare/fresh-stand-fan-shabah-18-inch-without-vs-toshiba-fan-stand-18-inch-3-speeds-75-w.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -5732,12 +5732,6 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/mora-perla-g18-blanket-220x240-vs-mora-perla-l76-blanket-220x240.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/pedestal-stand-fan-3-speeds-with-4-vs-tefal-turbo-stand-fan-53-w-vy5391e2.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -5768,12 +5762,6 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/silence-force-stand-fan-16-inch-3-vs-tefal-fan-vg4130ee-16.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/silence-force-stand-fan-16-inch-3-vs-toshiba-fan-stand-18-inch-3-speeds-75-w.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -8581,14 +8569,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
