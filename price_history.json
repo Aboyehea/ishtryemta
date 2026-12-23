@@ -3570,6 +3570,10 @@
   {
    "date": "2026-12-19",
    "lowest": 30499
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 30493
   }
  ],
  "asus-vivobook-15-x1504va-bq4615w": [
@@ -3612,6 +3616,10 @@
   {
    "date": "2026-12-19",
    "lowest": 33499
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 32976
   }
  ],
  "asus-vivobook-16-x1607qa-snapdragon-x-16gb-1tb": [
@@ -21633,6 +21641,10 @@
   {
    "date": "2026-12-18",
    "lowest": 20499
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 20999
   }
  ],
  "samsung-55inch-ua55m70hauxeg-4k": [
@@ -21825,6 +21837,10 @@
   {
    "date": "2026-12-19",
    "lowest": 25999
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 27890
   }
  ],
  "samsung-65inch-ua65u8000fuxeg-4k": [
