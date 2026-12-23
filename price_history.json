@@ -10508,6 +10508,11 @@
   {
    "date": "2026-12-19",
    "lowest": 7850
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 7777,
+   "store": "jumia"
   }
  ],
  "hisense-55inch-55a6n-4k": [
@@ -25567,6 +25572,11 @@
   {
    "date": "2026-12-19",
    "lowest": 71500
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 70838,
+   "store": "jumia"
   }
  ],
  "samsung-galaxy-s26-ultra-5g-12gb-256gb-white": [
@@ -31508,6 +31518,11 @@
   {
    "date": "2026-12-19",
    "lowest": 12599
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 12840,
+   "store": "jumia"
   }
  ],
  "xiaomi-redmi-17-5g-4gb-256gb-deep-blue": [
