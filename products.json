@@ -14845,7 +14845,7 @@
   {
    "category": "watches",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "watch-fit4-smart-watch-1-82-display-100-sports-2",
    "image": "https://f.nooncdn.com/p/pzsku/ZE419DD41EF851F6D71EDZ/45/_/1785747139/9c8804f7-ca46-44bc-b814-b8fe0df38a6d.jpg",
    "last_checked": "2026-12-19",
@@ -14858,7 +14858,7 @@
      "last_checked": "2026-12-19",
      "old_price": null,
      "price": 5688,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/watch-fit4-smart-watch-1-82-display-100-sports-modes-fitness-and-sleep-tracker-heart-rate-monitor-emotional-wellbeing-assistant-up-to-10-day-battery-life-ios-android-white/N70172421V/p/"
     }
@@ -14866,8 +14866,8 @@
    "spec": "ساعة ذكية • شاشة 1.82 بوصة • أكثر من 100 وضع رياضي • قياس نبض • بطارية حتى 10 أيام • أبيض",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 5,688 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "watches",
@@ -14875,14 +14875,14 @@
    "drop": false,
    "id": "stainless-steel-analog-watch-mtp-v005d-7b4udf",
    "image": "https://f.nooncdn.com/p/pzsku/Z16B97DBDC9B0153AFF3AZ/45/_/1706003651/372a5f07-4a00-4e1f-83a8-886b63bef791.jpg",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-23",
    "name": "ساعة كاسيو أنالوج ستانلس ستيل MTP-V005D-7B4UDF",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/stainless-steel-analog-watch-mtp-v005d-7b4udf/Z16B97DBDC9B0153AFF3AZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-23",
      "old_price": 2165,
      "price": 1564,
      "stale": true,
@@ -14902,17 +14902,17 @@
    "drop": false,
    "id": "men-stainless-steel-analog-watch-mtp-v004d-1budf",
    "image": "https://f.nooncdn.com/p/pzsku/Z0D18CF7CBB912269380BZ/45/_/1779791053/83a23169-986c-4769-a8d8-3d22a6b1f4df.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "ساعة كاسيو رجالي أنالوج ستانلس ستيل MTP-V004D-1BUDF",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/men-stainless-steel-analog-watch-mtp-v004d-1budf/N52424664A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-19",
+     "in_stock": false,
+     "last_checked": "2026-12-23",
      "old_price": 2512,
      "price": 1797,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/men-stainless-steel-analog-watch-mtp-v004d-1budf/N52424664A/p/"
     }
@@ -14920,8 +14920,8 @@
    "spec": "ساعة رجالي أنالوج • ستانلس ستيل",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 1,797 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "watches",
@@ -14929,14 +14929,14 @@
    "drop": false,
    "id": "women-stainless-steel-analog-watch-ltp-v004d",
    "image": "https://f.nooncdn.com/p/pzsku/Z652FBECC1F371A07892DZ/45/_/1779791293/0c02454e-ffb2-4579-bd2e-872191f35108.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "ساعة كاسيو حريمي أنالوج ستانلس ستيل LTP-V004D-7B2UDF",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/women-stainless-steel-analog-watch-ltp-v004d-7b2udf/N40052972A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 2502,
      "price": 1811,
      "stale": false,
@@ -14956,14 +14956,14 @@
    "drop": false,
    "id": "women-water-resistant-analog-watch-ltp-v004d",
    "image": "https://f.nooncdn.com/p/pzsku/Z8B737A973FCA638BB085Z/45/_/1779790601/553cdcd6-229a-44e4-9600-abce174180dc.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "ساعة كاسيو حريمي أنالوج مقاومة للماء LTP-V004D-1BUDF — 35 مم فضي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/women-water-resistant-analog-watch-ltp-v004d-1budf-35-mm-silver/N28975632A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 2690,
      "price": 1838,
      "stale": false,
@@ -14983,14 +14983,14 @@
    "drop": false,
    "id": "men-water-resistant-analog-watch-mtp-v004d-7budf",
    "image": "https://f.nooncdn.com/p/pzsku/ZE099CD1C2AF3B3C00AABZ/45/_/1779790721/24d1b2b1-2d8e-44e6-9b15-c2eaabe3e270.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "ساعة كاسيو رجالي أنالوج مقاومة للماء MTP-V004D-7BUDF — 40 مم فضي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/men-water-resistant-analog-watch-mtp-v004d-7budf-40-mm-silver/N11943604A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 2512,
      "price": 1847,
      "stale": false,
