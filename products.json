@@ -8765,7 +8765,7 @@
    "drop": false,
    "id": "honor-x5c-plus-4g-4gb-128gb-cyan",
    "image": "https://f.nooncdn.com/p/pzsku/Z1512D77E4D921BF506C5Z/45/_/1780572662/b489ba51-7877-49d4-95c9-371c27df05ba.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "هونر X5c بلس (4G) — 4 جيجا رام + 128 جيجا — سماوي",
    "old_price": 10499,
    "retailers": [
@@ -8773,7 +8773,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x5c-plus-4g-dual-sim-4gb-ram-128gb-ocean-cyan-middle-east-version/N70221571V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 10499,
      "price": 9199,
      "stale": false,
@@ -8793,7 +8793,7 @@
    "drop": false,
    "id": "honor-play-20a-4g-4gb-128gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z03D2A416843AD463B2A5Z/45/_/1788869635/47c53ed7-4f0e-45fc-901e-e2e75cd70808.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "هونر بلاي 20A (4G) — 4 جيجا رام + 128 جيجا — أسود",
    "old_price": 12299,
    "retailers": [
@@ -8801,7 +8801,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-midnight-black-4gb-ram-128gb-middle-east-version/N70434314V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 12299,
      "price": 10099,
      "stale": false,
@@ -8818,10 +8818,10 @@
   {
    "category": "phones",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "honor-play-20a-4g-4gb-128gb-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z229BAA6C2636250E96CDZ/45/_/1788783302/cc740b1a-0712-4f59-8561-9e40963caa78.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "هونر بلاي 20A (4G) — 4 جيجا رام + 128 جيجا — أزرق فاتح",
    "old_price": 12299,
    "retailers": [
@@ -8829,9 +8829,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-128gb-light-blue-middle-east-version/N70433721V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 12299,
-     "price": 9666,
+     "price": 9945,
      "read_at": "2026-12-19T23:34:00+02:00",
      "stale": false,
      "store": "noon",
@@ -8842,7 +8842,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 9,666 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 9,945 جنيه"
   },
   {
    "category": "phones",
@@ -8850,7 +8850,7 @@
    "drop": true,
    "id": "honor-x7e-4g-6gb-128gb-orange",
    "image": "https://f.nooncdn.com/p/pzsku/Z2C6F892E907FFC0BE474Z/45/_/1784101266/26e39960-6947-4aad-b0de-dc9a93803e20.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "هونر X7e (4G) — 6 جيجا رام + 128 جيجا — برتقالي",
    "old_price": 14499,
    "retailers": [
@@ -8858,9 +8858,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x7e-dual-sim-4g-sunrise-orange-6gb-ram-128gb-middle-east-version/N70372357V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 14499,
-     "price": 12174,
+     "price": 12099,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x7e-dual-sim-4g-sunrise-orange-6gb-ram-128gb-middle-east-version/N70372357V/p/"
@@ -8870,7 +8870,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 12,174 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "نون أرخص سعر حالي 12,099 جنيه — السعر نازل، اشتري دلوقتي"
   },
   {
    "category": "phones",
@@ -8878,7 +8878,7 @@
    "drop": false,
    "id": "honor-x7d-4g-8gb-256gb-gold",
    "image": "https://f.nooncdn.com/p/pzsku/Z8B22971D8EAECA21FA66Z/45/_/1780572344/a87d83ab-47c0-4307-b105-8349381696e1.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "هونر X7d (4G) — 8 جيجا رام + 256 جيجا — ذهبي",
    "old_price": null,
    "retailers": [
@@ -8886,7 +8886,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-dessert-gold-middle-east-version/N70211445V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 15199,
      "stale": false,
@@ -8906,7 +8906,7 @@
    "drop": false,
    "id": "honor-x8d-4g-8gb-256gb-gray",
    "image": "https://f.nooncdn.com/p/pzsku/Z7B7A6DB8EB5CA6EAC737Z/45/_/1780572394/78a503a3-fa7f-47dd-861c-29cb05de046a.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "هونر X8d (4G) — 8 جيجا رام + 256 جيجا — رمادي",
    "old_price": null,
    "retailers": [
@@ -8914,7 +8914,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 19999,
      "stale": false,
