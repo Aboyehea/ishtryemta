@@ -15495,14 +15495,14 @@
    "drop": true,
    "id": "wisal-edp-50ml",
    "image": "https://f.nooncdn.com/p/pnsku/N20676987A/45/_/1767607866/91903e0d-cd5d-48d7-8ada-bccea768eaf9.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "عطر وصال EDP — 50 مل",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/wisal-edp-50ml/N20676987A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 1787,
      "stale": false,
@@ -15522,14 +15522,14 @@
    "drop": true,
    "id": "aloe-eva-shampoo-with-aloe-vera-and-moroccan",
    "image": "https://f.nooncdn.com/p/pzsku/Z5E5C5857BB5A43F83DFEZ/45/_/1791839044/00d99c3f-dfdb-4d5f-8069-7a56d6fc8af7.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "شامبو ألو إيفا بالصبار وزيت الأرجان المغربي — 230 مل",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/aloe-eva-shampoo-with-aloe-vera-moroccan-argan-oil-230ml/Z5E5C5857BB5A43F83DFEZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 250,
      "price": 104,
      "stale": false,
@@ -15539,20 +15539,21 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/aloe-eva-shampoo-aloe-vera-moroccan-argan-oil-230-ml-packaging-may-vary/ZF3327C559C8FCD4EB6A1Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-17",
+     "in_stock": true,
+     "last_checked": "2026-12-23",
      "price": 112,
-     "stale": true,
+     "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/aloe-eva-shampoo-aloe-vera-moroccan-argan-oil-230-ml-packaging-may-vary/ZF3327C559C8FCD4EB6A1Z/p/"
+     "url": "https://www.noon.com/egypt-en/aloe-eva-shampoo-aloe-vera-moroccan-argan-oil-230-ml-packaging-may-vary/ZF3327C559C8FCD4EB6A1Z/p/",
+     "old_price": 232
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/aloe-eva-shampoo-with-aloe-vera-moroccan-argan-oil-230-ml/ZD0F92FBC44A3AB75F990Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": 330,
-     "price": 167,
+     "last_checked": "2026-12-23",
+     "old_price": 235,
+     "price": 158.65,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/aloe-eva-shampoo-with-aloe-vera-moroccan-argan-oil-230-ml/ZD0F92FBC44A3AB75F990Z/p/"
@@ -15561,7 +15562,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/aloe-eva-shampoo-aloe-vera-moroccan-argan-oil-230-ml-packaging-may-vary/ZB773B831D542A90FFA52Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 232,
      "price": 145.8,
      "stale": false,
@@ -15581,14 +15582,14 @@
    "drop": true,
    "id": "l-oreal-paris-elvive-fall-resist-with-aminexil",
    "image": "https://f.nooncdn.com/p/pzsku/Z442D631AFB4AEABB53FBZ/45/_/1790152226/d25a039d-4c9f-4883-b0e2-3103d5640bb1.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "شامبو لوريال باريس إلفيف فول ريزيست بالأمينيكسيل — 200 مل",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/l-oreal-paris-elvive-fall-resist-with-aminexil-reinforcing-shampoo-200-ml/Z442D631AFB4AEABB53FBZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 272,
      "price": 170.1,
      "stale": false,
@@ -15608,14 +15609,14 @@
    "drop": true,
    "id": "loreal-paris-elvive-glycolic-gloss-shampoo-for",
    "image": "https://f.nooncdn.com/p/pzsku/ZB6D58E4FE026E781CAFAZ/45/1751728836/ab2e01de-0bc0-456b-bf75-2063b0c5409b.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "شامبو لوريال باريس إلفيف جليكوليك جلوس للشعر الباهت — 200 مل",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/loreal-paris-elvive-glycolic-gloss-shampoo-for-dull-porous-hair-200ml/ZB6D58E4FE026E781CAFAZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 172.8,
      "stale": false,
@@ -15635,14 +15636,14 @@
    "drop": false,
    "id": "elvive-hyaluron-moisture-filling-shampoo-400-ml",
    "image": "https://f.nooncdn.com/p/pzsku/ZA306AE462D85D6AC7895Z/45/_/1777025727/bbfe9f2c-1bb8-4f8e-956b-2874fb8caa46.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "شامبو إلفيف هيالورون المرطب — 400 مل",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/elvive-hyaluron-moisture-filling-shampoo-400-ml/ZA306AE462D85D6AC7895Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 199,
      "stale": false,
@@ -15659,20 +15660,20 @@
   {
    "category": "beauty",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "aloe-eva-strengthening-hair-shampoo-conditioner",
    "image": "https://f.nooncdn.com/p/pzsku/Z5EF87FF84952D45F3667Z/45/_/1719903219/66a5274f-317d-45e5-8af8-7becb32894db.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "شامبو + بلسم ألو إيفا المقوي بالصبار وزيت الأرجان — 2 × 230 مل",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/aloe-eva-strengthening-hair-shampoo-conditioner-with-aloe-vera-and-moroccan-argan-oil-green2-x-230ml/Z5EF87FF84952D45F3667Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-19",
+     "in_stock": false,
+     "last_checked": "2026-12-23",
      "old_price": 299,
      "price": 194.72,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/aloe-eva-strengthening-hair-shampoo-conditioner-with-aloe-vera-and-moroccan-argan-oil-green2-x-230ml/Z5EF87FF84952D45F3667Z/p/"
     }
@@ -15680,8 +15681,8 @@
    "spec": "شامبو وبلسم • بالصبار وزيت الأرجان • 2 × 230 مل",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 199 لـ 194.72 — وفّرت 4.28 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "beauty",
