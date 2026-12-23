@@ -92,19 +92,19 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/fresh-ac-1-5hp-500011943.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/price/toshiba-fridge-gr-rt468we-dmn-49-338l.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ishtryemta.com/price/carrier-ac-1-5hp-m1sct-12crn-q8.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/price/toshiba-fridge-gr-rt468we-dmn-49-338l.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1837,7 +1837,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/air-conditioner-1-5-hp-cool-inverter-vs-midea-ac-1-5hp-msct-12cr.html</loc>
+    <loc>https://ishtryemta.com/compare/air-conditioner-1-5-hp-cool-inverter-vs-xtreme-pro-1-5hp-cool-only-m1seft.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/carrier-ac-1-5hp-m1sct-12crn-q8-vs-midea-ac-1-5hp-msct-12cr.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1934,12 +1940,6 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/toshiba-washer-tw-t21bu95uweg-8-5kg-vs-toshiba-washer-tw-bk90gf4eg-8kg.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/xtreme-pro-1-5hp-cool-only-m1seft-vs-carrier-ac-1-5hp-m1sct-12crn-q8.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -8515,13 +8515,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-perfumes.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-perfumes.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -8641,13 +8641,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-perfumes.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-tools.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-tools.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-perfumes.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
