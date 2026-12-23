@@ -13964,6 +13964,11 @@
   {
    "date": "2026-12-19",
    "lowest": 6000
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 5900,
+   "store": "noon"
   }
  ],
  "jac-oil-heater-ngh-3211b-11": [],
@@ -24963,6 +24968,11 @@
   {
    "date": "2026-12-22",
    "lowest": 18999,
+   "store": "jumia"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 19099,
    "store": "jumia"
   }
  ],
