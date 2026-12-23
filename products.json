@@ -23430,7 +23430,7 @@
   {
    "category": "home",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "ae-led-night-light",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2cf19d1409fc447194a0eb2a9184092bW.jpg",
    "last_checked": "2026-12-19",
@@ -23451,7 +23451,7 @@
       "source": "aliexpress cart",
       "to": "EG"
      },
-     "stale": false,
+     "stale": true,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005007038328076.html"
     }
@@ -23459,13 +23459,13 @@
    "spec": "مستشعر حركة ذكي • LED • فيشة EU • 90-260 فولت • إضاءة ليلية",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 126.15 لـ 124.11 — وفّرت 2.04 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "car",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "ae-car-phone-holder",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa9320613a51542e89207599b918269a25.jpg",
    "last_checked": "2026-12-19",
@@ -23476,8 +23476,9 @@
      "currency": "EGP",
      "delivery": "30 ديسمبر - 4 يناير",
      "free_shipping_egypt": true,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-19",
+     "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-24); row kept, page withdrawn",
      "price": 60.32,
      "shipping": {
       "checked": "2026-12-20",
@@ -23486,16 +23487,17 @@
       "source": "aliexpress cart",
       "to": "EG"
      },
-     "stale": false,
+     "stale": true,
      "store": "aliexpress",
+     "unavailable": true,
      "url": "https://www.aliexpress.com/item/1005013380955350.html"
     }
    ],
    "spec": "مغناطيسي قوي • دوران 360° • آيفون وسامسونج وريدمي • أسود وفضي",
-   "stores_priced": 1,
-   "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 60.39 لـ 60.32 — وفّرت 0.07 جنيه"
+   "stores_priced": 0,
+   "stores_tracked": 0,
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "beauty",
@@ -23513,6 +23515,7 @@
      "free_shipping_egypt": true,
      "in_stock": false,
      "last_checked": "2026-12-14",
+     "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-24); row kept, page withdrawn",
      "price": 545.65,
      "shipping": {
       "checked": "2026-12-20",
@@ -23523,6 +23526,7 @@
      },
      "stale": true,
      "store": "aliexpress",
+     "unavailable": true,
      "url": "https://www.aliexpress.com/item/1005007096660981.html"
     }
    ],
@@ -23538,7 +23542,7 @@
    "drop": true,
    "id": "ae-tuya-bulb",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0a8da41dba9141d7a38e6a2451752aacM.jpg",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "لمبة ذكية Tuya WiFi E27 RGB تحكم بالصوت",
    "retailers": [
     {
@@ -23547,9 +23551,9 @@
      "delivery": "29 ديسمبر - 4 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-22",
-     "old_price": 987.12,
-     "price": 493.56,
+     "last_checked": "2026-12-24",
+     "old_price": 985.24,
+     "price": 492.62,
      "shipping": {
       "checked": "2026-12-20",
       "cost": 0,
@@ -23566,7 +23570,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 495.49 لـ 493.56 جنيه على علي إكسبريس — وفّرت 1.93 جنيه"
+   "verdict_reason": "نزل من 493.56 لـ 492.62 جنيه على علي إكسبريس — وفّرت 0.94 جنيه"
   },
   {
    "category": "home",
