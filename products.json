@@ -7771,19 +7771,19 @@
   {
    "category": "phones",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "oppo-a6x-4g-4gb-128gb-purple",
    "image": "https://f.nooncdn.com/p/pzsku/Z461648F12DE1D20C86A2Z/45/_/1780306355/63a45ecf-e362-4533-a100-760ba1e06b67.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "أوبو A6X (4G) — 4 جيجا رام + 128 جيجا — بنفسجي غامق",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/a6x-dual-sim-4g-plum-purple-4gb-ram-128gb-middle-east-version/N70267680V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 11995,
+     "price": 11999,
      "read_at": "2026-12-19T22:47:00+02:00",
      "stale": false,
      "store": "noon",
@@ -7794,24 +7794,24 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 11,995 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 11,999 جنيه"
   },
   {
    "category": "phones",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "oppo-a6-4g-8gb-256gb-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z31BEC25C565F35B09F21Z/45/_/1780306684/c4092e9e-1b9f-48b8-ba5f-7e112fb8175f.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "أوبو A6 (4G) — 8 جيجا رام + 256 جيجا — أزرق ياقوتي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/a6-dual-sim-sapphire-blue-8gb-ram-256gb-4g-middle-east-version/N70289979V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": 19000,
-     "price": 17590,
+     "last_checked": "2026-12-23",
+     "old_price": null,
+     "price": 17650,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/a6-dual-sim-sapphire-blue-8gb-ram-256gb-4g-middle-east-version/N70289979V/p/"
@@ -7821,7 +7821,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 17,650 لـ 17,590 جنيه — وفّرت 60 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 17,650 جنيه"
   },
   {
    "category": "phones",
@@ -7829,16 +7829,16 @@
    "drop": true,
    "id": "oppo-a6-4g-8gb-256gb-gold",
    "image": "https://f.nooncdn.com/p/pzsku/ZD10CBCBB5296F0585081Z/45/_/1780306545/389e1dbf-a369-4932-89ee-bc54346cff08.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "أوبو A6 (4G) — 8 جيجا رام + 256 جيجا — ذهبي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/a6-dual-sim-aurora-gold-8gb-ram-256gb-4g-middle-east-version/N70289970V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": null,
-     "price": 17399,
+     "last_checked": "2026-12-23",
+     "old_price": 19000,
+     "price": 17149,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/a6-dual-sim-aurora-gold-8gb-ram-256gb-4g-middle-east-version/N70289970V/p/"
@@ -7848,7 +7848,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 17,650 لـ 17,399 جنيه — وفّرت 251 جنيه"
+   "verdict_reason": "نزل من 17,399 لـ 17,149 جنيه — وفّرت 250 جنيه"
   },
   {
    "category": "phones",
@@ -7856,14 +7856,14 @@
    "drop": true,
    "id": "oppo-reno-15f-5g-8gb-256gb-blue",
    "image": "https://f.nooncdn.com/p/pzsku/ZDAE3C6F4E6EFA13F62C3Z/45/_/1780306438/51e76a4a-8128-4b63-acde-f52bebc8aad0.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "أوبو رينو 15F (5G) — 8 جيجا رام + 256 جيجا — أزرق",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/reno-15f-dual-sim-aurora-blue-8gb-ram-256gb-5g-middle-east-version/N70338772V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 26790,
      "stale": false,
@@ -7880,19 +7880,19 @@
   {
    "category": "phones",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "oppo-reno-16f-5g-8gb-256gb-purple",
    "image": "https://f.nooncdn.com/p/pzsku/ZE37E6C96C3C2225B4BDAZ/45/_/1786116002/1b3164f7-57de-462b-abbe-1b87adc257f7.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "أوبو رينو 16F (5G) — 8 جيجا رام + 256 جيجا — بنفسجي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-twilight-violet-8gb-ram-256gb-middle-east-version/N70405059V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": null,
-     "price": 29821,
+     "last_checked": "2026-12-23",
+     "old_price": 32000,
+     "price": 29299,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-twilight-violet-8gb-ram-256gb-middle-east-version/N70405059V/p/"
@@ -7902,7 +7902,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 29,821 جنيه"
+   "verdict_reason": "نزل من 29,821 لـ 29,299 جنيه — وفّرت 522 جنيه"
   },
   {
    "category": "phones",
@@ -7910,16 +7910,16 @@
    "drop": true,
    "id": "oppo-reno-16f-5g-8gb-256gb-white",
    "image": "https://f.nooncdn.com/p/pzsku/Z161264BD3F477FFFA405Z/45/_/1786115999/521bb68e-6b44-4f1d-951d-cb0baed40892.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "أوبو رينو 16F (5G) — 8 جيجا رام + 256 جيجا — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-pop-white-8gb-ram-256gb-middle-east-version/N70405058V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 30117.65,
+     "price": 30116.05,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-pop-white-8gb-ram-256gb-middle-east-version/N70405058V/p/"
@@ -7929,7 +7929,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 30,282.20 لـ 30,117.65 — وفّرت 164.55 جنيه"
+   "verdict_reason": "نزل من 30,117.65 لـ 30,116.05 جنيه — وفّرت 1.6 جنيه"
   },
   {
    "category": "phones",
