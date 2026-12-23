@@ -6906,7 +6906,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-black-8gb-ram-256gb-middle-east-version/N70214277V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 18888,
      "price": 16699,
      "stale": false,
@@ -6923,7 +6923,7 @@
   {
    "category": "phones",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "samsung-galaxy-a17-5g-8gb-256gb-gray",
    "image": "https://f.nooncdn.com/p/pzsku/Z020A2AE6891C6407D3EAZ/45/_/1790066543/b772b854-497d-4d2c-8dd0-1ccddbc39244.jpg",
    "last_checked": "2026-12-18",
@@ -6934,9 +6934,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-gray-8gb-256gb-5g-middle-east-version/N70202456V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 20999,
-     "price": 18518,
+     "price": 18444,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-gray-8gb-256gb-5g-middle-east-version/N70202456V/p/"
@@ -6946,12 +6946,12 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 18,518 جنيه"
+   "verdict_reason": "نزل من 18,518 لـ 18,444 — وفّرت 74 جنيه"
   },
   {
    "category": "phones",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "samsung-galaxy-a17-5g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZC7339201765BCD7A37B5Z/45/_/1772091264/aba96d86-0c9a-455d-bd8d-0a3179ef8f9b.jpg",
    "last_checked": "2026-12-18",
@@ -6962,9 +6962,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-black-8gb-256gb-5g-middle-east-version/N70202458V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 20999,
-     "price": 18299,
+     "price": 18444,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-black-8gb-256gb-5g-middle-east-version/N70202458V/p/"
@@ -6974,7 +6974,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 18,299 جنيه — نزل من 18,444، وفّرت 145 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 18,444 جنيه"
   },
   {
    "category": "phones",
@@ -6990,7 +6990,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a36-5g-dual-sim-awesome-white-8gb-ram-256gb-middle-east-version/N70158921V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 27999,
      "price": 20999,
      "stale": false,
@@ -7017,7 +7017,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ram-128gb-middle-east-version/N70158926V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-23",
      "price": 24000,
      "stale": true,
      "store": "noon",
@@ -7044,9 +7044,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ram-256gb-middle-east-version/N70158930V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
-     "price": 25650,
+     "last_checked": "2026-12-23",
+     "price": 25590,
      "read_at": "2026-12-19T22:11:00+02:00",
      "stale": false,
      "store": "noon",
@@ -7056,7 +7055,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ram-256gb-middle-east-version-original-free-samsung-adapter-25w/N72207442V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-23",
      "price": 25195,
      "stale": true,
      "store": "noon",
@@ -7067,7 +7066,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 25,650 جنيه"
+   "verdict_reason": "نزل من 25,650 لـ 25,590 — وفّرت 60 جنيه"
   },
   {
    "category": "phones",
