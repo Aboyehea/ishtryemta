@@ -548,7 +548,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/hp-victus-15-fa2013dx-core-i5-13420h-8gb-512gb.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -788,7 +788,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/honor-x9e-pro-5g-8gb-256gb-black.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -800,7 +800,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/honor-600-5g-12gb-256gb-black.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6277,7 +6277,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/hp-15-fd1062ne-core-ultra-7-155h-8gb-vs-lenovo-ideapad-slim-3-15irh8-core-i5.html</loc>
+    <loc>https://ishtryemta.com/compare/hp-15-fd1062ne-core-ultra-7-155h-8gb-vs-lenovo-ideapad-slim-3-15iph11-core.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -6721,6 +6721,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/compare/samsung-galaxy-a56-5g-8gb-128gb-graphite-vs-honor-x9d-5g-12gb-256gb-gold.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/compare/samsung-galaxy-a56-5g-8gb-128gb-graphite-vs-xiaomi-redmi-note-17-pro-5g-8gb-256gb.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -6806,12 +6812,6 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/xiaomi-redmi-a7-pro-4g-4gb-128gb-black-vs-infinix-hot-60-pro.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/xiaomi-redmi-note-14-pro-vs-honor-x9d-5g-12gb-256gb-gold.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -8527,13 +8527,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-perfumes.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-perfumes.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -8629,14 +8629,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
