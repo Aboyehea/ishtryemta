@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/toshiba-fridge-gr-rt468we-dmn-49-338l.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1855,7 +1855,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/fresh-fridge-369-vs-toshiba-fridge-gr-rt558we-pmn-57-411l.html</loc>
+    <loc>https://ishtryemta.com/compare/fresh-fridge-369-vs-toshiba-fridge-gr-rt468we-dmn-49-338l.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1915,13 +1915,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/toshiba-fridge-gr-rt468we-dmn-49-338l-vs-toshiba-washer-aw-uk1100hupeg-11kg.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/toshiba-fridge-gr-rt468we-dmn-49-338l-vs-toshiba-washer-tw-t21bu95uweg-8-5kg.html</loc>
+    <loc>https://ishtryemta.com/compare/toshiba-fridge-gr-rt468we-dmn-49-338l-vs-toshiba-washer-tw-bk90gf4eg-8kg.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1940,6 +1934,12 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/toshiba-washer-tw-bk90gf4eg-8kg-vs-toshiba-washer-aw-uk1100hupeg-11kg.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/toshiba-washer-tw-t21bu95uweg-8-5kg-vs-toshiba-washer-aw-uk1100hupeg-11kg.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -8521,13 +8521,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-perfumes.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-perfumes.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -8623,14 +8623,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -8647,13 +8647,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-tools.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-perfumes.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-perfumes.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-tools.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
