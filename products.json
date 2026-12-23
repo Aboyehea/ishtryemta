@@ -15007,19 +15007,19 @@
   {
    "category": "watches",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "men-stainless-steel-analog-wrist-watch-mtp-v005d",
    "image": "https://f.nooncdn.com/p/pzsku/Z18353FFFBC96F581899FZ/45/_/1779791787/5d137e5f-876f-4f52-af24-b10e08f96331.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "ساعة كاسيو رجالي أنالوج ستانلس ستيل MTP-V005D-1B4UDF — 47 مم فضي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/men-stainless-steel-analog-wrist-watch-mtp-v005d-1b4udf-47-mm-silver/N51474473A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
-     "price": 2165,
+     "last_checked": "2026-12-23",
+     "old_price": 2165,
+     "price": 2052,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/men-stainless-steel-analog-wrist-watch-mtp-v005d-1b4udf-47-mm-silver/N51474473A/p/"
@@ -15029,7 +15029,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 2,165 جنيه."
+   "verdict_reason": "نزل من 2,165 لـ 2,052 — وفّرت 113 جنيه"
   },
   {
    "category": "watches",
@@ -15037,14 +15037,14 @@
    "drop": false,
    "id": "stainless-steel-analog-wrist-watch-mtp-vd01d",
    "image": "https://f.nooncdn.com/p/pzsku/Z4D2B1E713640CE2F7D00Z/45/_/1724159164/79d25327-6775-48a4-9a0f-5f9e6fc98505.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "ساعة كاسيو أنالوج ستانلس ستيل MTP-VD01D-1E2VUDF",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/stainless-steel-analog-wrist-watch-mtp-vd01d-1e2vudf/Z4D2B1E713640CE2F7D00Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 3339,
      "price": 2424,
      "stale": false,
@@ -15064,14 +15064,14 @@
    "drop": false,
    "id": "women-stainless-steel-analog-watch-ltp-1335d-4avdf",
    "image": "https://f.nooncdn.com/p/pzsku/Z0C1FC33E7399DC80E64CZ/45/_/1779791616/f6fb7546-399f-47d5-b24c-7fb3690fc705.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "ساعة كاسيو حريمي أنالوج ستانلس ستيل LTP-1335D-4AVDF",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/women-stainless-steel-analog-watch-ltp-1335d-4avdf/N40052910A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 4280,
      "price": 2928,
      "stale": false,
@@ -15091,14 +15091,14 @@
    "drop": false,
    "id": "women-water-resistant-analog-watch-ltp-1335d-7avdf",
    "image": "https://f.nooncdn.com/p/pzsku/Z9B64DB2E8566A3A4D7CDZ/45/_/1779790539/58c57048-d66b-4500-b1b3-2020d4dd16e7.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "ساعة كاسيو حريمي أنالوج مقاومة للماء LTP-1335D-7AVDF",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/women-water-resistant-analog-watch-ltp-1335d-7avdf/N28431176A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 4280,
      "price": 2928,
      "stale": false,
@@ -15118,14 +15118,14 @@
    "drop": false,
    "id": "men-stainless-steel-analog-watch-mtp-vd01d-1evudf",
    "image": "https://f.nooncdn.com/p/pzsku/Z12AC56BA4D80F7B444F7Z/45/_/1779790687/5a3b1882-bd1d-4f25-8ff5-5ed5b45289b5.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "ساعة كاسيو رجالي أنالوج ستانلس ستيل MTP-VD01D-1EVUDF",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/men-stainless-steel-analog-watch-mtp-vd01d-1evudf/N14155046A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 3512,
      "stale": false,
@@ -15145,14 +15145,14 @@
    "drop": false,
    "id": "stainless-steel-analog-wrist-watch-mtp-vd01d-2",
    "image": "https://f.nooncdn.com/p/pzsku/Z4B0280A19FD2AB671291Z/45/_/1787569553/7a782cf3-f4cc-4a2c-aa30-5e2ade3a3037.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "ساعة كاسيو أنالوج ستانلس ستيل MTP-VD01D-1CVUDF",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/stainless-steel-analog-wrist-watch-mtp-vd01d-1cvudf/Z4B0280A19FD2AB671291Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 3520,
      "stale": false,
