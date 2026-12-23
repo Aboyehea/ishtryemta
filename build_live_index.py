@@ -299,8 +299,11 @@ def build_compare(products_path, out_path):
             if store in seen:
                 continue
             seen.add(store)
-            offers.append([STORE_LABELS_AR.get(store, store), r["price"],
-                           r.get("affiliate_url") or r.get("url")])
+            # OWNER RULE 2026-12-21: Noon pays nothing on Egyptian orders
+            # (UAE/KSA programme only), so its price ships as reference text
+            # with NO buy URL - the live UI must never link or button it.
+            link = "" if store == "noon" else (r.get("affiliate_url") or r.get("url"))
+            offers.append([STORE_LABELS_AR.get(store, store), r["price"], link])
         if len(offers) < 2:
             continue
         cat = p.get("category", "")
