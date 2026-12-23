@@ -3152,6 +3152,10 @@
   {
    "date": "2026-12-18",
    "lowest": 5890
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 5899
   }
  ],
  "ariston-water-heater-10-liter-natural-gas-with": [
@@ -3198,6 +3202,10 @@
   {
    "date": "2026-12-18",
    "lowest": 5908.95
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 5899.9
   }
  ],
  "asus-rog-strix-g16-g614ph-ryzen-9-8940hx-16gb-512gb": [
@@ -8354,6 +8362,10 @@
   {
    "date": "2026-12-05",
    "lowest": 2762.1
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 3299
   }
  ],
  "fresh-fridge-369": [
@@ -11595,6 +11607,10 @@
    "date": "2026-12-21",
    "lowest": 7498.95,
    "store": "noon"
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 7487.4
   }
  ],
  "hp-15-fd1062ne-core-ultra-7-155h-8gb-512gb": [
