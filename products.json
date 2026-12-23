@@ -22359,7 +22359,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/imou-cell-3c-2k-security-camera-3mp-wi-fi-battery-camera-all-in-one-with-solar-panel-wireless-outdoor-camera-2-4-ghz-full-color-night-vision-home-cctv-camera-5000mah-rechargeable-battery-two-way-audio-support-sd-card-up-to-256gb/N70191842V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 3099,
      "stale": false,
@@ -22386,7 +22386,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/cb2-security-camera-with-battery-1080p-wifi-camera-cctv-with-pir-motion-smart-human-detection-two-way-audio-talk-easy-install-with-magnetic-base-supported-cloud-sd-card-storage/N70072533V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 3999,
      "price": 3500,
      "stale": false,
@@ -22413,7 +22413,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/cb3-security-camera-with-battery-1080p-wifi-camera-cctv-outdoor-wire-free-ip-camera-with-two-way-audio-waterproof-pir-senser-smart-human-motion-detection-work-with-solar-panel-alexa/N53350778A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 4150,
      "stale": false,
@@ -22440,7 +22440,7 @@
     {
      "affiliate_url": "https://jmia.io/2912joN",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 17430,
      "price": 13770,
      "stale": false,
@@ -22451,7 +22451,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a18-dual-sim-4g-silver-4gb-ram-128gb-middle-east-version/N72566353V/p/?o=ea0878a5120bcebc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 15349,
      "price": 12999,
      "stale": false,
@@ -22478,7 +22478,7 @@
     {
      "affiliate_url": "https://jmia.io/GX1fHog",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 715,
      "price": 645,
      "stale": false,
@@ -22487,11 +22487,11 @@
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/maybelline-new-york-lifter-lip-gloss-008-stone/ZDAEBFB2D7DA4EBFE7B05Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-     "in_stock": true,
-     "last_checked": "2026-12-19",
+     "in_stock": false,
+     "last_checked": "2026-12-24",
      "old_price": 600,
      "price": 499,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/maybelline-new-york-lifter-lip-gloss-008-stone/ZDAEBFB2D7DA4EBFE7B05Z/p/"
     }
@@ -22499,8 +22499,8 @@
    "spec": "ملمع شفاه مرطب بحمض الهيالورونيك — 5.4 مل — درجة 008 ستون",
    "stores_priced": 2,
    "stores_tracked": 2,
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 499 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 499 لـ 645 — استنى نزول"
   },
   {
    "category": "beauty",
@@ -22515,7 +22515,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/clary-hair-mask-with-procapil-300ml/Z10EA0A285CE735FE308EZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 220,
      "stale": false,
@@ -22524,11 +22524,11 @@
     },
     {
      "affiliate_url": "https://jmia.io/JgT9p24",
-     "in_stock": true,
-     "last_checked": "2026-12-19",
+     "in_stock": false,
+     "last_checked": "2026-12-24",
      "old_price": 420,
      "price": 334.99,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/clary-hair-mask-with-procapil-300ml-130035297.html"
     }
