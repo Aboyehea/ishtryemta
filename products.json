@@ -17761,7 +17761,7 @@
    "drop": true,
    "id": "icon-2-in-1-foldable-treadmill-with-crazy-fit-vibration-plat",
    "image": "https://f.nooncdn.com/p/pzsku/Z1EF1E175E0618BE46DEEZ/45/_/1795093475/3c599cb2-680f-4ad4-86fe-323beb990b4d.jpg",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "name": "مشاية كهربائية أيكون — 110 كجم",
    "old_price": null,
    "retailers": [
@@ -17769,7 +17769,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/icon-2-in-1-foldable-treadmill-with-crazy-fit-vibration-plate-side-massage-running-walking-machine-adjustable-incline-8-shock-absorbers-110kg-capacity/Z1EF1E175E0618BE46DEEZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-23",
      "old_price": 18000,
      "price": 11989,
      "stale": false,
@@ -17786,10 +17786,10 @@
   {
    "category": "sports",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "con-f02d-multi-function-motorized-treadmill-2-0-hp-120kg-cap",
    "image": "https://f.nooncdn.com/p/pzsku/ZA9DED8D222E182C6356BZ/45/_/1794666960/522f92bc-0db8-4d7d-b1c8-03b3d950601b.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "مشاية كهربائية F02D — 2.0 حصان • 120 كجم",
    "old_price": null,
    "retailers": [
@@ -17797,9 +17797,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/con-f02d-multi-function-motorized-treadmill-2-0-hp-120kg-capacity-with-massage-belt-twister-dumbbells/ZA9DED8D222E182C6356BZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
-     "price": 15809,
+     "last_checked": "2026-12-23",
+     "old_price": 15809,
+     "price": 13206,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/con-f02d-multi-function-motorized-treadmill-2-0-hp-120kg-capacity-with-massage-belt-twister-dumbbells/ZA9DED8D222E182C6356BZ/p/"
@@ -17808,8 +17808,8 @@
    "spec": "F02D",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 15,809 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 15,809 لـ 13,206 جنيه على نون — وفّرت 2,603 جنيه"
   },
   {
    "category": "sports",
@@ -17817,7 +17817,7 @@
    "drop": false,
    "id": "icon-3220-electric-treadmill-2-5hp-motor-14-speeds-15-level",
    "image": "https://f.nooncdn.com/p/pzsku/Z8981AB42FFB9FE2858C3Z/45/_/1794766203/7b587eba-6db7-4f02-9965-760e0b55a92c.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "مشاية كهربائية أيكون 3220 — 2.5 حصان • 120 كجم • 14 سرعات",
    "old_price": null,
    "retailers": [
@@ -17825,9 +17825,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/icon-3220-electric-treadmill-2-5hp-motor-14-speeds-15-level-auto-incline-shock-absorption-up-to-120kg/Z8981AB42FFB9FE2858C3Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 16399,
+     "price": 16859,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/icon-3220-electric-treadmill-2-5hp-motor-14-speeds-15-level-auto-incline-shock-absorption-up-to-120kg/Z8981AB42FFB9FE2858C3Z/p/"
@@ -17837,7 +17837,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 16,399 جنيه — السعر طلع، استنى نزول"
+   "verdict_reason": "نون أرخص سعر حالي 16,859 جنيه — السعر طلع، استنى نزول"
   },
   {
    "category": "sports",
@@ -17845,14 +17845,14 @@
    "drop": false,
    "id": "foldable-home-treadmill-supports-up-to-120-kg-features-a-mul",
    "image": "https://f.nooncdn.com/p/pzsku/Z432F1E02B9528FB99D58Z/45/_/1780916818/d767a06b-4602-430c-a9fa-8814ed9c91e9.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "مشاية كهربائية — 120 كجم",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/foldable-home-treadmill-supports-up-to-120-kg-features-a-multi-function-lcd-screen-shock-absorption-system-and-wheels-for-easy-transport-and-storage/Z432F1E02B9528FB99D58Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 17500,
      "stale": false,
@@ -17872,14 +17872,14 @@
    "drop": true,
    "id": "foldable-treadmill-3hp-dc-turbo-motor-120kg-speed-1-12km-h-l",
    "image": "https://f.nooncdn.com/p/pzsku/Z17FEC2BD304276BEEF58Z/45/_/1780915975/68f8475f-73aa-4955-8eff-f5af7779b75a.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "مشاية كهربائية — 3 حصان • 120 كجم • حتى 12 كم/ساعة",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/foldable-treadmill-3hp-dc-turbo-motor-120kg-speed-1-12km-h-lcd-display-running-surface-42x120cm-manual-incline/Z17FEC2BD304276BEEF58Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 21800,
      "price": 18842,
      "stale": false,
@@ -17890,7 +17890,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/foldable-treadmill-dc-turbo-3hp-120kg-speed-1-12km-h-led-display-manual-incline-3-levels-running-surface-42x120cm-for-home/ZB22098D78B33D73AB17AZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 23180,
      "price": 20240,
      "stale": false,
@@ -17910,14 +17910,14 @@
    "drop": true,
    "id": "wp400f4-foldable-walkingpad-z1f-compact-and-foldable-ultra-q",
    "image": "https://f.nooncdn.com/p/pzsku/Z716B947A95087478DEABZ/45/1759924316/bd0e06d6-7b13-4e33-8589-12ee00a357d3.jpg",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "name": "مشاية كهربائية ووكينج باد WP400F4",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/wp400f4-foldable-walkingpad-z1f-compact-and-foldable-ultra-quiet-motor-ks-fit-app-handheld-remote-control/Z716B947A95087478DEABZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-23",
      "old_price": 25000,
      "price": 19756,
      "stale": false,

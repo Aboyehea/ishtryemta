@@ -5855,6 +5855,11 @@
   {
    "date": "2026-12-19",
    "lowest": 15809
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 13206,
+   "store": "noon"
   }
  ],
  "cooling-only-split-mission-air-conditioner-2-25": [
@@ -12305,6 +12310,11 @@
   {
    "date": "2026-12-19",
    "lowest": 16399
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 16859,
+   "store": "noon"
   }
  ],
  "idea-tab-luna-grey-11-inch-8gb-256gb-5g-with-tab-pen-and-fol": [
