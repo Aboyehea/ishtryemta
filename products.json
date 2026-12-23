@@ -13045,19 +13045,19 @@
   {
    "category": "kitchen",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "digital-7-in-1-multifunction-air-fryer-1500w-8-6l",
    "image": "https://f.nooncdn.com/p/pzsku/Z747C6B5EC82321F87CDBZ/45/_/1779705057/ea16d283-56a9-4b04-86cc-9d2a0d5771e6.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "قلاية بلاك أند ديكر الهوائية 7 في 1 1500 وات 5.5 لتر AF5539-B5 — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/digital-7-in-1-multifunction-air-fryer-1500w-8-6l-1-4kg-capacity-with-rapid-hot-air-circulation-for-frying-grilling-broiling-roasting-and-baking-5-5-l-1500-w-af5539-b5-black/N70068614V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 5980,
-     "price": 4799,
+     "price": 4399.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/digital-7-in-1-multifunction-air-fryer-1500w-8-6l-1-4kg-capacity-with-rapid-hot-air-circulation-for-frying-grilling-broiling-roasting-and-baking-5-5-l-1500-w-af5539-b5-black/N70068614V/p/"
@@ -13066,8 +13066,8 @@
    "spec": "قلاية هوائية رقمية • 1500 وات • 5.5 لتر • 7 وظائف • أسود",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 4,399.95 لـ 4,799 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 4,399.95 جنيه"
   },
   {
    "category": "kitchen",
@@ -13075,14 +13075,14 @@
    "drop": false,
    "id": "black-and-decker-1700w-air-fryer-8l-capacity",
    "image": "https://f.nooncdn.com/p/pzsku/Z822D769087615A70F207Z/45/_/1779704988/115969d3-54b3-474b-a8e2-8ca1d2146786.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "قلاية بلاك أند ديكر الهوائية 1700 وات 8 لتر SAF80-B5 — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/black-decker-1700w-air-fryer-8l-capacity-digital-touch-control-7-preset-functions-adjustable-temp-timer-rapid-air-convection-shake-alert-removable-crisper-plate-saf80-b5-8-l-1700-w-saf80-b5-black/N70131919V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 7499,
      "price": 5449,
      "stale": false,
@@ -13102,16 +13102,16 @@
    "drop": true,
    "id": "air-fryer-1700w-8l-large-capacity-digital-touch",
    "image": "https://f.nooncdn.com/p/pzsku/Z8C0FA171CB3E89F7A726Z/45/_/1779705901/dc037c55-ec22-457d-a05c-a81a3d04efce.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "قلاية هوائية 1700 وات 8 لتر SAF80W-B5 — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/air-fryer-1700w-8l-large-capacity-digital-touch-control-7-preset-functions-adjustable-temperature-80-200-c-timer-rapid-air-convection-removable-crisper-plate-8-l-1700-w-saf80w-b5-black/N70125692V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-20",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 5382.75,
+     "price": 5308,
      "read_at": "2026-12-20T02:39:00+02:00",
      "stale": false,
      "store": "noon",
@@ -13122,24 +13122,24 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 5,382.75 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 5,308 جنيه"
   },
   {
    "category": "kitchen",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "airfryer-xl-see-through-cooking-window-13-cooking",
    "image": "https://f.nooncdn.com/p/pzsku/Z3EA667C57F07DA7F33B7Z/45/_/1780913397/ee2ac02b-3dda-460b-854d-225dcb4bec1e.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "قلاية فيليبس الهوائية XL 1700 وات 6.2 لتر NA230/09 — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/airfryer-xl-see-through-cooking-window-13-cooking-methods-9-preset-functions-touchscreen-rapid-air-technology-6-2-l-1700-w-na230-09-black/N70131429V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": 7999,
-     "price": 6199,
+     "last_checked": "2026-12-23",
+     "old_price": null,
+     "price": 6190.9,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/airfryer-xl-see-through-cooking-window-13-cooking-methods-9-preset-functions-touchscreen-rapid-air-technology-6-2-l-1700-w-na230-09-black/N70131429V/p/"
@@ -13149,7 +13149,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 6,199 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 6,190.9 جنيه"
   },
   {
    "category": "kitchen",
@@ -13157,26 +13157,26 @@
    "drop": false,
    "id": "5-6l-1-5kg-xl-digital-air-fryer-for-frying",
    "image": "https://f.nooncdn.com/p/pzsku/ZD445BBAC65CF4CE1C291Z/45/_/1779704239/70395f0a-78b2-4d54-b312-3d7a1b751b14.jpg",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-23",
    "name": "قلاية بلاك أند ديكر الهوائية XL 1800 وات 5.6 لتر AF625-B5 — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/5-6l-1-5kg-xl-digital-air-fryer-for-frying-grilling-broiling-roasting-and-baking-5-6-l-1800-w-af625-b5-black/N53368555A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-16",
+     "in_stock": true,
+     "last_checked": "2026-12-23",
      "old_price": 6765.59,
      "price": 5999,
-     "stale": true,
+     "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/5-6l-1-5kg-xl-digital-air-fryer-for-frying-grilling-broiling-roasting-and-baking-5-6-l-1800-w-af625-b5-black/N53368555A/p/"
     }
    ],
    "spec": "قلاية هوائية رقمية • 1800 وات • 5.6 لتر • أسود",
-   "stores_priced": 0,
-   "stores_tracked": 0,
-   "verdict": "wait",
-   "verdict_reason": "غير متوفر حاليًا على نون — استنى رجوعه"
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 5,999 جنيه"
   },
   {
    "category": "kitchen",
@@ -13184,14 +13184,14 @@
    "drop": false,
    "id": "xl-digital-air-fryer-7-5l-capacity-7-presets-360",
    "image": "https://f.nooncdn.com/p/pzsku/ZF519B607126FF45BC6AEZ/45/_/1779705150/4b84eefe-8d09-40ff-8e2b-be829ec21778.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "قلاية بلاك أند ديكر الهوائية XL 1700 وات 5.8 لتر AF700-B5 — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/xl-digital-air-fryer-7-5l-capacity-7-presets-360-rapid-air-convection-tech-temp-time-control-for-little-nooil-healthy-frying-grilling-roasting-and-baking-5-8-l-1700-w-af700-b5-black/N53332985A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 7000,
      "price": 6332,
      "stale": false,
