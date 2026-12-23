@@ -19987,14 +19987,14 @@
    "drop": false,
    "id": "el-shabah-stand-fan-18-inch-7-5-w-fst-542-multicolor",
    "image": "https://f.nooncdn.com/p/pzsku/Z6AFB6887350DA7E9710DZ/45/_/1778748064/57704295-bb5e-4bc5-9540-b6fcffca2fd8.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "مروحة الشبح FST-542 — متعدد الألوان • 7.5 وات • 18 بوصة",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/el-shabah-stand-fan-18-inch-7-5-w-fst-542-multicolor/N44464482A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 2600,
      "price": 1999,
      "stale": false,
@@ -20014,17 +20014,17 @@
    "drop": false,
    "id": "fresh-stand-fan-shabah-18-inch-without-remote",
    "image": "https://f.nooncdn.com/p/ca31f188eaef53dd8d2a0be91d06bbca|pzsku/ZE0F53A6661251AB894A4Z/45/1771074848/07ec3cbd-c08e-44f6-9f6a-a88615aafdc1.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "مروحة فريش — 18 بوصة",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/fresh-stand-fan-shabah-18-inch-without-remote/ZE0F53A6661251AB894A4Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-19",
+     "in_stock": false,
+     "last_checked": "2026-12-23",
      "old_price": 2499,
      "price": 2049,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/fresh-stand-fan-shabah-18-inch-without-remote/ZE0F53A6661251AB894A4Z/p/"
     },
@@ -20032,7 +20032,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/fresh-stand-fan-18-inch-shabah-with-remote/ZCEC1F0FBCEDFD493180CZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-13",
+     "last_checked": "2026-12-23",
      "price": 2150,
      "stale": true,
      "store": "noon",
@@ -20042,8 +20042,8 @@
    "spec": "للبيت",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 2,049 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "home",
@@ -20051,14 +20051,14 @@
    "drop": false,
    "id": "silence-force-desk-fan-16-inches-3-speeds-100-m-75-w-vg4110e",
    "image": "https://f.nooncdn.com/p/pzsku/ZA7787F7182AEA3808E4BZ/45/_/1779705710/69415b82-b7a4-44cf-8cf1-0c9f73ed4a8f.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "مروحة VG4110EE — أسود • 75 وات • 16 بوصة • 3 سرعات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/silence-force-desk-fan-16-inches-3-speeds-100-m-75-w-vg4110ee-black/N70060600V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 2099,
      "stale": false,
@@ -20078,14 +20078,14 @@
    "drop": false,
    "id": "stand-fan-shabah-remote-18-gsfp-18-red-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z2B82320EC3E9526658CEZ/45/_/1777054650/978d7830-0711-4d39-a021-7a73c9db328a.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "مروحة GSFP-18 — أسود • 18 بوصة",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/stand-fan-shabah-remote-18-gsfp-18-red-black/Z2B82320EC3E9526658CEZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 3000,
      "price": 2199,
      "stale": false,
@@ -20115,7 +20115,7 @@
      "last_checked": "2026-12-19",
      "old_price": 4876,
      "price": 3834,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/tefal-turbo-stand-fan-53-w-vy5391e2-black/N70117215V/p/"
     }
@@ -20124,7 +20124,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر زاد على نون من 2,299.95 لـ 3,834 جنيه — استنى"
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "home",
@@ -20132,14 +20132,14 @@
    "drop": true,
    "id": "silence-force-stand-fan-16-inch-3-speeds-with-remote-control",
    "image": "https://f.nooncdn.com/p/pzsku/Z19123B3624A304E6CC8FZ/45/_/1779705164/54c3e1ef-828e-44e4-8bfb-1889989ac48a.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "مروحة VG413 — أسود • 16 بوصة • 3 سرعات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/silence-force-stand-fan-16-inch-3-speeds-with-remote-control-and-adjustable-height-vg413-black/N53179755A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 2407.5,
      "stale": false,
