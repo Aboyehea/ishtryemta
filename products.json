@@ -13536,17 +13536,17 @@
    "drop": false,
    "id": "toshiba-microwave-25-liter-inverter-900-watt",
    "image": "https://f.nooncdn.com/p/pzsku/ZCB7EFCDBBE3D0EEA0E20Z/45/_/1779721658/26863d09-a7c0-4527-bcdb-2cd45a0c8b19.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "ميكروويف توشيبا 25 لتر انفرتر 900 وات MW3-EM25PEI(BK) — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/toshiba-microwave-25-liter-inverter-900-watt-black-mw3-em25pei-bk-25-l-900-w-mw3-em25pei-bk-black/N70214225V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-19",
+     "in_stock": false,
+     "last_checked": "2026-12-23",
      "old_price": 8269,
      "price": 7619,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/toshiba-microwave-25-liter-inverter-900-watt-black-mw3-em25pei-bk-25-l-900-w-mw3-em25pei-bk-black/N70214225V/p/"
     }
@@ -13555,7 +13555,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 7,249 لـ 7,619 — استنى نزول"
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "kitchen",
@@ -13563,16 +13563,16 @@
    "drop": false,
    "id": "toshiba-microwave-oven-with-grill-25l-900w-11",
    "image": "https://f.nooncdn.com/p/pzsku/Z863BFA5BB5EF43BAF923Z/45/_/1795010293/d82a5d49-3034-470c-8042-787b192980de.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "ميكروويف توشيبا بالشواية 25 لتر 900 وات MW3-EG25PEI(MG) — رمادي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/toshiba-microwave-oven-with-grill-25l-900w-11-power-levels-output-elegant-morandi-gray-design-origin-inverter-technology-powerful-grill-function-easemax-clean-cavity-7-auto-menus-25-l-900-w-mw3-eg25pei-mg-black-mirror-door/N70205247V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
-     "price": 7800,
+     "last_checked": "2026-12-23",
+     "old_price": 11473,
+     "price": 8943,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/toshiba-microwave-oven-with-grill-25l-900w-11-power-levels-output-elegant-morandi-gray-design-origin-inverter-technology-powerful-grill-function-easemax-clean-cavity-7-auto-menus-25-l-900-w-mw3-eg25pei-mg-black-mirror-door/N70205247V/p/"
@@ -13582,7 +13582,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 7,299 لـ 7,800 — استنى نزول"
+   "verdict_reason": "السعر طلع من 7,800 لـ 8,943 — استنى نزول"
   },
   {
    "category": "kitchen",
@@ -13590,14 +13590,14 @@
    "drop": true,
    "id": "fresh-25l-microwave-oven-with-grill-black-model",
    "image": "https://f.nooncdn.com/p/pzsku/ZD9B4D825646526574D6FZ/45/_/1792766144/e69b21ac-6959-4c68-94eb-6c7e6543db3c.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "ميكروويف فريش بالشواية 25 لتر FMW-25KCG-BW — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/fresh-25l-microwave-oven-with-grill-black-model-fmw-25kcg-bw/ZD9B4D825646526574D6FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 8135,
      "price": 7643,
      "stale": false,
@@ -13617,14 +13617,14 @@
    "drop": false,
    "id": "toshiba-microwave-oven-with-grill-34l-1100-watts",
    "image": "https://f.nooncdn.com/p/pzsku/Z71496F3DE163CE77775BZ/45/_/1795010018/44bf5d5b-4e7c-4218-8cf8-62497e1c5c6e.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "ميكروويف توشيبا بالشواية 34 لتر 1500 وات MM-EG34P(BK) — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/toshiba-microwave-oven-with-grill-34l-1100-watts-grill-power-1500-watts-microwave-power-10-power-levels-7-auto-cooking-menu-defrost-by-weight-time-qucik-start-34-l-1500-w-mm-eg34p-bk-black/N36112486A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 11999,
      "stale": false,
@@ -13644,14 +13644,14 @@
    "drop": true,
    "id": "grill-microwave-oven-with-smart-inverter-and",
    "image": "https://f.nooncdn.com/p/pzsku/Z37CC4D347E4B690A91F1Z/45/_/1780306525/7b57b235-25cc-470b-8316-70e61cf50726.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "ميكروويف بالشواية انفرتر ذكي 42 لتر 1200 وات MH8265DIS — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/grill-microwave-oven-with-smart-inverter-and-antibacterial-easy-clean-coating-42-l-1200-w-mh8265dis-black/N52484432A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 12999,
      "stale": false,
@@ -13668,19 +13668,19 @@
   {
    "category": "audio",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "soundcore-k20i-by-anker-semi-in-ear-earbuds",
    "image": "https://f.nooncdn.com/p/pzsku/ZDD8BF02549D100FF56A7Z/45/_/1780466776/13689058-3a42-4184-b56f-2a05207efbcc.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "سماعات ساوندكور K20i من أنكر بلوتوث لاسلكية — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/soundcore-k20i-by-anker-semi-in-ear-earbuds-bluetooth-wireless-36h-playtime-fast-charge-clear-sound-comfortable-fit-enc-2-mic-clear-calls-custom-eq-ipx5-bluetooth-5-3-app-control-white/N70106567V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 812.25,
+     "price": 794.7,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/soundcore-k20i-by-anker-semi-in-ear-earbuds-bluetooth-wireless-36h-playtime-fast-charge-clear-sound-comfortable-fit-enc-2-mic-clear-calls-custom-eq-ipx5-bluetooth-5-3-app-control-white/N70106567V/p/"
@@ -13690,7 +13690,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 812.25 جنيه"
+   "verdict_reason": "نزل من 812.25 لـ 794.7 — وفّرت 17.55 جنيه"
   },
   {
    "category": "audio",
