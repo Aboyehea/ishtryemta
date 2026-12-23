@@ -7934,19 +7934,19 @@
   {
    "category": "phones",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "oppo-reno-16f-5g-12gb-256gb-purple",
    "image": "https://f.nooncdn.com/p/pzsku/Z681441808279DD17B719Z/45/_/1786352531/41928df2-51ba-41ee-affe-20babdad8e13.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "أوبو رينو 16F (5G) — 12 جيجا رام + 256 جيجا — بنفسجي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/reno16-f-ai-phone-dual-sim-5g-twilight-violet-12gb-ram-256gb-middle-east-version/N70405268V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 32787,
+     "price": 32500,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/reno16-f-ai-phone-dual-sim-5g-twilight-violet-12gb-ram-256gb-middle-east-version/N70405268V/p/"
@@ -7956,7 +7956,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 32,787 جنيه"
+   "verdict_reason": "نزل من 32,787 لـ 32,500 جنيه — وفّرت 287 جنيه"
   },
   {
    "category": "phones",
@@ -7964,14 +7964,14 @@
    "drop": true,
    "id": "oppo-reno-16f-5g-12gb-256gb-white",
    "image": "https://f.nooncdn.com/p/pzsku/ZAF1983924B25B065314AZ/45/_/1786352512/17cadc82-191b-418d-b85a-6a351f078a16.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "أوبو رينو 16F (5G) — 12 جيجا رام + 256 جيجا — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/reno16-f-ai-phone-dual-sim-5g-pop-white-12gb-ram-256gb-middle-east-version/N70405267V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 32700,
      "stale": false,
@@ -7991,14 +7991,14 @@
    "drop": false,
    "id": "oppo-reno-15-5g-12gb-256gb-white",
    "image": "https://f.nooncdn.com/p/pzsku/Z91B6446022BC7D581883Z/45/_/1780306363/d445c7dc-d0c2-4672-b6c8-16f28d9fa3cf.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "أوبو رينو 15 (5G) — 12 جيجا رام + 256 جيجا — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/reno-15-dual-sim-aurora-white-12gb-ram-256gb-5g-middle-east-version/N70275516V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 35999,
      "stale": false,
@@ -8015,19 +8015,19 @@
   {
    "category": "phones",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "realme-c100i-4g-4gb-64gb-gray",
    "image": "https://f.nooncdn.com/p/pzsku/Z6B676948FC996EF4CC42Z/45/_/1787234112/54bb9691-d3ca-492c-988c-275e6f8cc194.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "ريلمي C100i (4G) — 4 جيجا رام + 64 جيجا — رمادي داكن",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/c100i-dual-sim-4gb-ram-64gb-dusk-gray-4g-middle-east-version/N70405458V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 10499,
-     "price": 9250,
+     "price": 9399,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c100i-dual-sim-4gb-ram-64gb-dusk-gray-4g-middle-east-version/N70405458V/p/"
@@ -8037,24 +8037,24 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 9,250 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "نون أرخص سعر حالي 9,399 جنيه"
   },
   {
    "category": "phones",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "realme-c100i-4g-4gb-64gb-purple",
    "image": "https://f.nooncdn.com/p/pzsku/Z565BAED17EDFEEE9DBA1Z/45/_/1787234405/14890bb6-1055-4dac-95c2-ed3a217dfc91.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "ريلمي C100i (4G) — 4 جيجا رام + 64 جيجا — بنفسجي فاتح",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/c100i-dual-sim-4gb-ram-64gb-dawn-purple-4g-middle-east-version/N70405460V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 10499,
-     "price": 8949,
+     "price": 9299,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c100i-dual-sim-4gb-ram-64gb-dawn-purple-4g-middle-east-version/N70405460V/p/"
@@ -8064,7 +8064,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 8,949 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "نون أرخص سعر حالي 9,299 جنيه"
   },
   {
    "category": "phones",
@@ -8072,16 +8072,16 @@
    "drop": true,
    "id": "realme-c100i-4g-4gb-128gb-purple",
    "image": "https://f.nooncdn.com/p/pzsku/Z10B0BA8CD1C9C306942DZ/45/_/1787234407/42ac4c62-1e57-4a7a-bbba-c7f52bafde18.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "ريلمي C100i (4G) — 4 جيجا رام + 128 جيجا — بنفسجي فاتح",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/c100i-dual-sim-4gb-ram-128gb-dawn-purple-4g-middle-east-version/N70405461V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 11499,
-     "price": 10275,
+     "price": 10100,
      "read_at": "2026-12-19T23:02:00+02:00",
      "stale": false,
      "store": "noon",
@@ -8092,7 +8092,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 10,275 جنيه"
+   "verdict_reason": "نزل من 10,275 لـ 10,100 جنيه — وفّرت 175 جنيه"
   },
   {
    "category": "phones",
