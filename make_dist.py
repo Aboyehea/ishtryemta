@@ -7,9 +7,11 @@ internal data stay out of it:
   served      index.html, products/, category/, sitemap.xml, robots.txt,
               manifest.json, sw.js, share.js, ref-partner.js,
               config.json, icons, the Google verification file, products.json
-              (the price-alert worker reads it at runtime), the APK the site
-              links to.
-  never       build.py, check_prices.py, price_history.json, affiliate-data.json,
+              (the price-alert worker reads it at runtime), affiliate-data.json
+              (the affiliate dashboard reads it at runtime; it carries only
+              public account labels and sales/commission totals), the APK the
+              site links to.
+  never       build.py, check_prices.py, price_history.json,
               worker/, PRICES.md, index-v1.html, older APKs.
 
 Run: python3 make_dist.py     (writes dist/ from the repo working tree)
@@ -51,6 +53,7 @@ ROOT_FILES = [
     "partner.html",
     "partners.json",
     "store_commissions.json",
+    "affiliate-data.json",
 ]
 # Every sitemap file (the index plus its core and product chunks).
 ROOT_FILES += sorted(
@@ -64,7 +67,6 @@ FORBIDDEN = {
     "build.py",
     "check_prices.py",
     "price_history.json",
-    "affiliate-data.json",
     "team-status.json",
     "PRICES.md",
     "index-v1.html",
