@@ -57730,7 +57730,7 @@
    "drop": false,
    "id": "ring-GE810FC1URMIFNAFAMZ",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/12/1435431/1.jpg?2589",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "name": "خاتم رجالي فضة إيطالي عيار 925 عريض بنقوش هندسية مميزة — جوميا",
    "spec": "خاتم • جوميا",
    "retailers": [
@@ -57738,11 +57738,12 @@
      "affiliate_url": "https://jmia.io/vUH2l2d",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
-     "price": 1880.0,
+     "last_checked": "2026-12-23",
+     "price": 1711,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/generic-italian-oxidized-silver-vintage-ring-for-men-textured-wide-band-134534121.html"
+     "url": "https://www.jumia.com.eg/ar/generic-italian-oxidized-silver-vintage-ring-for-men-textured-wide-band-134534121.html",
+     "old_price": 2600
     }
    ],
    "verdict": null,
@@ -57756,7 +57757,7 @@
    "drop": false,
    "id": "watch-GE810FC20UIJ9NAFAMZ",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/22/3560531/1.jpg?5843",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "name": "الكربونية السوداء غموض الأسود المطفي بهوية وأرقام عربية — جوميا",
    "spec": "ساعة • جوميا",
    "retailers": [
@@ -57764,8 +57765,8 @@
      "affiliate_url": "https://jmia.io/en3Yext",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
-     "price": 114.0,
+     "last_checked": "2026-12-23",
+     "price": 114,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/generic-black-carbon-the-mystery-of-matte-black-featuring-a-unique-identity-and-arabic-numerals-the-original-watch.-135065322.html"
@@ -57782,7 +57783,7 @@
    "drop": false,
    "id": "watch-GE810FC2OJYOFNAFAMZ",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/62/1745431/1.jpg?8108",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "name": "ساعة رجالية من ألياف الكربون بتصميم عصري متين، خفيفة — جوميا",
    "spec": "ساعة • جوميا",
    "retailers": [
@@ -57790,11 +57791,12 @@
      "affiliate_url": "https://jmia.io/jae4MKE",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
-     "price": 550.0,
+     "last_checked": "2026-12-23",
+     "price": 510,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/generic-mens-carbon-watch-with-a-modern-armored-design-featherweight-sporty-shock-resistant-134547126.html"
+     "url": "https://www.jumia.com.eg/ar/generic-mens-carbon-watch-with-a-modern-armored-design-featherweight-sporty-shock-resistant-134547126.html",
+     "old_price": 999
     }
    ],
    "verdict": null,
@@ -57808,7 +57810,7 @@
    "drop": false,
    "id": "xiaomi-redmi-a7-pro-4g-4gb-128gb-mist-blue",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/14/7881531/1.jpg?0640",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "name": "شاومي ريدمي A7 برو (4G) — 4/128 — أزرق ضبابي Mist Blue",
    "retailers": [
     {
@@ -57820,18 +57822,17 @@
      "deep_link_todo": true,
      "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-22"
+     "last_checked": "2026-12-23"
     },
     {
      "store": "noon",
      "price": 9299,
-     "old_price": null,
      "url": "https://www.noon.com/egypt-en/redmi-a7-pro-dual-sim-mist-blue-4gb-ram-128gb-4g-middle-east-version/N70371743V/p/",
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-a7-pro-dual-sim-mist-blue-4gb-ram-128gb-4g-middle-east-version/N70371743V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-22"
+     "last_checked": "2026-12-23"
     }
    ],
    "spec": "4 جيجا رام + 128 جيجا تخزين، 4G، ثنائي الشريحة، لون Mist Blue",
@@ -57846,7 +57847,7 @@
    "drop": false,
    "id": "oppo-reno-16f-5g-8gb-256gb-twilight-violet",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/29/9007693/1.jpg?5623",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "name": "أوبو رينو 16f (5G) — 8/256 — بنفسجي Twilight Violet",
    "retailers": [
     {
@@ -57858,7 +57859,7 @@
      "deep_link_todo": true,
      "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-22"
+     "last_checked": "2026-12-23"
     },
     {
      "store": "noon",
@@ -57869,7 +57870,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-22"
+     "last_checked": "2026-12-23"
     }
    ],
    "spec": "8 جيجا رام + 256 جيجا تخزين، 5G، ثنائي الشريحة، لون Twilight Violet",
@@ -57884,7 +57885,7 @@
    "drop": false,
    "id": "samsung-galaxy-a27-5g-6gb-128gb-blue",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/91/142531/1.jpg?5959",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "name": "سامسونج جالاكسي A27 (5G) — 6/128 — أزرق Blue",
    "retailers": [
     {
@@ -57896,18 +57897,17 @@
      "deep_link_todo": true,
      "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-22"
+     "last_checked": "2026-12-23"
     },
     {
      "store": "noon",
      "price": 17100,
-     "old_price": null,
      "url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-blue-6gb-ram-128gb-middle-east-version/N70379500V/p/",
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-blue-6gb-ram-128gb-middle-east-version/N70379500V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-22"
+     "last_checked": "2026-12-23"
     }
    ],
    "spec": "6 جيجا رام + 128 جيجا تخزين، 5G، ثنائي الشريحة، لون Blue (نسخة الشرق الأوسط على نون)",
