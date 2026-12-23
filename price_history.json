@@ -23857,6 +23857,12 @@
    "store": "jumia"
   }
  ],
+ "samsung-galaxy-a07-4g-8gb-256gb-green": [
+  {
+   "date": "2026-12-23",
+   "lowest": 14130
+  }
+ ],
  "samsung-galaxy-a07s-4g-4gb-64gb-black": [
   {
    "date": "2026-12-16",
@@ -24594,6 +24600,12 @@
    "lowest": 28050
   }
  ],
+ "samsung-galaxy-a57-5g-12gb-256gb-awesome-icyblue": [
+  {
+   "date": "2026-12-23",
+   "lowest": 34200
+  }
+ ],
  "samsung-galaxy-a57-5g-12gb-512gb-awesome-gray": [
   {
    "date": "2026-12-15",
@@ -24637,6 +24649,12 @@
   {
    "date": "2026-12-19",
    "lowest": 36660
+  }
+ ],
+ "samsung-galaxy-buds-3-fe-black": [
+  {
+   "date": "2026-12-23",
+   "lowest": 6332.95
   }
  ],
  "samsung-galaxy-buds-core": [
@@ -29614,6 +29632,12 @@
    "lowest": 15986
   }
  ],
+ "vivo-y31d-4g-8gb-256gb-gold": [
+  {
+   "date": "2026-12-23",
+   "lowest": 19072
+  }
+ ],
  "vivo-y500-4g-6gb-256gb-white": [
   {
    "date": "2026-12-15",
@@ -30577,6 +30601,12 @@
    "lowest": 5500
   }
  ],
+ "xiaomi-poco-c85-4g-8gb-256gb-purple": [
+  {
+   "date": "2026-12-23",
+   "lowest": 12770
+  }
+ ],
  "xiaomi-poco-c95-pro-4g-8gb-256gb-blue": [
   {
    "date": "2026-12-18",
@@ -30590,6 +30620,12 @@
    "date": "2026-12-22",
    "lowest": 14465.45,
    "store": "noon"
+  }
+ ],
+ "xiaomi-redmi-15-4g-8gb-256gb-titan-gray": [
+  {
+   "date": "2026-12-23",
+   "lowest": 15939
   }
  ],
  "xiaomi-redmi-17-4g-6gb-256gb-oak-green": [
@@ -30782,6 +30818,12 @@
   {
    "date": "2026-12-18",
    "lowest": 1667
+  }
+ ],
+ "xiaomi-redmi-buds-6-play-black": [
+  {
+   "date": "2026-12-23",
+   "lowest": 899
   }
  ],
  "xiaomi-redmi-note-15-pro-5g-12gb-256gb-black": [
