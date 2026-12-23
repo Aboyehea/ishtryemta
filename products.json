@@ -12669,20 +12669,20 @@
   {
    "category": "heaters",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "electric-water-heater-relax-30-liter-ewh-relax",
    "image": "https://f.nooncdn.com/p/pzsku/Z7B103C7416D7C3E1953AZ/45/_/1778748219/9684e325-5163-4b04-b4a6-9b3bc00d7619.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "سخان فريش ريلاكس كهرباء 30 لتر — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/electric-water-heater-relax-30-liter-ewh-relax-30l-white/N46494496A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-20",
+     "last_checked": "2026-12-23",
      "old_price": 3299,
-     "price": 2997.75,
-     "read_at": "2026-12-20T02:14:00+02:00",
+     "price": 2994.55,
+     "read_at": "2026-12-23T15:10:07+02:00",
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/electric-water-heater-relax-30-liter-ewh-relax-30l-white/N46494496A/p/"
@@ -12691,10 +12691,10 @@
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": null,
      "deep_link_todo": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 3850,
      "price": 2899,
-     "read_at": "2026-12-19T20:00:00+02:00",
+     "read_at": "2026-12-23T15:10:07+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/fresh-relax-electric-water-heater-30-liter-35042209.html"
@@ -12704,7 +12704,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر متتبّع حالي 2,997.75 جنيه"
+   "verdict_reason": "نزل من 2,997.75 لـ 2,994.55 — وفّرت 3.2 جنيه"
   },
   {
    "category": "heaters",
@@ -12712,15 +12712,16 @@
    "drop": false,
    "id": "electric-water-heater-relax-40-liter-white",
    "image": "https://f.nooncdn.com/p/pzsku/Z20278FED21C2DCE1E25DZ/45/1753521036/3c3310e7-05ba-4454-a411-34a000b32a17.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "سخان فريش ريلاكس كهرباء 40 لتر — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/electric-water-heater-relax-40-liter-white/Z20278FED21C2DCE1E25DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-17",
+     "last_checked": "2026-12-23",
      "price": 3150,
+     "read_at": "2026-12-23T15:10:07+02:00",
      "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/electric-water-heater-relax-40-liter-white/Z20278FED21C2DCE1E25DZ/p/"
@@ -12729,10 +12730,10 @@
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": null,
      "deep_link_todo": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 3664,
      "price": 3053,
-     "read_at": "2026-12-19T20:00:00+02:00",
+     "read_at": "2026-12-23T15:10:07+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/fresh-relax-electric-water-heater-40-liter-30320834.html"
@@ -12750,16 +12751,17 @@
    "drop": true,
    "id": "electric-water-heater-50l-white",
    "image": "https://f.nooncdn.com/p/pzsku/ZCBE4CCFF90A7F878DF39Z/45/_/1778748164/b3fe9107-fa07-41f6-85e5-d05447e9611a.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "سخان كهرباء 50 لتر — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/electric-water-heater-50l-white/N46050206A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 3375,
+     "read_at": "2026-12-23T15:10:07+02:00",
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/electric-water-heater-50l-white/N46050206A/p/"
@@ -12774,19 +12776,20 @@
   {
    "category": "heaters",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "ariston-electric-water-heater-35l-white-rubis-pro",
    "image": "https://f.nooncdn.com/p/pzsku/ZD73D09B50D438D9D801EZ/45/_/1779791477/98dcd47a-60d0-428f-a01e-6169e75cb507.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "سخان أريستون كهرباء 35 لتر روبيس برو 35 VEG سليم — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-35l-white-rubis-pro-35-veg-slim-white/N70217516V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 3798.95,
+     "price": 3822.35,
+     "read_at": "2026-12-23T15:10:07+02:00",
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-35l-white-rubis-pro-35-veg-slim-white/N70217516V/p/"
@@ -12799,7 +12802,7 @@
      "old_price": 4985,
      "price": 3848,
      "read_at": "2026-12-19T20:00:00+02:00",
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/ariston-electric-water-heater-35-literswhite-rubis-pro-35-slim-v-eg-134172000.html"
     }
@@ -12808,7 +12811,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 3,798.95 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "نون أرخص سعر حالي 3,822.35 جنيه"
   },
   {
    "category": "heaters",
@@ -12816,16 +12819,17 @@
    "drop": false,
    "id": "vertical-electric-water-heater-with-titanshield",
    "image": "https://f.nooncdn.com/p/pzsku/Z344C8C64B09B1470DF42Z/45/_/1779791503/4615854c-ba7c-4bf7-8abd-d807ab3a636b.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "سخان أريستون روبيس برو 50 V EG عمودي — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/vertical-electric-water-heater-with-titanshield-anti-corrosion-enamel-and-copper-heating-element-rubis-pro-50-v-eg-white/N70152388V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 6199,
-     "price": 3940,
+     "price": 3960,
+     "read_at": "2026-12-23T15:10:07+02:00",
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/vertical-electric-water-heater-with-titanshield-anti-corrosion-enamel-and-copper-heating-element-rubis-pro-50-v-eg-white/N70152388V/p/"
@@ -12835,7 +12839,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 3,940 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 3,960 جنيه"
   },
   {
    "category": "heaters",
@@ -12843,16 +12847,17 @@
    "drop": true,
    "id": "ariston-andris-electric-water-heater-50-liters",
    "image": "https://f.nooncdn.com/p/pzsku/Z8825D4D513D6EE2F3101Z/45/_/1779791802/af18b539-dd24-4f1e-bd33-96c72045bcf3.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "سخان أريستون أندريس كهرباء 50 لتر روبيس برو 50 V EG — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/ariston-andris-electric-water-heater-50-liters-white-rubis-pro-50-v-eg-rubis-pro-50-v-eg-white/N70154614V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 3949,
+     "read_at": "2026-12-23T15:10:07+02:00",
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/ariston-andris-electric-water-heater-50-liters-white-rubis-pro-50-v-eg-rubis-pro-50-v-eg-white/N70154614V/p/"
