@@ -10702,16 +10702,16 @@
    "drop": true,
    "id": "lg-43inch-43nu85cb-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z8EA103CAFBEE1E2AC235Z/45/_/1788179564/db0a6ac0-b4c7-4382-93e8-4bbc2045525c.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "إل جي 43 بوصة نانو سيل 4K — 43NU85CB (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/43-nano-4k-uhd-ai-smart-tv-2026-nanocell-7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-lg-shield-43nu85cb6la-black/N70431094V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 17599,
+     "price": 17289.9,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/43-nano-4k-uhd-ai-smart-tv-2026-nanocell-7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-lg-shield-43nu85cb6la-black/N70431094V/p/"
@@ -10721,24 +10721,24 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 17,625 لـ 17,599 جنيه — وفّرت 26 جنيه"
+   "verdict_reason": "نزل من 17,599 لـ 17,289.9 جنيه — وفّرت 309.1 جنيه"
   },
   {
    "category": "screens",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "lg-50inch-50nu830b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z73040FA009B4134449A4Z/45/_/1792584486/4753af46-027a-4ff1-b373-c804a589a2f8.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "إل جي 50 بوصة نانو سيل 4K — 50NU830B (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/50-nano-4k-uhd-ai-smart-tv-2026-nanocell-a7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-geforce-now-lg-shield-50nu830b6la-afu-black/N72642764V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": null,
-     "price": 20390,
+     "last_checked": "2026-12-23",
+     "old_price": 22000,
+     "price": 19999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/50-nano-4k-uhd-ai-smart-tv-2026-nanocell-a7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-geforce-now-lg-shield-50nu830b6la-afu-black/N72642764V/p/"
@@ -10748,7 +10748,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 20,390 جنيه."
+   "verdict_reason": "نزل من 20,390 لـ 19,999 جنيه — وفّرت 391 جنيه"
   },
   {
    "category": "screens",
@@ -10756,14 +10756,14 @@
    "drop": false,
    "id": "lg-55inch-55nu830b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z6A6AE43FFDBA680E8B23Z/45/_/1795760318/6c7cc488-4f33-4d71-91f5-87a7c9fe7c2f.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "إل جي 55 بوصة نانو سيل 4K — 55NU830B (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-nano-4k-uhd-ai-smart-tv-2026-nanocell-a7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-geforce-now-lg-shield-55nu830b6la-afu-black/N72642765V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 24000,
      "price": 22499,
      "stale": false,
@@ -10783,14 +10783,14 @@
    "drop": false,
    "id": "lg-55inch-55nu850b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/ZE420AF503D500893F812Z/45/_/1780306805/808116f7-b812-4936-ab20-b44a5644d712.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "إل جي 55 بوصة نانو سيل 4K — 55NU850B (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-nano-nu850-4k-uhd-smart-tv-2026-nano-detail-enhancer-alpha-7-ai-processor-gen9-hdr10-ai-magic-remote-55nu850b6la-black/N70370403V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 25275,
      "stale": false,
@@ -10810,14 +10810,14 @@
    "drop": false,
    "id": "lg-65inch-65nu830b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z50AB49B4F0F1E1F35782Z/45/_/1792584484/9f363e35-9bfd-4a9f-acba-324d4f2c29c7.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "إل جي 65 بوصة نانو سيل 4K — 65NU830B (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/65-nano-4k-uhd-ai-smart-tv-2026-nanocell-a7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-geforce-now-lg-shield-65nu830b6la-afu-black/N72642766V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 28999,
      "price": 26299,
      "stale": false,
@@ -10837,14 +10837,14 @@
    "drop": true,
    "id": "lg-65inch-65nu8e-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z7814254B058B254B9321Z/45/_/1791898105/f4c98c07-1575-498f-89b6-e14b428a4a90.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "إل جي 65 بوصة نانو سيل 4K — 65NU8E",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/65-inch-nano-4k-uhd-smart-tv-with-webos-65nu8e0b6la-black/N72138536V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 26650,
      "stale": false,
