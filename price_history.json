@@ -1279,6 +1279,10 @@
   {
    "date": "2026-12-18",
    "lowest": 2484
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 2445
   }
  ],
  "adidas-classic-3-bar-logo-backpack": [
@@ -1363,6 +1367,10 @@
   {
    "date": "2026-12-18",
    "lowest": 2507
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 2482
   }
  ],
  "adidas-duramo-sl-2-women": [
@@ -1505,6 +1513,10 @@
   {
    "date": "2026-12-18",
    "lowest": 2898
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 2608
   }
  ],
  "adidas-lite-racer-4-0": [
@@ -1577,6 +1589,10 @@
   {
    "date": "2026-12-18",
    "lowest": 2953
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 2907
   }
  ],
  "adidas-response-runner-2-kk4301": [
@@ -1619,6 +1635,10 @@
   {
    "date": "2026-12-18",
    "lowest": 2640
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 2376
   }
  ],
  "adidas-runfalcon-5-ie8593": [
@@ -1661,6 +1681,10 @@
   {
    "date": "2026-12-18",
    "lowest": 2559.2
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 2445
   }
  ],
  "adidas-runfalcon-6": [
@@ -3696,6 +3720,54 @@
   {
    "date": "2026-12-19",
    "lowest": 450
+  }
+ ],
+ "bag-054353": [
+  {
+   "date": "2026-12-23",
+   "lowest": 150
+  }
+ ],
+ "bag-111574": [
+  {
+   "date": "2026-12-23",
+   "lowest": 225
+  }
+ ],
+ "bag-115608": [
+  {
+   "date": "2026-12-23",
+   "lowest": 137
+  }
+ ],
+ "bag-121331": [
+  {
+   "date": "2026-12-23",
+   "lowest": 205
+  }
+ ],
+ "bag-364964": [
+  {
+   "date": "2026-12-23",
+   "lowest": 157
+  }
+ ],
+ "bag-364968": [
+  {
+   "date": "2026-12-23",
+   "lowest": 172.5
+  }
+ ],
+ "bag-517326": [
+  {
+   "date": "2026-12-23",
+   "lowest": 195
+  }
+ ],
+ "bag-GE810SE32CHIVNAFAMZ": [
+  {
+   "date": "2026-12-23",
+   "lowest": 255.73
   }
  ],
  "bagless-canister-vacuum-cleaner-2-2-l-2000-w-mc-cl605k747-bl": [
@@ -7581,6 +7653,138 @@
   {
    "date": "2026-12-19",
    "lowest": 2149
+  }
+ ],
+ "fashion-alamki-premium-crossbody-bag-z46b48d01588db0c5cb5bz": [
+  {
+   "date": "2026-12-19",
+   "lowest": 899
+  }
+ ],
+ "fashion-anthracite-bow-detail-oversized-loose-fit-thick-fleece-lined-k-z3954e25dc0417bc785d3z": [
+  {
+   "date": "2026-12-19",
+   "lowest": 1485
+  },
+  {
+   "date": "2026-12-22",
+   "lowest": 1337,
+   "store": "noon"
+  }
+ ],
+ "fashion-black-man-regular-fit-lined-puffer-jacket-casual-zf517cd453a36ef42381az": [
+  {
+   "date": "2026-12-19",
+   "lowest": 3499
+  }
+ ],
+ "fashion-black-oversize-relaxed-fit-basic-crew-neck-thick-inner-fleece-za2d4d7a008e7828bfc74z": [
+  {
+   "date": "2026-12-19",
+   "lowest": 1000
+  },
+  {
+   "date": "2026-12-22",
+   "lowest": 900,
+   "store": "noon"
+  }
+ ],
+ "fashion-bs-collection-boom-big-bag-soft-quilted-canvas-shoulder-bag-fo-zf9492325d768cbf144f5z": [
+  {
+   "date": "2026-12-19",
+   "lowest": 449
+  }
+ ],
+ "fashion-guess-women-s-crossbody-2-in-1-double-tote-bag-latona-mini-tot-z2ce1a100f6362e0a7142z": [
+  {
+   "date": "2026-12-19",
+   "lowest": 4999
+  }
+ ],
+ "fashion-leazus-suede-flat-ankle-boot-s-8001-z9ccfbd929460264b6d90z": [
+  {
+   "date": "2026-12-19",
+   "lowest": 2500
+  }
+ ],
+ "fashion-long-sleeves-fleece-hoodie-z6d5ee3466f84710139bdz": [
+  {
+   "date": "2026-12-19",
+   "lowest": 649
+  }
+ ],
+ "fashion-mr-joe-beige-crochet-straw-tote-bag-lightweight-summer-handbag-zcb627b96d9ed432b2023z": [
+  {
+   "date": "2026-12-19",
+   "lowest": 999
+  }
+ ],
+ "fashion-thick-fleece-inside-standard-fit-hooded-knitted-sweatshirt-z2cff0d35b7e35729d685z": [
+  {
+   "date": "2026-12-19",
+   "lowest": 1155
+  }
+ ],
+ "fashion-waterproof-plain-adjustable-hooded-puffer-cream-jacket-white-z0adf2a85706f0f634fdez": [
+  {
+   "date": "2026-12-19",
+   "lowest": 999
+  }
+ ],
+ "fashion-waterproof-winter-puffer-jacket-with-removable-hood-ze86d06052546ed8638fez": [
+  {
+   "date": "2026-12-19",
+   "lowest": 979
+  }
+ ],
+ "fashion-women-s-ankle-boots-leather-with-chunky-heel-g-65-brown-z4500a56fee16550f569dz": [
+  {
+   "date": "2026-12-19",
+   "lowest": 1350
+  },
+  {
+   "date": "2026-12-22",
+   "lowest": 1282,
+   "store": "noon"
+  }
+ ],
+ "fashion-women-s-ankle-boots-with-block-heel-side-zipper-metallic-buckl-z513e0246930420e73bcez": [
+  {
+   "date": "2026-12-19",
+   "lowest": 1350
+  },
+  {
+   "date": "2026-12-22",
+   "lowest": 1282,
+   "store": "noon"
+  }
+ ],
+ "fashion-women-s-ankle-boots-with-mixed-leather-and-suede-finish-gold-b-zed4bbc6ba1e49fd68f09z": [
+  {
+   "date": "2026-12-19",
+   "lowest": 999
+  },
+  {
+   "date": "2026-12-22",
+   "lowest": 899,
+   "store": "noon"
+  }
+ ],
+ "fashion-women-s-leather-ankle-boot-with-thick-heel-and-side-zipper-wit-z0a7fe128039e53f2fae5z": [
+  {
+   "date": "2026-12-19",
+   "lowest": 1350
+  },
+  {
+   "date": "2026-12-22",
+   "lowest": 1282,
+   "store": "noon"
+  }
+ ],
+ "fashion-women-s-tote-bag-practical-and-comfortable-design-white-z82920779c4a5f25e345dz": [
+  {
+   "date": "2026-12-19",
+   "lowest": 599
   }
  ],
  "favelin-miracle-revive-co-wash-300ml": [
@@ -12179,6 +12383,13 @@
    "lowest": 11499
   }
  ],
+ "infinix-hot-70-4g-4gb-128gb-dive-blue": [
+  {
+   "date": "2026-12-22",
+   "lowest": 9599,
+   "store": "noon"
+  }
+ ],
  "infinix-hot-70-4g-6gb-128gb-dive-blue": [
   {
    "date": "2026-12-15",
@@ -13630,6 +13841,684 @@
   {
    "date": "2026-12-19",
    "lowest": 884.8
+  }
+ ],
+ "justfashionnow-227676884": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2001
+  }
+ ],
+ "justfashionnow-258267033": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2271
+  }
+ ],
+ "justfashionnow-261151320": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1676
+  }
+ ],
+ "justfashionnow-264255069": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2055
+  }
+ ],
+ "justfashionnow-265190337": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2001
+  }
+ ],
+ "justfashionnow-271272121": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2109
+  }
+ ],
+ "justfashionnow-275086486": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "justfashionnow-275919498": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1622
+  }
+ ],
+ "justfashionnow-280345585": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-280345693": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1676
+  }
+ ],
+ "justfashionnow-280345788": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2379
+  }
+ ],
+ "justfashionnow-280694804": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-280788275": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2001
+  }
+ ],
+ "justfashionnow-280874789": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2109
+  }
+ ],
+ "justfashionnow-280919220": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1839
+  }
+ ],
+ "justfashionnow-281323002": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "justfashionnow-281335483": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1730
+  }
+ ],
+ "justfashionnow-281347073": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1730
+  }
+ ],
+ "justfashionnow-281388195": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2271
+  }
+ ],
+ "justfashionnow-281391628": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2163
+  }
+ ],
+ "justfashionnow-281408027": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2001
+  }
+ ],
+ "justfashionnow-281475898": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2434
+  }
+ ],
+ "justfashionnow-281567985": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2001
+  }
+ ],
+ "justfashionnow-281569593": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2001
+  }
+ ],
+ "justfashionnow-281591817": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1730
+  }
+ ],
+ "justfashionnow-281760222": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1784
+  }
+ ],
+ "justfashionnow-281926703": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1622
+  }
+ ],
+ "justfashionnow-281957471": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1730
+  }
+ ],
+ "justfashionnow-281957967": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1406
+  }
+ ],
+ "justfashionnow-282012828": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1406
+  }
+ ],
+ "justfashionnow-282022600": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2434
+  }
+ ],
+ "justfashionnow-282042280": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1676
+  }
+ ],
+ "justfashionnow-282044407": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1460
+  }
+ ],
+ "justfashionnow-282113236": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1839
+  }
+ ],
+ "justfashionnow-282123940": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1514
+  }
+ ],
+ "justfashionnow-282125444": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1244
+  }
+ ],
+ "justfashionnow-282126375": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2163
+  }
+ ],
+ "justfashionnow-282126407": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1298
+  }
+ ],
+ "justfashionnow-282182503": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1244
+  }
+ ],
+ "justfashionnow-282240942": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1839
+  }
+ ],
+ "justfashionnow-282271834": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1784
+  }
+ ],
+ "justfashionnow-282306894": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1839
+  }
+ ],
+ "justfashionnow-282385689": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1514
+  }
+ ],
+ "justfashionnow-282563359": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-282683651": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1784
+  }
+ ],
+ "justfashionnow-282749502": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-282799108": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1244
+  }
+ ],
+ "justfashionnow-283023058": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1460
+  }
+ ],
+ "justfashionnow-283211837": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1730
+  }
+ ],
+ "justfashionnow-283298431": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1406
+  }
+ ],
+ "justfashionnow-283389757": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1568
+  }
+ ],
+ "justfashionnow-283473807": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1568
+  }
+ ],
+ "justfashionnow-284392928": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2217
+  }
+ ],
+ "justfashionnow-284393163": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1622
+  }
+ ],
+ "justfashionnow-284482347": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2109
+  }
+ ],
+ "justfashionnow-284538002": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1622
+  }
+ ],
+ "justfashionnow-284582660": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2001
+  }
+ ],
+ "justfashionnow-285761245": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1406
+  }
+ ],
+ "justfashionnow-285802324": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2217
+  }
+ ],
+ "justfashionnow-285894253": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2055
+  }
+ ],
+ "justfashionnow-285929440": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-285929604": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-285930992": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-285931067": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-285959363": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-286229060": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-286482943": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-286546184": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1406
+  }
+ ],
+ "justfashionnow-286586329": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1406
+  }
+ ],
+ "justfashionnow-286618287": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2109
+  }
+ ],
+ "justfashionnow-287091380": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1244
+  }
+ ],
+ "justfashionnow-287120805": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1784
+  }
+ ],
+ "justfashionnow-287138838": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1622
+  }
+ ],
+ "justfashionnow-287217840": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1730
+  }
+ ],
+ "justfashionnow-287367010": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1622
+  }
+ ],
+ "justfashionnow-287437617": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2109
+  }
+ ],
+ "justfashionnow-287550749": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "justfashionnow-287757037": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1406
+  }
+ ],
+ "justfashionnow-287800106": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1730
+  }
+ ],
+ "justfashionnow-287823588": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1406
+  }
+ ],
+ "justfashionnow-287824076": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "justfashionnow-287946317": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1730
+  }
+ ],
+ "justfashionnow-287983389": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2055
+  }
+ ],
+ "justfashionnow-288231366": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1784
+  }
+ ],
+ "justfashionnow-288231638": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1784
+  }
+ ],
+ "justfashionnow-288285636": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1730
+  }
+ ],
+ "justfashionnow-288296450": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1784
+  }
+ ],
+ "justfashionnow-288338567": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2496
+  }
+ ],
+ "justfashionnow-288358882": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1676
+  }
+ ],
+ "justfashionnow-288551313": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2434
+  }
+ ],
+ "justfashionnow-288724364": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-288725814": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1514
+  }
+ ],
+ "justfashionnow-288840271": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1514
+  }
+ ],
+ "justfashionnow-288861514": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2217
+  }
+ ],
+ "justfashionnow-288898327": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "justfashionnow-288960696": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2001
+  }
+ ],
+ "justfashionnow-288960776": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "justfashionnow-289080990": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2109
+  }
+ ],
+ "justfashionnow-289106384": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-289400874": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1676
+  }
+ ],
+ "justfashionnow-289482778": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "justfashionnow-289492455": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-289635002": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2109
+  }
+ ],
+ "justfashionnow-289762810": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-290521500": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-290523476": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1352
+  }
+ ],
+ "justfashionnow-290591395": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2001
+  }
+ ],
+ "justfashionnow-290849702": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1352
+  }
+ ],
+ "justfashionnow-290896188": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2379
+  }
+ ],
+ "justfashionnow-290896196": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2379
+  }
+ ],
+ "justfashionnow-291147546": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-291565174": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1839
+  }
+ ],
+ "justfashionnow-291565806": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
   }
  ],
  "k1-kaleid-flux-enhanced-wired-controller-for-xbox": [
@@ -17297,6 +18186,745 @@
    "lowest": 549
   }
  ],
+ "noon-kids-e171bz": [
+  {
+   "date": "2026-12-22",
+   "lowest": 687.69,
+   "store": "noon"
+  }
+ ],
+ "noon-men-b956dz": [
+  {
+   "date": "2026-12-22",
+   "lowest": 1999,
+   "store": "noon"
+  }
+ ],
+ "noon-men-fbbb8z": [
+  {
+   "date": "2026-12-22",
+   "lowest": 869.7,
+   "store": "noon"
+  }
+ ],
+ "noon-oil-21226v": [
+  {
+   "date": "2026-12-22",
+   "lowest": 11823.65,
+   "store": "noon"
+  }
+ ],
+ "noon-tab-14286v": [
+  {
+   "date": "2026-12-22",
+   "lowest": 9125,
+   "store": "noon"
+  }
+ ],
+ "noon-tv-31023v": [
+  {
+   "date": "2026-12-22",
+   "lowest": 18679,
+   "store": "noon"
+  }
+ ],
+ "noon-tv-81000v": [
+  {
+   "date": "2026-12-22",
+   "lowest": 35999,
+   "store": "noon"
+  }
+ ],
+ "noracora-249233471": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1190
+  }
+ ],
+ "noracora-249286982": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1785
+  }
+ ],
+ "noracora-249874510": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1460
+  }
+ ],
+ "noracora-262233584": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "noracora-262392097": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1190
+  }
+ ],
+ "noracora-263709966": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1623
+  }
+ ],
+ "noracora-263839611": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1623
+  }
+ ],
+ "noracora-264255026": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1623
+  }
+ ],
+ "noracora-264723693": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1569
+  }
+ ],
+ "noracora-264768786": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1623
+  }
+ ],
+ "noracora-264773766": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2326
+  }
+ ],
+ "noracora-264811458": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "noracora-264984825": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1515
+  }
+ ],
+ "noracora-265381102": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2975
+  }
+ ],
+ "noracora-267591818": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1623
+  }
+ ],
+ "noracora-267672111": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1839
+  }
+ ],
+ "noracora-267704709": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1406
+  }
+ ],
+ "noracora-268810726": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "noracora-269775190": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1731
+  }
+ ],
+ "noracora-270452363": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1460
+  }
+ ],
+ "noracora-271453902": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "noracora-271520366": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2326
+  }
+ ],
+ "noracora-271772508": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2272
+  }
+ ],
+ "noracora-271775469": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2326
+  }
+ ],
+ "noracora-272444362": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1515
+  }
+ ],
+ "noracora-272482958": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1569
+  }
+ ],
+ "noracora-272582696": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2380
+  }
+ ],
+ "noracora-272628746": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1569
+  }
+ ],
+ "noracora-273184532": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "noracora-274929129": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1623
+  }
+ ],
+ "noracora-275007463": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1515
+  }
+ ],
+ "noracora-275157850": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2434
+  }
+ ],
+ "noracora-275157860": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "noracora-275224428": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2488
+  }
+ ],
+ "noracora-275686367": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1623
+  }
+ ],
+ "noracora-275766433": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2164
+  }
+ ],
+ "noracora-275926579": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2001
+  }
+ ],
+ "noracora-275975106": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1677
+  }
+ ],
+ "noracora-275992443": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1352
+  }
+ ],
+ "noracora-276017984": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1406
+  }
+ ],
+ "noracora-276054729": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1460
+  }
+ ],
+ "noracora-276059373": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "noracora-276111920": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1569
+  }
+ ],
+ "noracora-276164141": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1244
+  }
+ ],
+ "noracora-276756941": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1515
+  }
+ ],
+ "noracora-276810003": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2380
+  }
+ ],
+ "noracora-277138652": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1515
+  }
+ ],
+ "noracora-277167884": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "noracora-277231380": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1515
+  }
+ ],
+ "noracora-277388029": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "noracora-278463962": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1406
+  }
+ ],
+ "noracora-278484525": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "noracora-278670848": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "noracora-279041868": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "noracora-279165879": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3029
+  }
+ ],
+ "noracora-279249879": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "noracora-279308573": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2001
+  }
+ ],
+ "noracora-279362659": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1460
+  }
+ ],
+ "noracora-280090234": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "noracora-280285572": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2542
+  }
+ ],
+ "noracora-281566646": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1731
+  }
+ ],
+ "noracora-281580125": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "noracora-281598719": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1785
+  }
+ ],
+ "noracora-281720185": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2001
+  }
+ ],
+ "noracora-281923648": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "noracora-281941812": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2380
+  }
+ ],
+ "noracora-282192565": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1190
+  }
+ ],
+ "noracora-282294232": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1352
+  }
+ ],
+ "noracora-282296146": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1785
+  }
+ ],
+ "noracora-282362170": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1190
+  }
+ ],
+ "noracora-282560302": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1839
+  }
+ ],
+ "noracora-282561419": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1190
+  }
+ ],
+ "noracora-282713977": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1460
+  }
+ ],
+ "noracora-282739275": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1623
+  }
+ ],
+ "noracora-282778830": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1515
+  }
+ ],
+ "noracora-282857050": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1515
+  }
+ ],
+ "noracora-283261005": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1406
+  }
+ ],
+ "noracora-283557509": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1460
+  }
+ ],
+ "noracora-283843212": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1569
+  }
+ ],
+ "noracora-284134946": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1136
+  }
+ ],
+ "noracora-284134981": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1460
+  }
+ ],
+ "noracora-284378115": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1677
+  }
+ ],
+ "noracora-284605685": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2272
+  }
+ ],
+ "noracora-284704633": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1839
+  }
+ ],
+ "noracora-284990813": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1785
+  }
+ ],
+ "noracora-285380215": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1298
+  }
+ ],
+ "noracora-285784205": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1569
+  }
+ ],
+ "noracora-285980360": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1677
+  }
+ ],
+ "noracora-286076086": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2272
+  }
+ ],
+ "noracora-286127563": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1569
+  }
+ ],
+ "noracora-286222223": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1298
+  }
+ ],
+ "noracora-286384132": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1352
+  }
+ ],
+ "noracora-286467429": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1785
+  }
+ ],
+ "noracora-286530697": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1839
+  }
+ ],
+ "noracora-286590605": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1839
+  }
+ ],
+ "noracora-286870513": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1785
+  }
+ ],
+ "noracora-286923034": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1839
+  }
+ ],
+ "noracora-286954715": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1677
+  }
+ ],
+ "noracora-287055217": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2434
+  }
+ ],
+ "noracora-287281877": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1569
+  }
+ ],
+ "noracora-287299801": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1623
+  }
+ ],
+ "noracora-287457584": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3029
+  }
+ ],
+ "noracora-287573810": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2272
+  }
+ ],
+ "noracora-287758972": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1406
+  }
+ ],
+ "noracora-287764307": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1406
+  }
+ ],
+ "noracora-287829809": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1406
+  }
+ ],
+ "noracora-287833239": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1785
+  }
+ ],
+ "noracora-288708307": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1731
+  }
+ ],
+ "noracora-288938679": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2001
+  }
+ ],
+ "noracora-289076868": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1244
+  }
+ ],
+ "noracora-289099198": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1406
+  }
+ ],
+ "noracora-289110892": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1623
+  }
+ ],
+ "noracora-289115226": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1731
+  }
+ ],
+ "noracora-290280469": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1460
+  }
+ ],
+ "noracora-291279990": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1460
+  }
+ ],
  "oka-dash-cam-car-recorder-1080-hd-night-vision-infrared-sens-2": [
   {
    "date": "2026-12-05",
@@ -17484,6 +19112,13 @@
   {
    "date": "2026-12-18",
    "lowest": 17399
+  }
+ ],
+ "oppo-a6-4g-8gb-256gb-sapphire-blue": [
+  {
+   "date": "2026-12-22",
+   "lowest": 17650,
+   "store": "noon"
   }
  ],
  "oppo-a6x-4g-4gb-128gb-blue": [
@@ -18058,6 +19693,13 @@
   {
    "date": "2026-12-18",
    "lowest": 29821
+  }
+ ],
+ "oppo-reno-16f-5g-8gb-256gb-twilight-violet": [
+  {
+   "date": "2026-12-22",
+   "lowest": 28776,
+   "store": "jumia"
   }
  ],
  "oppo-reno-16f-5g-8gb-256gb-white": [
@@ -19265,6 +20907,13 @@
   {
    "date": "2026-12-19",
    "lowest": 17000
+  }
+ ],
+ "plokama-dt-100-desktop-stand-black": [
+  {
+   "date": "2026-12-22",
+   "lowest": 290,
+   "store": "jumia"
   }
  ],
  "poco-c71-4g-4gb-128gb-black": [
@@ -21366,6 +23015,12 @@
    "lowest": 2445
   }
  ],
+ "ring-GE810FC1URMIFNAFAMZ": [
+  {
+   "date": "2026-12-23",
+   "lowest": 1711
+  }
+ ],
  "runfalcon-6-cloudfoam-running-shoes": [
   {
    "date": "2026-12-05",
@@ -22191,6 +23846,13 @@
    "lowest": 10799
   }
  ],
+ "samsung-galaxy-a08-4g-4gb-64gb-dark-blue": [
+  {
+   "date": "2026-12-22",
+   "lowest": 9440,
+   "store": "noon"
+  }
+ ],
  "samsung-galaxy-a08-4g-6gb-128gb-silver": [
   {
    "date": "2026-12-13",
@@ -22442,6 +24104,13 @@
    "store": "jumia"
   }
  ],
+ "samsung-galaxy-a18-4g-6gb-128gb-light-blue": [
+  {
+   "date": "2026-12-22",
+   "lowest": 13999,
+   "store": "jumia"
+  }
+ ],
  "samsung-galaxy-a18-4g-6gb-128gb-silver": [
   {
    "date": "2026-12-12",
@@ -22532,6 +24201,13 @@
   {
    "date": "2026-12-19",
    "lowest": 17500
+  }
+ ],
+ "samsung-galaxy-a27-5g-6gb-128gb-blue": [
+  {
+   "date": "2026-12-22",
+   "lowest": 16300,
+   "store": "jumia"
   }
  ],
  "samsung-galaxy-a27-5g-6gb-128gb-light-pink": [
@@ -23455,6 +25131,13 @@
   {
    "date": "2026-12-19",
    "lowest": 2407.5
+  }
+ ],
+ "skinova-mattifying-moisturizer-gel-50ml": [
+  {
+   "date": "2026-12-22",
+   "lowest": 175,
+   "store": "jumia"
   }
  ],
  "skyline-43inch-43sf01-fhd": [
@@ -24526,6 +26209,17 @@
    "lowest": 5450
   }
  ],
+ "st-ives-collagen-elastin-moisturizer-283g": [
+  {
+   "date": "2026-12-22",
+   "lowest": 498,
+   "store": "noon"
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 494.15
+  }
+ ],
  "stainless-steel-analog-watch-mtp-1384d-7a2vdf": [
   {
    "date": "2026-12-05",
@@ -25038,6 +26732,690 @@
    "lowest": 14699
   }
  ],
+ "stylewe-266740159": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "stylewe-268203690": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1622
+  }
+ ],
+ "stylewe-270075463": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "stylewe-272387343": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "stylewe-272641655": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3191
+  }
+ ],
+ "stylewe-272799495": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1893
+  }
+ ],
+ "stylewe-272864690": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-273565742": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3191
+  }
+ ],
+ "stylewe-275083930": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-275406683": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-275499327": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-275677246": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3191
+  }
+ ],
+ "stylewe-275894028": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3516
+  }
+ ],
+ "stylewe-276392481": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3191
+  }
+ ],
+ "stylewe-276393216": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "stylewe-276545569": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3191
+  }
+ ],
+ "stylewe-278033936": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "stylewe-278867832": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-279699234": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2921
+  }
+ ],
+ "stylewe-282058549": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "stylewe-282227455": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3516
+  }
+ ],
+ "stylewe-282963676": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1569
+  }
+ ],
+ "stylewe-283190919": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-283437448": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3191
+  }
+ ],
+ "stylewe-283442575": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "stylewe-284178459": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-284325658": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-285496086": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3516
+  }
+ ],
+ "stylewe-285550912": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-285593165": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-286107555": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-286180325": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-286183043": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3516
+  }
+ ],
+ "stylewe-286257014": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-286364385": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2434
+  }
+ ],
+ "stylewe-286388606": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3191
+  }
+ ],
+ "stylewe-286390776": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3510
+  }
+ ],
+ "stylewe-286591311": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3191
+  }
+ ],
+ "stylewe-286662016": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-286762554": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3191
+  }
+ ],
+ "stylewe-286903426": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-286903526": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-287261040": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "stylewe-287802306": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-287802516": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-287806050": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1569
+  }
+ ],
+ "stylewe-287822685": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1569
+  }
+ ],
+ "stylewe-287953068": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "stylewe-288029805": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3191
+  }
+ ],
+ "stylewe-288041840": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-288209336": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1569
+  }
+ ],
+ "stylewe-288221080": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "stylewe-288353733": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-288433613": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3191
+  }
+ ],
+ "stylewe-288434473": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3516
+  }
+ ],
+ "stylewe-288526801": [
+  {
+   "date": "2026-12-21",
+   "lowest": 1028
+  }
+ ],
+ "stylewe-288568957": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-288595463": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-288725539": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-288732563": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-288914134": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-288947506": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "stylewe-289146683": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3516
+  }
+ ],
+ "stylewe-289147753": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-289257273": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "stylewe-289259754": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-289410225": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "stylewe-289662431": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-289911672": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-289933950": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-290027340": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3191
+  }
+ ],
+ "stylewe-290029250": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-290152470": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-290152505": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-290230073": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-290231728": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "stylewe-290283622": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-290385686": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-290509003": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-290509193": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-290625579": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-290659750": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-290767196": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-290767331": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3191
+  }
+ ],
+ "stylewe-290807562": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-290892983": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-291015433": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-291015510": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-291118002": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2110
+  }
+ ],
+ "stylewe-291119917": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-291120037": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-291120097": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-291233778": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-291234128": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-291326340": [
+  {
+   "date": "2026-12-21",
+   "lowest": 5355
+  }
+ ],
+ "stylewe-291326488": [
+  {
+   "date": "2026-12-21",
+   "lowest": 4814
+  }
+ ],
+ "stylewe-291326588": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-291326760": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-291326924": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-291373156": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-291436427": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2975
+  }
+ ],
+ "stylewe-291437982": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-291437996": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-291438102": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-291438107": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-291438161": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-291438272": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-291438378": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-291438417": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-291438487": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-291438642": [
+  {
+   "date": "2026-12-21",
+   "lowest": 2650
+  }
+ ],
+ "stylewe-291438692": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-291540407": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
+ "stylewe-291540447": [
+  {
+   "date": "2026-12-21",
+   "lowest": 3732
+  }
+ ],
  "superdrive-car-portable-vacuum-cleaner-with-powerful-5000pa": [
   {
    "date": "2026-12-05",
@@ -25144,6 +27522,12 @@
   {
    "date": "2026-12-19",
    "lowest": 10199
+  }
+ ],
+ "tecno-spark-go-3-4g-4gb-128gb-ink-black": [
+  {
+   "date": "2026-12-20",
+   "lowest": 7990
   }
  ],
  "tecno-spark-go-3-4g-4gb-64gb-black": [
@@ -27338,6 +29722,12 @@
    "lowest": 995
   }
  ],
+ "watch-GE810FC2OJYOFNAFAMZ": [
+  {
+   "date": "2026-12-23",
+   "lowest": 510
+  }
+ ],
  "watch-fit4-smart-watch-1-82-display-100-sports": [
   {
    "date": "2026-12-05",
@@ -28221,6 +30611,30 @@
    "lowest": 14388
   }
  ],
+ "xiaomi-redmi-a7-4g-3gb-64gb-black": [
+  {
+   "date": "2026-12-20",
+   "lowest": 7637.7
+  },
+  {
+   "date": "2026-12-22",
+   "lowest": 7637.7,
+   "store": "noon"
+  }
+ ],
+ "xiaomi-redmi-a7-pro-4g-4gb-128gb-black": [
+  {
+   "date": "2026-12-20",
+   "lowest": 9145
+  }
+ ],
+ "xiaomi-redmi-a7-pro-4g-4gb-128gb-mist-blue": [
+  {
+   "date": "2026-12-22",
+   "lowest": 9299,
+   "store": "noon"
+  }
+ ],
  "xiaomi-redmi-a7-pro-4g-4gb-128gb-sunset-orange": [
   {
    "date": "2026-12-15",
@@ -28336,6 +30750,13 @@
   {
    "date": "2026-12-19",
    "lowest": 26453
+  }
+ ],
+ "xiaomi-redmi-note-15-pro-5g-12gb-512gb-glacier-blue": [
+  {
+   "date": "2026-12-22",
+   "lowest": 25276,
+   "store": "jumia"
   }
  ],
  "xiaomi-redmi-note-15-pro-5g-12gb-512gb-titanium": [
@@ -28530,6 +30951,13 @@
   {
    "date": "2026-12-22",
    "lowest": 31499,
+   "store": "jumia"
+  }
+ ],
+ "xiaomi-redmi-watch-6-active-midnight-black": [
+  {
+   "date": "2026-12-22",
+   "lowest": 2599,
    "store": "jumia"
   }
  ],
@@ -29019,2410 +31447,6 @@
   {
    "date": "2026-12-15",
    "lowest": 17549
-  }
- ],
- "fashion-waterproof-winter-puffer-jacket-with-removable-hood-ze86d06052546ed8638fez": [
-  {
-   "date": "2026-12-19",
-   "lowest": 979
-  }
- ],
- "fashion-black-man-regular-fit-lined-puffer-jacket-casual-zf517cd453a36ef42381az": [
-  {
-   "date": "2026-12-19",
-   "lowest": 3499
-  }
- ],
- "fashion-thick-fleece-inside-standard-fit-hooded-knitted-sweatshirt-z2cff0d35b7e35729d685z": [
-  {
-   "date": "2026-12-19",
-   "lowest": 1155
-  }
- ],
- "fashion-long-sleeves-fleece-hoodie-z6d5ee3466f84710139bdz": [
-  {
-   "date": "2026-12-19",
-   "lowest": 649
-  }
- ],
- "fashion-anthracite-bow-detail-oversized-loose-fit-thick-fleece-lined-k-z3954e25dc0417bc785d3z": [
-  {
-   "date": "2026-12-19",
-   "lowest": 1485
-  },
-  {
-   "date": "2026-12-22",
-   "lowest": 1337,
-   "store": "noon"
-  }
- ],
- "fashion-black-oversize-relaxed-fit-basic-crew-neck-thick-inner-fleece-za2d4d7a008e7828bfc74z": [
-  {
-   "date": "2026-12-19",
-   "lowest": 1000
-  },
-  {
-   "date": "2026-12-22",
-   "lowest": 900,
-   "store": "noon"
-  }
- ],
- "fashion-waterproof-plain-adjustable-hooded-puffer-cream-jacket-white-z0adf2a85706f0f634fdez": [
-  {
-   "date": "2026-12-19",
-   "lowest": 999
-  }
- ],
- "fashion-women-s-ankle-boots-with-mixed-leather-and-suede-finish-gold-b-zed4bbc6ba1e49fd68f09z": [
-  {
-   "date": "2026-12-19",
-   "lowest": 999
-  },
-  {
-   "date": "2026-12-22",
-   "lowest": 899,
-   "store": "noon"
-  }
- ],
- "fashion-leazus-suede-flat-ankle-boot-s-8001-z9ccfbd929460264b6d90z": [
-  {
-   "date": "2026-12-19",
-   "lowest": 2500
-  }
- ],
- "fashion-women-s-ankle-boots-leather-with-chunky-heel-g-65-brown-z4500a56fee16550f569dz": [
-  {
-   "date": "2026-12-19",
-   "lowest": 1350
-  },
-  {
-   "date": "2026-12-22",
-   "lowest": 1282,
-   "store": "noon"
-  }
- ],
- "fashion-women-s-ankle-boots-with-block-heel-side-zipper-metallic-buckl-z513e0246930420e73bcez": [
-  {
-   "date": "2026-12-19",
-   "lowest": 1350
-  },
-  {
-   "date": "2026-12-22",
-   "lowest": 1282,
-   "store": "noon"
-  }
- ],
- "fashion-women-s-leather-ankle-boot-with-thick-heel-and-side-zipper-wit-z0a7fe128039e53f2fae5z": [
-  {
-   "date": "2026-12-19",
-   "lowest": 1350
-  },
-  {
-   "date": "2026-12-22",
-   "lowest": 1282,
-   "store": "noon"
-  }
- ],
- "fashion-bs-collection-boom-big-bag-soft-quilted-canvas-shoulder-bag-fo-zf9492325d768cbf144f5z": [
-  {
-   "date": "2026-12-19",
-   "lowest": 449
-  }
- ],
- "fashion-women-s-tote-bag-practical-and-comfortable-design-white-z82920779c4a5f25e345dz": [
-  {
-   "date": "2026-12-19",
-   "lowest": 599
-  }
- ],
- "fashion-mr-joe-beige-crochet-straw-tote-bag-lightweight-summer-handbag-zcb627b96d9ed432b2023z": [
-  {
-   "date": "2026-12-19",
-   "lowest": 999
-  }
- ],
- "fashion-guess-women-s-crossbody-2-in-1-double-tote-bag-latona-mini-tot-z2ce1a100f6362e0a7142z": [
-  {
-   "date": "2026-12-19",
-   "lowest": 4999
-  }
- ],
- "fashion-alamki-premium-crossbody-bag-z46b48d01588db0c5cb5bz": [
-  {
-   "date": "2026-12-19",
-   "lowest": 899
-  }
- ],
- "tecno-spark-go-3-4g-4gb-128gb-ink-black": [
-  {
-   "date": "2026-12-20",
-   "lowest": 7990
-  }
- ],
- "xiaomi-redmi-a7-4g-3gb-64gb-black": [
-  {
-   "date": "2026-12-20",
-   "lowest": 7637.7
-  },
-  {
-   "date": "2026-12-22",
-   "lowest": 7637.7,
-   "store": "noon"
-  }
- ],
- "xiaomi-redmi-a7-pro-4g-4gb-128gb-black": [
-  {
-   "date": "2026-12-20",
-   "lowest": 9145
-  }
- ],
- "stylewe-291326488": [
-  {
-   "date": "2026-12-21",
-   "lowest": 4814
-  }
- ],
- "stylewe-291326340": [
-  {
-   "date": "2026-12-21",
-   "lowest": 5355
-  }
- ],
- "stylewe-291326924": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "justfashionnow-291565806": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "justfashionnow-291565174": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1839
-  }
- ],
- "noracora-290280469": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1460
-  }
- ],
- "noracora-280285572": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2542
-  }
- ],
- "noracora-284704633": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1839
-  }
- ],
- "stylewe-279699234": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2921
-  }
- ],
- "stylewe-288568957": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-291437996": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-288353733": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-275406683": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-290659750": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-275894028": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3516
-  }
- ],
- "stylewe-290152470": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-286903526": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-291015433": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-291436427": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2975
-  }
- ],
- "stylewe-283437448": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3191
-  }
- ],
- "stylewe-291234128": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-289147753": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-291373156": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-286364385": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2434
-  }
- ],
- "stylewe-290152505": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-288914134": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-285550912": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-289259754": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-289933950": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-285593165": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-287261040": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "stylewe-291540447": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-287802516": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-287953068": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "stylewe-290029250": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-291438272": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-290027340": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3191
-  }
- ],
- "stylewe-286662016": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-266740159": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "stylewe-283190919": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-288433613": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3191
-  }
- ],
- "stylewe-275499327": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-286388606": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3191
-  }
- ],
- "stylewe-288725539": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-291540407": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-286183043": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3516
-  }
- ],
- "stylewe-288595463": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-290767196": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-284178459": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-289146683": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3516
-  }
- ],
- "stylewe-288041840": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-290625579": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-291438642": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-289911672": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-291326588": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-289662431": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-286591311": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3191
-  }
- ],
- "stylewe-291438378": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-286257014": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-290892983": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-291438692": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-286180325": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-287802306": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-290509003": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-291233778": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-291326760": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-290509193": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-291438417": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-291015510": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-291438107": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-282227455": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3516
-  }
- ],
- "stylewe-291120037": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-291438487": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-285496086": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3516
-  }
- ],
- "stylewe-289257273": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "stylewe-290807562": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-291120097": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-290767331": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3191
-  }
- ],
- "stylewe-286390776": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3510
-  }
- ],
- "stylewe-289410225": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "stylewe-290231728": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "stylewe-291118002": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "stylewe-291119917": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-291438161": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-291438102": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-290230073": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-288732563": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-290385686": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-286903426": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-288434473": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3516
-  }
- ],
- "stylewe-290283622": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-286107555": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-291437982": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-272864690": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-288221080": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "stylewe-276393216": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "stylewe-278033936": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "stylewe-287806050": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1569
-  }
- ],
- "stylewe-284325658": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-273565742": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3191
-  }
- ],
- "stylewe-288029805": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3191
-  }
- ],
- "stylewe-275083930": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2650
-  }
- ],
- "stylewe-275677246": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3191
-  }
- ],
- "stylewe-278867832": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3732
-  }
- ],
- "stylewe-276545569": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3191
-  }
- ],
- "stylewe-272641655": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3191
-  }
- ],
- "stylewe-276392481": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3191
-  }
- ],
- "stylewe-288526801": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1028
-  }
- ],
- "stylewe-272387343": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "stylewe-272799495": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "stylewe-287822685": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1569
-  }
- ],
- "stylewe-288947506": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "stylewe-286762554": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3191
-  }
- ],
- "stylewe-268203690": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1622
-  }
- ],
- "stylewe-270075463": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "stylewe-288209336": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1569
-  }
- ],
- "stylewe-282058549": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "stylewe-282963676": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1569
-  }
- ],
- "stylewe-283442575": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "justfashionnow-280694804": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "justfashionnow-284482347": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2109
-  }
- ],
- "justfashionnow-281323002": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "justfashionnow-288898327": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "justfashionnow-288551313": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2434
-  }
- ],
- "justfashionnow-265190337": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2001
-  }
- ],
- "justfashionnow-284538002": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1622
-  }
- ],
- "justfashionnow-280919220": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1839
-  }
- ],
- "justfashionnow-285931067": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "justfashionnow-283389757": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1568
-  }
- ],
- "justfashionnow-280788275": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2001
-  }
- ],
- "justfashionnow-287800106": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1730
-  }
- ],
- "justfashionnow-287217840": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1730
-  }
- ],
- "justfashionnow-289106384": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "justfashionnow-282042280": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1676
-  }
- ],
- "justfashionnow-285802324": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2217
-  }
- ],
- "justfashionnow-286229060": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "justfashionnow-281591817": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1730
-  }
- ],
- "justfashionnow-280345585": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "justfashionnow-281475898": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2434
-  }
- ],
- "justfashionnow-289400874": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1676
-  }
- ],
- "justfashionnow-287367010": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1622
-  }
- ],
- "justfashionnow-290521500": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "justfashionnow-282749502": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "justfashionnow-288960696": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2001
-  }
- ],
- "justfashionnow-281408027": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2001
-  }
- ],
- "justfashionnow-280874789": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2109
-  }
- ],
- "justfashionnow-284393163": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1622
-  }
- ],
- "justfashionnow-289762810": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "justfashionnow-290896188": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2379
-  }
- ],
- "justfashionnow-289492455": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "justfashionnow-288296450": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1784
-  }
- ],
- "justfashionnow-288960776": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "justfashionnow-290591395": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2001
-  }
- ],
- "justfashionnow-283298431": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1406
-  }
- ],
- "justfashionnow-286546184": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1406
-  }
- ],
- "justfashionnow-288840271": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1514
-  }
- ],
- "justfashionnow-280345788": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2379
-  }
- ],
- "justfashionnow-288358882": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1676
-  }
- ],
- "justfashionnow-289482778": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "justfashionnow-287550749": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "justfashionnow-290849702": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1352
-  }
- ],
- "justfashionnow-286482943": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "justfashionnow-282683651": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1784
-  }
- ],
- "justfashionnow-283473807": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1568
-  }
- ],
- "justfashionnow-281335483": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1730
-  }
- ],
- "justfashionnow-285930992": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "justfashionnow-287946317": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1730
-  }
- ],
- "justfashionnow-286618287": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2109
-  }
- ],
- "justfashionnow-285959363": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "justfashionnow-282563359": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "justfashionnow-285929604": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "justfashionnow-283023058": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1460
-  }
- ],
- "justfashionnow-288231366": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1784
-  }
- ],
- "justfashionnow-289635002": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2109
-  }
- ],
- "justfashionnow-281569593": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2001
-  }
- ],
- "justfashionnow-288231638": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1784
-  }
- ],
- "justfashionnow-287983389": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2055
-  }
- ],
- "justfashionnow-285929440": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "justfashionnow-285761245": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1406
-  }
- ],
- "justfashionnow-288285636": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1730
-  }
- ],
- "justfashionnow-288338567": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2496
-  }
- ],
- "justfashionnow-282113236": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1839
-  }
- ],
- "justfashionnow-281347073": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1730
-  }
- ],
- "justfashionnow-287138838": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1622
-  }
- ],
- "justfashionnow-284582660": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2001
-  }
- ],
- "justfashionnow-281391628": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2163
-  }
- ],
- "justfashionnow-282022600": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2434
-  }
- ],
- "justfashionnow-288861514": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2217
-  }
- ],
- "justfashionnow-281567985": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2001
-  }
- ],
- "justfashionnow-287120805": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1784
-  }
- ],
- "justfashionnow-282306894": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1839
-  }
- ],
- "justfashionnow-282240942": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1839
-  }
- ],
- "justfashionnow-280345693": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1676
-  }
- ],
- "justfashionnow-271272121": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2109
-  }
- ],
- "justfashionnow-289080990": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2109
-  }
- ],
- "justfashionnow-291147546": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "justfashionnow-284392928": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2217
-  }
- ],
- "justfashionnow-287437617": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2109
-  }
- ],
- "justfashionnow-283211837": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1730
-  }
- ],
- "justfashionnow-290896196": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2379
-  }
- ],
- "justfashionnow-285894253": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2055
-  }
- ],
- "justfashionnow-261151320": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1676
-  }
- ],
- "justfashionnow-281760222": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1784
-  }
- ],
- "justfashionnow-288724364": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "justfashionnow-264255069": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2055
-  }
- ],
- "justfashionnow-288725814": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1514
-  }
- ],
- "justfashionnow-287091380": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1244
-  }
- ],
- "justfashionnow-287757037": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1406
-  }
- ],
- "justfashionnow-275086486": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "justfashionnow-282799108": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1244
-  }
- ],
- "justfashionnow-282123940": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1514
-  }
- ],
- "justfashionnow-286586329": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1406
-  }
- ],
- "justfashionnow-282125444": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1244
-  }
- ],
- "justfashionnow-287823588": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1406
-  }
- ],
- "justfashionnow-281957967": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1406
-  }
- ],
- "justfashionnow-282271834": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1784
-  }
- ],
- "justfashionnow-275919498": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1622
-  }
- ],
- "justfashionnow-282182503": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1244
-  }
- ],
- "justfashionnow-290523476": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1352
-  }
- ],
- "justfashionnow-227676884": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2001
-  }
- ],
- "justfashionnow-282012828": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1406
-  }
- ],
- "justfashionnow-281957471": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1730
-  }
- ],
- "justfashionnow-258267033": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2271
-  }
- ],
- "justfashionnow-282044407": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1460
-  }
- ],
- "justfashionnow-282126375": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2163
-  }
- ],
- "justfashionnow-287824076": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "justfashionnow-282126407": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1298
-  }
- ],
- "justfashionnow-282385689": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1514
-  }
- ],
- "justfashionnow-281926703": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1622
-  }
- ],
- "justfashionnow-281388195": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2271
-  }
- ],
- "noracora-272582696": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2380
-  }
- ],
- "noracora-285980360": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1677
-  }
- ],
- "noracora-269775190": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1731
-  }
- ],
- "noracora-279249879": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "noracora-280090234": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "noracora-281941812": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2380
-  }
- ],
- "noracora-278484525": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "noracora-277388029": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "noracora-289076868": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1244
-  }
- ],
- "noracora-284605685": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2272
-  }
- ],
- "noracora-276054729": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1460
-  }
- ],
- "noracora-272628746": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1569
-  }
- ],
- "noracora-289099198": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1406
-  }
- ],
- "noracora-284378115": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1677
-  }
- ],
- "noracora-288938679": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2001
-  }
- ],
- "noracora-287055217": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2434
-  }
- ],
- "noracora-264811458": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "noracora-291279990": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1460
-  }
- ],
- "noracora-275686367": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1623
-  }
- ],
- "noracora-278463962": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1406
-  }
- ],
- "noracora-285784205": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1569
-  }
- ],
- "noracora-279165879": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3029
-  }
- ],
- "noracora-286467429": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1785
-  }
- ],
- "noracora-287573810": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2272
-  }
- ],
- "noracora-283557509": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1460
-  }
- ],
- "noracora-268810726": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "noracora-276017984": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1406
-  }
- ],
- "noracora-276164141": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1244
-  }
- ],
- "noracora-281923648": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "noracora-277231380": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1515
-  }
- ],
- "noracora-283843212": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1569
-  }
- ],
- "noracora-287833239": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1785
-  }
- ],
- "noracora-276111920": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1569
-  }
- ],
- "noracora-271453902": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "noracora-287281877": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1569
-  }
- ],
- "noracora-272482958": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1569
-  }
- ],
- "noracora-264984825": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1515
-  }
- ],
- "noracora-275007463": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1515
-  }
- ],
- "noracora-286530697": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1839
-  }
- ],
- "noracora-281720185": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2001
-  }
- ],
- "noracora-276059373": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "noracora-275766433": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2164
-  }
- ],
- "noracora-275926579": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2001
-  }
- ],
- "noracora-271775469": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2326
-  }
- ],
- "noracora-278670848": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "noracora-274929129": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1623
-  }
- ],
- "noracora-272444362": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1515
-  }
- ],
- "noracora-275224428": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2488
-  }
- ],
- "noracora-286590605": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1839
-  }
- ],
- "noracora-286954715": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1677
-  }
- ],
- "noracora-273184532": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "noracora-275975106": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1677
-  }
- ],
- "noracora-264773766": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2326
-  }
- ],
- "noracora-267672111": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1839
-  }
- ],
- "noracora-286923034": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1839
-  }
- ],
- "noracora-264723693": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1569
-  }
- ],
- "noracora-265381102": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2975
-  }
- ],
- "noracora-286870513": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1785
-  }
- ],
- "noracora-289115226": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1731
-  }
- ],
- "noracora-270452363": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1460
-  }
- ],
- "noracora-279308573": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2001
-  }
- ],
- "noracora-286127563": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1569
-  }
- ],
- "noracora-284990813": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1785
-  }
- ],
- "noracora-286222223": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1298
-  }
- ],
- "noracora-288708307": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1731
-  }
- ],
- "noracora-281580125": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2110
-  }
- ],
- "noracora-286076086": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2272
-  }
- ],
- "noracora-279041868": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "noracora-281598719": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1785
-  }
- ],
- "noracora-277138652": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1515
-  }
- ],
- "noracora-281566646": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1731
-  }
- ],
- "noracora-277167884": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "noracora-275157860": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1893
-  }
- ],
- "noracora-289110892": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1623
-  }
- ],
- "noracora-282362170": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1190
-  }
- ],
- "noracora-279362659": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1460
-  }
- ],
- "noracora-271772508": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2272
-  }
- ],
- "noracora-275157850": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2434
-  }
- ],
- "noracora-271520366": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2326
-  }
- ],
- "noracora-267704709": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1406
-  }
- ],
- "noracora-264768786": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1623
-  }
- ],
- "noracora-276756941": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1515
-  }
- ],
- "noracora-287299801": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1623
-  }
- ],
- "noracora-262233584": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1947
-  }
- ],
- "noracora-276810003": [
-  {
-   "date": "2026-12-21",
-   "lowest": 2380
-  }
- ],
- "noracora-263709966": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1623
-  }
- ],
- "noracora-264255026": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1623
-  }
- ],
- "noracora-267591818": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1623
-  }
- ],
- "noracora-282857050": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1515
-  }
- ],
- "noracora-285380215": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1298
-  }
- ],
- "noracora-262392097": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1190
-  }
- ],
- "noracora-287764307": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1406
-  }
- ],
- "noracora-287829809": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1406
-  }
- ],
- "noracora-283261005": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1406
-  }
- ],
- "noracora-249233471": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1190
-  }
- ],
- "noracora-282739275": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1623
-  }
- ],
- "noracora-282713977": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1460
-  }
- ],
- "noracora-275992443": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1352
-  }
- ],
- "noracora-282560302": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1839
-  }
- ],
- "noracora-282778830": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1515
-  }
- ],
- "noracora-287457584": [
-  {
-   "date": "2026-12-21",
-   "lowest": 3029
-  }
- ],
- "noracora-249286982": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1785
-  }
- ],
- "noracora-263839611": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1623
-  }
- ],
- "noracora-282296146": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1785
-  }
- ],
- "noracora-282561419": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1190
-  }
- ],
- "noracora-249874510": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1460
-  }
- ],
- "noracora-286384132": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1352
-  }
- ],
- "noracora-282192565": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1190
-  }
- ],
- "noracora-287758972": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1406
-  }
- ],
- "noracora-282294232": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1352
-  }
- ],
- "noracora-284134981": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1460
-  }
- ],
- "noracora-284134946": [
-  {
-   "date": "2026-12-21",
-   "lowest": 1136
-  }
- ],
- "noon-oil-21226v": [
-  {
-   "date": "2026-12-22",
-   "lowest": 11823.65,
-   "store": "noon"
-  }
- ],
- "noon-men-fbbb8z": [
-  {
-   "date": "2026-12-22",
-   "lowest": 869.7,
-   "store": "noon"
-  }
- ],
- "noon-men-b956dz": [
-  {
-   "date": "2026-12-22",
-   "lowest": 1999,
-   "store": "noon"
-  }
- ],
- "noon-kids-e171bz": [
-  {
-   "date": "2026-12-22",
-   "lowest": 687.69,
-   "store": "noon"
-  }
- ],
- "noon-tab-14286v": [
-  {
-   "date": "2026-12-22",
-   "lowest": 9125,
-   "store": "noon"
-  }
- ],
- "noon-tv-31023v": [
-  {
-   "date": "2026-12-22",
-   "lowest": 18679,
-   "store": "noon"
-  }
- ],
- "noon-tv-81000v": [
-  {
-   "date": "2026-12-22",
-   "lowest": 35999,
-   "store": "noon"
-  }
- ],
- "xiaomi-redmi-a7-pro-4g-4gb-128gb-mist-blue": [
-  {
-   "date": "2026-12-22",
-   "lowest": 9299,
-   "store": "noon"
-  }
- ],
- "oppo-reno-16f-5g-8gb-256gb-twilight-violet": [
-  {
-   "date": "2026-12-22",
-   "lowest": 28776,
-   "store": "jumia"
-  }
- ],
- "samsung-galaxy-a27-5g-6gb-128gb-blue": [
-  {
-   "date": "2026-12-22",
-   "lowest": 16300,
-   "store": "jumia"
-  }
- ],
- "samsung-galaxy-a08-4g-4gb-64gb-dark-blue": [
-  {
-   "date": "2026-12-22",
-   "lowest": 9440,
-   "store": "noon"
-  }
- ],
- "oppo-a6-4g-8gb-256gb-sapphire-blue": [
-  {
-   "date": "2026-12-22",
-   "lowest": 17650,
-   "store": "noon"
-  }
- ],
- "samsung-galaxy-a18-4g-6gb-128gb-light-blue": [
-  {
-   "date": "2026-12-22",
-   "lowest": 13999,
-   "store": "jumia"
-  }
- ],
- "xiaomi-redmi-note-15-pro-5g-12gb-512gb-glacier-blue": [
-  {
-   "date": "2026-12-22",
-   "lowest": 25276,
-   "store": "jumia"
-  }
- ],
- "infinix-hot-70-4g-4gb-128gb-dive-blue": [
-  {
-   "date": "2026-12-22",
-   "lowest": 9599,
-   "store": "noon"
-  }
- ],
- "plokama-dt-100-desktop-stand-black": [
-  {
-   "date": "2026-12-22",
-   "lowest": 290,
-   "store": "jumia"
-  }
- ],
- "xiaomi-redmi-watch-6-active-midnight-black": [
-  {
-   "date": "2026-12-22",
-   "lowest": 2599,
-   "store": "jumia"
-  }
- ],
- "skinova-mattifying-moisturizer-gel-50ml": [
-  {
-   "date": "2026-12-22",
-   "lowest": 175,
-   "store": "jumia"
-  }
- ],
- "st-ives-collagen-elastin-moisturizer-283g": [
-  {
-   "date": "2026-12-22",
-   "lowest": 498,
-   "store": "noon"
-  },
-  {
-   "date": "2026-12-23",
-   "lowest": 494.15
-  }
- ],
- "bag-115608": [
-  {
-   "date": "2026-12-23",
-   "lowest": 137
-  }
- ],
- "bag-054353": [
-  {
-   "date": "2026-12-23",
-   "lowest": 150
-  }
- ],
- "bag-364964": [
-  {
-   "date": "2026-12-23",
-   "lowest": 157
-  }
- ],
- "bag-364968": [
-  {
-   "date": "2026-12-23",
-   "lowest": 172.5
-  }
- ],
- "bag-517326": [
-  {
-   "date": "2026-12-23",
-   "lowest": 195
-  }
- ],
- "bag-111574": [
-  {
-   "date": "2026-12-23",
-   "lowest": 225
-  }
- ],
- "bag-121331": [
-  {
-   "date": "2026-12-23",
-   "lowest": 205
-  }
- ],
- "bag-GE810SE32CHIVNAFAMZ": [
-  {
-   "date": "2026-12-23",
-   "lowest": 255.73
-  }
- ],
- "ring-GE810FC1URMIFNAFAMZ": [
-  {
-   "date": "2026-12-23",
-   "lowest": 1711
-  }
- ],
- "watch-GE810FC2OJYOFNAFAMZ": [
-  {
-   "date": "2026-12-23",
-   "lowest": 510
   }
  ]
 }
