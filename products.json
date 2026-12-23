@@ -21301,10 +21301,10 @@
   {
    "category": "power-banks",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "20000-mah-zolo-power-bank-20-000mah-22-5w-max-portable-charg",
    "image": "https://f.nooncdn.com/p/pzsku/Z8C7054D6ED281E92135EZ/45/_/1793791050/9a3d3442-c4fe-4317-a234-3f0c4c7a23ef.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "باور بانك زولو — أسود • 20000 مللي أمبير • 22.5 وات",
    "old_price": null,
    "retailers": [
@@ -21312,9 +21312,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-zolo-power-bank-20-000mah-22-5w-max-portable-charger-usb-c-in-and-out-fast-charging-battery-pack-slim-travel-essential-phone-power-bank-for-iphone-17-16-15-series-ipad-macbook-air-galaxy-and-more-black/N70249570V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 1356.05,
+     "price": 1438.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/20000-mah-zolo-power-bank-20-000mah-22-5w-max-portable-charger-usb-c-in-and-out-fast-charging-battery-pack-slim-travel-essential-phone-power-bank-for-iphone-17-16-15-series-ipad-macbook-air-galaxy-and-more-black/N70249570V/p/"
@@ -21323,8 +21323,8 @@
    "spec": "شحن محمول",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 1,403.90 لـ 1,356.05 على نون — وفّرت 47.85 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 1,356.05 لـ 1,438.95 على نون — استنى نزول"
   },
   {
    "category": "power-banks",
@@ -21332,7 +21332,7 @@
    "drop": true,
    "id": "20000-mah-anker-zolo-power-bank-45w-max-fast-charging-20-000",
    "image": "https://f.nooncdn.com/p/pzsku/Z4383F21F675A3081894AZ/45/_/1794917334/e0bda9a5-ae7e-40f9-b327-38bffbf1244a.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "باور بانك أنكر — أزرق • 20000 مللي أمبير • 45 وات",
    "old_price": 2999,
    "retailers": [
@@ -21340,7 +21340,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-anker-zolo-power-bank-45w-max-fast-charging-20-000mah-battery-pack-with-dual-built-in-cables-1-usb-c-and-1-usb-a-port-for-iphone-18-17-16-15-series-samsung-macbook-ipad-and-more-blue-blue/N70246520V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 2999,
      "price": 1866,
      "stale": false,
@@ -21360,7 +21360,7 @@
    "drop": true,
    "id": "20000-mah-anker-zolo-power-bank-20-000mah-30w-max-fast-porta",
    "image": "https://f.nooncdn.com/p/pzsku/ZFC0733B70EE5B7DE6818Z/45/_/1794919584/f525beeb-89d3-4b65-a034-11c094733056.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "باور بانك أنكر — أسود • 20000 مللي أمبير • 30 وات",
    "old_price": 2290,
    "retailers": [
@@ -21368,7 +21368,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-anker-zolo-power-bank-20-000mah-30w-max-fast-portable-charger-with-built-in-usb-c-and-mfi-certified-lightning-cables-1-usb-c-1-usb-a-battery-pack-for-iphone-18-17-16-15-14-13-series-galaxy-and-more-black-black/N70111970V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 2290,
      "price": 1849,
      "stale": false,
@@ -21388,7 +21388,7 @@
    "drop": false,
    "id": "20000-mah-anker-zolo-power-bank-20-000mah-30w-max-fast-porta-2",
    "image": "https://f.nooncdn.com/p/pzsku/ZB7E53A36F482CCE063B4Z/45/_/1794917334/eb12ac84-5da1-4ccc-9b17-b754bb7e0f38.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "باور بانك أنكر — أبيض • 20000 مللي أمبير • 30 وات",
    "old_price": 2213.81,
    "retailers": [
@@ -21396,7 +21396,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-anker-zolo-power-bank-20-000mah-30w-max-fast-portable-charger-with-built-in-usb-c-and-mfi-certified-lightning-cables-1-usb-c-1-usb-a-battery-pack-for-iphone-18-17-16-15-14-13-series-galaxy-and-more-white-white/N70246488V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 2390,
      "price": 1957.11,
      "stale": false,
@@ -21416,7 +21416,7 @@
    "drop": false,
    "id": "20000-mah-premium-power-bank-65-w-ultra-fast-charging-with-u",
    "image": "https://f.nooncdn.com/p/pzsku/Z1AAD5E93DE5151DF61C0Z/45/_/1792062453/dc0e98f9-9fe9-4882-9050-8d3d28768028.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "باور بانك — أسود • 20000 مللي أمبير • 65 وات",
    "old_price": 2200,
    "retailers": [
@@ -21424,9 +21424,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-premium-power-bank-65-w-ultra-fast-charging-with-usb-c-usb-a-multi-device-ports-portable-charger-for-simultaneous-device-charging-fast-charging-for-iphones-samsung-galaxy-ipad-pro-airpods-huawei-tablets-gps-devices-mp3-mp4-players-and-more-/N53439626A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 2200,
-     "price": 1934,
+     "price": 1939,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/20000-mah-premium-power-bank-65-w-ultra-fast-charging-with-usb-c-usb-a-multi-device-ports-portable-charger-for-simultaneous-device-charging-fast-charging-for-iphones-samsung-galaxy-ipad-pro-airpods-huawei-tablets-gps-devices-mp3-mp4-players-and-more-/N53439626A/p/"
@@ -21436,7 +21436,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 1,799 لـ 1,934 على نون — استنى نزول"
+   "verdict_reason": "السعر طلع من 1,934 لـ 1,939 على نون — استنى نزول"
   },
   {
    "category": "power-banks",
@@ -21444,7 +21444,7 @@
    "drop": true,
    "id": "20000-mah-zolo-power-bank-20-000mah-30w-max-fast-portable-ch",
    "image": "https://f.nooncdn.com/p/pzsku/Z798EB94D1C4CF155EBF6Z/45/1759222730/cc4b74bb-c2f1-44e8-9db3-20fb41bdd286.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "باور بانك زولو — 20000 مللي أمبير • 30 وات",
    "old_price": 2199,
    "retailers": [
@@ -21452,7 +21452,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-zolo-power-bank-20-000mah-30w-max-fast-portable-charger-with-built-in-usb-c-and-mfi-certified-lightning-cables-1-usb-c-1-usb-a-battery-pack-for-iphone-16-15-14-series-galaxy-and-more/N70223062V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 2199,
      "price": 1899,
      "stale": false,
