@@ -662,7 +662,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/xiaomi-redmi-17-4g-4gb-256gb-black.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -728,7 +728,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/realme-c85-pro.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -746,7 +746,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/honor-x8d.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -758,7 +758,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/samsung-galaxy-a36.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6487,7 +6487,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/honor-600-5g-12gb-256gb-black-vs-xiaomi-redmi-note-14-pro.html</loc>
+    <loc>https://ishtryemta.com/compare/honor-600-5g-12gb-256gb-black-vs-oppo-a7-pro-5g-6gb-256gb-shine-titanium.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -6643,7 +6643,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/realme-c85-pro-vs-xiaomi-poco-c95-pro-4g-8gb-256gb-blue.html</loc>
+    <loc>https://ishtryemta.com/compare/realme-c85-pro-vs-xiaomi-redmi-note-14-pro.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -6787,7 +6787,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/xiaomi-redmi-note-14-pro-vs-oppo-a7-pro-5g-6gb-256gb-shine-titanium.html</loc>
+    <loc>https://ishtryemta.com/compare/xiaomi-redmi-note-14-pro-vs-infinix-note-edge-5g-16gb-256gb-black.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -8515,12 +8515,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-big.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/offers/jumia-screens.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
@@ -8529,6 +8523,12 @@
   <url>
     <loc>https://ishtryemta.com/offers/jumia-audio.html</loc>
     <lastmod>2026-12-19</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/offers/jumia-big.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -8629,14 +8629,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-perfumes.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-car.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-car.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-perfumes.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
