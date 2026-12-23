@@ -15707,6 +15707,10 @@
   {
    "date": "2026-12-20",
    "lowest": 90210
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 92999
   }
  ],
  "lenovo-loq-15irx10-core-i7-14700hx-24gb-512gb": [
@@ -15779,6 +15783,10 @@
   {
    "date": "2026-12-18",
    "lowest": 75930
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 79729.95
   }
  ],
  "lenovo-thinkpad-e14-gen-7-core-ultra-7-256v-16gb-512gb": [

@@ -9473,14 +9473,14 @@
    "drop": false,
    "id": "lenovo-thinkpad-e14-gen-7-core-ultra-7-256v-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZE1A0C8585839B5970422Z/45/_/1786980166/4b40594c-a246-40b7-85f1-807ce4fc5067.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "لينوفو لابتوب ثينك باد E14 Gen 7 — Core Ultra 7-256V • 16GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/lenovo-thinkpad-e14-gen-7-business-laptop-intel-core-ultra-7-256v-512gb-ssd-16gb-lpddr5x-ram-integrated-intel-arc-graphics-140v-14-inch-wuxga-1920x1200-ips-300nits-anti-glare-45-ntsc-60hz-black-dos-21u2005sed-black/N70408427V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 66499,
      "stale": false,
@@ -9500,16 +9500,16 @@
    "drop": false,
    "id": "lenovo-loq-15irx9-core-i7-13650hx-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z819761B38283C823DC99Z/45/_/1780913701/a250cfc6-0179-46ce-877a-89aefee59662.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "لينوفو لابتوب جيمنج لوك 15IRX9 — Core i7-13650HX • 16GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/loq-15irx9-gaming-laptop-with-15-6-inch-display-core-i7-13650hx-16gb-ram-512gb-ssd-6gb-nvidia-geforce-rtx-4050-graphics-dos-english-arabic-luna-grey/N70056846V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 75930,
+     "price": 79729.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/loq-15irx9-gaming-laptop-with-15-6-inch-display-core-i7-13650hx-16gb-ram-512gb-ssd-6gb-nvidia-geforce-rtx-4050-graphics-dos-english-arabic-luna-grey/N70056846V/p/"
@@ -9519,7 +9519,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 71,999 لـ 75,930 — استنى نزول"
+   "verdict_reason": "السعر طلع من 75,930 لـ 79,729.95 — استنى نزول"
   },
   {
    "category": "laptops",
@@ -9527,14 +9527,14 @@
    "drop": false,
    "id": "lenovo-thinkpad-e16-gen-3-core-ultra-7-255h-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z0054C4E6DE8F84D66494Z/45/_/1780913251/beb9a924-7fd7-46aa-b55f-61b50dd04131.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "لينوفو لابتوب ثينك باد E16 Gen 3 — Core Ultra 7-255H • 16GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/thinkpad-e16-gen-3-laptop-with-16-inch-wuxga-1920x1200-display-intel-core-ultra-7-255h-processor-16gb-ram-ddr5-512gb-ssd-intel-arc-graphics-windows-11-pro-english-arabic-black/N70223571V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 89999,
      "stale": false,
@@ -9551,19 +9551,19 @@
   {
    "category": "laptops",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "lenovo-loq-15iph11-core-ultra-7-356h-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z8F00288ACA4286D53315Z/45/_/1782482850/53dc0a40-d743-403f-a4b1-44174a2cb0fa.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "لينوفو لابتوب جيمنج لوك 15IPH11 — Core Ultra 7-356H • 16GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/loq-15iph11-laptop-intel-core-ultra-7-356h-16gb-512gb-ssd-nvidia-geforce-rtx-5060-8gb-15-3-wuxga-165hz-win11-luna-grey-83sl000ued-english-arabic-luna-grey/N70380510V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-20",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 90210,
+     "price": 92999,
      "read_at": "2026-12-20T00:10:00+02:00",
      "stale": false,
      "store": "noon",
@@ -9573,8 +9573,8 @@
    "spec": "شاشة 15.3 بوصة • كارت RTX 5060 • 16GB رام • 512GB تخزين",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 93,000 لـ 90,210 — وفّرت 2,790 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 90,210 لـ 92,999 — استنى نزول"
   },
   {
    "category": "laptops",
@@ -9582,14 +9582,14 @@
    "drop": false,
    "id": "lenovo-loq-15irx10-core-i7-14700hx-24gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z11A9D7D73D27959D2865Z/45/_/1787659471/a169663b-9554-496d-b523-11132dd550a4.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "لينوفو لابتوب جيمنج لوك 15IRX10 — Core i7-14700HX • 24GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/lenovo-loq-15irx10-gaming-laptop-intel-core-i7-14700hx-24gb-ram-512gb-ssd-nvidia-geforce-rtx-5050-15-6-inch-fhd-144hz-ai-gaming-laptop-powerful-student-creator-laptop-fast-performance-laptop-luna-grey/N70410566V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 121999,
      "stale": false,
@@ -9609,14 +9609,14 @@
    "drop": false,
    "id": "dell-vostro-15-ryzen-7-3700u-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z217BAC379274B3297668Z/45/_/1780572474/de1f5fc4-8c1b-4385-9807-f7525b68dffa.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "ديل لابتوب فوسترو 15 — Ryzen 7 3700U • 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/vostro-15-3515-laptop-with-15-6-inch-display-ryzen-7-3700u-8gb-ram-512gb-ssd-radeon-rx-vega-10-ubuntu-english-titan-black/N53329242A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 29664,
      "stale": false,
