@@ -20415,6 +20415,11 @@
   {
    "date": "2026-12-19",
    "lowest": 11908.7
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 12590,
+   "store": "noon"
   }
  ],
  "pad-x9a-11-5-inch-grey-8gb-ram-128gb-wifi-with-free-protecti": [
@@ -20453,6 +20458,11 @@
   {
    "date": "2026-12-22",
    "lowest": 16010,
+   "store": "noon"
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 15555,
    "store": "noon"
   }
  ],
