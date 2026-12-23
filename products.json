@@ -10181,14 +10181,14 @@
    "drop": true,
    "id": "asus-tuf-gaming-f16-fx608jmi-core-i7-14650hx-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZE5791DCDD29E2C0B9176Z/45/_/1782992374/a4fdb289-c71b-4ba0-9e88-b6cbdaf73bc2.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "أسوس لابتوب جيمنج تاف F16 FX608JMI — Core i7-14650HX • 16GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-tuf-gaming-f16-fx608jmi-tu657w-gaming-laptop-intel-core-i7-14650hx-512gb-ssd-16gb-ram-16-inch-nvidia-geforce-rtx-5060-8gb-gddr6-windows-11-english-arabic-jaeger-gray/N70384391V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 97777,
      "stale": false,
@@ -10199,12 +10199,13 @@
      "affiliate_url": "https://jmia.io/MErXiPD",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "price": 87053.0,
+     "last_checked": "2026-12-23",
+     "price": 87053,
      "read_at": "2026-12-19T21:37:00+02:00",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/asus-tuf-gaming-f16-fx608jmi-tu657w-core-i7-14650hx-16g-ram-ddr5-512g-nvme-vga-nvidia-8g-rtx5060-16-wuxga-144hz-win-11-90nr0nb1-m00d50-135214256.html"
+     "url": "https://www.jumia.com.eg/ar/asus-tuf-gaming-f16-fx608jmi-tu657w-core-i7-14650hx-16g-ram-ddr5-512g-nvme-vga-nvidia-8g-rtx5060-16-wuxga-144hz-win-11-90nr0nb1-m00d50-135214256.html",
+     "old_price": 95599
     }
    ],
    "spec": "شاشة 16 بوصة • كارت RTX 5060 • 16GB رام • 512GB تخزين",
@@ -10219,16 +10220,16 @@
    "drop": true,
    "id": "asus-tuf-gaming-f16-fx608jhi-core-i7-14650hx-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z38E646EE40A4EFFC21CCZ/45/_/1782992375/8421f539-7a55-4944-9010-2eb01ed03afa.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "أسوس لابتوب جيمنج تاف F16 FX608JHI — Core i7-14650HX • 16GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-tuf-gaming-f16-fx608jhi-tu657wgaming-laptop-intel-core-i7-14650hx-512gb-ssd-16gb-ram-16-inch-wuxga-ips-nvidia-geforce-rtx-5050-8gb-gddr6-windows-11-english-arabic-jaeger-gray/N70384390V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 83000,
+     "price": 81765,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/upgraded-version-tuf-gaming-f16-fx608jhi-tu657wgaming-laptop-intel-core-i7-14650hx-512gb-ssd-16gb-ram-16-inch-wuxga-ips-nvidia-geforce-rtx-5050-8gb-gddr6-windows-11-english-arabic-jaeger-gray/N70384390V/p/"
@@ -10238,7 +10239,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 90,098.94 لـ 83,000 — وفّرت 7,098.94 جنيه"
+   "verdict_reason": "نزل من 83,000 لـ 81,765 — وفّرت 1,235 جنيه"
   },
   {
    "category": "laptops",
@@ -10246,14 +10247,14 @@
    "drop": false,
    "id": "asus-rog-strix-g16-g614ph-ryzen-9-8940hx-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z1246B7B2D1F9AF74EEB2Z/45/_/1795054218/b546fef8-07a3-4206-91ea-810f9b9a477a.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "أسوس لابتوب جيمنج روج ستريكس G16 G614PH — Ryzen 9 8940HX • 16GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/asus-rog-strix-g16-g614ph-rv659w-gaming-laptop-amd-ryzen-9-8940hx-16gb-ddr5-ram-512gb-nvme-ssd-nvidia-geforce-rtx-5050-8gb-gddr7-16-fhd-wuxga-1920x1200-165hz-100-srgb-ips-level-display-windows-11-home-eclipse-gray-90nr0kx7-m00740-english-eclipse-gray/N72964337V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 109449,
      "price": 94299,
      "stale": false,
@@ -10264,19 +10265,20 @@
      "affiliate_url": null,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "price": 94299.0,
+     "last_checked": "2026-12-23",
+     "price": 90999,
      "read_at": "2026-12-19T21:37:00+02:00",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/asus-rog-strix-g16-g614ph-rv161w-amd-ryzen-9-8940hx-nvidia-geforce-rtx-5050-8gb-16gb-ddr5-5200-1tb-pcier-4.0-nvme-16-fhd-1920-x-1200-wuxga-ips-165hz-100-srgb-windows-11-134412187.html"
+     "url": "https://www.jumia.com.eg/ar/asus-rog-strix-g16-g614ph-rv161w-amd-ryzen-9-8940hx-nvidia-geforce-rtx-5050-8gb-16gb-ddr5-5200-1tb-pcier-4.0-nvme-16-fhd-1920-x-1200-wuxga-ips-165hz-100-srgb-windows-11-134412187.html",
+     "old_price": 99999
     }
    ],
    "spec": "شاشة 16 بوصة • كارت RTX 5050 • 16GB رام • 512GB تخزين",
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 94,299 جنيه"
+   "verdict_reason": "نون أرخص سعر متتبّع حاليًا 94,299 جنيه"
   },
   {
    "category": "laptops",
@@ -10284,16 +10286,16 @@
    "drop": true,
    "id": "asus-rog-strix-g16-g614pm-ryzen-9-8940hx-16gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z6E93B89A53EDBB0564BEZ/45/_/1788264877/014d1f0e-a1d9-49d2-92c7-5252de5db2c1.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "أسوس لابتوب جيمنج روج ستريكس G16 G614PM — Ryzen 9-8940HX • 16GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/laptop-asus-rog-strix-g16-g614pm-ts659w-cpu-r9-8940hx-ram-ddr5-16gb-hd-512gb-nvme-m-2-ssd-vga-rtx-5060-8gb-gddr7-16-inch-2-5k-2560-x-1600-wqxga-3ms-300hz-backlit-chiclet-keyboard-1-zone-rgb-with-copilot-key-rog-backpack-win-90nr0kw7-m00cz0-eclipse-gr/N70431674V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 116999,
+     "price": 116850,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/laptop-asus-rog-strix-g16-g614pm-ts659w-cpu-r9-8940hx-ram-ddr5-16gb-hd-512gb-nvme-m-2-ssd-vga-rtx-5060-8gb-gddr7-16-inch-2-5k-2560-x-1600-wqxga-3ms-300hz-backlit-chiclet-keyboard-1-zone-rgb-with-copilot-key-rog-backpack-win-90nr0kw7-m00cz0-eclipse-gr/N70431674V/p/"
@@ -10302,12 +10304,13 @@
      "affiliate_url": "https://jmia.io/hMIEzzF",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "price": 114999.0,
+     "last_checked": "2026-12-23",
+     "price": 114999,
      "read_at": "2026-12-19T21:37:00+02:00",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/asus-laptop-rog-strix-g16-g614pm-ts659w-cpu-r9-8940hx-ram-ddr5-16gb-hd-512gb-nvme-m.2-ssd-vga-rtx-5060-8gb-gddr7-16-inch-2.5k-2560-x-1600-wqxga-3ms-300hz-backlit-chiclet-keyboard-1-zone-rgb-with-copilot-key-rog-backpack-win-90nr0kw7-m00cz0-135094180.html"
+     "url": "https://www.jumia.com.eg/ar/asus-laptop-rog-strix-g16-g614pm-ts659w-cpu-r9-8940hx-ram-ddr5-16gb-hd-512gb-nvme-m.2-ssd-vga-rtx-5060-8gb-gddr7-16-inch-2.5k-2560-x-1600-wqxga-3ms-300hz-backlit-chiclet-keyboard-1-zone-rgb-with-copilot-key-rog-backpack-win-90nr0kw7-m00cz0-135094180.html",
+     "old_price": 135000
     }
    ],
    "spec": "كارت RTX 5060 • 16GB رام • 512GB تخزين",
@@ -10322,14 +10325,14 @@
    "drop": false,
    "id": "asus-rog-strix-scar-core-ultra-9-275hx-64gb-2tb",
    "image": "https://f.nooncdn.com/p/pnsku/N70172376V/45/_/1775551865/efa27ecb-c6d1-4153-b3ac-258610fb41fe.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "أسوس لابتوب جيمنج روج ستريكس SCAR — Core Ultra 9-275HX • 64GB • 2TB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/rog-strix-scar-gaming-laptop-with-18-inch-wqxga-2560-x-1600-display-core-ultra-9-275hx-processor-2tb-ssd-64gb-ram-ddr5-16gb-nvidia-geforce-rtx-5080-graphics-windows-11-free-mouse-headset-bag-english-arabic-black/N70172376V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "price": 234999,
      "stale": true,
      "store": "noon",
@@ -10345,19 +10348,19 @@
   {
    "category": "screens",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "samsung-43inch-ua43f6000fuxeg-fhd",
    "image": "https://f.nooncdn.com/p/pzsku/ZA4D9FCED7C610FCBEE0CZ/45/_/1772180604/7bcd76e2-5db6-4a89-b7a6-7ed642d51f85.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "سامسونج 43 بوصة FHD — UA43F6000FUXEG (2025)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/43-full-hd-smart-led-tv-hdr-purcolor-ots-lite-sound-samsung-knox-security-tizen-os-2025-ua43f6000fuxeg-ua43f6000fuxeg-black/N70215105V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 22000,
-     "price": 14640,
+     "price": 14990,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/43-full-hd-smart-led-tv-hdr-purcolor-ots-lite-sound-samsung-knox-security-tizen-os-2025-ua43f6000fuxeg-ua43f6000fuxeg-black/N70215105V/p/"
@@ -10367,7 +10370,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 14,790 لـ 14,640 جنيه — وفّرت 150 جنيه"
+   "verdict_reason": "نون أرخص سعر متتبّع حاليًا 14,990 جنيه"
   },
   {
    "category": "screens",
