@@ -25510,6 +25510,11 @@
    "date": "2026-12-22",
    "lowest": 45500,
    "store": "jumia"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 45500,
+   "store": "noon"
   }
  ],
  "samsung-galaxy-s26-plus-5g-12gb-256gb-sky-blue": [
@@ -30017,6 +30022,11 @@
    "date": "2026-12-22",
    "lowest": 1794.91,
    "store": "aliexpress"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 1790.92,
+   "store": "aliexpress"
   }
  ],
  "unionair-cooker-max11": [
@@ -31786,6 +31796,11 @@
    "date": "2026-12-22",
    "lowest": 16180,
    "store": "jumia"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 16195,
+   "store": "jumia"
   }
  ],
  "xiaomi-redmi-note-17-4g-8gb-256gb-celestial-purple": [
@@ -31901,6 +31916,11 @@
   },
   {
    "date": "2026-12-22",
+   "lowest": 25999,
+   "store": "jumia"
+  },
+  {
+   "date": "2026-12-24",
    "lowest": 25999,
    "store": "jumia"
   }

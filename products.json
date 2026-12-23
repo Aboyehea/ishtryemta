@@ -23605,32 +23605,38 @@
   {
    "category": "phones",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "ugreen-65w-gan-charger",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfec388d02a0b49d9bc6fb6637e8e9cbdW.png_220x220.png_.avif",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "شاحن UGREEN 65W GaN (3 منافذ EU)",
    "retailers": [
     {
      "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007604710891.html&subid=ugreen-65w-gan-charger",
      "currency": "EGP",
-     "delivery": "20 ديسمبر - 4 يناير",
+     "delivery": "2 - 12 يناير",
      "free_shipping_egypt": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
-     "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-20); row kept, page withdrawn",
-     "old_price": 2601.37,
-     "price": 1794.91,
+     "last_checked": "2026-12-24",
+     "old_price": 2595.58,
+     "price": 1790.92,
+     "shipping": {
+      "checked": "2026-12-24",
+      "cost": 183.36,
+      "free": false,
+      "source": "aliexpress page",
+      "to": "EG"
+     },
      "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005007604710891.html"
     }
    ],
    "spec": "شاحن 65 واط GaN • 3 منافذ • قابس EU • شحن سريع",
-   "stores_priced": 0,
-   "stores_tracked": 0,
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "stores_priced": 1,
+   "stores_tracked": 1,
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,794.91 لـ 1,790.92 جنيه على علي إكسبريس — وفّرت 3.99 جنيه"
   },
   {
    "category": "phones",
@@ -23657,7 +23663,7 @@
       "source": "aliexpress cart",
       "to": "EG"
      },
-     "stale": false,
+     "stale": true,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005009642438607.html"
     }
@@ -23665,13 +23671,13 @@
    "spec": "جراب ضد الصدمات • سامسونج جالاكسي Z Flip 7 • وردي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "علي إكسبريس أرخص سعر حالي 192.34 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "car",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "multi-port-usb-car-charger-pd-qc30",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S74167d1af66a4dc39f359569105089e2X.jpg_220x220q75.jpg_.avif",
    "last_checked": "2026-12-19",
@@ -23693,7 +23699,7 @@
       "source": "aliexpress cart",
       "to": "EG"
      },
-     "stale": false,
+     "stale": true,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005009123287178.html"
     }
@@ -23701,8 +23707,8 @@
    "spec": "شاحن سيارة 6 منافذ • PD و QC3.0 • شاشة عرض فولت",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 67.27 لـ 65.57 — وفّرت 1.7 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "phones",
@@ -23710,15 +23716,15 @@
    "drop": false,
    "id": "samsung-galaxy-s26-fe-5g-8gb-512gb-graphite",
    "image": "https://f.nooncdn.com/p/pzsku/ZD79F42A727E2B860A9E1Z/45/_/1787644587/c458a4d0-3516-469d-a529-39645be9997c.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "سامسونج جالاكسي S26 FE (5G) — 8 جيجا رام + 512 جيجا — جرافيت",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/HKbNZA6",
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 51700,
-     "price": 45500,
+     "price": 46449,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/samsung-galaxy-s26-fe-8gb-512gb-mobile-phone-graphite-135051570.html"
@@ -23727,7 +23733,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-s26-fe-ai-dual-sim-5g-graphite-8gb-ram-512gb-middle-east-version/N70408645V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 56499,
      "price": 45500,
      "stale": false,
@@ -23739,7 +23745,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 45,500 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 45,500 جنيه"
   },
   {
    "category": "phones",
@@ -23747,13 +23753,13 @@
    "drop": false,
    "id": "xiaomi-redmi-note-17-pro-5g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZF6EBC09AF6C428EC004AZ/45/_/1793294170/fc9c1399-120b-4df9-b5c2-2e1bf80dfcea.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "شاومي ريدمي نوت 17 برو (5G) — 8 جيجا رام + 256 جيجا — أسود + هدية سماعة وسوار",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/2ruwJJZ",
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 29370,
      "price": 25999,
      "stale": false,
@@ -23764,7 +23770,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-17-pro-dual-sim-5g-black-8gb-ram-256gb-with-free-buds-8-and-band-11-active-color-of-gifts-may-vary-middle-east-version/N72908373V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 27999,
      "price": 25999,
      "stale": false,
@@ -23781,19 +23787,19 @@
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "xiaomi-redmi-note-17-4g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZE98842C4D4B8EB1AC496Z/45/_/1792584483/a6859f65-c38f-4569-8d26-3ae4899dadb2.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "شاومي ريدمي نوت 17 (4G) — 8 جيجا رام + 256 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/yNfmZcs",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 19580,
-     "price": 16180,
+     "price": 16195,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/xiaomi-redmi-note-17-dual-sim-4g-8gb-256gb-black-135351388.html"
@@ -23802,7 +23808,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-note-dual-sim-black-8gb-ram-256gb-4g-middle-east-version/N72642772V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 16400,
      "stale": false,
@@ -23814,7 +23820,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 16,195 لـ 16,180 جنيه على جوميا — وفّرت 15 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 16,195 جنيه"
   },
   {
    "category": "heaters",
