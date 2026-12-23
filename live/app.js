@@ -254,7 +254,8 @@
   /* ---------- rendering ---------- */
   function cardHtml(p, fx) {
     var egp = p.usd * fx;
-    var link = esc(p.url);
+    /* Noon is reference-only (see trackedBuyUrl): never a link or button. */
+    var link = isNoonOffer(p.store, p.url) ? '' : esc(p.url);
     var more = '';
     if (p.offers && p.offers.length > 1) {
       more = '<ul class="offers small">' + p.offers.map(function (o, i) {
@@ -262,9 +263,11 @@
           '<b>' + fmtEgp(o.usd * fx) + ' جنيه</b>' + (i === 0 ? '<em>أرخص</em>' : '') + '</li>';
       }).join('') + '</ul>';
     }
+    var imgTag = '<img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" width="450" height="600" loading="lazy" decoding="async">';
     return '<article class="card">' +
-      '<a class="card-img" href="' + link + '" target="_blank" rel="sponsored nofollow noopener">' +
-      '<img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" width="450" height="600" loading="lazy" decoding="async"></a>' +
+      (link
+        ? '<a class="card-img" href="' + link + '" target="_blank" rel="sponsored nofollow noopener">' + imgTag + '</a>'
+        : '<span class="card-img">' + imgTag + '</span>') +
       '<div class="card-body">' +
       '<h3>' + esc(p.name) + '</h3>' +
       '<div class="store-line"><span class="store-chip">' + esc(p.store) + '</span>' +
@@ -272,7 +275,7 @@
       '<div class="price-line"><b>' + fmtEgp(egp) + '</b><span>جنيه</span></div>' +
       more +
       '<div class="conv">محوّل من ' + p.usd.toFixed(2) + '$ · الدولار = ' + fx.toFixed(2) + ' جنيه</div>' +
-      '<a class="buy" href="' + link + '" target="_blank" rel="sponsored nofollow noopener">اشتري من ' + esc(p.store) + '</a>' +
+      (link ? '<a class="buy" href="' + link + '" target="_blank" rel="sponsored nofollow noopener">اشتري من ' + esc(p.store) + '</a>' : '') +
       '</div></article>';
   }
 
@@ -454,21 +457,52 @@
     }, 900);
   }
 
+  /* OWNER RULE 2026-12-21: a store that pays us nothing on Egyptian orders
+     must never take a click. Noon's affiliate programme covers the UAE and
+     Saudi Arabia only, so a noon price here is reference text only - no buy
+     button, no image link, no clickable store name - even when noon is the
+     cheapest row and the data still carries its buyUrl. The buy action goes
+     to the first TRACKED offer instead (Jumia jmia.io / JForce, Amazon with
+     our tag, the Admitad campaign domains); with no tracked offer the card
+     shows prices only and nothing on it is a store link. */
+  function isNoonOffer(store, url) {
+    return store === 'نون' || /noon\.com/i.test(String(url || ''));
+  }
+  function trackedBuyUrl(store, url) {
+    var u = String(url || '');
+    if (!u || isNoonOffer(store, u)) return '';
+    if (/^https?:\/\/jmia\.io\//i.test(u)) return u;
+    if (/^https?:\/\/jforce\.jumia\.com\.eg\/s\//i.test(u)) return u;
+    if (/amazon\./i.test(u) && /[?&]tag=ishtryemta-21\b/.test(u)) return u;
+    if (/^https?:\/\/(qwpeg\.com|codeaven\.com|rzekl\.com)\//i.test(u)) return u;
+    return '';
+  }
+
   function compareCard(it) {
-    var best = it.offers[0];
+    var buy = null;
+    for (var i = 0; i < it.offers.length; i++) {
+      var tracked = trackedBuyUrl(it.offers[i][0], it.offers[i][2]);
+      if (tracked) { buy = [it.offers[i][0], tracked]; break; }
+    }
     var rows = it.offers.map(function (o, i) {
       return '<li' + (i === 0 ? ' class="best"' : '') + '><span class="ostore">' + esc(o[0]) + '</span>' +
         '<b>' + fmtEgp(o[1]) + ' جنيه</b>' + (i === 0 ? '<em>أرخص سعر</em>' : '') + '</li>';
     }).join('');
     var img = it.img ? '<img src="' + esc(smallImage(it.img)) + '" alt="' + esc(it.name) + '" width="200" height="200" loading="lazy" decoding="async">' : '';
+    var imgHtml = buy
+      ? '<a class="gimg" href="' + esc(buy[1]) + '" target="_blank" rel="sponsored nofollow noopener">' + img + '</a>'
+      : '<span class="gimg">' + img + '</span>';
+    var buyHtml = buy
+      ? '<a class="buy" href="' + esc(buy[1]) + '" target="_blank" rel="sponsored nofollow noopener">اشتري من ' + esc(buy[0]) + '</a>'
+      : '';
     return '<article class="card gcard">' +
       '<div class="gwrap">' +
-      '<a class="gimg" href="' + esc(best[2]) + '" target="_blank" rel="sponsored nofollow noopener">' + img + '</a>' +
+      imgHtml +
       '<div class="gbody">' +
       '<span class="gflag">مقارنة بين ' + it.offers.length + ' محلات</span>' +
       '<h3>' + esc(it.name) + '</h3>' +
       '<ul class="offers">' + rows + '</ul>' +
-      '<a class="buy" href="' + esc(best[2]) + '" target="_blank" rel="sponsored nofollow noopener">اشتري من ' + esc(best[0]) + '</a>' +
+      buyHtml +
       '</div></div></article>';
   }
 
