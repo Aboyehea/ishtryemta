@@ -9636,14 +9636,14 @@
    "drop": true,
    "id": "dell-vostro-3515-ryzen-7-3700u-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z36CAE8B4FD2C503BA6ECZ/45/_/1780572617/a47b4cbf-92c9-4ca3-b644-a0a6b9d7c77a.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "ديل لابتوب فوسترو 3515 — Ryzen 7 3700U • 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/vostro-3515-laptop-with-14-inch-fhd-ryzen-7-3700u-8-gb-ram-512-gb-ssd-radeon-rx-vega-10-windows-11-home-english-arabic-grey-with-casual-leather-laptop-backpack-black-english-arabic-grey/N70118989V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 29664,
      "price": 27648,
      "stale": false,
@@ -9663,14 +9663,14 @@
    "drop": false,
    "id": "dell-vostro-3530-core-i3-1305u-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZF2262A0E395409CB3914Z/45/_/1780572608/a4479802-41d7-44f1-a7c5-e7da6d60ebda.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "ديل لابتوب فوسترو 3530 — Core i3-1305U • 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/dell-vostro-3530-13th-intel-core-i3-1305u-8gb-ram-512gb-ssd-intel-uhd-graphics-15-6-inch-fhd-1920-x-1080-120hz-250-nits-anti-glare-carbon-black/N70214133V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 33499,
      "stale": false,
@@ -9690,14 +9690,14 @@
    "drop": false,
    "id": "dell-pro-essentials-15-pv15250-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z4F2C24388F24527758A5Z/45/_/1785151981/2169c9ca-a5c4-4318-8786-65198492d559.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "ديل لابتوب برو إسنشالز 15 PV15250 — 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-dell-pro-essentials-15-pv15250-i5-1334u-8gb-512gb-ssd-intel-uhd-15-6-fhd-eng-keyboard-dos-1yr-ps-black/N70385975V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-18",
+     "in_stock": false,
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 36999,
      "stale": false,
@@ -9707,10 +9707,10 @@
     {
      "affiliate_url": null,
      "deep_link_todo": true,
-     "in_stock": true,
-     "last_checked": "2026-12-19",
+     "in_stock": false,
+     "last_checked": "2026-12-23",
      "price": 32599.0,
-     "read_at": "2026-12-19T21:37:00+02:00",
+     "read_at": "2026-12-23T12:31:00+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/dell-pro-15-essential-pv15250-intel-core-i5-1334u-512gb-ssd-8gb-ram-intel-uhd-graphics-15.6-inch-fhd-carbon-black-135274080.html"
@@ -9720,24 +9720,24 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 33,332 لـ 36,999 — استنى نزول"
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "laptops",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "dell-vostro-3530-core-i7-1355u-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/Z3BA9477AD3739DC3B922Z/45/_/1780572478/b7f091b9-6ff2-48db-897a-c6ab5b986ef2.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "ديل لابتوب فوسترو 3530 — Core i7-1355U • 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-vostro-3530-laptop-with-15-6-inch-display-core-i7-1355u-processor-8gb-ram-512gb-ssd-intel-hd-graphics-windows-11-english-arabic-black/N70167174V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 36666,
+     "price": 37370,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/upgraded-version-vostro-3530-laptop-with-15-6-inch-display-core-i7-1355u-processor-8gb-ram-512gb-ssd-intel-hd-graphics-windows-11-english-arabic-black/N70167174V/p/"
@@ -9746,8 +9746,8 @@
    "spec": "8GB رام • 512GB تخزين",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 39,499 لـ 36,666 — وفّرت 2,833 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "نون أرخص سعر حالي 37,370 جنيه — السعر طلع، استنى نزول"
   },
   {
    "category": "laptops",
@@ -9755,14 +9755,14 @@
    "drop": false,
    "id": "dell-latitude-3450-core-i5-1335u-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZDCBB223B03504ED6428BZ/45/_/1780572680/e45c820f-fbbd-48eb-8365-6caf26989cd3.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "ديل لابتوب لاتيتيود 3450 — Core i5-1335U • 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-latitude-3450-laptop-with-14-inch-fhd-intel-core-i5-1335u-8-gb-ram-512-gb-ssd-intel-iris-xe-graphics-dos-english-silver/N70250574V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 39499,
      "stale": false,
@@ -9782,14 +9782,14 @@
    "drop": false,
    "id": "dell-latitude-3450-core-i7-1335u-8gb-512gb",
    "image": "https://f.nooncdn.com/p/pzsku/ZF25F30AF8F130BC17789Z/45/_/1785151981/bf48cac0-58e2-4237-b2a4-a1e5c14a160c.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "ديل لابتوب لاتيتيود 3450 — Core i7-1335U • 8GB • 512GB SSD",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/dell-latitude-3450-i7-1335u-8gb-ddr5-512gb-m-2-pcie-nvme-ssd-14-0-fhd-intel-iris-xe-finger-print-reader-fhd-cam-mic-wlan-bt-us-english-arabic-backlit-keyboard-3-cell-ubuntu-1-year-prosupport-black/N70385983V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 49999,
      "stale": false,
