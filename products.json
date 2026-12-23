@@ -4815,10 +4815,10 @@
   {
    "category": "shoes",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "nike-court-vision-lo-nn-dh3158-003",
    "image": "https://f.nooncdn.com/p/pzsku/Z8CC0D1C71C5944D67E83Z/45/_/1781163546/d4353672-132a-4a6a-ba19-c067f599c931.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "حذاء نايك كورت فيجن لو نكست نيتشر حريمي — DH3158-003",
    "old_price": 8499,
    "retailers": [
@@ -4826,7 +4826,7 @@
      "affiliate_url": "https://jmia.io/SrnQZLW",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 8499,
      "price": 6799,
      "stale": false,
@@ -4837,9 +4837,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/court-vision-lo-nn/Z8CC0D1C71C5944D67E83Z/p/?o=d614adfbe2a74d3e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 8499,
-     "price": 4675,
+     "price": 4207,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/court-vision-lo-nn/Z8CC0D1C71C5944D67E83Z/p/?o=d614adfbe2a74d3e"
@@ -4848,16 +4848,16 @@
    "spec": "حذاء كاجوال حريمي • DH3158-003",
    "stores_priced": 2,
    "stores_tracked": 2,
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 4,420 لـ 4,675 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 4,675 لـ 4,207 — وفّرت 468 جنيه"
   },
   {
    "category": "shoes",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "nike-downshifter-13-women-fd6476",
    "image": "https://f.nooncdn.com/p/pzsku/Z798A1464E92CCF2A6432Z/45/1744312953/dbdea2c1-a2c2-4813-8a20-db4b277196c4.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "حذاء نايك داون شيفتر 13 حريمي — FD6476",
    "old_price": 6000,
    "retailers": [
@@ -4865,7 +4865,7 @@
      "affiliate_url": "https://jmia.io/WLvv3r7",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 7299,
      "price": 4799.2,
      "stale": false,
@@ -4876,9 +4876,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/w-nike-downshifter-13/Z798A1464E92CCF2A6432Z/p/?o=z798a1464e92ccf2a6432z-6&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 6000,
-     "price": 3151,
+     "price": 3150,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/w-nike-downshifter-13/Z798A1464E92CCF2A6432Z/p/?o=z798a1464e92ccf2a6432z-6"
@@ -4888,7 +4888,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 3,151 جنيه"
+   "verdict_reason": "نزل من 3,151 لـ 3,150 — وفّرت 1 جنيه"
   },
   {
    "category": "shoes",
@@ -4896,7 +4896,7 @@
    "drop": false,
    "id": "nike-promina-fv6343",
    "image": "https://images.novelship.com/product/_women__nike_promina__black_white___fv6343-002_0_14219.jpeg?fit=fill&bg=FFFFFF&trim=color&q=75&w=1200&h=1200&pad=80&fm=webp&auto=compress",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "حذاء نايك برومينا حريمي — FV6343",
    "old_price": 6499,
    "retailers": [
@@ -4904,7 +4904,7 @@
      "affiliate_url": "https://jmia.io/RMsQy9B",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 7299,
      "price": 5600,
      "stale": false,
@@ -4915,7 +4915,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/promina/Z90D0149F9218383ADA67Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 6499,
      "price": 3282,
      "stale": false,
@@ -4932,10 +4932,10 @@
   {
    "category": "shoes",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "nike-run-defy-women-hm9593-002",
    "image": "https://sportsmallegypt.com/cdn/shop/files/download_2_00362bfa-ed2d-4fbb-a3ec-4d2c62e9eb60.webp?v=1760793160",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "حذاء نايك ران ديفاي حريمي — HM9593-002",
    "old_price": 5749,
    "retailers": [
@@ -4943,7 +4943,7 @@
      "affiliate_url": "https://jmia.io/Nrw6Wdi",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 5749,
      "price": 4599,
      "stale": false,
@@ -4954,9 +4954,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/run-defy/Z00159AEF20EB02C00AB0Z/p/?o=f431dbf741668dac&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 5749,
-     "price": 3335,
+     "price": 3001,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/run-defy/Z00159AEF20EB02C00AB0Z/p/?o=f431dbf741668dac"
@@ -4965,16 +4965,16 @@
    "spec": "حذاء جري حريمي • HM9593-002",
    "stores_priced": 2,
    "stores_tracked": 2,
-   "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 3,335 جنيه — السعر طلع، استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,335 لـ 3,001 — وفّرت 334 جنيه"
   },
   {
    "category": "bags",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "adidas-classic-3-bar-logo-backpack",
    "image": "https://f.nooncdn.com/p/pzsku/Z0F52E85A3F01B7060839Z/45/_/1788861185/1bec0fb9-1240-4e37-a90b-faa5d950bc80.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "شنطة ظهر أديداس Classic 3 Bar Logo",
    "old_price": 2199,
    "retailers": [
@@ -4982,9 +4982,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/classic-3-bar-logo-backpack/Z0F52E85A3F01B7060839Z/p/?o=b9b803b017a9ba8d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 2199,
-     "price": 1210,
+     "price": 1169,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/classic-3-bar-logo-backpack/Z0F52E85A3F01B7060839Z/p/?o=b9b803b017a9ba8d"
@@ -4993,7 +4993,7 @@
      "affiliate_url": "https://jmia.io/WlzRM9T",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 2199,
      "price": 1539,
      "stale": false,
@@ -5005,7 +5005,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,210 جنيه"
+   "verdict_reason": "نزل من 1,210 لـ 1,169 — وفّرت 41 جنيه"
   },
   {
    "category": "watches",
@@ -5013,24 +5013,25 @@
    "drop": false,
    "id": "casio-a700wevg-9adf",
    "image": "https://f.nooncdn.com/p/pzsku/ZD04CB7345508A1104F6BZ/45/_/1777885158/1ba13435-c572-4923-8259-a407d426e024.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "ساعة كاسيو A700WEVG-9ADF فينتج ديجيتال — ذهبي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/Z79CMrF",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "price": 6840,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/casio-a700wevg-9adf-vintage-unisex-watch-131931982.html"
+     "url": "https://www.jumia.com.eg/casio-a700wevg-9adf-vintage-unisex-watch-131931982.html",
+     "old_price": null
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/stainless-steel-digital-wrist-watch-a700wevg-9adf/ZD04CB7345508A1104F6BZ/p/?o=f24d20e43ef044cf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 7190,
      "stale": false,
