@@ -4214,6 +4214,11 @@
    "date": "2026-12-22",
    "lowest": 5349,
    "store": "noon"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 5299,
+   "store": "noon"
   }
  ],
  "blender-2-l-glass-goblet-2-speeds-with-grinding-mill-and-ice": [
@@ -11515,6 +11520,11 @@
   {
    "date": "2026-12-22",
    "lowest": 14999,
+   "store": "jumia"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 15131,
    "store": "jumia"
   }
  ],
@@ -28371,6 +28381,11 @@
   {
    "date": "2026-12-19",
    "lowest": 7135
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 7211,
+   "store": "noon"
   }
  ],
  "tecno-spark-slim-4g-8gb-256gb-cool-black": [

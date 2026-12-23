@@ -22753,18 +22753,18 @@
    "drop": false,
    "id": "defenscalp-hair-care-set",
    "image": "https://f.nooncdn.com/p/pzsku/Z074DFC26CD64E2AA4A54Z/45/_/1793202986/c4e7a7cb-2822-456f-bb67-90e8e5f2ac12.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "مجموعة ديفينسكالب للعناية بالشعر",
    "old_price": 2450,
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/defenscalp-hair-care-set-shampoo-300-ml-leave-in-300-ml-lotion-120-ml-ampoules-5x10-ml/Z074DFC26CD64E2AA4A54Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-19",
+     "in_stock": false,
+     "last_checked": "2026-12-24",
      "old_price": 2450,
      "price": 2045,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/defenscalp-hair-care-set-shampoo-300-ml-leave-in-300-ml-lotion-120-ml-ampoules-5x10-ml/Z074DFC26CD64E2AA4A54Z/p/"
     }
@@ -22773,7 +22773,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 1,285 لـ 2,045 على نون — استنى نزول"
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "phones",
@@ -22781,18 +22781,18 @@
    "drop": false,
    "id": "tecno-spark-go-3-4g-4gb-64gb-black",
    "image": "https://media-cdn.bnn.in.th/589222/tecno-smartphone-spark-go3-464gb-ink-black-01-square_medium.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "تكنو سبارك جو 3 (4G) — 4 جيجا رام + 64 جيجا — أسود",
    "old_price": null,
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/HZJRv7c",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-19",
+     "in_stock": false,
+     "last_checked": "2026-12-24",
      "old_price": 10000,
      "price": 7135,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/tecno-spark-go-3-dual-sim-4g-64gb4gb-ink-black-135009109.html"
     },
@@ -22800,7 +22800,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/spark-go-3-dual-sim-ink-black-4gb-ram-64gb-4g-middle-east-version/N70372335V/p/?o=d6a60a15ac89c0bb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 7211,
      "stale": false,
@@ -22812,7 +22812,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 7,135 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 7,211 جنيه"
   },
   {
    "category": "kitchen",
@@ -22820,7 +22820,7 @@
    "drop": true,
    "id": "black-decker-airfryer-saf80w-b5-8l",
    "image": "https://eg-rv.homzmart.net/catalog/product/g/a/gasbrsa61756-2.jpg",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "قلاية بلاك أند ديكر الهوائية SAF80W-B5 — 8 لتر، 1700 وات",
    "old_price": 6999,
    "retailers": [
@@ -22828,7 +22828,7 @@
      "affiliate_url": "https://jmia.io/zIuQX6q",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 6999,
      "price": 5403,
      "stale": false,
@@ -22839,9 +22839,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/air-fryer-1700w-8l-large-capacity-digital-touch-control-7-preset-functions-adjustable-temperature-80-200-c-timer-rapid-air-convection-removable-crisper-plate-8-l-1700-w-saf80w-b5-black/N70125692V/p/?o=b460627adb77c89e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 7999,
-     "price": 5349,
+     "price": 5299,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/air-fryer-1700w-8l-large-capacity-digital-touch-control-7-preset-functions-adjustable-temperature-80-200-c-timer-rapid-air-convection-removable-crisper-plate-8-l-1700-w-saf80w-b5-black/N70125692V/p/?o=b460627adb77c89e"
@@ -22851,7 +22851,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 5,403 لـ 5,349 جنيه على نون — وفّرت 54 جنيه"
+   "verdict_reason": "نزل من 5,349 لـ 5,299 جنيه على نون — وفّرت 50 جنيه"
   },
   {
    "category": "phones",
@@ -22859,7 +22859,7 @@
    "drop": false,
    "id": "infinix-smart-20-4g-4gb-128gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZE6F099AB02861498595DZ/45/_/1779706152/1f00039e-c593-4df2-b577-1d238cbffabe.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "إنفينكس سمارت 20 (4G) — 4 جيجا رام + 128 جيجا — أسود داكن",
    "old_price": 12210,
    "retailers": [
@@ -22867,7 +22867,7 @@
      "affiliate_url": "https://jmia.io/mrI1D7D",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 12210,
      "price": 8350,
      "stale": false,
@@ -22878,7 +22878,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/smart-20-x6840b-smartphone-128gb-storage-4gb-ram-4g-lte-6-78-inch-hd-display-5200mah-battery-dual-camera-shadow-black/N70337021V/p/?o=e04d270365374f4d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 9444,
      "stale": false,
@@ -22898,7 +22898,7 @@
    "drop": false,
    "id": "samsung-galaxy-s25-fe-5g-8gb-512gb-white",
    "image": "https://f.nooncdn.com/p/pzsku/Z1575BB2733EF225F7ED5Z/45/_/1772091401/e00d8db0-b73b-4f16-a125-890c8981e48e.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "سامسونج جالاكسي S25 FE (5G) — 8 جيجا رام + 512 جيجا — أبيض",
    "old_price": 50999,
    "retailers": [
@@ -22906,7 +22906,7 @@
      "affiliate_url": "https://jmia.io/lF1HiD1",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 50090,
      "price": 43118,
      "stale": false,
@@ -22917,7 +22917,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-s25-fe-dual-sim-white-8gb-512gb-5g-middle-east-version/N70208801V/p/?o=c185c503fa9f56cb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 50999,
      "price": 43031,
      "stale": false,
@@ -22934,10 +22934,10 @@
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "honor-x7e-plus-5g-6gb-128gb-velvet-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z0C91E0703B83F2FBEFEAZ/45/_/1786012002/577e07a6-c5c0-4cad-bbec-1a4161619dca.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "هونر X7e Plus (5G) — 6 جيجا رام + 128 جيجا — أسود مخملي",
    "old_price": null,
    "retailers": [
@@ -22945,9 +22945,9 @@
      "affiliate_url": "https://jmia.io/YjXbG7f",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 16500,
-     "price": 14999,
+     "price": 15131,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/honor-x7e-plus5g-6gb128gb-velvet-blackx7eactive-134894667.html"
@@ -22956,7 +22956,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x7e-plus-dual-sim-5g-6gb-ram-128gb-velvet-black-middle-east-version/N70389195V/p/?o=e44e72cf64c39a9b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 16499.95,
      "stale": false,
@@ -22968,7 +22968,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 15,131 لـ 14,999 جنيه على جوميا — وفّرت 132 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 15,131 جنيه"
   },
   {
    "category": "watches",
