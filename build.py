@@ -4227,8 +4227,10 @@ def main():
             ld_product["image"] = p["image"]
         ld_offers = []
         # Every price the page shows, so the markup's lowest offer equals the
-        # page's lowest price. An untracked row carries the store's own product
-        # URL instead of an affiliate link.
+        # page's lowest price. A row with no tracked buy exit (noon is
+        # price-reference only; an untracked Jumia row has no minted link yet)
+        # carries this page's canonical URL, never the store's own URL: the
+        # structured data must not become a free exit the visible page forbids.
         for r in sorted(shown_rows(p), key=lambda x: x["price"]):
             offer = {
                 "@type": "Offer",
@@ -4243,7 +4245,7 @@ def main():
                                   if p.get("condition") == "refurbished"
                                   else "https://schema.org/NewCondition"),
                 "availability": "https://schema.org/InStock",
-                "url": buy_url(r) or r.get("url") or canonical,
+                "url": buy_url(r) or canonical,
                 "seller": {"@type": "Organization",
                            "name": STORE_LABELS.get(r["store"], r["store"])},
             }
