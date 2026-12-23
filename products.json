@@ -266,15 +266,15 @@
    "drop": false,
    "id": "realme-c85-pro",
    "image": "https://f.nooncdn.com/p/pzsku/ZC74C24C6576B689F03CCZ/45/_/1779345616/b7f162ef-8e79-4b0b-9e1e-baead8212206.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "ريلمي C85 برو — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/36RtXmQ",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": 19424,
+     "last_checked": "2026-12-23",
+     "old_price": 26099,
      "price": 18099,
      "stale": false,
      "store": "jumia",
@@ -293,9 +293,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/?o=fe1244a5601ce9cb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": 17795,
-     "price": 16490,
+     "last_checked": "2026-12-23",
+     "old_price": null,
+     "price": 16900,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/?o=fe1244a5601ce9cb"
@@ -303,7 +303,7 @@
    ],
    "spec": "بطارية كبيرة • مقاومة الماء والغبار",
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 16,490 جنيه",
+   "verdict_reason": "نون أرخص سعر حالي 16,900 جنيه",
    "stores_priced": 2,
    "stores_tracked": 2,
    "compare": true
@@ -313,7 +313,7 @@
    "drop": false,
    "id": "honor-x8d",
    "image": "https://img.cartimex.com/v2/upload/HONOR-X8D-512-BK%20gr.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "هونر X8d — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
@@ -330,7 +330,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?o=e0a7f856414fd16d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 19999,
      "stale": false,
@@ -350,7 +350,7 @@
    "drop": false,
    "id": "redmi-17-5g",
    "image": "https://i05.appmifile.com/120_item_it/05/08/2026/96bd0fe82a2f1eed06470c1dbfb523d0.png?thumb=1&q=85",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "ريدمي 17 (5G) — 6 جيجا رام + 256 جيجا",
    "old_price": 17199,
    "retailers": [
@@ -358,7 +358,7 @@
      "affiliate_url": "https://jmia.io/nEtIgGC",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 16500,
      "price": 14388,
      "stale": false,
@@ -377,7 +377,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-black-middle-east-version/N70437687V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 17199,
      "price": 15199,
      "stale": false,
@@ -394,10 +394,10 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "redmi-note-14-pro",
    "image": "https://mobilesdetail.com/wp-content/uploads/2025/02/Redmi-Note-14-Pro-5G-India-Ivy-Green.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "ريدمي نوت 14 برو (4G) — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
@@ -416,14 +416,25 @@
      "last_checked": "2026-12-18",
      "old_price": 30000,
      "price": 27000,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/xiaomi-redmi-note-14-pro-256-gb-8-gb-4g-lte-dual-sim-aurora-purple-135443390.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-14-pro-4g-ocean-blue-8gb-ram-256gb-global-version/N70135749V/p/?o=b684a34415f12acf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "custom_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-23",
+     "old_price": 21999,
+     "price": 16999,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/redmi-note-14-pro-4g-ocean-blue-8gb-ram-256gb-global-version/N70135749V/p/?o=b684a34415f12acf"
     }
    ],
    "spec": "كاميرا 200 ميجا • شاشة أموليد منحنية",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 27,000 جنيه",
+   "verdict_reason": "نزل من 27,000 لـ 16,999 — وفّرت 10,001 جنيه",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
@@ -433,7 +444,7 @@
    "drop": false,
    "id": "galaxy-a36",
    "image": "https://f.nooncdn.com/p/pzsku/ZF8497F284E09C47F72EEZ/45/_/1772091241/70e46c9f-e3d1-45c4-a722-6fe7a29d8da2.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "سامسونج جالاكسي A36 (5G) — 8 جيجا رام + 256 جيجا",
    "old_price": 27999,
    "retailers": [
@@ -441,7 +452,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a36-5g-dual-sim-awesome-black-8gb-ram-256gb-middle-east-version/N70158922V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 27999,
      "price": 20999,
      "stale": false,
@@ -459,9 +470,9 @@
     {
      "affiliate_url": "https://jmia.io/G1FXHIB",
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": 30000,
-     "price": 21777,
+     "last_checked": "2026-12-23",
+     "old_price": null,
+     "price": 30000,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/samsung-galaxy-a36-dual-sim-5g-8gb-256gb-awesome-black-135124284.html"
@@ -479,7 +490,7 @@
    "drop": false,
    "id": "unionair-cooker-max11",
    "image": "https://media.btech.com/catalogs/9/a/b/c/9abc2c57266a61fac697471f9aefdc9e176aaa83_unionaire_gas_cookers_5_burners_2_.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-23",
    "name": "بوتاجاز يونيون إير ماكس 11 — 5 شعلة، 60×80 سم",
    "retailers": [
     {
@@ -494,13 +505,14 @@
      "affiliate_url": "https://jmia.io/e2Nalol",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-23",
      "price": 11999,
      "read_at": "2026-12-21T17:55:00+02:00",
      "sku": "UN045HA1TLMPFNAFAMZ",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/unionaire-gas-cooker-5-burners-6080-cm-digital-with-fan-half-safety-stainless-c68ss-gc-447-fd-so-m13-2w-al-134248101.html"
+     "url": "https://www.jumia.com.eg/ar/unionaire-gas-cooker-5-burners-6080-cm-digital-with-fan-half-safety-stainless-c68ss-gc-447-fd-so-m13-2w-al-134248101.html",
+     "old_price": 15000
     }
    ],
    "spec": "نصف أمان + مروحة • ستانلس ستيل",
