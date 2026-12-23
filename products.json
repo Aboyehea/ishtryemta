@@ -23185,7 +23185,7 @@
   {
    "category": "phones",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "ae-iphone-case-silicone",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sff356c9ca1fe4fe58bb37d92f8be74ccm.jpg",
    "last_checked": "2026-12-19",
@@ -23207,7 +23207,7 @@
       "source": "aliexpress cart",
       "to": "EG"
      },
-     "stale": false,
+     "stale": true,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005013438448221.html"
     }
@@ -23215,13 +23215,13 @@
    "spec": "سيليكون سائل • مقاوم للصدمات • ضد بصمات الأصابع • قابل للغسل • آيفون 17/16 برو ماكس",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 61.89 لـ 60.32 — وفّرت 1.57 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "phones",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "ae-usbc-cable-240w",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S662a1b9fb4184ebdbc153459dbc275cdY.jpg",
    "last_checked": "2026-12-19",
@@ -23243,7 +23243,7 @@
       "source": "aliexpress cart",
       "to": "EG"
      },
-     "stale": false,
+     "stale": true,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005013270362263.html"
     }
@@ -23251,8 +23251,8 @@
    "spec": "شحن سريع 240 واط • نايلون • تيار 5 أمبير • شاشة LED رقمية • أطوال 1 / 1.5 / 2 متر",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 60.39 لـ 60.32 — وفّرت 0.07 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "phones",
@@ -23273,7 +23273,7 @@
      "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-20); row kept, page withdrawn",
      "old_price": null,
      "price": 60.32,
-     "stale": false,
+     "stale": true,
      "store": "aliexpress",
      "unavailable": true,
      "url": "https://www.aliexpress.com/item/1005010373956403.html"
@@ -23323,7 +23323,7 @@
   {
    "category": "kitchen",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "ae-kitchen-scale",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5b539cf65aac432a9d5a8b03980a5211a.jpg",
    "last_checked": "2026-12-19",
@@ -23345,7 +23345,7 @@
       "source": "aliexpress cart",
       "to": "EG"
      },
-     "stale": false,
+     "stale": true,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005007499830997.html"
     }
@@ -23353,13 +23353,13 @@
    "spec": "سعة 10/5 كجم • دقة 1 جرام • شاشة LED • سطح ستانلس ستيل • يعمل بالبطارية",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 582.35 لـ 571.56 — وفّرت 10.79 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "home",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "ae-led-strip-5m",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S88641965c03f4ec0b95b1f3d71a942caq.jpg",
    "last_checked": "2026-12-19",
@@ -23381,7 +23381,7 @@
       "source": "aliexpress cart",
       "to": "EG"
      },
-     "stale": false,
+     "stale": true,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005009116445500.html"
     }
@@ -23389,8 +23389,8 @@
    "spec": "شريط 5050 RGB • طول 5 متر • 5 فولت • USB • خلفية تلفزيون",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 98.95 لـ 97.06 — وفّرت 1.89 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "home",
