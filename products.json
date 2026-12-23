@@ -19498,19 +19498,19 @@
   {
    "category": "home",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "electric-canister-vacuum-1-3-l-2000-w-vc5420nntr-multicolour",
    "image": "https://f.nooncdn.com/p/pzsku/ZB1D20857D079A283ECC9Z/45/_/1780305999/f9bdea6a-05b3-4e5d-9946-3bd35daa98f5.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "مكنسة كهربائية VC5420NNTR — متعدد الألوان • 2000 وات • 1.3 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/electric-canister-vacuum-1-3-l-2000-w-vc5420nntr-multicolour/N52064457A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 6381.6,
+     "price": 6391.75,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/electric-canister-vacuum-1-3-l-2000-w-vc5420nntr-multicolour/N52064457A/p/"
@@ -19519,8 +19519,8 @@
    "spec": "VC5420NNTR",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 6,391.65 لـ 6,381.60 — وفّرت 10.05 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "نون أرخص سعر حالي 6,391.75 جنيه — السعر طلع من 6,381.60، استنى نزول"
   },
   {
    "category": "home",
@@ -19528,14 +19528,14 @@
    "drop": false,
    "id": "bagless-canister-vacuum-cleaner-2-2-l-2000-w-mc-cl605k747-bl",
    "image": "https://f.nooncdn.com/p/pzsku/Z9F1231E1ADD4D9F85DB5Z/45/_/1780307037/c2b7f8c0-d08e-4fa2-b7ac-c64fbed27142.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "مكنسة كهربائية MC-CL605K747 — أسود • 2000 وات • 2.2 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/bagless-canister-vacuum-cleaner-2-2-l-2000-w-mc-cl605k747-black/N53378958A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-14",
+     "last_checked": "2026-12-23",
      "price": 8530,
      "stale": true,
      "store": "noon",
@@ -19554,14 +19554,14 @@
    "drop": false,
    "id": "bagless-canister-vacuum-cleaner-2-2-l-2000-w-mc-cl605ke47-mc",
    "image": "https://f.nooncdn.com/p/pzsku/Z5DC6453408D3F89A6E4FZ/45/_/1780306484/abf889d3-c43a-40e2-93ea-3829b28dff1a.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "مكنسة كهربائية MC-CL605KE47 — أسود • 2000 وات • 2.2 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/bagless-canister-vacuum-cleaner-2-2-l-2000-w-mc-cl605ke47-mc-cl605-mc-cl-605k149-jet-black/N53384941A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 9300,
      "stale": false,
@@ -19581,16 +19581,16 @@
    "drop": false,
    "id": "vacuum-cleaner-2000w-2000-w-mc-yl633-black-green",
    "image": "https://f.nooncdn.com/p/pzsku/Z80E67CB7A0487AABCDE7Z/45/_/1780306757/2dc2f6b7-2ffe-4c31-a6f9-70b1b9504ffe.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "مكنسة كهربائية MC-YL633 — أسود • 2000 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/vacuum-cleaner-2000w-2000-w-mc-yl633-black-green/N35329989A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 9672.95,
+     "price": 9672.9,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/vacuum-cleaner-2000w-2000-w-mc-yl633-black-green/N35329989A/p/"
@@ -19600,7 +19600,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 9,672.95 جنيه — السعر طلع من 8,849، استنى نزول"
+   "verdict_reason": "نون أرخص سعر حالي 9,672.90 جنيه — السعر طلع من 8,849، استنى نزول"
   },
   {
    "category": "home",
@@ -19608,15 +19608,15 @@
    "drop": true,
    "id": "vacuum-cleaner-bagless-series-4-hepa-hygienic-filter-2000-w",
    "image": "https://f.nooncdn.com/p/pzsku/ZD0A37DFCC3FFB8B3057EZ/45/_/1779704106/69df8322-c770-4bc2-9d98-f9c467c60f31.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "مكنسة كهربائية BGS21WPOW — أسود • 2000 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/vacuum-cleaner-bagless-series-4-hepa-hygienic-filter-2000-w-bgs21wpow-black/N53412006A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-20",
-     "old_price": 12500,
+     "last_checked": "2026-12-23",
+     "old_price": null,
      "price": 10299,
      "read_at": "2026-12-20T07:41:00+02:00",
      "stale": false,
@@ -19636,14 +19636,14 @@
    "drop": false,
    "id": "vacuum-cleaner-2000-watt-series-4-bagless-hepa-hygienic-filt",
    "image": "https://f.nooncdn.com/p/pzsku/ZDF58922ECDBBDC8E733FZ/45/_/1779705788/b0a1ce56-8de6-4734-b2ea-a4c6032a13b8.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "مكنسة كهربائية BGS21WPOW — أسود • 2000 وات • 2.4 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/vacuum-cleaner-2000-watt-series-4-bagless-hepa-hygienic-filter-black-bgs21wpow-2-4-l-2000-w-bgs21wpow-black/N70115986V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 11999,
      "price": 10999,
      "stale": false,
