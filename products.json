@@ -11687,16 +11687,16 @@
    "drop": false,
    "id": "toshiba-fridge-gr-rt624we-pgn-72-450l",
    "image": "https://f.nooncdn.com/p/pzsku/Z1A9006380F3DFC48D35EZ/45/_/1779704242/ee9b1617-f852-4dd0-8e7d-72557aed8206.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "ثلاجة توشيبا 450 لتر — GR-RT624WE-PGN(72) — إنفرتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/toshiba-450l-refrigerator-with-glass-door-inverter-compressor-airfall-cooling-voltage-stability-pure-bio-filter-450-l-gr-rt624we-pgn-72-sliver/N70142550V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 36468,
+     "price": 35655,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/toshiba-450l-refrigerator-with-glass-door-inverter-compressor-airfall-cooling-voltage-stability-pure-bio-filter-450-l-gr-rt624we-pgn-72-sliver/N70142550V/p/"
@@ -11705,7 +11705,8 @@
      "affiliate_url": null,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
+     "old_price": 44000,
      "price": 37999.0,
      "read_at": "2026-12-19T21:37:00+02:00",
      "stale": false,
@@ -11717,7 +11718,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 32,777 لـ 36,468 جنيه على نون — استنى نزول."
+   "verdict_reason": "السعر طلع من 32,777 لـ 35,655 جنيه على نون — استنى نزول."
   },
   {
    "category": "big",
@@ -11725,14 +11726,14 @@
    "drop": false,
    "id": "fresh-washer-6kg",
    "image": "https://f.nooncdn.com/p/pzsku/ZBA4C8F6C3698B6BA2520Z/45/_/1790523626/042a5710-46c4-4e50-b4c5-b6da2db9ae45.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "غسالة فريش تحميل علوي 6 كجم",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/fresh-6kg-top-load-automatic-washing-machine-silver/ZBA4C8F6C3698B6BA2520Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 9500,
      "price": 7750,
      "stale": false,
@@ -11752,14 +11753,14 @@
    "drop": false,
    "id": "toshiba-washer-aw-j900dupeg-9kg",
    "image": "https://f.nooncdn.com/p/pzsku/ZC33296AEA0E8D4FA931BZ/45/_/1779705608/c79051c1-f07a-4a69-b433-42ba4314d744.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "غسالة توشيبا تحميل علوي 9 كجم — AW-J900DUPEG",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/top-load-automatic-washing-machine-9-kg-silver-aw-j900dupeg-9-kg-aw-j900dupeg-silver/N70023253V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 17000,
      "price": 15263,
      "stale": false,
@@ -11779,14 +11780,14 @@
    "drop": false,
    "id": "fresh-washer-7kg",
    "image": "https://f.nooncdn.com/p/pzsku/ZB44EEDB88A8B2ADD848FZ/45/_/1787760627/7c20c29a-1f36-4220-aec7-829a78d412a8.jpg",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-23",
    "name": "غسالة فريش 7 كجم — 1200 لفة",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/fresh-fully-automatic-front-loading-washing-machine-7-kg-capacity-1200-rpm-inverter-silver/ZB44EEDB88A8B2ADD848FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-17",
+     "last_checked": "2026-12-23",
      "old_price": 18000,
      "price": 15499,
      "stale": true,
@@ -11806,14 +11807,14 @@
    "drop": false,
    "id": "fresh-washer-8kg",
    "image": "https://f.nooncdn.com/p/pzsku/Z7E1478AB3315069EFE1BZ/45/_/1777998897/93a92c79-fe91-4003-8a6f-9944d4040bd3.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "غسالة فريش 8 كجم — 1200 لفة",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/fresh-fully-automatic-washing-machine-8-kg-1200-rpm-inverter-motor-digital-display-steam-wash-dark-silver/Z7E1478AB3315069EFE1BZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 22000,
      "price": 16999,
      "stale": false,
@@ -11833,16 +11834,16 @@
    "drop": false,
    "id": "toshiba-washer-tw-t21bu95uweg-8-5kg",
    "image": "https://f.nooncdn.com/p/pzsku/ZE60EC8D2462562B14950Z/45/_/1779706161/81f0ede6-6cca-44cc-9605-b76d52e96643.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "غسالة توشيبا تحميل أمامي 8.5 كجم — TW-T21BU95UWEG",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/toshiba-front-load-washing-machine-great-waves-ufb-steam-origin-inverter-aroma-wifi-drum-clean-anti-bacterial-gasket-8-5-kg-10-8-kw-tw-t21bu95uweg-mg-morandy-grey/N70182501V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 19142.9,
+     "price": 18999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/toshiba-front-load-washing-machine-great-waves-ufb-steam-origin-inverter-aroma-wifi-drum-clean-anti-bacterial-gasket-8-5-kg-10-8-kw-tw-t21bu95uweg-mg-morandy-grey/N70182501V/p/"
@@ -11851,8 +11852,8 @@
    "spec": "تحميل أمامي • 8.5 كجم • إنفرتر • بخار • واي فاي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 18,099 لـ 19,142.90 جنيه على نون — استنى نزول."
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 18,999 جنيه"
   },
   {
    "category": "big",
