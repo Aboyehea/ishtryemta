@@ -421,20 +421,20 @@
      "url": "https://www.jumia.com.eg/xiaomi-redmi-note-14-pro-256-gb-8-gb-4g-lte-dual-sim-aurora-purple-135443390.html"
     },
     {
-     "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-14-pro-4g-ocean-blue-8gb-ram-256gb-global-version/N70135749V/p/?o=b684a34415f12acf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-14-pro-4g-ocean-blue-8gb-ram-256gb-global-version/N70135749V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-23",
-     "old_price": 21999,
-     "price": 16999,
+     "old_price": null,
+     "price": 24530,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/redmi-note-14-pro-4g-ocean-blue-8gb-ram-256gb-global-version/N70135749V/p/?o=b684a34415f12acf"
+     "url": "https://www.noon.com/egypt-en/redmi-note-14-pro-4g-ocean-blue-8gb-ram-256gb-global-version/N70135749V/p/"
     }
    ],
    "spec": "كاميرا 200 ميجا • شاشة أموليد منحنية",
    "verdict": "buy",
-   "verdict_reason": "نزل من 27,000 لـ 16,999 — وفّرت 10,001 جنيه",
+   "verdict_reason": "نزل من 27,000 لـ 24,530 — وفّرت 2,470 جنيه",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
