@@ -8,9 +8,11 @@
 # verification files) are published automatically.
 #
 # Amazon.eg written terms (19 Dec 2026): no Amazon price may be shown on the
-# site and no Amazon price history may be published, so price_history.json and
-# affiliate-data.json stay out of the bundle and the published products.json
-# (served for the admin panel) carries no Amazon price.
+# site and no Amazon price history may be published, so price_history.json
+# stays out of the bundle and the published products.json (served for the
+# admin panel) carries no Amazon price. affiliate-data.json IS published:
+# the affiliate dashboard reads it at runtime, and it carries no price at
+# all — only public account labels and sales/commission totals.
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -25,7 +27,7 @@ tar -cf - \
   --exclude=./build.py --exclude=./check_prices.py --exclude=./make_dist.py \
   --exclude=./_publish_site.sh --exclude=./config.json --exclude=./PRICES.md \
   --exclude=./team-status.json --exclude=./CNAME --exclude=./.gitignore \
-  --exclude=./price_history.json --exclude=./affiliate-data.json \
+  --exclude=./price_history.json \
   --exclude='*.pyc' \
   . | tar -xf - -C dist
 
