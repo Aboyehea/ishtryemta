@@ -11858,19 +11858,19 @@
   {
    "category": "big",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "toshiba-washer-tw-bk90gf4eg-8kg",
    "image": "https://f.nooncdn.com/p/pzsku/ZF0ED1AF8E21D9E733564Z/45/_/1779704391/e6cfff6d-695c-4ece-b2d0-9925ad8da12d.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "غسالة توشيبا تحميل أمامي 8 كجم — TW-BK90GF4EG",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/front-load-automatic-washing-machine-inverter-motor-morandi-8-kg-tw-bk90gf4eg-mk-morandy-grey/N70024375V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 22599,
-     "price": 19819,
+     "price": 18777,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/front-load-automatic-washing-machine-inverter-motor-morandi-8-kg-tw-bk90gf4eg-mk-morandy-grey/N70024375V/p/"
@@ -11880,7 +11880,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 19,819 جنيه."
+   "verdict_reason": "نزل من 19,819 لـ 18,777 جنيه على نون — أرخص سعر حالي"
   },
   {
    "category": "big",
@@ -11888,14 +11888,14 @@
    "drop": false,
    "id": "toshiba-washer-tw-bk100gf4eg-9kg",
    "image": "https://f.nooncdn.com/p/pzsku/ZC41AFAD4C7A484B7C45AZ/45/_/1779704366/6c9886df-ac62-4948-bdec-e418a3a87eaf.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "غسالة توشيبا 9 كجم — TW-BK100GF4EG",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/toshiba-washing-machine-ultra-fine-bubbles-inverter-steam-smart-control-wifi-automatic-9-kg-tw-bk100gf4eg-mk-morandy-grey/N70018234V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 22899,
      "stale": false,
@@ -11912,19 +11912,19 @@
   {
    "category": "big",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "lg-washer-f4y2tyg6x-8kg",
    "image": "https://f.nooncdn.com/p/pzsku/Z9976C9329852147A6DA2Z/45/_/1780306570/7713a534-e659-4872-9f2c-6d1790f3ccf8.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "غسالة إل جي تحميل أمامي 8 كجم — F4Y2TYG6X",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/lg-front-loading-wifi-inverter-washing-machine-8kg-onyx-black-f4y2tyg6x-8-kg-f4y2tyg6x-black/N70251510V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-20",
-     "old_price": 25999,
-     "price": 21799,
+     "last_checked": "2026-12-23",
+     "old_price": null,
+     "price": 22259,
      "read_at": "2026-12-20T01:50:00+02:00",
      "stale": false,
      "store": "noon",
@@ -11934,8 +11934,8 @@
    "spec": "تحميل أمامي • 8 كجم • إنفرتر • واي فاي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 22,175 لـ 21,799 جنيه — وفّرت 376 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 21,799 لـ 22,259 جنيه على نون — استنى نزول"
   },
   {
    "category": "big",
@@ -11943,14 +11943,14 @@
    "drop": true,
    "id": "toshiba-washer-aw-uk1100hupeg-11kg",
    "image": "https://f.nooncdn.com/p/pzsku/Z962A81391747B7BE4FF9Z/45/_/1779704702/4aa1c164-869e-442b-a33f-6dac30dcabd7.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "غسالة توشيبا تحميل علوي 11 كجم — AW-UK1100HUPEG",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/top-load-washing-machine-11-kg-aw-uk1100hupeg-mk-morandy-grey/N70148913V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 24022,
      "price": 19780,
      "stale": false,
@@ -11962,7 +11962,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 24,022 لـ 19,780 — وفّرت 4,242 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 19,780 جنيه"
   },
   {
    "category": "big",
@@ -11970,14 +11970,14 @@
    "drop": false,
    "id": "toshiba-washer-tw-t25bzu115mweg-10-5kg",
    "image": "https://f.nooncdn.com/p/pzsku/Z6DA03AE63FC64DC69434Z/45/_/1779704325/2fb450e4-fae6-4df5-91f4-57739da54513.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "غسالة توشيبا تحميل أمامي 10.5 كجم — TW-T25BZU115MWEG",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/toshiba-front-load-washing-machine-10-5-kg-steam-inverter-touch-screen-10-5-kg-tw-t25bzu115mweg-mg-morandi-grey/N70278451V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 35000,
      "price": 30199,
      "stale": false,
@@ -11997,16 +11997,16 @@
    "drop": false,
    "id": "lg-washer-f4r5vgg2e-9kg",
    "image": "https://f.nooncdn.com/p/pzsku/Z15F42EC51026EFA295F5Z/45/_/1780306209/962bb208-e4e4-4d27-ae61-63e25caa1641.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "غسالة إل جي 9 كجم — F4R5VGG2E — 1400 لفة",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/washing-machine-9-kg-1400-rpm-steam-with-dryer-5-kg-direct-drive-motion-black-steel-f4r5vgg2e-f4r5vgg2e-black-black/N52080796A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": null,
-     "price": 37333,
+     "price": 38099,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/washing-machine-9-kg-1400-rpm-steam-with-dryer-5-kg-direct-drive-motion-black-steel-f4r5vgg2e-f4r5vgg2e-black-black/N52080796A/p/"
@@ -12016,7 +12016,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 35,499 لـ 37,333 جنيه على نون — استنى نزول."
+   "verdict_reason": "السعر طلع من 37,333 لـ 38,099 جنيه على نون — استنى نزول"
   },
   {
    "category": "big",
