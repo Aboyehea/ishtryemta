@@ -27162,8 +27162,8 @@
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
-     "affiliate_url": null,
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/sIG7gm8",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-19",
      "price": 945,
@@ -27177,7 +27177,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict_reason": "السعر من جوميا 945 جنيه"
   },
   {
    "category": "fashion-men",
@@ -57841,8 +57841,8 @@
    "name": "شاومي ريدمي A7 برو (4G) — 4/128 — أزرق ضبابي Mist Blue",
    "retailers": [
     {
-     "affiliate_url": null,
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/Mxf0Nbo",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-23",
      "old_price": 11395.2,
@@ -57878,8 +57878,8 @@
    "name": "أوبو رينو 16f (5G) — 8/256 — بنفسجي Twilight Violet",
    "retailers": [
     {
-     "affiliate_url": null,
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/5unIJeh",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-23",
      "old_price": 34531.2,
@@ -57916,8 +57916,8 @@
    "name": "سامسونج جالاكسي A27 (5G) — 6/128 — أزرق Blue",
    "retailers": [
     {
-     "affiliate_url": null,
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/LT2MC0r",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-23",
      "old_price": 19358.4,
@@ -57953,8 +57953,8 @@
    "name": "سامسونج جالاكسي A08 (4G) — 4/64 — أزرق غامق Dark Blue",
    "retailers": [
     {
-     "affiliate_url": null,
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/YViX7U3",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-23",
      "old_price": 11520,
@@ -57991,8 +57991,8 @@
    "name": "أوبو A6 (4G) — 8/256 — أزرق ياقوتي Sapphire Blue",
    "retailers": [
     {
-     "affiliate_url": null,
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/9hBPCfF",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-23",
      "old_price": 17999,
@@ -58029,8 +58029,8 @@
    "name": "سامسونج جالاكسي A18 (4G) — 6/128 — أزرق فاتح Light Blue",
    "retailers": [
     {
-     "affiliate_url": null,
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/xPrepxu",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-23",
      "old_price": 17892,
@@ -58067,8 +58067,8 @@
    "name": "شاومي ريدمي نوت 15 برو (5G) — 12/512 — أزرق جليدي Glacier Blue",
    "retailers": [
     {
-     "affiliate_url": null,
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/Cz6n3B2",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-23",
      "old_price": 30331.2,
@@ -58092,8 +58092,8 @@
    "spec": "12 جيجا رام + 512 جيجا تخزين، 5G، ثنائي الشريحة، لون Glacier Blue — النسخة Pro العادية (مش Pro Plus) وبدون هدايا في عنوان أي صفحة",
    "stores_priced": 2,
    "stores_tracked": 1,
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 25,276 لـ 28,000 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر متتبّع حاليًا 25,276 جنيه"
   },
   {
    "category": "phones",
@@ -58105,8 +58105,8 @@
    "name": "إنفينيكس هوت 70 (4G) — 4/128 — أزرق غوص Dive Blue",
    "retailers": [
     {
-     "affiliate_url": null,
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/giJRqwn",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-23",
      "old_price": 13690,
@@ -58181,8 +58181,8 @@
    "name": "ساعة ريدمي Watch 6 Active — أسود Midnight Black",
    "retailers": [
     {
-     "affiliate_url": null,
-     "deep_link_todo": true,
+     "affiliate_url": "https://jmia.io/nEQUfBS",
+     "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-23",
      "old_price": 2990,
@@ -58206,8 +58206,8 @@
    "spec": "ساعة ذكية، لون Midnight Black، مكالمات بلوتوث، تتبع نبض وأكسجين وتوتر (حسب عنوان نون)",
    "stores_priced": 2,
    "stores_tracked": 1,
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 2,599 لـ 2,999 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر متتبّع حاليًا 2,599 جنيه"
   },
   {
    "category": "beauty",
