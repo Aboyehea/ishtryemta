@@ -134,10 +134,10 @@
  "products": [
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "redmi-note-15",
    "image": "https://www.tgfone.com/img_master/product/medium/20260115170512_1.jpg?v=2026-01-15%2017:05:13",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "ريدمي نوت 15 (4G) — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
@@ -146,7 +146,7 @@
      "in_stock": true,
      "last_checked": "2026-12-19",
      "price": 19000,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/redmi-note-15-dual-sim-4g-8gb-256gb-glacier-blue-xiaomi-mpg3968142.html"
     },
@@ -158,11 +158,22 @@
      "store": "amazon",
      "url": null,
      "search_link": true
+    },
+    {
+     "store": "noon",
+     "price": 17999,
+     "old_price": null,
+     "url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-blue-8gb-ram-256gb-4g-middle-east-version/N70286269V/p/?o=e0df4dab78107cfe",
+     "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-blue-8gb-ram-256gb-4g-middle-east-version/N70286269V/p/?o=e0df4dab78107cfe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "stale": false,
+     "last_checked": "2026-12-23"
     }
    ],
    "spec": "النسخة الـ 4G • الألوان المتاحة حسب البائع",
-   "verdict": "wait",
-   "verdict_reason": "جوميا أرخص سعر حالي 19,000 جنيه وباقي قطعة واحدة — استنى نزول",
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 17,999 جنيه — نزل من 19,000، اشتري دلوقتي",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
@@ -172,7 +183,7 @@
    "drop": true,
    "id": "galaxy-a17",
    "image": "https://f.nooncdn.com/p/pzsku/ZDCCD849DD0EE53D33027Z/45/_/1774535657/e99b181e-6424-412c-9119-7a835125c506.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "سامسونج جالاكسي A17 (4G) — 8 جيجا رام + 256 جيجا",
    "old_price": 18888,
    "retailers": [
@@ -189,9 +200,9 @@
      "affiliate_url": "https://jmia.io/8qjyMLC",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": 30000,
-     "price": 17355,
+     "last_checked": "2026-12-23",
+     "old_price": 19999,
+     "price": 17935,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/galaxy-a17-dual-sim-4g-8gb-256gb-black-samsung-mpg3968961.html"
@@ -200,7 +211,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-gray-8gb-ram-256gb-middle-east-version/N70214274V/p/?o=dc70b4c5afeb136c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 18888,
      "price": 16699,
      "stale": false,
@@ -217,10 +228,10 @@
   },
   {
    "category": "phones",
-   "drop": false,
+   "drop": true,
    "id": "infinix-note-60",
    "image": "https://i00.eu/img/546/1600x1600/cfhxgeic/821056.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "إنفينكس نوت 60 (5G) — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
@@ -235,9 +246,9 @@
      "affiliate_url": "https://jmia.io/rqXbuYA",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 24090,
-     "price": 20416,
+     "price": 19899,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/infinix-note-60-mobile-phone-with-charger-256gb8gb-mist-titanium-134515924.html"
@@ -245,7 +256,7 @@
    ],
    "spec": "موديل جديد — أُعلن رسميًا 3 ديسمبر 2026",
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 20,416 جنيه",
+   "verdict_reason": "نزل من 20,416 لـ 19,899 — وفّرت 517 جنيه",
    "stores_priced": 1,
    "stores_tracked": 1,
    "compare": false
@@ -58150,7 +58161,7 @@
    "drop": false,
    "id": "xiaomi-redmi-watch-6-active-midnight-black",
    "image": null,
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "name": "ساعة ريدمي Watch 6 Active — أسود Midnight Black",
    "retailers": [
     {
@@ -58162,7 +58173,7 @@
      "deep_link_todo": true,
      "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-22"
+     "last_checked": "2026-12-23"
     },
     {
      "store": "noon",
@@ -58173,7 +58184,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-22"
+     "last_checked": "2026-12-23"
     }
    ],
    "spec": "ساعة ذكية، لون Midnight Black، مكالمات بلوتوث، تتبع نبض وأكسجين وتوتر (حسب عنوان نون)",
@@ -58188,7 +58199,7 @@
    "drop": false,
    "id": "skinova-mattifying-moisturizer-gel-50ml",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/86/1952431/1.jpg?1342",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "name": "جل سكينوفا Skinova المرطب المطفي — 50 مل",
    "retailers": [
     {
@@ -58200,7 +58211,7 @@
      "deep_link_todo": true,
      "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-22"
+     "last_checked": "2026-12-23"
     },
     {
      "store": "noon",
@@ -58211,7 +58222,7 @@
      "deep_link_todo": false,
      "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-22"
+     "last_checked": "2026-12-23"
     }
    ],
    "spec": "جل مرطب مطفي Image Mattifying Moisturizer Gel، حجم 50 مل",
@@ -58226,7 +58237,7 @@
    "drop": false,
    "id": "st-ives-collagen-elastin-moisturizer-283g",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/41/1364531/1.jpg?6946",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "name": "مرطب سانت آيفز St. Ives بالكولاجين والإيلاستين — 283 جم",
    "retailers": [
     {
@@ -58238,23 +58249,23 @@
      "deep_link_todo": true,
      "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-22"
+     "last_checked": "2026-12-23"
     },
     {
      "store": "noon",
-     "price": 498,
-     "old_price": 1200,
+     "price": 494.15,
+     "old_price": 525,
      "url": "https://www.noon.com/egypt-en/collagen-and-elastin-moisturizer-283grams/N22221658A/p/",
      "affiliate_url": "https://www.noon.com/egypt-en/collagen-and-elastin-moisturizer-283grams/N22221658A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
      "stale": false,
-     "last_checked": "2026-12-22"
+     "last_checked": "2026-12-23"
     }
    ],
    "spec": "مرطب Renewing بالكولاجين والإيلاستين، حجم 283 جم (جوميا بيكتب الماركة Stives)",
    "verdict": "wait",
-   "verdict_reason": "الخصم كبير ونون أرخص بـ51 جنيه، بس فيه تقييمات بتشكك في الأصالة والمنتج غير قابل للإرجاع على نون، فالأحسن التأكد من البائع قبل الشراء.",
+   "verdict_reason": "الخصم كبير ونون أرخص بـ12 جنيه، بس فيه تقييمات بتشكك في الأصالة والمنتج غير قابل للإرجاع على نون، فالأحسن التأكد من البائع قبل الشراء.",
    "stores_priced": 2,
    "stores_tracked": 1,
    "compare": true
