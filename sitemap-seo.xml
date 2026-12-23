@@ -452,12 +452,18 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/playstation-5-slim-console-international-version.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ishtryemta.com/price/playstation-5-uae-version-console-digital-version.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/price/playstation-5-disc-version-slim-console-with.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -1201,13 +1207,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/cheapest/power-banks.html</loc>
+    <loc>https://ishtryemta.com/cheapest/gaming.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/cheapest/gaming.html</loc>
+    <loc>https://ishtryemta.com/cheapest/power-banks.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -5527,19 +5533,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/playstation-5-pro-international-version-vs-playstation-5-disc-version-slim-console.html</loc>
+    <loc>https://ishtryemta.com/compare/playstation-5-pro-international-version-vs-playstation-5-slim-console-disc-version.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/playstation-5-slim-console-vs-sony-playstation-5-slim-digital.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/playstation-5-uae-version-console-vs-playstation-5-disc-version-slim-console.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -8491,13 +8491,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-audio.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-audio.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -8545,13 +8545,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-big.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-beauty.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-beauty.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-big.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -8611,13 +8611,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-tools.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-perfumes.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-perfumes.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-tools.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
