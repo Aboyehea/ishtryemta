@@ -21240,6 +21240,11 @@
   {
    "date": "2026-12-19",
    "lowest": 51808
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 51026.25,
+   "store": "noon"
   }
  ],
  "playstation-5-uae-version-console-disc-version": [
@@ -21321,6 +21326,11 @@
    "date": "2026-12-22",
    "lowest": 17999,
    "store": "noon"
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 16829.01,
+   "store": "noon"
   }
  ],
  "playstation-portal-remote-player-playstation-5": [
@@ -21363,6 +21373,11 @@
   {
    "date": "2026-12-19",
    "lowest": 17000
+  },
+  {
+   "date": "2026-12-23",
+   "lowest": 16888,
+   "store": "noon"
   }
  ],
  "plokama-dt-100-desktop-stand-black": [
