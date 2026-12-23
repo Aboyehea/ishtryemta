@@ -13862,16 +13862,16 @@
    "drop": false,
    "id": "r50i-nc-by-anker-noise-cancelling-earbuds-strong-3",
    "image": "https://f.nooncdn.com/p/pzsku/ZEBCBF17EAC80245D399CZ/45/_/1780466857/f9a8beae-acd5-4329-bbcc-30f8ee2dda6b.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "سماعات أنكر R50i NC لاسلكية بعزل ضوضاء — أخضر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-green-green/N70101845V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 1554.96,
-     "price": 1220.8,
+     "price": 1232.25,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-green-green/N70101845V/p/"
@@ -13881,24 +13881,24 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,220.8 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 1,232.25 جنيه"
   },
   {
    "category": "audio",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "soundcore-r50i-nc-by-anker-noise-cancelling",
    "image": "https://f.nooncdn.com/p/pzsku/ZC42CB9152557D6BCADD2Z/45/_/1780466562/9c97bc25-e829-438c-b931-9038ab27ae3e.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "سماعات ساوندكور R50i NC من أنكر لاسلكية بعزل ضوضاء — أزرق",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/soundcore-r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-blue/N70093623V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-20",
+     "last_checked": "2026-12-23",
      "old_price": 1550,
-     "price": 1190.75,
+     "price": 1277,
      "read_at": "2026-12-20T03:19:00+02:00",
      "stale": false,
      "store": "noon",
@@ -13908,8 +13908,8 @@
    "spec": "سماعات أذن لاسلكية • إلغاء ضوضاء • 45 ساعة تشغيل • بلوتوث 5.4 • أزرق",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 1,209.2 لـ 1,190.75 — وفّرت 18.45 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 1,190.75 لـ 1,277 — استنى نزول"
   },
   {
    "category": "audio",
@@ -13917,14 +13917,14 @@
    "drop": false,
    "id": "r50i-nc-by-anker-noise-cancelling-earbuds-strong-4",
    "image": "https://f.nooncdn.com/p/pzsku/Z2BEE78BE8739BCAF5722Z/45/_/1780467128/2fb49700-d3bd-4d32-99c6-789cf86589bb.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "سماعات أنكر R50i NC لاسلكية بعزل ضوضاء — أزرق",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/r50i-nc-by-anker-noise-cancelling-earbuds-strong-and-smart-noise-cancelling-powerful-bass-45h-playtime-2-in-1-case-and-phone-stand-ip54-wireless-earbuds-bluetooth-5-4-app-control-blue-blue/N70092324V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": null,
      "price": 1480,
      "stale": false,
@@ -13944,16 +13944,16 @@
    "drop": false,
    "id": "freebuds-7i-wireless-bluetooth-earbuds",
    "image": "https://f.nooncdn.com/p/pzsku/ZC51C218892A7C479881FZ/45/_/1780572465/35960f71-619b-43d2-96ac-7f05716f1204.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "سماعات هواوي فري بودز 7i لاسلكية بعزل ضوضاء — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/freebuds-7i-wireless-bluetooth-earbuds-intelligent-active-noise-cancellation-4-0-unlimited-spatial-audio-ios-and-android-stable-clear-calls-fast-charging-black/N70210650V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
-     "price": 3580,
+     "last_checked": "2026-12-23",
+     "old_price": 5000,
+     "price": 4199,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/freebuds-7i-wireless-bluetooth-earbuds-intelligent-active-noise-cancellation-4-0-unlimited-spatial-audio-ios-and-android-stable-clear-calls-fast-charging-black/N70210650V/p/"
@@ -13963,7 +13963,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 3,580 جنيه — السعر طلع، استنى نزول"
+   "verdict_reason": "السعر طلع من 3,580 لـ 4,199 — استنى نزول"
   },
   {
    "category": "audio",
@@ -13971,14 +13971,14 @@
    "drop": false,
    "id": "freebuds-7i-wireless-bluetooth-earbuds-2",
    "image": "https://f.nooncdn.com/p/pzsku/Z3B66EAC34C957EA49B2CZ/45/_/1780572387/cd2207cd-9f83-4739-8cd5-d1a10563733f.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "سماعات هواوي فري بودز 7i لاسلكية بعزل ضوضاء — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/freebuds-7i-wireless-bluetooth-earbuds-intelligent-active-noise-cancellation-4-0-unlimited-spatial-audio-ios-and-android-stable-clear-calls-fast-charging-white/N70210649V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 4399,
      "price": 3999,
      "stale": false,
@@ -13998,14 +13998,14 @@
    "drop": false,
    "id": "portable-bluetooth-speaker-waterproof-with-rgb",
    "image": "https://f.nooncdn.com/p/pzsku/ZA2100EDC89A43D409BF7Z/45/_/1783590402/fa3f5a54-5d2a-4aa7-a373-633223a22d28.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "name": "سماعة بلوتوث محمولة مقاومة للماء بإضاءة RGB — متعدد الألوان",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/portable-bluetooth-speaker-waterproof-with-rgb-led-lights-powerful-stereo-bass-sound-wireless-outdoor-speaker-with-carry-handle-rechargeable-battery-for-travel-parties-multicolur/ZA2100EDC89A43D409BF7Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 624.99,
      "price": 449.99,
      "stale": false,
