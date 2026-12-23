@@ -5445,15 +5445,15 @@
    "drop": true,
    "id": "cerave-moisturizing-cream-340g",
    "image": "https://cfn-catalog-prod.tradeling.com/up/6203eb1023da84001b32626e/b8d4088b79b41f332ebe98773c929917.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "كريم سيرافي المرطب للبشرة الجافة — 340 جم",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/2LQIwZC",
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": 1170,
-     "price": 867,
+     "last_checked": "2026-12-23",
+     "old_price": 1211,
+     "price": 897,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/cerave-moisturizing-cream-340g-32835507.html"
@@ -5462,7 +5462,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/product/N51090534A/p/?o=df31fb8dccdb3e8c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 850,
      "price": 717.27,
      "stale": false,
@@ -5482,14 +5482,14 @@
    "drop": true,
    "id": "cerave-moisturizing-lotion-473ml",
    "image": "https://f.nooncdn.com/p/pnsku/N23157381A/45/_/1776157890/4e35827a-33a7-4240-a810-2cb638835a2e.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "لوشن سيرافي المرطب للبشرة العادية إلى الجافة — 473 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/Nos1Ij9",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 1999,
      "price": 1210,
      "stale": false,
@@ -5500,10 +5500,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/moisturising-lotion-473ml/N51083231A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
-     "price": 1018.45,
-     "read_at": "2026-12-19T21:26:00+02:00",
+     "last_checked": "2026-12-23",
+     "old_price": 1030,
+     "price": 764.07,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/moisturising-lotion-473ml/N51083231A/p/"
@@ -5513,7 +5512,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,035.4 لـ 1,018.45 — وفّرت 16.95 جنيه"
+   "verdict_reason": "نزل من 1,018.45 لـ 764.07 — وفّرت 254.38 جنيه"
   },
   {
    "category": "beauty",
@@ -5521,13 +5520,13 @@
    "drop": true,
    "id": "garnier-micellar-water-400ml",
    "image": "https://f.nooncdn.com/p/pnsku/N11294362A/45/_/1770374400/38889d8e-0cc8-49a3-8c2f-f0fee4e0d8f1.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "ماء ميسيلار غارنييه سكين أكتيف — 400 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/HoIwDmr",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "price": 320,
      "stale": false,
      "store": "jumia",
@@ -5537,9 +5536,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/micellar-water-face-cleanser-and-daily-makeup-remover-clear/N11294362A/p/?o=a400fb5154b457ed&shareId=53c6455c-0b5e-4c0e-a949-53690c7be5a9&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 343,
-     "price": 244,
+     "price": 246,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/micellar-water-face-cleanser-and-daily-makeup-remover-clear/N11294362A/p/?o=a400fb5154b457ed&shareId=53c6455c-0b5e-4c0e-a949-53690c7be5a9"
@@ -5549,21 +5548,21 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 291 لـ 244 جنيه — وفّرت 47 جنيه"
+   "verdict_reason": "نزل من 291 لـ 246 جنيه — وفّرت 45 جنيه"
   },
   {
    "category": "beauty",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "la-roche-posay-cicaplast-baume-b5-plus-40ml",
    "image": "https://drogariaspacheco.vteximg.com.br/arquivos/ids/1318136-1000-1000/La-Roche-Posay-Cicaplast-Baume-Multirreparador-B5-Plus-40-ml857521_0011_Layer-1.png?v=638568436805300000",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "بلسم لاروش بوزيه سيكابلاست بوم B5+ المرمم والمهدئ — 40 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/ESAJrbV",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 940,
      "price": 870,
      "stale": false,
@@ -5574,9 +5573,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/cicaplast-baume-b5-ultra-repairing-multi-purpose-moisturizer-soothing-and-reapairing-balm-for-dry-damanged-irritiated-and-sensitive-skin-for-whole-family-including-babies/Z14F066B82CEDBAA0BB96Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
-     "old_price": null,
-     "price": 905,
+     "last_checked": "2026-12-23",
+     "old_price": 900,
+     "price": 633.41,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/cicaplast-baume-b5-ultra-repairing-multi-purpose-moisturizer-soothing-and-reapairing-balm-for-dry-damanged-irritiated-and-sensitive-skin-for-whole-family-including-babies/Z14F066B82CEDBAA0BB96Z/p/"
@@ -5585,8 +5584,8 @@
    "spec": "بلسم مرمم متعدد الاستخدامات • بانثينول + زبدة الشيا • للبشرة الحساسة والمتهيجة • 40 مل",
    "stores_priced": 2,
    "stores_tracked": 2,
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 633.41 لـ 870 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 870 لـ 633.41 — وفّرت 236.59 جنيه"
   },
   {
    "category": "beauty",
@@ -5594,13 +5593,13 @@
    "drop": false,
    "id": "loreal-hyaluron-expert-serum-30ml",
    "image": "https://f.nooncdn.com/p/pnsku/N42485536A/45/_/1697703626/db1ca0de-b968-4210-9c1a-df27f686782e.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "سيروم لوريال هيالورون إكسبيرت 1.5% هيالورونيك أسيد — 30 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/qSyg7yO",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 999,
      "price": 649,
      "stale": false,
@@ -5611,7 +5610,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hyaluron-expert-replumping-face-serum-1-5-hyaluronic-acid-serum-clear-30ml/N42485536A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-23",
      "price": 750,
      "stale": true,
      "store": "noon",
@@ -5630,13 +5629,13 @@
    "drop": true,
    "id": "maybelline-fit-me-120-classic-ivory",
    "image": "https://f.nooncdn.com/p/pnsku/N11073358A/45/_/1744015795/e0323b69-d9a4-40b1-abd9-c3002cb5adc8.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "name": "كريم أساس مايبلين فيت مي مات + بورلس — درجة 120 كلاسيك آيفوري",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/WMNz6oE",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-23",
      "old_price": 555,
      "price": 449,
      "stale": false,
@@ -5647,9 +5646,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/maybelline-new-york-fit-me-matte-poreless-120-classic-ivory/N11073358A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-23",
      "old_price": 472,
-     "price": 365,
+     "price": 350,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/maybelline-new-york-fit-me-matte-poreless-120-classic-ivory/N11073358A/p/"
@@ -5659,7 +5658,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 390 لـ 365 جنيه — وفّرت 25 جنيه"
+   "verdict_reason": "نزل من 365 لـ 350 جنيه — وفّرت 15 جنيه"
   },
   {
    "category": "perfumes",
