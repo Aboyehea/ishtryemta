@@ -28278,12 +28278,12 @@
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/sexBYKs",
      "deep_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-19",
      "old_price": null,
      "price": 1440,
      "read_at": "2026-12-19T20:13:46+02:00",
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/carina-high-rise-denim-pants-135254708.html"
     }
@@ -28291,8 +28291,8 @@
    "spec": "دينم بخصر مرتفع",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,440 جنيه"
+   "verdict": null,
+   "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 1,440 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -28300,7 +28300,7 @@
    "drop": false,
    "id": "fashion-lc-waikiki-wideleg-womens-jeans-133848241",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/14/2848331/1.jpg?7911",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "بنطلون جينز حريمي إل سي وايكيكي وايد ليج، أزرق",
    "retailers": [
     {
@@ -28308,8 +28308,8 @@
      "affiliate_url": null,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
+     "last_checked": "2026-12-24",
+     "old_price": 1099,
      "price": 619,
      "read_at": "2026-12-19T20:13:46+02:00",
      "stale": false,
@@ -28336,12 +28336,12 @@
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/t39ir6K",
      "deep_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-19",
      "old_price": null,
      "price": 1299,
      "read_at": "2026-12-19T20:13:46+02:00",
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/defacto-high-waist-wide-leg-culotte-jeans-135340302.html"
     }
@@ -28349,8 +28349,8 @@
    "spec": "وسط عالي وقصة واسعة",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,299 جنيه"
+   "verdict": null,
+   "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 1,299 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -28358,7 +28358,7 @@
    "drop": false,
    "id": "fashion-lc-waikiki-baggy-fit-womens-jeans-135273330",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/03/3372531/1.jpg?5349",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "بنطلون جينز باجي حريمي إل سي وايكيكي، أسود",
    "retailers": [
     {
@@ -28366,7 +28366,7 @@
      "affiliate_url": "https://jmia.io/3ALTg1b",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 1299,
      "read_at": "2026-12-19T20:13:46+02:00",
@@ -28394,12 +28394,12 @@
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/wTZUOTI",
      "deep_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-19",
      "old_price": null,
      "price": 1040,
      "read_at": "2026-12-19T20:13:46+02:00",
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/clue-ribbed-crew-neck-long-sleeve-knit-top-135286905.html"
     }
@@ -28408,7 +28408,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "جوميا أرخص سعر حالي 1,040 جنيه"
+   "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 1,040 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -28416,7 +28416,7 @@
    "drop": false,
    "id": "fashion-generic-womens-ribbed-knit-mock-neck-top-with-lace-sleeves-bla-135543772",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/27/7345531/1.jpg?6501",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "بلوزة تريكو حريمي بأكمام دانتيل، أسود",
    "retailers": [
     {
@@ -28424,8 +28424,8 @@
      "affiliate_url": null,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
+     "last_checked": "2026-12-24",
+     "old_price": 1000,
      "price": 425,
      "read_at": "2026-12-19T20:13:46+02:00",
      "stale": false,
