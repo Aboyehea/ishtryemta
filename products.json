@@ -33174,7 +33174,7 @@
    "drop": false,
    "id": "stylewe-288029805",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/29/17ede8087bc2e24f9bc740a3404bd581.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "صندل Elegant Plain Summer Wedge Sandal — ستايلوي",
    "retailers": [
     {
@@ -33182,7 +33182,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3191,
      "price_usd": 59.0,
@@ -33203,7 +33203,7 @@
    "drop": false,
    "id": "stylewe-275083930",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-04/02/cb82bb9b486acf488644faf489538552.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "حذاء بكعب Color-block Croc-embossed Chunky Heel Ankle Strap Pumps — ستايلوي",
    "retailers": [
     {
@@ -33211,7 +33211,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2650,
      "price_usd": 49.0,
@@ -33232,7 +33232,7 @@
    "drop": false,
    "id": "stylewe-275677246",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-05/15/bea7f0fa9e8c69284fd5330a75f6d368.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "حذاء بكعب Elegant Rose Satin Kitten Heeled Slingback Pumps — ستايلوي",
    "retailers": [
     {
@@ -33240,7 +33240,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3191,
      "price_usd": 59.0,
@@ -33261,7 +33261,7 @@
    "drop": false,
    "id": "stylewe-278867832",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-10/10/d17513762693beeaec652781a42dec36.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "حذاء فلات Urban All Season Contrast Stitching Pu Deep Mouth Single Shoe — ستايلوي",
    "retailers": [
     {
@@ -33269,7 +33269,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -33290,7 +33290,7 @@
    "drop": false,
    "id": "stylewe-276545569",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-07/02/e9cd2bbd4651b6c9cf44bfd24057967d.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "حذاء بكعب Elegant Velvet Paneled Adjustable Buckle Mary Jane Pumps — ستايلوي",
    "retailers": [
     {
@@ -33298,7 +33298,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3191,
      "price_usd": 59.0,
@@ -33326,12 +33326,12 @@
      "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Fwomen-minimalist-wineglass-heel-shallow-pumps-16048062%3Fsku%3DFLAA4287A737",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3191,
      "price_usd": 59.0,
-     "stale": false,
+     "stale": true,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/women-minimalist-wineglass-heel-shallow-pumps-16048062?sku=FLAA4287A737"
     }
@@ -33340,7 +33340,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 3,191 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
