@@ -30702,10 +30702,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-286903526",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-02/25/fcb6e030c178f2e6dc1fd4f6b4d58cb4.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Elegant Floral Bell Sleeve Printing Crew Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -30713,20 +30713,21 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3732,
-     "price_usd": 69.0,
+     "price": 3172,
+     "price_usd": 58.65,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/elegant-floral-bell-sleeve-printing-crew-neck-maxi-dress-17024335?sku=DR2PD5D41D6F"
+     "url": "https://www.stylewe.com/products/elegant-floral-bell-sleeve-printing-crew-neck-maxi-dress-17024335?sku=DR2PD5D41D6F",
+     "old_price": 3732
     }
    ],
    "spec": "فستان ماكسي • رقبة دائرية • مشجر • مطبوع",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,732 لـ 3,172 جنيه — وفّرت 560 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -30734,7 +30735,7 @@
    "drop": false,
    "id": "stylewe-291015433",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/11/15e14280cc75acdb2cf9169f853e430a.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Urban Floral Printing Turtleneck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -30742,10 +30743,10 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
-     "price_usd": 69.0,
+     "price_usd": 69,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/urban-floral-printing-turtleneck-maxi-dress-17257698?sku=DRBBB094734F"
@@ -30775,7 +30776,7 @@
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2975,
      "price_usd": 55.0,
-     "stale": false,
+     "stale": true,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/loose-elegant-printing-floral-maxi-skirt-17283731?sku=SKC909C80E63"
     }
@@ -30789,10 +30790,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-283437448",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-07/17/fc6ea7cf53dfd1c62159d06424ce6fbc.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Elegant Ethnic Geometric Stand Collar Long Sleeve Bodycon Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -30800,20 +30801,21 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3191,
-     "price_usd": 59.0,
+     "price": 2713,
+     "price_usd": 50.15,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/elegant-ethnic-geometry-printing-maxi-dress-16826941?sku=DR7HAC56942E"
+     "url": "https://www.stylewe.com/products/elegant-ethnic-geometry-printing-maxi-dress-16826941?sku=DR7HAC56942E",
+     "old_price": 3191
     }
    ],
    "spec": "فستان ماكسي • أكمام طويلة • بياقة • هندسي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,191 لـ 2,713 جنيه — وفّرت 478 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -30821,7 +30823,7 @@
    "drop": false,
    "id": "stylewe-291234128",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/21/2fdf249de894f7aae0183a28a70f3d52.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Elegant Floral Printing Crew Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -30829,10 +30831,10 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2650,
-     "price_usd": 49.0,
+     "price_usd": 49,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-floral-printing-crew-neck-maxi-dress-17271071?sku=DRB7E9C39C66"
@@ -30847,10 +30849,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-289147753",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/24/365b2a9e6b575159a9153c2c53e82b3e.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Elegant Plain 3D Floral Mock Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -30858,20 +30860,21 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3732,
-     "price_usd": 69.0,
+     "price": 3029,
+     "price_usd": 55.99,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/elegant-plain-3d-floral-mock-neck-maxi-dress-17157301?sku=DR73759E1F08"
+     "url": "https://www.stylewe.com/products/elegant-plain-3d-floral-mock-neck-maxi-dress-17157301?sku=DR73759E1F08",
+     "old_price": 3732
     }
    ],
    "spec": "فستان ماكسي • رقبة عالية • مشجر • سادة",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,732 لـ 3,029 جنيه — وفّرت 703 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
