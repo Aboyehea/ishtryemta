@@ -32116,10 +32116,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-291233778",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/25/5f47683b05af82025ead356d6b2575a5.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Elegant Colorblock Printing Stand Collar Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -32127,10 +32127,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3732,
-     "price_usd": 69.0,
+     "old_price": 3732,
+     "price": 2986,
+     "price_usd": 55.2,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-colorblock-printing-stand-collar-midi-dress-17271003?sku=DRBP489729F9"
@@ -32139,16 +32140,16 @@
    "spec": "فستان ميدي • بياقة • مطبوع • ميدي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,732 لـ 2,986 جنيه — وفّرت 746 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-291326760",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/01/2b65d0a4b2ca3028000ba5daca5a5a47.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Elegant Geometric Bell Sleeve Printing Crew Neck Midi Dress Belt — ستايلوي",
    "retailers": [
     {
@@ -32156,10 +32157,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3732,
-     "price_usd": 69.0,
+     "old_price": 3732,
+     "price": 2986,
+     "price_usd": 55.2,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-geometric-bell-sleeve-printing-crew-neck-midi-dress-belt-17276496?sku=DRC187B26DD9"
@@ -32168,8 +32170,8 @@
    "spec": "فستان ميدي • رقبة دائرية • مطبوع • هندسي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,732 لـ 2,986 جنيه — وفّرت 746 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -32177,7 +32179,7 @@
    "drop": false,
    "id": "stylewe-290509193",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/15/2ea264a742895bd9dad74a4d864ae050.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Elegant Color Block Split Joint Stand Collar Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -32185,7 +32187,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -32206,7 +32208,7 @@
    "drop": false,
    "id": "stylewe-291438417",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/08/e0372c76170d91ac64355bd931899376.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Elegant Plain Gathered Crew Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -32214,7 +32216,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -32235,7 +32237,7 @@
    "drop": false,
    "id": "stylewe-291015510",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/10/85c08d73ced2dca086e26b92dd780dbb.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Elegant Plain Folds Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -32243,7 +32245,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -32261,10 +32263,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-291438107",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/08/66ee27601d87c900a20ec33e592a521a.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Micro-Elasticity Elegant Plain Slit Stand Collar Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -32272,10 +32274,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3732,
-     "price_usd": 69.0,
+     "old_price": 3732,
+     "price": 2986,
+     "price_usd": 55.2,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/micro-elasticity-elegant-plain-slit-stand-collar-maxi-dress-17284059?sku=DRC8AB1ED3AB"
@@ -32284,8 +32287,8 @@
    "spec": "فستان ميدي • بياقة • سادة • ماكسي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,732 لـ 2,986 جنيه — وفّرت 746 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
