@@ -39630,7 +39630,7 @@
    "drop": false,
    "id": "noracora-287829809",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/20/651cac3d37f3f46a9e38c655e3489849.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "شبشب Vintage Floral Breathable Slip On Flat Heel Slide Sandals Split Joint — نوراكورا",
    "retailers": [
     {
@@ -39638,7 +39638,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1406,
      "price_usd": 26.0,
@@ -39666,12 +39666,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-floral-slip-on-flat-heel-gladiator-16818348%3Fsku%3DST74F278D644",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1406,
      "price_usd": 26.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/casual-floral-slip-on-flat-heel-gladiator-16818348?sku=ST74F278D644"
     }
@@ -39680,7 +39680,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,406 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -39695,12 +39695,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Ffloral-embroidered-cutout-boho-casual-wedge-slides-13647447%3Fsku%3DSA6G69FB557E",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1190,
      "price_usd": 22.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/floral-embroidered-cutout-boho-casual-wedge-slides-13647447?sku=SA6G69FB557E"
     }
@@ -39709,7 +39709,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,190 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -39717,7 +39717,7 @@
    "drop": false,
    "id": "noracora-282739275",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/05/9918cf47666d3e24eb84fc28876f7974.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "صندل Vintage Floral Hook And Loop Block Heel Back Empty  Shoes Embroidery — نوراكورا",
    "retailers": [
     {
@@ -39725,7 +39725,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -39746,7 +39746,7 @@
    "drop": false,
    "id": "noracora-282713977",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/07/6cd84fa6f6093ccd9212524cea6f7d15.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "صندل Vintage Floral Slip On Low Heel Slide Sandals — نوراكورا",
    "retailers": [
     {
@@ -39754,7 +39754,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1460,
      "price_usd": 27.0,
@@ -39775,7 +39775,7 @@
    "drop": false,
    "id": "noracora-275992443",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-06/15/db10868db1f1216b5d13ac21a9aab8f2.jpeg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "شبشب Casual Floral Slip On Flat Heel Slide Sandals Applique — نوراكورا",
    "retailers": [
     {
@@ -39783,7 +39783,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1352,
      "price_usd": 25.0,
