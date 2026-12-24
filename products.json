@@ -32825,7 +32825,7 @@
    "drop": false,
    "id": "stylewe-286903426",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-03/30/577bbe7fc94080afa8332058f47b77bc.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Elegant Abstract Printing Stand Collar Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -32833,7 +32833,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -32854,7 +32854,7 @@
    "drop": false,
    "id": "stylewe-288434473",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-06/03/217ccfee20b9d542cffcba05af95d41b.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بلوزة Cotton And Linen Casual Plain Distressing V Neck Shirt — ستايلوي",
    "retailers": [
     {
@@ -32862,7 +32862,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3516,
      "price_usd": 65.0,
@@ -32883,7 +32883,7 @@
    "drop": false,
    "id": "stylewe-290283622",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/16/63b2ae0c3f6e954e06aac8635c7f8e6e.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Elegant Gradient Pattern Printing V Neck Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -32891,7 +32891,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -32912,7 +32912,7 @@
    "drop": false,
    "id": "stylewe-286107555",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/10/3862e88fe2003dd52df9429ecd60bfef.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "جيبة Elegant Printing Floral Midi Skirt — ستايلوي",
    "retailers": [
     {
@@ -32920,7 +32920,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2650,
      "price_usd": 49.0,
@@ -32938,10 +32938,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-291437982",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/10/fb3e82e10ffac503b9871533f5f43096.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Urban Striped Printing Mock Neck Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -32949,20 +32949,21 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2650,
-     "price_usd": 49.0,
+     "price": 2120,
+     "price_usd": 39.2,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/urban-striped-printing-mock-neck-midi-dress-17284035?sku=DRCA86633D50"
+     "url": "https://www.stylewe.com/products/urban-striped-printing-mock-neck-midi-dress-17284035?sku=DRCA86633D50",
+     "old_price": 2650
     }
    ],
    "spec": "فستان ميدي • رقبة عالية • مطبوع • مخطط",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,650 لـ 2,120 جنيه — وفّرت 530 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "shoes",
@@ -32977,12 +32978,12 @@
      "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Fwomen-minimalist-chunky-heel-shallow-pumps-classic-dress-shoes-16179967%3Fsku%3DFL1B05654B64",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2650,
      "price_usd": 49.0,
-     "stale": false,
+     "stale": true,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/women-minimalist-chunky-heel-shallow-pumps-classic-dress-shoes-16179967?sku=FL1B05654B64"
     }
@@ -32991,7 +32992,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 2,650 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
