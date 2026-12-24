@@ -38412,7 +38412,7 @@
    "drop": false,
    "id": "noracora-273184532",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-04/24/75e31fa83427db2016c0a22404006acf.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "قميص Shirt Collar Long Sleeve Striped Regular Loose Blouse For Women — نوراكورا",
    "retailers": [
     {
@@ -38420,7 +38420,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1893,
      "price_usd": 35.0,
@@ -38448,12 +38448,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fshirt-collar-long-sleeve-plain-buckle-regular-loose-tunic-shirt-for-women-16342265%3Fsku%3DBL1H36802060",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1677,
      "price_usd": 31.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/shirt-collar-long-sleeve-plain-buckle-regular-loose-tunic-shirt-for-women-16342265?sku=BL1H36802060"
     }
@@ -38462,7 +38462,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,677 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -38477,12 +38477,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fplain-summer-linen-lace-midi-half-sleeve-crew-neck-cotton-blend-regular-dresses-for-women-15397949%3Fsku%3DDR540491E9CD",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2326,
      "price_usd": 43.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/plain-summer-linen-lace-midi-half-sleeve-crew-neck-cotton-blend-regular-dresses-for-women-15397949?sku=DR540491E9CD"
     }
@@ -38491,7 +38491,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,326 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -38506,12 +38506,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fshirt-collar-long-sleeve-floral-pattern-buttons-regular-fit-blouse-for-women-2023-15698452%3Fsku%3DSH77CBFF39E8",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 34.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/shirt-collar-long-sleeve-floral-pattern-buttons-regular-fit-blouse-for-women-2023-15698452?sku=SH77CBFF39E8"
     }
@@ -38520,7 +38520,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,839 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -38528,7 +38528,7 @@
    "drop": false,
    "id": "noracora-286923034",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-03/02/1e8c6fcf2188624cf2c7e2404ecf11f9.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "قميص Shawl Collar Long Sleeve Plain Split Joint Regular Micro-Elasticity Loose Tunic Shirt For Women — نوراكورا",
    "retailers": [
     {
@@ -38536,7 +38536,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 34.0,
@@ -38564,12 +38564,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-plain-spring-fall-natural-daily-loose-buttons-three-quarter-h-line-dresses-for-women-15203516%3Fsku%3DDR3R881D3B75",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1569,
      "price_usd": 29.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/casual-plain-spring-fall-natural-daily-loose-buttons-three-quarter-h-line-dresses-for-women-15203516?sku=DR3R881D3B75"
     }
@@ -38578,7 +38578,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,569 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
