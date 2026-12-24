@@ -34219,7 +34219,7 @@
    "drop": false,
    "id": "justfashionnow-281591817",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-03/20/bea6eac854613fa106cbebb585a030e0.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان كاجوال Women Floral Short Sleeve Summer Printing Dress V Neck Daily Casual Maxi T-Shirt Dress X-Line Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -34227,7 +34227,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1730,
      "price_usd": 31.99,
@@ -34255,12 +34255,12 @@
      "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-s-long-sleeve-spring-fall-floral-dress-v-neck-daily-going-out-casual-maxi-h-line-16618996%3Fsku%3DDR494109D498",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1947,
      "price_usd": 35.99,
-     "stale": false,
+     "stale": true,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/women-s-long-sleeve-spring-fall-floral-dress-v-neck-daily-going-out-casual-maxi-h-line-16618996?sku=DR494109D498"
     }
@@ -34269,15 +34269,15 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من جست فاشون ناو حاليًا، وآخر سعر ظهر 1,947 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "justfashionnow-281475898",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-03/03/24aae22ad2f180c2bd89d281e8dd5f5b.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان Women Floral Long Sleeve Spring/Fall Dress V Neck Daily Casual Maxi A-Line Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -34285,10 +34285,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2434,
-     "price_usd": 44.99,
+     "old_price": 2434,
+     "price": 2163,
+     "price_usd": 39.99,
      "stale": false,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/women-floral-long-sleeve-spring-fall-dress-v-neck-daily-casual-maxi-a-line-dress-16704752?sku=DR3364BEAAF9"
@@ -34297,8 +34298,8 @@
    "spec": "فستان • أكمام طويلة • رقبة V • مشجر",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,434 لـ 2,163 جنيه — وفّرت 271 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -34306,7 +34307,7 @@
    "drop": false,
    "id": "justfashionnow-289400874",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/07/ea5aa3cd0842349e9f51e5dd5d2b8252.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان كاجوال Women Plaid Long Sleeve Crew Neck Dress Daily Vintage Midi T-Shirt Dress A-Line Spring/Fall Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -34314,7 +34315,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1676,
      "price_usd": 30.99,
@@ -34335,7 +34336,7 @@
    "drop": false,
    "id": "justfashionnow-287367010",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-03/26/2adc414c15b60f91ffaa80fca0534457.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان كاجوال Women Floral Short Sleeve Crew Neck Printing Dress Daily Casual Midi T-Shirt Dress A-Line Summer Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -34343,7 +34344,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1622,
      "price_usd": 29.99,
@@ -34364,7 +34365,7 @@
    "drop": false,
    "id": "justfashionnow-290521500",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-05/24/b27103a92d0de49b04461ebff9721128.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان Women Floral Long Sleeve V Neck Dress Daily Vintage Maxi H-Line Spring/Fall Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -34372,7 +34373,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1947,
      "price_usd": 35.99,
