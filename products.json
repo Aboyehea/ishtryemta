@@ -29659,7 +29659,7 @@
    "drop": false,
    "id": "fashion-journey-journey-tokyo-black-x-neon-green-55-cm-134460323",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/32/3064431/1.jpg?9864",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "شنطة سفر جورني توكيو 55 سم، أسود وأخضر فوسفوري",
    "retailers": [
     {
@@ -29667,10 +29667,10 @@
      "affiliate_url": "https://jmia.io/Ik7yVvS",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
+     "last_checked": "2026-12-24",
+     "old_price": 2500,
      "price": 1500,
-     "read_at": "2026-12-19T20:13:44+02:00",
+     "read_at": "2026-12-24T06:25:29+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/journey-journey-tokyo-black-x-neon-green-55-cm-134460323.html"
@@ -29688,7 +29688,7 @@
    "drop": false,
    "id": "fashion-generic-mens-wallet-for-cards-and-cash-classic-design-with-ele-135553289",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/98/2355531/1.jpg?0704",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "محفظة رجالي للنقود والكروت، هافان",
    "retailers": [
     {
@@ -29696,10 +29696,10 @@
      "affiliate_url": null,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
+     "last_checked": "2026-12-24",
+     "old_price": 250,
      "price": 175,
-     "read_at": "2026-12-19T20:13:44+02:00",
+     "read_at": "2026-12-24T06:25:29+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-mens-wallet-for-cards-and-cash-classic-design-with-elegant-stitching-high-quality-leather-havan-135553289.html"
@@ -29724,12 +29724,12 @@
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/U0uXMlK",
      "deep_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-19",
      "old_price": null,
      "price": 1559,
      "read_at": "2026-12-19T20:13:44+02:00",
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lc-waikiki-mens-belt-and-card-holder-set-135532284.html"
     }
@@ -29737,8 +29737,8 @@
    "spec": "موديل W6FI73Z8-1MW",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,559 جنيه"
+   "verdict": null,
+   "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 1,559 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "bags",
@@ -29746,7 +29746,7 @@
    "drop": false,
    "id": "fashion-generic-elegant-adjustable-gold-belt-for-women-134533881",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/18/8335431/1.jpg?1473",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "حزام حريمي قابل للتعديل، ذهبي",
    "retailers": [
     {
@@ -29754,10 +29754,10 @@
      "affiliate_url": null,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
+     "last_checked": "2026-12-24",
+     "old_price": 399,
      "price": 325,
-     "read_at": "2026-12-19T20:13:44+02:00",
+     "read_at": "2026-12-24T06:25:29+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-elegant-adjustable-gold-belt-for-women-134533881.html"
@@ -29775,7 +29775,7 @@
    "drop": false,
    "id": "fashion-khan-youssef-belt-natural-leather-handmade-134560030",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/03/0065431/1.jpg?0494",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "حزام رجالي خان يوسف، أحمر غامق",
    "retailers": [
     {
@@ -29783,10 +29783,10 @@
      "affiliate_url": null,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
+     "last_checked": "2026-12-24",
+     "old_price": 550,
      "price": 415,
-     "read_at": "2026-12-19T20:13:44+02:00",
+     "read_at": "2026-12-24T06:25:29+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/khan-youssef-belt-natural-leather-handmade-134560030.html"
@@ -29804,7 +29804,7 @@
    "drop": false,
    "id": "fashion-carpisa-mens-wallet-135423953",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/35/9324531/1.jpg?5727",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "محفظة رجالي كاربيسا، بني",
    "retailers": [
     {
@@ -29812,10 +29812,10 @@
      "affiliate_url": "https://jmia.io/k7j0ejv",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 3200,
-     "read_at": "2026-12-19T20:13:44+02:00",
+     "read_at": "2026-12-24T06:25:29+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/carpisa-mens-wallet-135423953.html"
