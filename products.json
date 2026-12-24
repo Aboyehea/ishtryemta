@@ -26275,13 +26275,13 @@
    "drop": true,
    "id": "xiaomi-poco-c95-pro-4g-8gb-256gb-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z31ABB3B50D1AB9A01701Z/45/_/1790851133/8c970bd2-d907-4c25-bd7e-bb6610a674bd.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "شاومي بوكو C95 برو (4G) — 8 جيجا رام + 256 جيجا — أزرق",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/E45hmpC",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 20000,
      "price": 14949,
      "stale": false,
@@ -26291,9 +26291,9 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/poco-c95-pro-dual-sim-blue-8gb-256g-4g-global-version/N70434118V/p/?o=b00a7bd88985e96a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": null,
-     "price": 14465.45,
+     "price": 14464.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/poco-c95-pro-dual-sim-blue-8gb-256g-4g-global-version/N70434118V/p/?o=b00a7bd88985e96a"
@@ -26303,7 +26303,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 14,484.40 لـ 14,465.45 جنيه على نون — وفّرت 18.95 جنيه"
+   "verdict_reason": "نزل من 14,465.45 لـ 14,464.95 جنيه على نون — وفّرت 0.50 جنيه"
   },
   {
    "category": "phones",
@@ -26311,13 +26311,13 @@
    "drop": true,
    "id": "vivo-y21-5g-4gb-128gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZBDB7B2ACB2FAD9CFFC1EZ/45/_/1770639363/5ef0cb8a-dc34-4854-b7a7-7d5dfb9ef6d8.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "فيفو Y21 (5G) — 4 جيجا رام + 128 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/yoYTA1t",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 13995,
      "price": 13500,
      "stale": false,
@@ -26327,7 +26327,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/y21-ai-5g-dual-sim-black-4gb-ram-128gb-middle-east-version/N70405323V/p/?o=b9e8559beff6161c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 12965,
      "stale": false,
@@ -26347,13 +26347,13 @@
    "drop": false,
    "id": "huawei-nova-16s-5g-12gb-256gb-starry-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZB634532B9EB38C047208Z/45/_/1790775531/bacf67da-7484-4901-bd68-074e4ebb4717.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "هواوي نوفا 16s (5G) — 12 جيجا رام + 256 جيجا — أسود نجمي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/xtBgbQP",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 40000,
      "price": 33353,
      "stale": false,
@@ -26363,7 +26363,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/nova-16s-dual-sim-smartphone-black-12gb-ram-256gb-middle-east-version/N70652273V/p/?o=b86d8e94dd22ecaa&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 30899,
      "stale": false,
@@ -26383,13 +26383,13 @@
    "drop": false,
    "id": "vivo-y05-4g-4gb-128gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZEBA9A9EA78BE0451AE0AZ/45/_/1779094465/c40039f8-5636-4166-b9b8-ba8d0a0655b5.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "فيفو Y05 (4G) — 4 جيجا رام + 128 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/SCZRneN",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 14080,
      "price": 10999,
      "stale": false,
@@ -26399,7 +26399,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/y05-dual-sim-black-4gb-ram-128gb-4g-middle-east-version/N70292093V/p/?o=ce4abb66921b62ef&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 10450,
      "stale": false,
@@ -26419,15 +26419,15 @@
    "drop": true,
    "id": "honor-play20a-4g-4gb-64gb-light-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z5CEDD6301F2A62B1C7C3Z/45/_/1787571631/3f98d3de-e600-463d-93ed-b512359e10ed.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "هونر Play20A (4G) — 4 جيجا رام + 64 جيجا — أزرق فاتح",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/E5HB6fp",
      "in_stock": true,
-     "last_checked": "2026-12-22",
-     "old_price": 8777,
-     "price": 7977,
+     "last_checked": "2026-12-24",
+     "old_price": null,
+     "price": 8777,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/play-20a-dual-sim-4g-4gb-64gb-light-blue-honor-mpg3968173.html"
@@ -26435,9 +26435,9 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-64gb-light-blue-middle-east-version/N70407562V/p/?o=f6c1a2fac54148ee&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 10499,
-     "price": 7870,
+     "price": 7860,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-4gb-ram-64gb-light-blue-middle-east-version/N70407562V/p/?o=f6c1a2fac54148ee"
@@ -26447,7 +26447,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 7,925 لـ 7,870 جنيه على نون — وفّرت 55 جنيه"
+   "verdict_reason": "نزل من 7,870 لـ 7,860 جنيه على نون — وفّرت 10 جنيه"
   },
   {
    "category": "phones",
@@ -26455,15 +26455,15 @@
    "drop": true,
    "id": "xiaomi-redmi-17-4g-6gb-256gb-oak-green",
    "image": "https://f.nooncdn.com/p/pzsku/ZFF22E40542E06B2D28A1Z/45/_/1788179564/ace51c35-0ea6-4d81-b0da-6862bc9f80df.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "شاومي ريدمي 17 (4G) — 6 جيجا رام + 256 جيجا — أخضر Oak",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/5phJw92",
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": 15038,
-     "price": 13230,
+     "last_checked": "2026-12-24",
+     "old_price": 15674,
+     "price": 13199,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/xiaomi-redmi-17-256gb-6gb-ram-oak-green-4g-135142218.html"
@@ -26471,7 +26471,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-oak-green-6gb-ram-256gb-4g-middle-east-version/N70431091V/p/?o=f140f9c200e8e7da&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 14499,
      "price": 13333,
      "stale": false,
@@ -26483,7 +26483,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 13,230 جنيه وباقي 8 قطع، ونون بتبيعه بـ 13,333 جنيه، فاشتري دلوقتي."
+   "verdict_reason": "نزل من 13,230 لـ 13,199 جنيه على جوميا — وفّرت 31 جنيه"
   },
   {
    "category": "phones",
