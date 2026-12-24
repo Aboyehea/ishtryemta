@@ -26488,18 +26488,18 @@
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "tecno-spark-slim-4g-8gb-256gb-cool-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZF4BDD22D1AA3F27D35F9Z/45/_/1779095117/01c8dd49-3db1-4ab4-b349-282cd3bbcfd7.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "تكنو سبارك سليم (4G) — 8 جيجا رام + 256 جيجا — أسود Cool",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/uP7alDR",
      "in_stock": true,
-     "last_checked": "2026-12-22",
-     "old_price": 16020,
-     "price": 14094,
+     "last_checked": "2026-12-24",
+     "old_price": 15906,
+     "price": 14460,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/tecno-spark-slim-256gb8gb-cool-black-134224994.html"
@@ -26507,7 +26507,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/spark-slim-dual-sim-8gb-ram-256gb-cool-black-4g-middle-east-version/N70284908V/p/?o=fe13e507ad6f1eaa&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 14250,
      "stale": false,
@@ -26519,7 +26519,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 14,250 لـ 14,094 جنيه على جوميا — وفّرت 156 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 14,250 جنيه"
   },
   {
    "category": "phones",
@@ -26527,13 +26527,13 @@
    "drop": false,
    "id": "apple-iphone-18-pro-5g-12gb-256gb-glacier",
    "image": "https://f.nooncdn.com/p/pzsku/Z12C174B42178B784B00BZ/45/_/1790095350/186e28cb-a5eb-4e2f-881a-d3431096b764.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "آبل آيفون 18 برو (5G) — 12 جيجا رام + 256 جيجا — Glacier",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/8hc0iyj",
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 131621,
      "price": 114452.52,
      "stale": false,
@@ -26543,9 +26543,9 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-18-pro-256gb-nano-sim-esim-glacier-5g-with-facetime-middle-east-version/N70439566V/p/?o=fda17ec20b017a6e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 124999,
-     "price": 112999,
+     "price": 114444,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/iphone-18-pro-256gb-nano-sim-esim-glacier-5g-with-facetime-middle-east-version/N70439566V/p/?o=fda17ec20b017a6e"
@@ -26555,24 +26555,24 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 112,999 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 114,444 جنيه"
   },
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "xiaomi-redmi-note-17-pro-max-5g-12gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZE6F6BEE2A7C8507FB742Z/45/_/1793505907/fb6a11fa-fd7e-4342-b908-8203744209af.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "شاومي ريدمي نوت 17 برو ماكس (5G) — 12 جيجا رام + 256 جيجا — أسود + سماعة وساعة هدية",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/hzobbAz",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 38500,
-     "price": 31499,
+     "price": 34480,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-note-17-pro-max-dual-sim-5g-12gb-256gb-black-free-buds-8-active-watch-5-active-135346450.html"
@@ -26581,7 +26581,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-17-pro-max-dual-sim-5g-black-12gb-ram-256gb-with-free-buds-8-and-watch-5-active-color-of-gifts-may-vary-middle-east-version/N72908695V/p/?o=c2a8acc1818b1c1c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 37499,
      "price": 33500,
      "stale": false,
@@ -26593,7 +26593,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 33,500 لـ 31,499 جنيه على جوميا — وفّرت 2,001 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 33,500 جنيه"
   },
   {
    "category": "phones",
@@ -26601,15 +26601,15 @@
    "drop": false,
    "id": "xiaomi-redmi-note-15-pro-plus-5g-12gb-512gb-glacier-blue",
    "image": "https://f.nooncdn.com/p/pzsku/ZF9D5F55EF381CA93A2B8Z/45/_/1780467250/c59803ea-9f93-4f4f-84ea-c940249b4dec.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "شاومي ريدمي نوت 15 برو بلس (5G) — 12 جيجا رام + 512 جيجا — أزرق جليدي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/frNR8jL",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": 34649,
+     "last_checked": "2026-12-24",
+     "old_price": 46599,
      "price": 32999,
      "stale": false,
      "store": "jumia",
@@ -26619,7 +26619,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-glacier-blue-12gb-ram-512-5g-middle-east-version/N70286294V/p/?o=eb585b4aae1d43ad&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 30600,
      "stale": false,
@@ -26631,7 +26631,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 30,600 جنيه، وجوميا بتبيعه بـ 32,999 جنيه (مشطوب 34,649)، فاشتري دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 30,600 جنيه"
   },
   {
    "category": "phones",
@@ -26639,16 +26639,16 @@
    "drop": true,
    "id": "apple-iphone-18-pro-max-5g-12gb-256gb-glacier",
    "image": "https://f.nooncdn.com/p/pzsku/ZB9069E83E2EF46EDDB1DZ/45/_/1789046034/9e5c5f2a-febf-438b-b1f8-1c83bb328c55.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "آبل آيفون 18 برو ماكس (5G) — 12 جيجا رام + 256 جيجا — Glacier",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/XMyAs9v",
      "deep_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-19",
      "price": 138799,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/apple-iphone-18-pro-max-256gb-nano-sim-esim-5g-with-facetime-glacier-135292597.html"
     },
@@ -26656,7 +26656,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-18-pro-max-256gb-nano-sim-esim-glacier-5g-with-facetime-international-version/N70434548V/p/?o=c50fb9778aaf846c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 130292.2,
      "price": 115000,
      "stale": false,
@@ -26676,14 +26676,14 @@
    "drop": true,
    "id": "samsung-galaxy-s26-5g-12gb-256gb-cobalt-violet",
    "image": "https://f.nooncdn.com/p/pzsku/Z97EF5BD81A8198536FCAZ/45/_/1772090771/ff9da7f6-56e5-4ae1-9b26-71d4bba9721b.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "سامسونج جالاكسي S26 (5G) — 12 جيجا رام + 256 جيجا — بنفسجي كوبالت",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/tyNWpZc",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 55536,
      "price": 46280,
      "stale": false,
@@ -26694,9 +26694,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-s26-dual-sim-cobalt-violet-12gb-ram-256gb-5g-middle-east-version/N70283840V/p/?o=e812786fa14f682c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
-     "price": 53500,
+     "last_checked": "2026-12-24",
+     "old_price": 55555,
+     "price": 51238.55,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-s26-dual-sim-cobalt-violet-12gb-ram-256gb-5g-middle-east-version/N70283840V/p/?o=e812786fa14f682c"
