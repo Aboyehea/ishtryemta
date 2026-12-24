@@ -39804,7 +39804,7 @@
    "drop": false,
    "id": "noracora-282560302",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/28/e27c86f9752b1b900b9f4ff9dadee7f8.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "حذاء Casual Floral Slip On Flat Heel Espadrille Sandals — نوراكورا",
    "retailers": [
     {
@@ -39812,7 +39812,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 34.0,
@@ -39833,7 +39833,7 @@
    "drop": false,
    "id": "noracora-282778830",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/11/4274479805392149bc3a34a8991c8dea.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "صندل Vintage Floral Hook And Loop Low Heel Slide Sandals — نوراكورا",
    "retailers": [
     {
@@ -39841,7 +39841,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1515,
      "price_usd": 28.0,
@@ -39862,7 +39862,7 @@
    "drop": false,
    "id": "noracora-287457584",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-12/08/b745a8913ae3f1a5a2a798a667529966.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "شبشب Vacation Floral Slip On Low Heel Slide Sandals — نوراكورا",
    "retailers": [
     {
@@ -39870,7 +39870,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3029,
      "price_usd": 56.0,
@@ -39898,12 +39898,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Flightweight-breathable-blue-floral-sneakers-espadrilles-13654949%3Fsku%3DSN6L30BE8F71",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1785,
      "price_usd": 33.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/lightweight-breathable-blue-floral-sneakers-espadrilles-13654949?sku=SN6L30BE8F71"
     }
@@ -39912,7 +39912,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,785 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -39927,12 +39927,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-casual-plain-summer-daily-round-toe-denim-fabric-fringe-strappy-sandals-strappy-sandals-15288972%3Fsku%3DST4O15612A40",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-casual-plain-summer-daily-round-toe-denim-fabric-fringe-strappy-sandals-strappy-sandals-15288972?sku=ST4O15612A40"
     }
@@ -39941,7 +39941,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,623 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -39949,7 +39949,7 @@
    "drop": false,
    "id": "noracora-282296146",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/13/48add4ca984960f3f56be71235ae050e.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "شبشب Vintage Color Block Breathable Slip On High Heel Slide Sandals Beaded — نوراكورا",
    "retailers": [
     {
@@ -39957,7 +39957,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1785,
      "price_usd": 33.0,
