@@ -458,6 +458,7 @@ async function handleMe(env, request) {
     ok: true,
     partner: publicPartner(acct),
     traffic: { visits: traffic.visits, people: traffic.people, clicks: traffic.clicks },
+    attribution: await partnerAttributionSummary(env, acct.slug),
     money: {
       orders: t.orders,
       share_pct: t.share_pct,
@@ -494,6 +495,7 @@ async function handleHit(env, request, url) {
   if (!owner) return new Response(null, { status: 204, headers: cors(request) });
 
   await recordHit(env, slug, kind, vid);
+  try { await recordClickRow(env, slug, kind, url); } catch (e) { /* click log must never break counting */ }
   return new Response(null, { status: 204, headers: cors(request) });
 }
 
@@ -989,6 +991,257 @@ async function handleAdminLog(env, request) {
   return out(request, { ok: true, rows: await readLog(env) });
 }
 
+
+/* ---------- محكمة الأسعار: partner click log + sale matching (2026-12-24) ----
+ * Mohamed's rule: a partner's personal link (?ref=<slug>) logs every buy
+ * click with its exact time; when a JForce/Admitad sale appears we compare
+ * times — click 16:15 and sale 16:15 on the same product means that sale is
+ * his. Attribution window 24h after the click. Trial product = full
+ * commission to the partner, anything else = half. We pay from our side
+ * after the platform confirms the commission; no platform payout date is
+ * promised to the partner.
+ *
+ * Privacy: slug, time, page/product, tracked destination only. No IP, no
+ * fingerprint, no customer data is stored in partner_clicks.
+ *
+ * Match levels:
+ *   strong      buy click <=30 min before the order AND same product
+ *   probable    a buy click inside the 24h window (best candidate), or a
+ *               strong-looking pair whose order time is only day-precise
+ *   unattributed no buy click inside the window
+ * Order-time precision is recorded per sale (second|minute|day) because
+ * JForce has never shown us an order yet (0 orders to 2026-12-24), so its
+ * timestamp granularity is unproven; Admitad actions carry click time and
+ * action time. A day-precise order can never be "strong".
+ */
+
+const DEST_HOSTS = [
+  "jmia.io", "www.jumia.com.eg", "jumia.com.eg", "eg.jumia.is",
+  "qwpeg.com", "rzekl.com", "codeaven.com",
+  "www.amazon.eg", "amazon.eg",
+];
+const STORE_NAMES = ["jumia", "noracora", "justfashionnow", "stylewe", "aliexpress", "amazon", "admitad", "other"];
+
+function cairoTime(ts) {
+  try {
+    return new Intl.DateTimeFormat("ar-EG-u-nu-latn", {
+      timeZone: "Africa/Cairo", year: "numeric", month: "2-digit", day: "2-digit",
+      hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false,
+    }).format(new Date(ts * 1000));
+  } catch (e) {
+    return new Date(ts * 1000).toISOString();
+  }
+}
+
+async function ensureAttributionTables(env) {
+  await env.DB.prepare(
+    `CREATE TABLE IF NOT EXISTS partner_clicks (
+       id INTEGER PRIMARY KEY AUTOINCREMENT,
+       slug TEXT NOT NULL,
+       ts INTEGER NOT NULL,
+       kind TEXT NOT NULL,
+       page TEXT, product TEXT, store TEXT, dest TEXT, campaign TEXT
+     )`
+  ).run();
+  await env.DB.prepare(
+    `CREATE TABLE IF NOT EXISTS partner_sales (
+       id INTEGER PRIMARY KEY AUTOINCREMENT,
+       source TEXT NOT NULL,
+       order_ref TEXT NOT NULL,
+       order_ts INTEGER NOT NULL,
+       time_precision TEXT NOT NULL DEFAULT 'minute',
+       product TEXT, value_egp REAL, commission_egp REAL,
+       status TEXT NOT NULL DEFAULT 'pending',
+       is_trial INTEGER NOT NULL DEFAULT 0,
+       created_at INTEGER NOT NULL,
+       matched_slug TEXT, match_level TEXT, matched_click_id INTEGER,
+       delta_sec INTEGER, partner_due_egp REAL, match_note TEXT,
+       UNIQUE(source, order_ref)
+     )`
+  ).run();
+  await env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_pclicks_slug_ts ON partner_clicks(slug, ts)").run();
+  await env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_psales_matched ON partner_sales(matched_slug)").run();
+}
+
+function cleanDest(raw) {
+  if (!raw) return null;
+  try {
+    const u = new URL(String(raw).slice(0, 600));
+    if (u.protocol !== "https:") return null;
+    if (!DEST_HOSTS.includes(u.hostname)) return null; /* noon etc. never recorded as a buy destination */
+    return u.href.slice(0, 600);
+  } catch (e) {
+    return null;
+  }
+}
+
+async function recordClickRow(env, slug, kind, url) {
+  const page = String(url.searchParams.get("pg") || "").slice(0, 200) || null;
+  const product = String(url.searchParams.get("pid") || "").slice(0, 200) || null;
+  let store = String(url.searchParams.get("store") || "").toLowerCase().slice(0, 30);
+  if (!STORE_NAMES.includes(store)) store = kind === "c" ? "other" : null;
+  const dest = kind === "c" ? cleanDest(url.searchParams.get("dest")) : null;
+  const campaign = String(url.searchParams.get("camp") || "").slice(0, 80) || null;
+  await ensureAttributionTables(env);
+  await env.DB.prepare(
+    "INSERT INTO partner_clicks (slug, ts, kind, page, product, store, dest, campaign) VALUES (?, ?, ?, ?, ?, ?, ?, ?)"
+  ).bind(slug, nowSec(), kind, page, product, store, dest, campaign).run();
+}
+
+function normProduct(s) {
+  return String(s || "").toLowerCase().replace(/[^a-z0-9\u0600-\u06FF]+/g, " ").trim();
+}
+
+function sameProduct(click, sale) {
+  const a = normProduct(click.product || click.page);
+  const b = normProduct(sale.product);
+  if (!a || !b) return false;
+  if (a === b) return true;
+  const aw = new Set(a.split(" ").filter((w) => w.length > 2));
+  const bw = b.split(" ").filter((w) => w.length > 2);
+  if (!bw.length) return false;
+  const hit = bw.filter((w) => aw.has(w)).length;
+  return hit / bw.length >= 0.6;
+}
+
+async function matchSale(env, sale) {
+  const from = sale.order_ts - 86400;
+  const r = await env.DB.prepare(
+    "SELECT * FROM partner_clicks WHERE kind = 'c' AND ts >= ? AND ts <= ? ORDER BY ts DESC LIMIT 500"
+  ).bind(from, sale.order_ts).all();
+  const clicks = r.results || [];
+  let best = null;
+  for (const c of clicks) {
+    const delta = sale.order_ts - c.ts;
+    const prod = sameProduct(c, sale);
+    const score = (prod ? 1000000 : 0) - delta;
+    if (!best || score > best.score) best = { click: c, delta, prod, score };
+  }
+  let level = "unattributed";
+  let note = "مفيش دوسة شراء من أي شريك في الـ24 ساعة اللي قبل الطلب.";
+  let slug = null, clickId = null, delta = null, due = 0;
+  if (best) {
+    slug = best.click.slug;
+    clickId = best.click.id;
+    delta = best.delta;
+    const rivals = clicks.filter((c) => c.slug !== slug && sameProduct(c, sale) && sale.order_ts - c.ts <= 1800);
+    if (best.prod && delta <= 1800 && sale.time_precision !== "day" && rivals.length === 0) {
+      level = "strong";
+      note = "دوسة شراء على نفس المنتج قبل الطلب بـ" + Math.round(delta / 60) + " دقيقة.";
+    } else {
+      level = "probable";
+      if (sale.time_precision === "day") note = "وقت الطلب معروف باليوم بس، فالمطابقة محتملة مش قوية مهما قربت الدوسة.";
+      else if (rivals.length) note = "أكتر من شريك داس على نفس المنتج في نفس النص ساعة — محتاجة مراجعة يدوية قبل الصرف.";
+      else if (!best.prod) note = "دوسة شراء داخل 24 ساعة بس المنتج مش متطابق بوضوح.";
+      else note = "دوسة على نفس المنتج داخل 24 ساعة بس مش قريبة كفاية للمطابقة القوية.";
+    }
+    due = money(Number(sale.commission_egp || 0) * (sale.is_trial ? 1 : 0.5));
+  }
+  await env.DB.prepare(
+    `UPDATE partner_sales SET matched_slug = ?, match_level = ?, matched_click_id = ?,
+       delta_sec = ?, partner_due_egp = ?, match_note = ? WHERE id = ?`
+  ).bind(slug, level, clickId, delta, due, note, sale.id).run();
+  return { matched_slug: slug, match_level: level, matched_click_id: clickId, delta_sec: delta, partner_due_egp: due, match_note: note };
+}
+
+async function handleAdminSale(env, request) {
+  const s = await requireAdmin(env, request);
+  if (!s) return out(request, { ok: false, error: "auth" }, 401);
+  let body;
+  try { body = await request.json(); } catch (e) { return out(request, { ok: false, error: "bad_request" }, 400); }
+  const source = String(body.source || "").toLowerCase();
+  if (!["jforce", "admitad", "amazon"].includes(source)) return out(request, { ok: false, error: "source" }, 400);
+  const orderRef = String(body.order_ref || "").trim().slice(0, 120);
+  if (!orderRef) return out(request, { ok: false, error: "order_ref" }, 400);
+  let orderTs = Number(body.order_ts);
+  if (!orderTs && body.order_time_cairo) {
+    /* "2026-12-24 16:15:00" read as Africa/Cairo (UTC+2, no DST since 2023 rules keep +2 in winter; +3 in summer handled by explicit offset if given) */
+    const m = String(body.order_time_cairo).match(/^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})(?::(\d{2}))?/);
+    if (m) orderTs = Math.floor(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +(m[6] || 0)) / 1000) - 2 * 3600;
+  }
+  if (!orderTs || orderTs < 1700000000) return out(request, { ok: false, error: "order_ts" }, 400);
+  const precision = ["second", "minute", "day"].includes(body.time_precision) ? body.time_precision : "minute";
+  const status = ["pending", "confirmed", "rejected"].includes(body.status) ? body.status : "pending";
+  await ensureAttributionTables(env);
+  await env.DB.prepare(
+    `INSERT INTO partner_sales (source, order_ref, order_ts, time_precision, product, value_egp, commission_egp, status, is_trial, created_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+     ON CONFLICT(source, order_ref) DO UPDATE SET order_ts = excluded.order_ts, time_precision = excluded.time_precision,
+       product = excluded.product, value_egp = excluded.value_egp, commission_egp = excluded.commission_egp,
+       status = excluded.status, is_trial = excluded.is_trial`
+  ).bind(source, orderRef, Math.floor(orderTs), precision,
+    String(body.product || "").slice(0, 300) || null,
+    Number(body.value_egp) || null, Number(body.commission_egp) || null,
+    status, body.is_trial ? 1 : 0, nowSec()).run();
+  const sale = await env.DB.prepare("SELECT * FROM partner_sales WHERE source = ? AND order_ref = ?").bind(source, orderRef).first();
+  const m = await matchSale(env, sale);
+  await addLog(env, s.s, `مبيعة ${source} ${orderRef}: مطابقة ${m.match_level}${m.matched_slug ? " للشريك " + m.matched_slug : ""}، مستحق ${m.partner_due_egp} جنيه (${status})`);
+  return out(request, { ok: true, sale: { ...sale, ...m, order_time_cairo: cairoTime(sale.order_ts) } });
+}
+
+async function handleAdminRematch(env, request) {
+  const s = await requireAdmin(env, request);
+  if (!s) return out(request, { ok: false, error: "auth" }, 401);
+  await ensureAttributionTables(env);
+  const r = await env.DB.prepare("SELECT * FROM partner_sales ORDER BY order_ts ASC").all();
+  let n = 0;
+  for (const sale of r.results || []) { await matchSale(env, sale); n++; }
+  return out(request, { ok: true, rematched: n });
+}
+
+async function attributionReport(env, slug) {
+  await ensureAttributionTables(env);
+  const clicks = await env.DB.prepare(
+    "SELECT id, ts, kind, page, product, store, dest, campaign FROM partner_clicks WHERE slug = ? ORDER BY ts DESC LIMIT 200"
+  ).bind(slug).all();
+  const sales = await env.DB.prepare(
+    "SELECT * FROM partner_sales WHERE matched_slug = ? ORDER BY order_ts DESC LIMIT 200"
+  ).bind(slug).all();
+  const rows = (sales.results || []).map((x) => ({ ...x, order_time_cairo: cairoTime(x.order_ts) }));
+  const dueConfirmed = money(rows.filter((x) => x.status === "confirmed").reduce((a, x) => a + Number(x.partner_due_egp || 0), 0));
+  const duePending = money(rows.filter((x) => x.status === "pending").reduce((a, x) => a + Number(x.partner_due_egp || 0), 0));
+  return {
+    slug,
+    generated_at_cairo: cairoTime(nowSec()),
+    clicks: (clicks.results || []).map((c) => ({ ...c, time_cairo: cairoTime(c.ts) })),
+    buy_clicks: (clicks.results || []).filter((c) => c.kind === "c").length,
+    visits_logged: (clicks.results || []).filter((c) => c.kind === "v").length,
+    sales: rows,
+    due_confirmed_egp: dueConfirmed,
+    due_pending_egp: duePending,
+    rule: "منتج المحاكمة: العمولة كاملة للشريك. أي منتج تاني: نص العمولة. الإسناد 24 ساعة بعد دوسة الشراء. الصرف من عندنا بعد تأكيد العمولة من المنصة.",
+  };
+}
+
+async function handleAdminAttribution(env, request, url) {
+  const s = await requireAdmin(env, request);
+  if (!s) return out(request, { ok: false, error: "auth" }, 401);
+  const slug = String(url.searchParams.get("ref") || "").trim().toLowerCase();
+  if (!SLUG_RE.test(slug)) return out(request, { ok: false, error: "slug" }, 400);
+  return out(request, { ok: true, report: await attributionReport(env, slug) });
+}
+
+async function partnerAttributionSummary(env, slug) {
+  try {
+    const rep = await attributionReport(env, slug);
+    return {
+      buy_clicks_logged: rep.buy_clicks,
+      recent_clicks: rep.clicks.filter((c) => c.kind === "c").slice(0, 20)
+        .map((c) => ({ time_cairo: c.time_cairo, product: c.product, page: c.page, store: c.store })),
+      sales: rep.sales.map((x) => ({
+        order_time_cairo: x.order_time_cairo, product: x.product, source: x.source,
+        match_level: x.match_level, status: x.status, is_trial: !!x.is_trial,
+        due_egp: x.partner_due_egp,
+      })),
+      due_confirmed_egp: rep.due_confirmed_egp,
+      due_pending_egp: rep.due_pending_egp,
+      rule: rep.rule,
+    };
+  } catch (e) {
+    return null;
+  }
+}
+
 /* ---------- schema ---------- */
 
 const SCHEMA = [
@@ -1099,6 +1352,9 @@ export default {
       if (url.pathname === "/a/log" && request.method === "GET") return handleAdminLog(env, request);
       if (url.pathname === "/a/logout" && request.method === "POST") return handleAdminLogout(env, request);
       if (url.pathname === "/a/migrate" && request.method === "POST") return handleMigrate(env, request);
+      if (url.pathname === "/a/sale" && request.method === "POST") return handleAdminSale(env, request);
+      if (url.pathname === "/a/sales/rematch" && request.method === "POST") return handleAdminRematch(env, request);
+      if (url.pathname === "/a/attribution" && request.method === "GET") return handleAdminAttribution(env, request, url);
 
       return out(request, { ok: false, error: "not_found" }, 404);
     } catch (e) {
@@ -1106,3 +1362,4 @@ export default {
     }
   },
 };
+
