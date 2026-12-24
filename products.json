@@ -28098,7 +28098,7 @@
    "drop": false,
    "id": "fashion-lc-waikiki-shawl-collar-hole-knitted-oversize-womens-knitwear-134856073",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/37/0658431/1.jpg?8744",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "كارديجان تريكو حريمي إل سي وايكيكي أوفر سايز، بيج",
    "retailers": [
     {
@@ -28106,10 +28106,10 @@
      "affiliate_url": "https://jmia.io/MhDaYwM",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
+     "last_checked": "2026-12-24",
+     "old_price": 1429,
      "price": 1139,
-     "read_at": "2026-12-19T20:13:45+02:00",
+     "read_at": "2026-12-24T05:13:09+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lc-waikiki-shawl-collar-hole-knitted-oversize-womens-knitwear-cardigan-134856073.html"
@@ -28134,12 +28134,12 @@
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": null,
      "deep_link_todo": true,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-19",
      "old_price": null,
      "price": 711,
      "read_at": "2026-12-19T20:13:45+02:00",
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/defacto-loose-fit-hooded-modal-cardigan-134216767.html"
     }
@@ -28148,7 +28148,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 711 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -28163,12 +28163,12 @@
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": null,
      "deep_link_todo": true,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-19",
      "old_price": null,
      "price": 450,
      "read_at": "2026-12-19T20:13:45+02:00",
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/generic-womens-hooded-sweatshirt-with-a-modern-design-fits-up-to-80-kg-labneh-135623245.html"
     }
@@ -28177,7 +28177,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 450 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -28192,12 +28192,12 @@
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/VYufEJg",
      "deep_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-19",
      "old_price": null,
      "price": 1597.5,
      "read_at": "2026-12-19T20:13:46+02:00",
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/forever-21-womens-high-waisted-wide-leg-cargo-pants-134663940.html"
     }
@@ -28205,8 +28205,8 @@
    "spec": "خصر عالي ورجل واسعة",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 1,597.5 جنيه"
+   "verdict": null,
+   "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 1,597.5 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -28220,12 +28220,12 @@
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/KIPc6Mz",
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-19",
      "old_price": null,
      "price": 2070,
      "read_at": "2026-12-19T20:13:46+02:00",
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/carina-wide-leg-cargo-pants-135308706.html"
     }
@@ -28234,7 +28234,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "سعر جوميا هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+   "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 2,070 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -28242,7 +28242,7 @@
    "drop": false,
    "id": "fashion-lantique-womens-wide-leg-cargo-pants-with-contrast-stitching-e-135590405",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/50/4095531/1.jpg?3932",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "بنطلون كارجو حريمي لانتيك بخياطة بارزة",
    "retailers": [
     {
@@ -28250,10 +28250,10 @@
      "affiliate_url": null,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 650,
-     "read_at": "2026-12-19T20:13:46+02:00",
+     "read_at": "2026-12-24T05:13:09+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/lantique-womens-wide-leg-cargo-pants-with-contrast-stitching-elastic-waist-summer-melton-blue-135590405.html"
