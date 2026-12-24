@@ -24714,15 +24714,15 @@
    "drop": true,
    "id": "honor-600-lite-5g-8gb-128gb-desert-gold",
    "image": "https://f.nooncdn.com/p/pzsku/Z91E8E14738B9B3301E3AZ/45/_/1780572625/709d19bd-0497-402b-b6b5-6d9c11ac3398.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "هونر 600 لايت (5G) — 8 جيجا رام + 128 جيجا — ذهبي صحراوي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/nemcTqM",
      "in_stock": true,
-     "last_checked": "2026-12-22",
-     "old_price": 24186,
-     "price": 20155,
+     "last_checked": "2026-12-24",
+     "old_price": 23997.6,
+     "price": 19998,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/600-lite-dual-sim-5g-8gb-128gb-desert-gold-honor-mpg3974937.html"
@@ -24731,8 +24731,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/600-lite-dual-sim-5g-desert-gold-8gb-ram-128gb-middle-east-version/N70314490V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "price": 20200,
+     "last_checked": "2026-12-24",
+     "price": 21600,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/600-lite-dual-sim-5g-desert-gold-8gb-ram-128gb-middle-east-version/N70314490V/p/?o=b61752d71dee4b0c"
@@ -24742,7 +24742,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 20,200 لـ 20,155 جنيه على جوميا — وفّرت 45 جنيه"
+   "verdict_reason": "نزل من 20,155 لـ 19,998 جنيه على جوميا — وفّرت 157 جنيه"
   },
   {
    "category": "phones",
@@ -24750,16 +24750,16 @@
    "drop": false,
    "id": "honor-600-5g-8gb-256gb-golden-white",
    "image": "https://f.nooncdn.com/p/pzsku/Z639B99F19D5079029B9AZ/45/_/1780572530/b4616452-0e16-43b8-a5ac-c6c0fbd657c6.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "هونر 600 (5G) — 8 جيجا رام + 256 جيجا — أبيض ذهبي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/zDDCRVL",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": 31499,
-     "price": 27799,
+     "last_checked": "2026-12-24",
+     "old_price": 34908,
+     "price": 29090,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/600-dual-sim-5g-8gb-256gb-golden-white-honor-mpg3968701.html"
@@ -24768,8 +24768,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-golden-white-middle-east-version/N70350059V/p/?o=b5c16478dc80f73e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "price": 29500,
+     "last_checked": "2026-12-24",
+     "price": 29999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-golden-white-middle-east-version/N70350059V/p/?o=b5c16478dc80f73e"
@@ -24779,24 +24779,24 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 27,799 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 29,090 جنيه"
   },
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "honor-x7e-4g-6gb-256gb-sunrise-orange",
    "image": "https://f.nooncdn.com/p/pzsku/ZE2328084880BFF613321Z/45/_/1784101263/4150934b-bf9a-453e-811b-d7caab3ced32.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "هونر X7e (4G) — 6 جيجا رام + 256 جيجا — برتقالي شروق الشمس",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/2jqghZs",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 16610,
-     "price": 12999,
+     "price": 13499,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/honor-x7e-6gb-256gb-4g-sunrise-orange-135063099.html"
@@ -24805,9 +24805,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x7e-dual-sim-4g-sunrise-orange-6gb-ram-256gb-middle-east-version/N70372360V/p/?o=f9a4ba1e3c0faa6f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 16699,
-     "price": 14075,
+     "price": 14099,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x7e-dual-sim-4g-sunrise-orange-6gb-ram-256gb-middle-east-version/N70372360V/p/?o=f9a4ba1e3c0faa6f"
@@ -24817,24 +24817,24 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 13,499 لـ 12,999 جنيه على جوميا — وفّرت 500 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 13,499 جنيه"
   },
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "honor-x7e-4g-6gb-128gb-midnight-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z1C27312A6763D4D5AC5BZ/45/_/1784101265/bca3b3ef-4a2e-4280-a1b3-365997a0e506.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "هونر X7e (4G) — 6 جيجا رام + 128 جيجا — أسود ليلي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/p91DceX",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 14170,
-     "price": 12174,
+     "price": 12340,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/honor-x7e-6gb-128gb-4g-midnight-black-135063092.html"
@@ -24843,8 +24843,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x7e-dual-sim-4g-midnight-black-6gb-ram-128gb-middle-east-version/N70372355V/p/?o=e6499260fe7d2d2c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "price": 12344.6,
+     "last_checked": "2026-12-24",
+     "price": 12220,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x7e-dual-sim-4g-midnight-black-6gb-ram-128gb-middle-east-version/N70372355V/p/?o=e6499260fe7d2d2c"
@@ -24854,24 +24854,24 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 12,340 لـ 12,174 جنيه على جوميا — وفّرت 166 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 12,220 جنيه"
   },
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "honor-600-pro-5g-12gb-512gb-orange",
    "image": "https://f.nooncdn.com/p/pzsku/Z039259271C3B6B366ED8Z/45/_/1790066542/58d905aa-664b-4152-995a-edcb3a8d5ecc.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "هونر 600 برو (5G) — 12 جيجا رام + 512 جيجا — برتقالي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/cV8KWcG",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 58340,
-     "price": 50485,
+     "price": 50811,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/honor-600-pro-dual-sim-5g-512gb12gb-orange-fit-active-free-135009290.html"
@@ -24880,8 +24880,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/600-pro-5g-dual-sim-12gb-ram-512gb-orange-middle-east-version/N70350067V/p/?o=c00a60ee5fbc6bfd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "price": 51999,
+     "last_checked": "2026-12-24",
+     "price": 54444,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/600-pro-5g-dual-sim-12gb-ram-512gb-orange-middle-east-version/N70350067V/p/?o=c00a60ee5fbc6bfd"
@@ -24891,7 +24891,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 50,811 لـ 50,485 جنيه على جوميا — وفّرت 326 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 50,811 جنيه"
   },
   {
    "category": "phones",
@@ -24899,16 +24899,16 @@
    "drop": false,
    "id": "xiaomi-redmi-note-15-pro-5g-12gb-512gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZC60D3BA1547345F70223Z/45/_/1780467090/9ede5fe0-0bf2-4966-9c51-7f43fa853dc0.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "شاومي ريدمي نوت 15 برو (5G) — 12 جيجا رام + 512 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/yIb6vc3",
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-19",
      "old_price": 28875,
      "price": 26453,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/xiaomi-redmi-note-15-pro-5g-512gb12gb-black-134217471.html"
     },
@@ -24916,7 +24916,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-black-12gb-ram-512-5g-middle-east-version/N70286286V/p/?o=da3f84da08d243cb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 26700,
      "stale": false,
@@ -24928,7 +24928,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 26,453 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 26,700 جنيه"
   },
   {
    "category": "phones",

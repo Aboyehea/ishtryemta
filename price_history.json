@@ -10726,6 +10726,11 @@
   {
    "date": "2026-12-19",
    "lowest": 27799
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 29090,
+   "store": "jumia"
   }
  ],
  "honor-600-5g-8gb-256gb-orange": [
@@ -10782,6 +10787,11 @@
   {
    "date": "2026-12-22",
    "lowest": 20155,
+   "store": "jumia"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 19998,
    "store": "jumia"
   }
  ],
@@ -10848,6 +10858,11 @@
   {
    "date": "2026-12-22",
    "lowest": 50485,
+   "store": "jumia"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 50811,
    "store": "jumia"
   }
  ],
@@ -11424,6 +11439,11 @@
    "date": "2026-12-22",
    "lowest": 12174,
    "store": "jumia"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 12220,
+   "store": "noon"
   }
  ],
  "honor-x7e-4g-6gb-128gb-orange": [
@@ -11508,6 +11528,11 @@
   {
    "date": "2026-12-22",
    "lowest": 12999,
+   "store": "jumia"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 13499,
    "store": "jumia"
   }
  ],
@@ -31762,6 +31787,11 @@
   {
    "date": "2026-12-19",
    "lowest": 26453
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 26700,
+   "store": "noon"
   }
  ],
  "xiaomi-redmi-note-15-pro-5g-12gb-512gb-glacier-blue": [
