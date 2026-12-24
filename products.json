@@ -38238,7 +38238,7 @@
    "drop": false,
    "id": "noracora-278670848",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-09/12/53352d0c685c5ca7ea67c840b21c8303.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "قميص Shirt Collar Long Sleeve Geometric Regular Loose TUNIC Shirt For Women — نوراكورا",
    "retailers": [
     {
@@ -38246,7 +38246,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1893,
      "price_usd": 35.0,
@@ -38274,12 +38274,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fshirt-collar-long-sleeve-plain-regular-loose-blouse-for-women-16243905%3Fsku%3DBL3R8A59D52B",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/shirt-collar-long-sleeve-plain-regular-loose-blouse-for-women-16243905?sku=BL3R8A59D52B"
     }
@@ -38288,7 +38288,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,623 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -38303,12 +38303,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-plain-winter-party-glitter-natural-loose-regular-h-line-regular-t-shirt-14445762%3Fsku%3DSHC81AC614A3",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1515,
      "price_usd": 28.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-plain-winter-party-glitter-natural-loose-regular-h-line-regular-t-shirt-14445762?sku=SHC81AC614A3"
     }
@@ -38317,7 +38317,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,515 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -38325,7 +38325,7 @@
    "drop": false,
    "id": "noracora-275224428",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-04/20/a226b5e6a5b4928bfa7ee503a3163fe9.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان Women Small Floral Shirt Collar Short Sleeve Comfy Casual Maxi Dress — نوراكورا",
    "retailers": [
     {
@@ -38333,7 +38333,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2488,
      "price_usd": 46.0,
@@ -38354,7 +38354,7 @@
    "drop": false,
    "id": "noracora-286590605",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-02/02/a1cd5c00ccfe23f160ca51a04266a003.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بلوزة Lotus Leaf Collar Petal Sleeve Long Sleeve Polka Dots Gathered Regular Micro-Elasticity Loose Tunic Shirt For Women — نوراكورا",
    "retailers": [
     {
@@ -38362,7 +38362,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 34.0,
@@ -38383,7 +38383,7 @@
    "drop": false,
    "id": "noracora-286954715",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-02/04/029a1edb88a118b869ad88d583c7bcc1.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بلوزة V Neck Long Sleeve Floral Printing Regular Loose Blouse For Women — نوراكورا",
    "retailers": [
     {
@@ -38391,7 +38391,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1677,
      "price_usd": 31.0,
