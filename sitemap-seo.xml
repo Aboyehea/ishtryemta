@@ -6559,6 +6559,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/compare/realme-c100-4g-6gb-128gb-white-vs-tecno-spark-slim-4g-8gb-256gb-cool-black.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/compare/realme-c100i-4g-4gb-128gb-purple-vs-honor-x5c-plus.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -6590,12 +6596,6 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/samsung-galaxy-a07-4g-8gb-256gb-green-vs-realme-c100-4g-6gb-128gb-white.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/samsung-galaxy-a07-4g-8gb-256gb-green-vs-tecno-spark-slim-4g-8gb-256gb-cool-black.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -6673,7 +6673,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/samsung-galaxy-a57-5g-12gb-256gb-vs-oppo-reno-15-5g-12gb-256gb-twilight-blue.html</loc>
+    <loc>https://ishtryemta.com/compare/samsung-galaxy-a57-5g-12gb-256gb-vs-xiaomi-redmi-note-17-pro-max-5g-12gb.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -8485,14 +8485,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-audio.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-audio.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
