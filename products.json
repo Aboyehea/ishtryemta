@@ -33522,7 +33522,7 @@
    "drop": false,
    "id": "stylewe-286762554",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-02/10/7cdd0f2568c6781fe52bffac32b7f90b.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "كلاتش Urban PU Clutch Bag — ستايلوي",
    "retailers": [
     {
@@ -33551,7 +33551,7 @@
    "drop": false,
    "id": "stylewe-268203690",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-04/10/1d700a046bbad26b3a5f6428c24272cb.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "شنطة توت Oxford Tarp Panel Fold-in Pocket Tote — ستايلوي",
    "retailers": [
     {
@@ -33580,7 +33580,7 @@
    "drop": false,
    "id": "stylewe-270075463",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-08/07/26bc98a55234234a57bafc9de4191954.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "شنطة كروس Shiny Crocodile Faux Leather Urban Commuter Handbag — ستايلوي",
    "retailers": [
     {
@@ -33609,7 +33609,7 @@
    "drop": false,
    "id": "stylewe-288209336",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-05/12/3a83131a931d3bbcce6fd1869af8057d.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "شنطة كتف Vacation Underarm Bag — ستايلوي",
    "retailers": [
     {
@@ -33645,12 +33645,12 @@
      "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Furban-color-block-classic-backpack-16750822%3Fsku%3DCL4O91ECBB62",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2110,
      "price_usd": 39.0,
-     "stale": false,
+     "stale": true,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/urban-color-block-classic-backpack-16750822?sku=CL4O91ECBB62"
     }
@@ -33659,7 +33659,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 2,110 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "bags",
@@ -33667,7 +33667,7 @@
    "drop": false,
    "id": "stylewe-282963676",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/18/4417e24f1126ad933af237475874363d.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "كلاتش PU Color Block Classic Backpack — ستايلوي",
    "retailers": [
     {
