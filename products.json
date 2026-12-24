@@ -40152,7 +40152,7 @@
    "drop": false,
    "id": "noracora-284134981",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/12/163bff1996cc73151812fa199c69d14d.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "شنطة Holiday Style Multi-compartment Metal Chain Flip Cover Twist Lock Straw Bag Shoulder Bag Chain Lock Women Bag — نوراكورا",
    "retailers": [
     {
@@ -40160,7 +40160,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1460,
      "price_usd": 27.0,
@@ -40181,7 +40181,7 @@
    "drop": false,
    "id": "noracora-284134946",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/13/d8379f90c87d6d9f3567ac018cd61b82.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "شنطة Woven Bag Large Capacity Straw Bag New Style Fire Woven Holiday Style Beach Versatile Shoulder Messenger Bag — نوراكورا",
    "retailers": [
     {
@@ -40189,7 +40189,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1136,
      "price_usd": 21.0,
@@ -40210,7 +40210,7 @@
    "drop": false,
    "id": "noracora-290617304",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/22/f18bdde2255982236ec2fe74175f39eb.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "هودي نسائي Casual Maple Leaf Hoodie Long Sleeve Hoodie — نوراكورا",
    "retailers": [
     {
@@ -40218,7 +40218,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -40239,7 +40239,7 @@
    "drop": false,
    "id": "noracora-289388249",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/07/974cb529b02ceaa29b435bf95c5adfe6.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "هودي نسائي Vintage Text Letters Hoodie Half Sleeve Hoodie — نوراكورا",
    "retailers": [
     {
@@ -40247,7 +40247,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -40265,10 +40265,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "noracora-279551539",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-11/18/b4157428dbdc169101038d2249366b45.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "سويت شيرت نسائي Vintage Crew Neck 3D Printing Sweatshirt — نوراكورا",
    "retailers": [
     {
@@ -40276,20 +40276,21 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 1623,
-     "price_usd": 30.0,
+     "price": 1352,
+     "price_usd": 25.0,
      "stale": false,
      "store": "noracora",
-     "url": "https://noracora.com/products/vintage-crew-neck-3d-printing-sweatshirt-16565873?sku=SWBIEF1872C0"
+     "url": "https://noracora.com/products/vintage-crew-neck-3d-printing-sweatshirt-16565873?sku=SWBIEF1872C0",
+     "old_price": 1623
     }
    ],
    "spec": "سويت شيرت",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,623 لـ 1,352 — وفّرت 271 جنيه"
   },
   {
    "category": "fashion-women",
@@ -40297,7 +40298,7 @@
    "drop": false,
    "id": "noracora-288562774",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-06/16/ebdd827d4fc5e52d08d56e14368701c7.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "سويت شيرت نسائي Casual Crew Neck Leaf Sweatshirt — نوراكورا",
    "retailers": [
     {
@@ -40305,7 +40306,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
