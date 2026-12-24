@@ -36495,7 +36495,7 @@
    "drop": false,
    "id": "justfashionnow-281957967",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/18/b748d573ba801b185274dda20a5115d0.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "صندل Summer street casual wedge sandals for women sexy fish mouth hollow woven wedge high heels — جست فاشون ناو",
    "retailers": [
     {
@@ -36503,7 +36503,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1406,
      "price_usd": 25.99,
@@ -36524,7 +36524,7 @@
    "drop": false,
    "id": "justfashionnow-282271834",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/13/48add4ca984960f3f56be71235ae050e.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "صندل Pu Summer Western Style Color Block Slide Sandals — جست فاشون ناو",
    "retailers": [
     {
@@ -36532,7 +36532,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1784,
      "price_usd": 32.99,
@@ -36553,7 +36553,7 @@
    "drop": false,
    "id": "justfashionnow-275919498",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-05/31/2ab021d0706b47e3d7fd1515c289d048.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "صندل Vacation Pu Wedge Heel Slide Sandals — جست فاشون ناو",
    "retailers": [
     {
@@ -36561,7 +36561,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1622,
      "price_usd": 29.99,
@@ -36582,7 +36582,7 @@
    "drop": false,
    "id": "justfashionnow-282182503",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/06/7de3f5e192d31569ae917c30b3267cef.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "شبشب Gold Wedge Heel Heightening Slippers For Women Summer New Thick Bottom Sequins Net Celebrity Fashion Casual Sandals — جست فاشون ناو",
    "retailers": [
     {
@@ -36590,7 +36590,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1244,
      "price_usd": 22.99,
@@ -36623,7 +36623,7 @@
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1352,
      "price_usd": 24.99,
-     "stale": false,
+     "stale": true,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/women-s-casual-birkenstock-style-sandals-17231551?sku=MUAGF7A3C297"
     }
@@ -36647,12 +36647,12 @@
      "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fethnic-pattern-punched-hollow-velcro-vintage-sandals-13478007%3Fsku%3DSA5779BE946B",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2001,
      "price_usd": 36.99,
-     "stale": false,
+     "stale": true,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/ethnic-pattern-punched-hollow-velcro-vintage-sandals-13478007?sku=SA5779BE946B"
     }
@@ -36661,7 +36661,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من جست فاشون ناو حاليًا، وآخر سعر ظهر 2,001 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
