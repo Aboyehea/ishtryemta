@@ -30526,10 +30526,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-291437996",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/09/b4511364123dd2e22a58886b853f518c.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Elegant Floral Printing Shirt Collar Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -30537,20 +30537,21 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3732,
-     "price_usd": 69.0,
+     "price": 2986,
+     "price_usd": 55.2,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/elegant-floral-printing-shirt-collar-midi-dress-17284043?sku=DRC960B10904"
+     "url": "https://www.stylewe.com/products/elegant-floral-printing-shirt-collar-midi-dress-17284043?sku=DRC960B10904",
+     "old_price": 3732
     }
    ],
    "spec": "فستان ميدي • بياقة • مشجر • مطبوع",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,732 لـ 2,986 جنيه — وفّرت 746 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -30558,7 +30559,7 @@
    "drop": false,
    "id": "stylewe-288353733",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-05/28/a3507b4853ed11f9889fc2fc15c4efac.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Casual Color Block Cotton Linen Sleeveless Pocket Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -30566,7 +30567,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -30587,7 +30588,7 @@
    "drop": false,
    "id": "stylewe-275406683",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-04/09/ee268003764bd807207c6726698c424d.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Vacation Floral Brooch Loose Plain Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -30595,7 +30596,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -30616,7 +30617,7 @@
    "drop": false,
    "id": "stylewe-290659750",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/24/88c23babf7b628d67e5cddc51d1e324c.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Elegant Baroque Print Lapel Collar Long Sleeve Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -30624,7 +30625,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -30642,10 +30643,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-275894028",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-06/01/6920e14897a7d6934670bc2077bec700.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بلوزة Urban Shirt Collar Floral Loose Blouse — ستايلوي",
    "retailers": [
     {
@@ -30653,20 +30654,21 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3516,
-     "price_usd": 65.0,
+     "price": 2989,
+     "price_usd": 55.25,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/urban-shirt-collar-floral-loose-blouse-16333624?sku=BL610FA6795E"
+     "url": "https://www.stylewe.com/products/urban-shirt-collar-floral-loose-blouse-16333624?sku=BL610FA6795E",
+     "old_price": 3516
     }
    ],
    "spec": "بلوزة • بياقة • مشجر • واسع",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,516 لـ 2,989 جنيه — وفّرت 527 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -30674,7 +30676,7 @@
    "drop": false,
    "id": "stylewe-290152470",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/15/f5cf6dfe8f856011d9e84702f6573d2b.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Casual Color Block V-Neck Loose Long Sleeve Knit Midi Sweater Dress — ستايلوي",
    "retailers": [
     {
@@ -30682,7 +30684,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
