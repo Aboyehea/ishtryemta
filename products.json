@@ -36142,10 +36142,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "justfashionnow-281760222",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-03/28/ff52b08cd54e1af7817566a9cdf715ae.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان كاجوال Women Floral Half Sleeve Summer Printing Dress Crew Neck Daily Casual Maxi H-Line Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -36153,10 +36153,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 1784,
-     "price_usd": 32.99,
+     "old_price": 1784,
+     "price": 1622,
+     "price_usd": 29.99,
      "stale": false,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/women-floral-half-sleeve-summer-printing-dress-crew-neck-daily-casual-maxi-h-line-dress-16728488?sku=DR3SFC43AB94"
@@ -36165,16 +36166,16 @@
    "spec": "فستان كاجوال • أكمام نصف • رقبة دائرية • مشجر",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,784 لـ 1,622 جنيه — وفّرت 162 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "justfashionnow-288724364",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-06/25/c974440bf3fd04de2590b7caf12ff4f8.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان مشجر Women Abstract Polka Dots Half Sleeve Crew Neck Dress Daily Casual Maxi T-Shirt Dress A-Line Summer Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -36182,10 +36183,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 1947,
-     "price_usd": 35.99,
+     "old_price": 1947,
+     "price": 1752,
+     "price_usd": 32.39,
      "stale": false,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/women-abstract-polka-dots-half-sleeve-crew-neck-dress-daily-casual-maxi-t-shirt-dress-a-line-summer-dress-17135611?sku=DR6PE3BA6012"
@@ -36194,8 +36196,8 @@
    "spec": "فستان مشجر • أكمام نصف • رقبة دائرية • منقط",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,947 لـ 1,752 جنيه — وفّرت 195 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "shoes",
@@ -36210,12 +36212,12 @@
      "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fcolor-block-street-all-season-mesh-breathable-block-heel-pu-best-sell-slip-on-casual-shoes-for-women-15014714%3Fsku%3DCA31A73DE515",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2055,
      "price_usd": 38.0,
-     "stale": false,
+     "stale": true,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/color-block-street-all-season-mesh-breathable-block-heel-pu-best-sell-slip-on-casual-shoes-for-women-15014714?sku=CA31A73DE515"
     }
@@ -36224,7 +36226,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من جست فاشون ناو حاليًا، وآخر سعر ظهر 2,055 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -36232,7 +36234,7 @@
    "drop": false,
    "id": "justfashionnow-288725814",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/17/6690492795d42b188af027b783d7d10a.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "صندل Women Rhinestone Floral Print Braided Ankle Strap Wedge Sandals — جست فاشون ناو",
    "retailers": [
     {
@@ -36240,7 +36242,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1514,
      "price_usd": 27.99,
@@ -36261,7 +36263,7 @@
    "drop": false,
    "id": "justfashionnow-287091380",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-03/12/45dc91a856f31aea9818e6902dbddf63.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "صندل Floral Boho Summer Pu Slide Sandals — جست فاشون ناو",
    "retailers": [
     {
@@ -36269,7 +36271,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1244,
      "price_usd": 22.99,
@@ -36290,7 +36292,7 @@
    "drop": false,
    "id": "justfashionnow-287757037",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/16/c5c81775cedd9c47ff971a9ca4a2f908.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "حذاء فلات New French-style Bow Flats: Breathable Mesh Square-toe Mary Janes  Sandals — جست فاشون ناو",
    "retailers": [
     {
@@ -36298,7 +36300,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1406,
      "price_usd": 25.99,
