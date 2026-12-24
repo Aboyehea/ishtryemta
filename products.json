@@ -25160,19 +25160,19 @@
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "infinix-hot-70-4g-6gb-128gb-dive-blue",
    "image": "https://f.nooncdn.com/p/pzsku/ZA173CCA2A2B27451F920Z/45/_/1783937285/ca81162a-6a20-484b-aac7-fcff66cbb93b.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "إنفينيكس هوت 70 (4G) — 6 جيجا رام + 128 جيجا — أزرق غوص",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/H8Otndd",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 17590,
-     "price": 11474,
+     "price": 15987,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/infinix-hot-70-dual-sim-4g-6gb-128gb-dive-blue-135261441.html"
@@ -25181,9 +25181,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-dive-blue-12gb-6-6-ram-128gb-4g-lte-middle-east-version/N70380848V/p/?o=aa45a792970dcedd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 16699,
-     "price": 11199,
+     "price": 11380.45,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-dive-blue-12gb-6-6-ram-128gb-4g-lte-middle-east-version/N70380848V/p/?o=aa45a792970dcedd"
@@ -25193,7 +25193,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 11,474 لـ 11,199 جنيه على نون — وفّرت 275 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 11,380.45 جنيه"
   },
   {
    "category": "phones",
@@ -25201,16 +25201,16 @@
    "drop": true,
    "id": "vivo-y500-4g-6gb-256gb-white",
    "image": "https://f.nooncdn.com/p/pzsku/ZE1E25C6F346C6278148DZ/45/_/1794155412/ed2e08dd-4677-410f-ae24-5ce33c7075ea.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "فيفو Y500 (4G) — 6 جيجا رام + 256 جيجا — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/Nu3UQlw",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 18780,
-     "price": 17390,
+     "price": 17500,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/vivo-y500-6.83-6gb256gb-4g-mobile-phone-white-134869405.html"
@@ -25219,9 +25219,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/y500-dual-sim-white-6gb-ram-256gb-middle-east-version/N70401398V/p/?o=c830ef602335213d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": null,
-     "price": 17061.55,
+     "price": 17061.5,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/y500-dual-sim-white-6gb-ram-256gb-middle-east-version/N70401398V/p/?o=c830ef602335213d"
@@ -25231,7 +25231,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 17,390 لـ 17,061.55 جنيه على نون — وفّرت 328.45 جنيه"
+   "verdict_reason": "نزل من 17,390 لـ 17,061.5 جنيه على نون — وفّرت 328.5 جنيه"
   },
   {
    "category": "phones",
@@ -25239,14 +25239,14 @@
    "drop": false,
    "id": "xiaomi-redmi-17-5g-6gb-256gb-deep-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z02A8B8739F8CBC9E6A51Z/45/_/1789654808/cad01ffc-0127-4a14-9df8-ea7a98be2ff9.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "شاومي ريدمي 17 (5G) — 6 جيجا رام + 256 جيجا — أزرق غامق",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/8iGvmcy",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 16500,
      "price": 14388,
      "stale": false,
@@ -25257,7 +25257,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-deep-blue-middle-east-version/N70437685V/p/?o=b448b7a1ea3a602e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 17199,
      "price": 15199,
      "stale": false,
@@ -25274,29 +25274,28 @@
   {
    "category": "phones",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "xiaomi-redmi-note-15-pro-5g-12gb-512gb-titanium",
    "image": "https://f.nooncdn.com/p/pzsku/Z5BDA81AC8A6E0BFAE5C2Z/45/_/1780466960/16fccdb0-99ca-4246-8883-c5ddbe17322b.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "شاومي ريدمي نوت 15 برو (5G) — 12 جيجا رام + 512 جيجا — تيتانيوم",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/17l5E5q",
      "deep_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-16",
-     "old_price": 30331.2,
-     "price": 25276,
+     "in_stock": true,
+     "last_checked": "2026-12-24",
+     "old_price": 31083.6,
+     "price": 25903,
      "stale": false,
      "store": "jumia",
-     "unavailable": true,
      "url": "https://www.jumia.com.eg/ar/redmi-note-15-pro-dual-sim-5g-12gb-512gb-titanium-xiaomi-mpg3968000.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-titanium-12gb-ram-512-5g-middle-east-version/N70286290V/p/?o=f7c8afe300b12e7a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 29499.95,
      "stale": false,
@@ -25307,8 +25306,8 @@
    "spec": "شاشة 6.83 بوصة AMOLED 120Hz • معالج Dimensity 7400 Ultra • كاميرا 200+8 ميجابكسل OIS • بطارية 6580 مللي أمبير شحن 45 وات • مقاومة IP68 • أندرويد 15",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 25,276 لـ 29,499.95 — استنى نزول (جوميا نفدت من المخزون، وأرخص سعر متوفر دلوقتي على نون)"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 29,499.95 لـ 25,903 جنيه على جوميا — وفّرت 3,596.95 جنيه"
   },
   {
    "category": "phones",
@@ -25316,13 +25315,13 @@
    "drop": false,
    "id": "oppo-reno-15-5g-12gb-256gb-twilight-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z45D040F9772B364B3AAFZ/45/_/1780306547/8105bcc8-c695-4000-9d40-08f383881672.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "أوبو رينو 15 (5G) — 12 جيجا رام + 256 جيجا — أزرق توايلايت",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/euMMv63",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 41999,
      "price": 35999,
      "stale": false,
@@ -25333,7 +25332,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/reno-15-dual-sim-twilight-blue-12gb-ram-256gb-5g-middle-east-version/N70275515V/p/?o=b03a9b55b85af3fb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 35999,
      "stale": false,
@@ -25353,16 +25352,16 @@
    "drop": false,
    "id": "xiaomi-redmi-note-17-4g-8gb-256gb-celestial-purple",
    "image": "https://f.nooncdn.com/p/pzsku/Z1682D361D6022B3C85F1Z/45/_/1792584484/628e9a75-9ccc-4461-afc6-412f8eee04d7.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "شاومي ريدمي نوت 17 (4G) — 8 جيجا رام + 256 جيجا — بنفسجي سماوي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/ERoGFdB",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 19580,
-     "price": 16180,
+     "price": 16750,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-note-17-dual-sim-4g-8gb-256gb-celestial-purple-135351386.html"
@@ -25371,9 +25370,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-17-dual-sim-celestial-purple-8gb-ram-256gb-4g-middle-east-version/N72642770V/p/?o=e533b07fde1c424b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": null,
-     "price": 16903.35,
+     "price": 16903.5,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-note-17-dual-sim-celestial-purple-8gb-ram-256gb-4g-middle-east-version/N72642770V/p/?o=e533b07fde1c424b"
@@ -25383,7 +25382,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 16,180 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 16,750 جنيه"
   },
   {
    "category": "phones",

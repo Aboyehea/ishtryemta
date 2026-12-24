@@ -12812,6 +12812,11 @@
    "date": "2026-12-22",
    "lowest": 11199,
    "store": "noon"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 11380.45,
+   "store": "noon"
   }
  ],
  "infinix-hot-70-4g-8gb-128gb-black": [
@@ -30548,6 +30553,11 @@
    "date": "2026-12-22",
    "lowest": 17061.55,
    "store": "noon"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 17061.5,
+   "store": "noon"
   }
  ],
  "vl-court-3-0-shoes": [
@@ -31836,6 +31846,11 @@
   {
    "date": "2026-12-19",
    "lowest": 29499.95
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 25903,
+   "store": "jumia"
   }
  ],
  "xiaomi-redmi-note-15-pro-plus-5g-12gb-512gb-glacier-blue": [
@@ -31916,6 +31931,11 @@
   {
    "date": "2026-12-22",
    "lowest": 16180,
+   "store": "jumia"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 16750,
    "store": "jumia"
   }
  ],
