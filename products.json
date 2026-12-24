@@ -37721,12 +37721,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-shirt-collar-short-sleeve-comfy-casual-lace-midi-dress-16347155%3Fsku%3DDR6BF8F0407F",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1406,
      "price_usd": 26.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-floral-shirt-collar-short-sleeve-comfy-casual-lace-midi-dress-16347155?sku=DR6BF8F0407F"
     }
@@ -37735,7 +37735,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,406 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -37743,7 +37743,7 @@
    "drop": false,
    "id": "noracora-276164141",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-06/27/296ebd3e5bc03a7dd616f6caa02deed1.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بلوزة Shirt Collar Short Sleeve Polka Dots Regular Loose TUNIC Blouse For Women — نوراكورا",
    "retailers": [
     {
@@ -37751,7 +37751,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1244,
      "price_usd": 23.0,
@@ -37769,10 +37769,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "noracora-281923648",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/16/9e056f3fd4766d1495181eeb5ca2885e.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان Women Floral Shirt Collar Short Sleeve Comfy Casual Midi Dress — نوراكورا",
    "retailers": [
     {
@@ -37780,10 +37780,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 1893,
-     "price_usd": 35.0,
+     "old_price": 1893,
+     "price": 1677,
+     "price_usd": 31.0,
      "stale": false,
      "store": "noracora",
      "url": "https://noracora.com/products/women-floral-shirt-collar-short-sleeve-comfy-casual-midi-dress-16741545?sku=DR4G35292B44"
@@ -37792,8 +37793,8 @@
    "spec": "فستان • أكمام قصيرة • بياقة • مشجر",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,893 لـ 1,677 جنيه — وفّرت 216 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -37808,12 +37809,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-crew-neck-long-sleeve-comfy-casual-midi-dress-16425117%3Fsku%3DDR85CED126EA",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1515,
      "price_usd": 28.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-floral-crew-neck-long-sleeve-comfy-casual-midi-dress-16425117?sku=DR85CED126EA"
     }
@@ -37822,7 +37823,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,515 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -37830,7 +37831,7 @@
    "drop": false,
    "id": "noracora-283843212",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-07/28/6ad75231d035fd6b52198b50a3e54909.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "قميص Stand Collar Long Sleeve Striped Printing Regular Micro-Elasticity Loose Tunic Shirt For Women — نوراكورا",
    "retailers": [
     {
@@ -37838,7 +37839,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1569,
      "price_usd": 29.0,
@@ -37859,7 +37860,7 @@
    "drop": false,
    "id": "noracora-287833239",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/20/257916f12e47e4f4b851a7bfc09cb8ef.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بلوزة V Neck Balloon Sleeve Long Sleeve Geometric Printing Regular Micro-Elasticity Loose Tunic Shirt For Women — نوراكورا",
    "retailers": [
     {
@@ -37867,7 +37868,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1785,
      "price_usd": 33.0,
