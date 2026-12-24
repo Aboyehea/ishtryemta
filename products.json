@@ -32645,10 +32645,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-291119917",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/17/c6725b2e3db0694e61a5b1e4d30ff978.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Elegant Color Block Split Joint V Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -32656,28 +32656,29 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3732,
-     "price_usd": 69.0,
+     "price": 2986,
+     "price_usd": 55.2,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/elegant-color-block-split-joint-v-neck-maxi-dress-17264133?sku=DRBH651C5F49"
+     "url": "https://www.stylewe.com/products/elegant-color-block-split-joint-v-neck-maxi-dress-17264133?sku=DRBH651C5F49",
+     "old_price": 3732
     }
    ],
    "spec": "فستان ماكسي • رقبة V • ماكسي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,732 لـ 2,986 جنيه — وفّرت 746 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-291438161",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/08/f5064d35ad6688481b62296e5e1a6570.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Elegant Polka Dots Regular Sleeve Crew Neck Maxi Dress No Belt — ستايلوي",
    "retailers": [
     {
@@ -32685,28 +32686,29 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2650,
-     "price_usd": 49.0,
+     "price": 2120,
+     "price_usd": 39.2,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/elegant-polka-dots-regular-sleeve-crew-neck-maxi-dress-no-belt-17284071?sku=DRC75E1025E1"
+     "url": "https://www.stylewe.com/products/elegant-polka-dots-regular-sleeve-crew-neck-maxi-dress-no-belt-17284071?sku=DRC75E1025E1",
+     "old_price": 2650
     }
    ],
    "spec": "فستان ميدي • رقبة دائرية • منقط • بحزام",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,650 لـ 2,120 جنيه — وفّرت 530 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-291438102",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/07/10a5e87bb2994060c04261aae455b815.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Elegant Random Print Balloon Sleeve Boat Neck Midi Dress No Belt — ستايلوي",
    "retailers": [
     {
@@ -32714,20 +32716,21 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3732,
-     "price_usd": 69.0,
+     "price": 2986,
+     "price_usd": 55.2,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/elegant-random-print-balloon-sleeve-boat-neck-midi-dress-no-belt-17284067?sku=DRC79B0369EE"
+     "url": "https://www.stylewe.com/products/elegant-random-print-balloon-sleeve-boat-neck-midi-dress-no-belt-17284067?sku=DRC79B0369EE",
+     "old_price": 3732
     }
    ],
    "spec": "فستان ميدي • مطبوع • بحزام • ميدي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,732 لـ 2,986 جنيه — وفّرت 746 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -32735,7 +32738,7 @@
    "drop": false,
    "id": "stylewe-290230073",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/21/ba33ba7a0b627172dbc644bd504c1143.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Elegant 3D Printing Printing Crew Neck Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -32743,7 +32746,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2650,
      "price_usd": 49.0,
@@ -32761,10 +32764,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-288732563",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-06/11/e215b0ee94dd951a4f8a2b171ee583df.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Elegant Polka Dots Printing Crew Neck Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -32772,10 +32775,10 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2650,
-     "price_usd": 49.0,
+     "price": 540,
+     "price_usd": 9.99,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-polka-dots-printing-crew-neck-midi-dress-17136407?sku=DR6B087A6EFF"
@@ -32784,8 +32787,8 @@
    "spec": "فستان ميدي • رقبة دائرية • مطبوع • منقط",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,650 لـ 540 جنيه — وفّرت 2,110 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -32793,7 +32796,7 @@
    "drop": false,
    "id": "stylewe-290385686",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/09/7d5ba63f619e06c0eb96e52ef5c7a7d3.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Urban Plain Split Joint Crew Neck Maxi Dress With Belt — ستايلوي",
    "retailers": [
     {
@@ -32801,7 +32804,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
