@@ -27757,15 +27757,15 @@
    "drop": false,
    "id": "fashion-waterproof-winter-puffer-jacket-with-removable-hood-ze86d06052546ed8638fez",
    "image": "https://f.nooncdn.com/p/pzsku/ZE86D06052546ED8638FEZ/45/_/1781502356/0614a4e8-8483-4704-bd22-688a934daa64.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "جاكيت بامب شتوي بكابيشو قابل للفك",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/waterproof-winter-puffer-jacket-with-removable-hood/ZE86D06052546ED8638FEZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
+     "last_checked": "2026-12-24",
+     "old_price": 1200,
      "price": 979,
      "read_at": "2026-12-19T20:13:46+02:00",
      "stale": false,
@@ -27777,7 +27777,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+   "verdict_reason": "نون أرخص سعر حالي 979 جنيه"
   },
   {
    "category": "fashion-men",
@@ -27785,14 +27785,14 @@
    "drop": false,
    "id": "fashion-black-man-regular-fit-lined-puffer-jacket-casual-zf517cd453a36ef42381az",
    "image": "https://f.nooncdn.com/p/pzsku/ZF517CD453A36EF42381AZ/45/_/1789226887/7c85e1ec-748c-4cb9-af4d-ce849d1d12a8.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "جاكيت بامب رجالي ديفاكتو مبطن، أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/black-man-regular-fit-lined-puffer-jacket-casual/ZF517CD453A36EF42381AZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 3499,
      "read_at": "2026-12-19T20:13:46+02:00",
@@ -27805,7 +27805,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "سعر نون هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+   "verdict_reason": "نون أرخص سعر حالي 3,499 جنيه"
   },
   {
    "category": "fashion-women",
@@ -27813,16 +27813,16 @@
    "drop": false,
    "id": "fashion-atum-womens-puffer-jacket-121397401",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/10/4793121/1.jpg?2544",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "جاكيت بامب حريمي أتوم، كحلي",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/3BjthXZ",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
-     "price": 2796,
+     "price": 3495,
      "read_at": "2026-12-19T20:13:45+02:00",
      "stale": false,
      "store": "jumia",
@@ -27832,8 +27832,8 @@
    "spec": "موديل 0913",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": "سعر جوميا هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 2,796 لـ 3,495 جنيه على جوميا — استنى شوية."
   },
   {
    "category": "fashion-women",
@@ -27841,7 +27841,7 @@
    "drop": false,
    "id": "fashion-generic-100-cotton-oversized-women-hoodie-black-135622580",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/08/5226531/1.jpg?5712",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "هودي قطن حريمي أوفر سايز، أسود",
    "retailers": [
     {
@@ -27849,7 +27849,7 @@
      "affiliate_url": "https://jmia.io/CyA3Dfn",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 999,
      "read_at": "2026-12-19T20:13:45+02:00",
@@ -27870,7 +27870,7 @@
    "drop": false,
    "id": "fashion-sqap-women-jacket-with-long-sleeves-and-fur-black-135334586",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/68/5433531/1.jpg?3186",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "جاكيت حريمي سكاب SQAP فرو، أسود",
    "retailers": [
     {
@@ -27878,7 +27878,7 @@
      "affiliate_url": "https://jmia.io/BqeSOIp",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 1100,
      "read_at": "2026-12-19T20:13:45+02:00",
@@ -27899,14 +27899,14 @@
    "drop": false,
    "id": "fashion-lc-waikiki-mock-neck-oversize-womens-puffer-coat-135529333",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/33/3925531/1.jpg?7257",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "بالطو بامب حريمي إل سي وايكيكي أوفر سايز، بني",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/piJxqXI",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 2399,
      "read_at": "2026-12-19T20:13:45+02:00",
@@ -27919,7 +27919,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "سعر جوميا هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+   "verdict_reason": "جوميا أرخص سعر حالي 2,399 جنيه"
   },
   {
    "category": "fashion-women",
