@@ -2197,19 +2197,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/fashion-carina-high-rise-denim-pants-vs-fashion-forever-21-womens-high-waisted.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/compare/fashion-clue-ribbed-crew-neck-long-vs-fashion-generic-100-cotton-oversized.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/fashion-defacto-loose-fit-hooded-modal-vs-fashion-defeet-womens-plush-wearable.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2227,13 +2215,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/fashion-generic-womens-ribbed-knit-mock-vs-fashion-generic-womens-hooded.html</loc>
+    <loc>https://ishtryemta.com/compare/fashion-generic-womens-ribbed-knit-mock-vs-fashion-nileton-ribbed-cotton-knit-mock.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/fashion-generic-womens-ribbed-knit-vs-fashion-defacto-loose-fit-hooded-modal.html</loc>
+    <loc>https://ishtryemta.com/compare/fashion-generic-womens-ribbed-knit-vs-fashion-defeet-womens-plush-wearable.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2246,6 +2234,12 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/fashion-generic-womens-striped-knit-vs-fashion-generic-100-cotton-oversized.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/fashion-lantique-womens-wide-leg-cargo-vs-fashion-defeet-womens-plush-wearable.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -5204,12 +5198,6 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/stylewe-289147753-vs-stylewe-291326924.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/stylewe-289257273-vs-fashion-carina-wide-leg-cargo-pants.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -8431,12 +8419,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-fashion-women.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/offers/jumia-bags.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
@@ -8444,6 +8426,12 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/offers/jumia-fashion-men.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/offers/jumia-fashion-women.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -8473,14 +8461,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-audio.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-audio.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -8569,14 +8557,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
