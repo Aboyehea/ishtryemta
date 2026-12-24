@@ -40278,12 +40278,12 @@
      "in_stock": true,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": 1623,
      "price": 1352,
      "price_usd": 25.0,
      "stale": false,
      "store": "noracora",
-     "url": "https://noracora.com/products/vintage-crew-neck-3d-printing-sweatshirt-16565873?sku=SWBIEF1872C0",
-     "old_price": 1623
+     "url": "https://noracora.com/products/vintage-crew-neck-3d-printing-sweatshirt-16565873?sku=SWBIEF1872C0"
     }
    ],
    "spec": "سويت شيرت",
@@ -40327,7 +40327,7 @@
    "drop": false,
    "id": "noracora-289056729",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/20/bc4246d162537351e8d375728cdc02c0.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "هودي نسائي Casual Hoodie Jesus Copy Hoodie Printing — نوراكورا",
    "retailers": [
     {
@@ -40335,7 +40335,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -40356,7 +40356,7 @@
    "drop": false,
    "id": "noracora-289632310",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/21/6b2ef88cf6e8a328d02556ef26b71ee9.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "هودي نسائي Vintage Geometric Hoodie Half Sleeve Hoodie — نوراكورا",
    "retailers": [
     {
@@ -40364,7 +40364,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -40385,7 +40385,7 @@
    "drop": false,
    "id": "noracora-291062521",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/17/03219b61af2fe7774c6493beb6ed9ce2.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "سويت شيرت نسائي Vintage Butterfly Crew Neck Long Sleeve Sweatshirt — نوراكورا",
    "retailers": [
     {
@@ -40393,7 +40393,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -40414,7 +40414,7 @@
    "drop": false,
    "id": "noracora-289671656",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/22/c6510021533b0a02fd016176f719d0b9.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "سويت شيرت نسائي Casual Faux Denim Print Graphic Crew Neck Long Sleeve Sweatshirt — نوراكورا",
    "retailers": [
     {
@@ -40422,7 +40422,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -40443,7 +40443,7 @@
    "drop": false,
    "id": "noracora-289456270",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/11/a9a927a36f57f0bb3ef18af55161380c.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "هودي نسائي Vintage Plain Hoodie Half Sleeve Hoodie — نوراكورا",
    "retailers": [
     {
@@ -40451,7 +40451,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -40472,7 +40472,7 @@
    "drop": false,
    "id": "noracora-289592009",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/19/ce3d4c2fe93dbfd186696fb45035be1b.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "هودي نسائي Casual Cute Ghost Print Hoodie Half Sleeve Hoodie — نوراكورا",
    "retailers": [
     {
@@ -40480,7 +40480,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
