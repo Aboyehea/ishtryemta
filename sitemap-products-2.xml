@@ -1291,6 +1291,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/products/xiaomi-redmi-note-17-4g-8gb-256gb-black.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/products/ariston-heater-rubis-pro-80.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
@@ -1441,12 +1447,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/products/xiaomi-redmi-note-15-pro-5g-12gb-512gb-black.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/products/xiaomi-redmi-note-15-pro-5g-12gb-256gb-black.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
@@ -1466,25 +1466,25 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/products/infinix-hot-70-4g-6gb-128gb-dive-blue.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ishtryemta.com/products/vivo-y500-4g-6gb-256gb-white.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/products/xiaomi-redmi-note-15-pro-5g-12gb-512gb-titanium.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ishtryemta.com/products/oppo-reno-15-5g-12gb-256gb-twilight-blue.html</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/products/xiaomi-redmi-note-17-4g-8gb-256gb-celestial-purple.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
