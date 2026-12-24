@@ -37366,7 +37366,7 @@
    "drop": false,
    "id": "noracora-288938679",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/23/9c4f8594a41f84606b06b2f1f177351c.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان Women Floral Spring/Fall Dress Crew Neck Long Sleeve Linen H-Line Dress — نوراكورا",
    "retailers": [
     {
@@ -37374,7 +37374,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2001,
      "price_usd": 37.0,
@@ -37402,12 +37402,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-spring-fall-dress-shirt-collar-long-sleeve-shirt-dress-a-line-dress-17034940%3Fsku%3DDR39C3FFE304",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2434,
      "price_usd": 45.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-floral-spring-fall-dress-shirt-collar-long-sleeve-shirt-dress-a-line-dress-17034940?sku=DR39C3FFE304"
     }
@@ -37416,7 +37416,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,434 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -37431,12 +37431,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-summer-vacation-floral-pattern-vacation-jersey-x-line-tunic-vac-no-dresses-15401098%3Fsku%3DDR2HDD6FF1F8",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1893,
      "price_usd": 35.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-summer-vacation-floral-pattern-vacation-jersey-x-line-tunic-vac-no-dresses-15401098?sku=DR2HDD6FF1F8"
     }
@@ -37445,7 +37445,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,893 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -37460,12 +37460,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-spring-fall-dress-v-neck-long-sleeve-t-shirt-dress-h-line-dress-17273778%3Fsku%3DDR1529F265B6",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1460,
      "price_usd": 27.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-floral-spring-fall-dress-v-neck-long-sleeve-t-shirt-dress-h-line-dress-17273778?sku=DR1529F265B6"
     }
@@ -37474,7 +37474,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,460 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -37482,7 +37482,7 @@
    "drop": false,
    "id": "noracora-275686367",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-01/22/de523faba8daec2a294a44e9c368ccf6.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بلوزة Crew Neck Long Sleeve Random Print Lace Regular Loose TUNIC Shirt For Women — نوراكورا",
    "retailers": [
     {
@@ -37490,7 +37490,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -37518,12 +37518,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcrew-neck-balloon-sleeve-long-sleeve-plain-lace-regular-micro-elasticity-loose-tunic-blouse-for-women-16498659%3Fsku%3DSHB8DF029378",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1406,
      "price_usd": 26.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/crew-neck-balloon-sleeve-long-sleeve-plain-lace-regular-micro-elasticity-loose-tunic-blouse-for-women-16498659?sku=SHB8DF029378"
     }
@@ -37532,7 +37532,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,406 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
