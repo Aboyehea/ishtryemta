@@ -40849,7 +40849,7 @@
    "drop": false,
    "id": "noracora-289184155",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/28/9e1710fdbe21d8e8628f76a3c4acef66.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "هودي نسائي Casual Hoodie Plain Hoodie Printing — نوراكورا",
    "retailers": [
     {
@@ -40857,7 +40857,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -40878,7 +40878,7 @@
    "drop": false,
    "id": "noracora-289363457",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/06/7c835ef56cd30a398ffe486042b19b03.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "هودي نسائي Casual Leopard Hoodie Half Sleeve Hoodie — نوراكورا",
    "retailers": [
     {
@@ -40886,7 +40886,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -40907,7 +40907,7 @@
    "drop": false,
    "id": "noracora-289851964",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/02/628bd3566bd84b2550eecb0b82cee449.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "هودي نسائي Casual Plaid Hoodie Half Sleeve Hoodie — نوراكورا",
    "retailers": [
     {
@@ -40915,7 +40915,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -40936,7 +40936,7 @@
    "drop": false,
    "id": "noracora-291557356",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/19/001ba3b81b5ab94bbb9730035b693c61.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "سويت شيرت نسائي Casual Floral Pattern Henley Collar Long Sleeve Sweatshirt — نوراكورا",
    "retailers": [
     {
@@ -40944,7 +40944,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -40965,7 +40965,7 @@
    "drop": false,
    "id": "noracora-291558776",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/19/4b203005df903c569423239841b0012d.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "سويت شيرت نسائي Vintage Cat Crew Neck Long Sleeve Sweatshirt — نوراكورا",
    "retailers": [
     {
@@ -40973,7 +40973,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -40991,10 +40991,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "noracora-283416492",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-07/17/554075630879d861e1662e7607709eb9.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "سويت شيرت نسائي Vintage Crew Neck Color Block Sweatshirt — نوراكورا",
    "retailers": [
     {
@@ -41002,10 +41002,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 1623,
-     "price_usd": 30.0,
+     "old_price": 1623,
+     "price": 1460,
+     "price_usd": 27.0,
      "stale": false,
      "store": "noracora",
      "url": "https://noracora.com/products/vintage-crew-neck-color-block-sweatshirt-16826074?sku=SW7HEFC11863"
@@ -41014,8 +41015,8 @@
    "spec": "سويت شيرت",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,623 لـ 1,460 — وفّرت 163 جنيه"
   },
   {
    "category": "fashion-women",
