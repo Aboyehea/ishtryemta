@@ -35096,7 +35096,7 @@
    "drop": false,
    "id": "justfashionnow-287946317",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/24/07646f6e9256ac9a0c6aaf28e6579210.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-21",
    "name": "فستان كاجوال Women Ethnic Short Sleeve Crew Neck Printing Dress Daily Casual Maxi T-Shirt Dress H-Line Summer Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -35104,7 +35104,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1730,
      "price_usd": 31.99,
@@ -35125,7 +35125,7 @@
    "drop": false,
    "id": "justfashionnow-286618287",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-02/03/10fd15e9c70b43b339652934a68e03db.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-21",
    "name": "فستان Women Polka Dots Short Sleeve V Neck Printing Dress Daily Vintage Maxi T-Shirt Dress A-Line Summer Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -35133,7 +35133,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2109,
      "price_usd": 38.99,
@@ -35154,7 +35154,7 @@
    "drop": false,
    "id": "justfashionnow-285959363",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-01/04/08d77cd2520ce172b4ffcd1b836cc45a.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-21",
    "name": "فستان كاجوال Women Plain Long Sleeve Spring/Fall Printing Dress V Neck Daily Vintage Maxi H-Line Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -35162,7 +35162,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1947,
      "price_usd": 35.99,
@@ -35190,12 +35190,12 @@
      "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-geometric-short-sleeve-summer-printing-dress-v-neck-puff-sleeve-daily-casual-maxi-shirt-dress-a-line-dress-16779783%3Fsku%3DDR5S43F96CB4",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": false,
+     "in_stock": true,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1947,
      "price_usd": 35.99,
-     "stale": true,
+     "stale": false,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/women-geometric-short-sleeve-summer-printing-dress-v-neck-puff-sleeve-daily-casual-maxi-shirt-dress-a-line-dress-16779783?sku=DR5S43F96CB4"
     }
@@ -35204,7 +35204,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "المنتج نفد من جست فاشون ناو حاليًا، وآخر سعر ظهر 1,947 جنيه. هنحدّث الحكم لما يرجع متوفر."
+   "verdict_reason": ""
   },
   {
    "category": "fashion-women",
@@ -35212,7 +35212,7 @@
    "drop": false,
    "id": "justfashionnow-285929604",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-12/12/c1e5e2ba5445e2122ee3d4fe9ddc469d.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-21",
    "name": "فستان كاجوال Women Ethnic Long Sleeve Spring/Fall Printing Dress V Neck Daily Vintage Maxi H-Line Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -35220,7 +35220,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1947,
      "price_usd": 35.99,
@@ -35241,7 +35241,7 @@
    "drop": false,
    "id": "justfashionnow-283023058",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/24/2aa5aeb880d41953b09cd42b3939beac.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-21",
    "name": "فستان كاجوال Women Abstract Short Sleeve Summer Printing Dress Crew Neck Daily Vintage Midi Tunic H-Line Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -35249,7 +35249,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1460,
      "price_usd": 26.99,
