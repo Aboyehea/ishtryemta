@@ -37192,7 +37192,7 @@
    "drop": false,
    "id": "noracora-289076868",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/22/bb277d65baf91aaa33d895c9347151f2.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بلوزة Women's V Neck Geometric Print Blouse Casual Half Sleeve Loose Button Accent Tunic Shirt — نوراكورا",
    "retailers": [
     {
@@ -37200,7 +37200,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1244,
      "price_usd": 23.0,
@@ -37221,7 +37221,7 @@
    "drop": false,
    "id": "noracora-284605685",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/10/9eb3213dcd58ce85cbfc6300d94dec9a.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان Women Floral Spring/Fall Printing Dress V Neck Long Sleeve T-Shirt Dress A-Line Dress — نوراكورا",
    "retailers": [
     {
@@ -37229,7 +37229,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2272,
      "price_usd": 42.0,
@@ -37257,12 +37257,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcrew-neck-long-sleeve-random-print-lace-regular-loose-tunic-blouse-for-women-16350137%3Fsku%3DSHCFFD307A31",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1460,
      "price_usd": 27.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/crew-neck-long-sleeve-random-print-lace-regular-loose-tunic-blouse-for-women-16350137?sku=SHCFFD307A31"
     }
@@ -37271,7 +37271,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,460 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -37286,12 +37286,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fv-neck-three-quarter-sleeve-geometric-regular-loose-tunic-shirt-for-women-16153107%3Fsku%3DTO84D403D450",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1569,
      "price_usd": 29.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/v-neck-three-quarter-sleeve-geometric-regular-loose-tunic-shirt-for-women-16153107?sku=TO84D403D450"
     }
@@ -37300,7 +37300,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,569 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -37308,7 +37308,7 @@
    "drop": false,
    "id": "noracora-289099198",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/23/47aad3c2ffb2947203d41b9151161868.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بلوزة Women's Elegant Floral Print Long Sleeve Shirt Romantic Vintage Blouse — نوراكورا",
    "retailers": [
     {
@@ -37316,7 +37316,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1406,
      "price_usd": 26.0,
@@ -37337,7 +37337,7 @@
    "drop": false,
    "id": "noracora-284378115",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/03/8f9f63df65ebd8a4bc4ddb68a7b10050.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان Women Floral Spring/Fall Dress Crew Neck Long Sleeve T-Shirt Dress A-Line Dress — نوراكورا",
    "retailers": [
     {
@@ -37345,7 +37345,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1677,
      "price_usd": 31.0,
