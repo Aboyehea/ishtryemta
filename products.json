@@ -30479,12 +30479,12 @@
      "in_stock": true,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": 2921,
      "price": 2483,
      "price_usd": 45.9,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/regular-sleeve-elegant-loose-stand-collar-long-sleeve-floral-mini-dress-16576500?sku=DRAUD74B8616",
-     "old_price": 2921
+     "url": "https://www.stylewe.com/products/regular-sleeve-elegant-loose-stand-collar-long-sleeve-floral-mini-dress-16576500?sku=DRAUD74B8616"
     }
    ],
    "spec": "فستان ميدي • أكمام طويلة • بياقة • مشجر",
@@ -30509,12 +30509,12 @@
      "in_stock": true,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": 3732,
      "price": 3172,
      "price_usd": 58.65,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/urban-3d-printing-shirt-collar-maxi-dress-17127651?sku=SH6G7E6FC5CC",
-     "old_price": 3732
+     "url": "https://www.stylewe.com/products/urban-3d-printing-shirt-collar-maxi-dress-17127651?sku=SH6G7E6FC5CC"
     }
    ],
    "spec": "فستان ماكسي • أكمام نصف • مطبوع • بجيب",
@@ -30539,12 +30539,12 @@
      "in_stock": true,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": 3732,
      "price": 2986,
      "price_usd": 55.2,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/elegant-floral-printing-shirt-collar-midi-dress-17284043?sku=DRC960B10904",
-     "old_price": 3732
+     "url": "https://www.stylewe.com/products/elegant-floral-printing-shirt-collar-midi-dress-17284043?sku=DRC960B10904"
     }
    ],
    "spec": "فستان ميدي • بياقة • مشجر • مطبوع",
@@ -30656,12 +30656,12 @@
      "in_stock": true,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": 3516,
      "price": 2989,
      "price_usd": 55.25,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/urban-shirt-collar-floral-loose-blouse-16333624?sku=BL610FA6795E",
-     "old_price": 3516
+     "url": "https://www.stylewe.com/products/urban-shirt-collar-floral-loose-blouse-16333624?sku=BL610FA6795E"
     }
    ],
    "spec": "بلوزة • بياقة • مشجر • واسع",
@@ -30715,12 +30715,12 @@
      "in_stock": true,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": 3732,
      "price": 3172,
      "price_usd": 58.65,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/elegant-floral-bell-sleeve-printing-crew-neck-maxi-dress-17024335?sku=DR2PD5D41D6F",
-     "old_price": 3732
+     "url": "https://www.stylewe.com/products/elegant-floral-bell-sleeve-printing-crew-neck-maxi-dress-17024335?sku=DR2PD5D41D6F"
     }
    ],
    "spec": "فستان ماكسي • رقبة دائرية • مشجر • مطبوع",
@@ -30803,12 +30803,12 @@
      "in_stock": true,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": 3191,
      "price": 2713,
      "price_usd": 50.15,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/elegant-ethnic-geometry-printing-maxi-dress-16826941?sku=DR7HAC56942E",
-     "old_price": 3191
+     "url": "https://www.stylewe.com/products/elegant-ethnic-geometry-printing-maxi-dress-16826941?sku=DR7HAC56942E"
     }
    ],
    "spec": "فستان ماكسي • أكمام طويلة • بياقة • هندسي",
@@ -30862,12 +30862,12 @@
      "in_stock": true,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": 3732,
      "price": 3029,
      "price_usd": 55.99,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/elegant-plain-3d-floral-mock-neck-maxi-dress-17157301?sku=DR73759E1F08",
-     "old_price": 3732
+     "url": "https://www.stylewe.com/products/elegant-plain-3d-floral-mock-neck-maxi-dress-17157301?sku=DR73759E1F08"
     }
    ],
    "spec": "فستان ماكسي • رقبة عالية • مشجر • سادة",
@@ -30879,10 +30879,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-291373156",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/04/2b42ff553bb5d23f1488d018b27f7ce6.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Elegant Color Block 3D Floral Stand Collar Maxi Dress Brooch — ستايلوي",
    "retailers": [
     {
@@ -30890,10 +30890,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3732,
-     "price_usd": 69.0,
+     "old_price": 3732,
+     "price": 2986,
+     "price_usd": 55.2,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-color-block-3d-floral-stand-collar-maxi-dress-brooch-17279546?sku=DRC44E17BD53"
@@ -30902,16 +30903,16 @@
    "spec": "فستان ماكسي • بياقة • مشجر • ماكسي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,732 لـ 2,986 جنيه — وفّرت 746 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-286364385",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-01/16/f11dce6826f24a18e1a16bbb9fdb069d.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "جيبة Elegant Printing Floral Maxi Skirt — ستايلوي",
    "retailers": [
     {
@@ -30919,10 +30920,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2434,
-     "price_usd": 45.0,
+     "old_price": 2434,
+     "price": 2069,
+     "price_usd": 38.25,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-printing-floral-maxi-skirt-16990283?sku=SK1G00B9DF67"
@@ -30931,8 +30933,8 @@
    "spec": "جيبة • مشجر • مطبوع • ماكسي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,434 لـ 2,069 جنيه — وفّرت 365 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -30940,7 +30942,7 @@
    "drop": false,
    "id": "stylewe-290152505",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/06/26f9fd3ecbc0893014c6f0a0d5c81fb5.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Casual Leopard Tassel Shirt Collar Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -30948,7 +30950,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -30976,12 +30978,12 @@
      "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Furban-plain-buttoned-shirt-collar-midi-dress-with-tie-16835719%3Fsku%3DDR7H7DD6E04A",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
-     "stale": false,
+     "stale": true,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/urban-plain-buttoned-shirt-collar-midi-dress-with-tie-16835719?sku=DR7H7DD6E04A"
     }
@@ -30990,7 +30992,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 3,732 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -31005,12 +31007,12 @@
      "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Felegant-floral-printing-stand-collar-midi-dress-16914751%3Fsku%3DDRAEEB1807F6",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2650,
      "price_usd": 49.0,
-     "stale": false,
+     "stale": true,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-floral-printing-stand-collar-midi-dress-16914751?sku=DRAEEB1807F6"
     }
@@ -31019,15 +31021,15 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 2,650 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-289259754",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/29/4f58236992025b32977a9d728701c9cd.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Elegant Striped Crew Neck Long Sleeve Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -31035,10 +31037,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2650,
-     "price_usd": 49.0,
+     "old_price": 2650,
+     "price": 2163,
+     "price_usd": 39.99,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-striped-crew-neck-long-sleeve-midi-dress-17162934?sku=DR7T281CDE99"
@@ -31047,8 +31050,8 @@
    "spec": "فستان ميدي • أكمام طويلة • رقبة دائرية • مخطط",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,650 لـ 2,163 جنيه — وفّرت 487 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
