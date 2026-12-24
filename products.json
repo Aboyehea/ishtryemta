@@ -32472,7 +32472,7 @@
    "drop": false,
    "id": "stylewe-291120097",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/18/a1ed8c2922880a80494f5a17b0ffddbd.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Micro-Elasticity Elegant Ethnic Printing Stand Collar Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -32480,7 +32480,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2650,
      "price_usd": 49.0,
@@ -32501,7 +32501,7 @@
    "drop": false,
    "id": "stylewe-290767331",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/27/ab709a722282c1f8acc3077fa23b779f.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Elegant Plain Folds Crew Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -32509,7 +32509,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3191,
      "price_usd": 59.0,
@@ -32527,10 +32527,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-286390776",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-01/21/2b5dfa88c4b08143658527e86319157f.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "جيبة دنيم Urban Printing Floral Midi Denim Skirt — ستايلوي",
    "retailers": [
     {
@@ -32538,28 +32538,29 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3510,
-     "price_usd": 64.9,
+     "price": 2488,
+     "price_usd": 45.99,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/urban-printing-floral-midi-denim-skirt-16991679?sku=DE1FB3CECC07"
+     "url": "https://www.stylewe.com/products/urban-printing-floral-midi-denim-skirt-16991679?sku=DE1FB3CECC07",
+     "old_price": 3510
     }
    ],
    "spec": "جيبة دنيم • مشجر • مطبوع • دنيم",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,510 لـ 2,488 جنيه — وفّرت 1,022 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-289410225",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/04/bf9e8cd885c50a1ef67b2e1a52ae80b7.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "جيبة Urban Printing 3D Printing Maxi Skirt — ستايلوي",
    "retailers": [
     {
@@ -32567,20 +32568,21 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2110,
-     "price_usd": 39.0,
+     "price": 1730,
+     "price_usd": 31.99,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/urban-printing-3d-printing-maxi-skirt-17169698?sku=SK84595FA29F"
+     "url": "https://www.stylewe.com/products/urban-printing-3d-printing-maxi-skirt-17169698?sku=SK84595FA29F",
+     "old_price": 2110
     }
    ],
    "spec": "جيبة • مطبوع • ماكسي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,110 لـ 1,730 جنيه — وفّرت 380 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -32588,7 +32590,7 @@
    "drop": false,
    "id": "stylewe-290231728",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/17/ab0e047c104e154d6aed1e26112c471b.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بلوزة Urban Plain Long Sleeve Asymmetrical Blouse — ستايلوي",
    "retailers": [
     {
@@ -32596,7 +32598,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2110,
      "price_usd": 39.0,
@@ -32617,7 +32619,7 @@
    "drop": false,
    "id": "stylewe-291118002",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/19/a06ffb44bcbbc8f1cdfeea171cc5d547.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "جيبة Medium Elasticity Casual Printing Abstract Geometry Maxi Skirt — ستايلوي",
    "retailers": [
     {
@@ -32625,7 +32627,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2110,
      "price_usd": 39.0,
