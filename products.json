@@ -31766,7 +31766,7 @@
    "drop": false,
    "id": "stylewe-291438642",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/21/7d0a7a71d0801d1a2ddf93365da37c93.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Elegant Ombre Printing Crew Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -31774,7 +31774,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2650,
      "price_usd": 49.0,
@@ -31792,10 +31792,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-289911672",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/03/ea9a97bc99b5e57c83276887c509cb1d.jpeg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Elegant Paisley Printing Mock Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -31803,10 +31803,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3732,
-     "price_usd": 69.0,
+     "old_price": 3732,
+     "price": 3029,
+     "price_usd": 55.99,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-paisley-printing-mock-neck-maxi-dress-17195784?sku=DR93B93BB00D"
@@ -31815,16 +31816,16 @@
    "spec": "فستان ماكسي • رقبة عالية • مطبوع • ماكسي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,732 لـ 3,029 جنيه — وفّرت 703 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-291326588",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/30/f243eb772f54dd4249a7b2b0058fcf75.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Urban Abstract Printing Crew Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -31832,10 +31833,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2650,
-     "price_usd": 49.0,
+     "old_price": 2650,
+     "price": 2120,
+     "price_usd": 39.2,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/urban-abstract-printing-crew-neck-maxi-dress-17276458?sku=DRBU64E6A9CF"
@@ -31844,16 +31846,16 @@
    "spec": "فستان ماكسي • رقبة دائرية • مطبوع • ماكسي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,650 لـ 2,120 جنيه — وفّرت 530 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-289662431",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/18/9a6a0feb58b34f1b4c9cb848a8c5cc39.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Elegant Random Print Crew Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -31861,10 +31863,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2650,
-     "price_usd": 49.0,
+     "old_price": 2650,
+     "price": 1622,
+     "price_usd": 29.99,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-random-print-crew-neck-maxi-dress-17182769?sku=DR8I6C0C6839"
@@ -31873,16 +31876,16 @@
    "spec": "فستان ماكسي • رقبة دائرية • مطبوع • ماكسي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,650 لـ 1,622 جنيه — وفّرت 1,028 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-286591311",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-02/02/4c4eee10f1e69338af09d8e06ec4e66d.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بنطلون جينز Urban Long Wide Leg Pants Loose H-Line Ripped Daily Trousers — ستايلوي",
    "retailers": [
     {
@@ -31890,10 +31893,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3191,
-     "price_usd": 59.0,
+     "old_price": 3191,
+     "price": 2713,
+     "price_usd": 50.15,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/daily-urban-denim-plain-wide-leg-jeans-17004221?sku=JE2R52874DC2"
@@ -31902,8 +31906,8 @@
    "spec": "بنطلون جينز • واسع من تحت • واسع",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,191 لـ 2,713 جنيه — وفّرت 478 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -31911,7 +31915,7 @@
    "drop": false,
    "id": "stylewe-291438378",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/09/9ac5941546d4269a212adbefd11ad86c.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Elegant Abstract Printing Crew Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -31919,7 +31923,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2650,
      "price_usd": 49.0,
