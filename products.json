@@ -38063,7 +38063,7 @@
    "drop": false,
    "id": "noracora-286530697",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-01/28/583e935abff7399f3716e252f200be56.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "قميص Shawl Collar Long Sleeve Polka Dots Split Joint Regular Micro-Elasticity Loose Tunic Shirt For Women — نوراكورا",
    "retailers": [
     {
@@ -38071,7 +38071,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 34.0,
@@ -38089,10 +38089,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "noracora-281720185",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-12/04/5d9227baf1c7a1449448a5866e78cfb6.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بلوزة Elegant Long Sleeve Floral Print Loose Comfy Blouse For Women — نوراكورا",
    "retailers": [
     {
@@ -38100,10 +38100,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2001,
-     "price_usd": 37.0,
+     "old_price": 2001,
+     "price": 1569,
+     "price_usd": 29.0,
      "stale": false,
      "store": "noracora",
      "url": "https://noracora.com/products/shawl-collar-long-sleeve-floral-regular-loose-blouse-for-women-16724925?sku=BL304820DB14"
@@ -38112,8 +38113,8 @@
    "spec": "بلوزة • أكمام طويلة • مشجر • مطبوع",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,001 لـ 1,569 جنيه — وفّرت 432 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -38128,12 +38129,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-random-print-asymmetrical-long-sleeve-comfy-casual-lace-maxi-dress-16350358%3Fsku%3DDR2J61F10722",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2110,
      "price_usd": 39.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-random-print-asymmetrical-long-sleeve-comfy-casual-lace-maxi-dress-16350358?sku=DR2J61F10722"
     }
@@ -38142,7 +38143,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,110 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -38157,12 +38158,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fshirt-collar-short-sleeve-color-block-open-front-regular-loose-blouse-for-women-16310260%3Fsku%3DBL5FFCEB0062",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2164,
      "price_usd": 40.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/shirt-collar-short-sleeve-color-block-open-front-regular-loose-blouse-for-women-16310260?sku=BL5FFCEB0062"
     }
@@ -38171,7 +38172,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,164 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -38186,12 +38187,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcrew-neck-short-sleeve-plain-embroidery-regular-loose-tunic-shirt-for-women-16310273%3Fsku%3DSH5G49DC041E",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2001,
      "price_usd": 37.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/crew-neck-short-sleeve-plain-embroidery-regular-loose-tunic-shirt-for-women-16310273?sku=SH5G49DC041E"
     }
@@ -38200,7 +38201,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,001 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -38215,12 +38216,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fshirt-collar-long-sleeve-abstract-regular-loose-blouse-for-women-16056085%3Fsku%3DBLAG339EE50C",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2326,
      "price_usd": 43.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/shirt-collar-long-sleeve-abstract-regular-loose-blouse-for-women-16056085?sku=BLAG339EE50C"
     }
@@ -38229,7 +38230,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,326 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
