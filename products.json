@@ -31586,10 +31586,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-288595463",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-05/19/07875cab39f3c6386cdc1b5d59ada949.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بلوزة Cotton And Linen Vacation Plain Bow Asymmetrical Blouse — ستايلوي",
    "retailers": [
     {
@@ -31597,10 +31597,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2650,
-     "price_usd": 49.0,
+     "old_price": 2650,
+     "price": 1893,
+     "price_usd": 34.99,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/cotton-and-linen-vacation-plain-bow-asymmetrical-blouse-17128745?sku=BL5J3383F980"
@@ -31609,8 +31610,8 @@
    "spec": "بلوزة • سادة • كتان • قطن",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,650 لـ 1,893 جنيه — وفّرت 757 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -31618,7 +31619,7 @@
    "drop": false,
    "id": "stylewe-290767196",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/29/973d1c2f16ebaab7e39da6c39d305729.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Elegant Painting Printing Crew Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -31626,7 +31627,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2650,
      "price_usd": 49.0,
@@ -31644,10 +31645,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-284178459",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-08/21/346cd7c84d9ba720b005e4f67356de50.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Elegant Tiger Printing Stand Collar Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -31655,10 +31656,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2650,
-     "price_usd": 49.0,
+     "old_price": 2650,
+     "price": 2163,
+     "price_usd": 39.99,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-tiger-printing-stand-collar-maxi-dress-16865072?sku=DR8LF252F828"
@@ -31667,16 +31669,16 @@
    "spec": "فستان ماكسي • بياقة • مطبوع • ماكسي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,650 لـ 2,163 جنيه — وفّرت 487 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-289146683",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/22/7b7df9435082ffb40623e7b291afffdf.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بلوزة Elegant Polka Dot Loose Long Sleeve  Blouse — ستايلوي",
    "retailers": [
     {
@@ -31684,10 +31686,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3516,
-     "price_usd": 65.0,
+     "old_price": 3516,
+     "price": 2163,
+     "price_usd": 39.99,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-polka-dots-printing-blouse-17157089?sku=BL7MCF277492"
@@ -31696,8 +31699,8 @@
    "spec": "بلوزة • أكمام طويلة • منقط • واسع",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,516 لـ 2,163 جنيه — وفّرت 1,353 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -31705,7 +31708,7 @@
    "drop": false,
    "id": "stylewe-288041840",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/29/50dd2839278639078a174240eb0bdb3a.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Casual Abstract Print H-Line Asymmetrical Maxi Dress With Belt — ستايلوي",
    "retailers": [
     {
@@ -31713,7 +31716,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -31734,7 +31737,7 @@
    "drop": false,
    "id": "stylewe-290625579",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/08/7ce7586639a25a76fc985752f37624a7.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Casual Plaid Printing V Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -31742,7 +31745,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
