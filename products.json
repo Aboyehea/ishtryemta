@@ -28787,17 +28787,17 @@
    "drop": false,
    "id": "fashion-starter-mens-pacemaker-sneaker-black-134714527",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/72/5417431/1.jpg?4120",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "كوتشي رجالي ستارتر بيس ميكر، أسود",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/3KzIMF5",
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
+     "last_checked": "2026-12-24",
+     "old_price": 2150,
      "price": 1881.25,
-     "read_at": "2026-12-19T20:13:44+02:00",
+     "read_at": "2026-12-24T05:46:43+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/starter-mens-pacemaker-sneaker-black-134714527.html"
@@ -28807,7 +28807,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "سعر جوميا هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+   "verdict_reason": "جوميا أرخص سعر حالي 1,881.25 جنيه. لسه مفيش سجل كفاية نحكم منه على السعر."
   },
   {
    "category": "shoes",
@@ -28815,7 +28815,7 @@
    "drop": false,
    "id": "fashion-mintra-mens-knit-lace-up-sneakers-134968382",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/28/3869431/1.jpg?5993",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "كوتشي رجالي مينترا محبوك، زيتي",
    "retailers": [
     {
@@ -28823,10 +28823,10 @@
      "affiliate_url": null,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
-     "price": 829,
-     "read_at": "2026-12-19T20:13:44+02:00",
+     "last_checked": "2026-12-24",
+     "old_price": 2153,
+     "price": 1076.99,
+     "read_at": "2026-12-24T05:46:43+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/mintra-mens-knit-lace-up-sneakers-134968382.html"
@@ -28844,7 +28844,7 @@
    "drop": false,
    "id": "fashion-generic-mk4-womens-casual-sport-sneakers-flat-lightweight-brea-135386363",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/36/3683531/1.jpg?2588",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "كوتشي حريمي MK4 فلات، أبيض وأسود",
    "retailers": [
     {
@@ -28852,10 +28852,10 @@
      "affiliate_url": null,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
+     "last_checked": "2026-12-24",
+     "old_price": 600,
      "price": 299,
-     "read_at": "2026-12-19T20:13:45+02:00",
+     "read_at": "2026-12-24T05:46:43+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-mk4-womens-casual-sport-sneakers-flat-lightweight-breathable-design-non-slip-rubber-sole-comfortable-daily-walking-shoes-whiteblack-135386363.html"
@@ -28873,7 +28873,7 @@
    "drop": false,
    "id": "fashion-generic-ab16-womens-sport-sneakers-comfortable-chunky-sole-cas-135187368",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/86/3781531/1.jpg?0988",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "كوتشي حريمي AB16 بنعل سميك، أسود",
    "retailers": [
     {
@@ -28881,10 +28881,10 @@
      "affiliate_url": null,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
+     "last_checked": "2026-12-24",
+     "old_price": 1000,
      "price": 430,
-     "read_at": "2026-12-19T20:13:45+02:00",
+     "read_at": "2026-12-24T05:46:43+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-ab16-womens-sport-sneakers-comfortable-chunky-sole-casual-shoes-for-daily-wear-walking-black-135187368.html"
@@ -28902,7 +28902,7 @@
    "drop": false,
    "id": "fashion-abova-womens-lightweight-knit-slip-on-walking-sneakers-whitebl-135444844",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/44/8444531/1.jpg?9683",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "كوتشي حريمي أبوفا سهل اللبس، أبيض وأزرق",
    "retailers": [
     {
@@ -28910,10 +28910,10 @@
      "affiliate_url": null,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
+     "last_checked": "2026-12-24",
+     "old_price": 839,
      "price": 369,
-     "read_at": "2026-12-19T20:13:46+02:00",
+     "read_at": "2026-12-24T05:46:43+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/abova-womens-lightweight-knit-slip-on-walking-sneakers-whiteblue-135444844.html"
@@ -28931,7 +28931,7 @@
    "drop": false,
    "id": "fashion-generic-mk17-womens-sport-sneakers-comfortable-chunky-sole-cas-135395136",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/63/1593531/1.jpg?5529",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "كوتشي حريمي MK17 بنعل سميك، أبيض وفوشيا",
    "retailers": [
     {
@@ -28939,10 +28939,10 @@
      "affiliate_url": null,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
+     "last_checked": "2026-12-24",
+     "old_price": 1200,
      "price": 599,
-     "read_at": "2026-12-19T20:13:45+02:00",
+     "read_at": "2026-12-24T05:46:43+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/generic-mk17-womens-sport-sneakers-comfortable-chunky-sole-casual-shoes-for-daily-wear-walking-whitefuchsia-135395136.html"
