@@ -25835,19 +25835,19 @@
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "honor-600-5g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z665506761C9B29FABD0FZ/45/_/1780572632/e75a4e20-4aed-4792-934e-79d95a582258.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "هونر 600 (5G) — 8 جيجا رام + 256 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/8dzrGER",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": 43099,
-     "price": 27799,
+     "last_checked": "2026-12-24",
+     "old_price": 34908,
+     "price": 29090,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/600-dual-sim-5g-8gb-256gb-black-honor-mpg3968090.html"
@@ -25855,7 +25855,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-black-middle-east-version/N70350080V/p/?o=a54aaf12ed05d36a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 31499,
      "price": 28424,
      "stale": false,
@@ -25867,24 +25867,24 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل سعر جوميا من 28,724 لـ 27,799 جنيه — أرخص سعر حالي متتبَّع، فاشتري دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 28,424 جنيه"
   },
   {
    "category": "phones",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "honor-600-5g-12gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZA5B9385B4CBA1261FA17Z/45/_/1780572382/5f40f9e3-bf5f-4d39-934d-c65b8d9ddc67.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "هونر 600 (5G) — 12 جيجا رام + 256 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/p5V0VGt",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": 36000,
-     "price": 35300,
+     "last_checked": "2026-12-24",
+     "old_price": 41742,
+     "price": 34785,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/600-dual-sim-5g-12gb-256gb-black-honor-mpg3967389.html"
@@ -25892,9 +25892,9 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/600-5g-dual-sim-12gb-ram-256gb-black-middle-east-version/N70350070V/p/?o=bab31cbf9f33fffe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
-     "price": 34244.8,
+     "price": 33700,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-12gb-ram-256gb-black-middle-east-version/N70350070V/p/?o=bab31cbf9f33fffe"
@@ -25904,7 +25904,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 34,244.8 جنيه"
+   "verdict_reason": "نزل من 34,244.8 لـ 33,700 جنيه على نون — وفّرت 544.8 جنيه"
   },
   {
    "category": "phones",
@@ -25912,15 +25912,15 @@
    "drop": false,
    "id": "huawei-nova-16s-pro-12gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z8344DBC1F01BF6674EA6Z/45/_/1790775531/ad3253d1-9df0-44ca-a394-0c04b533cb64.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "هواوي نوفا 16s برو — 12 جيجا رام + 256 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/LHQHBNL",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": 45149,
+     "last_checked": "2026-12-24",
+     "old_price": 60699,
      "price": 42999,
      "stale": false,
      "store": "jumia",
@@ -25929,7 +25929,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/nova-16s-pro-dual-sim-smartphone-black-12gb-ram-256gb-middle-east-version/N70652283V/p/?o=f6bb74ce8e4219ce&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 60699,
      "price": 42999,
      "stale": false,
@@ -25941,22 +25941,22 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي متتبَّع 42,999 جنيه — أقل من سعره المشطوب 45,149 جنيه، فاشتري دلوقتي."
+   "verdict_reason": "جوميا أرخص سعر حالي 42,999 جنيه"
   },
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "oppo-reno-15-5g-12gb-512gb-aurora-white",
    "image": "https://f.nooncdn.com/p/pzsku/ZF0F73B28955175B7A653Z/45/_/1780306619/976e246a-dcee-4137-bb13-46e8d7371212.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "أوبو رينو 15 (5G) — 12 جيجا رام + 512 جيجا — أبيض أورورا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/H3l670j",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 42999,
      "price": 39999,
      "stale": false,
@@ -25966,9 +25966,9 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/reno-15-dual-sim-aurora-white-12gb-ram-512gb-5g-middle-east-version/N70275517V/p/?o=d84d363a20d3b19d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
-     "price": 39403.5,
+     "price": 39415.75,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/reno-15-dual-sim-aurora-white-12gb-ram-512gb-5g-middle-east-version/N70275517V/p/?o=d84d363a20d3b19d"
@@ -25978,7 +25978,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل سعر نون من 39,412.75 لـ 39,403.5 جنيه — أرخص سعر حالي متتبَّع، فاشتري دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 39,415.75 جنيه"
   },
   {
    "category": "phones",
@@ -25986,14 +25986,14 @@
    "drop": false,
    "id": "oppo-reno-15f-5g-12gb-256gb-twilight-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z9DA94A3E2C259BA9695DZ/45/_/1780306535/d71ff90b-26eb-4012-864c-a8636eb64256.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "أوبو رينو 15F (5G) — 12 جيجا رام + 256 جيجا — أزرق توايلايت",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/Gtko4P3",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 35999,
      "price": 33999,
      "stale": false,
@@ -26003,7 +26003,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/reno-15f-dual-sim-twilight-blue-12gb-ram-256gb-5g-middle-east-version/N70277519V/p/?o=ef5b315c6db86e5d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 29030,
      "stale": false,
@@ -26020,18 +26020,18 @@
   {
    "category": "phones",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "honor-play20a-4g-4gb-64gb-midnight-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z406371D371CE6740A281Z/45/_/1787571566/aa57ae3c-0ab7-43cd-98dc-5301d86e645f.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "هونر Play20A (4G) — 4 جيجا رام + 64 جيجا — أسود منتصف الليل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/Ah3NLgq",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 9150,
-     "price": 7645,
+     "price": 7555,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/honor-play20a-dual-sim-64gb4gb-4g-mobile-phone-midnight-black-135104006.html"
@@ -26039,7 +26039,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/play-20a-dual-sim-4g-midnight-black-4gb-ram-64gb-middle-east-version/N70407561V/p/?o=c9ca039632eb9e2d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 10499,
      "price": 7833,
      "stale": false,
@@ -26051,7 +26051,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 7,645 جنيه"
+   "verdict_reason": "نزل من 7,645 لـ 7,555 جنيه على جوميا — وفّرت 90 جنيه"
   },
   {
    "category": "phones",

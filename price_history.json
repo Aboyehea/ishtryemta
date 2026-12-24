@@ -10624,6 +10624,11 @@
   {
    "date": "2026-12-19",
    "lowest": 34244.8
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 33700,
+   "store": "noon"
   }
  ],
  "honor-600-5g-12gb-256gb-white": [
@@ -10700,6 +10705,11 @@
   {
    "date": "2026-12-19",
    "lowest": 27799
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 28424,
+   "store": "noon"
   }
  ],
  "honor-600-5g-8gb-256gb-golden-white": [
@@ -11166,6 +11176,11 @@
   {
    "date": "2026-12-22",
    "lowest": 7645,
+   "store": "jumia"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 7555,
    "store": "jumia"
   }
  ],
@@ -20074,6 +20089,11 @@
   {
    "date": "2026-12-19",
    "lowest": 39403.5
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 39415.75,
+   "store": "noon"
   }
  ],
  "oppo-reno-15f-5g-12gb-256gb-twilight-blue": [
