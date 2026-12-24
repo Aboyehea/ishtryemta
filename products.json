@@ -27069,14 +27069,14 @@
    "drop": false,
    "id": "fashion-lc-waikiki-standard-fit-mens-puffer-coat-135470688",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/88/6074531/1.jpg?1616",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "جاكيت بامب رجالي إل سي وايكيكي، رمادي",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/GAYX8YO",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 5949,
      "price": 4879,
      "read_at": "2026-12-19T20:13:44+02:00",
@@ -27097,7 +27097,7 @@
    "drop": false,
    "id": "fashion-defacto-regular-fit-puffer-jacket-135049529",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/92/5940531/1.jpg?3842",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "جاكيت بامب رجالي ديفاكتو، كحلي",
    "retailers": [
     {
@@ -27109,7 +27109,7 @@
      "old_price": null,
      "price": 2549,
      "read_at": "2026-12-19T20:13:44+02:00",
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/defacto-regular-fit-puffer-jacket-135049529.html"
     }
@@ -27118,7 +27118,7 @@
    "stores_priced": 0,
    "stores_tracked": 0,
    "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 2,549 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-men",
@@ -27126,7 +27126,7 @@
    "drop": false,
    "id": "fashion-abova-mens-winter-puffer-jacket-with-flap-pockets-frontback-pr-135487165",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/56/1784531/1.jpg?6623",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "جاكيت بامب رجالي أبوفا مطبوع، أسود",
    "retailers": [
     {
@@ -27134,7 +27134,8 @@
      "affiliate_url": null,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
+     "old_price": null,
      "price": 749,
      "read_at": "2026-12-19T20:13:44+02:00",
      "stale": false,
@@ -27154,7 +27155,7 @@
    "drop": false,
    "id": "fashion-alnasser-men-fleece-hoodie-kangaroo-pocket-135309719",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/91/7903531/1.jpg?4573",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "هودي رجالي النصر فليس، رمادي",
    "retailers": [
     {
@@ -27162,7 +27163,8 @@
      "affiliate_url": "https://jmia.io/eKbcMqI",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
+     "old_price": null,
      "price": 995,
      "read_at": "2026-12-19T20:13:44+02:00",
      "stale": false,
@@ -27182,7 +27184,7 @@
    "drop": false,
    "id": "fashion-alnasser-men-full-zip-hoodie-135309684",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/48/6903531/1.jpg?4570",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "هودي رجالي النصر بسوستة، زيتي غامق",
    "retailers": [
     {
@@ -27190,7 +27192,8 @@
      "affiliate_url": "https://jmia.io/sIG7gm8",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
+     "old_price": null,
      "price": 945,
      "read_at": "2026-12-19T20:13:44+02:00",
      "stale": false,
@@ -27202,7 +27205,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "السعر من جوميا 945 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 945 جنيه"
   },
   {
    "category": "fashion-men",
@@ -27210,7 +27213,7 @@
    "drop": false,
    "id": "fashion-alnasser-men-printed-hoodie-kangaroo-pocket-135308957",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/75/9803531/1.jpg?4510",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "هودي رجالي النصر مطبوع، كحلي",
    "retailers": [
     {
@@ -27218,7 +27221,8 @@
      "affiliate_url": null,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
+     "old_price": null,
      "price": 945,
      "read_at": "2026-12-19T20:13:44+02:00",
      "stale": false,
