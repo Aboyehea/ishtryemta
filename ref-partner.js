@@ -11,11 +11,16 @@
    Rules (firm):
    - Slug = lowercase latin letters/digits/dash only, 1-30 chars. Anything
      else is rejected silently: no DOM injection, no storage, no tagging.
-   - Two outbound families are tagged, and only on click (delegated, because
-     the grid renders after load):
-       noon  href carries utm_medium=AFF5ba6fa48ec76  -> utm_content=ref-<slug>
-       jumia href on jmia.io or jumia.com.eg          -> utm_content=ref-<slug>
-     Every other link is NEVER modified.
+   - Tracked outbound families only, on click (delegated, because the grid
+     renders after load): Jumia (jmia.io/jumia.com.eg), Admitad fashion
+     (qwpeg.com/rzekl.com/codeaven.com), Amazon.eg tagged links.
+     Noon is reference-only since 2026-12-22: never tagged, never counted
+     as a buy click. Every other link is NEVER modified.
+   - محكمة الأسعار (2026-12-24): every buy click also beacons the page,
+     product id, store, tracked destination and campaign to the partners
+     worker, which stamps it with the exact Africa/Cairo time so a later
+     JForce/Admitad sale can be matched to this click. No IP, no customer
+     data — slug, time, product, destination only.
    - Every tagged click also fires the GA4 event ref_outbound with the ref,
      the store, the product id and the page path, whether or not the store
      keeps our parameter.
@@ -29,8 +34,13 @@
   var API = "https://ishtryemta-partners.ishtryemta.workers.dev";
   var TTL_MS = 30 * 24 * 60 * 60 * 1000; /* 30 days */
   var SLUG_RE = /^[a-z0-9-]{1,30}$/;
-  var NOON_MARK = "utm_medium=AFF5ba6fa48ec76";
-  var JUMIA_HOSTS = ["jmia.io", "www.jumia.com.eg", "jumia.com.eg"];
+  var STORE_HOSTS = {
+    "jmia.io": "jumia", "www.jumia.com.eg": "jumia", "jumia.com.eg": "jumia",
+    "eg.jumia.is": "jumia",
+    "qwpeg.com": "noracora", "rzekl.com": "justfashionnow",
+    "codeaven.com": "stylewe",
+    "www.amazon.eg": "amazon", "amazon.eg": "amazon"
+  };
 
   function validSlug(s) {
     return typeof s === "string" && SLUG_RE.test(s);
@@ -91,10 +101,20 @@
 
   /* Count the visit / the store click for the partner's own dashboard.
      Fire-and-forget: a blocked beacon must never affect the page. */
-  function hit(type) {
+  function hit(type, extra) {
     try {
       var u = API + "/p/hit?ref=" + encodeURIComponent(ref) + "&t=" + type +
-        "&v=" + encodeURIComponent(visitorId());
+        "&v=" + encodeURIComponent(visitorId()) +
+        "&pg=" + encodeURIComponent(window.location.pathname);
+      try {
+        var camp = new URLSearchParams(window.location.search).get("utm_campaign");
+        if (camp) u += "&camp=" + encodeURIComponent(camp.slice(0, 80));
+      } catch (e) {}
+      if (extra) {
+        if (extra.product) u += "&pid=" + encodeURIComponent(String(extra.product).slice(0, 200));
+        if (extra.store) u += "&store=" + encodeURIComponent(extra.store);
+        if (extra.dest) u += "&dest=" + encodeURIComponent(String(extra.dest).slice(0, 600));
+      }
       if (navigator.sendBeacon) {
         navigator.sendBeacon(u);
       } else {
@@ -118,10 +138,9 @@
   function storeOf(a) {
     var href = a && a.href;
     if (!href) return null;
-    if (href.indexOf(NOON_MARK) !== -1) return "noon";
     try {
       var u = new URL(href);
-      if (JUMIA_HOSTS.indexOf(u.hostname) !== -1) return "jumia";
+      if (STORE_HOSTS[u.hostname]) return STORE_HOSTS[u.hostname];
     } catch (e) {
       /* malformed href — not ours */
     }
@@ -162,13 +181,17 @@
     } catch (e) {
       /* malformed href — leave the link untouched */
     }
-    hit("c");
+    var product = (a.closest("[data-pid]") && a.closest("[data-pid]").getAttribute("data-pid")) || "";
+    if (!product) {
+      var pm = window.location.pathname.match(/\/products\/([^/.]+)\.html/);
+      if (pm) product = pm[1];
+    }
+    hit("c", { product: product, store: store, dest: a.href });
     fire("ref_outbound", {
       ref: ref,
       store: store,
       page: window.location.pathname,
-      /* the product page or card this click came from, when we can name it */
-      product: (a.closest("[data-pid]") && a.closest("[data-pid]").getAttribute("data-pid")) || ""
+      product: product
     });
   }, false);
 })();
