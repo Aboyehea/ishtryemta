@@ -1567,12 +1567,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/justfashionnow-281388195-vs-stylewe-282058549.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/compare/justfashionnow-281388195-vs-stylewe-286762554.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -1603,6 +1597,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/compare/stylewe-272387343-vs-justfashionnow-281388195.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/compare/stylewe-272387343-vs-stylewe-270075463.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -1615,13 +1615,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/stylewe-282058549-vs-stylewe-283442575.html</loc>
+    <loc>https://ishtryemta.com/compare/stylewe-287822685-vs-stylewe-282963676.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/stylewe-287822685-vs-stylewe-282963676.html</loc>
+    <loc>https://ishtryemta.com/compare/stylewe-287822685-vs-stylewe-283442575.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -8377,14 +8377,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-laptops.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-fashion-women.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-fashion-women.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-laptops.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
