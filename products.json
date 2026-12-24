@@ -39978,7 +39978,7 @@
    "drop": false,
    "id": "noracora-282561419",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/28/1c1e37fad3e9b30b532141c92b206319.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "حذاء Vintage Color Block Hook And Loop Flat Heel Slide Sandals — نوراكورا",
    "retailers": [
     {
@@ -39986,7 +39986,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1190,
      "price_usd": 22.0,
@@ -40014,12 +40014,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fethnic-pattern-punched-hollow-velcro-vintage-sandals-13477023%3Fsku%3DSA5779BE3489",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1460,
      "price_usd": 27.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/ethnic-pattern-punched-hollow-velcro-vintage-sandals-13477023?sku=SA5779BE3489"
     }
@@ -40028,7 +40028,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,460 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -40036,7 +40036,7 @@
    "drop": false,
    "id": "noracora-286384132",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-01/16/5816b41ee28e2e1ea4498da6b2fe8c54.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "صندل Vintage Plain Slip On Block Heel Wedge Sandals — نوراكورا",
    "retailers": [
     {
@@ -40044,7 +40044,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1352,
      "price_usd": 25.0,
@@ -40065,7 +40065,7 @@
    "drop": false,
    "id": "noracora-282192565",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/06/7de3f5e192d31569ae917c30b3267cef.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "شبشب Vintage Color Block Breathable Slip On High Heel Slide Sandals Metal — نوراكورا",
    "retailers": [
     {
@@ -40073,7 +40073,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1190,
      "price_usd": 22.0,
@@ -40094,7 +40094,7 @@
    "drop": false,
    "id": "noracora-287758972",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-07/04/37a38c55b6a7afa47fd26f89a6abdada.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "شبشب Casual Contrast Stitching Slip On Block Heel Wedge Sandals — نوراكورا",
    "retailers": [
     {
@@ -40102,7 +40102,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1406,
      "price_usd": 26.0,
@@ -40123,7 +40123,7 @@
    "drop": false,
    "id": "noracora-282294232",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/25/9d0ccdb8edf48ab42f3ad9e403d7a2d1.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "صندل Large Size Women's Toe Sandals Summer New European And American Women's Beach Sandals Rhinestone Flower Flat Slippers — نوراكورا",
    "retailers": [
     {
@@ -40131,7 +40131,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1352,
      "price_usd": 25.0,
