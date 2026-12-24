@@ -24990,6 +24990,11 @@
    "date": "2026-12-22",
    "lowest": 13869,
    "store": "jumia"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 13999,
+   "store": "noon"
   }
  ],
  "samsung-galaxy-a18-4g-6gb-128gb-light-blue": [
@@ -32020,6 +32025,11 @@
   {
    "date": "2026-12-22",
    "lowest": 17650,
+   "store": "noon"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 17645,
    "store": "noon"
   }
  ],
