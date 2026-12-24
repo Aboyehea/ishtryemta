@@ -27927,17 +27927,17 @@
    "drop": false,
    "id": "fashion-lc-waikiki-hooded-womens-puffer-coat-135533019",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/91/0335531/1.jpg?7975",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "بالطو بامب حريمي إل سي وايكيكي بكابيشو، أسود",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/fSnRe4N",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 3599,
-     "read_at": "2026-12-19T20:13:45+02:00",
+     "read_at": "2026-12-24T05:04:45+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lc-waikiki-hooded-womens-puffer-coat-135533019.html"
@@ -27947,7 +27947,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "سعر جوميا هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+   "verdict_reason": "جوميا أرخص سعر حالي 3,599 جنيه"
   },
   {
    "category": "fashion-women",
@@ -27961,12 +27961,12 @@
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/Xdpgtdr",
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-19",
      "old_price": null,
      "price": 3059,
      "read_at": "2026-12-19T20:13:45+02:00",
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lc-waikiki-fur-hooded-womens-puffer-coat-135474249.html"
     }
@@ -27975,7 +27975,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "سعر جوميا هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+   "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 3,059 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -27990,12 +27990,12 @@
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": null,
      "deep_link_todo": true,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-19",
      "old_price": null,
      "price": 550,
      "read_at": "2026-12-19T20:13:45+02:00",
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/generic-womens-high-waist-puffer-jacket-black-one-size-135498223.html"
     }
@@ -28004,7 +28004,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "السعر من جوميا، لسه من غير لينك متتبّع"
+   "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 550 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -28012,7 +28012,7 @@
    "drop": false,
    "id": "fashion-generic-womens-ribbed-knit-pullover-with-front-zipper-and-brow-135507877",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/77/8705531/1.jpg?2674",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "بلوفر حريمي تريكو مضلع بسوستة، بني",
    "retailers": [
     {
@@ -28020,10 +28020,10 @@
      "affiliate_url": null,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
+     "last_checked": "2026-12-24",
+     "old_price": 1225,
      "price": 787.5,
-     "read_at": "2026-12-19T20:13:45+02:00",
+     "read_at": "2026-12-24T05:04:45+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/generic-womens-ribbed-knit-pullover-with-front-zipper-and-brown-hood-135507877.html"
@@ -28041,17 +28041,17 @@
    "drop": false,
    "id": "fashion-lc-waikiki-hooded-womens-knitwear-cardigan-135529756",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/65/7925531/1.jpg?7303",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "كارديجان تريكو حريمي إل سي وايكيكي بكابيشو، بيج فاتح",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/hTQHICk",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 2399,
-     "read_at": "2026-12-19T20:13:45+02:00",
+     "read_at": "2026-12-24T05:04:45+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/lc-waikiki-hooded-womens-knitwear-cardigan-135529756.html"
@@ -28061,7 +28061,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "سعر جوميا هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+   "verdict_reason": "جوميا أرخص سعر حالي 2,399 جنيه"
   },
   {
    "category": "fashion-women",
@@ -28069,7 +28069,7 @@
    "drop": false,
    "id": "fashion-defeet-womens-plush-wearable-blanket-hoodie-long-sherpa-fleece-135580795",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/59/7085531/1.jpg?4826",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "هودي بطانية حريمي ديفيت Defeet، أوف وايت",
    "retailers": [
     {
@@ -28077,10 +28077,10 @@
      "affiliate_url": null,
      "deep_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
+     "last_checked": "2026-12-24",
+     "old_price": 1500,
      "price": 699,
-     "read_at": "2026-12-19T20:13:45+02:00",
+     "read_at": "2026-12-24T05:04:45+02:00",
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/defeet-womens-plush-wearable-blanket-hoodie-long-sherpa-fleece-hoodie-with-hood-and-front-pocket-off-white-135580795.html"
