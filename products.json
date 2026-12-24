@@ -30157,19 +30157,19 @@
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "xiaomi-redmi-a7-4g-3gb-64gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z8FB1207C853365196AE1Z/45/_/1785071903/4dfc090f-1a07-42e6-b2d1-61c7aeb25079.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "شاومي ريدمي A7 (4G) — 3 جيجا رام + 64 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/wq9mXMb",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 9900,
-     "price": 7580,
+     "price": 8399,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/xiaomi-redmi-a7-3g-ram-64g-rom-4g-6.8-inch-mobile-phone-black-134804648.html"
@@ -30178,8 +30178,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-a7-dual-sim-black-3gb-ram-64gb-4g-middle-east-version/N70399962V/p/?o=c2cc3eea3ebcf4bf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-20",
-     "price": 7637.7,
+     "last_checked": "2026-12-24",
+     "price": 7742.45,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-a7-dual-sim-black-3gb-ram-64gb-4g-middle-east-version/N70399962V/p/?o=c2cc3eea3ebcf4bf"
@@ -30189,7 +30189,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 7,637.7 لـ 7,580 — وفّرت 57.7 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 7,742.45 جنيه (باقي قطعة واحدة) وجوميا بـ 8,399 جنيه (مشطوب 9,900)، فاشتري دلوقتي قبل ما تخلص."
   },
   {
    "category": "phones",
@@ -30197,14 +30197,14 @@
    "drop": false,
    "id": "xiaomi-redmi-a7-pro-4g-4gb-128gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZDFCF911EDE8B82D1CACBZ/45/_/1780466789/41eb63b7-ba8d-4021-90fc-29652093a988.jpg?width=800",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-24",
    "name": "شاومي ريدمي A7 برو (4G) — 4 جيجا رام + 128 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/Pvmz9vG",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-20",
+     "last_checked": "2026-12-24",
      "old_price": 10999,
      "price": 9145,
      "stale": false,
@@ -30215,7 +30215,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-a7-pro-dual-sim-black-4gb-ram-128gb-4g-middle-east-version/N70371745V/p/?o=fd07d0e5a3bc5b0e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-20",
+     "last_checked": "2026-12-24",
      "price": 9200,
      "stale": false,
      "store": "noon",
@@ -30231,10 +30231,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-291326488",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/02/1298dea3f45913473ab2a57372d9299c.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي مخطط برقبة دائرية — ستايلوي",
    "retailers": [
     {
@@ -30242,10 +30242,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 4814,
-     "price_usd": 89.0,
+     "old_price": 4814,
+     "price": 3851,
+     "price_usd": 71.2,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-striped-crew-neck-maxi-dress-17276438?sku=DRC215F2D49E"
@@ -30254,16 +30255,16 @@
    "spec": "فستان طويل مخطط • قماش خفيف • مقاسات من المتجر",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 4,814 لـ 3,851 جنيه — وفّرت 963 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-291326340",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/02/62559744637190cf740ea43582ff002c.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بليزر نسائي بطبعات هندسية وياقة لابيل — ستايلوي",
    "retailers": [
     {
@@ -30271,10 +30272,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 5355,
-     "price_usd": 99.0,
+     "old_price": 5355,
+     "price": 4284,
+     "price_usd": 79.2,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/urban-printing-geometric-lapel-collar-blazer-17276412?sku=BLC28528520F"
@@ -30283,16 +30285,16 @@
    "spec": "بليزر بقصة مستقيمة • طبعات هندسية • ياقة لابيل",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 5,355 لـ 4,284 جنيه — وفّرت 1,071 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-291326924",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/02/f1bb1df6cc92b04b040d05558c74904b.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي سادة بياقة واقفة — ستايلوي",
    "retailers": [
     {
@@ -30300,10 +30302,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3732,
-     "price_usd": 69.0,
+     "old_price": 3732,
+     "price": 2986,
+     "price_usd": 55.2,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-plain-split-joint-stand-collar-midi-dress-17276529?sku=DRC26256FBDD"
@@ -30312,8 +30315,8 @@
    "spec": "فستان ميدي • ياقة واقفة • قصة مستقيمة",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,732 لـ 2,986 جنيه — وفّرت 746 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -30321,7 +30324,7 @@
    "drop": false,
    "id": "justfashionnow-291565806",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/21/e2ec6b91e784f65fa991edf51103a5b8.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "سويت شيرت شتوي نسائي بطبعات قطط وأكمام طويلة — جست فاشون ناو",
    "retailers": [
     {
@@ -30329,7 +30332,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1893,
      "price_usd": 34.99,
