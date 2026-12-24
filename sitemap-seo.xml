@@ -1999,12 +1999,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/fashion-alnasser-graphic-crew-neck-vs-noon-men-9417fz.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/compare/fashion-alnasser-men-full-zip-hoodie-vs-fashion-alnasser-men-fleece-hoodie.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -2036,12 +2030,6 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/fashion-defacto-baggy-fit-regular-waist-vs-fashion-lc-waikiki-779-regular-fit-mens.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/fashion-defacto-man-denim-trousers-vs-fashion-clover-mens-winter-fleece-lined.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2149,6 +2137,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/compare/noon-men-9417fz-vs-fashion-activ-loose-fit-cotton-slip-on.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/compare/noon-men-979b4z-vs-noon-men-0376ez.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -2174,6 +2168,12 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/noon-men-ccd17z-vs-noon-men-b956dz.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/noon-men-dad9fz-vs-fashion-clover-mens-winter-fleece-lined.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -8485,14 +8485,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-audio.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-audio.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -8563,14 +8563,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-sports.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-watches.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-watches.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-sports.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
