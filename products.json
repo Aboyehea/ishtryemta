@@ -36843,7 +36843,7 @@
    "drop": false,
    "id": "justfashionnow-282126407",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/30/a622104f8ff75a713dc33caba11f24f7.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "صندل Retro Baotou Sandals For Women Summer New Hole Shoes Thick Bottom Round Toe Wedge Heel Octopus Sandals — جست فاشون ناو",
    "retailers": [
     {
@@ -36851,7 +36851,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1298,
      "price_usd": 23.99,
@@ -36872,7 +36872,7 @@
    "drop": false,
    "id": "justfashionnow-282385689",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/22/735f8197343fb59dfb70a4ca3a59f330.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "صندل Fabric Casual Plain Summer Slide Sandals — جست فاشون ناو",
    "retailers": [
     {
@@ -36880,7 +36880,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1514,
      "price_usd": 27.99,
@@ -36908,12 +36908,12 @@
      "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fsummer-geometric-ethnic-gladiator-sandals-16741746%3Fsku%3DGL4GAA18645A",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1622,
      "price_usd": 29.99,
-     "stale": false,
+     "stale": true,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/summer-geometric-ethnic-gladiator-sandals-16741746?sku=GL4GAA18645A"
     }
@@ -36922,7 +36922,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من جست فاشون ناو حاليًا، وآخر سعر ظهر 1,622 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "bags",
@@ -36930,7 +36930,7 @@
    "drop": false,
    "id": "justfashionnow-281388195",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-06/27/96f60057b60ffd411bcfb2ba31d53dec.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "شنطة Large Capacity Color Block Crocodile Embossed Tote Bag Commuting Crossbody Bag — جست فاشون ناو",
    "retailers": [
     {
@@ -36938,7 +36938,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2271,
      "price_usd": 41.99,
@@ -36966,12 +36966,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fshirt-collar-long-sleeve-plain-buttoned-regular-loose-tunic-blouse-for-women-16147285%3Fsku%3DBL2RCF287D50",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2380,
      "price_usd": 44.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/shirt-collar-long-sleeve-plain-buttoned-regular-loose-tunic-blouse-for-women-16147285?sku=BL2RCF287D50"
     }
@@ -36980,7 +36980,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,380 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -36988,7 +36988,7 @@
    "drop": false,
    "id": "noracora-285980360",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-12/16/d902f1111f778a5ebb542123462391e1.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بلوزة Womens 3/4 Sleeve Tops Cotton Linen Shirts V Neck Lace Casual Loose Fit Blouses Boho Fashion — نوراكورا",
    "retailers": [
     {
@@ -36996,7 +36996,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1677,
      "price_usd": 31.0,
