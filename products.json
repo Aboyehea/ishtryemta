@@ -30361,7 +30361,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 33.99,
@@ -30379,7 +30379,7 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "noracora-290280469",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/29/75beabd712fd3cdd0a895bf8e18f2db8.png",
    "last_checked": "2026-12-21",
@@ -30390,10 +30390,10 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 1460,
-     "price_usd": 27.0,
+     "price": 1406,
+     "price_usd": 26.0,
      "stale": false,
      "store": "noracora",
      "url": "https://noracora.com/products/casual-plain-short-sleeve-t-shirt-17206636?sku=T-9H42582418"
@@ -30402,8 +30402,8 @@
    "spec": "تيشيرت • حبكة وافل • أكمام قصيرة",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,460 لـ 1,406 جنيه — وفّرت 54 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -30419,7 +30419,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2542,
      "price_usd": 47.0,
@@ -30448,7 +30448,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 34.0,
@@ -30466,7 +30466,7 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-279699234",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/prod/images/2024-11-27/ffbfa53f904145478f24457cf7d5926c.jpg",
    "last_checked": "2026-12-21",
@@ -30477,25 +30477,26 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2921,
-     "price_usd": 54.0,
+     "price": 2483,
+     "price_usd": 45.9,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/regular-sleeve-elegant-loose-stand-collar-long-sleeve-floral-mini-dress-16576500?sku=DRAUD74B8616"
+     "url": "https://www.stylewe.com/products/regular-sleeve-elegant-loose-stand-collar-long-sleeve-floral-mini-dress-16576500?sku=DRAUD74B8616",
+     "old_price": 2921
     }
    ],
    "spec": "فستان ميدي • أكمام طويلة • بياقة • مشجر",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,921 لـ 2,483 جنيه — وفّرت 438 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-288568957",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-06/16/3be0855ee696846bbde540bda1252210.png",
    "last_checked": "2026-12-21",
@@ -30506,20 +30507,21 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3732,
-     "price_usd": 69.0,
+     "price": 3172,
+     "price_usd": 58.65,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/urban-3d-printing-shirt-collar-maxi-dress-17127651?sku=SH6G7E6FC5CC"
+     "url": "https://www.stylewe.com/products/urban-3d-printing-shirt-collar-maxi-dress-17127651?sku=SH6G7E6FC5CC",
+     "old_price": 3732
     }
    ],
    "spec": "فستان ماكسي • أكمام نصف • مطبوع • بجيب",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,732 لـ 3,172 جنيه — وفّرت 560 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
