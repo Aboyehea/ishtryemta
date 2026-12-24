@@ -24936,13 +24936,13 @@
    "drop": false,
    "id": "xiaomi-redmi-note-15-pro-5g-12gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZCD840048FC768108C0ECZ/45/_/1780467361/f4a0c4f8-d34c-4d4f-83bf-e16c90ac69b7.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "name": "شاومي ريدمي نوت 15 برو (5G) — 12 جيجا رام + 256 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/f0RfRqu",
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 26000,
      "price": 24500,
      "stale": false,
@@ -24953,7 +24953,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-pro-dual-sim-black-12gb-ram-256-5g-middle-east-version/N70286285V/p/?o=e03417c77ac8ebcc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 25100,
      "stale": false,
@@ -24973,14 +24973,14 @@
    "drop": false,
    "id": "samsung-galaxy-s25-fe-5g-8gb-512gb-navy",
    "image": "https://f.nooncdn.com/p/pzsku/Z15C5747E151FF8C5A391Z/45/_/1772091323/a3013754-8dc2-453b-92c0-fb439b904a2a.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "سامسونج جالاكسي S25 FE (5G) — 8 جيجا رام + 512 جيجا — كحلي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/7yuoYK4",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 50090,
      "price": 43118,
      "stale": false,
@@ -24991,9 +24991,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-s25-fe-dual-sim-navy-8gb-512gb-5g-middle-east-version/N70208798V/p/?o=ee3b4fa2bec0de4a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 49999,
-     "price": 46647,
+     "price": 46549,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-s25-fe-dual-sim-navy-8gb-512gb-5g-middle-east-version/N70208798V/p/?o=ee3b4fa2bec0de4a"
@@ -25007,30 +25007,29 @@
   },
   {
    "category": "phones",
-   "compare": false,
+   "compare": true,
    "drop": true,
    "id": "samsung-galaxy-a27-5g-6gb-128gb-light-pink",
    "image": "https://f.nooncdn.com/p/pzsku/Z452E01EDEA0DA8095D23Z/45/_/1781872536/2e7fad01-78e7-418c-b1f1-4a07c92fadd6.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "سامسونج جالاكسي A27 (5G) — 6 جيجا رام + 128 جيجا — وردي فاتح",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/5VTUyg0",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-17",
-     "old_price": 19358.4,
-     "price": 16300,
+     "last_checked": "2026-12-24",
+     "old_price": 19765.2,
+     "price": 16471,
      "stale": false,
      "store": "jumia",
-     "unavailable": true,
      "url": "https://www.jumia.com.eg/ar/samsung-galaxy-a27-dual-sim-5g-6gb-128gb-light-pink-135241131.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-light-pink-6gb-ram-128gb-middle-east-version/N70379498V/p/?o=ebebea38bd86428b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 17000,
      "stale": false,
@@ -25039,10 +25038,10 @@
     }
    ],
    "spec": "شاشة 6.7 بوصة Super AMOLED 120Hz • معالج Snapdragon 6 Gen 3 • كاميرا 50+5+2 ميجابكسل OIS • بطارية 5000 مللي أمبير شحن 25 وات • مقاومة IP64 • أندرويد 16",
-   "stores_priced": 1,
-   "stores_tracked": 1,
+   "stores_priced": 2,
+   "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 18,000 لـ 17,000 جنيه على نون — وفّرت 1,000 جنيه"
+   "verdict_reason": "نزل من 17,000 لـ 16,471 جنيه على جوميا — وفّرت 529 جنيه"
   },
   {
    "category": "phones",
@@ -25050,14 +25049,14 @@
    "drop": true,
    "id": "samsung-galaxy-a37-5g-8gb-256gb-awesome-lavender",
    "image": "https://f.nooncdn.com/p/pzsku/Z89A4C3A189280E9AA743Z/45/_/1775549733/5a385560-07c5-4707-a4f9-c56053308f97.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "سامسونج جالاكسي A37 (5G) — 8 جيجا رام + 256 جيجا — لافندر",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/YvXnisW",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 29076,
      "price": 24230,
      "stale": false,
@@ -25068,7 +25067,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a37-dual-sim-awesome-lavender-8gb-ram-256gb-5g-middle-east-version/N70320355V/p/?o=b62bbd1de188562e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
      "price": 24900,
      "stale": false,
@@ -25085,19 +25084,19 @@
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "xiaomi-redmi-17-5g-4gb-256gb-deep-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z3C21E08BF994AC0AD21CZ/45/_/1789654810/4df0a136-0fc8-4134-9c00-be79af77a694.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "شاومي ريدمي 17 (5G) — 4 جيجا رام + 256 جيجا — أزرق غامق",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/3av3dyf",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
+     "last_checked": "2026-12-24",
      "old_price": 15400,
-     "price": 12999,
+     "price": 13190,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-17-dual-sim-5g-4gb-256gb-deep-blue-135175153.html"
@@ -25106,9 +25105,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-4gb-ram-256gb-deep-blue-middle-east-version/N70437684V/p/?o=a313bf679bdd572d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": null,
-     "price": 13222,
+     "price": 13333,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-4gb-ram-256gb-deep-blue-middle-east-version/N70437684V/p/?o=a313bf679bdd572d"
@@ -25118,24 +25117,24 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 13,190 لـ 12,999 جنيه على جوميا — وفّرت 191 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 13,190 جنيه"
   },
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "samsung-galaxy-a57-5g-12gb-512gb-awesome-gray",
    "image": "https://f.nooncdn.com/p/pzsku/Z03618C6685207F7190FFZ/45/_/1775549730/bf7cd794-d404-437e-88fb-06e510fe6eff.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "name": "سامسونج جالاكسي A57 (5G) — 12 جيجا رام + 512 جيجا — رمادي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/OLrZe1q",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
-     "old_price": 42117.6,
-     "price": 35098,
+     "last_checked": "2026-12-24",
+     "old_price": 42369.6,
+     "price": 35308,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/galaxy-a57-dual-sim-5g-12gb-512gb-awesome-gray-samsung-mpg3966526.html"
@@ -25144,7 +25143,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a57-dual-sim-awesome-gray-12gb-ram-512gb-5g-middle-east-version/N70320372V/p/?o=bf6be41b70c7341f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-24",
      "old_price": 47999,
      "price": 36666,
      "stale": false,
@@ -25156,7 +25155,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 35,098 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 35,308 جنيه"
   },
   {
    "category": "phones",

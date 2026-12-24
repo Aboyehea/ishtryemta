@@ -25077,6 +25077,11 @@
    "date": "2026-12-22",
    "lowest": 17000,
    "store": "noon"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 16471,
+   "store": "jumia"
   }
  ],
  "samsung-galaxy-a27-5g-8gb-256gb-black": [
@@ -25386,6 +25391,11 @@
   {
    "date": "2026-12-22",
    "lowest": 35098,
+   "store": "jumia"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 35308,
    "store": "jumia"
   }
  ],
@@ -31595,6 +31605,11 @@
   {
    "date": "2026-12-22",
    "lowest": 12999,
+   "store": "jumia"
+  },
+  {
+   "date": "2026-12-24",
+   "lowest": 13190,
    "store": "jumia"
   }
  ],
