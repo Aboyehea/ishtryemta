@@ -5149,31 +5149,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/stylewe-288353733-vs-stylewe-291233778.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/compare/stylewe-288353733-vs-stylewe-291326488.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/stylewe-288353733-vs-stylewe-291326760.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/compare/stylewe-288353733-vs-stylewe-291438102.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/stylewe-288353733-vs-stylewe-291438107.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -5365,6 +5347,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/compare/stylewe-291233778-vs-stylewe-291326924.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/compare/stylewe-291234128-vs-stylewe-288732563.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -5401,6 +5389,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/compare/stylewe-291326760-vs-stylewe-291326924.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/compare/stylewe-291373156-vs-stylewe-291326924.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -5408,6 +5402,12 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/stylewe-291437996-vs-stylewe-291326924.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/stylewe-291438107-vs-stylewe-291326924.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -8389,14 +8389,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-laptops.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-fashion-women.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-fashion-women.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-laptops.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
