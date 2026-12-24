@@ -31232,7 +31232,7 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-290029250",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/07/55707ea7e66e3fdc057d34aa20b7cd96.png",
    "last_checked": "2026-12-24",
@@ -31245,12 +31245,12 @@
      "in_stock": true,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": 3732,
      "price": 2271,
      "price_usd": 41.99,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/medium-elasticity-elegant-striped-maxi-dress-mermaid-skirt-17202320?sku=DR9738FD4478",
-     "old_price": 3732
+     "url": "https://www.stylewe.com/products/medium-elasticity-elegant-striped-maxi-dress-mermaid-skirt-17202320?sku=DR9738FD4478"
     }
    ],
    "spec": "فستان ماكسي • مخطط • ماكسي",
@@ -31262,7 +31262,7 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-291438272",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/21/bec5e7fda6585bcb9a307ff06694cffa.png",
    "last_checked": "2026-12-24",
@@ -31275,12 +31275,12 @@
      "in_stock": true,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": 2650,
      "price": 2120,
      "price_usd": 39.2,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/medium-elasticity-elegant-floral-printing-crew-neck-midi-dress-17284095?sku=DRBLE92D9105",
-     "old_price": 2650
+     "url": "https://www.stylewe.com/products/medium-elasticity-elegant-floral-printing-crew-neck-midi-dress-17284095?sku=DRBLE92D9105"
     }
    ],
    "spec": "فستان ميدي • رقبة دائرية • مشجر • مطبوع",
@@ -31321,7 +31321,7 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-286662016",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-02/05/a2ebe8df9b6893aba5d377af0e015d63.png",
    "last_checked": "2026-12-24",
@@ -31334,12 +31334,12 @@
      "in_stock": true,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": 2650,
      "price": 2253,
      "price_usd": 41.65,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/urban-striped-shirt-collar-shirt-17008710?sku=SH25C1F5B4E2",
-     "old_price": 2650
+     "url": "https://www.stylewe.com/products/urban-striped-shirt-collar-shirt-17008710?sku=SH25C1F5B4E2"
     }
    ],
    "spec": "بلوزة • أكمام طويلة • بياقة • مخطط",
@@ -31380,7 +31380,7 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "stylewe-283190919",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-07/03/5578de3bb45b2a1d0f3a77cac3a7be8a.png",
    "last_checked": "2026-12-24",
@@ -31393,12 +31393,12 @@
      "in_stock": true,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": 2650,
      "price": 2253,
      "price_usd": 41.65,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/elegant-3d-printing-printing-crew-neck-midi-dress-16814853?sku=DR73AF42F494",
-     "old_price": 2650
+     "url": "https://www.stylewe.com/products/elegant-3d-printing-printing-crew-neck-midi-dress-16814853?sku=DR73AF42F494"
     }
    ],
    "spec": "فستان ميدي • مشجر • ميدي",
