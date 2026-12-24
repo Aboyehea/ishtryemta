@@ -31235,7 +31235,7 @@
    "drop": false,
    "id": "stylewe-290029250",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/07/55707ea7e66e3fdc057d34aa20b7cd96.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ماكسي Medium Elasticity Elegant Striped Maxi Dress Mermaid Skirt — ستايلوي",
    "retailers": [
     {
@@ -31243,20 +31243,21 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3732,
-     "price_usd": 69.0,
+     "price": 2271,
+     "price_usd": 41.99,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/medium-elasticity-elegant-striped-maxi-dress-mermaid-skirt-17202320?sku=DR9738FD4478"
+     "url": "https://www.stylewe.com/products/medium-elasticity-elegant-striped-maxi-dress-mermaid-skirt-17202320?sku=DR9738FD4478",
+     "old_price": 3732
     }
    ],
    "spec": "فستان ماكسي • مخطط • ماكسي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,732 لـ 2,271 جنيه — وفّرت 1,461 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -31264,7 +31265,7 @@
    "drop": false,
    "id": "stylewe-291438272",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/21/bec5e7fda6585bcb9a307ff06694cffa.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Medium Elasticity Elegant Floral Printing Crew Neck Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -31272,20 +31273,21 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2650,
-     "price_usd": 49.0,
+     "price": 2120,
+     "price_usd": 39.2,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/medium-elasticity-elegant-floral-printing-crew-neck-midi-dress-17284095?sku=DRBLE92D9105"
+     "url": "https://www.stylewe.com/products/medium-elasticity-elegant-floral-printing-crew-neck-midi-dress-17284095?sku=DRBLE92D9105",
+     "old_price": 2650
     }
    ],
    "spec": "فستان ميدي • رقبة دائرية • مشجر • مطبوع",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,650 لـ 2,120 جنيه — وفّرت 530 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -31293,7 +31295,7 @@
    "drop": false,
    "id": "stylewe-290027340",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/08/bcc49c9043728f2ef9c0bf47b79630bc.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بلوزة Elegant Plaid Satin Shirt Collar Long Sleeve Regular Fit Blouse With Tie — ستايلوي",
    "retailers": [
     {
@@ -31301,7 +31303,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3191,
      "price_usd": 59.0,
@@ -31322,7 +31324,7 @@
    "drop": false,
    "id": "stylewe-286662016",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-02/05/a2ebe8df9b6893aba5d377af0e015d63.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بلوزة Urban Striped Blouse Shirt Collar Regular Fit Long Sleeve Commuting — ستايلوي",
    "retailers": [
     {
@@ -31330,20 +31332,21 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2650,
-     "price_usd": 49.0,
+     "price": 2253,
+     "price_usd": 41.65,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/urban-striped-shirt-collar-shirt-17008710?sku=SH25C1F5B4E2"
+     "url": "https://www.stylewe.com/products/urban-striped-shirt-collar-shirt-17008710?sku=SH25C1F5B4E2",
+     "old_price": 2650
     }
    ],
    "spec": "بلوزة • أكمام طويلة • بياقة • مخطط",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,650 لـ 2,253 جنيه — وفّرت 397 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -31351,7 +31354,7 @@
    "drop": false,
    "id": "stylewe-266740159",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-04/18/3efff7bd41593196522cfba01d0d6ac6.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "بلوزة Boat Neck Vacation Loose Floral  Print Shirt — ستايلوي",
    "retailers": [
     {
@@ -31359,7 +31362,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2110,
      "price_usd": 39.0,
@@ -31380,7 +31383,7 @@
    "drop": false,
    "id": "stylewe-283190919",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-07/03/5578de3bb45b2a1d0f3a77cac3a7be8a.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-24",
    "name": "فستان ميدي Elegant Artistic 3D Floral Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -31388,20 +31391,21 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2650,
-     "price_usd": 49.0,
+     "price": 2253,
+     "price_usd": 41.65,
      "stale": false,
      "store": "stylewe",
-     "url": "https://www.stylewe.com/products/elegant-3d-printing-printing-crew-neck-midi-dress-16814853?sku=DR73AF42F494"
+     "url": "https://www.stylewe.com/products/elegant-3d-printing-printing-crew-neck-midi-dress-16814853?sku=DR73AF42F494",
+     "old_price": 2650
     }
    ],
    "spec": "فستان ميدي • مشجر • ميدي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,650 لـ 2,253 جنيه — وفّرت 397 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
