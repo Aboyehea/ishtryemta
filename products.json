@@ -58462,14 +58462,14 @@
    "drop": false,
    "id": "xiaomi-poco-c85-4g-8gb-256gb-purple",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/09/0740431/1.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "شاومي بوكو Poco C85 (4G) — 8 جيجا رام + 256 جيجا — بنفسجي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/WNrslQW",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 15960,
      "price": 12770,
      "stale": false,
@@ -58480,9 +58480,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/poco-c85-dual-sim-purple-8gb-ram-256gb-4g-global-version/N70197079V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
-     "old_price": null,
-     "price": 12954.35,
+     "last_checked": "2026-12-25",
+     "price": 12998.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/poco-c85-dual-sim-purple-8gb-ram-256gb-4g-global-version/N70197079V/p/"
@@ -58492,7 +58491,7 @@
    "stores_priced": 2,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص بـ184 جنيه من سعر نون المرجعي، والسعر أقل بكتير من المشطوب 15,960 وباقي 3 قطع بس على جوميا."
+   "verdict_reason": "جوميا أرخص سعر حالي 12,770 جنيه، أرخص بـ229 جنيه عن سعر نون المرجعي وباقي قطعتين بس على نون."
   },
   {
    "category": "phones",
@@ -58500,14 +58499,14 @@
    "drop": false,
    "id": "xiaomi-redmi-15-4g-8gb-256gb-titan-gray",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/40/6209331/1.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "شاومي ريدمي Redmi 15 (4G) — 8 جيجا رام + 256 جيجا — رمادي تيتان",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/ql7YSsE",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 17533,
      "price": 15939,
      "stale": false,
@@ -58518,9 +58517,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-15-4g-titan-gray-dual-sim-8gb-ram-256gb-global-version/N70244002V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
-     "old_price": null,
-     "price": 16372.35,
+     "last_checked": "2026-12-25",
+     "price": 16270.65,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-15-4g-titan-gray-dual-sim-8gb-ram-256gb-global-version/N70244002V/p/"
@@ -58538,16 +58536,16 @@
    "drop": false,
    "id": "samsung-galaxy-a07-4g-8gb-256gb-green",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/17/2421531/1.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج جالاكسي A07 (4G) — 8 جيجا رام + 256 جيجا — أخضر",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/BJ6UK0U",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 30000,
-     "price": 14130,
+     "price": 14050,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/samsung-galaxy-a07-dual-sim-4g-8gb-256gb-green-135124271.html"
@@ -58556,7 +58554,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a07-dual-sim-green-8gb-ram-256gb-4g-middle-east-version/N70271268V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 16000,
      "price": 14515,
      "stale": false,
@@ -58568,7 +58566,7 @@
    "stores_priced": 2,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "المشطوب على جوميا 30,000 رقم مبالغ فيه جدًا مقارنة بسعر نون المشطوب 16,000، فالخصم المعلن مش حقيقي — قارن واستنى سعر أنضف."
+   "verdict_reason": "نزل من 14,130 لـ 14,050 على جوميا، بس المشطوب 30,000 مبالغ فيه مقارنة بمشطوب نون 16,000 — قارن واستنى سعر أنضف."
   },
   {
    "category": "phones",
@@ -58576,16 +58574,16 @@
    "drop": false,
    "id": "samsung-galaxy-a57-5g-12gb-256gb-awesome-icyblue",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/98/0964431/1.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج جالاكسي A57 (5G) — 12 جيجا رام + 256 جيجا — أزرق ثلجي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/bT3SpPk",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
-     "old_price": 39004,
-     "price": 35459,
+     "last_checked": "2026-12-25",
+     "old_price": 39476,
+     "price": 35888,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/samsung-galaxy-a57-5g-256gb12gb-awesome-icyblue-134469089.html"
@@ -58594,7 +58592,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a57-dual-sim-awesome-icyblue-12gb-ram-256gb-5g-middle-east-version/N70320363V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 39999,
      "price": 34200,
      "stale": false,
@@ -58606,7 +58604,7 @@
    "stores_priced": 2,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "سعر نون المرجعي 34,200 أقل من جوميا بـ1,259 جنيه وأقل بكتير من المشطوب حوالين 39,000 — سعر كويس للنسخة دي دلوقتي."
+   "verdict_reason": "نون أرخص سعر حالي 34,200 جنيه، أرخص بـ1,688 جنيه عن جوميا وأقل بكتير من المشطوب حوالين 39,000."
   },
   {
    "category": "audio",
@@ -58614,14 +58612,14 @@
    "drop": false,
    "id": "xiaomi-redmi-buds-6-play-black",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/48/1413811/1.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سماعات شاومي ريدمي Buds 6 Play — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/3ut2K0N",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-23",
+     "in_stock": false,
+     "last_checked": "2026-12-25",
      "old_price": 1150,
      "price": 999,
      "stale": false,
@@ -58632,8 +58630,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/buds-6-play-tws-earbuds-36hrs-playtime-black-black/N70155848V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
-     "old_price": null,
+     "last_checked": "2026-12-25",
      "price": 899,
      "stale": false,
      "store": "noon",
@@ -58644,7 +58641,7 @@
    "stores_priced": 2,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "سعر نون المرجعي 899 أقل من جوميا بـ100 جنيه، وهدية رأس سنة عملية بسعر تحت الألف."
+   "verdict_reason": "نون أرخص سعر حالي 899 جنيه وهدية رأس سنة عملية بسعر تحت الألف، وجوميا نفدت منها النسخة دي دلوقتي."
   },
   {
    "category": "audio",
@@ -58652,14 +58649,14 @@
    "drop": false,
    "id": "samsung-galaxy-buds-3-fe-black",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/09/4220431/1.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سماعات سامسونج جالاكسي Buds 3 FE — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/X6ZCGl1",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-23",
+     "in_stock": false,
+     "last_checked": "2026-12-25",
      "old_price": 7470,
      "price": 6499,
      "stale": false,
@@ -58670,8 +58667,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-buds3-fe-active-noise-cancellation-black-black/N70213175V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
-     "old_price": null,
+     "last_checked": "2026-12-25",
      "price": 6332.95,
      "stale": false,
      "store": "noon",
@@ -58682,7 +58678,7 @@
    "stores_priced": 2,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "الفرق بين المتجرين صغير (166 جنيه لصالح سعر نون المرجعي) والسعر لسه عالي على فئة FE — استنى عرض نهاية السنة."
+   "verdict_reason": "نون أرخص سعر حالي 6,332.95 جنيه وباقي 3 قطع بس، وجوميا نفدت منها النسخة دي — والسعر لسه عالي على فئة FE، استنى عرض."
   },
   {
    "category": "phones",
