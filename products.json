@@ -950,17 +950,17 @@
   {
    "category": "watches",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "casio-f-91w-1dg",
    "image": "https://cdn.shopify.com/s/files/1/0574/1992/3648/products/F91W-1_large_890092d6-dc00-436d-90bc-fa8446986e06.png?v=1650245019",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ساعة كاسيو F-91W-1DG — رقمية كلاسيكية مقاومة للماء",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/men-water-resistant-digital-watch-f-91w-1dg-black/N11816053A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 1198.95,
      "stale": false,
@@ -971,7 +971,7 @@
      "affiliate_url": "https://jmia.io/RN58Hnx",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 1595,
      "stale": false,
@@ -983,7 +983,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,595 لـ 1,198.95 جنيه على نون — وفّرت 396.05 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 1,198.95 جنيه وباقي قطعة واحدة بس"
   },
   {
    "category": "watches",
@@ -991,14 +991,14 @@
    "drop": false,
    "id": "casio-ae-1500wh-1avdf",
    "image": "https://timedepot.com.ph/cdn/shop/products/AE-1500WH-1AVDF_2_1200x1200.jpg?v=1626339069",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ساعة كاسيو AE-1500WH-1AVDF — رقمية رجالي مطاطية",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/men-rubber-digital-watch-ae-1500wh-1avdf/N49497117A/p/?o=b5142b2eb42763ee&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 3105,
      "stale": false,
@@ -1010,7 +1010,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 3,105 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 3,105 جنيه وباقي 3 قطع بس"
   },
   {
    "category": "watches",
@@ -1019,14 +1019,14 @@
    "drop": false,
    "id": "casio-mtp-v001gl-9budf",
    "image": "https://www.stylebud.com/cdn/shop/files/CasioMTP-V001GL-9BUDFWatch_1_2f99b44e-9907-48f1-983b-559e9d631362.jpg?v=1724658596&width=3840",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "ساعة كاسيو MTP-V001GL-9BUDF — أنالوج جلد ذهبي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/leather-analog-wrist-watch-mtp-v001gl-9budf/Z96A16C1472ED0EB43991Z/p/?o=abf3465cd9aecabb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "price": 1990,
      "stale": true,
      "store": "noon",
@@ -1036,7 +1036,7 @@
     {
      "affiliate_url": "https://jmia.io/LWAkFYd",
      "deep_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "price": 2065,
      "read_at": "2026-12-21T17:55:00+02:00",
@@ -1049,23 +1049,23 @@
    "spec": "كوارتز • حزام جلد بني • ميناء ذهبي • كيس 38 مم • مقاومة للماء",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "wait",
+   "verdict_reason": "غير متوفر حاليًا — استنى رجوعه"
   },
   {
    "category": "shoes",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "adidas-runfalcon-6",
    "image": "https://f.nooncdn.com/p/pzsku/ZDF613B613056458FC501Z/45/_/1791710294/11b8dc3b-9fee-4129-a120-5973f16b2011.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "حذاء أديداس Runfalcon 6 — جري",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/runfalcon-6-shoes/ZDF613B613056458FC501Z/p/?o=c8098c39c96aa83c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 5499,
      "price": 3110,
      "stale": false,
@@ -1076,7 +1076,7 @@
      "affiliate_url": "https://jmia.io/U882uO2",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 5499,
      "price": 3459,
      "stale": false,
@@ -1088,22 +1088,22 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,357 لـ 3,110 — وفّرت 247 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 3,110 جنيه"
   },
   {
    "category": "shoes",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "adidas-lite-racer-4-0",
    "image": "https://f.nooncdn.com/p/pzsku/ZEC60956632E567EDF845Z/45/_/1784137614/e1c964c0-6121-42a5-b9dd-68d34ee8edbc.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "حذاء أديداس Lite Racer 4.0 — جري",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/Z3B8PUR",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 4599,
      "price": 2439,
      "stale": false,
@@ -1114,7 +1114,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/lite-racer-4-0/ZEC60956632E567EDF845Z/p/?o=d3bdf2efbbc3e06e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 4199,
      "price": 2445,
      "stale": false,
@@ -1126,22 +1126,22 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,446 لـ 2,439 جنيه على جوميا  — وفّرت 7 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 2,439 جنيه"
   },
   {
    "category": "shoes",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "adidas-galaxy-7",
    "image": "https://f.nooncdn.com/p/pzsku/ZF74997778F5FE7452071Z/45/_/1771830040/e6e20421-4280-4250-8629-9bf313951317.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "حذاء أديداس Galaxy 7 — جري",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/8SUbIUW",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 4599,
      "price": 2833,
      "stale": false,
@@ -1152,9 +1152,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-7-running-shoes/ZF74997778F5FE7452071Z/p/?o=b4443d81d7a7e26b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 4199,
-     "price": 2232,
+     "price": 3324,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-7-running-shoes/ZF74997778F5FE7452071Z/p/?o=b4443d81d7a7e26b"
@@ -1163,8 +1163,8 @@
    "spec": "Cloudfoam • خامة نسيج • وزن 319 جم • أكواد موديل مختلفة حسب المتجر (ID8757 على جوميا / JP6593 على نون)",
    "stores_priced": 2,
    "stores_tracked": 2,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 2,833 لـ 2,232 — وفّرت 601 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 2,232 لـ 2,833 جنيه على جوميا — استنى نزول"
   },
   {
    "category": "beauty",
