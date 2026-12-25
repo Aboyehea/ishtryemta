@@ -48805,7 +48805,7 @@
    "drop": false,
    "id": "noracora-288913405",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/10/014cea175dd0057eff87a1a5f113b2b6.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بلوزة Crew Neck Long Sleeve Floral Printing Lightweight — نوراكورا",
    "retailers": [
     {
@@ -48813,7 +48813,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1731,
      "price_usd": 32.0,
@@ -48834,7 +48834,7 @@
    "drop": false,
    "id": "noracora-286530408",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-01/28/19e3fe7237017b0c7e3a842c1f829779.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "قميص V Neck Long Sleeve Plain Split Joint Regular — نوراكورا",
    "retailers": [
     {
@@ -48842,7 +48842,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1731,
      "price_usd": 32.0,
@@ -48863,7 +48863,7 @@
    "drop": false,
    "id": "justfashionnow-284537038",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/13/aa91d017811376e5196f396cd5eb5d8f.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Women Floral Printing Two-Piece Set Daily Long Sleeve — جست فاشون ناو",
    "retailers": [
     {
@@ -48871,10 +48871,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3191,
-     "price_usd": 58.99,
+     "old_price": 3191,
+     "price": 3029,
+     "price_usd": 55.99,
      "stale": false,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/women-floral-printing-two-piece-set-daily-long-sleeve-casual-spring-fall-coat-with-pants-matching-set-16886524?sku=TW9DD2FA8D02"
@@ -48883,8 +48884,8 @@
    "spec": "طقم • أكمام طويلة • مشجر • مطبوع",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,191 لـ 3,029 جنيه — وفّرت 162 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -48892,7 +48893,7 @@
    "drop": false,
    "id": "justfashionnow-287945429",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/24/24c3433a05bfe768fbd5d5a646c30b8f.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "تيشيرت Women Floral Long Sleeve Tee T-shirt Crew Neck Casual (موديل 945429) — جست فاشون ناو",
    "retailers": [
     {
@@ -48900,7 +48901,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1244,
      "price_usd": 22.99,
@@ -48921,7 +48922,7 @@
    "drop": false,
    "id": "justfashionnow-284585782",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/16/6b8adbd63e2b765717fe519afcf5746c.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "تيشيرت Women Floral Long Sleeve Tee T-shirt Crew Neck Casual — جست فاشون ناو",
    "retailers": [
     {
@@ -48929,7 +48930,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1406,
      "price_usd": 25.99,
@@ -48950,7 +48951,7 @@
    "drop": false,
    "id": "noracora-290506482",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/16/9defd866bd0fc8d7ba6ceace491c1d79.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Women Floral Two-Piece Set Daily Long Sleeve Vintage — نوراكورا",
    "retailers": [
     {
@@ -48958,7 +48959,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2218,
      "price_usd": 41.0,
