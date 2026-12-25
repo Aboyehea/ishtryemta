@@ -590,7 +590,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/xiaomi-redmi-a7-pro-4g-4gb-128gb-black.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -608,7 +608,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/samsung-galaxy-a08-4g-4gb-128gb-green.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -656,7 +656,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/samsung-galaxy-a18-4g-4gb-128gb-silver.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -686,7 +686,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/oppo-a6-4g-6gb-128gb-sapphire-blue.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -704,7 +704,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/samsung-galaxy-a27-5g-6gb-128gb-black.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -782,7 +782,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/oppo-reno-16f-5g.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6067,12 +6067,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/realme-c100i-4g-4gb-128gb-purple-vs-honor-x5c-plus.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/compare/realme-c100x-4g-6gb-128gb-blue-vs-honor-x7e-4g-6gb-128gb-midnight-black.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -6109,7 +6103,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/samsung-galaxy-a08-4g-4gb-128gb-green-vs-poco-c71-4g-4gb-128gb-black.html</loc>
+    <loc>https://ishtryemta.com/compare/samsung-galaxy-a08-4g-4gb-128gb-green-vs-realme-c100i-4g-4gb-128gb-purple.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -6139,13 +6133,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/samsung-galaxy-a26-vs-infinix-note-edge-5g-16gb-256gb-black.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/samsung-galaxy-a27-5g-6gb-128gb-black-vs-vivo-y31d-4g-8gb-128gb-gold.html</loc>
+    <loc>https://ishtryemta.com/compare/samsung-galaxy-a26-vs-samsung-galaxy-a27-5g-6gb-128gb-black.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -7640,7 +7628,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/offers/jumia-phones.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -7705,8 +7693,8 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-big.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-screens.html</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -7717,14 +7705,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-screens.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-big.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://ishtryemta.com/offers/noon-phones.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
