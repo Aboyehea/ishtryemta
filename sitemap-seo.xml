@@ -254,7 +254,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/noracora-285977052.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3547,24 +3547,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/noracora-189198279-vs-noracora-272357209.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/noracora-189198279-vs-noracora-276811406.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/noracora-189198279-vs-noracora-278959112.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/compare/noracora-242542158-vs-justfashionnow-265190337.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -3572,12 +3554,6 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/noracora-262233584-vs-justfashionnow-280694804.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/noracora-264766181-vs-stylewe-291234128.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3962,6 +3938,18 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/noracora-276756941-vs-noracora-264984825.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/noracora-276811406-vs-noracora-272357209.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/noracora-276811406-vs-noracora-278959112.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -4370,6 +4358,12 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/noracora-289055868-vs-noracora-290589595.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/noracora-289076868-vs-justfashionnow-283010652.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -4831,13 +4825,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/stylewe-288725539-vs-noracora-264766181.html</loc>
+    <loc>https://ishtryemta.com/compare/stylewe-288725539-vs-noracora-280285572.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/stylewe-288725539-vs-noracora-280285572.html</loc>
+    <loc>https://ishtryemta.com/compare/stylewe-288725539-vs-stylewe-283437448.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -7945,14 +7939,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-big.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-screens.html</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-screens.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-big.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
