@@ -46540,7 +46540,7 @@
    "drop": false,
    "id": "justfashionnow-282307210",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/15/6525210d792d23b249aaebb1dade4799.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women Floral Cap Sleeve Summer Printing Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -46548,20 +46548,21 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 1839,
-     "price_usd": 33.99,
+     "price": 1622,
+     "price_usd": 29.99,
      "stale": false,
      "store": "justfashionnow",
-     "url": "https://www.justfashionnow.com/products/women-floral-cap-sleeve-summer-printing-dress-cold-shoulder-daily-vintage-maxi-h-line-dress-16767731?sku=DR5FFE89DED7"
+     "url": "https://www.justfashionnow.com/products/women-floral-cap-sleeve-summer-printing-dress-cold-shoulder-daily-vintage-maxi-h-line-dress-16767731?sku=DR5FFE89DED7",
+     "old_price": 1839
     }
    ],
    "spec": "فستان كاجوال • مشجر • مطبوع • ماكسي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,839 لـ 1,622 جنيه — وفّرت 217 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -46569,7 +46570,7 @@
    "drop": false,
    "id": "justfashionnow-282046850",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/25/fcdb55d08c0d12dd69d6839c63c2b31f.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women Floral Short Sleeve Summer Printing Dress (موديل 046850) — جست فاشون ناو",
    "retailers": [
     {
@@ -46577,7 +46578,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 33.99,
@@ -46598,7 +46599,7 @@
    "drop": false,
    "id": "justfashionnow-281415259",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-03/07/03a15e97cd966f2394c8d20eb359da81.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Women Floral Printing Two-Piece Set Daily Half Sleeve — جست فاشون ناو",
    "retailers": [
     {
@@ -46606,7 +46607,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2866,
      "price_usd": 52.99,
@@ -46627,7 +46628,7 @@
    "drop": false,
    "id": "noracora-281180082",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-02/17/05432c3b75207934d1acde7cc0aded0b.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Floral Crew Neck Three Quarter Sleeve Comfy — نوراكورا",
    "retailers": [
     {
@@ -46635,7 +46636,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2380,
      "price_usd": 44.0,
@@ -46656,7 +46657,7 @@
    "drop": false,
    "id": "noracora-279685051",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-11/25/71527769516251be4d86254b9005f32b.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Botanical Pattern V Neck Long Sleeve Comfy Casual — نوراكورا",
    "retailers": [
     {
@@ -46664,7 +46665,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2542,
      "price_usd": 47.0,
@@ -46685,7 +46686,7 @@
    "drop": false,
    "id": "justfashionnow-290764260",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/30/68ace3148307eb00c0c914cca6f60249.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Plain Long Sleeve Turtleneck Dress Daily Casual — جست فاشون ناو",
    "retailers": [
     {
@@ -46693,7 +46694,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2488,
      "price_usd": 45.99,
