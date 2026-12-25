@@ -46190,7 +46190,7 @@
    "drop": false,
    "id": "justfashionnow-287800323",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/17/03c6a787d65e6325704bde2120b76a1c.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women Abstract Short Sleeve Crew Neck Printing — جست فاشون ناو",
    "retailers": [
     {
@@ -46198,7 +46198,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1730,
      "price_usd": 31.99,
@@ -46226,12 +46226,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fshawl-collar-long-sleeve-plain-split-joint-regular-micro-elasticity-loose-tunic-shirt-for-women-16970792%3Fsku%3DSHCJC8A5B00B",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2110,
      "price_usd": 39.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/shawl-collar-long-sleeve-plain-split-joint-regular-micro-elasticity-loose-tunic-shirt-for-women-16970792?sku=SHCJC8A5B00B"
     }
@@ -46240,7 +46240,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,110 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -46255,12 +46255,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fboho-u-neck-cotton-blends-dresses%3Fsku%3DDRCL9F598570",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2218,
      "price_usd": 41.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/boho-u-neck-cotton-blends-dresses?sku=DRCL9F598570"
     }
@@ -46269,15 +46269,15 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,218 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "justfashionnow-283122239",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-12/09/4f07cc850bbb5af3f22202589f1cfdcc.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Women Floral Printing Two-Piece Set Daily Long Sleeve — جست فاشون ناو",
    "retailers": [
     {
@@ -46285,10 +46285,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 3029,
-     "price_usd": 55.99,
+     "old_price": 3029,
+     "price": 2704,
+     "price_usd": 49.99,
      "stale": false,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/women-floral-printing-two-piece-set-daily-long-sleeve-casual-spring-fall-coat-with-pants-matching-set-16810830?sku=TW6U6314F961"
@@ -46297,8 +46298,8 @@
    "spec": "طقم • أكمام طويلة • مشجر • مطبوع",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 3,029 لـ 2,704 جنيه — وفّرت 325 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -46313,12 +46314,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-buckle-loose-shirt-collar-denim-dress-16714505%3Fsku%3DDE24DC17105C",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2921,
      "price_usd": 54.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/casual-buckle-loose-shirt-collar-denim-dress-16714505?sku=DE24DC17105C"
     }
@@ -46327,7 +46328,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,921 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -46335,7 +46336,7 @@
    "drop": false,
    "id": "noracora-277491625",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-09/09/a0b7d62689721cc9d6ebcbca2ca6db39.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Women Floral Hoodie Long Sleeve Comfy Casual Coat With — نوراكورا",
    "retailers": [
     {
@@ -46343,7 +46344,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3408,
      "price_usd": 63.0,
