@@ -46928,12 +46928,12 @@
      "in_stock": true,
      "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": 2110,
      "price": 1731,
      "price_usd": 32.0,
      "stale": false,
      "store": "noracora",
-     "url": "https://noracora.com/products/shirt-collar-long-sleeve-floral-regular-loose-shirt-for-women-16482258?sku=SH9783754F16",
-     "old_price": 2110
+     "url": "https://noracora.com/products/shirt-collar-long-sleeve-floral-regular-loose-shirt-for-women-16482258?sku=SH9783754F16"
     }
    ],
    "spec": "قميص • مشجر • هندسي • بأزرار",
@@ -47064,7 +47064,7 @@
    "drop": false,
    "id": "noracora-288073999",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/30/b70b7522ed73e85ff8c9399fd4bcf3db.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بلوزة V Neck Long Sleeve Floral Regular Loose Blouse For Women — نوراكورا",
    "retailers": [
     {
@@ -47072,7 +47072,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1677,
      "price_usd": 31.0,
@@ -47093,7 +47093,7 @@
    "drop": false,
    "id": "justfashionnow-290722536",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/28/d534336d3665e09c25b1a699c5c19822.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Abstract Stripes Long Sleeve Turtleneck Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -47101,7 +47101,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2488,
      "price_usd": 45.99,
@@ -47122,7 +47122,7 @@
    "drop": false,
    "id": "justfashionnow-282113472",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/27/be667b8207c03c56286e5426631d6688.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women Floral Short Sleeve Summer Printing Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -47130,7 +47130,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1947,
      "price_usd": 35.99,
@@ -47158,12 +47158,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-geometric-crew-neck-long-sleeve-comfy-casual-buckle-maxi-dress-16401748%3Fsku%3DDR7N2E9189A8",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2326,
      "price_usd": 43.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-geometric-crew-neck-long-sleeve-comfy-casual-buckle-maxi-dress-16401748?sku=DR7N2E9189A8"
     }
@@ -47172,7 +47172,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,326 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -47180,7 +47180,7 @@
    "drop": false,
    "id": "noracora-242542158",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2022-05-19/2bc2673789dc6b0101b9787246fe2bae.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان ماكسي Women's A Line Dress Maxi Dress blue Short Sleeve — نوراكورا",
    "retailers": [
     {
@@ -47188,7 +47188,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2001,
      "price_usd": 37.0,
@@ -47209,7 +47209,7 @@
    "drop": false,
    "id": "noracora-277487550",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-08/16/0cd79fda46e49a63dcbddd062e0f95dc.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Women Abstract Hoodie Long Sleeve Comfy Casual Coat With — نوراكورا",
    "retailers": [
     {
@@ -47217,7 +47217,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3083,
      "price_usd": 57.0,
