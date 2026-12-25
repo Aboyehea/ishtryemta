@@ -3604,17 +3604,17 @@
   {
    "category": "screens",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "samsung-55-m70h-mini-led",
    "image": "https://www.incredible.co.za/api/catalog/product/u/a/ua55m70hauxzn_006_front_2_black_ecommerce_3c5a.png?store=incredibleconnection&image-type=image",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج 55 بوصة Mini LED 4K UA55M70H — 2026",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/94kB88q",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 25999,
      "price": 24199,
      "stale": false,
@@ -3625,9 +3625,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-mini-led-4k-smart-tv-advanced-ai-picture-engine-hdr10-smart-tizen-os-2026-black-ua55m70hauxeg-ua55m70hauxeg-black/N70373636V/p/?o=d3af9c40a1e58b5b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
-     "price": 23999,
+     "price": 23790.9,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/55-inch-mini-led-4k-smart-tv-advanced-ai-picture-engine-hdr10-smart-tizen-os-2026-black-ua55m70hauxeg-ua55m70hauxeg-black/N70373636V/p/?o=d3af9c40a1e58b5b"
@@ -3637,15 +3637,15 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 23,999 جنيه"
+   "verdict_reason": "نزل من 23,999 لـ 23,790.9 جنيه — وفّرت 208.1 جنيه"
   },
   {
    "category": "screens",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "samsung-55-u8000h",
    "image": "https://www.samsungstoretunisie.tn/8126-large_default/samsung-smart-tv-55-crystal-uhd-4k-u8000h-prix-tunisie.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج 55 بوصة Crystal UHD U8000H (4K) — 2026",
    "old_price": 32500,
    "retailers": [
@@ -3653,9 +3653,9 @@
      "affiliate_url": "https://jmia.io/enx5IJu",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 29999,
-     "price": 20999,
+     "price": 20499,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/55-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-samsung-vision-ai-2026-samsung-mpg3930613.html"
@@ -3664,7 +3664,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua55u8000huxeg-black/N70370908V/p/?o=f177a3e10d69282a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 32500,
      "price": 21300,
      "stale": false,
@@ -3676,7 +3676,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 20,999 جنيه"
+   "verdict_reason": "نزل من 20,999 لـ 20,499 جنيه — وفّرت 500 جنيه"
   },
   {
    "category": "screens",
@@ -3684,7 +3684,7 @@
    "drop": false,
    "id": "samsung-58-u8000f",
    "image": "https://f.nooncdn.com/p/pzsku/Z58A8E1E9B0E0E880843CZ/45/_/1772180692/3402e12c-a334-4afa-93d1-abd862c31941.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج 58 بوصة Crystal UHD U8000F (4K) — 2025",
    "old_price": 25000,
    "retailers": [
@@ -3692,7 +3692,7 @@
      "affiliate_url": "https://jmia.io/PvnZm7w",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 24393,
      "price": 21499,
      "stale": false,
@@ -3703,7 +3703,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/58-crystal-uhd-4k-smart-tv-crystal-processor-4k-hdr-10-ots-lite-tizen-os-2025-black-ua58u8000fuxeg-ua58u8000fuxeg-black/N70182548V/p/?o=d4c66541dc52dd9f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 25000,
      "price": 22999,
      "stale": false,
@@ -3729,11 +3729,11 @@
     {
      "affiliate_url": "https://jmia.io/t6djreL",
      "deep_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-25",
      "old_price": 37999,
      "price": 25499,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/samsung-65-inch-crystal-uhd-tv-u8000h-4k-crystal-processor-4k-upscaling-q-symphonysamsung-tv-plus-secured-by-knox-ua65u8000huxeg-2026-model-134445466.html"
     },
@@ -3741,7 +3741,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/65-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua65u8000huxeg-black/N70369504V/p/?o=bc68d38c05924a3c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 27890,
      "stale": false,
@@ -3752,8 +3752,8 @@
    "spec": "شاشة 65 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 25,499 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "نون أرخص سعر حالي 27,890 جنيه وباقي قطعة واحدة بس، وجوميا غير متوفر حاليًا — استنى نزول"
   },
   {
    "category": "screens",
@@ -3761,7 +3761,7 @@
    "drop": false,
    "id": "tornado-55ua5300e",
    "image": "https://f.nooncdn.com/p/pnsku/N70212322V/45/_/1757939910/b95bd11a-fbbc-4839-be5c-0094e24312be.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "تورنيدو 55 بوصة 55UA5300E — سمارت 4K أندرويد",
    "old_price": 29848,
    "retailers": [
@@ -3769,7 +3769,7 @@
      "affiliate_url": "https://jmia.io/leCUM6j",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 39000,
      "price": 23999,
      "stale": false,
@@ -3780,7 +3780,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/4k-frameless-smart-tv-55-inch-android-built-in-receiver-55ua5300e-55ua5300e-grey/N70212322V/p/?o=f5a5df8fd543213d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 29848,
      "price": 24149,
      "stale": false,
@@ -3797,17 +3797,17 @@
   {
    "category": "laptops",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "asus-vivobook-15-x1504ma-bq853w",
    "image": "https://f.nooncdn.com/p/pzsku/Z8DA341BBF884BE3C4DE1Z/45/_/1788267879/a7dd0528-500b-480a-ab3c-0a6bee5722e4.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "أسوس فيفوبوك 15 X1504MA-BQ853W — Core 3-304 • 8GB • 512GB",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/MgIzJdv",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 37999,
      "price": 31399,
      "stale": false,
@@ -3818,9 +3818,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/laptop-asus-vivobook-x1504ma-bq853w-core-3-304-ram-8gb-hd-512gb-ssd-intel-graphics-15-6-fhd-1920x1080-wide-view-chiclet-keyboard-with-num-key-win-90nb17i2-m00h70-cool-silver/N70431713V/p/?o=f80393da120982ed&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
-     "old_price": 33850,
-     "price": 30493,
+     "last_checked": "2026-12-25",
+     "old_price": null,
+     "price": 34560,
      "read_at": "2026-12-19T20:02:00+02:00",
      "stale": false,
      "store": "noon",
@@ -3831,7 +3831,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 30,499 لـ 30,493 — وفّرت 6 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 31,399 جنيه"
   },
   {
    "category": "laptops",
