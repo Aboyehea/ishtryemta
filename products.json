@@ -2777,10 +2777,10 @@
   {
    "category": "phones",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "realme-c75x",
    "image": "https://king-tech-eg.com/cdn/shop/files/realme-c75x-coral-pink-1.webp?v=1786569238",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ريلمي C75X — 6 جيجا رام + 128 جيجا",
    "old_price": 13500,
    "retailers": [
@@ -2788,10 +2788,10 @@
      "affiliate_url": "https://jmia.io/3oE4PDh",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 13500,
      "price": 12050,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/realme-c75x-dual-sim-6gb-ram-128gb-4g-middle-east-version-coral-pink-135137213.html"
     },
@@ -2799,9 +2799,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c75x-dual-sim-coral-pink-6gb-ram-128gb-4g-middle-east-version/N70173706V/p/?o=b3f62271856c6efe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
-     "price": 12941,
+     "price": 12924,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c75x-dual-sim-coral-pink-6gb-ram-128gb-4g-middle-east-version/N70173706V/p/?o=b3f62271856c6efe"
@@ -2810,8 +2810,8 @@
    "spec": "شاشة IPS 6.67 بوصة 120Hz • بطارية 5310 • كاميرا 50MP • مقاومة IP68/IP69",
    "stores_priced": 2,
    "stores_tracked": 2,
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 12,050 لـ 12,941 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 12,941 لـ 12,924 جنيه — وفّرت 17 جنيه"
   },
   {
    "category": "big",
@@ -2819,14 +2819,14 @@
    "drop": false,
    "id": "lg-fridge-gtf402svan-401",
    "image": "https://f.nooncdn.com/p/pzsku/Z8E3CD3C7542D575B3053Z/45/_/1780306620/5904a792-a29a-4f04-a1a0-bd871c2cadd0.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ثلاجة إل جي GTF402SVAN — 401 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/lg-nofrost-top-freezer-refrigerator-401-liter-inverter-motor-silver-gtf402svan-gtf402svan-silver/N70261164V/p/?o=aca4b9d22c8e2f6c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 34000,
      "price": 30999,
      "stale": false,
@@ -2846,7 +2846,7 @@
    "drop": false,
    "id": "lg-washer-f4y2vygyp-9kg",
    "image": "https://www.lg.com/content/dam/channel/wcms/eg_ar/images/washing-machines/f4y2vygyp/350-8.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "غسالة إل جي F4Y2VYGYP — 9 كجم تحميل أمامي",
    "retailers": [
     {
@@ -2865,7 +2865,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/9-kg-front-load-washing-machine-with-1400-rpm-steam-thinq-wi-fi-platinum-silver-f4y2vygyp-f4y2vygyp-platinum-silver-9-kg-f4y2vygyp-platinum-silver/N70266612V/p/?o=b9801fd4dd9d0b7b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 27599,
      "stale": false,
@@ -2885,13 +2885,13 @@
    "drop": false,
    "id": "samsung-fridge-rt40a3010sa-396",
    "image": "https://aghezty.com/uploads/service1687688190.webp",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ثلاجة سامسونج RT40A3010SA-MR — 396 لتر",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/TRyMMe1",
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 30799,
      "price": 28999,
      "stale": false,
@@ -2908,19 +2908,19 @@
   {
    "category": "big",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "sharp-fridge-sj-58c-450",
    "image": "https://f.nooncdn.com/p/pzsku/ZF7CA77BB4DEFE7F968C7Z/45/_/1779344693/53a0032d-c446-47c5-8aee-0cb3bcb629da.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ثلاجة شارب SJ-58C(BE) — 450 لتر",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/CMHrBy3",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 57200,
-     "price": 36920,
+     "price": 36660,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/sharp-no-frost-refrigerator-450-liters-capacity-2-doors-beige-sj-58cbe-135302575.html"
@@ -2929,9 +2929,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/refrigerator-no-frost-450-liter-2-doors-sj-58c-be-beige/N43912991A/p/?o=b0f9a1b01e12a2ec&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 51631,
-     "price": 37297,
+     "price": 36282,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/refrigerator-no-frost-450-liter-2-doors-sj-58c-be-beige/N43912991A/p/?o=b0f9a1b01e12a2ec"
@@ -2941,7 +2941,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 36,920 جنيه"
+   "verdict_reason": "نزل من 36,920 لـ 36,282 جنيه — وفّرت 638 جنيه"
   },
   {
    "category": "big",
@@ -2949,14 +2949,14 @@
    "drop": false,
    "id": "toshiba-fridge-gr-rt559we-411",
    "image": "https://f.nooncdn.com/p/pzsku/ZF0A780FB11931253BCE5Z/45/_/1779710084/20a031f8-4cc8-4440-b863-dbfe205a1791.jpg?width=800",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-25",
    "name": "ثلاجة توشيبا GR-RT559WE-DMN(49) — 411 لتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/559-liters-no-frost-refrigerator-gr-rt559we-dmn-49-silver/N70257657V/p/?o=b6edbc05883e202b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-15",
+     "last_checked": "2026-12-25",
      "price": 28895,
      "stale": true,
      "store": "noon",
