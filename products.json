@@ -42591,7 +42591,7 @@
    "drop": false,
    "id": "noracora-77294667",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2021-09-07/908fc7f9a981eb908b9fc66d0868947e.jpeg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بوت نسائي Women Lether Fall Flat Heel PU Boots — نوراكورا",
    "retailers": [
     {
@@ -42599,7 +42599,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1352,
      "price_usd": 25.0,
@@ -42620,7 +42620,7 @@
    "drop": false,
    "id": "noracora-278947046",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-10/09/64d91ba092a00a5dee10dcab292dbc95.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بوت نسائي Vintage Plain Wearable Lace-Up Block Heel Snow Boots — نوراكورا",
    "retailers": [
     {
@@ -42628,7 +42628,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1893,
      "price_usd": 35.0,
@@ -42649,7 +42649,7 @@
    "drop": false,
    "id": "justfashionnow-290554085",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-11/18/7c0a9734903c200a94aa4e139ce73997.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بوت نسائي Casual Autumn Boots — جست فاشون ناو",
    "retailers": [
     {
@@ -42657,7 +42657,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2055,
      "price_usd": 37.99,
@@ -42685,12 +42685,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-plain-zipper-flat-heel-classic-boots-16586008%3Fsku%3DCOASA4177FB3",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2055,
      "price_usd": 38.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/vintage-plain-zipper-flat-heel-classic-boots-16586008?sku=COASA4177FB3"
     }
@@ -42699,7 +42699,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,055 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -42707,7 +42707,7 @@
    "drop": false,
    "id": "noracora-285497333",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-11/18/7c0a9734903c200a94aa4e139ce73997.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بوت نسائي Casual Plain Lace-Up Low Heel Snow Boots — نوراكورا",
    "retailers": [
     {
@@ -42715,7 +42715,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2055,
      "price_usd": 38.0,
@@ -42743,12 +42743,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-plain-slip-on-flat-heel-straight-boots-16877363%3Fsku%3DBO9319C3821F",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2055,
      "price_usd": 38.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/vintage-plain-slip-on-flat-heel-straight-boots-16877363?sku=BO9319C3821F"
     }
@@ -42757,7 +42757,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,055 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
