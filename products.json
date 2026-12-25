@@ -12690,14 +12690,14 @@
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": null,
      "deep_link_todo": true,
+     "in_stock": true,
      "last_checked": "2026-12-25",
      "old_price": 3850,
      "price": 2899,
      "read_at": "2026-12-23T15:10:07+02:00",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/fresh-relax-electric-water-heater-30-liter-35042209.html",
-     "in_stock": true
+     "url": "https://www.jumia.com.eg/ar/fresh-relax-electric-water-heater-30-liter-35042209.html"
     }
    ],
    "spec": "سخان كهرباء • 30 لتر • أبيض",
@@ -42765,7 +42765,7 @@
    "drop": false,
    "id": "noracora-289286972",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/31/69d033bfcee888c63c7cf921c41485b5.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بوت نسائي Women's High Waisted Waist Shaping Leggings Booty Lift Gym Yoga Pants — نوراكورا",
    "retailers": [
     {
@@ -42773,10 +42773,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2163,
-     "price_usd": 39.99,
+     "old_price": 2163,
+     "price": 1622,
+     "price_usd": 29.99,
      "stale": false,
      "store": "noracora",
      "url": "https://noracora.com/products/high-waisted-butt-lifting-yoga-pants-17164481?sku=YO70ADFAC468"
@@ -42785,8 +42786,8 @@
    "spec": "بوت",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,163 لـ 1,622 — وفّرت 541 جنيه"
   },
   {
    "category": "shoes",
@@ -42801,12 +42802,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-plain-all-season-urban-zipper-wearable-daily-round-toe-faux-suede-standard-boots-14098958%3Fsku%3DBO8MB9FE90AB",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1082,
      "price_usd": 20.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-plain-all-season-urban-zipper-wearable-daily-round-toe-faux-suede-standard-boots-14098958?sku=BO8MB9FE90AB"
     }
@@ -42815,7 +42816,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,082 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -42830,12 +42831,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-plain-slip-on-flat-heel-classic-boots-16372451%3Fsku%3DCOA7504B88B5",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2434,
      "price_usd": 45.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/casual-plain-slip-on-flat-heel-classic-boots-16372451?sku=COA7504B88B5"
     }
@@ -42844,7 +42845,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,434 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -42859,12 +42860,12 @@
      "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fcasual-winter-cotton-padded-boots-16460678%3Fsku%3DCOA7504B88B5",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2596,
      "price_usd": 47.99,
-     "stale": false,
+     "stale": true,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/casual-winter-cotton-padded-boots-16460678?sku=COA7504B88B5"
     }
@@ -42873,7 +42874,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من جست فاشون ناو حاليًا، وآخر سعر ظهر 2,596 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -42881,7 +42882,7 @@
    "drop": false,
    "id": "noracora-279135475",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-10/28/2e6a0c44a1db574070687474564af0e1.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بوت نسائي Vintage Plain Wearable Zipper Block Heel Combat Boots — نوراكورا",
    "retailers": [
     {
@@ -42889,7 +42890,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3300,
      "price_usd": 61.0,
@@ -42910,14 +42911,15 @@
    "drop": false,
    "id": "noon-oil-8bab9z",
    "image": "https://f.nooncdn.com/p/pzsku/Z5F504943A1CA2578BAB9Z/45/_/1791559703/6d97dbda-bdb7-4682-911f-785331e1b4cd.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "دفاية زيت جاك، 7 ريشة، 1200 واط، اسود - NGH-327B — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/jac-oil-heater-7-fins-1200-watt-black-ngh-327b/Z5F504943A1CA2578BAB9Z/p/?o=f6bdf99cda0a92aa&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
+     "old_price": 6999,
      "price": 3999,
      "stale": false,
      "store": "noon",
