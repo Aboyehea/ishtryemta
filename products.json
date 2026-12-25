@@ -57516,7 +57516,7 @@
    "drop": false,
    "id": "noracora-279224593",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-11/01/0cac4745759e9ef7a5472d416b4ca563.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بوت نسائي Casual Plain Zipper Block Heel Riding Boots — نوراكورا",
    "retailers": [
     {
@@ -57524,7 +57524,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1515,
      "price_usd": 28.0,
@@ -57546,16 +57546,16 @@
    "drop": false,
    "id": "bag-115608",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/80/6511531/1.jpg?1244",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "حقيبة توت بتصميم فاخر مقسمة من الداخل — جوميا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/O6PELfI",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 240,
-     "price": 137,
+     "price": 150,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/generic-premium-design-tote-bag-divided-from-the-inside-135115608.html"
@@ -57564,8 +57564,8 @@
    "spec": "شنطة • جوميا",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 137 لـ 150 — استنى نزول"
   },
   {
    "category": "bags",
@@ -57574,14 +57574,14 @@
    "drop": false,
    "id": "bag-054353",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/35/3450531/1.jpg?3730",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "شنطة توت باج متقسمة بتصميم مميز عملية — جوميا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/R9mutAX",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 240,
      "price": 150,
      "stale": false,
@@ -57602,14 +57602,14 @@
    "drop": false,
    "id": "bag-364964",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/46/9463431/1.jpg?5700",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "حقيبة توتي قماشية سوداء مع مقبضين باللونين الأسود والأبيض، تصميم صيفي عصري، مثالية للاستخدام اليومي. — جوميا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/3SnDaUD",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 230,
      "price": 157,
      "stale": false,
@@ -57630,14 +57630,14 @@
    "drop": false,
    "id": "bag-364968",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/86/9463431/1.jpg?5835",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "حقيبة توتي قماشية سوداء مع مقبضين باللونين الأسود والأبيض، تصميم صيفي عصري، مثالية للاستخدام اليومي. — جوميا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/I2VtaSt",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 230,
      "price": 172.5,
      "stale": false,
@@ -57658,14 +57658,14 @@
    "drop": false,
    "id": "bag-517326",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/62/3715431/1.jpg?6580",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "شنطة كتف وكروس أنيقة ذات سعة كبيرة للجنسين — جوميا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/VyHvEmj",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 325,
      "price": 195,
      "stale": false,
