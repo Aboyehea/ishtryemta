@@ -491,7 +491,7 @@
    "drop": false,
    "id": "unionair-cooker-max11",
    "image": "https://media.btech.com/catalogs/9/a/b/c/9abc2c57266a61fac697471f9aefdc9e176aaa83_unionaire_gas_cookers_5_burners_2_.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "بوتاجاز يونيون إير ماكس 11 — 5 شعلة، 60×80 سم",
    "retailers": [
     {
@@ -506,7 +506,7 @@
      "affiliate_url": "https://jmia.io/e2Nalol",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 15000,
      "price": 11999,
      "read_at": "2026-12-21T17:55:00+02:00",
@@ -519,8 +519,8 @@
    "spec": "نصف أمان + مروحة • ستانلس ستيل",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 11,999 جنيه"
   },
   {
    "category": "big",
@@ -528,14 +528,14 @@
    "drop": false,
    "id": "fresh-cooker-jumbo",
    "image": "https://be.fresh.com.eg/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/f/r/fresh_gas_cooker_jumbo_stainless_cb_90x60.png",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "بوتاجاز فريش جامبو ستار — 5 شعلة، 60×90 سم",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/5GjKqCf",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 11086,
      "price": 10877,
      "stale": false,
@@ -561,17 +561,17 @@
    "category": "big",
    "compare": false,
    "deep_link_todo": false,
-   "drop": true,
+   "drop": false,
    "id": "unionair-fridge-440",
    "image": "https://elghazawy.b-cdn.net/198525/1-1_wedty3eyb3k2m2il.webp",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ثلاجة يونيون إير نوفروست — 440 لتر، URN-600",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/350-urn420lbl/ZF2276CB88E857E8166B5Z/p/?o=zf2276cb88e857e8166b5z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 30000,
      "price": 18999,
      "stale": false,
@@ -582,7 +582,7 @@
      "affiliate_url": "https://jmia.io/ddrPwuk",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 25000,
      "price": 21249,
      "read_at": "2026-12-21T17:55:00+02:00",
@@ -596,7 +596,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 21,249 لـ 18,999 — وفّرت 2,250 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 18,999 جنيه وباقي قطعة واحدة بس"
   },
   {
    "category": "big",
@@ -604,14 +604,14 @@
    "drop": false,
    "id": "fresh-fridge-369",
    "image": "https://www.raneen.com/media/catalog/product/e/l/el1051227blk-conf-radiotalaat_ehloyvracw6zntjt.jpeg?optimize=high&bg-color=255,255,255&fit=bounds&height=1000&width=1000&canvas=1000:1000",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ثلاجة فريش — 369 لتر، FNT-BR400KB",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/no-frost-refrigerator-369-liters-14-feet-fnt-br400kb-black/N52080791A/p/?o=ed7552fb20b6abcc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 23344,
      "stale": false,
@@ -622,7 +622,7 @@
      "affiliate_url": "https://jmia.io/ptx2kOG",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 24999,
      "stale": false,
@@ -634,7 +634,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 23,344 جنيه — استنى نزول"
+   "verdict_reason": "نون أرخص سعر حالي 23,344 جنيه وباقي قطعة واحدة بس — استنى نزول"
   },
   {
    "category": "big",
@@ -642,7 +642,7 @@
    "drop": false,
    "id": "zanussi-washer-8",
    "image": "https://assets.kenzz.com/products/339955/002_BC-ZWF8240SB5.jpeg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "غسالة زانوسي بيرلاماكس — 8 كيلو، ZWF8240SV5",
    "retailers": [
     {
@@ -657,7 +657,7 @@
      "affiliate_url": "https://jmia.io/PqCns6s",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 17999,
      "price": 17549,
      "stale": true,
@@ -677,14 +677,14 @@
    "drop": false,
    "id": "haier-washer-11",
    "image": "https://cairosales.com/146457-large_default/haier-top-loading-washing-machine-11-kg-dark-silver-hwm110-526s8.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "غسالة هاير تحميل علوي — 11 كيلو، HWM110-526S8",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/washing-machine-11kg-hwm110-526s8-black-11-kg-hwm110-526s8-black/N72111925V/p/?o=b5218ac8d648adce&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 16000,
      "price": 13990,
      "stale": false,
@@ -695,7 +695,7 @@
      "affiliate_url": "https://jmia.io/BHqDSwn",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 14599,
      "price": 14499,
      "stale": false,
@@ -707,7 +707,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 13,990 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 13,990 جنيه وباقي قطعة واحدة بس"
   },
   {
    "category": "kitchen",
