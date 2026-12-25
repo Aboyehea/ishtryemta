@@ -50374,7 +50374,7 @@
    "drop": false,
    "id": "noracora-276092955",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-06/24/0833f5544f4bd01981ed492f28935582.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان ميدي Women Plain Crew Neck Half Sleeve Comfy Elegant — نوراكورا",
    "retailers": [
     {
@@ -50382,7 +50382,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2813,
      "price_usd": 52.0,
@@ -50403,7 +50403,7 @@
    "drop": false,
    "id": "noracora-275804746",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-06/03/a4c682ddafaf7e3ea3a6dacd63abb378.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Vacation Polka Dots Shirt Collar Short Sleeve — نوراكورا",
    "retailers": [
     {
@@ -50411,7 +50411,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2110,
      "price_usd": 39.0,
@@ -50432,7 +50432,7 @@
    "drop": false,
    "id": "noracora-278312189",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-09/14/e7ba864ef0626fe3d68320a93134a208.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Plain V Neck Long Sleeve Comfy Casual Midi Dress — نوراكورا",
    "retailers": [
     {
@@ -50440,10 +50440,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2218,
-     "price_usd": 41.0,
+     "old_price": 2218,
+     "price": 1839,
+     "price_usd": 34.0,
      "stale": false,
      "store": "noracora",
      "url": "https://noracora.com/products/women-plain-v-neck-long-sleeve-comfy-casual-midi-dress-16489663?sku=DR9E8939FD0D"
@@ -50452,8 +50453,8 @@
    "spec": "فستان • أكمام طويلة • رقبة V • سادة",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,218 لـ 1,839 جنيه — وفّرت 379 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -50461,7 +50462,7 @@
    "drop": false,
    "id": "noracora-281737444",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/02/fbe8ab315187a8820abe060d992a3c78.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان ماكسي Women Floral Crew Neck Short Sleeve Comfy Casual — نوراكورا",
    "retailers": [
     {
@@ -50469,7 +50470,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2218,
      "price_usd": 41.0,
@@ -50490,7 +50491,7 @@
    "drop": false,
    "id": "noracora-288134138",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-05/08/f8b0600f6554ec468230b2653e3fc3b1.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "قميص V Neck Long Sleeve Floral Regular Loose Shirt For Women — نوراكورا",
    "retailers": [
     {
@@ -50498,7 +50499,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 34.0,
@@ -50519,7 +50520,7 @@
    "drop": false,
    "id": "justfashionnow-291351465",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/04/864a9034d4288cff14895521da3b5b68.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women Heart/Cordate Half Sleeve Crew Neck Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -50527,7 +50528,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2379,
      "price_usd": 43.99,
