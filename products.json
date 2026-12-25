@@ -48457,7 +48457,7 @@
    "drop": false,
    "id": "justfashionnow-288285460",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-05/23/e522d28b2c285b8b24d2d6b97d5c1294.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women Floral Short Sleeve Crew Neck Printing — جست فاشون ناو",
    "retailers": [
     {
@@ -48465,7 +48465,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1730,
      "price_usd": 31.99,
@@ -48486,7 +48486,7 @@
    "drop": false,
    "id": "justfashionnow-280919677",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-01/24/f3fbae3cfd2d2bdc4ac706ed58eb3ec2.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women's Short Sleeve Summer Floral Printing — جست فاشون ناو",
    "retailers": [
     {
@@ -48494,7 +48494,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 33.99,
@@ -48515,7 +48515,7 @@
    "drop": false,
    "id": "justfashionnow-287139050",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-03/13/cf7a467a5cef5e5e3af971bdba59726d.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women Floral Short Sleeve Crew Neck Printing (موديل 139050) — جست فاشون ناو",
    "retailers": [
     {
@@ -48523,7 +48523,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1622,
      "price_usd": 29.99,
@@ -48544,7 +48544,7 @@
    "drop": false,
    "id": "noracora-277486583",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-08/16/97eba4768d96a1fbdf445977bb43282d.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Women Floral Hoodie Long Sleeve Comfy Casual Coat With — نوراكورا",
    "retailers": [
     {
@@ -48552,7 +48552,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3083,
      "price_usd": 57.0,
@@ -48580,12 +48580,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-v-neck-long-sleeve-comfy-casual-maxi-dress-16736860%3Fsku%3DDR494109D498",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2110,
      "price_usd": 39.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-floral-v-neck-long-sleeve-comfy-casual-maxi-dress-16736860?sku=DR494109D498"
     }
@@ -48594,7 +48594,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,110 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -48602,7 +48602,7 @@
    "drop": false,
    "id": "justfashionnow-289416010",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/08/3df594febd4b8c51bd2b79aa2087300b.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان مشجر Women Floral Half Sleeve Crew Neck Dress Daily — جست فاشون ناو",
    "retailers": [
     {
@@ -48610,7 +48610,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1947,
      "price_usd": 35.99,
