@@ -46372,12 +46372,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-plain-summer-linen-square-neck-natural-daily-midi-cotton-h-line-dresses-15397237%3Fsku%3DDR3323F0932F",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2650,
      "price_usd": 49.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-plain-summer-linen-square-neck-natural-daily-midi-cotton-h-line-dresses-15397237?sku=DR3323F0932F"
     }
@@ -46386,7 +46386,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,650 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -46394,7 +46394,7 @@
    "drop": false,
    "id": "justfashionnow-283010652",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/24/cd2a3067945b75725caac4c631ff496d.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women Abstract Short Sleeve Summer Printing — جست فاشون ناو",
    "retailers": [
     {
@@ -46402,10 +46402,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 1460,
-     "price_usd": 26.99,
+     "old_price": 1460,
+     "price": 1241,
+     "price_usd": 22.94,
      "stale": false,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/women-abstract-short-sleeve-summer-printing-dress-crew-neck-daily-vintage-midi-tunic-h-line-dress-16804639?sku=DR6O0E5CCAAB"
@@ -46414,8 +46415,8 @@
    "spec": "فستان كاجوال • أكمام قصيرة • رقبة دائرية • مطبوع",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,460 لـ 1,241 جنيه — وفّرت 219 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -46423,7 +46424,7 @@
    "drop": false,
    "id": "noracora-286696008",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-02/03/449e50c4f8f5c9ffabbee0335aee25b6.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بلوزة V Neck Long Sleeve Plain Split Joint Regular — نوراكورا",
    "retailers": [
     {
@@ -46431,7 +46432,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -46452,7 +46453,7 @@
    "drop": false,
    "id": "noracora-277491257",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-08/16/210cfa6023655d9994d000e1020712c9.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Women Polka Dots Hoodie Long Sleeve Comfy Casual Coat — نوراكورا",
    "retailers": [
     {
@@ -46460,7 +46461,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3191,
      "price_usd": 59.0,
@@ -46488,12 +46489,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcolor-block-shift-long-sleeve-casual-sweater%3Fsku%3DSWAJB4F22FD2",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2326,
      "price_usd": 43.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/color-block-shift-long-sleeve-casual-sweater?sku=SWAJB4F22FD2"
     }
@@ -46502,7 +46503,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,326 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -46510,7 +46511,7 @@
    "drop": false,
    "id": "noracora-277489067",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-08/16/823dce4415e79603109366952329507d.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Women Geometric Hoodie Long Sleeve Comfy Casual Coat With — نوراكورا",
    "retailers": [
     {
@@ -46518,7 +46519,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3083,
      "price_usd": 57.0,
