@@ -47587,7 +47587,7 @@
    "drop": false,
    "id": "noracora-277316909",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-08/09/43e31ae4069748678a86c299873eff09.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بلوزة V Neck Long Sleeve Floral Lace Regular Loose Blouse For — نوراكورا",
    "retailers": [
     {
@@ -47595,7 +47595,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 34.0,
@@ -47623,12 +47623,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Flong-sleeve-floral-regular-micro-elasticity-loose-mock-two-piece-blouse-for-women-16420277%3Fsku%3DBL82F3F0E33C",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1460,
      "price_usd": 27.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/long-sleeve-floral-regular-micro-elasticity-loose-mock-two-piece-blouse-for-women-16420277?sku=BL82F3F0E33C"
     }
@@ -47637,7 +47637,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,460 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -47652,12 +47652,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fshirt-collar-short-sleeve-floral-regular-loose-blouse-for-women-16218803%3Fsku%3DBL35E264D5DB",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2110,
      "price_usd": 39.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/shirt-collar-short-sleeve-floral-regular-loose-blouse-for-women-16218803?sku=BL35E264D5DB"
     }
@@ -47666,7 +47666,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,110 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -47674,7 +47674,7 @@
    "drop": false,
    "id": "justfashionnow-282372512",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/21/9c5313991b0a9947a81dfcde1aa82ffe.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women Floral Short Sleeve Summer Printing Dress (موديل 372512) — جست فاشون ناو",
    "retailers": [
     {
@@ -47682,7 +47682,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 33.99,
@@ -47703,7 +47703,7 @@
    "drop": false,
    "id": "justfashionnow-289106468",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/23/30a1c38aa423fff0f2f8f12440ad6d63.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Abstract Plaid Half Sleeve Crew Neck Dress Daily — جست فاشون ناو",
    "retailers": [
     {
@@ -47711,7 +47711,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1947,
      "price_usd": 35.99,
@@ -47739,12 +47739,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Floose-plain-shirt-collar-casual-blouse-15552555%3Fsku%3DBL6F2F016145",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/loose-plain-shirt-collar-casual-blouse-15552555?sku=BL6F2F016145"
     }
@@ -47753,7 +47753,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,623 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
