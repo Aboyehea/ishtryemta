@@ -7247,19 +7247,19 @@
   {
    "category": "phones",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "redmi-17-4g-6gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZCCE0D5D3B7A0A47723F8Z/45/_/1788179560/04cd2374-0f6a-428e-b6cf-49077264407a.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ريدمي 17 (4G) — 6 جيجا رام + 256 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-black-6gb-ram-256gb-4g-middle-east-version/N70431090V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 15199,
-     "price": 12899.95,
+     "price": 12999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-black-6gb-ram-256gb-4g-middle-east-version/N70431090V/p/"
@@ -7269,7 +7269,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 12,999 لـ 12,899.95 جنيه — وفّرت 99.05 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 12,999 جنيه"
   },
   {
    "category": "phones",
@@ -7277,14 +7277,14 @@
    "drop": false,
    "id": "redmi-17-4g-6gb-256gb-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z17F7E9E13FF9398BA32BZ/45/_/1788190372/769bd7c5-4fa3-429e-b1ba-0cc677077865.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ريدمي 17 (4G) — 6 جيجا رام + 256 جيجا — أزرق داكن",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-deep-blue-6gb-ram-256gb-4g-middle-east-version/N70431147V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 15199,
      "price": 12999,
      "stale": false,
@@ -7304,14 +7304,14 @@
    "drop": false,
    "id": "redmi-17-4g-6gb-256gb-purple",
    "image": "https://f.nooncdn.com/p/pzsku/ZFFCF2B7CEF64442D48ABZ/45/_/1788179564/6c4aa6b3-387f-428f-9230-28d3f2bb365b.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ريدمي 17 (4G) — 6 جيجا رام + 256 جيجا — بنفسجي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-dual-sim-lotus-purple-6gb-ram-256gb-4g-middle-east-version/N70431092V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 14499,
      "price": 13100,
      "stale": false,
@@ -7328,17 +7328,17 @@
   {
    "category": "phones",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "redmi-note-17-4g-6gb-256gb-teal",
    "image": "https://f.nooncdn.com/p/pzsku/Z63BCF48887199C9F8369Z/45/_/1792411672/a6317c06-c891-4271-896e-889cd0a6eb57.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ريدمي نوت 17 (4G) — 6 جيجا رام + 256 جيجا — تركوازي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-17-dual-sim-4g-sky-teal-6gb-ram-256gb-with-free-buds-8-active-color-of-gift-may-vary-middle-east-version/N72469322V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 17799,
      "price": 16499,
      "stale": false,
@@ -7350,7 +7350,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 16,499 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "نون أرخص سعر حالي 16,499 جنيه"
   },
   {
    "category": "phones",
@@ -7358,14 +7358,14 @@
    "drop": false,
    "id": "redmi-note-15-4g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZD0BD8E01B3814DE1BED0Z/45/_/1780466938/1a401454-b59a-4446-87da-796f5769dcf3.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ريدمي نوت 15 (4G) — 8 جيجا رام + 256 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-black-8gb-ram-256gb-4g-middle-east-version/N70286265V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 18500,
      "stale": false,
@@ -7385,14 +7385,14 @@
    "drop": false,
    "id": "redmi-note-15-5g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z748F56AF5F5121471B62Z/45/_/1780466854/0c5040f9-9b93-43d5-a247-9a979d2cb9a5.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ريدمي نوت 15 (5G) — 8 جيجا رام + 256 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-black-8gb-ram-256gb-5g-middle-east-version/N70286266V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 19800,
      "stale": false,
