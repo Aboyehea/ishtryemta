@@ -43408,14 +43408,15 @@
    "drop": false,
    "id": "noon-elec-56888a",
    "image": "https://f.nooncdn.com/p/v1597396660/N39756888A_1.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "مدفأة كهربائية للغرف بقدرة 2200 وات 2200.0 W KH2760 أسود — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/electric-room-heater-2200w-2200-0-w-kh2760-black/N39756888A/p/?o=dd935327b99c02cd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
+     "old_price": 1450,
      "price": 999,
      "stale": false,
      "store": "noon",
@@ -43434,15 +43435,16 @@
    "drop": false,
    "id": "noon-elec-01946a",
    "image": "https://f.nooncdn.com/p/v1638961204/N52101946A_1.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "سخان بمروحة 2000.0 W SH910 أسود — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/fan-heater-2000-0-w-sh910-black/N52101946A/p/?o=b02ca5ccbc17ee2a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
-     "price": 1149,
+     "last_checked": "2026-12-25",
+     "old_price": 1299,
+     "price": 1099,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/fan-heater-2000-0-w-sh910-black/N52101946A/p/?o=b02ca5ccbc17ee2a"
@@ -43451,8 +43453,8 @@
    "spec": "بمروحة",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,149 لـ 1,099 — وفّرت 50 جنيه على نون"
   },
   {
    "category": "room-heaters",
@@ -43460,14 +43462,14 @@
    "drop": false,
    "id": "noon-elec-b0978z",
    "image": "https://f.nooncdn.com/p/pzsku/Z650248F621C3E4CB0978Z/45/_/1790456227/ae03fa53-758c-431d-bb1d-83933472fe73.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "سخان سيراميك كهربائي مفرد تاتش الزنوكي، تسخين فوري بحرارة تصل إلى 500 مئوية، مفتاح تحكم بالحرارة، - أسود — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/el-zanouki-single-electric-ceramic-heater-with-touch-control-instant-heating-up-to-500-c-temperature-control-switch-black/Z650248F621C3E4CB0978Z/p/?o=be0a42aa36403bbe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "price": 1399,
      "stale": false,
      "store": "noon",
@@ -43486,14 +43488,14 @@
    "drop": false,
    "id": "noon-elec-f0c1fz",
    "image": "https://f.nooncdn.com/p/pzsku/Z1D4D33A88C9315EF0C1FZ/45/_/1797852974/6797e345-01f4-4740-b30f-43872650277a.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "دفاية شمع فريش، 5 شمعة، ثلاثية الأبعاد، 2000 وات - أسود — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/fresh-3d-candle-heater-2000w-5-candles-black/Z1D4D33A88C9315EF0C1FZ/p/?o=cd4c1b0bf7b792ea&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "price": 1779,
      "stale": false,
      "store": "noon",
@@ -43512,14 +43514,14 @@
    "drop": false,
    "id": "noon-elec-62101a",
    "image": "https://f.nooncdn.com/p/pzsku/Z3E466F93D69075E4ED70Z/45/_/1778748556/4afafdbe-3b19-467b-b15f-2458a742338b.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "مدفأة 2100 W PSM - 210 أبيض — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/heater-2100-w-psm-210-white/N47962101A/p/?o=f13971f267dcbb9c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "price": 1999,
      "stale": false,
      "store": "noon",
@@ -43538,14 +43540,15 @@
    "drop": false,
    "id": "noon-elec-26775v",
    "image": "https://f.nooncdn.com/p/pzsku/ZD30AA01DE8C6CB8C1F6FZ/45/_/1778231222/4512a519-bde3-4acd-88e7-c2967b9fb30c.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "مدفأة عمودية 1 مروحة صفراء 2000 واط - HFS50B20.YE — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/vertical-edge-1-fan-heater-yellow-2000w-hfs50b20-ye-2000-w-hfs50b20-ye-yellow/N70126775V/p/?o=a723cce3430ea14a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
+     "old_price": 4999,
      "price": 2800,
      "stale": false,
      "store": "noon",
