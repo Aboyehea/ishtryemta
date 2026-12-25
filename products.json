@@ -42249,12 +42249,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fplain-autumn-urban-zipper-lace-up-commuting-round-toe-rubber-sandals-boots-fashion-boots-for-women-14752934%3Fsku%3DFA1GA15E84E9",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/plain-autumn-urban-zipper-lace-up-commuting-round-toe-rubber-sandals-boots-fashion-boots-for-women-14752934?sku=FA1GA15E84E9"
     }
@@ -42263,7 +42263,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,623 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -42271,7 +42271,7 @@
    "drop": false,
    "id": "noracora-285048702",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/24/513a533f68a2008eec7a6152ee9b41d4.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بوت نسائي Vintage Plain Zipper Low Heel Chelsea Boots — نوراكورا",
    "retailers": [
     {
@@ -42279,7 +42279,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -42300,7 +42300,7 @@
    "drop": false,
    "id": "justfashionnow-279433050",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-11/01/0cac4745759e9ef7a5472d416b4ca563.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بوت نسائي Suede Autumn Casual Plain Riding Boots — جست فاشون ناو",
    "retailers": [
     {
@@ -42308,7 +42308,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1622,
      "price_usd": 29.99,
@@ -42329,7 +42329,7 @@
    "drop": false,
    "id": "noracora-253283070",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2022-09-03/e1e7c6147e643ad30b26706ef9ad9113.jpeg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بوت نسائي Women Casual Plain All Season Commuting Closed Toe PU Vintage Style Rubber Classic Boots Boots — نوراكورا",
    "retailers": [
     {
@@ -42337,7 +42337,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1677,
      "price_usd": 31.0,
@@ -42358,7 +42358,7 @@
    "drop": false,
    "id": "noracora-278963446",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-10/14/9b259682fc02825fb420b2f16227f3e6.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بوت نسائي Casual Plain Plush Slip On Flat Heel Comfy Snow Boots — نوراكورا",
    "retailers": [
     {
@@ -42366,10 +42366,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 1677,
-     "price_usd": 31.0,
+     "old_price": 1677,
+     "price": 1136,
+     "price_usd": 21.0,
      "stale": false,
      "store": "noracora",
      "url": "https://noracora.com/products/casual-plain-slip-on-flat-heel-snow-boots-16530163?sku=COAEB0E57A57"
@@ -42378,8 +42379,8 @@
    "spec": "بوت",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,677 لـ 1,136 — وفّرت 541 جنيه"
   },
   {
    "category": "shoes",
@@ -42387,7 +42388,7 @@
    "drop": false,
    "id": "justfashionnow-280872950",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-11/01/c8a27278932002130cd3253c523db13b.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بوت نسائي Plain Casual Autumn Suede Riding Boots — جست فاشون ناو",
    "retailers": [
     {
@@ -42395,7 +42396,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1730,
      "price_usd": 31.99,
