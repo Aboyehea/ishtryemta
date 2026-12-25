@@ -49503,15 +49503,15 @@
    "drop": false,
    "id": "noracora-272357209",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-11/29/510703aa99fa217d17f7ef2e79d05831.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان ميدي Women Sequin V Neck Long Sleeve Midi Party Dress — نوراكورا",
    "retailers": [
     {
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-abstract-v-neck-long-sleeve-comfy-casual-midi-dress-16125601%3Fsku%3DDRBT76D254CB",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
-     "last_checked": "2026-12-21",
+     "in_stock": false,
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2326,
      "price_usd": 43.0,
@@ -49532,7 +49532,7 @@
    "drop": false,
    "id": "noracora-283836833",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-08/05/41e530e7c1b05ba4b622405f30efba81.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بلوزة Women Cotton Floral Art Print Long Sleeve Comfy Casual — نوراكورا",
    "retailers": [
     {
@@ -49540,10 +49540,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 1677,
-     "price_usd": 31.0,
+     "old_price": 1677,
+     "price": 1515,
+     "price_usd": 28.0,
      "stale": false,
      "store": "noracora",
      "url": "https://noracora.com/products/women-cotton-floral-long-sleeve-comfy-casual-sweater-16846969?sku=SW8573D8DF55"
@@ -49552,8 +49553,8 @@
    "spec": "بلوزة • أكمام طويلة • مشجر • مطبوع",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,677 لـ 1,515 جنيه — وفّرت 162 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -49561,15 +49562,15 @@
    "drop": false,
    "id": "noracora-282292191",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/12/4552a641b2ecc40ce91ed707f703d276.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Women Floral Printing Two-Piece Set Daily Long Sleeve — نوراكورا",
    "retailers": [
     {
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-printing-two-piece-set-daily-long-sleeve-casual-spring-fall-top-with-skirt-matching-set-16766988%3Fsku%3DTW5CA688E0C2",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
-     "last_checked": "2026-12-21",
+     "in_stock": false,
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2055,
      "price_usd": 38.0,
@@ -49590,7 +49591,7 @@
    "drop": false,
    "id": "noracora-284377820",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/03/7507da6f2e515fe6ec1a1038f732c34d.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Plain Spring/Fall Dress Crew Neck Long Sleeve — نوراكورا",
    "retailers": [
     {
@@ -49598,7 +49599,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1677,
      "price_usd": 31.0,
@@ -49619,7 +49620,7 @@
    "drop": false,
    "id": "justfashionnow-288017288",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/24/bd9d076057242667c3c9b6d74cc3fee2.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Floral Short Sleeve V Neck Dress Daily Elegant — جست فاشون ناو",
    "retailers": [
     {
@@ -49627,7 +49628,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2163,
      "price_usd": 39.99,
@@ -49648,7 +49649,7 @@
    "drop": false,
    "id": "noracora-287794812",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/29/e42e75bea5e5b64513e4a69fb96cf667.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Floral Summer Printing Dress Crew Neck Short — نوراكورا",
    "retailers": [
     {
@@ -49656,7 +49657,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
