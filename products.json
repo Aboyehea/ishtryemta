@@ -43891,14 +43891,15 @@
    "drop": false,
    "id": "noon-men-e2843z",
    "image": "https://f.nooncdn.com/p/pzsku/Z9FBACB25E309DC2E2843Z/45/_/1791183490/717c0c01-1ca3-492e-9bae-1ed803957d25.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "هودي رجالي ميلتون شتوي مقفول من الأمام ومزود بغطاء للراس — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/men-s-winter-milton-hoodie-pullover-style-with-a-hood/Z9FBACB25E309DC2E2843Z/p/?o=cc547a155e1079bf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
+     "old_price": 1200,
      "price": 519,
      "stale": false,
      "store": "noon",
@@ -43917,14 +43918,14 @@
    "drop": false,
    "id": "noon-men-efd2fz",
    "image": "https://f.nooncdn.com/p/pzsku/Z513E1427F199FCAEFD2FZ/45/_/1792995438/1b6c6a6f-6ad8-45e5-8129-ffa3b5caf10a.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "هودي رجالي سادة شتوي مزود بغطاء للرأس — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/men-s-plain-winter-hoodie-with-a-hood/Z513E1427F199FCAEFD2FZ/p/?o=effdd385be146f3b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "price": 519,
      "stale": false,
      "store": "noon",
@@ -43949,10 +43950,10 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/fogwear-men-s-half-zip-collar-and-front-pocket-sweatshirt-beige/ZA82C2F01B323B26B0825Z/p/?o=a18ddde94a99eebb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "price": 619,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/fogwear-men-s-half-zip-collar-and-front-pocket-sweatshirt-beige/ZA82C2F01B323B26B0825Z/p/?o=a18ddde94a99eebb"
     }
@@ -43961,7 +43962,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نون حاليًا، وآخر سعر ظهر 619 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-men",
@@ -43969,15 +43970,16 @@
    "drop": false,
    "id": "noon-men-feae3z",
    "image": "https://f.nooncdn.com/p/pzsku/ZA0F5F2C23F00A41FEAE3Z/45/_/1791182695/7c2e8ea5-d1ff-4f19-b25e-5e851320ef8c.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "هودي رجالي ميلتون بوكس فيت مزود بسوستة من الأمام وغطاء للرأس — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/men-s-winter-box-fit-zip-up-hoodie-with-a-hood/ZA0F5F2C23F00A41FEAE3Z/p/?nav_ctx=eyJucCI6dHJ1ZX0.jLK_IP_rWA9B8jQmn_ne-A&o=e0c0209770e1f8fb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
-     "price": 624,
+     "last_checked": "2026-12-25",
+     "old_price": 1500,
+     "price": 629,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/men-s-winter-box-fit-zip-up-hoodie-with-a-hood/ZA0F5F2C23F00A41FEAE3Z/p/?nav_ctx=eyJucCI6dHJ1ZX0.jLK_IP_rWA9B8jQmn_ne-A&o=e0c0209770e1f8fb"
@@ -43986,8 +43988,8 @@
    "spec": "بسوستة • بكابوشة • ميلتون",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 624 لـ 629 — استنى نزول"
   },
   {
    "category": "fashion-men",
@@ -43995,14 +43997,14 @@
    "drop": false,
    "id": "noon-men-2e1ffz",
    "image": "https://f.nooncdn.com/p/pzsku/Z43CC9F67DF119702E1FFZ/45/_/1792994309/1bfccb9f-ebb2-463f-bd6a-fbc19bbab188.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "سويت شيرت رجالي ميلتون شتوي مزود بياقة وتطريز علي الصدر — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/men-s-winter-melton-sweatshirt-with-a-collar-and-embroidery-on-the-chest/Z43CC9F67DF119702E1FFZ/p/?o=b740b976dae5803f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "price": 641,
      "stale": false,
      "store": "noon",
@@ -44021,14 +44023,15 @@
    "drop": false,
    "id": "noon-men-fa61bz",
    "image": "https://f.nooncdn.com/p/pzsku/ZE6E88F695C2E3C0FA61BZ/45/_/1729008666/5d5cb626-aabd-4358-a886-5e8b43cf4843.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "جاكيت رجالي جبردين ببطانة داخلية وسوستة — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/mens-jabardine-lining-jacket-with-zipper-and-front-pockets/ZE6E88F695C2E3C0FA61BZ/p/?o=ze6e88f695c2e3c0fa61bz-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
+     "old_price": 1074,
      "price": 655,
      "stale": false,
      "store": "noon",
