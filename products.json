@@ -54557,15 +54557,15 @@
    "drop": false,
    "id": "justfashionnow-223904857",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2022-05-30/3e1c7734b3e267b6d18a484732b6a8d3.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "صندل Women's Comfy Orthotic Sandals Women's Arch Support Flat — جست فاشون ناو",
    "retailers": [
     {
      "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fretro-solid-color-casual-velcro-portable-sandals-13455171%3Fsku%3DSA4QFBCA8C2E",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
-     "last_checked": "2026-12-21",
+     "in_stock": false,
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1731,
      "price_usd": 32.0,
@@ -54586,7 +54586,7 @@
    "drop": false,
    "id": "noracora-266236523",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-05/01/a243698d5839c67a915dbd4a0e1338d5.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "صندل Women Casual Leather Comfy Wedge Sandals — نوراكورا",
    "retailers": [
     {
@@ -54594,7 +54594,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1569,
      "price_usd": 29.0,
@@ -54615,15 +54615,15 @@
    "drop": false,
    "id": "noracora-263236500",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/prod/images/2023-04-25/8806840444e7c51074ae03b03810e566.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "صندل Colorful PVC Double Straps Rhinestone Chunky Heeled — نوراكورا",
    "retailers": [
     {
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcolor-block-summer-party-daily-round-toe-plus-size-slip-on-dress-shoes-pvc-slide-sandals-for-women-15210084%3Fsku%3DSL444B721E8F",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
-     "last_checked": "2026-12-21",
+     "in_stock": false,
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -54644,7 +54644,7 @@
    "drop": false,
    "id": "noracora-287313074",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-03/24/28e4020821c22f3a0f4224a4c08c3e8e.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "صندل Vintage Plain Hook And Loop Low Heel Strappy Sandals — نوراكورا",
    "retailers": [
     {
@@ -54652,7 +54652,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1460,
      "price_usd": 27.0,
@@ -54673,7 +54673,7 @@
    "drop": false,
    "id": "noracora-275140934",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-03/15/70e150fd55f9167cc36ac11b68806087.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "حذاء Casual Vacation Sequins Slip On High Heel Slide Sandals — نوراكورا",
    "retailers": [
     {
@@ -54681,10 +54681,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 1947,
-     "price_usd": 36.0,
+     "old_price": 1947,
+     "price": 1569,
+     "price_usd": 29.0,
      "stale": false,
      "store": "noracora",
      "url": "https://noracora.com/products/casual-plain-slip-on-high-heel-slide-sandals-16259595?sku=SL3FB9063BCC"
@@ -54693,8 +54694,8 @@
    "spec": "حذاء • كعب",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,947 لـ 1,569 جنيه — وفّرت 378 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "shoes",
@@ -54702,7 +54703,7 @@
    "drop": false,
    "id": "justfashionnow-282051836",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/25/9543e36d66d45e67d5c461a370d5b70f.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "صندل Women's Summer New Retro Casual Versatile Sandals — جست فاشون ناو",
    "retailers": [
     {
@@ -54710,7 +54711,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1460,
      "price_usd": 26.99,
