@@ -54208,7 +54208,7 @@
    "drop": false,
    "id": "justfashionnow-286773456",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-02/14/0ca41098fe0e2d3ab6c1102364a9e150.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "تيشيرت Women Abstract Long Sleeve Tee T-shirt Crew Neck — جست فاشون ناو",
    "retailers": [
     {
@@ -54216,10 +54216,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 1406,
-     "price_usd": 25.99,
+     "old_price": 1406,
+     "price": 1195,
+     "price_usd": 22.09,
      "stale": false,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/women-abstract-long-sleeve-tee-t-shirt-crew-neck-printing-casual-tunic-spring-fall-top-17016979?sku=T-2E8138CF41"
@@ -54228,8 +54229,8 @@
    "spec": "تيشيرت • أكمام طويلة • رقبة دائرية • مطبوع",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,406 لـ 1,195 جنيه — وفّرت 211 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -54237,7 +54238,7 @@
    "drop": false,
    "id": "justfashionnow-283298700",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-07/10/668cb2ec30aea414121cbf1ecb68acd1.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "تيشيرت Women Abstract Long Sleeve Tee T-shirt Crew Neck — جست فاشون ناو",
    "retailers": [
     {
@@ -54245,7 +54246,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1406,
      "price_usd": 25.99,
@@ -54266,7 +54267,7 @@
    "drop": false,
    "id": "noracora-263144232",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-03/21/85da7421104660b210c2b6f69280b2b5.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان ميدي Lace Cotton And Linen Casual Plain Pockets Dress — نوراكورا",
    "retailers": [
     {
@@ -54274,7 +54275,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2218,
      "price_usd": 41.0,
@@ -54295,7 +54296,7 @@
    "drop": false,
    "id": "justfashionnow-281786825",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/07/f5c64364c9e3d95695b71e4ceed42b81.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women Floral Short Sleeve Summer Dress V Neck — جست فاشون ناو",
    "retailers": [
     {
@@ -54303,7 +54304,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1514,
      "price_usd": 27.99,
@@ -54324,7 +54325,7 @@
    "drop": false,
    "id": "justfashionnow-291056848",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/17/d6d55a906eb75e38958fb89ea4920607.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "منتج Women Floral Long Sleeve Hoodie Casual Spring/Fall — جست فاشون ناو",
    "retailers": [
     {
@@ -54332,7 +54333,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2001,
      "price_usd": 36.99,
@@ -54353,7 +54354,7 @@
    "drop": false,
    "id": "noracora-282370649",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/21/a660774396b33c73b5dd03dde5e82421.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Women Floral Two-Piece Set Party Long Sleeve Casual — نوراكورا",
    "retailers": [
     {
@@ -54361,7 +54362,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2218,
      "price_usd": 41.0,
