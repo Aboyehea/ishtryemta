@@ -2089,10 +2089,10 @@
   {
    "category": "tools",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "bosch-gsb-570",
    "image": "https://ahmediahardware.com/wp-content/uploads/2021/03/0016685_bosch-drill-impact-drill-gsb570-professional_635.jpeg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "شنيور بوش GSB 570",
    "old_price": 2803,
    "retailers": [
@@ -2100,9 +2100,9 @@
      "affiliate_url": "https://jmia.io/SNVjH7k",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 2600,
-     "price": 2070,
+     "price": 1776,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/bosch-gsb-570-impact-drill-570w-134338418.html"
@@ -2111,7 +2111,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/bosch-gsb-570-professional-impact-drill-570-watt/Z173F3267D9DABE3C6866Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 2803,
      "price": 2662.85,
      "stale": false,
@@ -2122,34 +2122,35 @@
    "spec": "570 واط، ظرف 13 مم، وضع طرق للحفر في الخرسانة والخشب والمعدن",
    "stores_priced": 2,
    "stores_tracked": 2,
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 1,955 لـ 2,070 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,070 لـ 1,776 — وفّرت 294 جنيه"
   },
   {
    "category": "tools",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "bosch-gsb-16-re",
    "image": "https://product-cdn.foerch.com/cdncontent/d190002/derivates/42/263/048/web_c4_product_512_53322161_HB1_SU.png",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "شنيور بوش GSB 16 RE",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/K0fGrJI",
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "price": 4400,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/bosch-gsb-16-re-13mm-750w-professional-impact-drill-134437792.html"
+     "url": "https://www.jumia.com.eg/bosch-gsb-16-re-13mm-750w-professional-impact-drill-134437792.html",
+     "old_price": null
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/bosch-gsb-16-re-13mm-chuck-drill-750w-standard-hammer-0-2600-rpm-with-carry-case/Z7F3E0EFCD9BE32ED76CFZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-23",
+     "in_stock": false,
+     "last_checked": "2026-12-25",
      "price": 4150,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/bosch-gsb-16-re-13mm-chuck-drill-750w-standard-hammer-0-2600-rpm-with-carry-case/Z7F3E0EFCD9BE32ED76CFZ/p/"
     }
@@ -2157,16 +2158,16 @@
    "spec": "750 واط، ظرف 13 مم، سرعة متغيرة، مع شنطة",
    "stores_priced": 2,
    "stores_tracked": 2,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 4,400 لـ 4,150 — وفّرت 250 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 4,150 لـ 4,400 — استنى نزول"
   },
   {
    "category": "tools",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "bosch-gws-700",
    "image": "https://suministrosgonzacar.es/cdn/shop/files/gws700.jpg?v=1739867776&width=1445",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "صاروخ بوش GWS 700",
    "old_price": 2069,
    "retailers": [
@@ -2174,7 +2175,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/bosch-gws700-4-5-115-mm-angle-grinder-710-w-professional-grinding-cutting-tool-with-ergonomic-design/ZE862B5E657D3DDA9003EZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 2069,
      "price": 1799,
      "stale": false,
@@ -2185,9 +2186,9 @@
      "affiliate_url": "https://jmia.io/qKA2XAJ",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 2600,
-     "price": 2070,
+     "price": 1776,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/bosch-gws-700-professional-angle-grinder-710-w-134338424.html"
@@ -2197,15 +2198,15 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,799 جنيه"
+   "verdict_reason": "نزل من 1,799 لـ 1,776 — وفّرت 23 جنيه"
   },
   {
    "category": "car",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "total-ttac2506",
    "image": "https://elcolonizador.com/wp-content/uploads/2026/02/TTAC2506_2_700x700.webp",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "كومبروسر توتال TTAC2506 لنفخ إطارات السيارة",
    "old_price": 2000,
    "retailers": [
@@ -2213,7 +2214,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/heavy-duty-12v-portable-air-compressor-tire-inflator-120-psi-double-cylinder-with-pressure-gauge-led-light-5m-air-hose/N53299270A/p/?o=b70dccc24baf755e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 2000,
      "price": 1470,
      "stale": false,
@@ -2224,7 +2225,7 @@
      "affiliate_url": "https://jmia.io/JlFNXpF",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 2299,
      "price": 1855,
      "stale": false,
@@ -2236,7 +2237,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,490 لـ 1,470 جنيه — وفّرت 20 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 1,470 جنيه"
   },
   {
    "category": "car",
@@ -2244,14 +2245,14 @@
    "drop": false,
    "id": "xiaomi-mijia-car-vacuum",
    "image": "https://cdn.plntky.com/price-boxes/c1ec11404c/8047.jpg?t=1787903424",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "مكنسة سيارة شاومي ميجيا اللاسلكية",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/bo0n7Wa",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 6343,
      "price": 5515.02,
      "stale": false,
@@ -2262,18 +2263,19 @@
      "affiliate_url": "https://www.noon.com/egypt-en/mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large-dust-cup-5-stage-filtration-cyclonic-dust-collector-one-touch-dust-ejection-2400mah-battery-black/Z5EC113C2E02265B2145FZ/p/?o=e3a8de557c37069d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "price": 5500,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large-dust-cup-5-stage-filtration-cyclonic-dust-collector-one-touch-dust-ejection-2400mah-battery-black/Z5EC113C2E02265B2145FZ/p/?o=e3a8de557c37069d"
+     "url": "https://www.noon.com/egypt-en/mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large-dust-cup-5-stage-filtration-cyclonic-dust-collector-one-touch-dust-ejection-2400mah-battery-black/Z5EC113C2E02265B2145FZ/p/?o=e3a8de557c37069d",
+     "old_price": null
     }
    ],
    "spec": "شفط 21kPa، بطارية 2400mAh، فلترة 5 مراحل، كوب غبار 150 مل",
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 5,500 جنيه — استنى نزول"
+   "verdict_reason": "نون أرخص سعر حالي 5,500 جنيه وباقي قطعة واحدة بس — استنى نزول"
   },
   {
    "category": "car",
@@ -2281,35 +2283,37 @@
    "drop": false,
    "id": "70mai-a810-dash-cam",
    "image": "https://m.media-amazon.com/images/I/61WZOIdKuYL._AC_UF894,1000_QL80_.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "كاميرا سيارة 70mai A810 داش كام 4K",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/a810-2-dash-cam-set-true-4k-hdr-dual-vision-built-in-gps-logger-adas-starvis-2-imx-678-150-wide-sensor-optional-parking-mode-with-motion-detection-time-lapse/N70071521V/p/?o=b688a4730a1d422d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "price": 12443,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/a810-2-dash-cam-set-true-4k-hdr-dual-vision-built-in-gps-logger-adas-starvis-2-imx-678-150-wide-sensor-optional-parking-mode-with-motion-detection-time-lapse/N70071521V/p/?o=b688a4730a1d422d"
+     "url": "https://www.noon.com/egypt-en/a810-2-dash-cam-set-true-4k-hdr-dual-vision-built-in-gps-logger-adas-starvis-2-imx-678-150-wide-sensor-optional-parking-mode-with-motion-detection-time-lapse/N70071521V/p/?o=b688a4730a1d422d",
+     "old_price": null
     },
     {
      "affiliate_url": "https://jmia.io/hzIBF37",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "price": 14409.95,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/generic-70mai-a810s-4k-dash-cam-front-and-rear-4k1080p-dual-starvis-2-car-dash-camera-for-cars-4g-lte-remote-access-ai-motion-detection-wifi-6-5-gps-24h-parking-mode-hdr-night-vision-voice-control-adas-135022603.html"
+     "url": "https://www.jumia.com.eg/generic-70mai-a810s-4k-dash-cam-front-and-rear-4k1080p-dual-starvis-2-car-dash-camera-for-cars-4g-lte-remote-access-ai-motion-detection-wifi-6-5-gps-24h-parking-mode-hdr-night-vision-voice-control-adas-135022603.html",
+     "old_price": null
     }
    ],
    "spec": "أمامية 4K + خلفية 1080P، GPS وADAS، رؤية ليلية، مستشعر Sony STARVIS 2",
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 12,443 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 12,443 جنيه وباقي قطعة واحدة بس"
   },
   {
    "category": "phones",
