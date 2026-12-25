@@ -47238,7 +47238,7 @@
    "drop": false,
    "id": "noracora-277488563",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-09/09/86d0f82e5870ecda5b7b0cc542d01f70.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Women Plaid Hoodie Long Sleeve Comfy Casual Coat With — نوراكورا",
    "retailers": [
     {
@@ -47246,7 +47246,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3083,
      "price_usd": 57.0,
@@ -47267,7 +47267,7 @@
    "drop": false,
    "id": "justfashionnow-282022650",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/24/3a1e1b9bd812768a4f8620e6ad56e60d.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women Floral Short Sleeve Summer Printing Dress (موديل 022650) — جست فاشون ناو",
    "retailers": [
     {
@@ -47275,10 +47275,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2434,
-     "price_usd": 44.99,
+     "old_price": 2434,
+     "price": 2271,
+     "price_usd": 41.99,
      "stale": false,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/women-floral-short-sleeve-summer-printing-dress-v-neck-daily-casual-maxi-a-line-dress-16748233?sku=DR4O214366A0"
@@ -47287,8 +47288,8 @@
    "spec": "فستان كاجوال • أكمام قصيرة • رقبة V • مشجر",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,434 لـ 2,271 جنيه — وفّرت 163 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -47303,12 +47304,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcotton-casual-plain-paperbag-waist-wide-leg-pants-15575317%3Fsku%3DPA5O7846876A",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 34.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/cotton-casual-plain-paperbag-waist-wide-leg-pants-15575317?sku=PA5O7846876A"
     }
@@ -47317,7 +47318,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,839 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -47325,7 +47326,7 @@
    "drop": false,
    "id": "justfashionnow-281337734",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-02/28/256ddbe5e7d010f820d75764560dcbe0.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Women Floral Printing Two-Piece Set Daily Three Quarter — جست فاشون ناو",
    "retailers": [
     {
@@ -47333,7 +47334,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2325,
      "price_usd": 42.99,
@@ -47354,7 +47355,7 @@
    "drop": false,
    "id": "noracora-280719926",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-01/14/d2d6c8c0dd530fc4723d0f4da778b2a9.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Ethnic Crew Neck Long Sleeve Comfy Vintage Maxi — نوراكورا",
    "retailers": [
     {
@@ -47362,7 +47363,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2218,
      "price_usd": 41.0,
@@ -47383,7 +47384,7 @@
    "drop": false,
    "id": "noracora-281798897",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/29/52c346abefab3fe5d416a3be4401cf3a.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Floral Crew Neck Three Quarter Sleeve Comfy — نوراكورا",
    "retailers": [
     {
@@ -47391,7 +47392,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2434,
      "price_usd": 45.0,
