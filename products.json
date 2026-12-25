@@ -6885,10 +6885,10 @@
   {
    "category": "phones",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "samsung-galaxy-a17-4g-8gb-256gb-gray",
    "image": "https://f.nooncdn.com/p/pzsku/ZDCCD849DD0EE53D33027Z/45/_/1774535657/e99b181e-6424-412c-9119-7a835125c506.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج جالاكسي A17 (4G) — 8 جيجا رام + 256 جيجا — رمادي",
    "old_price": 18888,
    "retailers": [
@@ -6896,9 +6896,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-gray-8gb-ram-256gb-middle-east-version/N70214274V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 18888,
-     "price": 16699,
+     "price": 17555,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-gray-8gb-ram-256gb-middle-east-version/N70214274V/p/"
@@ -6907,8 +6907,8 @@
    "spec": "شريحتين • 4G • رمادي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 16,699 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 16,699 لـ 17,555 — استنى نزول"
   },
   {
    "category": "phones",
@@ -6916,7 +6916,7 @@
    "drop": false,
    "id": "samsung-galaxy-a17-4g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZC23004F18866BE534A7CZ/45/_/1772091159/8bc2da34-2ffd-41e2-95d5-07bf76987f9b.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-25",
    "name": "سامسونج جالاكسي A17 (4G) — 8 جيجا رام + 256 جيجا — أسود",
    "old_price": 18888,
    "retailers": [
@@ -6924,9 +6924,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-black-8gb-ram-256gb-middle-east-version/N70214277V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 18888,
-     "price": 16699,
+     "price": 17721.55,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-black-8gb-ram-256gb-middle-east-version/N70214277V/p/"
@@ -6935,16 +6935,16 @@
    "spec": "شريحتين • 4G • أسود",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 16,699 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 16,699 لـ 17,721.55 — استنى نزول"
   },
   {
    "category": "phones",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "samsung-galaxy-a17-5g-8gb-256gb-gray",
    "image": "https://f.nooncdn.com/p/pzsku/Z020A2AE6891C6407D3EAZ/45/_/1790066543/b772b854-497d-4d2c-8dd0-1ccddbc39244.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-25",
    "name": "سامسونج جالاكسي A17 (5G) — 8 جيجا رام + 256 جيجا — رمادي",
    "old_price": 20999,
    "retailers": [
@@ -6952,7 +6952,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-gray-8gb-256gb-5g-middle-east-version/N70202456V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 20999,
      "price": 18444,
      "stale": false,
@@ -6964,7 +6964,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 18,518 لـ 18,444 — وفّرت 74 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 18,444 جنيه"
   },
   {
    "category": "phones",
@@ -6972,7 +6972,7 @@
    "drop": false,
    "id": "samsung-galaxy-a17-5g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZC7339201765BCD7A37B5Z/45/_/1772091264/aba96d86-0c9a-455d-bd8d-0a3179ef8f9b.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-25",
    "name": "سامسونج جالاكسي A17 (5G) — 8 جيجا رام + 256 جيجا — أسود",
    "old_price": 20999,
    "retailers": [
@@ -6980,7 +6980,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-black-8gb-256gb-5g-middle-east-version/N70202458V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 20999,
      "price": 18444,
      "stale": false,
@@ -7000,7 +7000,7 @@
    "drop": false,
    "id": "samsung-galaxy-a36-5g-8gb-256gb-white",
    "image": "https://f.nooncdn.com/p/pzsku/Z63E803B18D0F958307EDZ/45/_/1772090943/825d7a14-f2a3-448e-b7ac-7fa09c6454f9.jpg",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-25",
    "name": "سامسونج جالاكسي A36 (5G) — 8 جيجا رام + 256 جيجا — أبيض",
    "old_price": 27999,
    "retailers": [
@@ -7008,7 +7008,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a36-5g-dual-sim-awesome-white-8gb-ram-256gb-middle-east-version/N70158921V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 27999,
      "price": 20999,
      "stale": false,
@@ -7028,14 +7028,14 @@
    "drop": false,
    "id": "samsung-galaxy-a56-5g-8gb-128gb-graphite",
    "image": "https://f.nooncdn.com/p/pzsku/Z257ECC14A206BD37F1AFZ/45/_/1772091242/1e851aa9-1451-4efa-8000-2efc248d4a94.jpg",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-25",
    "name": "سامسونج جالاكسي A56 (5G) — 8 جيجا رام + 128 جيجا — جرافيت",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ram-128gb-middle-east-version/N70158926V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "price": 24000,
      "stale": true,
      "store": "noon",
