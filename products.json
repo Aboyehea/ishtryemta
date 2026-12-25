@@ -7591,14 +7591,14 @@
    "drop": false,
    "id": "iphone-17-pro-max-5g-blue-nano-esim",
    "image": "https://f.nooncdn.com/p/pzsku/ZF8F23AF4C4648FEF30D2Z/45/_/1784038518/06f74914-f2e4-433a-a0ba-1142d60b9630.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "آيفون 17 Pro Max (5G) — أزرق داكن",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-pro-max-deep-blue-256-gigabyte-nano-esim-5g-with-facetime-middle-east-version/N70386269V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 111998.95,
      "read_at": "2026-12-23T10:45:00+02:00",
@@ -7619,16 +7619,16 @@
    "drop": false,
    "id": "iphone-17-pro-max-5g-256gb-blue-esim-only",
    "image": "https://f.nooncdn.com/p/pzsku/Z4AEC1BA6ECB4841878ECZ/45/_/1779094376/a09b4e3f-6baf-4adb-831b-07995a07bc61.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "آيفون 17 Pro Max (5G) — 256 جيجا — أزرق داكن — eSIM فقط",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-esim-only-deep-blue-5g-with-facetime-international-version/N70211466V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
-     "price": 97776.5,
+     "price": 97776.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-esim-only-deep-blue-5g-with-facetime-international-version/N70211466V/p/"
@@ -7638,24 +7638,24 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 97,776.5 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 97,776.95 جنيه"
   },
   {
    "category": "phones",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "iphone-17-pro-max-5g-256gb-silver-nano-esim",
    "image": "https://f.nooncdn.com/p/pzsku/ZFC571AA8D309058BD336Z/45/_/1779094448/7f4046ca-e346-46ca-b7c2-30ade97226b9.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "آيفون 17 Pro Max (5G) — 256 جيجا — فضي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256gb-nano-sim-esim-silver-5g-with-facetime-international-version/N70211578V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
-     "price": 101444.25,
+     "price": 101545.3,
      "read_at": "2026-12-19T22:47:00+02:00",
      "stale": false,
      "store": "noon",
@@ -7666,7 +7666,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 101,444.25 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 101,545.3 جنيه"
   },
   {
    "category": "phones",
@@ -7674,16 +7674,16 @@
    "drop": false,
    "id": "iphone-17-pro-max-5g-256gb-silver-esim-only",
    "image": "https://f.nooncdn.com/p/pzsku/Z70429BD50D391C2CB0C1Z/45/_/1779094672/2c253ab7-e018-4bb7-a1cd-8ce1571839f6.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "آيفون 17 Pro Max (5G) — 256 جيجا — فضي — eSIM فقط",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-esim-only-silver-5g-with-facetime-international-version/N70211464V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
-     "price": 101868.8,
+     "price": 101870.1,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-esim-only-silver-5g-with-facetime-international-version/N70211464V/p/"
@@ -7692,9 +7692,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-silver-5g-e-sim-only-middle-east-version/N70211544V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
-     "price": 101968.85,
+     "price": 101970.1,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/iphone-17-pro-max-256-gb-silver-5g-e-sim-only-middle-east-version/N70211544V/p/"
@@ -7704,24 +7704,24 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 101,868.8 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 101,870.1 جنيه"
   },
   {
    "category": "phones",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "oppo-a6x-4g-4gb-64gb-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z4374DEA24EA950ACD397Z/45/_/1782645920/9f2c1953-8e53-4505-8dea-e1395d572503.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "أوبو A6X (4G) — 4 جيجا رام + 64 جيجا — أزرق ثلجي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/a6x-dual-sim-ice-blue-4gb-ram-64gb-4g-middle-east-version/N70275924V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
-     "price": 9970,
+     "price": 9895,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/a6x-dual-sim-ice-blue-4gb-ram-64gb-4g-middle-east-version/N70275924V/p/"
@@ -7731,7 +7731,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 9,970 جنيه"
+   "verdict_reason": "نزل من 9,970 لـ 9,895 — وفّرت 75 جنيه"
   },
   {
    "category": "phones",
@@ -7739,14 +7739,14 @@
    "drop": false,
    "id": "oppo-a6x-4g-4gb-64gb-purple",
    "image": "https://f.nooncdn.com/p/pzsku/ZF2D882BA41E4CCE575CDZ/45/_/1780306570/9fd5cf97-5966-4157-99e8-41818503591d.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "أوبو A6X (4G) — 4 جيجا رام + 64 جيجا — بنفسجي غامق",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/a6x-dual-sim-plum-purple-4gb-ram-64gb-4g-middle-east-version/N70275701V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 9999,
      "stale": false,
