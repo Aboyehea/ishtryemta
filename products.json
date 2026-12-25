@@ -45842,7 +45842,7 @@
    "drop": false,
    "id": "noracora-284378015",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/03/737db3d085ff0b741ddb0ccc3cb165b5.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Floral Spring/Fall Dress Crew Neck Long Sleeve — نوراكورا",
    "retailers": [
     {
@@ -45850,7 +45850,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1677,
      "price_usd": 31.0,
@@ -45878,12 +45878,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-plain-hoodie-long-sleeve-comfy-casual-midi-dress-16522307%3Fsku%3DDRAA327CDA0C",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 34.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-plain-hoodie-long-sleeve-comfy-casual-midi-dress-16522307?sku=DRAA327CDA0C"
     }
@@ -45892,7 +45892,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,839 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -45900,7 +45900,7 @@
    "drop": false,
    "id": "justfashionnow-288358953",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-05/29/bc02e78cc863da14230ec88a545aeabb.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بلوزة Women 4th of July Patriotic Floral Shirt V Neck Long — جست فاشون ناو",
    "retailers": [
     {
@@ -45908,7 +45908,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1676,
      "price_usd": 30.99,
@@ -45929,7 +45929,7 @@
    "drop": false,
    "id": "noracora-287022783",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/05/59d59304b384806545bc755c37a43ec2.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بلوزة V Neck Long Sleeve Floral Printing Regular — نوراكورا",
    "retailers": [
     {
@@ -45937,7 +45937,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1569,
      "price_usd": 29.0,
@@ -45958,7 +45958,7 @@
    "drop": false,
    "id": "noracora-289040900",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/20/72b4923b98ce3a40dead0899e58618ae.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بلوزة Crew Neck Long Sleeve Floral Printing Lightweight — نوراكورا",
    "retailers": [
     {
@@ -45966,7 +45966,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1731,
      "price_usd": 32.0,
@@ -45987,7 +45987,7 @@
    "drop": false,
    "id": "noracora-275790743",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/prod/images/2024-05-31/ca4334ff689d9ab8e0cbadadbf2a6d29.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بلوزة Shirt Collar Long Sleeve Striped Regular Loose Blouse — نوراكورا",
    "retailers": [
     {
@@ -45995,7 +45995,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1893,
      "price_usd": 35.0,
