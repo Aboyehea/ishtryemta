@@ -138,16 +138,16 @@
    "drop": true,
    "id": "redmi-note-15",
    "image": "https://www.tgfone.com/img_master/product/medium/20260115170512_1.jpg?v=2026-01-15%2017:05:13",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ريدمي نوت 15 (4G) — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/1hUzHuf",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-19",
+     "in_stock": false,
+     "last_checked": "2026-12-25",
      "price": 19000,
-     "stale": true,
+     "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/redmi-note-15-dual-sim-4g-8gb-256gb-glacier-blue-xiaomi-mpg3968142.html"
     },
@@ -164,8 +164,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-blue-8gb-ram-256gb-4g-middle-east-version/N70286269V/p/?o=e0df4dab78107cfe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
-     "old_price": null,
+     "last_checked": "2026-12-25",
      "price": 17999,
      "stale": false,
      "store": "noon",
@@ -176,7 +175,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 17,999 جنيه — نزل من 19,000، اشتري دلوقتي"
+   "verdict_reason": "نون أرخص سعر حالي 17,999 جنيه، وجوميا غير متوفر حاليًا — السعر ده أقل من آخر سعر جوميا 19,000."
   },
   {
    "category": "phones",
@@ -184,7 +183,7 @@
    "drop": true,
    "id": "galaxy-a17",
    "image": "https://f.nooncdn.com/p/pzsku/ZDCCD849DD0EE53D33027Z/45/_/1774535657/e99b181e-6424-412c-9119-7a835125c506.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج جالاكسي A17 (4G) — 8 جيجا رام + 256 جيجا",
    "old_price": 18888,
    "retailers": [
@@ -201,7 +200,7 @@
      "affiliate_url": "https://jmia.io/8qjyMLC",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 19999,
      "price": 17935,
      "stale": false,
@@ -212,7 +211,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-gray-8gb-ram-256gb-middle-east-version/N70214274V/p/?o=dc70b4c5afeb136c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 18888,
      "price": 16699,
      "stale": false,
@@ -58954,7 +58953,6 @@
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-25",
-     "old_price": null,
      "price": 4500,
      "stale": false,
      "store": "jumia",
@@ -58976,7 +58974,7 @@
    "stores_priced": 2,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "سعر نون المرجعي 3,096 جنيه، وجوميا أغلى منه بـ1,404 جنيه وباقي قطعة واحدة بس — متشتريش دلوقتي واستنى سعر جوميا ينزل."
+   "verdict_reason": "سعر نون المرجعي 3,096 جنيه وباقي قطعتين بس على نون، وجوميا أغلى منه بـ1,404 جنيه — متشتريش دلوقتي واستنى سعر جوميا ينزل."
   },
   {
    "category": "perfumes",
