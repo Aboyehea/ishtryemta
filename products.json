@@ -11188,7 +11188,7 @@
    "drop": false,
    "id": "toshiba-43inch-43v35rp",
    "image": "https://f.nooncdn.com/p/pzsku/Z52E2AC894FF603C4A457Z/45/_/1779705137/d89d9049-8cc8-474f-867f-b470ca3a18ab.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "توشيبا 43 بوصة HD — 43V35RP",
    "retailers": [
     {
@@ -11198,8 +11198,9 @@
      "last_checked": "2026-12-23",
      "old_price": 18999,
      "price": 14099,
-     "stale": true,
+     "stale": false,
      "store": "noon",
+     "unavailable": true,
      "url": "https://www.noon.com/egypt-en/43-inch-hd-ready-smart-led-tv-with-vidaa-os-regza-engine-dolby-audio-43v35rp-black/N70267283V/p/"
     }
    ],
@@ -11215,16 +11216,16 @@
    "drop": true,
    "id": "lg-43inch-43lm6300pvb",
    "image": "https://f.nooncdn.com/p/pzsku/Z7878CB42C66284FADF3CZ/45/_/1780306978/3b085fdd-e77c-44fd-92aa-6ab6bc2bbf33.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "إل جي 43 بوصة FHD — 43LM6300PVB",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/43-inch-led-smart-tv-43lm6300pvb-43lm6370pva-black/N45968078A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
-     "price": 15599,
+     "price": 15550,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/43-inch-led-smart-tv-43lm6300pvb-43lm6370pva-black/N45968078A/p/"
@@ -11234,7 +11235,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 15,777 لـ 15,599 جنيه — وفّرت 178 جنيه"
+   "verdict_reason": "نزل من 15,599 لـ 15,550 — وفّرت 49 جنيه وباقي 3 قطع بس"
   },
   {
    "category": "screens",
@@ -11242,14 +11243,14 @@
    "drop": true,
    "id": "haier-55inch-h55k85gux-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z128B2994FD5825AB547BZ/45/_/1782992587/cb05bd97-4723-47a2-ace0-a8298a461b72.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "هاير 55 بوصة 4K UHD — H55K85GUX",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-4k-uhd-smart-google-tv-with-hdr10-hdmi-2-1-allm-vrr-chromecast-built-in-satellite-receiver-h55k85gux-black/N70379513V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 19998,
      "price": 18300,
      "stale": false,
@@ -11261,7 +11262,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 18,300 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "نون أرخص سعر حالي 18,300 جنيه — السعر نازل، اشتري دلوقتي وباقي قطعتين بس"
   },
   {
    "category": "screens",
@@ -11269,7 +11270,7 @@
    "drop": false,
    "id": "hisense-55inch-55a6n-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z124CEA9FA6DC674F05CAZ/45/_/1779635493/a1b7fdfb-8648-417d-baef-f3024f6e6e72.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "هايسنس 55 بوصة 4K UHD — 55A6N",
    "retailers": [
     {
@@ -11279,8 +11280,9 @@
      "last_checked": "2026-12-23",
      "old_price": null,
      "price": 19999,
-     "stale": true,
+     "stale": false,
      "store": "noon",
+     "unavailable": true,
      "url": "https://www.noon.com/egypt-en/55-inch-4k-uhd-vidaa-smart-tv-55-inch-dolby-vision-game-mode-plus-dts-virtual-x-tv-voice-control-dual-volume-control-55a6n-black/N70102527V/p/"
     }
    ],
@@ -11296,14 +11298,14 @@
    "drop": true,
    "id": "toshiba-55inch-55c350rp-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z30287332EA712131F722Z/45/_/1783519858/3056dc8f-9690-4659-b0ca-7645dfd5f6f9.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "توشيبا 55 بوصة 4K UHD — 55C350RP",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-c350rp-4k-uhd-smart-led-tv-with-vidaa-u9-os-dolby-vision-dolby-atmos-regza-engine-55c350rp-black/N70267274V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 22000,
      "price": 18949,
      "stale": false,
@@ -11315,7 +11317,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 19,499 لـ 18,949 جنيه — وفّرت 550 جنيه"
+   "verdict_reason": "نزل من 19,499 لـ 18,949 جنيه — وفّرت 550 جنيه وباقي 4 قطع بس"
   },
   {
    "category": "screens",
@@ -11323,16 +11325,16 @@
    "drop": false,
    "id": "haier-55inch-h55s80gux-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z2ED259A6AC218AE88554Z/45/_/1785288153/ae224de1-0d5f-4767-8faa-4b4449b44e9c.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "هاير 55 بوصة QLED 4K — H55S80GUX",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-4k-uhd-qled-smart-tv-with-built-in-receiver-h55s80gux-black/N70379494V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
-     "price": 20999,
+     "price": 21190,
      "read_at": "2026-12-23T13:47:00+02:00",
      "stale": false,
      "store": "noon",
@@ -11343,7 +11345,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 20,999 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 21,190 جنيه وباقي قطعة واحدة بس"
   },
   {
    "category": "screens",
