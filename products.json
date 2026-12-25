@@ -6713,14 +6713,14 @@
    "drop": false,
    "id": "xiaomi-air-compressor-2-pro",
    "image": "https://kartmaster.ru/upload/resize_cache/iblock/46f/500_500_140cd750bba9870f18aada2478b24840a/vy3fnjryp42evw6ta0o84bamx6pp40pj.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "منفاخ إطارات شاومي المحمول 2 برو — 150 PSI، بطارية تدوم حتى 16 إطار",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/pEPt72u",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "price": 5412,
      "stale": false,
      "store": "jumia",
@@ -6730,7 +6730,7 @@
      "affiliate_url": "https://www.noon.com:443/egypt-en/xiaomi-portable-electric-air-compressor-2-pro/ZCA65E9A95DD90CBE7DC7Z/p/?gad_campaignid=23946618636&o=f3e452ce30cc750c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 3899,
      "stale": false,
@@ -6742,7 +6742,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 3,599 لـ 3,899 — استنى نزول"
+   "verdict_reason": "نون أرخص سعر حالي 3,899 جنيه — السعر أعلى من أقل سعر سابق، استنى نزول"
   },
   {
    "category": "power-banks",
@@ -6750,14 +6750,14 @@
    "drop": false,
    "id": "cellularline-power-bank-20000mah-20w",
    "image": "https://f.nooncdn.com/p/pzsku/Z56D65C1557E4A6121C0FZ/45/_/1773139266/259e46b7-0475-43a8-a97e-7a4dfde8338e.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "باور بانك سيلولار لاين 20000 مللي أمبير — شحن سريع 20 وات (أسود)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/cellularline-20000mah-power-bank-20w-fast-charging-portable-battery-pack-black/Z56D65C1557E4A6121C0FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 699,
      "price": 499,
      "stale": true,
@@ -6777,14 +6777,14 @@
    "drop": false,
    "id": "joyroom-qp192-star-power-bank-20000mah",
    "image": "https://f.nooncdn.com/p/pzsku/Z0B97738D0C54F51842ACZ/45/_/1779704287/769d4016-133c-489b-b7b1-d81b7b1b4fc3.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "باور بانك جوي روم JR-QP192 ستار سيريس 20000 مللي أمبير — 22.5 وات بشاشة رقمية (أسود)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/jr-qp192-star-series-mini-power-bank-20000mah-22-5w-max-super-fast-charging-digital-display-compact-lightweight-dual-usb-c-in-out-usb-a-black/N70357331V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 1225,
      "read_at": "2026-12-23T10:06:00+02:00",
@@ -6797,15 +6797,15 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 884.8 لـ 1,225 — استنى نزول"
+   "verdict_reason": "نون أرخص سعر حالي 1,225 جنيه — السعر أعلى من أقل سعر سابق، استنى نزول"
   },
   {
    "category": "power-banks",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "bipow-2-power-bank-20000mah-20w",
    "image": "https://f.nooncdn.com/p/pzsku/Z855E5C21171AE0AF6B2CZ/45/_/1792433077/b74a2fe7-d9dd-4318-b7d9-8e194a38c89e.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "باور بانك بايبو 2 — 20000 مللي أمبير 20 وات بشاشة LED وكابل USB-C مدمج (أسود)",
    "old_price": 1700,
    "retailers": [
@@ -6813,7 +6813,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/bipow-2-power-bank-20000mah-20w-with-digital-led-display-qc-pd-1-x-usb-a-1-x-usb-c-built-in-usb-c-cable-p10077101113-01-black/N70340413V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 1599,
      "price": 899,
      "stale": false,
@@ -6825,22 +6825,22 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 999 لـ 899 — وفّرت 100 جنيه على نون"
+   "verdict_reason": "نون أرخص سعر حالي 899 جنيه"
   },
   {
    "category": "phones",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "samsung-galaxy-a17-4g-4gb-128gb-gray",
    "image": "https://f.nooncdn.com/p/pzsku/Z7101B8F305CC698C10C8Z/45/_/1772091394/d04c745d-d85d-497d-b61a-0809345e7c26.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج جالاكسي A17 (4G) — 4 جيجا رام + 128 جيجا — رمادي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-gray-4gb-ram-128gb-middle-east-version/N70214283V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 14499,
      "price": 13299,
      "stale": false,
@@ -6852,7 +6852,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 13,299 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "نون أرخص سعر حالي 13,299 جنيه"
   },
   {
    "category": "phones",
@@ -6860,7 +6860,7 @@
    "drop": false,
    "id": "samsung-galaxy-a17-4g-8gb-256gb-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z4E5E81E4C7642DCF7DB2Z/45/_/1772091394/55f601c7-2308-461c-b9ec-92e2330db756.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج جالاكسي A17 (4G) — 8 جيجا رام + 256 جيجا — أزرق فاتح",
    "old_price": 18888,
    "retailers": [
@@ -6868,7 +6868,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-light-blue-8gb-ram-256gb-middle-east-version/N70214292V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 18888,
      "price": 16699,
      "stale": false,
