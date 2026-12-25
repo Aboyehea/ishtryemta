@@ -47420,12 +47420,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-summer-casual-floral-pattern-midi-pullover-short-sleeve-loose-regular-nl-dresses-15452725%3Fsku%3DDR5D805ADCDD",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2434,
      "price_usd": 45.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-summer-casual-floral-pattern-midi-pullover-short-sleeve-loose-regular-nl-dresses-15452725?sku=DR5D805ADCDD"
     }
@@ -47434,7 +47434,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,434 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -47442,7 +47442,7 @@
    "drop": false,
    "id": "noracora-288707735",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/01/13bc14010e471807b680f375ef452626.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بلوزة Crew Neck Long Sleeve Floral Regular Micro-Elasticity — نوراكورا",
    "retailers": [
     {
@@ -47450,7 +47450,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1731,
      "price_usd": 32.0,
@@ -47471,7 +47471,7 @@
    "drop": false,
    "id": "noracora-281442864",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-03/07/eb841675cfdfd1e60c5de958d249f500.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Floral V Neck Short Sleeve Comfy Casual Printing — نوراكورا",
    "retailers": [
     {
@@ -47479,7 +47479,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 34.0,
@@ -47500,7 +47500,7 @@
    "drop": false,
    "id": "noracora-267670428",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-06/29/4be315026c411f5a884e6a1ced40b5f1.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بلوزة Women Summer Shirt V Neck Short Sleeve Floral Regular — نوراكورا",
    "retailers": [
     {
@@ -47508,7 +47508,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1677,
      "price_usd": 31.0,
@@ -47529,7 +47529,7 @@
    "drop": false,
    "id": "justfashionnow-287472327",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/01/035ed01fe00d05a86dbc1e946170427b.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women Floral Short Sleeve Crew Neck Printing (موديل 472327) — جست فاشون ناو",
    "retailers": [
     {
@@ -47537,7 +47537,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2109,
      "price_usd": 38.99,
@@ -47558,7 +47558,7 @@
    "drop": false,
    "id": "noracora-276890308",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-07/25/c01052ca5a77a2ce29ac0ea6b8743bce.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بلوزة Long Sleeve Floral Regular Loose Blouse For Women — نوراكورا",
    "retailers": [
     {
@@ -47566,7 +47566,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1677,
      "price_usd": 31.0,
