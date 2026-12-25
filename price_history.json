@@ -2234,6 +2234,10 @@
   {
    "date": "2026-12-18",
    "lowest": 24330
+  },
+  {
+   "date": "2026-12-25",
+   "lowest": 23399
   }
  ],
  "air-conditioner-1-5-hp-cool-inverter-eco-hsu": [
@@ -2264,6 +2268,10 @@
   {
    "date": "2026-12-18",
    "lowest": 20666
+  },
+  {
+   "date": "2026-12-25",
+   "lowest": 21990
   }
  ],
  "air-conditioner-mission-pro-cooling-only-1-5-msct": [

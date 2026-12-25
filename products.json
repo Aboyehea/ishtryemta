@@ -12191,14 +12191,14 @@
    "drop": true,
    "id": "midea-ac-1-5hp-msct-12cr",
    "image": "https://f.nooncdn.com/p/pzsku/ZD5C35AE18E0E3D9F8F49Z/45/_/1778592203/c50187a1-c096-4a11-8101-333cd9cc0a57.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "تكييف ميديا 1.5 حصان — بارد فقط — MSCT-12CR",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/split-air-conditioner-1-5-horse-power-cooling-only-msct-12cr-white/N52080682A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 19500,
      "stale": false,
@@ -12218,14 +12218,14 @@
    "drop": false,
    "id": "xtreme-pro-1-5hp-cool-only-m1seft-12crn8f-q8",
    "image": "https://f.nooncdn.com/p/pzsku/Z37DE523FCAD188C10E9DZ/45/_/1778592381/38bc7d5a-6191-4c49-ae15-c335edc87bea.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "تكييف إكس تريم برو 1.5 حصان بارد فقط M1SEFT-12CRN8F-Q8 — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/xtreme-pro-1-5hp-cool-only-m1seft-12crn8f-q8-m1seft-12crn8f-q8-white/N70368732V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 24750,
      "price": 19990,
      "stale": false,
@@ -12237,7 +12237,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 18,699 لـ 19,990 جنيه على نون — استنى نزول."
+   "verdict_reason": "السعر طلع من 18,699 لـ 19,990 جنيه على نون — استنى نزول وباقي 4 قطع بس."
   },
   {
    "category": "big",
@@ -12245,16 +12245,16 @@
    "drop": false,
    "id": "air-conditioner-1-5-hp-cool-inverter-eco-hsu",
    "image": "https://f.nooncdn.com/p/pzsku/Z5B14346627319DEB0165Z/45/_/1779094221/d0006212-09e3-43ad-8c9b-110250032cad.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "تكييف 1.5 حصان بارد انفرتر إيكو HSU-12KCSID — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/air-conditioner-1-5-hp-cool-inverter-eco-hsu-12kcsid-white/N70104520V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
-     "old_price": null,
-     "price": 20666,
+     "last_checked": "2026-12-25",
+     "old_price": 30000,
+     "price": 21990,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/air-conditioner-1-5-hp-cool-inverter-eco-hsu-12kcsid-white/N70104520V/p/"
@@ -12263,8 +12263,8 @@
    "spec": "تكييف سبليت 1.5 حصان • انفرتر موفر للطاقة • تبريد فقط • أبيض",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 20,666 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 20,666 لـ 21,990 جنيه على نون — استنى نزول."
   },
   {
    "category": "big",
@@ -12272,16 +12272,16 @@
    "drop": true,
    "id": "ai-eco-master-1-5-hp-inverter-cool-only-split-ac",
    "image": "https://f.nooncdn.com/p/pzsku/Z96E3D8E6D0B3EF0FE3BBZ/45/_/1778592381/110cbb9a-b20f-4082-8bd6-cd13eafb6e18.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "تكييف AI إيكو ماستر 1.5 حصان انفرتر بارد فقط M1SEFT-12CRDN8F — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/ai-eco-master-1-5-hp-inverter-cool-only-split-ac-m1seft-12crdn8f-m1seft-12crdn8f-white/N70213986V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
-     "old_price": 29680,
-     "price": 24330,
+     "last_checked": "2026-12-25",
+     "old_price": null,
+     "price": 23399,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/ai-eco-master-1-5-hp-inverter-cool-only-split-ac-m1seft-12crdn8f-m1seft-12crdn8f-white/N70213986V/p/"
@@ -12291,7 +12291,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 24,330 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict_reason": "نزل من 24,330 لـ 23,399 جنيه على نون — أرخص سعر حالي"
   },
   {
    "category": "big",
@@ -12299,14 +12299,14 @@
    "drop": true,
    "id": "haier-split-air-conditioner-1-5-hp-cooling-and",
    "image": "https://f.nooncdn.com/p/pzsku/ZF849B34A95406C01D6FDZ/45/_/1779093935/da1ef9c7-c87b-4a88-aebe-e5511ca86deb.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "تكييف هاير سبليت 1.5 حصان بارد/ساخن انفرتر HSU-12KHQIF — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/haier-split-air-conditioner-1-5-hp-cooling-and-heating-inverter-motor-hsu-12khqif-black/N70212067V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 27998.96,
      "price": 26500,
      "stale": false,
@@ -12326,14 +12326,14 @@
    "drop": true,
    "id": "air-conditioner-mission-pro-cooling-only-1-5-msct",
    "image": "https://f.nooncdn.com/p/pzsku/ZEB9279EC4B5912A86244Z/45/_/1778592113/29a7310e-d5be-44d6-9080-6fc618ad5b5e.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "تكييف ميشن برو 1.5 حصان بارد فقط MSCT-12CR-N — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/air-conditioner-mission-pro-cooling-only-1-5-msct-12cr-n-white/N70081053V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 22199,
      "price": 20855,
      "stale": false,
