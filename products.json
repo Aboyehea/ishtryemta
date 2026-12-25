@@ -44854,19 +44854,19 @@
   {
    "category": "baby",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "noon-kids-e171bz",
    "image": "https://f.nooncdn.com/p/pzsku/ZC333932EC1E418BE171BZ/45/_/1792951609/1d080ef5-a4ed-48dc-98a1-14dd2583e7fb.jpg?width=800",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-25",
    "name": "هاف بوت بناتي بطبقة فرو دافئة — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/girls-half-boots-with-a-warm-fur-lining/ZC333932EC1E418BE171BZ/p/?o=b9252adaae2eb4ee&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-22",
-     "old_price": 849,
-     "price": 687.69,
+     "last_checked": "2026-12-25",
+     "old_price": null,
+     "price": 849,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/girls-half-boots-with-a-warm-fur-lining/ZC333932EC1E418BE171BZ/p/?o=b9252adaae2eb4ee"
@@ -44875,8 +44875,8 @@
    "spec": "قطعة شتوي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 688 لـ 687.69 جنيه على نون — وفّرت 0.31 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 687.69 لـ 849 جنيه على نون — استنى نزول"
   },
   {
    "category": "baby",
@@ -44884,15 +44884,16 @@
    "drop": false,
    "id": "noon-kids-467b2z",
    "image": "https://f.nooncdn.com/p/pzsku/ZD9C460E3EDD4B95467B2Z/45/_/1793446611/fdbe91e4-c71e-45c9-8df5-743d6bb26359.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم ملابس شتوي أولادي 3 قطع متعدد الألوان – فيست مبطن بغطاء رأس وسحاب وتيشيرت أبيض وبنطلون رياضي – ملابس أطفال صبي مناسب — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/boys-winter-clothing-set-3-pieces-multi-color-hooded-padded-vest-with-zipper-plain-white-long-sleeve-t-shirt-and-matching-jogger-pants-cute-bear-design-outfit-for-boys-ages-3/ZD9C460E3EDD4B95467B2Z/p/?o=cbd31f9f0a9518ec&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
-     "price": 706,
+     "last_checked": "2026-12-25",
+     "old_price": 980,
+     "price": 706.5,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/boys-winter-clothing-set-3-pieces-multi-color-hooded-padded-vest-with-zipper-plain-white-long-sleeve-t-shirt-and-matching-jogger-pants-cute-bear-design-outfit-for-boys-ages-3/ZD9C460E3EDD4B95467B2Z/p/?o=cbd31f9f0a9518ec"
@@ -44910,14 +44911,15 @@
    "drop": false,
    "id": "noon-kids-9fbabz",
    "image": "https://f.nooncdn.com/p/pzsku/Z1C02AC45D6BFB039FBABZ/45/_/1791184974/f9084c1f-2e2b-4cd5-abb8-8baffe9f1697.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "ترنج أولادي خامة هاشيرا شتوي مقفول من الأمام ومزود بغطاء للرأس — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/boys-winter-tracksuit-in-hashira-fabric-featuring-a-closed-front-and-a-hood/Z1C02AC45D6BFB039FBABZ/p/?o=d63aa5da31fe13ae&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
+     "old_price": 1600,
      "price": 727,
      "stale": false,
      "store": "noon",
@@ -44936,14 +44938,15 @@
    "drop": false,
    "id": "noon-kids-09b26z",
    "image": "https://f.nooncdn.com/p/pzsku/Z969842708DD9F0F09B26Z/45/_/1784720342/8837cf07-599b-4d43-8454-24b6085ca0af.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم سويت شيرت وبنطال بناتي من القطن الميلتون متعدد الألوان — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/girls-multicolour-cotton-melton-sweatshirt-and-pants-set/Z969842708DD9F0F09B26Z/p/?o=z969842708dd9f0f09b26z-2&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
+     "old_price": 1000,
      "price": 750,
      "stale": false,
      "store": "noon",
@@ -44962,14 +44965,15 @@
    "drop": false,
    "id": "noon-kids-efdd3z",
    "image": "https://f.nooncdn.com/p/pzsku/Z1D70CA4ED2990ECEFDD3Z/45/_/1788794681/f694bbe4-8072-441e-abde-bb0d22d1e097.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "سويت شيرت اولادي تطريز اوفر سايز — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/blue-boy-boy-oversize-fit-crew-neck-embroidered-sweatshirt-casual/Z1D70CA4ED2990ECEFDD3Z/p/?o=c6deafc9c4eb1e8b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
+     "old_price": 999,
      "price": 799,
      "stale": false,
      "store": "noon",
@@ -44988,14 +44992,15 @@
    "drop": false,
    "id": "noon-kids-15902z",
    "image": "https://f.nooncdn.com/p/pzsku/ZC27F75635B0139B15902Z/45/1761823809/93fb30d9-523a-498b-a06c-d5989923dda9.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "ترنج أولادي شتوي ضهر قطيفة من الداخل وسستة علي الصدر — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/boys-winter-tracksuit-velvet-lining-on-the-back-and-a-zipper-on-the-chest/ZC27F75635B0139B15902Z/p/?o=dea94792de216b8d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
+     "old_price": 1200,
      "price": 811,
      "stale": false,
      "store": "noon",

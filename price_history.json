@@ -18982,10 +18982,22 @@
    "lowest": 1099
   }
  ],
+ "noon-kids-467b2z": [
+  {
+   "date": "2026-12-25",
+   "lowest": 706.5,
+   "store": "noon"
+  }
+ ],
  "noon-kids-e171bz": [
   {
    "date": "2026-12-22",
    "lowest": 687.69,
+   "store": "noon"
+  },
+  {
+   "date": "2026-12-25",
+   "lowest": 849,
    "store": "noon"
   }
  ],
