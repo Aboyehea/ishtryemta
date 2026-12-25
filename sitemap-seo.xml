@@ -458,7 +458,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/fresh-heater-relax-50.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5029,18 +5029,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/ariston-andris-electric-water-heater-50-vs-ariston-heater-rubis-pro-50.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/ariston-heater-rubis-pro-50-vs-ariston-electric-water-heater-35l-white.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/compare/ariston-heater-rubis-pro-50-vs-vertical-electric-water-heater-with.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -5054,12 +5042,6 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/ariston-heater-speed-evo-10ng-gas-vs-ariston-water-heater-10-liter-natural.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/ariston-heater-speed-evo-10ng-gas-vs-ariston-water-heater-10-liter-natural-2.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -5107,7 +5089,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/zanussi-heater-zye05031wn-50-vs-ariston-heater-rubis-pro-50.html</loc>
+    <loc>https://ishtryemta.com/compare/zanussi-heater-zye05031wn-50-vs-ariston-andris-electric-water-heater-50.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/zanussi-heater-zye05031wn-50-vs-ariston-electric-water-heater-35l-white.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -7663,31 +7651,19 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-watches.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/offers/jumia-perfumes.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/offers/jumia-watches.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/offers/jumia-audio.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/offers/jumia-big.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -7700,6 +7676,18 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/offers/jumia-home.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/offers/jumia-big.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -7789,13 +7777,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-perfumes.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-perfumes.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
