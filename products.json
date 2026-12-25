@@ -1169,17 +1169,17 @@
   {
    "category": "beauty",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "garnier-fast-bright-vitamin-c-serum-30ml",
    "image": "https://ckd.ae/cdn/shop/files/GarnierSkinActiveFastBright30xVitaminCFaceSerum-30ml1.png?v=1716987964&width=1946",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سيروم غارنييه فاست برايت 30 ضعف فيتامين سي مضاد للبقع الداكنة",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/qUfgeyP",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 418,
      "stale": false,
@@ -1190,7 +1190,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/fast-bright-booster-serum-30x-vitamin-c-30-ml/N45380432A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 308,
      "price": 258,
      "stale": false,
@@ -1202,22 +1202,22 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 306 لـ 258 جنيه على نون  — وفّرت 48 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 258 جنيه"
   },
   {
    "category": "beauty",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "cerave-foaming-cleanser-236ml",
    "image": "https://welzo.com/cdn/shop/files/pk7a4bVHT8sEEaOZRXTaAAM0kOqL69RYiduNBjze.png?v=1767011966",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "غسول سيرافي الرغوي للبشرة العادية إلى الدهنية مع حمض الهيالورونيك",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/~cerave/foaming-cleanser-for-normal-to-oily-skin-with-hyaluronic-acid-236ml/N47570894A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 620,
      "price": 436.32,
      "stale": false,
@@ -1228,7 +1228,7 @@
      "affiliate_url": "https://jmia.io/SQwhgdv",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 900,
      "price": 553,
      "stale": false,
@@ -1240,22 +1240,22 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 600 لـ 436.32 جنيه على نون — وفّرت 163.68 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 436.32 جنيه"
   },
   {
    "category": "beauty",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "maybelline-lash-sensational-sky-high-mascara",
    "image": "https://cdn.sanity.io/images/3mivngsc/production/08a21ebbd560a6281060d0ee08627fd10462fc5f-896x1052.png?w=896&auto=format",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ماسكارا مايبلين نيويورك لاش سنسيشينال سكاي هاي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/N52474852A/p/?o=be0e7a261fa5623e&shareId=_removed_&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 588,
      "price": 453,
      "stale": false,
@@ -1266,9 +1266,9 @@
      "affiliate_url": "https://jmia.io/Qa3R5cD",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
-     "old_price": 600,
-     "price": 500,
+     "last_checked": "2026-12-25",
+     "old_price": null,
+     "price": 600,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/maybelline-maybelline-new-york-lash-sensational-sky-high-mascara-30915897.html"
@@ -1278,15 +1278,15 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 500 لـ 453 جنيه على نون — وفّرت 47 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 453 جنيه"
   },
   {
    "category": "perfumes",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "lattafa-khamrah-edp-100ml",
    "image": "https://www.theperfumestation.co.uk/images/gallery_image/1776236072_1709214185_04.webp",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "عطر لطافة خمرة أو دو بارفان للجنسين",
    "old_price": 2500,
    "retailers": [
@@ -1294,7 +1294,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/khamra-perfume-eau-de-parfum-for-unisex-100-ml/ZA6AFD0680BB298ADC0A4Z/p/?o=aff5aef703349a6b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 1599,
      "stale": false,
@@ -1305,7 +1305,7 @@
      "affiliate_url": "https://jmia.io/AaTa1ls",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 2500,
      "price": 1480,
      "stale": false,
@@ -1317,15 +1317,15 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,495 لـ 1,480 جنيه على جوميا — وفّرت 15 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 1,480 جنيه"
   },
   {
    "category": "perfumes",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "lattafa-yara-edp-100ml",
    "image": "https://cdnx.jumpseller.com/perfumes-william/image/38552656/resize/1200/1200?1711039712",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "عطر لطافة يارا أو دو بارفان للنساء",
    "old_price": 1700,
    "retailers": [
@@ -1333,7 +1333,7 @@
      "affiliate_url": "https://jmia.io/liDcRua",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 1200,
      "price": 1070,
      "stale": false,
@@ -1344,7 +1344,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/yara-edp-100ml/N52261837A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 1700,
      "price": 1058.95,
      "stale": false,
@@ -1356,15 +1356,15 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,070 لـ 1,058.95 جنيه على نون — وفّرت 11.05 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 1,058.95 جنيه"
   },
   {
    "category": "perfumes",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "lattafa-yara-elixir-edp-100ml",
    "image": "https://f.nooncdn.com/p/pzsku/ZE932B7D8B163E0EA1A48Z/45/_/1788026640/0749e0a0-bdc3-46a0-b1d0-a336f6fd284e.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "عطر لطافة يارا إليكسير أو دو بارفان للنساء",
    "old_price": null,
    "retailers": [
@@ -1372,7 +1372,7 @@
      "affiliate_url": "https://jmia.io/Fo9mfyI",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 1190,
      "price": 1150,
      "stale": false,
@@ -1383,7 +1383,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/lattafa-yara-elixir-eau-de-parfum-for-women-100ml/ZE932B7D8B163E0EA1A48Z/p/?o=c8605f26af29b19c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 3000,
      "price": 1299.9,
      "stale": false,
@@ -1395,7 +1395,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,160 لـ 1,150 جنيه على جوميا  — وفّرت 10 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 1,150 جنيه"
   },
   {
    "category": "home",
