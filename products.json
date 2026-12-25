@@ -10372,19 +10372,19 @@
   {
    "category": "screens",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "samsung-43inch-ua43f6000fuxeg-fhd",
    "image": "https://f.nooncdn.com/p/pzsku/ZA4D9FCED7C610FCBEE0CZ/45/_/1772180604/7bcd76e2-5db6-4a89-b7a6-7ed642d51f85.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج 43 بوصة FHD — UA43F6000FUXEG (2025)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/43-full-hd-smart-led-tv-hdr-purcolor-ots-lite-sound-samsung-knox-security-tizen-os-2025-ua43f6000fuxeg-ua43f6000fuxeg-black/N70215105V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 22000,
-     "price": 14990,
+     "price": 14800,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/43-full-hd-smart-led-tv-hdr-purcolor-ots-lite-sound-samsung-knox-security-tizen-os-2025-ua43f6000fuxeg-ua43f6000fuxeg-black/N70215105V/p/"
@@ -10394,7 +10394,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر متتبّع حاليًا 14,990 جنيه"
+   "verdict_reason": "نزل من 14,990 لـ 14,800 — وفّرت 190 جنيه"
   },
   {
    "category": "screens",
@@ -10402,14 +10402,14 @@
    "drop": true,
    "id": "samsung-43inch-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z548C66B5BC5DE72F84C7Z/45/_/1788152624/8d758176-f25b-4089-b0ea-89360876e40a.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج 43 بوصة كريستال UHD 4K (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/samsung-43-inch-crystal-uhd-u8000h-4k-smart-tv-2026-international-version-with-samsung-vision-ai-companion-crystal-processor-4k-hdr10-motion-xcelerator-tizen-os-43u8000h-black/N70431023V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 24024,
      "price": 18679,
      "stale": false,
@@ -10421,7 +10421,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 18,779 لـ 18,679 — وفّرت 100 جنيه"
+   "verdict_reason": "نزل من 18,779 لـ 18,679 — وفّرت 100 جنيه وباقي قطعة واحدة بس"
   },
   {
    "category": "screens",
@@ -10429,7 +10429,7 @@
    "drop": false,
    "id": "samsung-50inch-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z2AB2AA4A01CA144FBDCCZ/45/_/1791863068/1b6fa901-9491-46bf-bc32-ede6201c6e53.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج 50 بوصة كريستال UHD 4K (2025)",
    "retailers": [
     {
@@ -10438,8 +10438,9 @@
      "in_stock": false,
      "last_checked": "2026-12-23",
      "price": 20768,
-     "stale": true,
+     "stale": false,
      "store": "noon",
+     "unavailable": true,
      "url": "https://www.noon.com/egypt-en/50-inch-u8000f-crystal-uhd-4k-smart-tv-2025-model-with-tizen-os-crystal-processor-4k-hdr-knox-security-metalstream-design-50u8000f-black/N72128632V/p/"
     }
    ],
@@ -10455,16 +10456,16 @@
    "drop": false,
    "id": "samsung-55inch-ua55u8000huxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z7D004585381733EC9233Z/45/_/1778671249/3d909750-edf6-423b-9a3e-fc956e9d8ca2.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج 55 بوصة كريستال UHD 4K — UA55U8000HUXEG (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua55u8000huxeg-black/N70370908V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
-     "old_price": null,
-     "price": 21088.4,
+     "last_checked": "2026-12-25",
+     "old_price": 32500,
+     "price": 21300,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/55-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua55u8000huxeg-black/N70370908V/p/"
@@ -10474,7 +10475,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر متتبّع حاليًا 21,088.40 جنيه"
+   "verdict_reason": "نون أرخص سعر متتبّع حاليًا 21,300 جنيه وباقي قطعة واحدة بس"
   },
   {
    "category": "screens",
@@ -10482,14 +10483,14 @@
    "drop": false,
    "id": "samsung-55inch-ua55m70hauxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/ZEEBF45FEAC87B196DBF5Z/45/_/1780570280/33acaef0-f8d2-43d5-bfa8-a6889dee9b06.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج 55 بوصة Mini LED 4K — UA55M70HAUXEG (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/55-inch-mini-led-4k-smart-tv-advanced-ai-picture-engine-hdr10-smart-tizen-os-2026-black-ua55m70hauxeg-ua55m70hauxeg-black/N70373636V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 37990,
      "price": 23999,
      "stale": false,
@@ -10509,14 +10510,14 @@
    "drop": false,
    "id": "samsung-65inch-ua65u8000huxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z1909FE2F421C11397642Z/45/_/1783345149/5173c8a1-02bc-4095-ab5e-f78ee29d6d9c.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج 65 بوصة كريستال UHD 4K — UA65U8000HUXEG (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/65-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua65u8000huxeg-black/N70369504V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 27890,
      "read_at": "2026-12-23T13:08:00+02:00",
@@ -10529,7 +10530,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 25,999 لـ 27,890 — استنى نزول"
+   "verdict_reason": "السعر طلع من 25,999 لـ 27,890 — استنى نزول وباقي قطعة واحدة بس"
   },
   {
    "category": "screens",
