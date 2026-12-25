@@ -44056,10 +44056,10 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/mens-chmois-lining-jacket-with-zipper-and-front-pockets/Z4439B762AD79F07DAD9FZ/p/?o=z4439b762ad79f07dad9fz-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "price": 730,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/mens-chmois-lining-jacket-with-zipper-and-front-pockets/Z4439B762AD79F07DAD9FZ/p/?o=z4439b762ad79f07dad9fz-1"
     }
@@ -44068,7 +44068,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نون حاليًا، وآخر سعر ظهر 730 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-men",
@@ -44076,14 +44076,15 @@
    "drop": false,
    "id": "noon-men-9417fz",
    "image": "https://f.nooncdn.com/p/pzsku/Z2B3CA59E8892CC59417FZ/45/_/1795280534/eb139c1a-397b-4ade-8f22-d51f39400ea2.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "سويت شيرت رجالي من قماش بيكيه قطني مع خامة خلفية مُدمجة – جودة عالية وراحة ممتازة للاستخدام اليومي — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/men-s-cotton-piqu-sweatshirt-with-mixed-back-fabric/Z2B3CA59E8892CC59417FZ/p/?o=b5fbf75b3afba9aa&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
+     "old_price": 945,
      "price": 799,
      "stale": false,
      "store": "noon",
@@ -44108,10 +44109,10 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/men-s-jacket/Z2EE57A113EEBF27FBBB8Z/p/?o=ec1ecb9af605923f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-22",
      "price": 869.7,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/men-s-jacket/Z2EE57A113EEBF27FBBB8Z/p/?o=ec1ecb9af605923f"
     }
@@ -44119,8 +44120,8 @@
    "spec": "قطعة شتوي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 870 لـ 869.70 جنيه على نون — وفّرت 0.30 جنيه"
+   "verdict": null,
+   "verdict_reason": "المنتج نفد من نون حاليًا، وآخر سعر ظهر 869.7 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-men",
@@ -44128,14 +44129,15 @@
    "drop": false,
    "id": "noon-men-8d9e1z",
    "image": "https://f.nooncdn.com/p/pzsku/Z60CBEB04E60B8F18D9E1Z/45/_/1794832342/f9d4d44b-cdad-48d0-ac8a-05652707d4e7.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "سويت شيرت رجالي قطن بغطاء رأس وسوستة أمامية. — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/Z60CBEB04E60B8F18D9E1Z/p/?o=b6f7bae1a985a56d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
+     "old_price": 1200,
      "price": 960,
      "stale": false,
      "store": "noon",
@@ -44154,14 +44156,15 @@
    "drop": false,
    "id": "noon-men-1de9bz",
    "image": "https://f.nooncdn.com/p/pzsku/Z5CD37390B26B5EF1DE9BZ/45/_/1797358885/6e11fdfe-65bc-48fb-a6bf-ac40dba683c1.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "سويت شيرت رجالي من \"أولد نيفي\" (Old Navy)، بياقة مرتفعة وسحاب قصير، بقصة مريحة وأكمام طويلة — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/old-navy-mens-sweatshirt-quarte-relaxed-fit-long-sleever-zip-dusk-navy/Z5CD37390B26B5EF1DE9BZ/p/?o=cfbfd4d15d8b069b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
+     "old_price": 1500,
      "price": 1050,
      "stale": false,
      "store": "noon",
@@ -44180,14 +44183,15 @@
    "drop": false,
    "id": "noon-men-8b511z",
    "image": "https://f.nooncdn.com/p/pzsku/ZFBFCA698A82CE878B511Z/45/_/1796317794/98de04fc-7664-462d-815c-2977cd98e252.jpg?width=800",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "جاكيت رجالي جوخ بأزرار أمامية من وايت رابيت. — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/ZFBFCA698A82CE878B511Z/p/?o=a4f0d9983f1b1dbc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
+     "old_price": 1525,
      "price": 1220,
      "stale": false,
      "store": "noon",
