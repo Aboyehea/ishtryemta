@@ -48980,7 +48980,7 @@
    "drop": false,
    "id": "noracora-291279863",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2022-04-26/269ed94cd19e0be0b8063c1e5a4f7975.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Cotton Blends Casual Floral Short Sleeve Knit Dress — نوراكورا",
    "retailers": [
     {
@@ -48988,7 +48988,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2164,
      "price_usd": 40.0,
@@ -49009,7 +49009,7 @@
    "drop": false,
    "id": "justfashionnow-281139938",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-02/17/1e6836ace2a810e16be5bf7399512e71.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Women Floral Printing Two-Piece Set Daily Three Quarter — جست فاشون ناو",
    "retailers": [
     {
@@ -49017,7 +49017,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2325,
      "price_usd": 42.99,
@@ -49038,7 +49038,7 @@
    "drop": false,
    "id": "justfashionnow-287364342",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-03/26/6207d99601300cc226791fe4b7916289.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women Floral Short Sleeve Crew Neck Printing (موديل 364342) — جست فاشون ناو",
    "retailers": [
     {
@@ -49046,7 +49046,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2109,
      "price_usd": 38.99,
@@ -49067,7 +49067,7 @@
    "drop": false,
    "id": "justfashionnow-284294591",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-08/29/bf9e535ff77fdbcbdfc36fa4b2f87889.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women Floral Cap Sleeve Summer Printing Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -49075,10 +49075,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 1947,
-     "price_usd": 35.99,
+     "old_price": 1947,
+     "price": 1622,
+     "price_usd": 29.99,
      "stale": false,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/women-floral-cap-sleeve-summer-printing-dress-cold-shoulder-daily-vintage-maxi-h-line-dress-16872179?sku=DR8T7E18E9A7"
@@ -49087,8 +49088,8 @@
    "spec": "فستان كاجوال • مشجر • مطبوع • ماكسي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,947 لـ 1,622 جنيه — وفّرت 325 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -49096,7 +49097,7 @@
    "drop": false,
    "id": "noracora-286314407",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-01/14/0caaccc7657bd12f9bd5ccc6a5f1bb15.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بلوزة V Neck Long Sleeve Floral Lace Regular Loose Blouse For — نوراكورا",
    "retailers": [
     {
@@ -49104,7 +49105,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 34.0,
@@ -49125,7 +49126,7 @@
    "drop": false,
    "id": "noracora-287883968",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/22/4de77cfeb2f199252a3f0de4359d5d98.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بلوزة V Neck Long Sleeve Floral Regular Loose Blouse For Women — نوراكورا",
    "retailers": [
     {
@@ -49133,7 +49134,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1677,
      "price_usd": 31.0,
