@@ -2720,6 +2720,10 @@
   {
    "date": "2026-12-23",
    "lowest": 3610.95
+  },
+  {
+   "date": "2026-12-25",
+   "lowest": 3610.9
   }
  ],
  "anker-soundcore-r50i": [
@@ -16221,6 +16225,10 @@
   {
    "date": "2026-12-23",
    "lowest": 29146
+  },
+  {
+   "date": "2026-12-25",
+   "lowest": 25999
   }
  ],
  "lenovo-ideapad-slim3-15irh10-core-i5-13420h-8gb-512gb": [
