@@ -505,14 +505,14 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/price/dell-vostro-3530-core-i3-1305u-8gb-512gb.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://ishtryemta.com/price/lenovo-ideapad-slim-3-15irh10-core-i7-13620h-16gb-512gb.html</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/price/lenovo-ideapad-slim-3-15irh10-core-i7-13620h-16gb-512gb.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://ishtryemta.com/price/dell-vostro-3530-core-i3-1305u-8gb-512gb.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5665,7 +5665,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/dell-latitude-5440-core-i5-1335u-8gb-vs-lenovo-loq-15iax9-core-i5-12450hx-12gb.html</loc>
+    <loc>https://ishtryemta.com/compare/dell-latitude-5440-core-i5-1335u-8gb-vs-lenovo-loq-15iax9e-core-i5-12450hx-16gb.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -5719,13 +5719,19 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/hp-victus-15-fa2025nia-core-i5-13420h-vs-lenovo-loq-15iax9-core-i5-12450hx-12gb.html</loc>
+    <loc>https://ishtryemta.com/compare/hp-victus-15-fa2025nia-core-i5-13420h-vs-dell-latitude-5440-core-i5-1335u-8gb.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/hp-zbook-15-g5-core-i7-8850h-16gb-512gb-vs-hp-victus-15-fa2013dx.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/hp-zbook-15-g5-core-i7-8850h-16gb-512gb-vs-lenovo-loq-15iax9-core-i5-12450hx-12gb.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -5738,12 +5744,6 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/lenovo-ideapad-slim-3-15iru8-vs-lenovo-ideapad-slim-3-15irh10-core-i7.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/lenovo-loq-15iax9-core-i5-12450hx-12gb-vs-lenovo-loq-15iax9e-core-i5-12450hx-16gb.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -7609,14 +7609,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-fashion-men.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-bags.html</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-bags.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-fashion-men.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -7651,13 +7651,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-home.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-home.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -7759,12 +7759,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-perfumes.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
@@ -7772,6 +7766,12 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/offers/noon-perfumes.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
