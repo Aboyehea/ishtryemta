@@ -128,7 +128,7 @@
   "currency": "EGP",
   "notes": "المصدر الوحيد للأسعار. لا أسعار مخترعة: كل سعر من صفحة متجر أو زحف موثّق بتاريخ فحص. stale=true يعني آخر سعر مسجل قديم وليس سعرًا حيًا.",
   "site": "https://ishtryemta.com/",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "version": 2
  },
  "products": [
@@ -58905,6 +58905,158 @@
    "stores_tracked": 1,
    "verdict": "buy",
    "verdict_reason": "جوميا أرخص بـ399 جنيه من سعر نون المرجعي، ومع موجة الحر في عز الشتا دي صفقة كويسة قبل ما أسعار المراوح تعلى، وباقي قطعة واحدة."
+  },
+  {
+   "category": "home",
+   "compare": true,
+   "drop": false,
+   "id": "karcher-air-purifier-af-20-white",
+   "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/37/1626431/1.jpg?5777",
+   "last_checked": "2026-12-25",
+   "name": "منقي هواء كارشر AF 20 — فلتر HEPA 13 — أبيض",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/DAgyNxa",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-25",
+     "old_price": 18000,
+     "price": 16000,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/karcher-air-purifier-af-20-134626173.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-en/af-20-air-purifier-compact-home-air-cleaner-with-hepa-13-filter-for-allergens-dust-and-odor-removal-2-years-warranty-1-024-823-0-white/N70057258V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-25",
+     "old_price": 18189,
+     "price": 16369,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/af-20-air-purifier-compact-home-air-cleaner-with-hepa-13-filter-for-allergens-dust-and-odor-removal-2-years-warranty-1-024-823-0-white/N70057258V/p/"
+    }
+   ],
+   "spec": "منقي هواء بفلتر HEPA 13 للحساسية والغبار والروائح، موديل 1.024-823.0، لون أبيض",
+   "stores_priced": 2,
+   "stores_tracked": 1,
+   "verdict": "wait",
+   "verdict_reason": "جوميا أرخص بـ369 جنيه من سعر نون المرجعي، بس السعر نفسه عالي جدًا والفرق صغير على الرقم ده — استنى عرض حقيقي قبل ما تدفع 16 ألف."
+  },
+  {
+   "category": "home",
+   "compare": true,
+   "drop": false,
+   "id": "tornado-stand-fan-tsf-18xw-black-red",
+   "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/35/5397431/1.jpg?5193",
+   "last_checked": "2026-12-25",
+   "name": "مروحة ستاند تورنيدو TSF-18XW — 18 بوصة، 4 ريش — أسود × أحمر",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/UzgZcpv",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-25",
+     "old_price": null,
+     "price": 4500,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/tornado-stand-fan-18-inch-4-blades-black-x-red-tsf-18xw-134793553.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-en/stand-fan-18-inch-220-w-tsf-18xw-black-red/N39299593A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-25",
+     "old_price": 3500,
+     "price": 3096,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/stand-fan-18-inch-220-w-tsf-18xw-black-red/N39299593A/p/"
+    }
+   ],
+   "spec": "مروحة ستاند 18 بوصة، 4 ريش، موديل TSF-18XW، لون أسود × أحمر",
+   "stores_priced": 2,
+   "stores_tracked": 1,
+   "verdict": "wait",
+   "verdict_reason": "سعر نون المرجعي 3,096 جنيه، وجوميا أغلى منه بـ1,404 جنيه وباقي قطعة واحدة بس — متشتريش دلوقتي واستنى سعر جوميا ينزل."
+  },
+  {
+   "category": "perfumes",
+   "compare": true,
+   "drop": false,
+   "id": "armaf-club-de-nuit-intense-man-edt-105ml",
+   "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/83/297012/1.jpg?1549",
+   "last_checked": "2026-12-25",
+   "name": "عطر أرماف Club de Nuit Intense Man — أو دو تواليت 105 مل",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/rG8xOtx",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-25",
+     "old_price": 3260,
+     "price": 1745,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/armaf-de-nuit-intense-men-edt-105ml-21079238.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-en/armaf-club-de-nuit-intense-man-eau-de-toilette-for-men-105ml/ZFAF7BDA082D0456D2E27Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-25",
+     "old_price": 4500,
+     "price": 2350,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/armaf-club-de-nuit-intense-man-eau-de-toilette-for-men-105ml/ZFAF7BDA082D0456D2E27Z/p/"
+    }
+   ],
+   "spec": "عطر رجالي EDT، 105 مل (حسب صفحتي جوميا ونون)",
+   "stores_priced": 2,
+   "stores_tracked": 1,
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص بـ605 جنيه من سعر نون المرجعي على نفس العطر بالظبط، وباقي قطعة واحدة — هدية رأس سنة فخمة بسعر ممتاز."
+  },
+  {
+   "category": "audio",
+   "compare": true,
+   "drop": false,
+   "id": "oraimo-freepods-3c-oeb-e104dc-black",
+   "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/50/7386331/1.jpg?5053",
+   "last_checked": "2026-12-25",
+   "name": "سماعات أورايمو FreePods 3C — موديل OEB-E104DC — أسود",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/Oz13Z71",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-25",
+     "old_price": 1900,
+     "price": 1167,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/oraimo-freepods-3c-oeb-e104dc-black-133683705.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-en/freepods-3c-enc-calling-noise-cancellation-powerful-bass-4-mics-long-playtime-true-wireless-earbuds-ipx5-water-resistant-via-app-black/N53419901A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-25",
+     "old_price": 1399,
+     "price": 969,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/freepods-3c-enc-calling-noise-cancellation-powerful-bass-4-mics-long-playtime-true-wireless-earbuds-ipx5-water-resistant-via-app-black/N53419901A/p/"
+    }
+   ],
+   "spec": "سماعات TWS، إلغاء ضوضاء مكالمات ENC بـ4 ميكروفونات، مقاومة ماء IPX5، لون أسود",
+   "stores_priced": 2,
+   "stores_tracked": 1,
+   "verdict": "wait",
+   "verdict_reason": "سعر نون المرجعي 969 جنيه، وجوميا أغلى منه بـ198 جنيه — استنى سعر جوميا ينزل تحت الألف قبل ما تشتري."
   }
  ]
 }
