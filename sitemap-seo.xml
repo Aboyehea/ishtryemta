@@ -596,7 +596,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/honor-x5c-plus.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -680,7 +680,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/honor-x7d.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6079,6 +6079,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/compare/realme-c71-vs-huawei-nova-y74-4g-8gb-256gb-black.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/compare/realme-c75-vs-honor-x7d.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -6115,25 +6121,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/samsung-galaxy-a16-vs-realme-c100x-4g-6gb-128gb-blue.html</loc>
+    <loc>https://ishtryemta.com/compare/samsung-galaxy-a16-vs-samsung-galaxy-a17.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/samsung-galaxy-a16-vs-realme-c71.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/samsung-galaxy-a17-vs-samsung-galaxy-a18-4g-4gb-128gb-silver.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/samsung-galaxy-a18-4g-4gb-128gb-silver-vs-vivo-y21-5g-4gb-128gb-black.html</loc>
+    <loc>https://ishtryemta.com/compare/samsung-galaxy-a16-vs-samsung-galaxy-a18-4g-4gb-128gb-silver.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -7693,12 +7687,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-big.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/offers/jumia-screens.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
@@ -7706,6 +7694,12 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/offers/jumia-big.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
