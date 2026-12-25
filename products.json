@@ -6060,16 +6060,16 @@
   {
    "category": "home",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "tefal-fan-vg4130ee-16",
    "image": "https://kimostore.net/cdn/shop/files/TefalStandFanWithRemoteSilenceForceVG4130EE16Inch-Black_4_3b11a31f-89b7-487f-ad96-5c9e237fac80.jpg?v=1776859028",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "مروحة تيفال Silence Force VG4130EE — 16 بوصة بريموت",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/PhkpGVb",
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 3499,
      "price": 2599,
      "stale": false,
@@ -6080,9 +6080,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/product/N70061018V/p/?o=eeeb43bf85275e7e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
-     "price": 2400,
+     "price": 2611.4,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/product/N70061018V/p/?o=eeeb43bf85275e7e"
@@ -6091,8 +6091,8 @@
    "spec": "16 بوصة • 75 وات • 3 سرعات • ريموت كنترول • تايمر 8 ساعات • 6 ريش • أسود",
    "stores_priced": 2,
    "stores_tracked": 2,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 2,599 لـ 2,400 — وفّرت 199 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 2,400 لـ 2,599 — استنى نزول"
   },
   {
    "category": "home",
@@ -6100,14 +6100,14 @@
    "drop": false,
    "id": "tefal-fan-vy5391e2-15",
    "image": "https://f.nooncdn.com/p/pzsku/ZAD5FF6002D606117EA12Z/45/_/1779704401/ba2308f4-09fa-458b-8d64-8a240133ce9b.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "مروحة تيفال Turbo VY5391E2 — 15 بوصة ستاند",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/CcAWXjI",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 3000,
      "price": 2199,
      "stale": false,
@@ -6118,7 +6118,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/tefal-turbo-stand-fan-53-w-vy5391e2-black/N70117215V/p/?o=dd525282ef389d6f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 2299.95,
      "stale": false,
@@ -6138,14 +6138,14 @@
    "drop": false,
    "id": "tefal-iron-fv5718-2500w",
    "image": "https://f.nooncdn.com/p/pzsku/ZA002178BD0DF0A90D018Z/45/_/1779709765/06945933-9a0a-4a37-9da1-8db6a989fdf4.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "مكواة بخار تيفال Easygliss Plus FV5718 — 2500 وات",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/4b2hUUl",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 3065,
      "price": 2554,
      "stale": false,
@@ -6156,9 +6156,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/easygliss-steam-iron-270-0-ml-2500-0-w-fv5718-blue-and-white/N53412566A/p/?o=cfa11d7246a5088e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
-     "price": 2650,
+     "price": 2699.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/easygliss-steam-iron-270-0-ml-2500-0-w-fv5718-blue-and-white/N53412566A/p/?o=cfa11d7246a5088e"
@@ -6176,24 +6176,25 @@
    "drop": false,
    "id": "tefal-iron-fv5751e2-2700w",
    "image": "https://f.nooncdn.com/p/pzsku/ZB8CEFD620FDED299A2C8Z/45/_/1779705405/f83985f9-af8c-421c-abe6-3d56fd5bcbf8.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "مكواة بخار تيفال Easygliss Plus FV5751E2 — 2700 وات",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/hNZXCwE",
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-19",
      "old_price": 3100,
      "price": 2740,
-     "stale": true,
+     "stale": false,
      "store": "jumia",
+     "unavailable": true,
      "url": "https://www.jumia.com.eg/tefal-fv5751e0-easygliss-plus-steam-iron-2700-watt-and-continuous-steam-output-up-to-45-gminute-with-steam-boost-up-to-220-gminute-blue-1-year-warranty.-135073877.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/easygliss-plus-steam-iron-270-ml-2700-w-fv5751e2-blue-white/N70051385V/p/?o=a2b627783107e80a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 2599,
      "stale": false,
@@ -6210,10 +6211,10 @@
   {
    "category": "home",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "tefal-vacuum-tw3751eg",
    "image": "https://f.nooncdn.com/p/pzsku/Z342E8CCD3EE38EE6F450Z/45/_/1795741373/1b06d974-bd21-437f-952f-14ae47e46d47.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "مكنسة تيفال Compact Power TW3751EG — 750 وات 1.5 لتر",
    "old_price": 6999,
    "retailers": [
@@ -6221,9 +6222,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/compact-power-vacuum-cleaner-bagless-1-5l-capacity-2000-w-tw3751eg-black-blue/N70014588V/p/?o=dcdbc38133f6c95e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
-     "old_price": 5299,
-     "price": 4980,
+     "last_checked": "2026-12-25",
+     "old_price": null,
+     "price": 4900,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/compact-power-vacuum-cleaner-bagless-1-5l-capacity-2000-w-tw3751eg-black-blue/N70014588V/p/?o=dcdbc38133f6c95e"
@@ -6233,7 +6234,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 4,980 جنيه"
+   "verdict_reason": "نزل من 4,980 لـ 4,900 — وفّرت 80 جنيه"
   },
   {
    "category": "home",
@@ -6241,13 +6242,13 @@
    "drop": false,
    "id": "toshiba-vacuum-vc-dr200acme-21l",
    "image": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/eg/eg-new-assets/vc/200ac/dr200acme1.png/jcr:content/renditions/dr200acme1.webp",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "مكنسة توشيبا VC-DR200ACME(B) — 21 لتر 2000 وات",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/lOv2XyW",
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 8335,
      "price": 6449,
      "stale": false,
@@ -6259,7 +6260,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 6,449 جنيه (اتفحص 23 ديسمبر 2026)"
+   "verdict_reason": "جوميا أرخص سعر حالي 6,449 جنيه (اتفحص 25 ديسمبر 2026)"
   },
   {
    "category": "baby",

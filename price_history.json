@@ -29365,6 +29365,10 @@
   {
    "date": "2026-12-18",
    "lowest": 2400
+  },
+  {
+   "date": "2026-12-25",
+   "lowest": 2599
   }
  ],
  "tefal-fan-vy5391e2-15": [
@@ -29508,6 +29512,10 @@
    "date": "2026-12-21",
    "lowest": 4980,
    "store": "noon"
+  },
+  {
+   "date": "2026-12-25",
+   "lowest": 4900
   }
  ],
  "tegenaria-lite-wired-controller-for-pc-wired": [
