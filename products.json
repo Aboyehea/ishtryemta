@@ -52115,7 +52115,7 @@
    "drop": false,
    "id": "noracora-287751745",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/16/034f1f0c2d578a9e6fe78847871b659f.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بلوزة V Neck Long Sleeve Floral Regular Loose Blouse For Women — نوراكورا",
    "retailers": [
     {
@@ -52123,7 +52123,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1677,
      "price_usd": 31.0,
@@ -52144,7 +52144,7 @@
    "drop": false,
    "id": "noracora-288750297",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/06/2fa14a35fc493258ded67bdc3c9d33ed.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بلوزة Crew Neck Long Sleeve Floral Regular Micro-Elasticity — نوراكورا",
    "retailers": [
     {
@@ -52152,7 +52152,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1731,
      "price_usd": 32.0,
@@ -52173,7 +52173,7 @@
    "drop": false,
    "id": "noracora-281751214",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-03/24/76d4ebf79dd2ada94f291fd7c1c87d25.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Floral Crew Neck Three Quarter Sleeve Comfy — نوراكورا",
    "retailers": [
     {
@@ -52181,7 +52181,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2434,
      "price_usd": 45.0,
@@ -52202,7 +52202,7 @@
    "drop": false,
    "id": "justfashionnow-282306671",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/15/1394579b77ffeaea83330f7371bdd70b.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women Floral Cap Sleeve Summer Printing Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -52210,10 +52210,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 1839,
-     "price_usd": 33.99,
+     "old_price": 1839,
+     "price": 1622,
+     "price_usd": 29.99,
      "stale": false,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/women-floral-cap-sleeve-summer-printing-dress-cold-shoulder-daily-vintage-maxi-h-line-dress-16767707?sku=DR5F89243A4D"
@@ -52222,8 +52223,8 @@
    "spec": "فستان كاجوال • مشجر • مطبوع • ماكسي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,839 لـ 1,622 جنيه — وفّرت 217 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -52231,7 +52232,7 @@
    "drop": false,
    "id": "justfashionnow-281139833",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-02/17/09ccd8eaa80cb2043757c87b453a9ebe.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Women Floral Printing Two-Piece Set Daily Three Quarter — جست فاشون ناو",
    "retailers": [
     {
@@ -52239,7 +52240,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2325,
      "price_usd": 42.99,
@@ -52260,7 +52261,7 @@
    "drop": false,
    "id": "justfashionnow-287364390",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-03/26/c803ccc9be6ab2764ae1c88204544e4a.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women Floral Short Sleeve Crew Neck Printing — جست فاشون ناو",
    "retailers": [
     {
@@ -52268,7 +52269,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2109,
      "price_usd": 38.99,
