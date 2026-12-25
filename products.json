@@ -3721,19 +3721,18 @@
    "drop": false,
    "id": "samsung-65-u8000h",
    "image": "https://eliraqi.com.eg/images/thumbs/0059392_samsung-65-inch-4k-uhd-smart-led-tv-with-built-in-receiver-ua65u8000h_415.jpeg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج 65 بوصة Crystal UHD U8000H (4K) — 2026",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/t6djreL",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-18",
+     "last_checked": "2026-12-25",
      "old_price": 37999,
      "price": 25499,
      "stale": false,
      "store": "jumia",
-     "unavailable": true,
      "url": "https://www.jumia.com.eg/samsung-65-inch-crystal-uhd-tv-u8000h-4k-crystal-processor-4k-upscaling-q-symphonysamsung-tv-plus-secured-by-knox-ua65u8000huxeg-2026-model-134445466.html"
     },
     {
@@ -3751,8 +3750,8 @@
    "spec": "شاشة 65 بوصة Crystal UHD 4K • معالج Crystal 4K • نظام Tizen • HDR10+",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 25,999 لـ 27,890 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص سعر حالي 25,499 جنيه"
   },
   {
    "category": "screens",
@@ -10269,7 +10268,7 @@
      "old_price": 99999,
      "price": 90999,
      "read_at": "2026-12-19T21:37:00+02:00",
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/asus-rog-strix-g16-g614ph-rv161w-amd-ryzen-9-8940hx-nvidia-geforce-rtx-5050-8gb-16gb-ddr5-5200-1tb-pcier-4.0-nvme-16-fhd-1920-x-1200-wuxga-ips-165hz-100-srgb-windows-11-134412187.html"
     }
@@ -10278,7 +10277,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر متتبّع حاليًا 94,299 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 94,299 جنيه"
   },
   {
    "category": "laptops",
@@ -12672,7 +12671,7 @@
    "drop": true,
    "id": "electric-water-heater-relax-30-liter-ewh-relax",
    "image": "https://f.nooncdn.com/p/pzsku/Z7B103C7416D7C3E1953AZ/45/_/1778748219/9684e325-5163-4b04-b4a6-9b3bc00d7619.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سخان فريش ريلاكس كهرباء 30 لتر — أبيض",
    "retailers": [
     {
@@ -12691,13 +12690,14 @@
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": null,
      "deep_link_todo": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 3850,
      "price": 2899,
      "read_at": "2026-12-23T15:10:07+02:00",
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/ar/fresh-relax-electric-water-heater-30-liter-35042209.html"
+     "url": "https://www.jumia.com.eg/ar/fresh-relax-electric-water-heater-30-liter-35042209.html",
+     "in_stock": true
     }
    ],
    "spec": "سخان كهرباء • 30 لتر • أبيض",
@@ -42417,7 +42417,7 @@
    "drop": false,
    "id": "noracora-279226213",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-11/01/c8a27278932002130cd3253c523db13b.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بوت نسائي Casual Plain Zipper Block Heel Riding Boots — نوراكورا",
    "retailers": [
     {
@@ -42425,7 +42425,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1731,
      "price_usd": 32.0,
@@ -42453,12 +42453,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-plain-slip-on-block-heel-snow-boots-16956535%3Fsku%3DCOAS01A93E12",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1515,
      "price_usd": 28.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/casual-plain-slip-on-block-heel-snow-boots-16956535?sku=COAS01A93E12"
     }
@@ -42467,7 +42467,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,515 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -42475,7 +42475,7 @@
    "drop": false,
    "id": "justfashionnow-290522998",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/16/ed0b77f727477420b52c09a83604dd45.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بوت نسائي Women's Winter Warm Flat-Soled Snow Boots — جست فاشون ناو",
    "retailers": [
     {
@@ -42483,7 +42483,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1784,
      "price_usd": 32.99,
@@ -42504,7 +42504,7 @@
    "drop": false,
    "id": "noracora-284976473",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-10/15/ae261144a36669168a1f23e570bc22d4.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بوت نسائي Vintage Plain Zipper Low Heel Classic Boots Split Joint — نوراكورا",
    "retailers": [
     {
@@ -42512,7 +42512,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1785,
      "price_usd": 33.0,
@@ -42533,7 +42533,7 @@
    "drop": false,
    "id": "noracora-290522847",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/16/ed0b77f727477420b52c09a83604dd45.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بوت نسائي Casual Plain Slip On Flat Heel Snow Boots — نوراكورا",
    "retailers": [
     {
@@ -42541,7 +42541,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1785,
      "price_usd": 33.0,
@@ -42569,12 +42569,12 @@
      "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fflat-heel--boots-3836213%3Fsku%3DBO8C8F1E4ECB",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 33.99,
-     "stale": false,
+     "stale": true,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/flat-heel--boots-3836213?sku=BO8C8F1E4ECB"
     }
@@ -42583,7 +42583,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من جست فاشون ناو حاليًا، وآخر سعر ظهر 1,839 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
