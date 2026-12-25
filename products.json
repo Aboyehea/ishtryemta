@@ -2975,7 +2975,7 @@
    "drop": false,
    "id": "zanussi-cooker-zcg94396xb-90",
    "image": "https://f.nooncdn.com/p/pzsku/Z9255247278CC28A0D688Z/45/1748959024/af050230-3394-4523-b9eb-7094eaf80a38.jpg?width=1200",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "بوتاجاز زانوسي ZCG94396XB كول ماكس — 90 سم 5 شعلة",
    "old_price": 27847.8,
    "retailers": [
@@ -2983,7 +2983,7 @@
      "affiliate_url": "https://jmia.io/tpl5L3J",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 28000,
      "price": 19787,
      "stale": false,
@@ -2994,7 +2994,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/zanussi-90cm-digital-gas-cooker-5-burners-stainless/Z0A4D53845F71881F659EZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 27847.8,
      "price": 20000,
      "stale": false,
@@ -3011,10 +3011,10 @@
   {
    "category": "kitchen",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "black-decker-airfryer-af350-b5",
    "image": "https://f.nooncdn.com/p/pzsku/ZEAE29B98FFF45B97827EZ/45/_/1779705846/d2260c0a-e05a-4ecc-bd75-839c8d49b23c.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "قلاية بلاك أند ديكر AF350-B5 — 4.5 لتر",
    "retailers": [
     {
@@ -3032,7 +3032,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/xl-air-fryer-with-1-3kg-anti-stick-with-rapid-air-convection-technology-suitable-for-3-5-people-4-5-l-1500-w-af350-b5-black/N41216984A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 4999,
      "price": 3989,
      "read_at": "2026-12-23T06:20:00+02:00",
@@ -3045,7 +3045,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 4,700 لـ 3,989 — وفّرت 711 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 3,989 جنيه"
   },
   {
    "category": "kitchen",
@@ -3053,13 +3053,13 @@
    "drop": false,
    "id": "braun-blender-jb-1023",
    "image": "https://khalilelogail.com/wp-content/uploads/2025/08/JB1023.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "خلاط براون PowerBlend JB-1023 — 600 وات 1.2 لتر",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/qs3wGaO",
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 4999,
      "price": 3499,
      "stale": false,
@@ -3079,14 +3079,14 @@
    "drop": false,
    "id": "braun-hand-blender-mq20001mwh",
    "image": "https://media.btech.com/catalogs/6/1/a/6/61a66747cb15a13b8b78aa438fa0a577c7f9a072_sdcfvbdd.png",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-25",
    "name": "هاند بلندر براون MultiQuick 2 MQ20001MWH — 600 وات",
    "old_price": 3447.5,
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/lVurOjg",
      "deep_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-19",
      "old_price": 3447.5,
      "price": 2190,
@@ -3107,17 +3107,17 @@
    "drop": false,
    "id": "fresh-airfryer-faf-d1500b-5l",
    "image": "https://f.nooncdn.com/p/pzsku/ZA1E8525EFA23FDB15AC6Z/45/1768137478/3530f8cc-1a76-419a-b27c-b7a3e78569ad.jpg?width=800",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "name": "قلاية فريش FAF-D1500B — 5 لتر ديجيتال",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/SMDwNw9",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-25",
      "old_price": 5000,
      "price": 3140,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/fresh-air-fryer-1500-watt-5-liters-digital-black-faf-d1500b-135107257.html"
     }
@@ -3134,14 +3134,14 @@
    "drop": true,
    "id": "kenwood-mixer-khh01-000si",
    "image": "https://f.nooncdn.com/p/pzsku/Z3308BDE646A000C9164DZ/45/_/1778748241/38cf868d-e659-47bc-a4a5-143ab65a0e4c.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "عجان كينوود HomeBake KHH01.000SI — 1000 وات",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/7nx6iyx",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 15000,
      "price": 9445,
      "stale": false,
@@ -3152,9 +3152,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/kenwood-homebake-khh01-000si-1400w-5l-silver-mixer-stand-5-2-l-1400-w-khh01-000si-silver/N70111910V/p/?o=e6e8c978699d61ab&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
-     "price": 8082.5,
+     "price": 7971,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/kenwood-homebake-khh01-000si-1400w-5l-silver-mixer-stand-5-2-l-1400-w-khh01-000si-silver/N70111910V/p/?o=e6e8c978699d61ab"
@@ -3164,7 +3164,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 8,082.5 جنيه"
+   "verdict_reason": "نزل من 8,082.5 لـ 7,971 جنيه — وفّرت 111.5 جنيه"
   },
   {
    "category": "kitchen",
