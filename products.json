@@ -52986,7 +52986,7 @@
    "drop": false,
    "id": "justfashionnow-284787309",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/30/8cc954cb66bc0176e674c80586d6f90e.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "كارديجان Women Floral Printing Long Sleeve Hoodie Casual — جست فاشون ناو",
    "retailers": [
     {
@@ -52994,7 +52994,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2325,
      "price_usd": 42.99,
@@ -53015,7 +53015,7 @@
    "drop": false,
    "id": "noracora-286851480",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/07/ee181d6881d703393985b955c81ab7e4.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "قميص Crew Neck Long Sleeve Floral Regular Loose Shirt For — نوراكورا",
    "retailers": [
     {
@@ -53023,10 +53023,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2110,
-     "price_usd": 39.0,
+     "old_price": 2110,
+     "price": 1893,
+     "price_usd": 35.0,
      "stale": false,
      "store": "noracora",
      "url": "https://noracora.com/products/crew-neck-long-sleeve-floral-regular-loose-shirt-for-women-17020968?sku=SH2QA8D3282D"
@@ -53035,8 +53036,8 @@
    "spec": "قميص • أكمام طويلة • رقبة دائرية • مشجر",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,110 لـ 1,893 جنيه — وفّرت 217 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -53044,15 +53045,15 @@
    "drop": false,
    "id": "justfashionnow-287163002",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-03/16/c8daaa92312ed5129248e5da8e9b899d.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Women Floral Printing Two-Piece Set Daily Long Sleeve — جست فاشون ناو",
    "retailers": [
     {
      "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-printing-two-piece-set-daily-long-sleeve-casual-spring-fall-top-with-pants-matching-set-17041579%3Fsku%3DTW3G9F4D060F",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
-     "last_checked": "2026-12-21",
+     "in_stock": false,
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1730,
      "price_usd": 31.99,
@@ -53073,15 +53074,15 @@
    "drop": false,
    "id": "noracora-273229027",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-03/07/19c36f1b7bcb44f46c4f254f3a7a0f34.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان ميدي Women Floral Half Open Collar Short Sleeve Comfy — نوراكورا",
    "retailers": [
     {
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-half-open-collar-short-sleeve-comfy-casual-maxi-dress-16221297%3Fsku%3DDR370370FACD",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
-     "last_checked": "2026-12-21",
+     "in_stock": false,
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2867,
      "price_usd": 53.0,
@@ -53102,7 +53103,7 @@
    "drop": false,
    "id": "justfashionnow-284617704",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/18/baaf4d5a2667c5287dbbd16f4bff7beb.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Floral Long Sleeve Spring/Fall Split Joint Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -53110,7 +53111,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2001,
      "price_usd": 36.99,
@@ -53131,15 +53132,15 @@
    "drop": false,
    "id": "justfashionnow-264815749",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2022-05-09/ac0db22a0212591f17294996670fefce.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان مشجر Women Floral Short Sleeve Summer Dress V Neck — جست فاشون ناو",
    "retailers": [
     {
      "affiliate_url": "https://rzekl.com/g/kmcoj56juv80d3943a2b608cdf386b/?f_id=21468&ulp=https%3A%2F%2Fwww.justfashionnow.com%2Fproducts%2Fwomen-floral-summer-casual-v-neck-natural-lightweight-daily-standard-loose-dresses-15401382%3Fsku%3DDR59A0552254",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
-     "last_checked": "2026-12-21",
+     "in_stock": false,
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1947,
      "price_usd": 35.99,
