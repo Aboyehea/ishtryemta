@@ -54033,7 +54033,7 @@
    "drop": false,
    "id": "justfashionnow-281884524",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/08/a8b25b6d57ce1970d7a22fc591f50e33.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Floral Short Sleeve Summer Dress V Neck Daily — جست فاشون ناو",
    "retailers": [
     {
@@ -54041,7 +54041,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1568,
      "price_usd": 28.99,
@@ -54062,7 +54062,7 @@
    "drop": false,
    "id": "noracora-284126798",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-08/19/66fb3f61bc3713d94185bb94647d0912.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان ماكسي Women Geometric Spring/Fall Dress V Neck Long — نوراكورا",
    "retailers": [
     {
@@ -54070,7 +54070,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2434,
      "price_usd": 45.0,
@@ -54091,7 +54091,7 @@
    "drop": false,
    "id": "justfashionnow-281377534",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-03/04/c647d43693c8fd4fccc0bd094ff61bc7.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women's Floral Half Sleeve Summer Printing Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -54099,10 +54099,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 1839,
-     "price_usd": 33.99,
+     "old_price": 1839,
+     "price": 1622,
+     "price_usd": 29.99,
      "stale": false,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/women-s-floral-half-sleeve-summer-printing-dress-v-neck-daily-casual-midi-classic-h-line-dress-16694342?sku=DR34F7C969C7"
@@ -54111,8 +54112,8 @@
    "spec": "فستان كاجوال • أكمام نصف • رقبة V • مشجر",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 1,839 لـ 1,622 جنيه — وفّرت 217 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -54120,15 +54121,15 @@
    "drop": false,
    "id": "noracora-275804852",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2022-07-05/169846c3c6d17e9f9b246cd2ccf0ae7c.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان ماكسي Women Floral V Neck Short Sleeve Comfy Casual — نوراكورا",
    "retailers": [
     {
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-floral-v-neck-short-sleeve-comfy-casual-maxi-dress-16324937%3Fsku%3DDR6AF04CC003",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
-     "last_checked": "2026-12-21",
+     "in_stock": false,
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1677,
      "price_usd": 31.0,
@@ -54149,7 +54150,7 @@
    "drop": false,
    "id": "justfashionnow-289715790",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/25/2242c54b728a9e95fbacb2f25e4d46f3.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "منتج Women Floral Printing Long Sleeve Hoodie Casual — جست فاشون ناو",
    "retailers": [
     {
@@ -54157,7 +54158,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2055,
      "price_usd": 37.99,
@@ -54178,7 +54179,7 @@
    "drop": false,
    "id": "justfashionnow-281107539",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-02/14/e99d86d7f5b2c98b7e607dd6d1eb7ff2.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان كاجوال Women's Floral Short Sleeve Summer Printing — جست فاشون ناو",
    "retailers": [
     {
@@ -54186,7 +54187,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1947,
      "price_usd": 35.99,
