@@ -19022,11 +19022,29 @@
    "store": "noon"
   }
  ],
+ "noon-tab-14281v": [
+  {
+   "date": "2026-12-25",
+   "lowest": 9266.3
+  }
+ ],
  "noon-tab-14286v": [
   {
    "date": "2026-12-22",
    "lowest": 9125,
    "store": "noon"
+  }
+ ],
+ "noon-tab-43991v": [
+  {
+   "date": "2026-12-25",
+   "lowest": 16500
+  }
+ ],
+ "noon-tab-43995v": [
+  {
+   "date": "2026-12-25",
+   "lowest": 16800
   }
  ],
  "noon-tv-31023v": [
