@@ -2549,16 +2549,16 @@
    "drop": false,
    "id": "infinix-hot-60i",
    "image": "https://f.nooncdn.com/p/pzsku/Z70E5D58C717BF47C7B94Z/45/_/1779705967/fbaae614-c487-4e90-a658-1e2c43e4d50e.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "إنفينكس هوت 60i — 6 جيجا رام + 128 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/j9zLJjJ",
      "in_stock": false,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 13220,
      "price": 9999,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/infinix-hot-60i-128-6gb-mobile-phone-meadow-green-134038835.html"
     },
@@ -2566,7 +2566,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hot-60i-dual-sim-sleek-black-6-6gb-ram-128gb-4g-middle-east-version/N70204489V/p/?o=c1323c26d47edd5f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 14999,
      "price": 13999,
      "stale": false,
@@ -2578,24 +2578,24 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 9,999 لـ 13,999 — استنى نزول"
+   "verdict_reason": "السعر طلع من 9,999 لـ 13,999 جنيه وباقي قطعة واحدة بس على نون — استنى نزول"
   },
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "infinix-hot-70",
    "image": "https://f.nooncdn.com/p/pzsku/Z28782675BDD88BD1AAE6Z/45/_/1783937284/fe56f39d-67f1-4f03-a457-78aaf8b9cc00.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "إنفينكس هوت 70 — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/aJHqePQ",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 16120,
-     "price": 13222,
+     "price": 14050,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/infinix-hot-70-dual-sim-4g-8gb-256gb-silver-dancer-135261448.html"
@@ -2604,7 +2604,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hot-70-dual-sim-dive-blue-8gb-ram-256gb-middle-east-version/N70389539V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 17999,
      "price": 13499,
      "stale": false,
@@ -2616,7 +2616,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 13,499 لـ 13,222 — وفّرت 277 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 13,499 جنيه"
   },
   {
    "category": "phones",
@@ -2624,16 +2624,16 @@
    "drop": true,
    "id": "infinix-note-50s",
    "image": "https://files.easystore.om/media/Titanium_Grey_1-1781180544536.webp",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "إنفينكس نوت 50s (5G) — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/AGWk14A",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 24192,
-     "price": 21036.08,
+     "price": 20425,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/infinix-note-50s-256gb-8gb-ram-5g-dual-sim-red-133782404.html"
@@ -2642,7 +2642,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/note-50-s-dual-sim-titanium-grey-8gb-ram-256gb-5g-middle-east-version/N70166624V/p/?o=ffeaed2b0512a9dd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 20444,
      "read_at": "2026-12-19T19:19:00+02:00",
@@ -2655,24 +2655,24 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 20,444 جنيه"
+   "verdict_reason": "نزل من 20,444 لـ 20,425 جنيه — وفّرت 19 جنيه"
   },
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "oppo-reno-16f-5g",
    "image": "https://f.nooncdn.com/p/pzsku/Z3C359C112D3A77482917Z/45/_/1786461142/209fb005-7e83-4c92-996e-8606d53e2717.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "أوبو رينو 16f (5G) — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/x6m1A6Q",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
-     "old_price": 34531.2,
-     "price": 28776,
+     "last_checked": "2026-12-25",
+     "old_price": 34782,
+     "price": 28985,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/reno-16f-dual-sim-5g-8gb-256gb-pop-white-oppo-mpg3970089.html"
@@ -2681,7 +2681,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/oppo-reno16-f-dual-sim-pop-white-8gb-ram-256gb-5g-middle-east-version/N70406196V/p/?o=e6e3f101358cb22f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 32999,
      "stale": false,
@@ -2693,22 +2693,22 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 30,175 لـ 28,776 — وفّرت 1,399 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 28,985 جنيه"
   },
   {
    "category": "phones",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "realme-c71",
    "image": "https://laptopgaragetechnologies.com/wp-content/uploads/2025/10/Realme-C71-Forest-Owl-2-scaled.png",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ريلمي C71 — 4 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/WhzNLSV",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 15500,
      "price": 11650,
      "stale": false,
@@ -2719,9 +2719,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c71-dual-sim-forest-owl-4gb-ram-256gb-4g-middle-east-version/N70355975V/p/?o=cec63998425c335b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
-     "price": 12981,
+     "price": 13159,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/c71-dual-sim-forest-owl-4gb-ram-256gb-4g-middle-east-version/N70355975V/p/?o=cec63998425c335b"
@@ -2731,22 +2731,22 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 11,690 لـ 11,650 — وفّرت 40 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 11,650 جنيه"
   },
   {
    "category": "phones",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "realme-c75",
    "image": "https://www.eo.cz/data/pic_large/PR95REA32-2f.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "ريلمي C75 — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/2lsYUCc",
      "broken": false,
      "deep_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-18",
      "old_price": 17490,
      "price": 13990,
@@ -2759,9 +2759,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c75-dual-sim-storm-black-8gb-256gb-4g-middle-east-version/N70136361V/p/?o=eb766a2ec6da91da&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
-     "price": 15288,
+     "price": 15000,
      "read_at": "2026-12-19T19:19:00+02:00",
      "stale": false,
      "store": "noon",
@@ -2772,7 +2772,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 15,288 جنيه"
+   "verdict_reason": "نزل من 15,288 لـ 15,000 جنيه — وفّرت 288 جنيه"
   },
   {
    "category": "phones",
