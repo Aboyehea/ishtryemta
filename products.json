@@ -10538,7 +10538,7 @@
    "drop": false,
    "id": "samsung-65inch-ua65u8000fuxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z9FB21F5EF4DDFB71763DZ/45/_/1772180746/5cebdaa5-ee93-4063-b5b0-0f4c0ee5721c.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج 65 بوصة كريستال UHD 4K — UA65U8000FUXEG (2025)",
    "retailers": [
     {
@@ -10548,8 +10548,9 @@
      "last_checked": "2026-12-23",
      "old_price": 30999,
      "price": 24599,
-     "stale": true,
+     "stale": false,
      "store": "noon",
+     "unavailable": true,
      "url": "https://www.noon.com/egypt-en/65-crystal-uhd-4k-smart-led-tv-crystal-processor-4k-tizen-os-2025-black-ua65u8000fuxeg-ua65u8000fuxeg-black/N70196076V/p/"
     }
    ],
@@ -10565,14 +10566,14 @@
    "drop": false,
    "id": "samsung-75inch-ua75u8000huxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z679699D85D229606690EZ/45/_/1778505389/b7f491e5-ea29-4ea9-852f-7b26bbf299e5.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج 75 بوصة كريستال UHD 4K — UA75U8000HUXEG (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/75-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua75u8000huxeg-black/N70370365V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 45000,
      "price": 37990,
      "stale": false,
@@ -10592,14 +10593,14 @@
    "drop": true,
    "id": "samsung-85inch-ua85u8000huxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z2AB956B480250119E509Z/45/_/1778505397/b1008fde-eb3a-4d1c-a581-2a896fc0561d.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج 85 بوصة كريستال UHD 4K — UA85U8000HUXEG (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/85-inch-crystal-uhd-smart-tv-u8000h-with-4k-resolution-and-vision-ai-2026-ua85u8000huxeg-black/N70370366V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 61990,
      "price": 57716.7,
      "stale": false,
@@ -10611,7 +10612,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 57,990 لـ 57,716.7 — وفّرت 273.3 جنيه"
+   "verdict_reason": "نزل من 57,990 لـ 57,716.7 — وفّرت 273.3 جنيه وباقي قطعة واحدة بس"
   },
   {
    "category": "screens",
@@ -10619,14 +10620,14 @@
    "drop": false,
    "id": "samsung-85inch-ua85u8000fuxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/Z8804EED48B3A05809BCEZ/45/_/1772180747/e1ee648f-c95b-4400-8f38-e6bbd70d77ef.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج 85 بوصة كريستال UHD 4K — UA85U8000FUXEG (2025)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/85-crystal-uhd-4k-smart-led-tv-crystal-processor-4k-tizen-os-2025-black-ua85u8000fuxeg-ua85u8000fuxeg-black/N70196037V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 70550,
      "price": 61499,
      "stale": false,
@@ -10638,7 +10639,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 61,499 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 61,499 جنيه وباقي قطعتين بس"
   },
   {
    "category": "screens",
@@ -10646,14 +10647,14 @@
    "drop": false,
    "id": "samsung-75inch-ua75m80hauxeg-4k",
    "image": "https://f.nooncdn.com/p/pzsku/ZBCD20AB345864405B81AZ/45/_/1779616938/998a9fce-a4fb-4c67-afd3-755cb8a879c1.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج 75 بوصة Mini LED 4K — UA75M80HAUXEG (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/vision-ai-2026-75-inch-4k-smart-tv-with-mini-led-technology-model-m80h-ua75m80hauxeg-black/N70373661V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 70000,
      "price": 64999,
      "stale": false,
@@ -10665,7 +10666,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 64,999 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 64,999 جنيه وباقي 3 قطع بس"
   },
   {
    "category": "screens",
@@ -10673,14 +10674,14 @@
    "drop": true,
    "id": "lg-43inch-43nu850b-4k",
    "image": "https://f.nooncdn.com/p/pzsku/ZB64C906A61E752319E08Z/45/_/1780395390/0985e830-91aa-43fe-97a5-1694b37447c0.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "إل جي 43 بوصة نانو سيل 4K — 43NU850B (2026)",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/lg-43-nano-4k-uhd-ai-smart-tv-2026-nanocell-7-ai-processor-gen9-hdr10-pro-webos-ai-hub-vrr-lg-shield-43nu850b6la-43nu850b6la-black/N70373648V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 16149,
      "stale": false,
@@ -10692,7 +10693,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 16,159 لـ 16,149 — وفّرت 10 جنيه"
+   "verdict_reason": "نزل من 16,159 لـ 16,149 — وفّرت 10 جنيه وباقي 3 قطع بس"
   },
   {
    "category": "screens",
