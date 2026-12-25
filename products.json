@@ -2138,11 +2138,11 @@
      "affiliate_url": "https://jmia.io/K0fGrJI",
      "in_stock": true,
      "last_checked": "2026-12-25",
+     "old_price": null,
      "price": 4400,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/bosch-gsb-16-re-13mm-750w-professional-impact-drill-134437792.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/bosch-gsb-16-re-13mm-750w-professional-impact-drill-134437792.html"
     },
     {
      "affiliate_url": "https://www.noon.com/egypt-en/bosch-gsb-16-re-13mm-chuck-drill-750w-standard-hammer-0-2600-rpm-with-carry-case/Z7F3E0EFCD9BE32ED76CFZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -2264,11 +2264,11 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-25",
+     "old_price": null,
      "price": 5500,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large-dust-cup-5-stage-filtration-cyclonic-dust-collector-one-touch-dust-ejection-2400mah-battery-black/Z5EC113C2E02265B2145FZ/p/?o=e3a8de557c37069d",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/mijia-car-vacuum-cleaner-21kpa-powerful-suction-150ml-large-dust-cup-5-stage-filtration-cyclonic-dust-collector-one-touch-dust-ejection-2400mah-battery-black/Z5EC113C2E02265B2145FZ/p/?o=e3a8de557c37069d"
     }
    ],
    "spec": "شفط 21kPa، بطارية 2400mAh، فلترة 5 مراحل، كوب غبار 150 مل",
@@ -2291,22 +2291,22 @@
      "custom_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-25",
+     "old_price": null,
      "price": 12443,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/a810-2-dash-cam-set-true-4k-hdr-dual-vision-built-in-gps-logger-adas-starvis-2-imx-678-150-wide-sensor-optional-parking-mode-with-motion-detection-time-lapse/N70071521V/p/?o=b688a4730a1d422d",
-     "old_price": null
+     "url": "https://www.noon.com/egypt-en/a810-2-dash-cam-set-true-4k-hdr-dual-vision-built-in-gps-logger-adas-starvis-2-imx-678-150-wide-sensor-optional-parking-mode-with-motion-detection-time-lapse/N70071521V/p/?o=b688a4730a1d422d"
     },
     {
      "affiliate_url": "https://jmia.io/hzIBF37",
      "deep_link_todo": false,
      "in_stock": true,
      "last_checked": "2026-12-25",
+     "old_price": null,
      "price": 14409.95,
      "stale": false,
      "store": "jumia",
-     "url": "https://www.jumia.com.eg/generic-70mai-a810s-4k-dash-cam-front-and-rear-4k1080p-dual-starvis-2-car-dash-camera-for-cars-4g-lte-remote-access-ai-motion-detection-wifi-6-5-gps-24h-parking-mode-hdr-night-vision-voice-control-adas-135022603.html",
-     "old_price": null
+     "url": "https://www.jumia.com.eg/generic-70mai-a810s-4k-dash-cam-front-and-rear-4k1080p-dual-starvis-2-car-dash-camera-for-cars-4g-lte-remote-access-ai-motion-detection-wifi-6-5-gps-24h-parking-mode-hdr-night-vision-voice-control-adas-135022603.html"
     }
    ],
    "spec": "أمامية 4K + خلفية 1080P، GPS وADAS، رؤية ليلية، مستشعر Sony STARVIS 2",
@@ -2321,17 +2321,17 @@
    "drop": false,
    "id": "galaxy-a16",
    "image": "https://f.nooncdn.com/p/pzsku/Z3EE4060261087B13A3CCZ/45/_/1772091358/b4cee4a6-47bd-4e22-a5c8-218696c43628.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج جالاكسي A16 (4G) — 4 جيجا رام + 128 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/zNnYt8H",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 13200,
      "price": 10899,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/samsung-galaxy-a16-dual-sim-4g-128gb4gb-mobile-phone-light-green-131567494.html"
     },
@@ -2339,9 +2339,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a16-4g-dual-sim-light-green-4gb-ram-128gb-middle-east-version/N70126885V/p/?o=be1f4a115337b09f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
-     "old_price": 13199,
-     "price": 11850,
+     "last_checked": "2026-12-25",
+     "old_price": null,
+     "price": 12999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-a16-4g-dual-sim-light-green-4gb-ram-128gb-middle-east-version/N70126885V/p/?o=be1f4a115337b09f"
@@ -2350,8 +2350,8 @@
    "spec": "شاشة Super AMOLED 6.7 بوصة 90Hz • بطارية 5000 • كاميرا 50MP",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 11,850 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 11,850 لـ 12,999 جنيه وباقي 4 قطع بس على نون — استنى نزول"
   },
   {
    "category": "phones",
@@ -2359,14 +2359,14 @@
    "drop": false,
    "id": "galaxy-a26",
    "image": "https://f.nooncdn.com/p/pzsku/ZCB9A79C824FDAE90162FZ/45/_/1772091259/18ebe3c7-d2ab-4d51-8aeb-79b28f06e7d0.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج جالاكسي A26 (5G) — 6 جيجا رام + 128 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/V8WE10i",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 18888,
      "price": 17650,
      "stale": false,
@@ -2377,7 +2377,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a26-5g-dual-sim-black-6gb-ram-128gb-middle-east-version/N70158910V/p/?o=f4636c7a4095f0cf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 16500,
      "stale": false,
@@ -2397,13 +2397,13 @@
    "drop": false,
    "id": "galaxy-a35",
    "image": "https://www.mhcworld.co.za/cdn/shop/files/samsung-smart-phones-samsung-galaxy-a35-5g-128gb-dual-sim-awesome-ice-blue-32306309824601.jpg?v=1778446451&width=1200",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج جالاكسي A35 (5G) — 8 جيجا رام + 128 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/f9L9Ohh",
      "deep_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-19",
      "old_price": 23850,
      "price": 21850,
@@ -2415,7 +2415,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a35-dual-sim-awesome-ice-blue-8gb-ram-128gb-5g-middle-east-version/N70049810V/p/?o=d5f865bc026657dd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 22248,
      "stale": false,
@@ -2427,7 +2427,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 22,248 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 22,248 جنيه وباقي قطعة واحدة بس"
   },
   {
    "category": "phones",
@@ -2435,13 +2435,13 @@
    "drop": false,
    "id": "honor-x5c-plus",
    "image": "https://www.reichhalter.it/media/c0/76/0a/1758936793/16b3c1fa-7a65-4686-aee5-7c1b55f46966.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "هونر X5c بلس — 4 جيجا رام + 128 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/W9GJCWx",
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 9500,
      "price": 9260,
      "stale": false,
@@ -2452,7 +2452,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x5c-plus-4g-dual-sim-4gb-ram-128gb-midnight-black-middle-east-version/N70221570V/p/?o=c3d0fcf39087500a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 10499,
      "price": 9300,
      "stale": false,
@@ -2464,7 +2464,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 8,799 لـ 9,260 — استنى نزول"
+   "verdict_reason": "السعر طلع من 8,799 لـ 9,260 جنيه — استنى نزول"
   },
   {
    "category": "phones",
@@ -2472,14 +2472,14 @@
    "drop": false,
    "id": "honor-x7d",
    "image": "https://mc-static.fast.eu/pics/30/30030481/30030481?993644534",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "هونر X7d — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/vNUmxEw",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 16666,
      "price": 16388,
      "stale": false,
@@ -2490,7 +2490,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-velvet-black-middle-east-version/N70211444V/p/?o=e3abe6b13b3a34ae&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 15199,
      "stale": false,
@@ -2510,13 +2510,13 @@
    "drop": false,
    "id": "infinix-hot-60-pro",
    "image": "https://f.nooncdn.com/p/pzsku/ZE288AA7BACCFE6A34667Z/45/_/1779709339/6241683d-8ee6-43d2-ac73-d127b8cc8311.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "إنفينكس هوت 60 برو — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": null,
      "deep_link_todo": true,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-14",
      "old_price": 16222,
      "price": 14999,
@@ -2529,7 +2529,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hot-60-pro-dual-sim-titanium-silver-8-8gb-ram-256gb-4g-middle-east-version/N70204531V/p/?o=a69712d8757dde3c&shareId=d5e6a3e2-ec4f-4494-96c9-c885664af662&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 19799,
      "price": 14299,
      "stale": false,
