@@ -3379,7 +3379,7 @@
    "drop": false,
    "id": "fresh-heater-relax-80",
    "image": "https://f.nooncdn.com/p/pzsku/Z643E75232F3585FDE846Z/45/_/1778747933/2f9480d7-e9eb-4833-a4c2-cb2798f758a8.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سخان فريش Relax — 80 لتر كهرباء",
    "old_price": 4210.92,
    "retailers": [
@@ -3387,10 +3387,10 @@
      "affiliate_url": "https://jmia.io/Ec5VKWK",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-25",
      "old_price": 4292.87,
      "price": 3799,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/fresh-relax-electric-tank-water-heater-80-liter-white-133987537.html"
     },
@@ -3398,7 +3398,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/electric-water-heater-relax-80-liter-500008903-white/N46494506A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 3879,
      "stale": false,
@@ -3415,17 +3415,17 @@
   {
    "category": "heaters",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "zanussi-heater-zye05031wn-50",
    "image": "https://f.nooncdn.com/p/pzsku/ZA073032F83C77EA6D520Z/45/_/1790783197/aacc82fd-83d0-4d76-9d54-6cb4980a33e7.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سخان زانوسي ZYE05031WN تيرمو بلس — 50 لتر كهرباء",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/viwgdDy",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 4319,
      "price": 3949,
      "stale": false,
@@ -3436,7 +3436,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/zanussi-electric-water-heater-50-liter-digital-termo-plus-white-zye05031wn/ZA073032F83C77EA6D520Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 5089,
      "stale": false,
@@ -3448,7 +3448,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,999 لـ 3,949 — وفّرت 50 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 3,949 جنيه"
   },
   {
    "category": "screens",
@@ -3456,12 +3456,12 @@
    "drop": false,
    "id": "haier-43-h43s80gfx",
    "image": "https://wholesaleelectronics.com.bd/wp-content/uploads/2026/11/Haier-43-Inch-QLED-FHD-Google-TV-H43S80GFX-05.png",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "هاير 43 بوصة H43S80GFX — QLED FHD جوجل TV",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/aE3huJa",
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-19",
      "price": 13800,
      "stale": true,
@@ -3472,7 +3472,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/43-inch-full-hd-smart-google-tv-with-wide-color-gamut-hdr10-chromecast-bluetooth-5-1-built-in-satellite-receiver-h43s80gfx-black/N70379490V/p/?o=dceed6879e2f2dae&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": null,
      "price": 13099,
      "read_at": "2026-12-19T19:54:00+02:00",
@@ -3490,10 +3490,10 @@
   {
    "category": "screens",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "lg-43-lm6370pva",
    "image": "https://www.lg.com/africa_fr/images/tvs/md07531835/md07531835-350x350.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "إل جي 43 بوصة LM6370PVA — سمارت FHD",
    "old_price": 22798,
    "retailers": [
@@ -3501,9 +3501,9 @@
      "affiliate_url": "https://jmia.io/LIICmO8",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 26000,
-     "price": 16987,
+     "price": 16666,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lg-43-inch-led-smart-tv-black-model-43lm6370pva-134611637.html"
@@ -3512,9 +3512,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/43-inch-smart-led-tv-full-hd-hdr-with-built-in-receiver-43lm6370pva-black/N52424423A/p/?o=decff67d8461838b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 22798,
-     "price": 17037,
+     "price": 16799,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/43-inch-smart-led-tv-full-hd-hdr-with-built-in-receiver-43lm6370pva-black/N52424423A/p/?o=decff67d8461838b"
@@ -3524,7 +3524,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 16,987 جنيه"
+   "verdict_reason": "نزل من 16,987 لـ 16,666 جنيه — وفّرت 321 جنيه"
   },
   {
    "category": "screens",
@@ -3532,15 +3532,15 @@
    "drop": false,
    "id": "samsung-32-h5000",
    "image": "https://cdn2.fptshop.com.vn/unsafe/samsung_ua32h5000fkxxv_1_43d6d726c3.png",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج 32 بوصة H5000 — سمارت HD",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/7zD5CYH",
      "in_stock": false,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-25",
      "price": 8599,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/32-inch-full-hd-smart-led-tv-with-built-in-receiver-black-ua32h5000fuxeg-2025-model-samsung-mpg3927715.html"
     },
@@ -3548,7 +3548,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/32-hd-smart-tv-hyper-real-engine-hdr-ots-lite-tizen-os-2025-black-ua32h5000fuxeg-ua32h5000fuxeg-black/N70199666V/p/?o=d8b43ca34bade03a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 9999,
      "price": 9299,
      "stale": false,
@@ -3568,14 +3568,14 @@
    "drop": false,
    "id": "samsung-50-u8000h",
    "image": "https://f.nooncdn.com/p/pzsku/ZE352330E4BAD99EAB8C1Z/45/_/1778068703/f8f8bfe8-42fe-44f3-b154-b1cc3328315b.jpg?width=800",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-25",
    "name": "سامسونج 50 بوصة Crystal UHD U8000H (4K) — 2026",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/hqtvBEA",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 20349,
      "price": 18650,
      "stale": false,
@@ -3586,7 +3586,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/50-inch-crystal-uhd-4k-smart-tv-vision-ai-hdr10-crystal-processor-4k-motion-xcelerator-tizen-os-2026-ua50u8000huxeg-ua50u8000huxeg-black/N70369505V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-25",
      "old_price": 19999,
      "price": 18790,
      "read_at": "2026-12-19T19:55:00+02:00",
