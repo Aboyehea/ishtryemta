@@ -47935,7 +47935,7 @@
    "drop": false,
    "id": "noracora-282353305",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/19/6fe67f832e61d458bce27c250689b606.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "شبشب Vintage Color Block Breathable Slip On Flat Heel Slide — نوراكورا",
    "retailers": [
     {
@@ -47943,7 +47943,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1406,
      "price_usd": 26.0,
@@ -47971,12 +47971,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-s-romantic-white-flower-decorative-wedding-sandals%3Fsku%3DSA1KEA9C5822",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1406,
      "price_usd": 26.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-s-romantic-white-flower-decorative-wedding-sandals?sku=SA1KEA9C5822"
     }
@@ -47985,7 +47985,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,406 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -48000,12 +48000,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-plain-summer-vacation-wearable-flat-heel-pu-pu-best-sell-slip-on-sandals-15238743%3Fsku%3DSA4C3405E1DD",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2001,
      "price_usd": 37.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-plain-summer-vacation-wearable-flat-heel-pu-pu-best-sell-slip-on-sandals-15238743?sku=SA4C3405E1DD"
     }
@@ -48014,7 +48014,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,001 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -48029,12 +48029,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fresort-hemp-rope-sole-wedge-sandals%3Fsku%3DSL1BE04C797F",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1406,
      "price_usd": 26.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/resort-hemp-rope-sole-wedge-sandals?sku=SL1BE04C797F"
     }
@@ -48043,7 +48043,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,406 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -48058,12 +48058,12 @@
      "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fvintage-geometric-slip-on-flat-heel-thong-sandals-16762975%3Fsku%3DGL4GAA18645A",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/vintage-geometric-slip-on-flat-heel-thong-sandals-16762975?sku=GL4GAA18645A"
     }
@@ -48072,7 +48072,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,623 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -48080,7 +48080,7 @@
    "drop": false,
    "id": "noracora-263912293",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-07/18/d9c3934b8b07b36559d4a310cc80acc1.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "صندل Denim Blue Straps Comfy Slide Sandals — نوراكورا",
    "retailers": [
     {
@@ -48088,7 +48088,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1947,
      "price_usd": 36.0,
