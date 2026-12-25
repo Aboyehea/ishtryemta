@@ -46889,7 +46889,7 @@
    "drop": false,
    "id": "justfashionnow-265196208",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2022-04-26/269ed94cd19e0be0b8063c1e5a4f7975.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "طقم Cotton Blends Casual Floral Short Sleeve Knit Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -46897,7 +46897,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1725,
      "price_usd": 31.89,
@@ -46918,7 +46918,7 @@
    "drop": false,
    "id": "noracora-279005085",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-10/21/2c6ce145dca8741757399a3dab362532.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "قميص Women's Shirt Cotton Button Up Floral Geometric Basic — نوراكورا",
    "retailers": [
     {
@@ -46926,20 +46926,21 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2110,
-     "price_usd": 39.0,
+     "price": 1731,
+     "price_usd": 32.0,
      "stale": false,
      "store": "noracora",
-     "url": "https://noracora.com/products/shirt-collar-long-sleeve-floral-regular-loose-shirt-for-women-16482258?sku=SH9783754F16"
+     "url": "https://noracora.com/products/shirt-collar-long-sleeve-floral-regular-loose-shirt-for-women-16482258?sku=SH9783754F16",
+     "old_price": 2110
     }
    ],
    "spec": "قميص • مشجر • هندسي • بأزرار",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,110 لـ 1,731 جنيه — وفّرت 379 جنيه، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
@@ -46947,7 +46948,7 @@
    "drop": false,
    "id": "noracora-282203459",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/27/647da74d118ab843ac2cff2c71c08da2.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Floral Crew Neck Short Sleeve Comfy Casual — نوراكورا",
    "retailers": [
     {
@@ -46955,7 +46956,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1947,
      "price_usd": 36.0,
@@ -46976,7 +46977,7 @@
    "drop": false,
    "id": "noracora-288706839",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/01/7fd879e2b360a10be56f377220207e5a.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "بلوزة Crew Neck Long Sleeve Floral Lightweight — نوراكورا",
    "retailers": [
     {
@@ -46984,7 +46985,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1731,
      "price_usd": 32.0,
@@ -47005,7 +47006,7 @@
    "drop": false,
    "id": "noracora-279838335",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-11/27/b67577b25e896419cf4312dbd769cb93.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان Women Floral Pattern 3D Printing Crew Neck Half Sleeve — نوراكورا",
    "retailers": [
     {
@@ -47013,7 +47014,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2218,
      "price_usd": 41.0,
@@ -47034,7 +47035,7 @@
    "drop": false,
    "id": "noracora-250293629",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/prod/images/22198f1ef14a0206ee1b50a00bd6bea0.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-25",
    "name": "فستان ميدي Women's A Line Dress Maxi long Dress blue Short — نوراكورا",
    "retailers": [
     {
@@ -47042,7 +47043,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-21",
+     "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2001,
      "price_usd": 37.0,
