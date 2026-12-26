@@ -14653,8 +14653,8 @@
      "price": 1145.2,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/watch-6n-1-83-hd-screen-and-ai-generated-faces-anti-scratch-panda-glass-heartrate-monitor-and-spo2-up-to-7-days-usage-time-black/N70214978V/p/",
-     "unavailable": true
+     "unavailable": true,
+     "url": "https://www.noon.com/egypt-en/watch-6n-1-83-hd-screen-and-ai-generated-faces-anti-scratch-panda-glass-heartrate-monitor-and-spo2-up-to-7-days-usage-time-black/N70214978V/p/"
     }
    ],
    "spec": "ساعة ذكية • شاشة 1.83 بوصة • قياس نبض وأكسجين • حتى 7 أيام • أسود",
@@ -14693,17 +14693,17 @@
   {
    "category": "watches",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "smartwatch-strenght-2-1-43-amoled-screen-with",
    "image": "https://f.nooncdn.com/p/pzsku/Z3C4BD7C5244256394122Z/45/_/1784118107/25cabe47-7a77-4dca-8e15-b8fc768c1a82.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "ساعة ذكية Strenght 2 بشاشة أموليد 1.43 بوصة — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/smartwatch-strenght-2-1-43-amoled-screen-with-bluetooth-calling-health-tracking-long-battery-life-black/Z3C4BD7C5244256394122Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 999,
      "stale": false,
@@ -14723,14 +14723,14 @@
    "drop": false,
    "id": "band-10-smartwatch-compatible-with-ios-android",
    "image": "https://f.nooncdn.com/p/pzsku/ZC5C5FA696A7204EF95ECZ/45/_/1785747680/121d7187-7777-4b86-b548-6690c78dfc1b.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "ساعة ذكية هواوي باند 10 — وردي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/band-10-smartwatch-compatible-with-ios-android-emotional-wellbeing-assistant-fast-charging-and-robust-battery-life-comfortable-wearing-pro-level-sleep-analysis-pink/N70151075V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 1749,
      "stale": false,
@@ -14750,16 +14750,16 @@
    "drop": false,
    "id": "band-10-smartwatch-compatible-with-ios-android-2",
    "image": "https://f.nooncdn.com/p/pzsku/ZBB29B18737D3ACAD760EZ/45/_/1785747313/6fd6ccbb-2bdf-48dd-8cd9-110c80232704.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "ساعة ذكية هواوي باند 10 — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/band-10-smartwatch-compatible-with-ios-android-emotional-wellbeing-assistant-fast-charging-and-robust-battery-life-comfortable-wearing-pro-level-sleep-analysis-black/N70151076V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
-     "price": 2042.75,
+     "price": 2049,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/band-10-smartwatch-compatible-with-ios-android-emotional-wellbeing-assistant-fast-charging-and-robust-battery-life-comfortable-wearing-pro-level-sleep-analysis-black/N70151076V/p/"
@@ -14769,24 +14769,24 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 2,042.75 جنيه — السعر طلع، استنى نزول"
+   "verdict_reason": "نون أرخص سعر حالي 2,049 جنيه — السعر طلع، استنى نزول"
   },
   {
    "category": "watches",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "watch-x5i-smartwatch-1-97-thin-bezel-amoled",
    "image": "https://f.nooncdn.com/p/pzsku/Z3ED5498F12354BE97B50Z/45/_/1780572624/a81472f4-c4ad-4711-9efb-9045ad013e69.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "ساعة ذكية Watch X5i بشاشة أموليد 1.97 بوصة — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/watch-x5i-smartwatch-1-97-thin-bezel-amoled-display-21-day-battery-life-bluetooth-calling-109-sports-modes-sleep-tracking-10m-water-resistant-android-ios-compatible-white/N70356030V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
-     "old_price": null,
-     "price": 2399,
+     "last_checked": "2026-12-26",
+     "old_price": 2414,
+     "price": 2099,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/watch-x5i-smartwatch-1-97-thin-bezel-amoled-display-21-day-battery-life-bluetooth-calling-109-sports-modes-sleep-tracking-10m-water-resistant-android-ios-compatible-white/N70356030V/p/"
@@ -14795,8 +14795,8 @@
    "spec": "ساعة ذكية • شاشة أموليد 1.97 بوصة • بطارية 21 يوم • مكالمات بلوتوث • 109 وضع رياضي • أبيض",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 2,199 لـ 2,399 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,399 لـ 2,099 — وفّرت 300 جنيه"
   },
   {
    "category": "watches",
@@ -14804,16 +14804,16 @@
    "drop": false,
    "id": "redmi-watch-5-lite-stylish-smartwatch-with",
    "image": "https://f.nooncdn.com/p/pzsku/ZD368C91D766E3E84C91BZ/45/_/1792413675/b43ba3e6-cbba-428f-922e-8c27d856790d.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "ساعة شاومي ريدمي ووتش 5 لايت الذكية — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-watch-5-lite-stylish-smartwatch-with-fitness-tracking-health-monitoring-black-lite-black/N70103817V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
-     "price": 2850,
+     "price": 2908.85,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-watch-5-lite-stylish-smartwatch-with-fitness-tracking-health-monitoring-black-lite-black/N70103817V/p/"
@@ -14823,24 +14823,24 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 2,649 لـ 2,850 — استنى نزول"
+   "verdict_reason": "السعر طلع من 2,649 لـ 2,908.85 — استنى نزول"
   },
   {
    "category": "watches",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "redmi-watch-5-lite-1-96-inch-bhr8791gl-stylish",
    "image": "https://f.nooncdn.com/p/pzsku/Z10068568F57B26C229C3Z/45/_/1792413842/6ee3f999-ad6e-421f-8693-0cd3de182d3e.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "ساعة شاومي ريدمي ووتش 5 لايت الذكية — ذهبي فاتح",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-watch-5-lite-1-96-inch-bhr8791gl-stylish-smartwatch-with-fitness-tracking-health-monitoring-light-gold-light-gold/N70103818V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
-     "price": 2710.35,
+     "price": 2710.3,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-watch-5-lite-1-96-inch-bhr8791gl-stylish-smartwatch-with-fitness-tracking-health-monitoring-light-gold-light-gold/N70103818V/p/"
@@ -14849,8 +14849,8 @@
    "spec": "ساعة ذكية • شاشة 1.96 بوصة • تتبع لياقة وصحة • ذهبي فاتح",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 2,561.45 لـ 2,710.35 — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,710.35 لـ 2,710.3 — وفّرت 0.05 جنيه"
   },
   {
    "category": "watches",
