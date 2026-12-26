@@ -18164,14 +18164,14 @@
    "drop": false,
    "id": "yoga-mat-with-carry-strap",
    "image": "https://f.nooncdn.com/p/v1536844048/N16718809A_1.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "سجادة يوغا — مع حزام حمل",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/yoga-mat-with-carry-strap/N16718809A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 1200,
      "price": 620,
      "stale": false,
@@ -18191,17 +18191,17 @@
    "drop": false,
    "id": "sportq-10mm-non-slip-yoga-mat-ideal-for-high-intensity-worko",
    "image": "https://f.nooncdn.com/p/pzsku/Z285763EA988F694A5ECAZ/45/_/1781091021/0d162b19-21a6-424f-b5cf-d9c107c6b871.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "سجادة يوغا سبورت كيو — 10 مم",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/sportq-10mm-non-slip-yoga-mat-ideal-for-high-intensity-workouts-pilates-yoga-and-many-other-home-exercises/Z285763EA988F694A5ECAZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-23",
+     "in_stock": true,
+     "last_checked": "2026-12-26",
      "old_price": 803,
      "price": 699,
-     "stale": true,
+     "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/sportq-10mm-non-slip-yoga-mat-ideal-for-high-intensity-workouts-pilates-yoga-and-many-other-home-exercises/Z285763EA988F694A5ECAZ/p/"
     }
@@ -18209,8 +18209,8 @@
    "spec": "مانعة للانزلاق",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict": "buy",
+   "verdict_reason": "نون أرخص سعر حالي 699 جنيه"
   },
   {
    "category": "tools",
@@ -18218,14 +18218,14 @@
    "drop": false,
    "id": "total-12-detachable-and-connected-drill-without-volt-charger",
    "image": "https://f.nooncdn.com/p/pzsku/ZCB050014FB5A2792FD30Z/45/1761740231/d34bfb18-863c-48ae-ba92-59db1060f635.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "شنيور توتال TDLI12428",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/total-12-detachable-and-connected-drill-without-volt-charger-tdli12428-type-c/ZCB050014FB5A2792FD30Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 649.5,
      "stale": false,
@@ -18242,17 +18242,17 @@
   {
    "category": "tools",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "total-cordless-drill-12v-20n-tdli12206",
    "image": "https://f.nooncdn.com/p/pzsku/ZB12F0A2B143671635C7FZ/45/_/1776692829/97565b5d-6953-433b-94f2-072403e85be0.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "شنيور توتال TDLI12206 — 12 فولت",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/total-cordless-drill-12v-20n-tdli12206/ZB12F0A2B143671635C7FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 1072.55,
      "stale": false,
@@ -18272,14 +18272,14 @@
    "drop": false,
    "id": "cordless-drill-with-2-batteries-from-total-tools-green",
    "image": "https://f.nooncdn.com/p/v1645345560/N52726898A_1.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "شنيور توتال — أخضر • لاسلكي • بطاريتين",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/cordless-drill-with-2-batteries-from-total-tools-green/N52726898A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 2223,
      "price": 1380,
      "stale": false,
@@ -18299,14 +18299,14 @@
    "drop": false,
    "id": "cordless-drill-li-ion-12v-blue",
    "image": "https://f.nooncdn.com/p/v1645345781/N52726770A_1.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "شنيور — أزرق • 12 فولت",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/cordless-drill-li-ion-12v-blue/N52726770A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 1726,
      "stale": false,
@@ -18317,7 +18317,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/lithium-ion-cordless-drill-12v-2-battery-blue/N52726789A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 3527,
      "price": 2426.25,
      "stale": false,
