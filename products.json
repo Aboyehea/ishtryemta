@@ -25861,14 +25861,14 @@
    "drop": false,
    "id": "oppo-a6-4g-6gb-128gb-sapphire-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z688112374C34976A6607Z/45/_/1780306132/89a3dae1-615f-463a-8595-8b577118dd57.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "أوبو A6 (4G) — 6 جيجا رام + 128 جيجا — أزرق ياقوتي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/3nMj8yL",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 16700,
      "price": 16699,
      "stale": false,
@@ -25878,7 +25878,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/a6-dual-sim-6gb-ram-128gb-sapphire-blue-4g-middle-east-version/N70289971V/p/?o=d57e9ebe1c28b86a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 15999,
      "stale": false,
@@ -25898,14 +25898,14 @@
    "drop": false,
    "id": "honor-600-5g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z665506761C9B29FABD0FZ/45/_/1780572632/e75a4e20-4aed-4792-934e-79d95a582258.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "هونر 600 (5G) — 8 جيجا رام + 256 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/8dzrGER",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 34908,
      "price": 29090,
      "stale": false,
@@ -25915,9 +25915,9 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-black-middle-east-version/N70350080V/p/?o=a54aaf12ed05d36a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 31499,
-     "price": 28424,
+     "price": 29682.25,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-black-middle-east-version/N70350080V/p/?o=a54aaf12ed05d36a"
@@ -25927,22 +25927,22 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 28,424 جنيه"
+   "verdict_reason": "جوميا أرخص سعر حالي 29,090 جنيه"
   },
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "honor-600-5g-12gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZA5B9385B4CBA1261FA17Z/45/_/1780572382/5f40f9e3-bf5f-4d39-934d-c65b8d9ddc67.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "هونر 600 (5G) — 12 جيجا رام + 256 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/p5V0VGt",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 41742,
      "price": 34785,
      "stale": false,
@@ -25952,9 +25952,9 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/600-5g-dual-sim-12gb-ram-256gb-black-middle-east-version/N70350070V/p/?o=bab31cbf9f33fffe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": null,
-     "price": 33700,
+     "price": 34200,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-12gb-ram-256gb-black-middle-east-version/N70350070V/p/?o=bab31cbf9f33fffe"
@@ -25964,7 +25964,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 34,244.8 لـ 33,700 جنيه على نون — وفّرت 544.8 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 34,200 جنيه"
   },
   {
    "category": "phones",
@@ -25972,14 +25972,14 @@
    "drop": false,
    "id": "huawei-nova-16s-pro-12gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z8344DBC1F01BF6674EA6Z/45/_/1790775531/ad3253d1-9df0-44ca-a394-0c04b533cb64.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "هواوي نوفا 16s برو — 12 جيجا رام + 256 جيجا — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/LHQHBNL",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 60699,
      "price": 42999,
      "stale": false,
@@ -25989,7 +25989,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/nova-16s-pro-dual-sim-smartphone-black-12gb-ram-256gb-middle-east-version/N70652283V/p/?o=f6bb74ce8e4219ce&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 60699,
      "price": 42999,
      "stale": false,
@@ -26009,14 +26009,14 @@
    "drop": false,
    "id": "oppo-reno-15-5g-12gb-512gb-aurora-white",
    "image": "https://f.nooncdn.com/p/pzsku/ZF0F73B28955175B7A653Z/45/_/1780306619/976e246a-dcee-4137-bb13-46e8d7371212.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "أوبو رينو 15 (5G) — 12 جيجا رام + 512 جيجا — أبيض أورورا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/H3l670j",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 42999,
      "price": 39999,
      "stale": false,
@@ -26026,9 +26026,9 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/reno-15-dual-sim-aurora-white-12gb-ram-512gb-5g-middle-east-version/N70275517V/p/?o=d84d363a20d3b19d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": null,
-     "price": 39415.75,
+     "price": 39415.9,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/reno-15-dual-sim-aurora-white-12gb-ram-512gb-5g-middle-east-version/N70275517V/p/?o=d84d363a20d3b19d"
@@ -26038,7 +26038,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 39,415.75 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 39,415.9 جنيه"
   },
   {
    "category": "phones",
@@ -26046,14 +26046,14 @@
    "drop": false,
    "id": "oppo-reno-15f-5g-12gb-256gb-twilight-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z9DA94A3E2C259BA9695DZ/45/_/1780306535/d71ff90b-26eb-4012-864c-a8636eb64256.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "أوبو رينو 15F (5G) — 12 جيجا رام + 256 جيجا — أزرق توايلايت",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/Gtko4P3",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 35999,
      "price": 33999,
      "stale": false,
@@ -26063,7 +26063,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/reno-15f-dual-sim-twilight-blue-12gb-ram-256gb-5g-middle-east-version/N70277519V/p/?o=ef5b315c6db86e5d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 29030,
      "stale": false,

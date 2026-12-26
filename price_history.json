@@ -11006,6 +11006,11 @@
    "date": "2026-12-24",
    "lowest": 33700,
    "store": "noon"
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 34200,
+   "store": "noon"
   }
  ],
  "honor-600-5g-12gb-256gb-white": [
@@ -11091,6 +11096,11 @@
    "date": "2026-12-24",
    "lowest": 28424,
    "store": "noon"
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 29090,
+   "store": "jumia"
   }
  ],
  "honor-600-5g-8gb-256gb-golden-white": [
@@ -21039,6 +21049,11 @@
   {
    "date": "2026-12-24",
    "lowest": 39415.75,
+   "store": "noon"
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 39415.9,
    "store": "noon"
   }
  ],
