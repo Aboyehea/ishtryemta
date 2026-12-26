@@ -29163,14 +29163,14 @@
    "drop": false,
    "id": "fashion-generic-mens-premium-chunky-ankle-boots-with-side-zip-and-lug-135489442",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/24/4984531/1.jpg?6608",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بوت رجالي للكاحل بسوستة جانبية، أسود",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/e2AiSKH",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 3600,
      "price": 1600,
      "read_at": "2026-12-19T20:13:45+02:00",
@@ -29191,14 +29191,14 @@
    "drop": false,
    "id": "fashion-generic-leazus-genuine-leather-casual-halfboots-gray-63452494",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/49/425436/1.jpg?0496",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "هاف بوت رجالي ليزس جلد، رمادي",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/bh7gJls",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 2600,
      "price": 1950,
      "read_at": "2026-12-19T20:13:45+02:00",
@@ -29219,14 +29219,14 @@
    "drop": false,
    "id": "fashion-generic-womens-stylish-ankle-chelsea-boot-with-crocodile-textu-135392228",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/82/2293531/1.jpg?5118",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بوت تشيلسي حريمي بنقشة تمساح، بني",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/kVqAsfg",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 2290,
      "price": 1875,
      "read_at": "2026-12-19T20:13:45+02:00",
@@ -29244,19 +29244,19 @@
   {
    "category": "shoes",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "fashion-women-s-ankle-boots-with-mixed-leather-and-suede-finish-gold-b-zed4bbc6ba1e49fd68f09z",
    "image": "https://f.nooncdn.com/p/pzsku/ZED4BBC6BA1E49FD68F09Z/45/_/1795681922/ce5ef047-8689-400b-ba08-365d2f19f411.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بوت حريمي فيبراندا B-81، أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/women-s-ankle-boots-with-mixed-leather-and-suede-finish-gold-buckle-strap-side-zipper-b-81-black/ZED4BBC6BA1E49FD68F09Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 1999,
-     "price": 899,
+     "price": 999,
      "read_at": "2026-12-19T20:13:46+02:00",
      "stale": false,
      "store": "noon",
@@ -29267,7 +29267,7 @@
      "affiliate_url": "https://jmia.io/e4BAPcn",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 1999,
      "price": 999,
      "read_at": "2026-12-19T20:13:45+02:00",
@@ -29279,8 +29279,8 @@
    "spec": "جلد وشمواه بحسب المتجر، سوستة جانبية وإبزيم ذهبي",
    "stores_priced": 2,
    "stores_tracked": 2,
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 899 جنيه — نزل من 999، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 899 لـ 999 — استنى نزول"
   },
   {
    "category": "shoes",
@@ -29288,7 +29288,7 @@
    "drop": false,
    "id": "fashion-life-stylish-womens-block-heel-ankle-boots-leather-and-suede-w-49297991",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/19/979294/1.jpg?5367",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بوت حريمي لايف ستيلاش R-9، أسود",
    "retailers": [
     {
@@ -29296,7 +29296,7 @@
      "affiliate_url": "https://jmia.io/UOsDH8q",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 2200,
      "price": 1150,
      "read_at": "2026-12-19T20:13:45+02:00",
@@ -29317,7 +29317,7 @@
    "drop": false,
    "id": "fashion-life-stylish-ankle-boot-leather-heel-elastic-on-the-side-e-131-135572054",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/45/0275531/1.jpg?3669",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بوت كاحل حريمي لايف ستيلاش E-131، أسود",
    "retailers": [
     {
@@ -29325,7 +29325,7 @@
      "affiliate_url": "https://jmia.io/ZJRlbV8",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 2400,
      "price": 1334,
      "read_at": "2026-12-19T20:13:45+02:00",
