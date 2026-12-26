@@ -8252,6 +8252,12 @@
    "lowest": 690
   }
  ],
+ "fashion-defacto-baggy-fit-regular-waist-wide-leg-five-pocket-jeans-135305729": [
+  {
+   "date": "2026-12-26",
+   "lowest": 1369
+  }
+ ],
  "fashion-defacto-regular-fit-puffer-jacket-135049529": [],
  "fashion-generic-20-inch-polypropylene-hard-shell-cabin-carry-on-luggag-134856471": [
   {
@@ -8277,10 +8283,34 @@
    "lowest": 4999
   }
  ],
+ "fashion-lc-waikiki-779-regular-fit-mens-jeans-134834478": [
+  {
+   "date": "2026-12-26",
+   "lowest": 1319
+  }
+ ],
+ "fashion-lc-waikiki-780-jogger-mens-jeans-133745879": [
+  {
+   "date": "2026-12-26",
+   "lowest": 1099
+  }
+ ],
  "fashion-lc-waikiki-regular-fit-hooded-mens-puffer-coat-135530764": [
   {
    "date": "2026-12-24",
    "lowest": 2039
+  }
+ ],
+ "fashion-lc-waikiki-regular-fit-mens-jogger-trousers-135244357": [
+  {
+   "date": "2026-12-26",
+   "lowest": 1559
+  }
+ ],
+ "fashion-lc-waikiki-slim-fit-twill-mens-cargo-trousers-135083495": [
+  {
+   "date": "2026-12-26",
+   "lowest": 849
   }
  ],
  "fashion-lc-waikiki-standard-fit-hooded-mens-puffer-coat-135091762": [
