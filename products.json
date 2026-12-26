@@ -17100,17 +17100,17 @@
    "drop": false,
    "id": "playstation-5-slim-international-version-disc",
    "image": "https://f.nooncdn.com/p/pzsku/Z23CA4CE61D14C8844442Z/45/_/1780466927/d75b16e9-f433-4e7e-be64-a1a7ebc0633a.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "بلايستيشن 5 سليم (نسخة عالمية) مع مشغل أقراص وذراعين لاسلكيين",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-international-version-disc-dualsense-wireless-controller-double-pack/N70023291V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-26",
      "old_price": null,
-     "price": 155218,
-     "stale": true,
+     "price": 59895,
+     "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-slim-international-version-disc-dualsense-wireless-controller-double-pack/N70023291V/p/"
     }
@@ -17119,7 +17119,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict_reason": "رجع للتوفر على نون — أرخص سعر حالي 59,895 جنيه، ولسه أعلى من أقل سعر سابق 51,990 جنيه — استنى نزول"
   },
   {
    "category": "gaming",
@@ -17127,16 +17127,16 @@
    "drop": false,
    "id": "playstation-5-slim-console-international-version-2",
    "image": "https://f.nooncdn.com/p/pzsku/ZC16790565664993C16C6Z/45/_/1780467076/64f3c076-a87b-451e-8e59-6ac258f179cf.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "بلايستيشن 5 سليم (نسخة عالمية) مع مشغل أقراص وذراع تحكم — موديل 2023",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-disc-version-with-controller-new-model-2023/N70022609V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
-     "price": 57631.05,
+     "price": 57730.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-disc-version-with-controller-new-model-2023/N70022609V/p/"
@@ -17146,7 +17146,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 57,000 لـ 57,631.05 على نون — استنى نزول."
+   "verdict_reason": "السعر طلع من 57,631.05 لـ 57,730.95 على نون — استنى نزول وباقي قطعة واحدة بس"
   },
   {
    "category": "gaming",
@@ -17154,14 +17154,14 @@
    "drop": false,
    "id": "playstation-5-pro-international-version-console",
    "image": "https://f.nooncdn.com/p/pzsku/Z48F8095089D167DCAC24Z/45/_/1780466791/62df573f-dabc-43e9-92d1-563e45abc86b.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "بلايستيشن 5 برو (نسخة عالمية) مع ذراع تحكم",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/playstation-5-pro-international-version-console-with-controller/N70126156V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 94000,
      "stale": false,
@@ -17173,7 +17173,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 94,000 جنيه."
+   "verdict_reason": "نون أرخص سعر حالي 94,000 جنيه وباقي قطعتين بس"
   },
   {
    "category": "gaming",
@@ -17181,14 +17181,14 @@
    "drop": false,
    "id": "gaming-controller-for-xbox-360",
    "image": "https://f.nooncdn.com/p/pzsku/Z5CFD5E0D9BAA1F4C15BFZ/45/_/1779704375/ffe14e67-205e-4a5a-8119-62f1d34cc8d8.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "ذراع تحكم ألعاب لجهاز إكس بوكس 360",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/gaming-controller-for-xbox-360/N36193967A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 440.1,
      "stale": false,
@@ -17208,14 +17208,14 @@
    "drop": false,
    "id": "xbox-360-wired-controller-for-microsoft-xbox-360",
    "image": "https://f.nooncdn.com/p/pzsku/ZE2531BD7E6530FEED42FZ/45/_/1779704517/3ba00297-ab95-451c-87d3-363949c25dd0.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "ذراع تحكم إكس بوكس 360 سلكي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/xbox-360-wired-controller-for-microsoft-xbox-360-game-controller-with-dual-vibration-turbo-for-xbox-360-360-slim-and-pc-windows-7-8-10/N14714573A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 544.56,
      "stale": false,
@@ -17235,14 +17235,14 @@
    "drop": false,
    "id": "tegenaria-lite-wired-controller-for-pc-wired",
    "image": "https://f.nooncdn.com/p/pzsku/ZE216025A95B536CE9F83Z/45/_/1777376089/ba15830a-9161-421c-9b55-984839abf2a2.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "ذراع تحكم تيجيناريا لايت سلكي للكمبيوتر",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/tegenaria-lite-wired-controller-for-pc-wired-1000hz-polling-rate-hall-effect-joysticks-and-2-remappable-buttons-dual-vibration-turbo-pc-gaming-controller-for-steam-android-ios-switch/N70185578V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 854.95,
      "stale": false,
@@ -17254,7 +17254,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "رجع للتوفر على نون — أرخص سعر حالي 854.95 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 854.95 جنيه وباقي 3 قطع بس"
   },
   {
    "category": "gaming",
