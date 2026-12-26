@@ -30907,10 +30907,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-289147753",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/24/365b2a9e6b575159a9153c2c53e82b3e.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ماكسي Elegant Plain 3D Floral Mock Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -30918,7 +30918,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 3732,
      "price": 3029,
@@ -30937,10 +30937,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-291373156",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/04/2b42ff553bb5d23f1488d018b27f7ce6.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ماكسي Elegant Color Block 3D Floral Stand Collar Maxi Dress Brooch — ستايلوي",
    "retailers": [
     {
@@ -30948,7 +30948,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 3732,
      "price": 2986,
@@ -30967,10 +30967,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-286364385",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-01/16/f11dce6826f24a18e1a16bbb9fdb069d.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "جيبة Elegant Printing Floral Maxi Skirt — ستايلوي",
    "retailers": [
     {
@@ -30978,7 +30978,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 2434,
      "price": 2069,
@@ -31000,7 +31000,7 @@
    "drop": false,
    "id": "stylewe-290152505",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/06/26f9fd3ecbc0893014c6f0a0d5c81fb5.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ميدي Casual Leopard Tassel Shirt Collar Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -31008,7 +31008,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
