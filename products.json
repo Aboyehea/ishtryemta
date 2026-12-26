@@ -23452,6 +23452,7 @@
      "free_shipping_egypt": true,
      "in_stock": false,
      "last_checked": "2026-12-14",
+     "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-26); row kept, page withdrawn",
      "price": 249.17,
      "shipping": {
       "checked": "2026-12-20",
@@ -23462,9 +23463,8 @@
      },
      "stale": true,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005008248103251.html",
      "unavailable": true,
-     "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-26); row kept, page withdrawn"
+     "url": "https://www.aliexpress.com/item/1005008248103251.html"
     }
    ],
    "spec": "سعة 250 مل • ترطيب 30 مل/ساعة • ضوضاء أقل من 36dB • USB-C • إضاءة RGB ليلية",
@@ -23489,6 +23489,7 @@
      "free_shipping_egypt": true,
      "in_stock": true,
      "last_checked": "2026-12-26",
+     "old_price": 785.06,
      "price": 392.53,
      "shipping": {
       "checked": "2026-12-20",
@@ -23499,8 +23500,7 @@
      },
      "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005007038328076.html",
-     "old_price": 785.06
+     "url": "https://www.aliexpress.com/item/1005007038328076.html"
     }
    ],
    "spec": "مستشعر حركة ذكي • LED • فيشة EU • 90-260 فولت • إضاءة ليلية",
@@ -23625,53 +23625,59 @@
    "drop": false,
    "id": "ae-tnce-plug",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se3640818b54d48b3aafe046a50d2580fw.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-26",
    "name": "مقبس ذكي TNCE Tuya WiFi مراقبة طاقة تحكم صوتي",
    "retailers": [
     {
      "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007129507289.html&subid=ae-tnce-plug",
      "currency": "EGP",
-     "delivery": "20 ديسمبر - 2 يناير",
+     "delivery": "05-12 يناير",
      "free_shipping_egypt": true,
-     "in_stock": false,
-     "last_checked": "2026-12-14",
-     "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-20); row kept, page withdrawn",
-     "price": 271.15,
-     "stale": true,
+     "in_stock": true,
+     "last_checked": "2026-12-26",
+     "old_price": 1112.52,
+     "price": 556.26,
+     "shipping": {
+      "checked": "2026-12-26",
+      "cost": 0,
+      "free": true,
+      "source": "aliexpress product page",
+      "to": "EG"
+     },
+     "stale": false,
      "store": "aliexpress",
-     "unavailable": true,
      "url": "https://www.aliexpress.com/item/1005007129507289.html"
     }
    ],
    "spec": "مقبس ذكي WiFi/Zigbee • 16/20 أمبير • مراقبة طاقة • مؤقت • تحكم صوتي أليكسا/جوجل",
-   "stores_priced": 0,
-   "stores_tracked": 0,
+   "stores_priced": 1,
+   "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict_reason": "علي إكسبريس أرخص سعر حالي 556.26 جنيه"
   },
   {
    "category": "phones",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "ugreen-65w-gan-charger",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfec388d02a0b49d9bc6fb6637e8e9cbdW.png_220x220.png_.avif",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "شاحن UGREEN 65W GaN (3 منافذ EU)",
    "retailers": [
     {
      "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007604710891.html&subid=ugreen-65w-gan-charger",
      "currency": "EGP",
-     "delivery": "2 - 12 يناير",
+     "delivery": "05-15 يناير",
      "free_shipping_egypt": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
-     "old_price": 2595.58,
-     "price": 1790.92,
+     "last_checked": "2026-12-26",
+     "old_price": 2598.47,
+     "price": 2078.66,
      "shipping": {
-      "checked": "2026-12-24",
-      "cost": 183.36,
+      "checked": "2026-12-26",
+      "cost": 183.57,
       "free": false,
-      "source": "aliexpress page",
+      "source": "aliexpress product page",
       "to": "EG"
      },
      "stale": false,
@@ -23682,8 +23688,8 @@
    "spec": "شاحن 65 واط GaN • 3 منافذ • قابس EU • شحن سريع",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 1,794.91 لـ 1,790.92 جنيه على علي إكسبريس — وفّرت 3.99 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 1,790.92 لـ 2,078.66 — استنى نزول"
   },
   {
    "category": "phones",
@@ -23691,26 +23697,26 @@
    "drop": false,
    "id": "samsung-z-flip7-shockproof-case",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb1a0845751d74d2284cc13bbcbb0e5f6Z.jpg_220x220q75.jpg_.avif",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "جراب سامسونج جالاكسي Z Flip 7 ضد الصدمات (وردي)",
    "retailers": [
     {
      "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009642438607.html&subid=samsung-z-flip7-shockproof-case",
      "currency": "EGP",
-     "delivery": "20 ديسمبر - 3 يناير",
+     "delivery": "05-13 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
-     "price": 192.34,
+     "last_checked": "2026-12-26",
+     "old_price": 940.26,
+     "price": 451.29,
      "shipping": {
-      "checked": "2026-12-20",
+      "checked": "2026-12-26",
       "cost": 0,
       "free": true,
-      "source": "aliexpress cart",
+      "source": "aliexpress product page",
       "to": "EG"
      },
-     "stale": true,
+     "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005009642438607.html"
     }
@@ -23719,7 +23725,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict_reason": "علي إكسبريس أرخص سعر حالي 451.29 جنيه"
   },
   {
    "category": "car",
@@ -23727,26 +23733,26 @@
    "drop": false,
    "id": "multi-port-usb-car-charger-pd-qc30",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S74167d1af66a4dc39f359569105089e2X.jpg_220x220q75.jpg_.avif",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "شاحن سيارة متعدد المنافذ PD QC3.0 (6 منافذ بشاشة فولت)",
    "retailers": [
     {
      "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009123287178.html&subid=multi-port-usb-car-charger-pd-qc30",
      "currency": "EGP",
-     "delivery": "20 ديسمبر - 2 يناير",
+     "delivery": "05-12 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
-     "price": 65.57,
+     "last_checked": "2026-12-26",
+     "old_price": 681.59,
+     "price": 340.79,
      "shipping": {
-      "checked": "2026-12-20",
+      "checked": "2026-12-26",
       "cost": 0,
       "free": true,
-      "source": "aliexpress cart",
+      "source": "aliexpress product page",
       "to": "EG"
      },
-     "stale": true,
+     "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005009123287178.html"
     }
@@ -23755,7 +23761,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict_reason": "علي إكسبريس أرخص سعر حالي 340.79 جنيه"
   },
   {
    "category": "phones",
@@ -23763,15 +23769,15 @@
    "drop": false,
    "id": "samsung-galaxy-s26-fe-5g-8gb-512gb-graphite",
    "image": "https://f.nooncdn.com/p/pzsku/ZD79F42A727E2B860A9E1Z/45/_/1787644587/c458a4d0-3516-469d-a529-39645be9997c.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "سامسونج جالاكسي S26 FE (5G) — 8 جيجا رام + 512 جيجا — جرافيت",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/HKbNZA6",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 51700,
-     "price": 46449,
+     "price": 48350,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/samsung-galaxy-s26-fe-8gb-512gb-mobile-phone-graphite-135051570.html"
@@ -23780,7 +23786,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-s26-fe-ai-dual-sim-5g-graphite-8gb-ram-512gb-middle-east-version/N70408645V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 56499,
      "price": 45500,
      "stale": false,
@@ -23800,15 +23806,15 @@
    "drop": false,
    "id": "xiaomi-redmi-note-17-pro-5g-8gb-256gb-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZF6EBC09AF6C428EC004AZ/45/_/1793294170/fc9c1399-120b-4df9-b5c2-2e1bf80dfcea.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "شاومي ريدمي نوت 17 برو (5G) — 8 جيجا رام + 256 جيجا — أسود + هدية سماعة وسوار",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/2ruwJJZ",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 29370,
-     "price": 25999,
+     "price": 26699,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/xiaomi-redmi-note-17-pro-dual-sim-5g-8gb-256gb-black-free-buds-8-active-band-11-active-135346442.html"
@@ -23817,9 +23823,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-17-pro-dual-sim-5g-black-8gb-ram-256gb-with-free-buds-8-and-band-11-active-color-of-gifts-may-vary-middle-east-version/N72908373V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 27999,
-     "price": 25999,
+     "price": 26000,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-note-17-pro-dual-sim-5g-black-8gb-ram-256gb-with-free-buds-8-and-band-11-active-color-of-gifts-may-vary-middle-east-version/N72908373V/p/?o=be09eac86ee0806d"
@@ -23828,8 +23834,8 @@
    "spec": "شاشة 6.83 بوصة AMOLED 120Hz • معالج Snapdragon 6s Gen 4 • كاميرا 50+8 ميجابكسل • بطارية 8340 مللي أمبير شحن سريع 67 وات • مقاومة IP68/IP69K • أندرويد 16 • هدية: سماعة Buds 8 Active + سوار Band 11 Active",
    "stores_priced": 2,
    "stores_tracked": 2,
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 25,999 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "نون أرخص سعر حالي 26,000 جنيه"
   },
   {
    "category": "phones",
