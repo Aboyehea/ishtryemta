@@ -28993,14 +28993,14 @@
    "drop": false,
    "id": "fashion-generic-mk17-womens-sport-sneakers-comfortable-chunky-sole-cas-135395136",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/63/1593531/1.jpg?5529",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "كوتشي حريمي MK17 بنعل سميك، أبيض وفوشيا",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/5BAketm",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 1200,
      "price": 599,
      "read_at": "2026-12-24T05:46:43+02:00",
@@ -29021,18 +29021,18 @@
    "drop": false,
    "id": "fashion-decathlon-womens-walking-shoes-pw-160-slip-on-black-50744232",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/23/244705/1.jpg?2964",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "كوتشي مشي حريمي ديكاتلون PW 160، أسود",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/Tf3wBpF",
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-24",
      "old_price": null,
      "price": 3019,
      "read_at": "2026-12-19T20:13:45+02:00",
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/decathlon-womens-walking-shoes-pw-160-slip-on-black-50744232.html"
     }
@@ -29041,7 +29041,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "سعر جوميا هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+   "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 3,019 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -29049,14 +29049,14 @@
    "drop": false,
    "id": "fashion-vbranda-a-stylish-womens-sneaker-featuring-a-modern-and-eye-ca-135253729",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/92/7352531/1.jpg?7436",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "كوتشي حريمي فيبراندا L-36، زيتي",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/hDaqOjG",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 799,
      "price": 449,
      "read_at": "2026-12-19T20:13:45+02:00",
@@ -29077,7 +29077,7 @@
    "drop": false,
    "id": "fashion-abova-mens-100-genuine-pebbled-leather-chelsea-ankle-boot-blac-135468788",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/88/7864531/1.jpg?9229",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بوت تشيلسي رجالي أبوفا، جلد أسود",
    "retailers": [
     {
@@ -29085,7 +29085,7 @@
      "affiliate_url": "https://jmia.io/ElwTUXX",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 2399,
      "price": 999,
      "read_at": "2026-12-19T20:13:45+02:00",
@@ -29106,7 +29106,7 @@
    "drop": false,
    "id": "fashion-generic-genuine-leather-lace-up-ankle-boot-130163446",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/64/4361031/1.jpg?0863",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بوت كاحل رجالي جلد طبيعي",
    "retailers": [
     {
@@ -29114,7 +29114,7 @@
      "affiliate_url": "https://jmia.io/M6HDrI1",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 1385,
      "price": 1200,
      "read_at": "2026-12-19T20:13:45+02:00",
@@ -29135,14 +29135,14 @@
    "drop": false,
    "id": "fashion-generic-mens-pebbled-leather-chelsea-ankle-boot-with-durable-b-135481586",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/68/5184531/1.jpg?3088",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بوت تشيلسي رجالي جلد محبب، بني غامق",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/ZUgI6dI",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 2100,
      "price": 1700,
      "read_at": "2026-12-19T20:13:45+02:00",
