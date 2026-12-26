@@ -17594,19 +17594,19 @@
   {
    "category": "sports",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "sportq-6-in-1-multitasking-dumbbell-adjustable-on-weighted-b",
    "image": "https://f.nooncdn.com/p/pzsku/Z3F2C3DDE8D79857679A6Z/45/1749037451/48e2d980-6830-498f-bb94-17a96248cef3.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "دامبل سبورت كيو — قابل للتعديل",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/sportq-6-in-1-multitasking-dumbbell-adjustable-on-weighted-ball-and-olympic-bars-push-up-training-ideal-for-free-weight-exercise-fitness-and-home-workout-unisex/Z3F2C3DDE8D79857679A6Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
-     "price": 2453,
+     "price": 1988,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/sportq-6-in-1-multitasking-dumbbell-adjustable-on-weighted-ball-and-olympic-bars-push-up-training-ideal-for-free-weight-exercise-fitness-and-home-workout-unisex/Z3F2C3DDE8D79857679A6Z/p/"
@@ -17615,9 +17615,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/sportq-7-in-1-multi-use-dumbbells-set-pair-dumbbell-kettlebell-abdominal-wheel-push-handle-straight-bar-extension-and-zigzag-adjustable-weights-home-gym-in-your-home/ZACEAFFC6B8233156C1CBZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
-     "price": 2950,
+     "price": 1950,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/sportq-7-in-1-multi-use-dumbbells-set-pair-dumbbell-kettlebell-abdominal-wheel-push-handle-straight-bar-extension-and-zigzag-adjustable-weights-home-gym-in-your-home/ZACEAFFC6B8233156C1CBZ/p/"
@@ -17626,23 +17626,23 @@
    "spec": "رياضة ولياقة منزلية",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "wait",
-   "verdict_reason": "السعر زاد من 1,988 لـ 2,453 جنيه على نون (+23.4%) — استنى لما ينزل"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 2,453 لـ 1,950 — وفّرت 503 جنيه"
   },
   {
    "category": "sports",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "double-dumbbells-vinyl-hexagon-hand-weights-for-muscle-train-2",
    "image": "https://f.nooncdn.com/p/pzsku/Z32EFA6A1C0F7BB848C18Z/45/_/1719927435/6ed14b42-d9ac-4bf9-aa8f-9fc6c90d91cc.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "دامبل — أزرق • 5 كجم",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/double-dumbbells-vinyl-hexagon-hand-weights-for-muscle-training-5kg-blue/Z32EFA6A1C0F7BB848C18Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 3500,
      "price": 1950,
      "stale": false,
@@ -17662,14 +17662,14 @@
    "drop": false,
    "id": "sportq-ultimate-premium-pro-adjustable-dumbbell-24kg-profess",
    "image": "https://f.nooncdn.com/p/pzsku/Z739D730D3969B62C5F11Z/45/1749037241/e63ac84c-8800-4144-9486-31eb72156120.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "دامبل سبورت كيو — 24 كجم",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/sportq-ultimate-premium-pro-adjustable-dumbbell-24kg-professional-comprehensive-training-equipment-for-home-gym-non-slip-handle-rust-resistant-1-piece/Z739D730D3969B62C5F11Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 7245,
      "price": 5450,
      "stale": false,
@@ -17689,14 +17689,14 @@
    "drop": false,
    "id": "pro-track-1103-treadmill-120kg-user-capacity-adjustable-incl",
    "image": "https://f.nooncdn.com/p/pzsku/Z0337E621559E3B2B5353Z/45/_/1793269301/e9550032-e95c-4b39-92c4-8806a14e7c31.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "مشاية كهربائية برو تراك 1103 — 120 كجم",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/pro-track-1103-treadmill-120kg-user-capacity-adjustable-incline-home-fitness/Z0337E621559E3B2B5353Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 11900,
      "stale": false,
@@ -17716,7 +17716,7 @@
    "drop": false,
    "id": "treadmill-3810-2-hp-support-up-to-110-kg",
    "image": "https://f.nooncdn.com/p/pzsku/Z605DAEF99BF8528E4FBBZ/45/1765448770/d330289d-26ea-4b7e-8935-da3ce0595e65.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "مشاية كهربائية 3810 — 2 حصان • 110 كجم",
    "retailers": [
     {
@@ -17742,7 +17742,7 @@
    "drop": false,
    "id": "treadmill-x501d-1-5-hp-dc-1425-x-657-x-240-mm-max-supported",
    "image": "https://f.nooncdn.com/p/pzsku/ZFEC5D0DCAFD2FC4BAA5AZ/45/_/1794666918/76746f96-6f75-4547-958f-767292db0618.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "مشاية كهربائية X501D — 1.5 حصان • 120 كجم • 240 مم",
    "old_price": null,
    "retailers": [
@@ -17750,9 +17750,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/treadmill-x501d-1-5-hp-dc-1425-x-657-x-240-mm-max-supported-weight-up-to-120kg-3-incline-levels/ZFEC5D0DCAFD2FC4BAA5AZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
-     "price": 15299,
+     "price": 16329,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/treadmill-x501d-1-5-hp-dc-1425-x-657-x-240-mm-max-supported-weight-up-to-120kg-3-incline-levels/ZFEC5D0DCAFD2FC4BAA5AZ/p/"
@@ -17762,7 +17762,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 15,299 جنيه — السعر طلع، استنى نزول"
+   "verdict_reason": "السعر طلع من 15,299 لـ 16,329 — استنى نزول"
   },
   {
    "category": "sports",
