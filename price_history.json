@@ -8154,6 +8154,18 @@
    "lowest": 749
   }
  ],
+ "fashion-abova-womens-lightweight-knit-slip-on-walking-sneakers-whitebl-135444844": [
+  {
+   "date": "2026-12-26",
+   "lowest": 369
+  }
+ ],
+ "fashion-activ-comfy-lace-up-textile-sneakers-dark-grey-135130542": [
+  {
+   "date": "2026-12-26",
+   "lowest": 1499
+  }
+ ],
  "fashion-activ-loose-fit-cotton-slip-on-printed-hoodie-light-brown-135262757": [
   {
    "date": "2026-12-24",
@@ -8301,6 +8313,12 @@
    "lowest": 780
   }
  ],
+ "fashion-generic-ab16-womens-sport-sneakers-comfortable-chunky-sole-cas-135187368": [
+  {
+   "date": "2026-12-26",
+   "lowest": 430
+  }
+ ],
  "fashion-generic-mens-conquer-hoodie-burgundy-135570228": [
   {
    "date": "2026-12-26",
@@ -8311,6 +8329,12 @@
   {
    "date": "2026-12-24",
    "lowest": 455
+  }
+ ],
+ "fashion-generic-mk4-womens-casual-sport-sneakers-flat-lightweight-brea-135386363": [
+  {
+   "date": "2026-12-26",
+   "lowest": 299
   }
  ],
  "fashion-generic-womens-high-waist-puffer-jacket-black-one-size-135498223": [],
@@ -8477,6 +8501,19 @@
   {
    "date": "2026-12-26",
    "lowest": 1100
+  }
+ ],
+ "fashion-starter-mens-pacemaker-sneaker-black-134714527": [
+  {
+   "date": "2026-12-26",
+   "lowest": 1881.25
+  }
+ ],
+ "fashion-starter-shadow-cell-kinetic-mens-sneaker-grey-134196142": [
+  {
+   "date": "2026-12-26",
+   "lowest": 2056.25,
+   "store": "jumia"
   }
  ],
  "fashion-thick-fleece-inside-standard-fit-hooded-knitted-sweatshirt-z2cff0d35b7e35729d685z": [
@@ -34445,13 +34482,6 @@
   {
    "date": "2026-12-15",
    "lowest": 17549
-  }
- ],
- "fashion-starter-shadow-cell-kinetic-mens-sneaker-grey-134196142": [
-  {
-   "date": "2026-12-26",
-   "lowest": 2056.25,
-   "store": "jumia"
   }
  ]
 }
