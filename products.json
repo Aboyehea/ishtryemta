@@ -30554,10 +30554,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-288568957",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-06/16/3be0855ee696846bbde540bda1252210.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-26",
    "name": "فستان ماكسي Urban 3D Print Loose Half Sleeve Maxi Shirt Dress with Pockets Party — ستايلوي",
    "retailers": [
     {
@@ -30565,7 +30565,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 3732,
      "price": 3172,
@@ -30584,10 +30584,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-291437996",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/09/b4511364123dd2e22a58886b853f518c.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ميدي Elegant Floral Printing Shirt Collar Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -30595,7 +30595,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 3732,
      "price": 2986,
@@ -30617,7 +30617,7 @@
    "drop": false,
    "id": "stylewe-288353733",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-05/28/a3507b4853ed11f9889fc2fc15c4efac.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ماكسي Casual Color Block Cotton Linen Sleeveless Pocket Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -30625,7 +30625,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -30646,7 +30646,7 @@
    "drop": false,
    "id": "stylewe-275406683",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-04/09/ee268003764bd807207c6726698c424d.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ميدي Vacation Floral Brooch Loose Plain Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -30654,7 +30654,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -30675,7 +30675,7 @@
    "drop": false,
    "id": "stylewe-290659750",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/24/88c23babf7b628d67e5cddc51d1e324c.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ماكسي Elegant Baroque Print Lapel Collar Long Sleeve Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -30683,7 +30683,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -30701,10 +30701,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-275894028",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-06/01/6920e14897a7d6934670bc2077bec700.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بلوزة Urban Shirt Collar Floral Loose Blouse — ستايلوي",
    "retailers": [
     {
@@ -30712,7 +30712,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 3516,
      "price": 2989,
