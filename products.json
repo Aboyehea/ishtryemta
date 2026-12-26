@@ -22365,17 +22365,17 @@
    "drop": false,
    "id": "tapo-c225-pan-tilt-smart-security-camera-indoor-cctv-smart-a",
    "image": "https://f.nooncdn.com/p/pzsku/Z4C7E85667E9C7F6DE3B0Z/45/_/1779717348/2a0f12b4-7fdc-4561-8400-35b17b40538d.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "كاميرا مراقبة تابو C225 — 512 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/tapo-c225-pan-tilt-smart-security-camera-indoor-cctv-smart-ai-detection-and-notification-starlight-sensor-2k-qhd-night-vision-works-with-alexa-and-google-home-512gb-sd-storage/N70003168V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-23",
+     "in_stock": true,
+     "last_checked": "2026-12-26",
      "old_price": null,
-     "price": 2599,
-     "stale": true,
+     "price": 2825,
+     "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/tapo-c225-pan-tilt-smart-security-camera-indoor-cctv-smart-ai-detection-and-notification-starlight-sensor-2k-qhd-night-vision-works-with-alexa-and-google-home-512gb-sd-storage/N70003168V/p/"
     }
@@ -22384,24 +22384,24 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict_reason": "السعر طلع من 2,599 لـ 2,825 — استنى نزول وباقي قطعة واحدة بس"
   },
   {
    "category": "home",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "imou-cell-3c-2k-security-camera-3mp-wi-fi-battery-camera-all",
    "image": "https://f.nooncdn.com/p/pzsku/Z1965B98CE70238F594D6Z/45/_/1779179062/cb13f85a-5a5b-4442-bb40-f6bc8913694e.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "كاميرا مراقبة إيمو — 5000 مللي أمبير • 256 جيجا • 3 ميجابكسل",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/imou-cell-3c-2k-security-camera-3mp-wi-fi-battery-camera-all-in-one-with-solar-panel-wireless-outdoor-camera-2-4-ghz-full-color-night-vision-home-cctv-camera-5000mah-rechargeable-battery-two-way-audio-support-sd-card-up-to-256gb/N70191842V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": null,
-     "price": 3099,
+     "price": 2999,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/imou-cell-3c-2k-security-camera-3mp-wi-fi-battery-camera-all-in-one-with-solar-panel-wireless-outdoor-camera-2-4-ghz-full-color-night-vision-home-cctv-camera-5000mah-rechargeable-battery-two-way-audio-support-sd-card-up-to-256gb/N70191842V/p/"
@@ -22411,22 +22411,22 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,099 جنيه."
+   "verdict_reason": "نزل من 3,099 لـ 2,999 — وفّرت 100 جنيه"
   },
   {
    "category": "home",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "cb2-security-camera-with-battery-1080p-wifi-camera-cctv-with",
    "image": "https://f.nooncdn.com/p/pzsku/Z09B44F69E76EA89F4BF0Z/45/_/1779712398/140a3034-b51a-4aa9-9336-a9493c9a3a45.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "كاميرا مراقبة CB2",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/cb2-security-camera-with-battery-1080p-wifi-camera-cctv-with-pir-motion-smart-human-detection-two-way-audio-talk-easy-install-with-magnetic-base-supported-cloud-sd-card-storage/N70072533V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 3999,
      "price": 3500,
      "stale": false,
@@ -22438,7 +22438,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,550 لـ 3,500 جنيه — وفّرت 50 جنيه"
+   "verdict_reason": "نزل من 3,550 لـ 3,500 جنيه — وفّرت 50 جنيه وباقي قطعة واحدة بس"
   },
   {
    "category": "home",
@@ -22446,14 +22446,14 @@
    "drop": false,
    "id": "cb3-security-camera-with-battery-1080p-wifi-camera-cctv-outd",
    "image": "https://f.nooncdn.com/p/pzsku/ZE629C0641D83EFAE7213Z/45/_/1779704663/8c2eb5ad-8ea7-48da-b6cc-efbc559a6213.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "كاميرا مراقبة CB3",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/cb3-security-camera-with-battery-1080p-wifi-camera-cctv-outdoor-wire-free-ip-camera-with-two-way-audio-waterproof-pir-senser-smart-human-motion-detection-work-with-solar-panel-alexa/N53350778A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 4150,
      "stale": false,
@@ -22465,7 +22465,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 4,150 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 4,150 جنيه وباقي قطعة واحدة بس"
   },
   {
    "category": "phones",
@@ -22473,14 +22473,14 @@
    "drop": false,
    "id": "samsung-galaxy-a18-4g-4gb-128gb-silver",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/39/9134531/1.jpg?0949",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "سامسونج جالاكسي A18 (4G) — 4 جيجا رام + 128 جيجا — فضي",
    "old_price": 15349,
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/2912joN",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 17430,
      "price": 13770,
      "stale": false,
@@ -22491,7 +22491,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a18-dual-sim-4g-silver-4gb-ram-128gb-middle-east-version/N72566353V/p/?o=ea0878a5120bcebc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 15349,
      "price": 12999,
      "stale": false,
@@ -22511,14 +22511,14 @@
    "drop": false,
    "id": "maybelline-lifter-gloss-008-stone",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/90/5691531/1.jpg?6814",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "ملمع شفاه مايبلين ليفتير جلوس — درجة 008 ستون",
    "old_price": 600,
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/GX1fHog",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 715,
      "price": 645,
      "stale": false,
@@ -22528,7 +22528,7 @@
     {
      "affiliate_url": "https://www.noon.com/egypt-en/maybelline-new-york-lifter-lip-gloss-008-stone/ZDAEBFB2D7DA4EBFE7B05Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "in_stock": false,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 600,
      "price": 499,
      "stale": true,
@@ -22540,7 +22540,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 499 لـ 645 — استنى نزول"
+   "verdict_reason": "فرق كبير بين آخر سعر على نون (499) وسعر جوميا الحالي (645) — راجع نون قبل ما تشتري"
   },
   {
    "category": "beauty",
