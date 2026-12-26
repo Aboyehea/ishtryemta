@@ -8258,6 +8258,7 @@
    "lowest": 1369
   }
  ],
+ "fashion-defacto-oversize-fit-crew-neck-knitwear-pullover-135484153": [],
  "fashion-defacto-regular-fit-puffer-jacket-135049529": [],
  "fashion-generic-20-inch-polypropylene-hard-shell-cabin-carry-on-luggag-134856471": [
   {
@@ -8283,6 +8284,12 @@
    "lowest": 4999
   }
  ],
+ "fashion-lc-waikiki-700-straight-mens-jeans-134838211": [
+  {
+   "date": "2026-12-26",
+   "lowest": 1319
+  }
+ ],
  "fashion-lc-waikiki-779-regular-fit-mens-jeans-134834478": [
   {
    "date": "2026-12-26",
@@ -8295,6 +8302,18 @@
    "lowest": 1099
   }
  ],
+ "fashion-lc-waikiki-crew-neck-mens-knitwear-sweater-135472837": [
+  {
+   "date": "2026-12-26",
+   "lowest": 1449
+  }
+ ],
+ "fashion-lc-waikiki-crew-neck-plaid-mens-knitwear-sweater-135529793": [
+  {
+   "date": "2026-12-26",
+   "lowest": 1319
+  }
+ ],
  "fashion-lc-waikiki-regular-fit-hooded-mens-puffer-coat-135530764": [
   {
    "date": "2026-12-24",
@@ -8305,6 +8324,12 @@
   {
    "date": "2026-12-26",
    "lowest": 1559
+  }
+ ],
+ "fashion-lc-waikiki-relaxed-fit-plaid-wool-blend-mens-shirt-134512972": [
+  {
+   "date": "2026-12-26",
+   "lowest": 1079
   }
  ],
  "fashion-lc-waikiki-slim-fit-twill-mens-cargo-trousers-135083495": [
