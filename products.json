@@ -59092,6 +59092,120 @@
    "stores_tracked": 1,
    "verdict": "wait",
    "verdict_reason": "سعر نون المرجعي 969 جنيه، وجوميا أغلى منه بـ198 جنيه — استنى سعر جوميا ينزل تحت الألف قبل ما تشتري."
+  },
+  {
+   "category": "watches",
+   "compare": true,
+   "drop": false,
+   "id": "huawei-band-10-pink",
+   "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/54/3415531/1.jpg?5719",
+   "last_checked": "2026-12-26",
+   "name": "سوار هواوي Band 10 الذكي — شاشة AMOLED 1.47 بوصة — وردي",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/g69RfFW",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-26",
+     "old_price": 2200,
+     "price": 1699,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/huawei-band-10-smartwatch-1.47-inch-amoled-display-pro-level-sleep-emotional-wellbeing-tracking-compatible-with-ios-android-pink-135514345.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/band-10-smartwatch-compatible-with-ios-android-emotional-wellbeing-assistant-fast-charging-and-robust-battery-life-comfortable-wearing-pro-level-sleep-analysis-pink/N70151075V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-26",
+     "old_price": null,
+     "price": 1749,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/band-10-smartwatch-compatible-with-ios-android-emotional-wellbeing-assistant-fast-charging-and-robust-battery-life-comfortable-wearing-pro-level-sleep-analysis-pink/N70151075V/p/"
+    }
+   ],
+   "spec": "سوار ذكي بشاشة AMOLED 1.47 بوصة، تتبع نوم وحالة نفسية، متوافق iOS وأندرويد، موديل NOR-B19، لون وردي",
+   "stores_priced": 2,
+   "stores_tracked": 1,
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص بـ50 جنيه من سعر نون المرجعي، والسعر نازل من 2,200 لـ1,699 وباقي 4 قطع — هدية رأس سنة حلوة، اشتري دلوقتي."
+  },
+  {
+   "category": "home",
+   "compare": true,
+   "drop": false,
+   "id": "tp-link-tapo-c200-wifi-camera",
+   "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/67/6080531/1.jpg?3675",
+   "last_checked": "2026-12-26",
+   "name": "كاميرا مراقبة تي بي لينك Tapo C200 — Wi-Fi بان/تيلت 1080p",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/wki5MYm",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-26",
+     "old_price": 1200,
+     "price": 1070,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/tp-link-tapo-c200-wifi-home-security-camera-pantilt-135308076.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/tapo-c200-pan-tilt-1080p-full-hd-home-security-wi-fi-camera-live-view-and-two-way-audio-night-vision-motion-detection-baby-monitor-microsd-card-support-works-with-google-assistant-and-amazon-alexa-remote-management-by-app/N32851984A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-26",
+     "old_price": 1648.9,
+     "price": 1140,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/tapo-c200-pan-tilt-1080p-full-hd-home-security-wi-fi-camera-live-view-and-two-way-audio-night-vision-motion-detection-baby-monitor-microsd-card-support-works-with-google-assistant-and-amazon-alexa-remote-management-by-app/N32851984A/p/"
+    }
+   ],
+   "spec": "كاميرا أمان منزلية Wi-Fi، دقة 1080p (2MP)، دوران Pan/Tilt، رؤية ليلية وكشف حركة وصوت ثنائي الاتجاه",
+   "stores_priced": 2,
+   "stores_tracked": 1,
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص بـ70 جنيه من سعر نون المرجعي على نفس الكاميرا، وباقي قطعتين بس — اشتري دلوقتي قبل ما تخلص."
+  },
+  {
+   "category": "audio",
+   "compare": true,
+   "drop": false,
+   "id": "honor-choice-earbuds-x7-lite-anc-white",
+   "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/29/6633131/1.jpg?8855",
+   "last_checked": "2026-12-26",
+   "name": "سماعات هونر Choice Earbuds X7 Lite — عزل ضوضاء ANC — أبيض",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/FDveiq6",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-26",
+     "old_price": 1540,
+     "price": 1399,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/honor-choice-earbuds-x7-lite-anc-white-131336692.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-ar/choice-earbuds-x7-lite-38-hours-long-battery-life-white/N70153422V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-26",
+     "old_price": 1200,
+     "price": 1098,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-ar/choice-earbuds-x7-lite-38-hours-long-battery-life-white/N70153422V/p/"
+    }
+   ],
+   "spec": "سماعات TWS بعزل ضوضاء ANC، بطارية حتى 38 ساعة، لون أبيض",
+   "stores_priced": 2,
+   "stores_tracked": 1,
+   "verdict": "wait",
+   "verdict_reason": "سعر نون المرجعي 1,098 جنيه، وجوميا أغلى منه بـ301 جنيه وباقي قطعة واحدة في المتجرين — متشتريش دلوقتي واستنى سعر جوميا ينزل."
   }
  ]
 }
