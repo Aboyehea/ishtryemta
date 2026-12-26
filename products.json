@@ -31437,10 +31437,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-283190919",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-07/03/5578de3bb45b2a1d0f3a77cac3a7be8a.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ميدي Elegant Artistic 3D Floral Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -31448,7 +31448,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 2650,
      "price": 2253,
@@ -31470,7 +31470,7 @@
    "drop": false,
    "id": "stylewe-288433613",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-06/03/0eb076ec01b4fe6f3d4af60198f25319.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بنطلون Cotton And Linen Casual Plain Distressing Wide Leg Pants — ستايلوي",
    "retailers": [
     {
@@ -31478,7 +31478,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3191,
      "price_usd": 59.0,
@@ -31499,7 +31499,7 @@
    "drop": false,
    "id": "stylewe-275499327",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/prod/images/2024-05-10/0bdca2c771b714ab7e486d3dfd5f340b.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ماكسي Vacation Floral Button-Front Belted Shirt Dress with Pocket — ستايلوي",
    "retailers": [
     {
@@ -31507,7 +31507,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -31525,10 +31525,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-286388606",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-01/14/bb32eeaa9fa921463dac43b30b483295.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بنطلون Vacation Floral Printing Loosen Wide Leg Pants — ستايلوي",
    "retailers": [
     {
@@ -31536,7 +31536,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 3191,
      "price": 2713,
@@ -31558,7 +31558,7 @@
    "drop": false,
    "id": "stylewe-288725539",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/03/847c5d1200b112997a3583a81cc7ab18.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "توب Plus Size Cotton And Linen Urban Plain  Off Shoulder Sleeve Blouse — ستايلوي",
    "retailers": [
     {
@@ -31566,7 +31566,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2650,
      "price_usd": 49.0,
@@ -31584,10 +31584,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-291540407",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/01/0bf528950a2a7aafe61ca036a7de6084.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ماكسي Urban Newspaper Printing Crew Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -31595,7 +31595,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 3732,
      "price": 2986,
