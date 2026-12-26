@@ -32320,10 +32320,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-291438107",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/08/66ee27601d87c900a20ec33e592a521a.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ميدي Micro-Elasticity Elegant Plain Slit Stand Collar Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -32331,7 +32331,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 3732,
      "price": 2986,
@@ -32353,7 +32353,7 @@
    "drop": false,
    "id": "stylewe-282227455",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/20/492a912ec3e87513e7dfb751b36b4525.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بلوزة Cotton And Linen Casual Plain Raglan Sleeves Shirt — ستايلوي",
    "retailers": [
     {
@@ -32361,7 +32361,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3516,
      "price_usd": 65.0,
@@ -32382,7 +32382,7 @@
    "drop": false,
    "id": "stylewe-291120037",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/18/81d25052ae503eaad510ff772f9964f9.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ماكسي Micro-Elasticity Elegant Geometric Tassel Crew Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -32390,7 +32390,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -32408,10 +32408,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-291438487",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/11/bdb229f94d0b58b7fe12a3002a33c3ad.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ماكسي Medium Elasticity Urban Plain Split Joint Stand Collar Maxi Dress Does Not Include A Shawl — ستايلوي",
    "retailers": [
     {
@@ -32419,7 +32419,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 3732,
      "price": 2986,
@@ -32448,12 +32448,12 @@
      "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Fcasual-plain-distressing-u-neck-denim-maxi-dress-16783028%3Fsku%3DDE5T9D6A2315",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3516,
      "price_usd": 65.0,
-     "stale": false,
+     "stale": true,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/casual-plain-distressing-u-neck-denim-maxi-dress-16783028?sku=DE5T9D6A2315"
     }
@@ -32462,15 +32462,15 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 3,516 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-289257273",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/10/d7d4f0aeeaec62676dac401b998de8ce.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بنطلون Loose Urban Leopard Wide Leg Pants — ستايلوي",
    "retailers": [
     {
@@ -32478,7 +32478,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 2110,
      "price": 1730,
