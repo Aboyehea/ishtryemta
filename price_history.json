@@ -8277,6 +8277,12 @@
  ],
  "fashion-carina-high-rise-denim-pants-135254708": [],
  "fashion-carina-wide-leg-cargo-pants-135308706": [],
+ "fashion-chance-casual-shoulder-handbag-crossbody-bag-cafe-135277018": [
+  {
+   "date": "2026-12-26",
+   "lowest": 600
+  }
+ ],
  "fashion-clover-mens-winter-fleece-lined-plush-cotton-melton-hoodie-135482964": [
   {
    "date": "2026-12-24",
@@ -8331,6 +8337,12 @@
    "lowest": 430
   }
  ],
+ "fashion-generic-elegant-womens-handbag-with-extra-shoulder-strap-large-134268992": [
+  {
+   "date": "2026-12-26",
+   "lowest": 350
+  }
+ ],
  "fashion-generic-genuine-leather-lace-up-ankle-boot-130163446": [
   {
    "date": "2026-12-26",
@@ -8379,8 +8391,20 @@
    "lowest": 299
   }
  ],
+ "fashion-generic-premium-faux-leather-handbag-crossbody-multi-pocket-de-134240838": [
+  {
+   "date": "2026-12-26",
+   "lowest": 350
+  }
+ ],
  "fashion-generic-womens-high-waist-puffer-jacket-black-one-size-135498223": [],
  "fashion-generic-womens-hooded-sweatshirt-with-a-modern-design-fits-up-135623245": [],
+ "fashion-generic-womens-leather-shoulder-and-handbag-large-size-small-c-134545274": [
+  {
+   "date": "2026-12-26",
+   "lowest": 399
+  }
+ ],
  "fashion-generic-womens-ribbed-knit-mock-neck-top-with-lace-sleeves-bla-135543772": [
   {
    "date": "2026-12-26",
@@ -8526,6 +8550,13 @@
    "store": "noon"
   }
  ],
+ "fashion-levent-women-leather-boot-black-134248198": [
+  {
+   "date": "2026-12-26",
+   "lowest": 1600,
+   "store": "jumia"
+  }
+ ],
  "fashion-life-stylish-ankle-boot-leather-heel-elastic-on-the-side-e-131-135572054": [
   {
    "date": "2026-12-26",
@@ -8544,6 +8575,7 @@
    "lowest": 649
   }
  ],
+ "fashion-milano-premium-aluminum-and-polycarbonate-pc-travel-suitcase-t-135187875": [],
  "fashion-mintra-mens-knit-lace-up-sneakers-134968382": [
   {
    "date": "2026-12-24",
@@ -34572,13 +34604,6 @@
   {
    "date": "2026-12-15",
    "lowest": 17549
-  }
- ],
- "fashion-levent-women-leather-boot-black-134248198": [
-  {
-   "date": "2026-12-26",
-   "lowest": 1600,
-   "store": "jumia"
   }
  ]
 }
