@@ -31617,7 +31617,7 @@
    "drop": false,
    "id": "stylewe-286183043",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-12/30/16d2a858957c78f52442a238588581ee.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بنطلون جينز Urban Ripped Wide Leg Pants Loose H-Line Long Trousers for Daily — ستايلوي",
    "retailers": [
     {
@@ -31625,7 +31625,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3516,
      "price_usd": 65.0,
@@ -31643,10 +31643,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-288595463",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-05/19/07875cab39f3c6386cdc1b5d59ada949.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بلوزة Cotton And Linen Vacation Plain Bow Asymmetrical Blouse — ستايلوي",
    "retailers": [
     {
@@ -31654,7 +31654,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 2650,
      "price": 1893,
@@ -31683,12 +31683,12 @@
      "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Felegant-painting-printing-crew-neck-maxi-dress-17244419%3Fsku%3DDRAT2D2BFFE9",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2650,
      "price_usd": 49.0,
-     "stale": false,
+     "stale": true,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-painting-printing-crew-neck-maxi-dress-17244419?sku=DRAT2D2BFFE9"
     }
@@ -31697,15 +31697,15 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 2,650 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-284178459",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-08/21/346cd7c84d9ba720b005e4f67356de50.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ماكسي Elegant Tiger Printing Stand Collar Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -31713,7 +31713,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 2650,
      "price": 2163,
@@ -31732,10 +31732,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-289146683",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/22/7b7df9435082ffb40623e7b291afffdf.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بلوزة Elegant Polka Dot Loose Long Sleeve  Blouse — ستايلوي",
    "retailers": [
     {
@@ -31743,7 +31743,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 3516,
      "price": 2163,
@@ -31765,7 +31765,7 @@
    "drop": false,
    "id": "stylewe-288041840",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/29/50dd2839278639078a174240eb0bdb3a.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ماكسي Casual Abstract Print H-Line Asymmetrical Maxi Dress With Belt — ستايلوي",
    "retailers": [
     {
@@ -31773,7 +31773,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
