@@ -33736,12 +33736,12 @@
      "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Fpu-color-block-classic-backpack-16802088%3Fsku%3DCL6IA4001B6F",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-21",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1569,
      "price_usd": 29.0,
-     "stale": false,
+     "stale": true,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/pu-color-block-classic-backpack-16802088?sku=CL6IA4001B6F"
     }
@@ -33750,7 +33750,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 1,569 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "bags",
@@ -33758,7 +33758,7 @@
    "drop": false,
    "id": "stylewe-283442575",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-07/18/b255195dd9409698ceb31c3d69d1a97a.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "كلاتش Casual PU Classic Backpack — ستايلوي",
    "retailers": [
     {
@@ -33766,7 +33766,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2110,
      "price_usd": 39.0,
@@ -33787,7 +33787,7 @@
    "drop": false,
    "id": "justfashionnow-280694804",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-01/11/3b5a659971edc1b7987d91ed08c4955c.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان كاجوال Women's Long Sleeve Summer Floral Printing Dress V Neck Daily Going Out Casual Midi Tunic A-Line Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -33795,7 +33795,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1947,
      "price_usd": 35.99,
@@ -33816,7 +33816,7 @@
    "drop": false,
    "id": "justfashionnow-284482347",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/10/9eb3213dcd58ce85cbfc6300d94dec9a.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان Women Floral Long Sleeve Spring/Fall Printing Dress V Neck Daily Vintage Maxi T-Shirt Dress A-Line Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -33824,7 +33824,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2109,
      "price_usd": 38.99,
@@ -33845,7 +33845,7 @@
    "drop": false,
    "id": "justfashionnow-281323002",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/08/90e3385d91f3e532a1b653919f62af22.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان كاجوال Women's Floral Long Sleeve Spring/Fall Dress V Neck Daily Casual Maxi T-Shirt Dress A-Line Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -33853,7 +33853,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1893,
      "price_usd": 34.99,
@@ -33874,7 +33874,7 @@
    "drop": false,
    "id": "justfashionnow-288898327",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/10/bd8779f31edc830f50a01cbc4133139d.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان مشجر Women Floral Long Sleeve Crew Neck Dress Daily Vintage Maxi Linen H-Line Spring/Fall Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -33882,7 +33882,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1893,
      "price_usd": 34.99,
