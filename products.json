@@ -30382,7 +30382,7 @@
    "drop": false,
    "id": "justfashionnow-291565806",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/21/e2ec6b91e784f65fa991edf51103a5b8.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "سويت شيرت شتوي نسائي بطبعات قطط وأكمام طويلة — جست فاشون ناو",
    "retailers": [
     {
@@ -30390,7 +30390,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1893,
      "price_usd": 34.99,
@@ -30411,7 +30411,7 @@
    "drop": false,
    "id": "justfashionnow-291565174",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/20/18534cfa8b4268fc38ef2b735bac6e65.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-26",
    "name": "سويت شيرت نسائي سادة برقبة دائرية — جست فاشون ناو",
    "retailers": [
     {
@@ -30419,7 +30419,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 33.99,
@@ -30437,10 +30437,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "noracora-290280469",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/29/75beabd712fd3cdd0a895bf8e18f2db8.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-26",
    "name": "تيشيرت نسائي بحبكة وافل وأكمام قصيرة — نوراكورا",
    "retailers": [
     {
@@ -30448,7 +30448,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1406,
      "price_usd": 26.0,
@@ -30469,7 +30469,7 @@
    "drop": false,
    "id": "noracora-280285572",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-12/16/743c7be6577b00df6681f663b9cba5bb.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-26",
    "name": "طقم نسائي قطعتين توب وبنطلون بطبعات مجردة — نوراكورا",
    "retailers": [
     {
@@ -30477,7 +30477,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2542,
      "price_usd": 47.0,
@@ -30498,7 +30498,7 @@
    "drop": false,
    "id": "noracora-284704633",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-08/27/426a70c9767cbbbb90b829e5fb6470c9.png",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-26",
    "name": "بلوفر نسائي بطبعات زهور وأكمام طويلة — نوراكورا",
    "retailers": [
     {
@@ -30506,7 +30506,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 34.0,
@@ -30524,10 +30524,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-279699234",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/prod/images/2024-11-27/ffbfa53f904145478f24457cf7d5926c.jpg",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-26",
    "name": "فستان ميدي Elegant Loose Stand Collar Long Sleeve Floral Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -30535,7 +30535,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 2921,
      "price": 2483,
