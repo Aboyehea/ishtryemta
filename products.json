@@ -29874,7 +29874,7 @@
      "old_price": null,
      "price": 3200,
      "read_at": "2026-12-24T06:25:29+02:00",
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/carpisa-mens-wallet-135423953.html"
     }
@@ -29882,8 +29882,8 @@
    "spec": "Carpisa",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 3,200 جنيه"
+   "verdict": null,
+   "verdict_reason": "آخر سعر ظهر على جوميا 3,200 جنيه (اتفحص 24 ديسمبر 2026). هنحدّث الحكم لما يرجع بسعر حي مؤكد."
   },
   {
    "category": "bags",
@@ -29891,14 +29891,14 @@
    "drop": false,
    "id": "fashion-bs-collection-boom-big-bag-soft-quilted-canvas-shoulder-bag-fo-zf9492325d768cbf144f5z",
    "image": "https://f.nooncdn.com/p/pzsku/ZF9492325D768CBF144F5Z/45/1767808180/a89c954c-f8d9-4bdc-a796-c7a2159c66ec.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "شنطة كتف حريمي بي إس كوليكشن بوم، أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/bs-collection-boom-big-bag-soft-quilted-canvas-shoulder-bag-for-women-black/ZF9492325D768CBF144F5Z/p/?o=zf9492325d768cbf144f5z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 650,
      "price": 449,
      "read_at": "2026-12-24T06:37:05+02:00",
@@ -29919,14 +29919,14 @@
    "drop": false,
    "id": "fashion-women-s-tote-bag-practical-and-comfortable-design-white-z82920779c4a5f25e345dz",
    "image": "https://f.nooncdn.com/p/pzsku/Z82920779C4A5F25E345DZ/45/_/1774811368/ffce1a1f-14b9-432a-a254-5342e5ffd98c.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "شنطة توت حريمي بي إس كوليكشن، أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/women-s-tote-bag-practical-and-comfortable-design-white/Z82920779C4A5F25E345DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 1100,
      "price": 599,
      "read_at": "2026-12-24T06:37:05+02:00",
@@ -29947,15 +29947,15 @@
    "drop": false,
    "id": "fashion-mr-joe-beige-crochet-straw-tote-bag-lightweight-summer-handbag-zcb627b96d9ed432b2023z",
    "image": "https://f.nooncdn.com/p/pzsku/ZCB627B96D9ED432B2023Z/45/1754514491/9bd23ae5-0ef2-4318-ace0-0ccbfeaebb5f.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "شنطة توت حريمي مستر جو 4142، بيج",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/mr-joe-beige-crochet-straw-tote-bag-lightweight-summer-handbag-4142/ZCB627B96D9ED432B2023Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
-     "old_price": null,
+     "last_checked": "2026-12-26",
+     "old_price": 1899,
      "price": 999,
      "read_at": "2026-12-24T06:37:05+02:00",
      "stale": false,
@@ -29975,14 +29975,14 @@
    "drop": false,
    "id": "fashion-guess-women-s-crossbody-2-in-1-double-tote-bag-latona-mini-tot-z2ce1a100f6362e0a7142z",
    "image": "https://f.nooncdn.com/p/pzsku/Z2CE1A100F6362E0A7142Z/45/1743065406/56e03efa-eb96-4c13-ab64-0bbae33717a3.jpg?width=800",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "شنطة جيس لاتونا ميني توت وكروس، وردي فاتح",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/guess-women-s-crossbody-2-in-1-double-tote-bag-latona-mini-tote-light-rose/Z2CE1A100F6362E0A7142Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 4999,
      "read_at": "2026-12-19T20:13:46+02:00",
@@ -30003,14 +30003,14 @@
    "drop": false,
    "id": "fashion-alamki-premium-crossbody-bag-z46b48d01588db0c5cb5bz",
    "image": "https://f.nooncdn.com/p/pzsku/Z46B48D01588DB0C5CB5BZ/45/_/1784007060/4d60e47b-938c-4f57-bf24-78a82a3bec04.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "شنطة كروس حريمي علامكي بيلا، فوشيا",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/alamki-premium-crossbody-bag/Z46B48D01588DB0C5CB5BZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 899,
      "read_at": "2026-12-24T06:37:05+02:00",
