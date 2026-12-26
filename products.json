@@ -32676,7 +32676,7 @@
    "drop": false,
    "id": "stylewe-291118002",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/19/a06ffb44bcbbc8f1cdfeea171cc5d547.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "جيبة Medium Elasticity Casual Printing Abstract Geometry Maxi Skirt — ستايلوي",
    "retailers": [
     {
@@ -32684,7 +32684,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2110,
      "price_usd": 39.0,
@@ -32702,10 +32702,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-291119917",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/17/c6725b2e3db0694e61a5b1e4d30ff978.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ماكسي Elegant Color Block Split Joint V Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -32713,7 +32713,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 3732,
      "price": 2986,
@@ -32732,10 +32732,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-291438161",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/08/f5064d35ad6688481b62296e5e1a6570.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ميدي Elegant Polka Dots Regular Sleeve Crew Neck Maxi Dress No Belt — ستايلوي",
    "retailers": [
     {
@@ -32743,7 +32743,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 2650,
      "price": 2120,
@@ -32762,10 +32762,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-291438102",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/07/10a5e87bb2994060c04261aae455b815.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ميدي Elegant Random Print Balloon Sleeve Boat Neck Midi Dress No Belt — ستايلوي",
    "retailers": [
     {
@@ -32773,7 +32773,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 3732,
      "price": 2986,
@@ -32795,7 +32795,7 @@
    "drop": false,
    "id": "stylewe-290230073",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/21/ba33ba7a0b627172dbc644bd504c1143.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ميدي Elegant 3D Printing Printing Crew Neck Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -32803,7 +32803,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2650,
      "price_usd": 49.0,
@@ -32821,10 +32821,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-288732563",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-06/11/e215b0ee94dd951a4f8a2b171ee583df.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ميدي Elegant Polka Dots Printing Crew Neck Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -32832,10 +32832,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 540,
-     "price_usd": 9.99,
+     "old_price": null,
+     "price": 2650,
+     "price_usd": 49.0,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-polka-dots-printing-crew-neck-midi-dress-17136407?sku=DR6B087A6EFF"
@@ -32844,8 +32845,8 @@
    "spec": "فستان ميدي • رقبة دائرية • مطبوع • منقط",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 2,650 لـ 540 جنيه — وفّرت 2,110 جنيه، بس بص على الشحن قبل ما تقرر."
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 540 لـ 2,650 جنيه — استنى نزول، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
