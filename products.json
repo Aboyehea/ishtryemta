@@ -16025,14 +16025,14 @@
    "drop": true,
    "id": "dermaelle-pore-refining-and-brightening",
    "image": "https://f.nooncdn.com/p/pzsku/ZC91EACC779432D5BFD57Z/45/_/1777502383/7aff58fa-deff-4b90-8a9f-3915ac1bed8d.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "تونر ديرمايل بالنياسيناميد لتنقية المسام وتفتيح البشرة — 350 مل",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-pore-refining-brightening-niacinamide-toner-350ml/ZC91EACC779432D5BFD57Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 295,
      "price": 199.95,
      "stale": false,
@@ -16049,30 +16049,30 @@
   {
    "category": "beauty",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "dermaelle-hyaluronic-acid-cleansing-gel-200ml",
    "image": "https://f.nooncdn.com/p/pzsku/Z7959883FE3B5C58871CFZ/45/_/1787476245/adfc3492-57b0-4ac1-9b81-aa5a68e575bd.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "غسول ديرمايل بالهيالورونيك أسيد — 200 مل",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-hyaluronic-acid-cleansing-gel-200ml-packaging-may-vary/Z7959883FE3B5C58871CFZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-23",
      "old_price": null,
      "price": 199.8,
      "read_at": "2026-12-23T18:04:00+02:00",
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/dermaelle-hyaluronic-acid-cleansing-gel-200ml-packaging-may-vary/Z7959883FE3B5C58871CFZ/p/"
     }
    ],
    "spec": "غسول وجه جل • هيالورونيك أسيد • 200 مل",
-   "stores_priced": 1,
-   "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 222 لـ 199.8 — وفّرت 22.2 جنيه"
+   "stores_priced": 0,
+   "stores_tracked": 0,
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "beauty",
@@ -16080,7 +16080,7 @@
    "drop": false,
    "id": "dermaelle-brightening-face-and-neck-cream-60ml",
    "image": "https://f.nooncdn.com/p/pzsku/Z175D7B4EA0272B12CA23Z/45/_/1786285163/452a5193-41d1-45c4-89c1-88fe6f321d62.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "كريم ديرمايل المفتح للوجه والرقبة — 60 مل",
    "retailers": [
     {
@@ -16107,14 +16107,14 @@
    "drop": true,
    "id": "dermaelle-hyalu-balance-hydra-gel-cream-hydra-oil",
    "image": "https://f.nooncdn.com/p/pzsku/Z74673C17D2E8BE0441DCZ/45/_/1787400202/cb50b260-fda4-435c-9088-c5adcdf38a1f.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "جل كريم ديرمايل هيالو بالانس المرطب خالٍ من الزيوت — 60 مل",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-hyalu-balance-hydra-gel-cream-hydra-oil-free-60-ml-packaging-may-vary/Z74673C17D2E8BE0441DCZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 497,
      "price": 253.8,
      "read_at": "2026-12-23T18:04:00+02:00",
@@ -16135,14 +16135,14 @@
    "drop": false,
    "id": "dermaelle-gentle-exfoliating-and-radiance",
    "image": "https://f.nooncdn.com/p/pzsku/ZCF90116585B514D7D897Z/45/_/1794910076/1cc9fa33-ee58-4746-9f1b-a07fa8fd4e05.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "تونر ديرمايل بالجليكوليك أسيد للتقشير اللطيف والإشراق — 350 مل",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/dermaelle-gentle-exfoliating-radiance-glycolic-acid-toner-350ml/ZCF90116585B514D7D897Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 440,
      "price": 250,
      "stale": false,
@@ -16162,7 +16162,7 @@
    "drop": false,
    "id": "60-piece-diapers-newborn-size-1-2-5-kg",
    "image": "https://f.nooncdn.com/p/pnsku/N53402432A/45/_/1792578814/bf58ce7b-c60c-4f5e-ab73-c851e0977f77.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "حفاضات أطفال حديثي الولادة مقاس 1 (2-5 كجم) — 60 قطعة",
    "retailers": [
     {
