@@ -31084,10 +31084,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-289259754",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/29/4f58236992025b32977a9d728701c9cd.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ميدي Elegant Striped Crew Neck Long Sleeve Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -31095,7 +31095,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 2650,
      "price": 2163,
@@ -31114,10 +31114,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-289933950",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/09/a60079c483ea3e7b286d6e6b7a2ef9b9.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ميدي Elegant Ribbed Stand Collar Bodycon Long Sleeve Knit Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -31125,11 +31125,10 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "old_price": 3732,
-     "price": 3191,
-     "price_usd": 58.99,
+     "price": 3732,
+     "price_usd": 69.0,
      "stale": false,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-animal-irregular-craftsmanship-stand-collar-midi-sweater-dress-17196878?sku=SW941AA9EE55"
@@ -31138,16 +31137,16 @@
    "spec": "فستان ميدي • أكمام طويلة • بياقة • تريكو",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 3,732 لـ 3,191 جنيه — وفّرت 541 جنيه، بس بص على الشحن قبل ما تقرر."
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 3,191 لـ 3,732 جنيه — استنى نزول، بس بص على الشحن قبل ما تقرر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-285593165",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-12/12/e17ae00eac7d900c5ef3122fae400de1.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ميدي Elegant Floral  Printing Crew Neck Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -31155,7 +31154,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 2650,
      "price": 2253,
@@ -31177,7 +31176,7 @@
    "drop": false,
    "id": "stylewe-287261040",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-03/17/c52c3a096493b7093297fc5ea6b42d75.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بلوزة Cotton And Linen Casual Plain Buttoned Crew Neck  Blouse — ستايلوي",
    "retailers": [
     {
@@ -31185,7 +31184,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2110,
      "price_usd": 39.0,
@@ -31242,12 +31241,12 @@
      "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Fcotton-and-linen-casual-plain-peplum-halter-neck-maxi-dress-17081020%3Fsku%3DDR4F29DBD333",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
-     "stale": false,
+     "stale": true,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/cotton-and-linen-casual-plain-peplum-halter-neck-maxi-dress-17081020?sku=DR4F29DBD333"
     }
@@ -31256,7 +31255,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 3,732 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
