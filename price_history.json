@@ -1894,6 +1894,10 @@
   {
    "date": "2026-12-24",
    "lowest": 2080.95
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 2178.55
   }
  ],
  "ae-bt-speaker-ball": [
@@ -1964,6 +1968,10 @@
   {
    "date": "2026-12-19",
    "lowest": 60.32
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 308.53
   }
  ],
  "ae-kitchen-scale": [
@@ -1986,6 +1994,10 @@
   {
    "date": "2026-12-19",
    "lowest": 571.56
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 839.63
   }
  ],
  "ae-led-night-light": [
@@ -2082,6 +2094,10 @@
   {
    "date": "2026-12-19",
    "lowest": 60.32
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 244.98
   }
  ],
  "ae-mini-chopper": [
@@ -2232,6 +2248,10 @@
   {
    "date": "2026-12-19",
    "lowest": 60.32
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 269.16
   }
  ],
  "ai-eco-master-1-5-hp-inverter-cool-only-split-ac": [

@@ -23191,7 +23191,7 @@
    "drop": false,
    "id": "ae-ajazz-nk61",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S469bc0d89a2a4555bcdfb41a43c7140a1.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "لوحة مفاتيح ألعاب ميكانيكية AJAZZ NK61 مفاتيح قابلة للتبديل RGB",
    "retailers": [
     {
@@ -23200,9 +23200,9 @@
      "delivery": "01-09 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-24",
-     "old_price": 4161.9,
-     "price": 2080.95,
+     "last_checked": "2026-12-26",
+     "old_price": 4357.11,
+     "price": 2178.55,
      "shipping": {
       "checked": "2026-12-24",
       "cost": 0,
@@ -23219,7 +23219,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 1,824.34 لـ 2,080.95 — استنى نزول"
+   "verdict_reason": "السعر طلع من 1,824.34 لـ 2,178.55 — استنى نزول"
   },
   {
    "category": "phones",
@@ -23227,7 +23227,7 @@
    "drop": false,
    "id": "ae-iphone-case-silicone",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sff356c9ca1fe4fe58bb37d92f8be74ccm.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "غطاء هاتف سيليكون سائل لآيفون 17/16 برو ماكس مقاوم للصدمات",
    "retailers": [
     {
@@ -23236,9 +23236,9 @@
      "delivery": "16-21 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
-     "price": 60.32,
+     "last_checked": "2026-12-26",
+     "old_price": 670.75,
+     "price": 308.53,
      "shipping": {
       "checked": "2026-12-20",
       "cost": 0,
@@ -23246,7 +23246,7 @@
       "source": "aliexpress cart",
       "to": "EG"
      },
-     "stale": true,
+     "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005013438448221.html"
     }
@@ -23255,7 +23255,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict_reason": "علي إكسبريس أرخص سعر حالي 308.53 جنيه"
   },
   {
    "category": "phones",
@@ -23263,7 +23263,7 @@
    "drop": false,
    "id": "ae-usbc-cable-240w",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S662a1b9fb4184ebdbc153459dbc275cdY.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "كابل شحن 240 واط نايلون USB-C بشاشة LED",
    "retailers": [
     {
@@ -23272,9 +23272,9 @@
      "delivery": "16-21 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
-     "price": 60.32,
+     "last_checked": "2026-12-26",
+     "old_price": 538.31,
+     "price": 269.16,
      "shipping": {
       "checked": "2026-12-20",
       "cost": 0,
@@ -23282,7 +23282,7 @@
       "source": "aliexpress cart",
       "to": "EG"
      },
-     "stale": true,
+     "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005013270362263.html"
     }
@@ -23291,7 +23291,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict_reason": "علي إكسبريس أرخص سعر حالي 269.16 جنيه"
   },
   {
    "category": "phones",
@@ -23299,22 +23299,27 @@
    "drop": false,
    "id": "ae-magsafe-charger",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0e978a218e0f4a79b037ef87cabcff88i.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "شاحن لاسلكي مغناطيسي صغير MagSafe لآيفون وآيربودز",
    "retailers": [
     {
      "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010373956403.html&subid=ae-magsafe-charger",
      "currency": "EGP",
-     "delivery": "6 فبراير",
+     "delivery": "05-15 يناير",
      "free_shipping_egypt": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-20); row kept, page withdrawn",
-     "old_price": null,
-     "price": 60.32,
-     "stale": true,
+     "last_checked": "2026-12-26",
+     "old_price": 395.11,
+     "price": 244.98,
+     "shipping": {
+      "checked": "2026-12-26",
+      "cost": 178.22,
+      "free": false,
+      "source": "aliexpress product page",
+      "to": "EG"
+     },
+     "stale": false,
      "store": "aliexpress",
-     "unavailable": true,
      "url": "https://www.aliexpress.com/item/1005010373956403.html"
     }
    ],
@@ -23322,7 +23327,7 @@
    "stores_priced": 0,
    "stores_tracked": 0,
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict_reason": "علي إكسبريس أرخص سعر حالي 244.98 جنيه"
   },
   {
    "category": "kitchen",
@@ -23330,7 +23335,7 @@
    "drop": false,
    "id": "ae-mini-chopper",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S343cd173b03447bfb42f070118842737b.png",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-26",
    "name": "مفرمة كهربائية صغيرة قابلة لإعادة الشحن للثوم واللحوم",
    "retailers": [
     {
@@ -23365,7 +23370,7 @@
    "drop": false,
    "id": "ae-kitchen-scale",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5b539cf65aac432a9d5a8b03980a5211a.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "ميزان مطبخ رقمي 10/5 كجم شاشة LED",
    "retailers": [
     {
@@ -23374,9 +23379,9 @@
      "delivery": "19 ديسمبر - 2 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
-     "price": 571.56,
+     "last_checked": "2026-12-26",
+     "old_price": 1679.27,
+     "price": 839.63,
      "shipping": {
       "checked": "2026-12-20",
       "cost": 0,
@@ -23384,7 +23389,7 @@
       "source": "aliexpress cart",
       "to": "EG"
      },
-     "stale": true,
+     "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005007499830997.html"
     }
@@ -23393,7 +23398,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict_reason": "علي إكسبريس أرخص سعر حالي 839.63 جنيه"
   },
   {
    "category": "home",
