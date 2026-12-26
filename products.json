@@ -19835,14 +19835,14 @@
    "drop": false,
    "id": "steam-iron-anti-calc-210-ml-1800-w-nim300t-violet",
    "image": "https://f.nooncdn.com/p/pzsku/ZC0AE17FC88D0336E7CFBZ/45/_/1780306034/34bd307a-d80f-4386-8b65-ed3d5c319d8c.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "مكواة بخار NIM300T — 1800 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/steam-iron-anti-calc-210-ml-1800-w-nim300t-violet/N53353401A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 1999,
      "stale": false,
@@ -19854,7 +19854,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 1,999 جنيه — السعر طلع، استنى نزول"
+   "verdict_reason": "نون أرخص سعر حالي 1,999 جنيه — السعر طلع، استنى نزول وباقي قطعة واحدة بس"
   },
   {
    "category": "home",
@@ -19862,16 +19862,16 @@
    "drop": true,
    "id": "tornado-steam-iron-2400w-tst-2400nc-ceramic-soleplate-vertic",
    "image": "https://f.nooncdn.com/p/pzsku/ZBE7F0EE46E159393CAD1Z/45/_/1796202499/81c5c952-2345-4327-85cf-fa984dafd9f5.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "مكواة بخار تورنيدو TST-2400NC — 2400 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/tornado-steam-iron-2400w-tst-2400nc-ceramic-soleplate-vertical-steam-self-clean-anti-drip/ZBE7F0EE46E159393CAD1Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
-     "price": 2149,
+     "price": 2099,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/tornado-steam-iron-2400w-tst-2400nc-ceramic-soleplate-vertical-steam-self-clean-anti-drip/ZBE7F0EE46E159393CAD1Z/p/"
@@ -19881,7 +19881,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,199 لـ 2,149 جنيه على نون  — وفّرت 50 جنيه"
+   "verdict_reason": "نزل من 2,149 لـ 2,099 — وفّرت 50 جنيه"
   },
   {
    "category": "home",
@@ -19889,16 +19889,16 @@
    "drop": true,
    "id": "steam-iron-with-160-g-boost-and-drip-stop-system-300-ml-2200",
    "image": "https://f.nooncdn.com/p/pzsku/Z26116C9CD560A4FF87C0Z/45/_/1780912994/b1a00a2a-ae75-4271-8a98-0751ba166e3a.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "مكواة بخار DST302026 — متعدد الألوان • 2200 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/steam-iron-with-160-g-boost-and-drip-stop-system-300-ml-2200-w-dst302026-multicolour/N53373512A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
-     "old_price": null,
-     "price": 2498.95,
+     "last_checked": "2026-12-26",
+     "old_price": 2498.95,
+     "price": 2345,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/steam-iron-with-160-g-boost-and-drip-stop-system-300-ml-2200-w-dst302026-multicolour/N53373512A/p/"
@@ -19908,24 +19908,24 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,499 لـ 2,498.95 — وفّرت 0.05 جنيه"
+   "verdict_reason": "نزل من 2,498.95 لـ 2,345 — وفّرت 153.95 جنيه"
   },
   {
    "category": "home",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "steam-iron-150-ml-1400-w-dt7130g0-dt7130e1-multicolour",
    "image": "https://f.nooncdn.com/p/pzsku/ZA8F68A5A0BEAF147E9F5Z/45/_/1779711079/e0abd9fc-5965-4ae2-b3b2-69ed25d327f9.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "مكواة بخار DT7130G0 — متعدد الألوان • 1400 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/steam-iron-150-ml-1400-w-dt7130g0-dt7130e1-multicolour/N53407798A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
-     "price": 2941.45,
+     "price": 2960.1,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/steam-iron-150-ml-1400-w-dt7130g0-dt7130e1-multicolour/N53407798A/p/"
@@ -19935,7 +19935,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 4,999 لـ 2,941.45 — وفّرت 2,057.55 جنيه"
+   "verdict_reason": "نزل من 4,999 لـ 2,960.1 — وفّرت 2,038.9 جنيه وباقي قطعتين بس"
   },
   {
    "category": "home",
@@ -19943,14 +19943,14 @@
    "drop": false,
    "id": "steam-iron-ultraglish-iron-steamer-durilium-airglide-solepla",
    "image": "https://f.nooncdn.com/p/pzsku/Z59710783F9CBF4E2B111Z/45/_/1779706725/81d69a92-16c4-4a09-89ad-6958691ab10e.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "مكواة بخار FV6832E0 — أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/steam-iron-ultraglish-iron-steamer-durilium-airglide-soleplate-anti-calc-anti-drip-fv6832e0-blue-black/N44031741A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 3100,
      "stale": false,
@@ -19962,24 +19962,24 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,100 جنيه."
+   "verdict_reason": "أقل سعر متاح على نون 3,100 جنيه. وباقي قطعتين بس"
   },
   {
    "category": "home",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "powerful-boost-steam-iron-300-ml-2200-w-dst3020-20-blue",
    "image": "https://f.nooncdn.com/p/pzsku/Z3C12943D1D6E7276F4F7Z/45/_/1780913559/62995a94-9d5e-4c11-ab27-a80089a87ca5.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "مكواة بخار DST3020 — أزرق • 2200 وات",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/powerful-boost-steam-iron-300-ml-2200-w-dst3020-20-blue/N53408781A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
-     "old_price": 3999,
-     "price": 3249,
+     "last_checked": "2026-12-26",
+     "old_price": 2999,
+     "price": 2299.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/powerful-boost-steam-iron-300-ml-2200-w-dst3020-20-blue/N53408781A/p/"
@@ -19989,7 +19989,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 3,249 جنيه."
+   "verdict_reason": "نزل من 3,249 لـ 2,299.95 — وفّرت 949.05 جنيه وباقي 5 قطع بس"
   },
   {
    "category": "home",
