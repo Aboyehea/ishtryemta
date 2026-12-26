@@ -704,7 +704,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/samsung-galaxy-a27-5g-6gb-128gb-black.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -776,7 +776,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/honor-600-5g-12gb-256gb-black.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6043,6 +6043,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/compare/honor-x9e-pro-5g-8gb-256gb-black-vs-infinix-note-60-pro-5g-12gb-256gb-mist.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/compare/huawei-nova-15-max-4g-8gb-256gb-lake-vs-huawei-nova-y74-4g-8gb-256gb-black.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
@@ -6199,7 +6205,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/samsung-galaxy-a37-5g-12gb-256gb-vs-infinix-note-60-pro-5g-12gb-256gb-mist.html</loc>
+    <loc>https://ishtryemta.com/compare/samsung-galaxy-a37-5g-12gb-256gb-vs-xiaomi-redmi-note-15-pro-5g-12gb-256gb.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -6319,12 +6325,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/xiaomi-redmi-note-15-pro-5g-12gb-256gb-vs-infinix-note-60-pro-5g-12gb-256gb-mist.html</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/compare/xiaomi-redmi-note-15-pro-plus-5g-12gb-vs-samsung-galaxy-s26-plus-5g-12gb-256gb.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
@@ -6355,7 +6355,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/xiaomi-redmi-note-17-pro-5g-8gb-256gb-vs-honor-x9e-pro-5g-8gb-256gb-black.html</loc>
+    <loc>https://ishtryemta.com/compare/xiaomi-redmi-note-17-pro-5g-8gb-256gb-vs-infinix-note-60-pro-5g-12gb-256gb-mist.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -7747,12 +7747,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/offers/jumia-big.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
@@ -7760,6 +7754,12 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/offers/jumia-audio.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -7801,14 +7801,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-baby.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-big.html</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-big.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-baby.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -7855,13 +7855,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
