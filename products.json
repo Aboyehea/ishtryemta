@@ -23406,18 +23406,18 @@
    "drop": false,
    "id": "ae-led-strip-5m",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S88641965c03f4ec0b95b1f3d71a942caq.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "شريط إضاءة LED ملون 5 متر خلفية تلفزيون USB",
    "retailers": [
     {
      "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009116445500.html&subid=ae-led-strip-5m",
      "currency": "EGP",
-     "delivery": "20 ديسمبر - 2 يناير",
+     "delivery": "5-13 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
-     "price": 97.06,
+     "last_checked": "2026-12-26",
+     "old_price": 668.44,
+     "price": 334.22,
      "shipping": {
       "checked": "2026-12-20",
       "cost": 0,
@@ -23425,7 +23425,7 @@
       "source": "aliexpress cart",
       "to": "EG"
      },
-     "stale": true,
+     "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005009116445500.html"
     }
@@ -23434,7 +23434,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict_reason": "علي إكسبريس أرخص سعر حالي 334.22 جنيه"
   },
   {
    "category": "home",
@@ -23442,7 +23442,7 @@
    "drop": false,
    "id": "ae-mini-humidifier",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0624639b1ba2426db38ffc53feb254c5k.png",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-26",
    "name": "جهاز ترطيب هواء صغير 250 مل USB إضاءة RGB",
    "retailers": [
     {
@@ -23462,7 +23462,9 @@
      },
      "stale": true,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005008248103251.html"
+     "url": "https://www.aliexpress.com/item/1005008248103251.html",
+     "unavailable": true,
+     "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-26); row kept, page withdrawn"
     }
    ],
    "spec": "سعة 250 مل • ترطيب 30 مل/ساعة • ضوضاء أقل من 36dB • USB-C • إضاءة RGB ليلية",
@@ -23477,17 +23479,17 @@
    "drop": false,
    "id": "ae-led-night-light",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2cf19d1409fc447194a0eb2a9184092bW.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "مصباح ليل LED بمستشعر حركة",
    "retailers": [
     {
      "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007038328076.html&subid=ae-led-night-light",
      "currency": "EGP",
-     "delivery": "29 ديسمبر - 4 يناير",
+     "delivery": "4-12 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "price": 124.11,
+     "last_checked": "2026-12-26",
+     "price": 392.53,
      "shipping": {
       "checked": "2026-12-20",
       "cost": 0,
@@ -23495,16 +23497,17 @@
       "source": "aliexpress cart",
       "to": "EG"
      },
-     "stale": true,
+     "stale": false,
      "store": "aliexpress",
-     "url": "https://www.aliexpress.com/item/1005007038328076.html"
+     "url": "https://www.aliexpress.com/item/1005007038328076.html",
+     "old_price": 785.06
     }
    ],
    "spec": "مستشعر حركة ذكي • LED • فيشة EU • 90-260 فولت • إضاءة ليلية",
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict_reason": "علي إكسبريس أرخص سعر حالي 392.53 جنيه"
   },
   {
    "category": "car",
@@ -23512,7 +23515,7 @@
    "drop": false,
    "id": "ae-car-phone-holder",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa9320613a51542e89207599b918269a25.jpg",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "حامل هاتف مغناطيسي للسيارة لآيفون وسامسونج وريدمي",
    "retailers": [
     {
@@ -23522,7 +23525,7 @@
      "free_shipping_egypt": true,
      "in_stock": false,
      "last_checked": "2026-12-19",
-     "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-24); row kept, page withdrawn",
+     "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-26); row kept, page withdrawn",
      "price": 60.32,
      "shipping": {
       "checked": "2026-12-20",
@@ -23549,7 +23552,7 @@
    "drop": false,
    "id": "ae-mlg-trimmer",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7e4e30d22a144f64bc9b8582b2dc5a1aO.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-26",
    "name": "ماكينة حلاقة كهربائية MLG لتشذيب الجسم بشفرة T",
    "retailers": [
     {
@@ -23559,7 +23562,7 @@
      "free_shipping_egypt": true,
      "in_stock": false,
      "last_checked": "2026-12-14",
-     "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-24); row kept, page withdrawn",
+     "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-26); row kept, page withdrawn",
      "price": 545.65,
      "shipping": {
       "checked": "2026-12-20",
@@ -23583,21 +23586,21 @@
   {
    "category": "home",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "ae-tuya-bulb",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0a8da41dba9141d7a38e6a2451752aacM.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "لمبة ذكية Tuya WiFi E27 RGB تحكم بالصوت",
    "retailers": [
     {
      "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005012011293002.html&subid=ae-tuya-bulb",
      "currency": "EGP",
-     "delivery": "29 ديسمبر - 4 يناير",
+     "delivery": "5-12 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-24",
-     "old_price": 985.24,
-     "price": 492.62,
+     "last_checked": "2026-12-26",
+     "old_price": 990.21,
+     "price": 495.1,
      "shipping": {
       "checked": "2026-12-20",
       "cost": 0,
@@ -23613,8 +23616,8 @@
    "spec": "لمبة E27 RGB ذكية • 10/15/20 واط • WiFi Tuya • قابلة للتعتيم • تحكم صوتي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 493.56 لـ 492.62 جنيه على علي إكسبريس — وفّرت 0.94 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "علي إكسبريس أرخص سعر حالي 495.10 جنيه"
   },
   {
    "category": "home",

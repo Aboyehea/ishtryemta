@@ -2020,6 +2020,11 @@
   {
    "date": "2026-12-19",
    "lowest": 124.11
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 392.53,
+   "store": "aliexpress"
   }
  ],
  "ae-led-strip-5m": [
@@ -2042,6 +2047,11 @@
   {
    "date": "2026-12-19",
    "lowest": 97.06
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 334.22,
+   "store": "aliexpress"
   }
  ],
  "ae-logitech-g102": [
@@ -2225,6 +2235,11 @@
   {
    "date": "2026-12-24",
    "lowest": 492.62,
+   "store": "aliexpress"
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 495.1,
    "store": "aliexpress"
   }
  ],
