@@ -27962,18 +27962,18 @@
    "drop": false,
    "id": "fashion-lc-waikiki-mock-neck-oversize-womens-puffer-coat-135529333",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/33/3925531/1.jpg?7257",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بالطو بامب حريمي إل سي وايكيكي أوفر سايز، بني",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/piJxqXI",
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-24",
      "old_price": null,
      "price": 2399,
      "read_at": "2026-12-19T20:13:45+02:00",
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/lc-waikiki-mock-neck-oversize-womens-puffer-coat-135529333.html"
     }
@@ -27982,7 +27982,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "جوميا أرخص سعر حالي 2,399 جنيه"
+   "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 2,399 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -27990,14 +27990,14 @@
    "drop": false,
    "id": "fashion-lc-waikiki-hooded-womens-puffer-coat-135533019",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/91/0335531/1.jpg?7975",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بالطو بامب حريمي إل سي وايكيكي بكابيشو، أسود",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/fSnRe4N",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 3599,
      "read_at": "2026-12-24T05:04:45+02:00",
@@ -28018,7 +28018,7 @@
    "drop": false,
    "id": "fashion-lc-waikiki-fur-hooded-womens-puffer-coat-135474249",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/94/2474531/1.jpg?2044",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "بالطو بامب حريمي إل سي وايكيكي بكابيشو فرو، بني غامق",
    "retailers": [
     {
@@ -28046,7 +28046,7 @@
    "drop": false,
    "id": "fashion-generic-womens-high-waist-puffer-jacket-black-one-size-135498223",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/32/2894531/1.jpg?9893",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-26",
    "name": "جاكيت بامب حريمي قصير، أسود",
    "retailers": [
     {
@@ -28075,7 +28075,7 @@
    "drop": false,
    "id": "fashion-generic-womens-ribbed-knit-pullover-with-front-zipper-and-brow-135507877",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/77/8705531/1.jpg?2674",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بلوفر حريمي تريكو مضلع بسوستة، بني",
    "retailers": [
     {
@@ -28083,9 +28083,9 @@
      "affiliate_url": "https://jmia.io/djntc9H",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 1225,
-     "price": 787.5,
+     "price": 892.5,
      "read_at": "2026-12-24T05:04:45+02:00",
      "stale": false,
      "store": "jumia",
@@ -28095,8 +28095,8 @@
    "spec": "سوستة أمامية وكابيشو",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": "جوميا أرخص سعر حالي 787.5 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 787.5 لـ 892.5 — استنى نزول"
   },
   {
    "category": "fashion-women",
@@ -28104,14 +28104,14 @@
    "drop": false,
    "id": "fashion-lc-waikiki-hooded-womens-knitwear-cardigan-135529756",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/65/7925531/1.jpg?7303",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "كارديجان تريكو حريمي إل سي وايكيكي بكابيشو، بيج فاتح",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/hTQHICk",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 2399,
      "read_at": "2026-12-24T05:04:45+02:00",
