@@ -22197,7 +22197,7 @@
    "drop": false,
    "id": "2mp-analog-hd-dome-cctv-camera-1080p-full-hd-4-in-1-output-t",
    "image": "https://f.nooncdn.com/p/pzsku/Z9BB47097AFD87F29F521Z/45/_/1779704410/2a603ad0-37d4-4e38-8631-7e450c06a9f0.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "كاميرا مراقبة DS-2CE76D0T-LPFS — أبيض • 2 ميجابكسل • 12 فولت • 2.8 مم",
    "old_price": 1300,
    "retailers": [
@@ -22205,7 +22205,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/2mp-analog-hd-dome-cctv-camera-1080p-full-hd-4-in-1-output-tvi-ahd-cvi-cvbs-2-8mm-fixed-lens-built-in-microphone-smart-hybrid-light-ir-white-light-20m-night-vision-digital-wdr-indoor-use-12v-dc-ds-2ce76d0t-lpfs/N70203246V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 1300,
      "price": 930,
      "stale": false,
@@ -22217,7 +22217,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 930 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 930 جنيه وباقي 5 قطع بس"
   },
   {
    "category": "home",
@@ -22225,7 +22225,7 @@
    "drop": false,
    "id": "smart-home-camera-c6n-security-camera-1080p-cctv-camera-for",
    "image": "https://f.nooncdn.com/p/pzsku/Z1F5C0A60FBB01447D080Z/45/_/1779705712/7ab3f6b6-e26e-4153-9da0-c72b4734c607.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "كاميرا مراقبة C6N",
    "old_price": 1699,
    "retailers": [
@@ -22233,9 +22233,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/smart-home-camera-c6n-security-camera-1080p-cctv-camera-for-home-wifi-indoor-360-camera-baby-monitor-surveillance-camera-with-motion-detection-smart-tracking-two-way-audio-night-vision/N31172715A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 1699,
-     "price": 1199,
+     "price": 1355,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/smart-home-camera-c6n-security-camera-1080p-cctv-camera-for-home-wifi-indoor-360-camera-baby-monitor-surveillance-camera-with-motion-detection-smart-tracking-two-way-audio-night-vision/N31172715A/p/"
@@ -22244,16 +22244,16 @@
    "spec": "رؤية ليلية • واي فاي • C6N",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,199 جنيه"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 1,199 لـ 1,355 — استنى نزول"
   },
   {
    "category": "home",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "3mp-smart-cctv-security-wifi-camera-2k-for-home-360-coverage",
    "image": "https://f.nooncdn.com/p/pzsku/Z7B456997583226F4E354Z/45/_/1778054891/a21b09a5-f0a9-44a2-86e0-b71adafac133.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "كاميرا مراقبة — 256 جيجا • 3 ميجابكسل",
    "old_price": 1444,
    "retailers": [
@@ -22261,7 +22261,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/3mp-smart-cctv-security-wifi-camera-2k-for-home-360-coverage-ai-human-detection-siren-alarm-night-vision-10m-2-way-talk-supports-256gb-sd-card-wifi-ethernet-connection/N70199235V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 1444,
      "price": 1050,
      "stale": false,
@@ -22281,7 +22281,7 @@
    "drop": false,
    "id": "tapo-c220-4mp-2k-pan-tilt-ai-cctv-wifi-wireless-ip-camera-wi",
    "image": "https://f.nooncdn.com/p/pzsku/ZE358F1679D51C8A1DD06Z/45/_/1779704284/2c9f0139-efa2-4482-bbb7-985728b5b5c2.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "كاميرا مراقبة تابو C220 — 4 ميجابكسل",
    "old_price": 2638.9,
    "retailers": [
@@ -22289,7 +22289,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/tapo-c220-4mp-2k-pan-tilt-ai-cctv-wifi-wireless-ip-camera-with-smart-ai-detection-notifications-pet-person-vechicle-and-baby-crying-detection/N70003170V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 2638.9,
      "price": 1699,
      "stale": false,
@@ -22301,7 +22301,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 1,699 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 1,699 جنيه وباقي قطعتين بس"
   },
   {
    "category": "home",
@@ -22309,7 +22309,7 @@
    "drop": false,
    "id": "ezviz-h8c-pro-2k-3mp-outdoor-wi-fi-cctv-camera-2304-1296-res",
    "image": "https://f.nooncdn.com/p/pzsku/Z4BF671E374BAF3C6C587Z/45/_/1779721723/84b6e3d2-e3fa-45bd-90e0-30b451218659.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "كاميرا مراقبة إيزفيز CS-H8C — 512 جيجا • 3 ميجابكسل",
    "old_price": 3500,
    "retailers": [
@@ -22317,7 +22317,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/ezviz-h8c-pro-2k-3mp-outdoor-wi-fi-cctv-camera-2304-1296-resolution-350-pan-80-tilt-color-night-vision-ai-human-detection-auto-tracking-two-way-audio-siren-strobe-light-weatherproof-512gb-microsd-support-h-265-cs-h8c-pro-2k/N70162014V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 3500,
      "price": 2399,
      "stale": false,
@@ -22337,7 +22337,7 @@
    "drop": false,
    "id": "tenda-360-security-camera-outdoor-with-30m-color-night-visio",
    "image": "https://f.nooncdn.com/p/pzsku/ZAB6625394FAB071655EFZ/45/_/1782573476/ee552047-69cf-416f-9c14-58acd94974cf.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "كاميرا مراقبة تيندا IP67 — 3 ميجابكسل",
    "old_price": 2500,
    "retailers": [
@@ -22345,7 +22345,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/tenda-360-security-camera-outdoor-with-30m-color-night-vision-ptz-cctv-wifi-camera-with-2-way-audio-ai-human-detection-alarm-app-control-ip67-weatherproof-works-with-alexa-ch3-2k-3mp/ZAB6625394FAB071655EFZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 2500,
      "price": 2050,
      "stale": false,
@@ -22357,7 +22357,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 2,050 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 2,050 جنيه وباقي 4 قطع بس"
   },
   {
    "category": "home",
