@@ -8204,6 +8204,11 @@
    "date": "2026-12-22",
    "lowest": 1337,
    "store": "noon"
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 1337,
+   "store": "noon"
   }
  ],
  "fashion-atum-womens-puffer-jacket-121397401": [
@@ -8232,6 +8237,11 @@
   },
   {
    "date": "2026-12-22",
+   "lowest": 900,
+   "store": "noon"
+  },
+  {
+   "date": "2026-12-26",
    "lowest": 900,
    "store": "noon"
   }
@@ -8480,11 +8490,21 @@
    "date": "2026-12-24",
    "lowest": 689.99,
    "store": "jumia"
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 689.99,
+   "store": "jumia"
   }
  ],
  "fashion-vinitto-mens-lace-up-microfiber-knit-running-sneakers-black-pu-135399016": [
   {
    "date": "2026-12-24",
+   "lowest": 544.99,
+   "store": "jumia"
+  },
+  {
+   "date": "2026-12-26",
    "lowest": 544.99,
    "store": "jumia"
   }
@@ -8493,6 +8513,11 @@
   {
    "date": "2026-12-19",
    "lowest": 999
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 999,
+   "store": "noon"
   }
  ],
  "fashion-waterproof-winter-puffer-jacket-with-removable-hood-ze86d06052546ed8638fez": [
@@ -34420,6 +34445,13 @@
   {
    "date": "2026-12-15",
    "lowest": 17549
+  }
+ ],
+ "fashion-starter-shadow-cell-kinetic-mens-sneaker-grey-134196142": [
+  {
+   "date": "2026-12-26",
+   "lowest": 2056.25,
+   "store": "jumia"
   }
  ]
 }

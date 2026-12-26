@@ -28648,17 +28648,17 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "fashion-anthracite-bow-detail-oversized-loose-fit-thick-fleece-lined-k-z3954e25dc0417bc785d3z",
    "image": "https://f.nooncdn.com/p/pzsku/Z3954E25DC0417BC785D3Z/45/_/1793001204/15250ec6-6325-4d38-8755-02fa9f2e5ac2.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "سويت شيرت حريمي ترينديول مبطن بفيونكة، فحمي",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/anthracite-bow-detail-oversized-loose-fit-thick-fleece-lined-knit-sweatshirt/Z3954E25DC0417BC785D3Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 2699,
      "price": 1337,
      "read_at": "2026-12-19T20:13:46+02:00",
@@ -28676,17 +28676,17 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "fashion-black-oversize-relaxed-fit-basic-crew-neck-thick-inner-fleece-za2d4d7a008e7828bfc74z",
    "image": "https://f.nooncdn.com/p/pzsku/ZA2D4D7A008E7828BFC74Z/45/_/1791799465/4f871c9e-3b80-4055-ae5b-c0e197152111.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "سويت شيرت حريمي ترينديول فليس أوفر سايز، أسود",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/black-oversize-relaxed-fit-basic-crew-neck-thick-inner-fleece-knitted-sweatshirt/ZA2D4D7A008E7828BFC74Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 1999,
      "price": 900,
      "read_at": "2026-12-24T05:38:49+02:00",
@@ -28707,14 +28707,14 @@
    "drop": false,
    "id": "fashion-waterproof-plain-adjustable-hooded-puffer-cream-jacket-white-z0adf2a85706f0f634fdez",
    "image": "https://f.nooncdn.com/p/pzsku/Z0ADF2A85706F0F634FDEZ/45/_/1699440913/c5a2539f-efd8-4659-9bb3-5f223d978246.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "جاكيت بامب حريمي أندورا بكابيشو، أبيض",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-en/waterproof-plain-adjustable-hooded-puffer-cream-jacket-white/Z0ADF2A85706F0F634FDEZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 2025,
      "price": 999,
      "read_at": "2026-12-24T05:38:49+02:00",
@@ -28735,14 +28735,14 @@
    "drop": false,
    "id": "fashion-starter-shadow-cell-kinetic-mens-sneaker-grey-134196142",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/24/1691431/1.jpg?9645",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "كوتشي رجالي ستارتر شادو سيل كينيتك، رمادي",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/DNzslmq",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 2350,
      "price": 2056.25,
      "read_at": "2026-12-24T05:38:49+02:00",
@@ -28763,7 +28763,7 @@
    "drop": false,
    "id": "fashion-vinitto-mens-lace-up-microfiber-knit-running-sneakers-black-pu-135399016",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/61/0993531/1.jpg?7274",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "كوتشي جري رجالي فينيتو محبوك، أسود وبنفسجي",
    "retailers": [
     {
@@ -28771,7 +28771,7 @@
      "affiliate_url": "https://jmia.io/cEbX1Sp",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 899,
      "price": 544.99,
      "read_at": "2026-12-24T05:38:49+02:00",
@@ -28792,7 +28792,7 @@
    "drop": false,
    "id": "fashion-vinitto-mens-lace-up-mesh-athletic-running-sneakers-black-ligh-135399014",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/41/0993531/1.jpg?7234",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "كوتشي جري رجالي فينيتو شبكي، أسود ولبني",
    "retailers": [
     {
@@ -28800,7 +28800,7 @@
      "affiliate_url": "https://jmia.io/mq8eftM",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 1099,
      "price": 689.99,
      "read_at": "2026-12-24T05:38:49+02:00",
