@@ -5495,6 +5495,11 @@
    "date": "2026-12-22",
    "lowest": 1650,
    "store": "noon"
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 1633.5,
+   "store": "noon"
   }
  ],
  "cerave-blemish-control-cleanser-236ml": [
@@ -31709,6 +31714,11 @@
   {
    "date": "2026-12-23",
    "lowest": 1599,
+   "store": "noon"
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 1523,
    "store": "noon"
   }
  ],
