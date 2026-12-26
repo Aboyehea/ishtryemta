@@ -31263,7 +31263,7 @@
    "drop": false,
    "id": "stylewe-287953068",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/23/4d12f3bf5074247c5d26b5da1979563c.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بلوزة Cotton And Linen Urban Plain V Neck Blouse — ستايلوي",
    "retailers": [
     {
@@ -31271,7 +31271,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2110,
      "price_usd": 39.0,
@@ -31289,7 +31289,7 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-290029250",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/07/55707ea7e66e3fdc057d34aa20b7cd96.png",
    "last_checked": "2026-12-24",
@@ -31299,13 +31299,13 @@
      "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Fmedium-elasticity-elegant-striped-maxi-dress-mermaid-skirt-17202320%3Fsku%3DDR9738FD4478",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 3732,
      "price": 2271,
      "price_usd": 41.99,
-     "stale": false,
+     "stale": true,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/medium-elasticity-elegant-striped-maxi-dress-mermaid-skirt-17202320?sku=DR9738FD4478"
     }
@@ -31313,16 +31313,16 @@
    "spec": "فستان ماكسي • مخطط • ماكسي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 3,732 لـ 2,271 جنيه — وفّرت 1,461 جنيه، بس بص على الشحن قبل ما تقرر."
+   "verdict": null,
+   "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 2,271 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-291438272",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/21/bec5e7fda6585bcb9a307ff06694cffa.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ميدي Medium Elasticity Elegant Floral Printing Crew Neck Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -31330,7 +31330,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 2650,
      "price": 2120,
@@ -31352,7 +31352,7 @@
    "drop": false,
    "id": "stylewe-290027340",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/08/bcc49c9043728f2ef9c0bf47b79630bc.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بلوزة Elegant Plaid Satin Shirt Collar Long Sleeve Regular Fit Blouse With Tie — ستايلوي",
    "retailers": [
     {
@@ -31360,7 +31360,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3191,
      "price_usd": 59.0,
@@ -31378,10 +31378,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-286662016",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-02/05/a2ebe8df9b6893aba5d377af0e015d63.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بلوزة Urban Striped Blouse Shirt Collar Regular Fit Long Sleeve Commuting — ستايلوي",
    "retailers": [
     {
@@ -31389,7 +31389,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 2650,
      "price": 2253,
@@ -31411,7 +31411,7 @@
    "drop": false,
    "id": "stylewe-266740159",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-04/18/3efff7bd41593196522cfba01d0d6ac6.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بلوزة Boat Neck Vacation Loose Floral  Print Shirt — ستايلوي",
    "retailers": [
     {
@@ -31419,7 +31419,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2110,
      "price_usd": 39.0,

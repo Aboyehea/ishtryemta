@@ -29386,6 +29386,11 @@
   {
    "date": "2026-12-21",
    "lowest": 2110
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 2110,
+   "store": "stylewe"
   }
  ],
  "stylewe-268203690": [
@@ -29666,6 +29671,11 @@
    "date": "2026-12-24",
    "lowest": 2253,
    "store": "stylewe"
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 2253,
+   "store": "stylewe"
   }
  ],
  "stylewe-286762554": [
@@ -29724,6 +29734,11 @@
   {
    "date": "2026-12-21",
    "lowest": 2110
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 2110,
+   "store": "stylewe"
   }
  ],
  "stylewe-288029805": [
@@ -29913,6 +29928,11 @@
   {
    "date": "2026-12-21",
    "lowest": 3191
+  },
+  {
+   "date": "2026-12-26",
+   "lowest": 3191,
+   "store": "stylewe"
   }
  ],
  "stylewe-290029250": [
@@ -30208,6 +30228,11 @@
   },
   {
    "date": "2026-12-24",
+   "lowest": 2120,
+   "store": "stylewe"
+  },
+  {
+   "date": "2026-12-26",
    "lowest": 2120,
    "store": "stylewe"
   }
