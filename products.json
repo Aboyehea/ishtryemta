@@ -27272,7 +27272,7 @@
    "drop": false,
    "id": "fashion-alnasser-men-printed-hoodie-kangaroo-pocket-135308957",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/75/9803531/1.jpg?4510",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "هودي رجالي النصر مطبوع، كحلي",
    "retailers": [
     {
@@ -27280,7 +27280,7 @@
      "affiliate_url": "https://jmia.io/6bLqD7W",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 945,
      "read_at": "2026-12-19T20:13:44+02:00",
@@ -27301,15 +27301,15 @@
    "drop": false,
    "id": "fashion-alnasser-marine-graphic-pullover-hoodie-135276702",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/20/7672531/1.jpg?6342",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "هودي رجالي النصر بطبعة بحرية، أصفر",
    "retailers": [
     {
      "affiliate_todo": "mint jmia.io short link",
      "affiliate_url": "https://jmia.io/yUyDq1g",
      "deep_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-24",
+     "in_stock": false,
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 895,
      "read_at": "2026-12-19T20:13:44+02:00",
@@ -27322,15 +27322,15 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": "جوميا أرخص سعر حالي 895 جنيه"
+   "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 895 جنيه (اتفحص 26 ديسمبر 2026). هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-men",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "fashion-activ-loose-fit-cotton-slip-on-printed-hoodie-light-brown-135262757",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/75/7262531/1.jpg?7983",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "هودي رجالي أكتيف قطن مطبوع، بني فاتح",
    "retailers": [
     {
@@ -27338,9 +27338,9 @@
      "affiliate_url": "https://jmia.io/6aknYrP",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": null,
-     "price": 799,
+     "price": 749,
      "read_at": "2026-12-19T20:13:44+02:00",
      "stale": false,
      "store": "jumia",
@@ -27350,8 +27350,8 @@
    "spec": "قصة واسعة، موديل SSHFW26-16775",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": "جوميا أرخص سعر حالي 799 جنيه"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 799 لـ 749 — وفّرت 50 جنيه"
   },
   {
    "category": "fashion-men",
@@ -27359,7 +27359,7 @@
    "drop": false,
    "id": "fashion-alnasser-graphic-crew-neck-sweatshirt-135277295",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/59/2772531/1.jpg?6387",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "سويت شيرت رجالي النصر مطبوع، أسود",
    "retailers": [
     {
@@ -27367,7 +27367,7 @@
      "affiliate_url": "https://jmia.io/Kxinc72",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 845,
      "read_at": "2026-12-19T20:13:44+02:00",
@@ -27385,10 +27385,10 @@
   {
    "category": "fashion-men",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "fashion-clover-mens-winter-fleece-lined-plush-cotton-melton-hoodie-135482964",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/46/9284531/1.jpg?3228",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "هودي رجالي كلوفر ميلتون شتوي",
    "retailers": [
     {
@@ -27396,9 +27396,9 @@
      "affiliate_url": "https://jmia.io/ye2qz95",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 1150,
-     "price": 720,
+     "price": 690,
      "read_at": "2026-12-19T20:13:44+02:00",
      "stale": false,
      "store": "jumia",
@@ -27408,8 +27408,8 @@
    "spec": "ميلتون قطن بحسب وصف المتجر",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": "جوميا أرخص سعر حالي 720 جنيه"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 720 لـ 690 — وفّرت 30 جنيه"
   },
   {
    "category": "fashion-men",
@@ -27417,7 +27417,7 @@
    "drop": false,
    "id": "fashion-generic-mens-conquer-hoodie-burgundy-135570228",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/82/2075531/1.jpg?8324",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "هودي رجالي كونكر، نبيتي",
    "retailers": [
     {
@@ -27425,7 +27425,7 @@
      "affiliate_url": "https://jmia.io/QNUSCWM",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 875,
      "price": 699,
      "read_at": "2026-12-19T20:13:44+02:00",
