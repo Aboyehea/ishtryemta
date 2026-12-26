@@ -21146,10 +21146,10 @@
   {
    "category": "kitchen",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "electric-kettle-1-7-l-2200-w-zjm01-a0bk-stainless-steel",
    "image": "https://f.nooncdn.com/p/pzsku/ZBB0C78B8D4A263B410B4Z/45/_/1778748090/a46157d8-568a-476d-95e2-c83af432c63a.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "غلاية ZJM01.A0BK — 2200 وات • 1.7 لتر",
    "old_price": 2330,
    "retailers": [
@@ -21157,7 +21157,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/electric-kettle-1-7-l-2200-w-zjm01-a0bk-stainless-steel/N53370354A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 2330,
      "price": 1936.35,
      "stale": false,
@@ -21169,15 +21169,15 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,999 لـ 1,936.35 على نون — وفّرت 1,062.65 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 1,936.35 جنيه وباقي قطعة واحدة بس"
   },
   {
    "category": "kitchen",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "glass-kettle-heating-double-wall-wrap-protection-premium-sta",
    "image": "https://f.nooncdn.com/p/pzsku/Z7023268047889663C51AZ/45/_/1779705237/261ec935-11bf-4387-8df8-8c995bc7c81d.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "غلاية GK220-B5 — أزرق • 2200 وات • 1.7 لتر",
    "old_price": null,
    "retailers": [
@@ -21185,7 +21185,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/glass-kettle-heating-double-wall-wrap-protection-premium-stainless-steel-finish-blue-led-illumination-360-cordless-base-easy-pour-1-7-l-2200-w-gk220-b5-silver/N70009074V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": null,
      "price": 2199.95,
      "stale": false,
@@ -21197,7 +21197,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 2,249 لـ 2,199.95 على نون — وفّرت 49.05 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 2,199.95 جنيه وباقي 4 قطع بس"
   },
   {
    "category": "kitchen",
@@ -21205,7 +21205,7 @@
    "drop": false,
    "id": "1-7l-kettle-2200w-stainless-steel-case-1-7-l-2200-w-wk1500-b",
    "image": "https://f.nooncdn.com/p/pzsku/Z2B005DB57054066449BEZ/45/_/1779704837/08daa0bf-1f58-4aad-afdf-34e6645290fb.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "غلاية WK1500 — أسود • 2200 وات • 1.7 لتر",
    "old_price": 4999,
    "retailers": [
@@ -21213,7 +21213,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/1-7l-kettle-2200w-stainless-steel-case-1-7-l-2200-w-wk1500-black-silver/N70196136V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 4999,
      "price": 3549,
      "stale": false,
@@ -21225,15 +21225,15 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 3,549 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 3,549 جنيه وباقي قطعتين بس"
   },
   {
    "category": "kitchen",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "electric-kettle-1-7-l-2200-w-wk300-red-black",
    "image": "https://f.nooncdn.com/p/pzsku/ZFCF7F61BA064ACCB6F94Z/45/_/1779705874/eb776167-2c60-4128-86d3-abcdf8527cd6.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "غلاية WK300 — أسود • 2200 وات • 1.7 لتر",
    "old_price": 3350,
    "retailers": [
@@ -21241,7 +21241,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/electric-kettle-1-7-l-2200-w-wk300-red-black/N20428114A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 3350,
      "price": 2699,
      "stale": false,
@@ -21253,7 +21253,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 3,600 لـ 2,699 على نون — وفّرت 901 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 2,699 جنيه وباقي قطعة واحدة بس"
   },
   {
    "category": "power-banks",
@@ -21261,7 +21261,7 @@
    "drop": false,
    "id": "20000-mah-kigo-power-bank-portable-charger-simultaneous-char",
    "image": "https://f.nooncdn.com/p/pzsku/Z4A5F7432405D4F710C9EZ/45/_/1790172174/4e5ceb8a-3529-4096-8b76-13ce818452d6.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "باور بانك كيجو — أسود • 20000 مللي أمبير",
    "old_price": 1999,
    "retailers": [
@@ -21269,7 +21269,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-kigo-power-bank-portable-charger-simultaneous-charging-for-smartphones-tablets-gaming-devices-bluetooth-more-compact-travel-friendly-design-for-on-the-go-power-anywhere-black/N43864681A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 1999,
      "price": 899,
      "stale": false,
@@ -21281,15 +21281,15 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 666 لـ 899 على نون — استنى نزول"
+   "verdict_reason": "السعر طلع من 849 لـ 899 جنيه على نون — استنى نزول"
   },
   {
    "category": "power-banks",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "20000-mah-ugreen-20000mah-20w-two-way-fast-charging-power-ba",
    "image": "https://f.nooncdn.com/p/pzsku/Z7649B4AB7D841D462C5EZ/45/1761032871/9a91e757-f210-408e-a91c-b157981c15c8.jpg",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-26",
    "name": "باور بانك يوجرين — رمادي • 20000 مللي أمبير • 20 وات",
    "old_price": 1899,
    "retailers": [
@@ -21297,9 +21297,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/20000-mah-ugreen-20000mah-20w-two-way-fast-charging-power-bank-grey/N70133647V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-23",
+     "last_checked": "2026-12-26",
      "old_price": 1899,
-     "price": 1169,
+     "price": 1170,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/20000-mah-ugreen-20000mah-20w-two-way-fast-charging-power-bank-grey/N70133647V/p/"
@@ -21309,7 +21309,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 1,199 لـ 1,169 جنيه — وفّرت 30 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 1,170 جنيه وباقي 5 قطع بس"
   },
   {
    "category": "power-banks",
