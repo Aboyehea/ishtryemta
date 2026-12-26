@@ -32507,12 +32507,12 @@
      "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Felegant-plain-peplum-stand-collar-maxi-dress-17246741%3Fsku%3DDRB2AA146126",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
-     "stale": false,
+     "stale": true,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-plain-peplum-stand-collar-maxi-dress-17246741?sku=DRB2AA146126"
     }
@@ -32521,7 +32521,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 3,732 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -32529,7 +32529,7 @@
    "drop": false,
    "id": "stylewe-291120097",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/18/a1ed8c2922880a80494f5a17b0ffddbd.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ميدي Micro-Elasticity Elegant Ethnic Printing Stand Collar Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -32537,7 +32537,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2650,
      "price_usd": 49.0,
@@ -32558,7 +32558,7 @@
    "drop": false,
    "id": "stylewe-290767331",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/27/ab709a722282c1f8acc3077fa23b779f.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ماكسي Elegant Plain Folds Crew Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -32566,7 +32566,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3191,
      "price_usd": 59.0,
@@ -32584,10 +32584,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-286390776",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-01/21/2b5dfa88c4b08143658527e86319157f.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "جيبة دنيم Urban Printing Floral Midi Denim Skirt — ستايلوي",
    "retailers": [
     {
@@ -32595,7 +32595,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 3510,
      "price": 2488,
@@ -32614,10 +32614,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-289410225",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/04/bf9e8cd885c50a1ef67b2e1a52ae80b7.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "جيبة Urban Printing 3D Printing Maxi Skirt — ستايلوي",
    "retailers": [
     {
@@ -32625,7 +32625,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 2110,
      "price": 1730,
@@ -32647,7 +32647,7 @@
    "drop": false,
    "id": "stylewe-290231728",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/17/ab0e047c104e154d6aed1e26112c471b.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "بلوزة Urban Plain Long Sleeve Asymmetrical Blouse — ستايلوي",
    "retailers": [
     {
@@ -32655,7 +32655,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2110,
      "price_usd": 39.0,
