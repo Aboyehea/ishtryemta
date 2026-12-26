@@ -22977,7 +22977,7 @@
    "drop": false,
    "id": "honor-x7e-plus-5g-6gb-128gb-velvet-black",
    "image": "https://f.nooncdn.com/p/pzsku/Z0C91E0703B83F2FBEFEAZ/45/_/1786012002/577e07a6-c5c0-4cad-bbec-1a4161619dca.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "هونر X7e Plus (5G) — 6 جيجا رام + 128 جيجا — أسود مخملي",
    "old_price": null,
    "retailers": [
@@ -22985,9 +22985,9 @@
      "affiliate_url": "https://jmia.io/YjXbG7f",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 16500,
-     "price": 15131,
+     "price": 15299,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/honor-x7e-plus5g-6gb128gb-velvet-blackx7eactive-134894667.html"
@@ -22996,9 +22996,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x7e-plus-dual-sim-5g-6gb-ram-128gb-velvet-black-middle-east-version/N70389195V/p/?o=e44e72cf64c39a9b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": null,
-     "price": 16499.95,
+     "price": 15200,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/x7e-plus-dual-sim-5g-6gb-ram-128gb-velvet-black-middle-east-version/N70389195V/p/?o=e44e72cf64c39a9b"
@@ -23008,7 +23008,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 15,131 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 15,200 جنيه وباقي قطعة واحدة بس"
   },
   {
    "category": "watches",
@@ -23016,13 +23016,13 @@
    "drop": false,
    "id": "infinix-gtwatch-5-pro-silver",
    "image": "https://f.nooncdn.com/p/pzsku/ZF989840C4F237B4162E5Z/45/_/1782992559/ea5a6de9-09f3-4f2b-8184-2eb43b0c0829.jpg?width=800",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "ساعة إنفينكس GT Watch 5 Pro الذكية — فضي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/LF2lfCp",
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": 4500,
      "price": 3100,
      "stale": false,
@@ -23033,9 +23033,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/gtwatch-5-pro-smartwatch-amoled-display-multi-gnss-bluetooth-calling-5atm-swim-proof-silver-silver/N70385886V/p/?o=c139865db50f0edc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": true,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "old_price": null,
-     "price": 3306,
+     "price": 3155,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/gtwatch-5-pro-smartwatch-amoled-display-multi-gnss-bluetooth-calling-5atm-swim-proof-silver-silver/N70385886V/p/?o=c139865db50f0edc"
@@ -23053,7 +23053,7 @@
    "drop": false,
    "id": "ae-smartwatch-health-92",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sedbd1612c31e490198ffa9fc79ef7564v.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-26",
    "name": "ساعة ذكية للرجال لتشخيص الصحة (ضغط الدم، أكسجين، حرارة)",
    "retailers": [
     {
@@ -23062,9 +23062,9 @@
      "delivery": "17-23 ديسمبر",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-19",
-     "old_price": null,
-     "price": 90.84,
+     "last_checked": "2026-12-26",
+     "old_price": 718.57,
+     "price": 359.28,
      "shipping": {
       "checked": "2026-12-20",
       "cost": 0,
@@ -23072,7 +23072,7 @@
       "source": "aliexpress cart",
       "to": "EG"
      },
-     "stale": true,
+     "stale": false,
      "store": "aliexpress",
      "url": "https://www.aliexpress.com/item/1005012011173209.html"
     }
@@ -23081,7 +23081,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict_reason": "علي إكسبريس أرخص سعر حالي 359.28 جنيه وباقي 3 قطع بس"
   },
   {
    "category": "watches",
@@ -23089,7 +23089,7 @@
    "drop": false,
    "id": "ae-smartwatch-series10-2026",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S666cbd99298e4fba8e63e56cb17fa8a3I.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "ساعة ذكية سلسلة 10 موديل 2026 GPS وموسيقى وNFC",
    "retailers": [
     {
@@ -23098,9 +23098,9 @@
      "delivery": "02-12 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-24",
-     "old_price": 2724.01,
-     "price": 1253.04,
+     "last_checked": "2026-12-26",
+     "old_price": 2737.75,
+     "price": 1259.36,
      "shipping": {
       "checked": "2026-12-24",
       "cost": 0,
@@ -23117,7 +23117,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 991.62 لـ 1,253.04 — استنى نزول"
+   "verdict_reason": "السعر طلع من 991.62 لـ 1,259.36 — استنى نزول"
   },
   {
    "category": "audio",
@@ -23125,7 +23125,7 @@
    "drop": false,
    "id": "ae-bt-speaker-ball",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S924125dd30fe402da12e00f127e12f1fG.jpg",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-26",
    "name": "مكبر صوت بلوتوث كروي صوت جهير 360 درجة",
    "retailers": [
     {
@@ -23134,13 +23134,12 @@
      "delivery": "6 فبراير",
      "free_shipping_egypt": false,
      "in_stock": true,
-     "last_checked": "2026-12-19",
+     "last_checked": "2026-12-26",
      "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-20); row kept, page withdrawn",
-     "old_price": null,
-     "price": 308.96,
-     "stale": true,
+     "old_price": 921.15,
+     "price": 574.57,
+     "stale": false,
      "store": "aliexpress",
-     "unavailable": true,
      "url": "https://www.aliexpress.com/item/1005012727198344.html"
     }
    ],
@@ -23148,7 +23147,7 @@
    "stores_priced": 0,
    "stores_tracked": 0,
    "verdict": "wait",
-   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+   "verdict_reason": "علي إكسبريس أرخص سعر حالي 574.57 جنيه"
   },
   {
    "category": "gaming",
@@ -23156,7 +23155,7 @@
    "drop": false,
    "id": "ae-logitech-g102",
    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S158b0a1baa724ac38151a8d7216694c0x.jpg",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "ماوس ألعاب لوجيتك G102 سلكي إضاءة قابلة للتخصيص",
    "retailers": [
     {
@@ -23165,9 +23164,9 @@
      "delivery": "02-09 يناير",
      "free_shipping_egypt": true,
      "in_stock": true,
-     "last_checked": "2026-12-24",
-     "old_price": 2801.49,
-     "price": 1400.75,
+     "last_checked": "2026-12-26",
+     "old_price": 2815.62,
+     "price": 1407.81,
      "shipping": {
       "checked": "2026-12-24",
       "cost": 0,
@@ -23184,7 +23183,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 1,140.17 لـ 1,400.75 — استنى نزول"
+   "verdict_reason": "السعر طلع من 1,140.17 لـ 1,407.81 — استنى نزول"
   },
   {
    "category": "gaming",
