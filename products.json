@@ -32147,7 +32147,7 @@
    "drop": false,
    "id": "stylewe-290509003",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/18/69cd35ed4e9eeddb0bf26d7245e420de.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ماكسي Elegant Plain Split Joint V Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -32155,7 +32155,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -32173,10 +32173,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-291233778",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/25/5f47683b05af82025ead356d6b2575a5.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ميدي Elegant Colorblock Printing Stand Collar Midi Dress — ستايلوي",
    "retailers": [
     {
@@ -32184,7 +32184,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 3732,
      "price": 2986,
@@ -32203,10 +32203,10 @@
   {
    "category": "fashion-women",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "stylewe-291326760",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/01/2b65d0a4b2ca3028000ba5daca5a5a47.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ميدي Elegant Geometric Bell Sleeve Printing Crew Neck Midi Dress Belt — ستايلوي",
    "retailers": [
     {
@@ -32214,7 +32214,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 3732,
      "price": 2986,
@@ -32243,12 +32243,12 @@
      "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Felegant-color-block-split-joint-stand-collar-maxi-dress-17230861%3Fsku%3DDRAF630B0640",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-24",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
-     "stale": false,
+     "stale": true,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/elegant-color-block-split-joint-stand-collar-maxi-dress-17230861?sku=DRAF630B0640"
     }
@@ -32257,7 +32257,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 3,732 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-women",
@@ -32265,7 +32265,7 @@
    "drop": false,
    "id": "stylewe-291438417",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/08/e0372c76170d91ac64355bd931899376.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ماكسي Elegant Plain Gathered Crew Neck Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -32273,7 +32273,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
@@ -32294,7 +32294,7 @@
    "drop": false,
    "id": "stylewe-291015510",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/10/85c08d73ced2dca086e26b92dd780dbb.png",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "name": "فستان ماكسي Elegant Plain Folds Maxi Dress — ستايلوي",
    "retailers": [
     {
@@ -32302,7 +32302,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-24",
+     "last_checked": "2026-12-26",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3732,
      "price_usd": 69.0,
