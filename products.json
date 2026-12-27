@@ -53645,7 +53645,7 @@
    "drop": false,
    "id": "noracora-281808822",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/08/00d7151760683f5922aea79fb465eeb4.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان Women Boho Sundress Floral Print V Neck Half Sleeve — نوراكورا",
    "retailers": [
     {
@@ -53653,7 +53653,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2055,
      "price_usd": 38.0,
@@ -53674,7 +53674,7 @@
    "drop": false,
    "id": "noracora-287447053",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-06/29/01187593d36a2a456d3ee96b3e2d743d.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان Women Floral Summer Printing Dress Crew Neck Short — نوراكورا",
    "retailers": [
     {
@@ -53682,7 +53682,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -53703,7 +53703,7 @@
    "drop": false,
    "id": "noracora-275679705",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-05/30/fc7aa51e66103cd60d1770217c0d2439.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "بلوزة V Neck Short Sleeve Floral Embroidery Regular Loose — نوراكورا",
    "retailers": [
     {
@@ -53711,7 +53711,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
@@ -53732,7 +53732,7 @@
    "drop": false,
    "id": "justfashionnow-290882272",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/06/9367e4a6c3fde58dd6406440137ff32b.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان كاجوال Women Abstract Polka Dots Half Sleeve Crew Neck — جست فاشون ناو",
    "retailers": [
     {
@@ -53740,7 +53740,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2379,
      "price_usd": 43.99,
@@ -53761,7 +53761,7 @@
    "drop": false,
    "id": "noracora-275413531",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-05/09/e7757ecb1af6bc82424f55e41fe45b2e.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "بلوزة V Neck Long Sleeve Floral Regular Loose Shirt For Women — نوراكورا",
    "retailers": [
     {
@@ -53769,7 +53769,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 34.0,
@@ -53802,7 +53802,7 @@
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3029,
      "price_usd": 56.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-floral-crew-neck-short-sleeve-comfy-vacation-maxi-dress-16323055?sku=DRC8BB1D6A80"
     }
