@@ -58018,16 +58018,16 @@
    "drop": false,
    "id": "ring-GE810FC1RSDBXNAFAMZ",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/07/1394531/1.jpg?3992",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "خاتم \"الثعبان\" الفضي الفاخر استانلس ستيل (التفاف الثعبان — جوميا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/TlyQ1FP",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
-     "old_price": 110.0,
-     "price": 55.0,
+     "last_checked": "2026-12-28",
+     "old_price": 110,
+     "price": 55,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/generic-silver-tone-stainless-steel-sculpted-serpent-snake-wrap-ring-sleek-coiled-reptile-band-with-high-mirror-finish-platinum-silver-tarnish-free-statement-ring-135493170.html"
@@ -58045,16 +58045,16 @@
    "drop": false,
    "id": "ring-GE810FC2SOOJLNAFAMZ",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/69/1131531/1.jpg?6596",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "خاتم فضة إيطالي رجالي عيار 925 بتصميم سيف علي — جوميا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/jvl0vGT",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
-     "old_price": 1000.0,
-     "price": 745.0,
+     "last_checked": "2026-12-28",
+     "old_price": 1000,
+     "price": 745,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/generic-mens-925-italian-sterling-silver-zulfiqar-sword-wrap-ring-with-black-zircon-stones-135131196.html"
@@ -58072,16 +58072,16 @@
    "drop": false,
    "id": "ring-GE810FC14HFMMNAFAMZ",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/67/998046/1.jpg?5701",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "خاتم فضة سترلينج S925 للنساء — جوميا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/YyignRt",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
-     "old_price": 1100.0,
-     "price": 769.0,
+     "last_checked": "2026-12-28",
+     "old_price": 1100,
+     "price": 769,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/generic-s925-sterling-silver-ring-for-women-64089976.html"
@@ -58099,16 +58099,16 @@
    "drop": false,
    "id": "ring-GE810FC1O61T7NAFAMZ",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/01/0592431/1.jpg?5469",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "خاتم فضة تركى عيار 925 بحجر الدم الطبيعى — جوميا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/vdVxHs2",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
-     "old_price": 1750.0,
-     "price": 1340.0,
+     "last_checked": "2026-12-28",
+     "old_price": 1750,
+     "price": 1340,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/generic-mens-turkish-925-silver-ring-featuring-authentic-natural-bloodstone-134295010.html"
@@ -58126,16 +58126,16 @@
    "drop": false,
    "id": "ring-GE810FC1URMIFNAFAMZ",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/12/1435431/1.jpg?2589",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "خاتم رجالي فضة إيطالي عيار 925 عريض بنقوش هندسية مميزة — جوميا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/vUH2l2d",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 2600,
-     "price": 1711,
+     "price": 1880,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/generic-italian-oxidized-silver-vintage-ring-for-men-textured-wide-band-134534121.html"
@@ -58144,8 +58144,8 @@
    "spec": "خاتم • جوميا",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 1,711 لـ 1,880 — استنى نزول"
   },
   {
    "category": "watches",
@@ -58153,14 +58153,15 @@
    "drop": false,
    "id": "watch-GE810FC20UIJ9NAFAMZ",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/22/3560531/1.jpg?5843",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "الكربونية السوداء غموض الأسود المطفي بهوية وأرقام عربية — جوميا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/en3Yext",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
+     "old_price": null,
      "price": 114,
      "stale": false,
      "store": "jumia",

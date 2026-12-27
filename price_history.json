@@ -28603,10 +28603,38 @@
    "lowest": 2445
   }
  ],
+ "ring-GE810FC14HFMMNAFAMZ": [
+  {
+   "date": "2026-12-28",
+   "lowest": 769
+  }
+ ],
+ "ring-GE810FC1O61T7NAFAMZ": [
+  {
+   "date": "2026-12-28",
+   "lowest": 1340
+  }
+ ],
+ "ring-GE810FC1RSDBXNAFAMZ": [
+  {
+   "date": "2026-12-28",
+   "lowest": 55
+  }
+ ],
  "ring-GE810FC1URMIFNAFAMZ": [
   {
    "date": "2026-12-23",
    "lowest": 1711
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 1880
+  }
+ ],
+ "ring-GE810FC2SOOJLNAFAMZ": [
+  {
+   "date": "2026-12-28",
+   "lowest": 745
   }
  ],
  "runfalcon-6-cloudfoam-running-shoes": [
@@ -36038,6 +36066,12 @@
   {
    "date": "2026-12-23",
    "lowest": 1145.2
+  }
+ ],
+ "watch-GE810FC20UIJ9NAFAMZ": [
+  {
+   "date": "2026-12-28",
+   "lowest": 114
   }
  ],
  "watch-GE810FC2OJYOFNAFAMZ": [
