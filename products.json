@@ -58853,14 +58853,14 @@
    "drop": false,
    "id": "samsung-galaxy-buds-3-fe-black",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/09/4220431/1.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "سماعات سامسونج جالاكسي Buds 3 FE — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/X6ZCGl1",
      "deep_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-25",
+     "in_stock": true,
+     "last_checked": "2026-12-28",
      "old_price": 7470,
      "price": 6499,
      "stale": false,
@@ -58871,7 +58871,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-buds3-fe-active-noise-cancellation-black-black/N70213175V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "price": 6332.95,
      "stale": false,
      "store": "noon",
@@ -58882,7 +58882,7 @@
    "stores_priced": 2,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "نون أرخص سعر حالي 6,332.95 جنيه وباقي 3 قطع بس، وجوميا نفدت منها النسخة دي — والسعر لسه عالي على فئة FE، استنى عرض."
+   "verdict_reason": "نون أرخص سعر حالي 6,332.95 جنيه وباقي 3 قطع بس، وجوميا 6,499 جنيه — والسعر لسه عالي على فئة FE، استنى عرض."
   },
   {
    "category": "phones",
@@ -58890,7 +58890,7 @@
    "drop": false,
    "id": "vivo-y31d-4g-8gb-256gb-gold",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/63/0074431/1.jpg?7879",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "فيفو Y31d (4G) — 8 جيجا رام + 256 جيجا — ذهبي",
    "retailers": [
     {
@@ -58900,7 +58900,7 @@
      "last_checked": "2026-12-25",
      "old_price": 20857,
      "price": 18961,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/vivo-y31d-4g-256gb8gb-gold-134470036.html"
     },
@@ -58908,8 +58908,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/vivo-y31d-dual-sim-gold-8gb-ram-256gb-4g-middle-east-version/N70305099V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
-     "price": 19133,
+     "last_checked": "2026-12-28",
+     "price": 18907,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/vivo-y31d-dual-sim-gold-8gb-ram-256gb-4g-middle-east-version/N70305099V/p/"
@@ -58919,7 +58919,7 @@
    "stores_priced": 2,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 18,961 جنيه، أرخص بـ172 جنيه عن سعر نون المرجعي وباقي قطعة واحدة بس على نون، والسعر أقل من المشطوب 20,857."
+   "verdict_reason": "نون أرخص سعر حالي 18,907 جنيه وباقي قطعة واحدة بس — السعر نزل عن آخر فحص."
   },
   {
    "category": "audio",
@@ -58927,7 +58927,7 @@
    "drop": false,
    "id": "xiaomi-redmi-buds-8-active-black",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/94/9144531/1.jpg?7436",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "سماعات شاومي ريدمي Buds 8 Active — أسود",
    "retailers": [
     {
@@ -58937,7 +58937,7 @@
      "last_checked": "2026-12-25",
      "old_price": 847,
      "price": 770,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/xiaomi-earbuds-redmi-buds-8-active-bluetooth-up-to-37-hours-m2537e1-black-135441949.html"
     },
@@ -58945,9 +58945,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-buds-8-active-black/N70371225V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 988.02,
-     "price": 823,
+     "price": 806,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-buds-8-active-black/N70371225V/p/"
@@ -58957,7 +58957,7 @@
    "stores_priced": 2,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص بـ53 جنيه من سعر نون المرجعي، وهدية رأس سنة عملية تحت الألف وباقي قطع قليلة."
+   "verdict_reason": "نون أرخص سعر حالي 806 جنيه، أقل من المشطوب 988.02 جنيه — سماعة عملية تحت الألف."
   },
   {
    "category": "watches",
@@ -58965,16 +58965,15 @@
    "drop": false,
    "id": "xiaomi-redmi-watch-5-active-matt-silver",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/07/9488431/1.jpg?8027",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "ساعة شاومي ريدمي Watch 5 Active — فضي مطفي",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/RIec8tx",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
-     "old_price": 1850,
-     "price": 1807,
+     "last_checked": "2026-12-28",
+     "price": 1850,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/redmi-watch-5-active-bhr8790gl-matt-silver-budget-friendly-smartwatch-with-2-lcd-display-fitness-tracking-and-18-days-battery-life-matte-silver-xiaomi-mpg3980732.html"
@@ -58983,8 +58982,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-watch-5-active-bhr8790gl-matt-silver-budget-friendly-smartwatch-with-2-lcd-display-fitness-tracking-and-18-days-battery-life-matte-silver/N70103816V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
-     "price": 2426.55,
+     "last_checked": "2026-12-28",
+     "price": 2188,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/redmi-watch-5-active-bhr8790gl-matt-silver-budget-friendly-smartwatch-with-2-lcd-display-fitness-tracking-and-18-days-battery-life-matte-silver/N70103816V/p/"
@@ -58994,7 +58993,7 @@
    "stores_priced": 2,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص بـ619.55 جنيه من سعر نون المرجعي على نفس الساعة بالظبط، وباقي 5 قطع بس — هدية رأس سنة بسعر ممتاز."
+   "verdict_reason": "جوميا أرخص سعر حالي 1,850 جنيه، أرخص بـ338 جنيه عن سعر نون المرجعي على نفس الساعة بالظبط — هدية رأس سنة بسعر حلو."
   },
   {
    "category": "perfumes",
@@ -59002,16 +59001,16 @@
    "drop": false,
    "id": "lattafa-oud-mood-edp-100ml",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/95/0644431/1.jpg?5956",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "عطر لطافة Oud Mood — أو دو برفيوم 100 مل",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/CEZKch8",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 1200,
-     "price": 857,
+     "price": 920,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/lattafa-oud-mood-perfume-100ml-edp-134446059.html"
@@ -59020,7 +59019,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/oud-mood-lattafa-perfume-for-men-and-women-edp-100ml/N50087451A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 1247,
      "price": 881.25,
      "stale": false,
@@ -59032,7 +59031,7 @@
    "stores_priced": 2,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 857 جنيه، أرخص بـ24.25 جنيه عن سعر نون المرجعي وأقل بكتير من المشطوب 1,200 — هدية رأس سنة فخمة بسعر حلو."
+   "verdict_reason": "نون أرخص سعر حالي 881.25 جنيه، أرخص بـ38.75 جنيه عن جوميا وأقل بكتير من المشطوب 1,247 جنيه — هدية رأس سنة فخمة بسعر حلو."
   },
   {
    "category": "home",
@@ -59040,14 +59039,14 @@
    "drop": false,
    "id": "xiaomi-smart-air-purifier-4-white",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/59/1793531/1.jpg?4670",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "منقي هواء شاومي Smart Air Purifier 4 — أبيض",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/7n4BU9C",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "price": 23589,
      "stale": false,
      "store": "jumia",
@@ -59057,7 +59056,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/smart-air-purifier-4-app-voice-control-with-oled-touch-screen-display-ac-m16-sc-white/N52786355A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "price": 23777,
      "stale": false,
      "store": "noon",

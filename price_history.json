@@ -18119,6 +18119,10 @@
   {
    "date": "2026-12-24",
    "lowest": 857
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 881.25
   }
  ],
  "lattafa-yara-edp-100ml": [
@@ -30347,6 +30351,10 @@
   {
    "date": "2026-12-23",
    "lowest": 6332.95
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 6332.95
   }
  ],
  "samsung-galaxy-buds-core": [
@@ -35901,6 +35909,10 @@
   {
    "date": "2026-12-25",
    "lowest": 18961
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 18907
   }
  ],
  "vivo-y500-4g-6gb-256gb-white": [
@@ -37231,6 +37243,10 @@
   {
    "date": "2026-12-24",
    "lowest": 770
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 806
   }
  ],
  "xiaomi-redmi-note-15-pro-5g-12gb-256gb-black": [
@@ -37547,6 +37563,10 @@
   {
    "date": "2026-12-24",
    "lowest": 1807
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 1850
   }
  ],
  "xiaomi-redmi-watch-6-active-midnight-black": [
@@ -37571,6 +37591,10 @@
  "xiaomi-smart-air-purifier-4-white": [
   {
    "date": "2026-12-24",
+   "lowest": 23589
+  },
+  {
+   "date": "2026-12-28",
    "lowest": 23589
   }
  ],
