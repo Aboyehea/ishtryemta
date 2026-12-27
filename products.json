@@ -11626,8 +11626,8 @@
    "spec": "نو فروست • عادي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 28,499 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "big",
@@ -11654,8 +11654,8 @@
    "spec": "نو فروست • عادي",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "أقل سعر متاح على نون 28,499 جنيه."
+   "verdict": "wait",
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "big",
@@ -14388,7 +14388,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 2,399 لـ 2,499 — استنى نزول"
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "audio",
@@ -14660,7 +14660,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 995 لـ 1,145.2 — استنى نزول"
+   "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
   },
   {
    "category": "watches",
@@ -46602,7 +46602,7 @@
    "drop": false,
    "id": "noracora-277489067",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-08/16/823dce4415e79603109366952329507d.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "طقم Women Geometric Hoodie Long Sleeve Comfy Casual Coat With — نوراكورا",
    "retailers": [
     {
@@ -46610,7 +46610,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3083,
      "price_usd": 57.0,
@@ -46631,7 +46631,7 @@
    "drop": false,
    "id": "justfashionnow-282307210",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/15/6525210d792d23b249aaebb1dade4799.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان كاجوال Women Floral Cap Sleeve Summer Printing Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -46639,7 +46639,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 1839,
      "price": 1622,
@@ -46661,7 +46661,7 @@
    "drop": false,
    "id": "justfashionnow-282046850",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/25/fcdb55d08c0d12dd69d6839c63c2b31f.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان كاجوال Women Floral Short Sleeve Summer Printing Dress (موديل 046850) — جست فاشون ناو",
    "retailers": [
     {
@@ -46669,7 +46669,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 33.99,
@@ -46690,7 +46690,7 @@
    "drop": false,
    "id": "justfashionnow-281415259",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-03/07/03a15e97cd966f2394c8d20eb359da81.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "طقم Women Floral Printing Two-Piece Set Daily Half Sleeve — جست فاشون ناو",
    "retailers": [
     {
@@ -46698,7 +46698,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2866,
      "price_usd": 52.99,
@@ -46719,7 +46719,7 @@
    "drop": false,
    "id": "noracora-281180082",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-02/17/05432c3b75207934d1acde7cc0aded0b.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان Women Floral Crew Neck Three Quarter Sleeve Comfy — نوراكورا",
    "retailers": [
     {
@@ -46727,7 +46727,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2380,
      "price_usd": 44.0,
@@ -46748,7 +46748,7 @@
    "drop": false,
    "id": "noracora-279685051",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-11/25/71527769516251be4d86254b9005f32b.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان Women Botanical Pattern V Neck Long Sleeve Comfy Casual — نوراكورا",
    "retailers": [
     {
@@ -46756,7 +46756,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2542,
      "price_usd": 47.0,
