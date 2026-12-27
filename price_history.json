@@ -15797,6 +15797,11 @@
    "date": "2026-12-25",
    "lowest": 1241,
    "store": "justfashionnow"
+  },
+  {
+   "date": "2026-12-27",
+   "lowest": 1241,
+   "store": "justfashionnow"
   }
  ],
  "justfashionnow-283023058": [
@@ -21207,6 +21212,20 @@
    "lowest": 2110
   }
  ],
+ "noracora-277491257": [
+  {
+   "date": "2026-12-27",
+   "lowest": 3191,
+   "store": "noracora"
+  }
+ ],
+ "noracora-277491625": [
+  {
+   "date": "2026-12-27",
+   "lowest": 3408,
+   "store": "noracora"
+  }
+ ],
  "noracora-277573321": [
   {
    "date": "2026-12-27",
@@ -21635,6 +21654,13 @@
   {
    "date": "2026-12-21",
    "lowest": 1839
+  }
+ ],
+ "noracora-286696008": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1623,
+   "store": "noracora"
   }
  ],
  "noracora-286851480": [
