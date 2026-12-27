@@ -52757,7 +52757,7 @@
    "drop": false,
    "id": "noracora-288877948",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/10/9785063e5c6688b0017da27202c6cd7a.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "قميص Shirt Collar Long Sleeve Floral Regular Micro-Elasticity — نوراكورا",
    "retailers": [
     {
@@ -52765,8 +52765,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1893,
      "price_usd": 35.0,
      "stale": false,
@@ -52786,7 +52787,7 @@
    "drop": false,
    "id": "justfashionnow-286772174",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-02/13/6bad2f7b80e36588c9b63cde7822678d.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "قميص Women 4th of July Patriotic Shirt America Flag V Neck — جست فاشون ناو",
    "retailers": [
     {
@@ -52794,8 +52795,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": 2235,
      "price": 1676,
      "price_usd": 30.99,
      "stale": false,
@@ -52827,7 +52829,7 @@
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2001,
      "price_usd": 37.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-plain-crew-neck-long-sleeve-comfy-casual-midi-dress-16390579?sku=DR7G4E213B6D"
     }
@@ -52844,7 +52846,7 @@
    "drop": false,
    "id": "justfashionnow-280907604",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-01/23/948065239a81d1cddd745ea93f5a68e3.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "بنطلون Women's Trousers Straight Pants Daily Going Out Casual — جست فاشون ناو",
    "retailers": [
     {
@@ -52852,8 +52854,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1893,
      "price_usd": 34.99,
      "stale": false,
@@ -52873,7 +52876,7 @@
    "drop": false,
    "id": "justfashionnow-284221554",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-08/25/538f7f498e7e19d8cc044863d762134b.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "بلوفر Women Floral Printing Spring/Fall Casual Long Sleeve — جست فاشون ناو",
    "retailers": [
     {
@@ -52881,8 +52884,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 2001,
      "price_usd": 36.99,
      "stale": false,
@@ -52902,7 +52906,7 @@
    "drop": false,
    "id": "noracora-277359315",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-08/07/371b4841acd22134126ec2869e093d58.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان Women Striped V Neck Long Sleeve Comfy Casual Midi Dress — نوراكورا",
    "retailers": [
     {
@@ -52910,8 +52914,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1947,
      "price_usd": 36.0,
      "stale": false,
