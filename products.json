@@ -52948,7 +52948,7 @@
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1839,
      "price_usd": 34.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-floral-crew-neck-short-sleeve-comfy-casual-buckle-maxi-dress-16337369?sku=DR6B1FBB7529"
     }
@@ -52965,7 +52965,7 @@
    "drop": false,
    "id": "justfashionnow-283022492",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/25/f1c16f50cff48a83a13a6a82cd1db0e6.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان كاجوال Women Floral Short Sleeve Summer Printing Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -52973,8 +52973,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1514,
      "price_usd": 27.99,
      "stale": false,
@@ -52994,7 +52995,7 @@
    "drop": false,
    "id": "noracora-288062190",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/30/b1cc93f11d396030f3b33a3e535c4a82.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "بلوزة Stand Collar Long Sleeve Floral Regular Loose Shirt For — نوراكورا",
    "retailers": [
     {
@@ -53002,8 +53003,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1677,
      "price_usd": 31.0,
      "stale": false,
@@ -53023,7 +53025,7 @@
    "drop": false,
    "id": "noracora-287903457",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/16/83d6550437e16ff8b60905c875b80fa1.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "قميص Shirt Collar Long Sleeve Floral Regular Loose Shirt For — نوراكورا",
    "retailers": [
     {
@@ -53031,8 +53033,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 2055,
      "price_usd": 38.0,
      "stale": false,
@@ -53052,7 +53055,7 @@
    "drop": false,
    "id": "justfashionnow-288631552",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-06/26/de713f07414cd4d944cd1d5a6ac2cb78.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان Women Floral Half Sleeve Dress Daily Vintage Maxi — جست فاشون ناو",
    "retailers": [
     {
@@ -53060,8 +53063,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 2001,
      "price_usd": 36.99,
      "stale": false,
@@ -53093,7 +53097,7 @@
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2758,
      "price_usd": 50.99,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/casual-plain-spring-fall-hoodie-no-elasticity-daily-loose-regular-nl-cardigans-for-women-15525683?sku=SW9EB2706E6D"
     }
@@ -58501,14 +58505,14 @@
    "drop": false,
    "id": "xiaomi-redmi-watch-6-active-midnight-black",
    "image": null,
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "ساعة ريدمي Watch 6 Active — أسود Midnight Black",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/nEQUfBS",
      "deep_link_todo": false,
-     "in_stock": false,
-     "last_checked": "2026-12-25",
+     "in_stock": true,
+     "last_checked": "2026-12-27",
      "old_price": 2990,
      "price": 2599,
      "stale": false,
@@ -58531,7 +58535,7 @@
    "stores_priced": 2,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 2,999 جنيه، وجوميا نفدت منها النسخة دي دلوقتي."
+   "verdict_reason": "جوميا أرخص سعر حالي 2,599 جنيه"
   },
   {
    "category": "beauty",

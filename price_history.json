@@ -15959,6 +15959,12 @@
    "store": "justfashionnow"
   }
  ],
+ "justfashionnow-283022492": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1514
+  }
+ ],
  "justfashionnow-283023058": [
   {
    "date": "2026-12-21",
@@ -16497,6 +16503,12 @@
   {
    "date": "2026-12-21",
    "lowest": 2434
+  }
+ ],
+ "justfashionnow-288631552": [
+  {
+   "date": "2026-12-27",
+   "lowest": 2001
   }
  ],
  "justfashionnow-288724364": [
@@ -21409,6 +21421,7 @@
    "lowest": 2975
   }
  ],
+ "noracora-265962681": [],
  "noracora-267591818": [
   {
    "date": "2026-12-21",
@@ -21638,6 +21651,7 @@
    "store": "noracora"
   }
  ],
+ "noracora-275925084": [],
  "noracora-275926579": [
   {
    "date": "2026-12-21",
@@ -22688,10 +22702,22 @@
    "lowest": 1677
   }
  ],
+ "noracora-287903457": [
+  {
+   "date": "2026-12-27",
+   "lowest": 2055
+  }
+ ],
  "noracora-287904229": [
   {
    "date": "2026-12-27",
    "lowest": 1460
+  }
+ ],
+ "noracora-288062190": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1677
   }
  ],
  "noracora-288073999": [
@@ -36499,6 +36525,10 @@
   {
    "date": "2026-12-25",
    "lowest": 2999
+  },
+  {
+   "date": "2026-12-27",
+   "lowest": 2599
   }
  ],
  "xiaomi-smart-air-purifier-4-white": [
