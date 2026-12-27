@@ -421,6 +421,21 @@ def sku_of(pid):
     return stem + "-" + digest
 
 
+# Google's merchant data allows at most 150 characters in the product
+# "name" field; longer catalogue names were flagged 2026-12-22
+# (invalid string length in "name"). The page itself keeps the full
+# name; only the structured-data name is cut at a word boundary.
+LD_NAME_MAX = 150
+
+
+def ld_name(name):
+    name = (name or "").strip()
+    if len(name) <= LD_NAME_MAX:
+        return name
+    cut = name[:LD_NAME_MAX].rfind(" ")
+    return name[:cut].rstrip(" —-") if cut >= 40 else name[:LD_NAME_MAX]
+
+
 def short_name(p):
     """Brand + model, without the variant tail and the connection bracket:
     «آبل آيفون 18 برو» out of «آبل آيفون 18 برو (5G) — 12 جيجا رام + ...».
@@ -1286,7 +1301,7 @@ def json_ld(products):
             skipped_no_image += 1
             continue
         item = {
-            "@type": "Product", "name": p["name"],
+            "@type": "Product", "name": ld_name(p["name"]),
             "description": p.get("spec", ""),
             "image": image,
             "sku": sku_of(p["id"]),
@@ -1364,7 +1379,7 @@ if((a.getAttribute("target")||"")==="_blank"){e.preventDefault();window.location
 <link rel="icon" type="image/svg+xml" href="/icon.svg" />
 <link rel="manifest" href="/manifest.json" />
 <meta name="theme-color" content="#0a2540" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <meta name="description" content="__DESC__" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="__CANONICAL__" />
@@ -2827,7 +2842,7 @@ if((a.getAttribute("target")||"")==="_blank"){e.preventDefault();window.location
 <link rel="icon" type="image/svg+xml" href="/icon.svg" />
 <link rel="manifest" href="/manifest.json" />
 <meta name="theme-color" content="#0a2540" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <meta name="description" content="__DESC__" />
 <meta name="keywords" content="__KEYWORDS__" />
 <meta name="robots" content="index, follow" />
@@ -3030,7 +3045,7 @@ if((a.getAttribute("target")||"")==="_blank"){e.preventDefault();window.location
 <link rel="icon" type="image/svg+xml" href="/icon.svg" />
 <link rel="manifest" href="/manifest.json" />
 <meta name="theme-color" content="#0a2540" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <meta name="description" content="__DESC__" />
 <meta name="robots" content="__ROBOTS__" />
 <link rel="canonical" href="__CANONICAL__" />
@@ -3272,7 +3287,7 @@ if((a.getAttribute("target")||"")==="_blank"){e.preventDefault();window.location
 <link rel="icon" href="/favicon.ico" sizes="48x48" />
 <link rel="icon" type="image/png" sizes="96x96" href="/icon-96.png" />
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <title>الشركاء | اشتري إمتى</title>
 <style>
 body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;background:#f4f6f9;color:#0a2540;margin:0;padding:24px}
@@ -3422,7 +3437,7 @@ if((a.getAttribute("target")||"")==="_blank"){e.preventDefault();window.location
 <link rel="icon" type="image/svg+xml" href="/icon.svg" />
 <link rel="manifest" href="/manifest.json" />
 <meta name="theme-color" content="#0a2540" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <title>حساب الشريك | اشتري إمتى</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -4218,7 +4233,7 @@ def main():
         # anonymous price. Only tracked, fresh, in-stock rows — the same rows
         # a customer may buy through. Never an unverified price.
         ld_product = {"@context": "https://schema.org", "@type": "Product",
-                      "name": p["name"], "description": p.get("spec", ""),
+                      "name": ld_name(p["name"]), "description": p.get("spec", ""),
                       "sku": sku_of(p["id"]), "url": canonical}
         brand = product_brand(p["name"], p["id"])
         if brand:
@@ -4270,7 +4285,24 @@ def main():
             # requires an Offer because the merchant has to be the seller, and it
             # accepts AggregateOffer only for product snippets. Every store keeps
             # its own price here, so nothing is dropped to satisfy the validator.
-            ld_product["offers"] = ld_offers[0] if len(ld_offers) == 1 else ld_offers
+            if len(ld_offers) == 1:
+                ld_product["offers"] = ld_offers[0]
+            else:
+                # Product snippets read the price range from an
+                # AggregateOffer (Search Console flagged the missing
+                # "highPrice" 2026-12-22); merchant listings keep the
+                # per-store Offer entries above. Both carry only prices
+                # the page itself shows.
+                prices = [o["price"] for o in ld_offers]
+                ld_product["offers"] = ld_offers + [{
+                    "@type": "AggregateOffer",
+                    "priceCurrency": "EGP",
+                    "lowPrice": min(prices),
+                    "highPrice": max(prices),
+                    "offerCount": len(ld_offers),
+                    "availability": "https://schema.org/InStock",
+                    "url": canonical,
+                }]
         ld_crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList",
                     "itemListElement": [
                         {"@type": "ListItem", "position": 1, "name": "الرئيسية",
