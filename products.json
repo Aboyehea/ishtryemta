@@ -53819,7 +53819,7 @@
    "drop": false,
    "id": "noracora-288841788",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/09/ec1cab993268e68735f4e63517aad526.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "قميص Shirt Collar Long Sleeve Floral Buckle Regular Loose — نوراكورا",
    "retailers": [
     {
@@ -53827,7 +53827,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1893,
      "price_usd": 35.0,
@@ -53848,7 +53848,7 @@
    "drop": false,
    "id": "justfashionnow-286773306",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-02/14/ca0895d599e9dacadbd6e570d612c621.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان كاجوال Women Floral Sleeveless V Neck Printing Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -53856,7 +53856,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1893,
      "price_usd": 34.99,
@@ -53877,7 +53877,7 @@
    "drop": false,
    "id": "noracora-287861160",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/20/2dc239058cfd9248cbd1d244bb11ea18.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان Women Plain Spring/Fall Dress V Neck Long Sleeve — نوراكورا",
    "retailers": [
     {
@@ -53885,7 +53885,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2542,
      "price_usd": 47.0,
@@ -53906,7 +53906,7 @@
    "drop": false,
    "id": "justfashionnow-288599865",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-05/14/726cb10c5c8b371e75f0b698e85dc3bb.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان Women Floral Half Sleeve Crew Neck Dress Daily Vintage — جست فاشون ناو",
    "retailers": [
     {
@@ -53914,10 +53914,11 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-     "price": 2271,
-     "price_usd": 41.99,
+     "old_price": 2271,
+     "price": 1752,
+     "price_usd": 32.39,
      "stale": false,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/women-floral-half-sleeve-crew-neck-dress-daily-vintage-maxi-a-line-summer-dress-17098198?sku=DR4LB2953276"
@@ -53935,7 +53936,7 @@
    "drop": false,
    "id": "noracora-280378071",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-01/08/e238e0b5358ae8b4773a94e294818afe.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "طقم Women Floral Crew Neck Long Sleeve Comfy Casual Printing — نوراكورا",
    "retailers": [
     {
@@ -53943,7 +53944,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3137,
      "price_usd": 58.0,
@@ -53964,7 +53965,7 @@
    "drop": false,
    "id": "justfashionnow-288861282",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/02/e1e812361ce1b03c138fb57eedb48129.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان Women Abstract Short Sleeve V Neck Dress Daily Vacation — جست فاشون ناو",
    "retailers": [
     {
@@ -53972,7 +53973,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1514,
      "price_usd": 27.99,
