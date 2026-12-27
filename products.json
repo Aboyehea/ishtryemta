@@ -57682,7 +57682,7 @@
    "drop": false,
    "id": "justfashionnow-289375107",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-08/06/c539e031a327316d62599e23e11d4aa3.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "تريكو نسائي Elegant Leaf Regular Fit V Neck Knit Top — جست فاشون ناو",
    "retailers": [
     {
@@ -57690,8 +57690,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1622,
      "price_usd": 29.99,
      "stale": false,
@@ -57711,7 +57712,7 @@
    "drop": false,
    "id": "noracora-279224593",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-11/01/0cac4745759e9ef7a5472d416b4ca563.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "بوت نسائي Casual Plain Zipper Block Heel Riding Boots — نوراكورا",
    "retailers": [
     {
@@ -57719,8 +57720,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1515,
      "price_usd": 28.0,
      "stale": false,
@@ -57741,14 +57743,14 @@
    "drop": false,
    "id": "bag-115608",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/80/6511531/1.jpg?1244",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "حقيبة توت بتصميم فاخر مقسمة من الداخل — جوميا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/O6PELfI",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 240,
      "price": 150,
      "stale": false,
@@ -57769,14 +57771,14 @@
    "drop": false,
    "id": "bag-054353",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/35/3450531/1.jpg?3730",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "شنطة توت باج متقسمة بتصميم مميز عملية — جوميا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/R9mutAX",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 240,
      "price": 150,
      "stale": false,
@@ -57797,16 +57799,16 @@
    "drop": false,
    "id": "bag-364964",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/46/9463431/1.jpg?5700",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "حقيبة توتي قماشية سوداء مع مقبضين باللونين الأسود والأبيض، تصميم صيفي عصري، مثالية للاستخدام اليومي. — جوميا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/3SnDaUD",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 230,
-     "price": 157,
+     "price": 178,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/generic-canvas-tote-bag-with-curvy-design-black-134364964.html"
@@ -57815,8 +57817,8 @@
    "spec": "شنطة • جوميا",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 157 لـ 178 — استنى نزول"
   },
   {
    "category": "bags",
@@ -57825,16 +57827,16 @@
    "drop": false,
    "id": "bag-364968",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/86/9463431/1.jpg?5835",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "حقيبة توتي قماشية سوداء مع مقبضين باللونين الأسود والأبيض، تصميم صيفي عصري، مثالية للاستخدام اليومي. — جوميا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/I2VtaSt",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 230,
-     "price": 172.5,
+     "price": 178,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/generic-canvas-tote-bag-with-curvy-design-beige-134364968.html"
