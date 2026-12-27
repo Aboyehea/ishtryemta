@@ -20339,6 +20339,10 @@
    "date": "2026-12-25",
    "lowest": 706.5,
    "store": "noon"
+  },
+  {
+   "date": "2026-12-27",
+   "lowest": 706.5
   }
  ],
  "noon-kids-4a5f7z": [
@@ -20369,6 +20373,10 @@
    "date": "2026-12-25",
    "lowest": 849,
    "store": "noon"
+  },
+  {
+   "date": "2026-12-27",
+   "lowest": 849
   }
  ],
  "noon-kids-f8a30z": [
@@ -35604,6 +35612,30 @@
   {
    "date": "2026-12-27",
    "lowest": 550
+  }
+ ],
+ "noon-kids-82c34z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 599
+  }
+ ],
+ "noon-kids-9fbabz": [
+  {
+   "date": "2026-12-27",
+   "lowest": 727
+  }
+ ],
+ "noon-kids-09b26z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 750
+  }
+ ],
+ "noon-kids-efdd3z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 799
   }
  ]
 }
