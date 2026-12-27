@@ -51362,7 +51362,7 @@
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1623,
      "price_usd": 30.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-plain-summer-party-breathable-block-heel-pu-pins-style-pu-rubber-strappy-sandals-14964141?sku=ST2J4A70C43D"
     }
@@ -51391,7 +51391,7 @@
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1677,
      "price_usd": 31.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/plain-autumn-west-style-vacation-round-toe-best-sell-faux-suede-pu-sandals-boots-western-boots-for-women-15137610?sku=WE3GFE08E364"
     }
@@ -51408,7 +51408,7 @@
    "drop": false,
    "id": "noracora-282713663",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/07/0fb82190e59bdb9bc7a94b9fe499e716.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "صندل Vintage Plain Slip On Low Heel Slide Sandals — نوراكورا",
    "retailers": [
     {
@@ -51416,8 +51416,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1244,
      "price_usd": 23.0,
      "stale": false,
@@ -51437,7 +51438,7 @@
    "drop": false,
    "id": "noracora-134977269",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2021-07-24/ca562e6c68a7ad7dec5e5d9263474fc2.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "صندل Women Casual Low Heel Open Toe Casual Sliver Sandals — نوراكورا",
    "retailers": [
     {
@@ -51445,8 +51446,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1623,
      "price_usd": 30.0,
      "stale": false,
@@ -51466,7 +51468,7 @@
    "drop": false,
    "id": "noracora-287831161",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/20/167fdef40c5422adf244eaa68352f1af.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "صندل Vintage Color Block Breathable Hook And Loop Flat Heel — نوراكورا",
    "retailers": [
     {
@@ -51474,8 +51476,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1893,
      "price_usd": 35.0,
      "stale": false,
@@ -51495,7 +51498,7 @@
    "drop": false,
    "id": "noracora-282095744",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/16/fcdf9003826dfdbe98ed1ac56579d1ca.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "صندل Vintage Plain Hook And Loop Low Heel Thong Sandals — نوراكورا",
    "retailers": [
     {
@@ -51503,8 +51506,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1623,
      "price_usd": 30.0,
      "stale": false,
