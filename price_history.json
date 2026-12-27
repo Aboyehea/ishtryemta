@@ -20173,6 +20173,10 @@
   {
    "date": "2026-12-25",
    "lowest": 1099
+  },
+  {
+   "date": "2026-12-27",
+   "lowest": 1099
   }
  ],
  "noon-kids-467b2z": [
@@ -35282,6 +35286,36 @@
    "date": "2026-12-27",
    "lowest": 799,
    "store": "noon"
+  }
+ ],
+ "noon-elec-db1b1z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 850
+  }
+ ],
+ "noon-elec-56888a": [
+  {
+   "date": "2026-12-27",
+   "lowest": 999
+  }
+ ],
+ "noon-elec-b0978z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1399
+  }
+ ],
+ "noon-elec-f0c1fz": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1725
+  }
+ ],
+ "noon-elec-62101a": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1999
   }
  ]
 }
