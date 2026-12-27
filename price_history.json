@@ -15528,6 +15528,12 @@
    "lowest": 1839
   }
  ],
+ "justfashionnow-280919479": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1839
+  }
+ ],
  "justfashionnow-281323002": [
   {
    "date": "2026-12-21",
@@ -15888,6 +15894,12 @@
    "lowest": 2001
   }
  ],
+ "justfashionnow-284603849": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1622
+  }
+ ],
  "justfashionnow-285761245": [
   {
    "date": "2026-12-21",
@@ -15931,6 +15943,12 @@
  "justfashionnow-285931067": [
   {
    "date": "2026-12-21",
+   "lowest": 1947
+  }
+ ],
+ "justfashionnow-285931202": [
+  {
+   "date": "2026-12-27",
    "lowest": 1947
   }
  ],
@@ -16015,6 +16033,12 @@
   {
    "date": "2026-12-21",
    "lowest": 2109
+  }
+ ],
+ "justfashionnow-287437754": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1730
   }
  ],
  "justfashionnow-287550749": [
@@ -20334,6 +20358,42 @@
    "store": "noon"
   }
  ],
+ "noon-kids-09b26z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 750
+  }
+ ],
+ "noon-kids-09b95z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 844
+  }
+ ],
+ "noon-kids-12f12z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 546
+  }
+ ],
+ "noon-kids-15902z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 811
+  }
+ ],
+ "noon-kids-36b12z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 812
+  }
+ ],
+ "noon-kids-3e827z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 430
+  }
+ ],
  "noon-kids-467b2z": [
   {
    "date": "2026-12-25",
@@ -20343,6 +20403,12 @@
   {
    "date": "2026-12-27",
    "lowest": 706.5
+  }
+ ],
+ "noon-kids-476fcz": [
+  {
+   "date": "2026-12-27",
+   "lowest": 499
   }
  ],
  "noon-kids-4a5f7z": [
@@ -20357,10 +20423,64 @@
    "lowest": 337
   }
  ],
+ "noon-kids-76661z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 550
+  }
+ ],
+ "noon-kids-82579z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 502.2
+  }
+ ],
  "noon-kids-82a20z": [
   {
    "date": "2026-12-27",
    "lowest": 179.1
+  }
+ ],
+ "noon-kids-82c34z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 599
+  }
+ ],
+ "noon-kids-989b5z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 866
+  }
+ ],
+ "noon-kids-9fbabz": [
+  {
+   "date": "2026-12-27",
+   "lowest": 727
+  }
+ ],
+ "noon-kids-a2ff1z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 872
+  }
+ ],
+ "noon-kids-a7ba3z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 812
+  }
+ ],
+ "noon-kids-b1074z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 499
+  }
+ ],
+ "noon-kids-c9393z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 855
   }
  ],
  "noon-kids-e171bz": [
@@ -20377,6 +20497,18 @@
   {
    "date": "2026-12-27",
    "lowest": 849
+  }
+ ],
+ "noon-kids-eb005z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 812
+  }
+ ],
+ "noon-kids-efdd3z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 799
   }
  ],
  "noon-kids-f8a30z": [
@@ -20628,6 +20760,12 @@
    "lowest": 38245.36
   }
  ],
+ "noon-tab-80719v": [
+  {
+   "date": "2026-12-27",
+   "lowest": 16500
+  }
+ ],
  "noon-tv-31022v": [
   {
    "date": "2026-12-25",
@@ -20647,6 +20785,19 @@
   {
    "date": "2026-12-27",
    "lowest": 18679
+  }
+ ],
+ "noon-tv-80984v": [
+  {
+   "date": "2026-12-27",
+   "lowest": 32895
+  }
+ ],
+ "noon-tv-80985v": [],
+ "noon-tv-80994v": [
+  {
+   "date": "2026-12-27",
+   "lowest": 28999
   }
  ],
  "noon-tv-81000v": [
@@ -35600,132 +35751,6 @@
   {
    "date": "2026-12-15",
    "lowest": 17549
-  }
- ],
- "noon-kids-3e827z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 430
-  }
- ],
- "noon-kids-476fcz": [
-  {
-   "date": "2026-12-27",
-   "lowest": 499
-  }
- ],
- "noon-kids-b1074z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 499
-  }
- ],
- "noon-kids-82579z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 502.2
-  }
- ],
- "noon-kids-12f12z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 546
-  }
- ],
- "noon-kids-76661z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 550
-  }
- ],
- "noon-kids-82c34z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 599
-  }
- ],
- "noon-kids-9fbabz": [
-  {
-   "date": "2026-12-27",
-   "lowest": 727
-  }
- ],
- "noon-kids-09b26z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 750
-  }
- ],
- "noon-kids-efdd3z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 799
-  }
- ],
- "noon-kids-15902z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 811
-  }
- ],
- "noon-kids-eb005z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 812
-  }
- ],
- "noon-kids-a7ba3z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 812
-  }
- ],
- "noon-kids-36b12z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 812
-  }
- ],
- "noon-kids-09b95z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 844
-  }
- ],
- "noon-kids-c9393z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 855
-  }
- ],
- "noon-kids-989b5z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 866
-  }
- ],
- "noon-kids-a2ff1z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 872
-  }
- ],
- "noon-tab-80719v": [
-  {
-   "date": "2026-12-27",
-   "lowest": 16500
-  }
- ],
- "noon-tv-80994v": [
-  {
-   "date": "2026-12-27",
-   "lowest": 28999
-  }
- ],
- "noon-tv-80984v": [
-  {
-   "date": "2026-12-27",
-   "lowest": 32895
   }
  ]
 }

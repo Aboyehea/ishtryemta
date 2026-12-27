@@ -45545,17 +45545,17 @@
   {
    "category": "screens",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "noon-tv-81000v",
    "image": "https://f.nooncdn.com/p/pzsku/Z2F4ECE5742072E1FA316Z/45/_/1782393432/3d8d18bf-aa1f-460e-95bc-3d1ccec0536f.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "شاشة سامسونج 55 بوصة The Frame 4K سمارت — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/samsung-55-inch-the-frame-tv-ls03he-4k-qled-glare-free-hdr-10-motion-xcelerator-144hz-art-mode-modern-frame-design-with-built-in-solution-smart-tv-qa55ls03he-2026-international-version-qa55ls03he-black/N70381000V/p/?o=bc1b2eb7cbd44d2c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "old_price": 47999,
      "price": 34999,
      "stale": false,
@@ -45601,7 +45601,7 @@
    "drop": false,
    "id": "justfashionnow-284603849",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/17/4c77486d3db547e644398617da2a53dc.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان كاجوال Women Floral Long Sleeve Spring/Fall Dress Crew — جست فاشون ناو",
    "retailers": [
     {
@@ -45609,8 +45609,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1622,
      "price_usd": 29.99,
      "stale": false,
@@ -45630,7 +45631,7 @@
    "drop": false,
    "id": "justfashionnow-287437754",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-06/29/01187593d36a2a456d3ee96b3e2d743d.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان كاجوال Women Floral Short Sleeve Crew Neck Printing — جست فاشون ناو",
    "retailers": [
     {
@@ -45638,8 +45639,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1730,
      "price_usd": 31.99,
      "stale": false,
@@ -45659,7 +45661,7 @@
    "drop": false,
    "id": "justfashionnow-285931202",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-12/12/798356a909c56a235a28a778d5ad0fdf.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان كاجوال Women Floral Long Sleeve Spring/Fall Printing — جست فاشون ناو",
    "retailers": [
     {
@@ -45667,8 +45669,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1947,
      "price_usd": 35.99,
      "stale": false,
@@ -45688,7 +45691,7 @@
    "drop": false,
    "id": "justfashionnow-280919479",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-01/24/7f8f181901fa33f865564afb670ba549.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان كاجوال Women's Short Sleeve Summer Floral Printing — جست فاشون ناو",
    "retailers": [
     {
@@ -45696,8 +45699,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1839,
      "price_usd": 33.99,
      "stale": false,
