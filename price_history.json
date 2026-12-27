@@ -35255,5 +35255,33 @@
    "lowest": 450,
    "store": "noon"
   }
+ ],
+ "noon-elec-18f9dz": [
+  {
+   "date": "2026-12-27",
+   "lowest": 450,
+   "store": "noon"
+  }
+ ],
+ "noon-elec-f56b9z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 555,
+   "store": "noon"
+  }
+ ],
+ "noon-elec-63628z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 599,
+   "store": "noon"
+  }
+ ],
+ "noon-elec-9da3fz": [
+  {
+   "date": "2026-12-27",
+   "lowest": 799,
+   "store": "noon"
+  }
  ]
 }
