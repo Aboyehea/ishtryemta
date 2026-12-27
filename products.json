@@ -53304,7 +53304,7 @@
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1947,
      "price_usd": 35.99,
-     "stale": false,
+     "stale": true,
      "store": "justfashionnow",
      "url": "https://www.justfashionnow.com/products/women-floral-summer-casual-v-neck-natural-lightweight-daily-standard-loose-dresses-15401382?sku=DR59A0552254"
     }
@@ -53321,7 +53321,7 @@
    "drop": false,
    "id": "justfashionnow-281341185",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-02/28/a3102204169daaab6c7ad4d19c7bcb59.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان كاجوال Women Ditsy Floral Short Sleeve Summer Printing — جست فاشون ناو",
    "retailers": [
     {
@@ -53329,8 +53329,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1839,
      "price_usd": 33.99,
      "stale": false,
@@ -53350,7 +53351,7 @@
    "drop": false,
    "id": "justfashionnow-280768293",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-01/15/977fb3b2b7e4059306d56877649c24e4.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "طقم Women's Printing Floral Daily Going Out Two Piece Set — جست فاشون ناو",
    "retailers": [
     {
@@ -53358,7 +53359,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 2974,
      "price": 2704,
@@ -53380,7 +53381,7 @@
    "drop": false,
    "id": "noracora-275804863",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2022-05-09/ac0db22a0212591f17294996670fefce.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان ماكسي Women Floral Vacation V Neck Short Sleeve Comfy — نوراكورا",
    "retailers": [
     {
@@ -53388,7 +53389,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "old_price": 1947,
      "price": 1731,
@@ -53410,7 +53411,7 @@
    "drop": false,
    "id": "justfashionnow-289084048",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/22/2f748bd6d82f74780793a15a9253bc5f.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان Women Floral Short Sleeve Crew Neck Dress Daily Casual — جست فاشون ناو",
    "retailers": [
     {
@@ -53418,8 +53419,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1676,
      "price_usd": 30.99,
      "stale": false,
@@ -53439,7 +53441,7 @@
    "drop": false,
    "id": "noracora-283581955",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-07/24/6b7c41e1e85aa228131e533602cd9bd8.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان Women Geometric Spring/Fall Dress Shirt Collar Long — نوراكورا",
    "retailers": [
     {
@@ -53447,8 +53449,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 2055,
      "price_usd": 38.0,
      "stale": false,

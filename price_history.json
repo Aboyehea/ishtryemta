@@ -15430,6 +15430,7 @@
    "lowest": 2055
   }
  ],
+ "justfashionnow-264815749": [],
  "justfashionnow-265190337": [
   {
    "date": "2026-12-21",
@@ -15533,6 +15534,10 @@
    "date": "2026-12-25",
    "lowest": 2704,
    "store": "justfashionnow"
+  },
+  {
+   "date": "2026-12-27",
+   "lowest": 2704
   }
  ],
  "justfashionnow-280788275": [
@@ -15622,6 +15627,12 @@
    "date": "2026-12-27",
    "lowest": 2325,
    "store": "justfashionnow"
+  }
+ ],
+ "justfashionnow-281341185": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1839
   }
  ],
  "justfashionnow-281347073": [
@@ -16598,6 +16609,12 @@
   {
    "date": "2026-12-21",
    "lowest": 2109
+  }
+ ],
+ "justfashionnow-289084048": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1676
   }
  ],
  "justfashionnow-289106384": [
@@ -21669,6 +21686,10 @@
    "date": "2026-12-25",
    "lowest": 1731,
    "store": "noracora"
+  },
+  {
+   "date": "2026-12-27",
+   "lowest": 1731
   }
  ],
  "noracora-275925084": [],
@@ -22340,6 +22361,12 @@
   {
    "date": "2026-12-21",
    "lowest": 1460
+  }
+ ],
+ "noracora-283581955": [
+  {
+   "date": "2026-12-27",
+   "lowest": 2055
   }
  ],
  "noracora-283836833": [
