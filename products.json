@@ -53471,7 +53471,7 @@
    "drop": false,
    "id": "noracora-276028747",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-06/21/5b445824cfe9b7d8bc893780f7381015.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان ميدي Women Striped Shirt Collar Short Sleeve Comfy — نوراكورا",
    "retailers": [
     {
@@ -53479,7 +53479,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1731,
      "price_usd": 32.0,
@@ -53500,7 +53500,7 @@
    "drop": false,
    "id": "noracora-285100153",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-10/21/55c958020d6149d392abd904ede2344d.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "قميص Shirt Collar Regular Sleeve Long Sleeve Floral Buckle — نوراكورا",
    "retailers": [
     {
@@ -53508,7 +53508,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1893,
      "price_usd": 35.0,
@@ -53529,7 +53529,7 @@
    "drop": false,
    "id": "noracora-281376446",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-03/04/3b830c66bd2c21f32855d49aef008414.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "طقم Women's Floral Printing Two-Piece Set Daily Long Sleeve — نوراكورا",
    "retailers": [
     {
@@ -53537,7 +53537,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2380,
      "price_usd": 44.0,
@@ -53558,7 +53558,7 @@
    "drop": false,
    "id": "justfashionnow-288837773",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/03/103ab698782eec38a432a56d5a8b716d.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان Women Floral Half Sleeve Crew Neck Dress Daily Vintage — جست فاشون ناو",
    "retailers": [
     {
@@ -53566,7 +53566,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2109,
      "price_usd": 38.99,
@@ -53587,7 +53587,7 @@
    "drop": false,
    "id": "justfashionnow-281366882",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-03/03/a4f19f5aaf0912bdbad30790eff9a9b3.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان كاجوال Women's Floral Short Sleeve Summer Printing — جست فاشون ناو",
    "retailers": [
     {
@@ -53595,7 +53595,7 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1947,
      "price_usd": 35.99,
@@ -53628,7 +53628,7 @@
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 3083,
      "price_usd": 57.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/casual-floral-autumn-natural-lightweight-loose-long-t-shirt-dress-a-line-dresses-for-women-14019456?sku=DRC8B39D0C27"
     }
