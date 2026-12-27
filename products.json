@@ -45225,14 +45225,14 @@
    "drop": false,
    "id": "noon-kids-989b5z",
    "image": "https://f.nooncdn.com/p/pzsku/Z2E6261CA1DD0CDB989B5Z/45/_/1791185754/be7930e8-c065-47d7-a783-7d4d88bec7f9.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "ترنج أولادي خامة ميلتون شتوي مقفول من الأمام ومزود بغطاء للرأس — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/boys-winter-tracksuit-in-melton-fabric-featuring-a-hooded-design/Z2E6261CA1DD0CDB989B5Z/p/?o=b259830dea5e3f3b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "old_price": 1800,
      "price": 866,
      "stale": false,
@@ -45252,14 +45252,14 @@
    "drop": false,
    "id": "noon-kids-a2ff1z",
    "image": "https://f.nooncdn.com/p/pzsku/Z7E20BCE314F58E0A2FF1Z/45/_/1791184378/9a9292e3-cbda-40fe-ad43-86b9cc877aa7.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "ترنج بناتي خامة ميلتون شتوي ومزود بقصات علي الأكمام — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/girls-tracksuit-made-of-winter-weight-melton-fabric-featuring-cut-and-sew-detailing-on-the-sleeves/Z7E20BCE314F58E0A2FF1Z/p/?o=d81b0d18f050443c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "old_price": 1600,
      "price": 872,
      "stale": false,
@@ -45276,18 +45276,19 @@
   {
    "category": "laptops",
    "compare": false,
-   "drop": false,
+   "drop": true,
    "id": "noon-tab-43991v",
    "image": "https://f.nooncdn.com/p/pzsku/ZCE1544E5CB5120D651E9Z/45/_/1772091210/dd96e32b-7b94-4de3-b5f4-388152526cb2.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "تابلت سامسونج جالاكسي تاب A11 بلس 5G رمادي 6 جيجابايت رام 128 جيجابايت - نسخة الشرق الأوسط — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/galaxy-tab-a11-plus-5g-gray-6gb-ram-128gb-middle-east-version/N70243991V/p/?o=d3582a9f8193c23c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
-     "price": 16500,
+     "last_checked": "2026-12-27",
+     "old_price": null,
+     "price": 16000,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/galaxy-tab-a11-plus-5g-gray-6gb-ram-128gb-middle-east-version/N70243991V/p/?o=d3582a9f8193c23c"
@@ -45296,25 +45297,25 @@
    "spec": "6 جيجا رام • 128 جيجا تخزين • 5G",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 16,000 لـ 16,500 جنيه على نون — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 16,500 لـ 16,000 — وفّرت 500 جنيه"
   },
   {
    "category": "laptops",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "noon-tab-14286v",
    "image": "https://f.nooncdn.com/p/pzsku/Z1498A0ABEF8F35E119ACZ/45/_/1772091192/24574d24-f747-448e-9008-76253b28c36d.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "تابلت سامسونج جالاكسي تاب A11 4G رمادي 4GB RAM 64GB - نسخة الشرق الأوسط — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/galaxy-tab-a11-4g-gray-4gb-ram-64gb-middle-east-version/N70214286V/p/?o=a311de56b43c37cf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-25",
+     "in_stock": false,
+     "last_checked": "2026-12-27",
      "price": 9125,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/galaxy-tab-a11-4g-gray-4gb-ram-64gb-middle-east-version/N70214286V/p/?o=a311de56b43c37cf"
     }
@@ -45322,8 +45323,8 @@
    "spec": "4 جيجا رام • 64 جيجا تخزين • 4G",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": "buy",
-   "verdict_reason": "نزل من 9,160 لـ 9,125 جنيه على نون — وفّرت 35 جنيه"
+   "verdict": null,
+   "verdict_reason": "المنتج نفد من نون حاليًا، وآخر سعر ظهر 9,125 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "laptops",
@@ -45331,14 +45332,15 @@
    "drop": false,
    "id": "noon-tab-14281v",
    "image": "https://f.nooncdn.com/p/pzsku/ZDA8701836B71454FCBB5Z/45/_/1772091027/3a33f070-aebb-414f-b70b-1de8a33e85a7.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "تابلت سامسونج جالاكسي تاب A11 4G فضي 4GB RAM 64GB - نسخة الشرق الأوسط — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/galaxy-tab-a11-4g-silver-4gb-ram-64gb-middle-east-version/N70214281V/p/?o=e516e03a91a9067a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
+     "old_price": null,
      "price": 9266.3,
      "stale": false,
      "store": "noon",
@@ -45357,15 +45359,16 @@
    "drop": false,
    "id": "noon-tab-43995v",
    "image": "https://f.nooncdn.com/p/pzsku/Z249D0E38CA553E44935EZ/45/_/1772091400/338b8b8e-8dbc-4515-8a3d-d4ee15bb7159.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "تابلت سامسونج جالاكسي تاب A11 بلس واي فاي رمادي 6 جيجابايت رام 128 جيجابايت - نسخة الشرق الأوسط — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/galaxy-tab-a11-plus-wifi-gray-6gb-ram-128gb-middle-east-version/N70243995V/p/?o=f4529c8dcf0fd32e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
-     "price": 16800,
+     "last_checked": "2026-12-27",
+     "old_price": null,
+     "price": 17499.95,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/galaxy-tab-a11-plus-wifi-gray-6gb-ram-128gb-middle-east-version/N70243995V/p/?o=f4529c8dcf0fd32e"
@@ -45375,7 +45378,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "السعر طلع من 14,900 لـ 16,800 جنيه على نون — استنى نزول"
+   "verdict_reason": "السعر طلع من 14,900 لـ 17,499.95 جنيه على نون — استنى نزول"
   },
   {
    "category": "laptops",
