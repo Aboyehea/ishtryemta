@@ -20169,6 +20169,13 @@
    "lowest": 549
   }
  ],
+ "noon-bed-02a2dz": [
+  {
+   "date": "2026-12-27",
+   "lowest": 450,
+   "store": "noon"
+  }
+ ],
  "noon-elec-01946a": [
   {
    "date": "2026-12-25",
@@ -20177,6 +20184,82 @@
   {
    "date": "2026-12-27",
    "lowest": 1099
+  }
+ ],
+ "noon-elec-18f9dz": [
+  {
+   "date": "2026-12-27",
+   "lowest": 450,
+   "store": "noon"
+  }
+ ],
+ "noon-elec-23e96z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 4750
+  }
+ ],
+ "noon-elec-26775v": [
+  {
+   "date": "2026-12-27",
+   "lowest": 2800
+  }
+ ],
+ "noon-elec-56888a": [
+  {
+   "date": "2026-12-27",
+   "lowest": 999
+  }
+ ],
+ "noon-elec-62101a": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1999
+  }
+ ],
+ "noon-elec-63628z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 599,
+   "store": "noon"
+  }
+ ],
+ "noon-elec-67753z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 6559
+  }
+ ],
+ "noon-elec-9da3fz": [
+  {
+   "date": "2026-12-27",
+   "lowest": 799,
+   "store": "noon"
+  }
+ ],
+ "noon-elec-b0978z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1399
+  }
+ ],
+ "noon-elec-db1b1z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 850
+  }
+ ],
+ "noon-elec-f0c1fz": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1725
+  }
+ ],
+ "noon-elec-f56b9z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 555,
+   "store": "noon"
   }
  ],
  "noon-kids-467b2z": [
@@ -20198,11 +20281,24 @@
    "store": "noon"
   }
  ],
+ "noon-men-2daa5z": [],
+ "noon-men-5320cz": [
+  {
+   "date": "2026-12-27",
+   "lowest": 286
+  }
+ ],
  "noon-men-b956dz": [
   {
    "date": "2026-12-22",
    "lowest": 1999,
    "store": "noon"
+  }
+ ],
+ "noon-men-ed133z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 150
   }
  ],
  "noon-men-fbbb8z": [
@@ -20222,6 +20318,44 @@
    "date": "2026-12-27",
    "lowest": 11400,
    "store": "noon"
+  }
+ ],
+ "noon-oil-22568v": [
+  {
+   "date": "2026-12-27",
+   "lowest": 9250
+  }
+ ],
+ "noon-oil-30011a": [
+  {
+   "date": "2026-12-27",
+   "lowest": 10873,
+   "store": "noon"
+  }
+ ],
+ "noon-oil-56844v": [
+  {
+   "date": "2026-12-27",
+   "lowest": 9799
+  }
+ ],
+ "noon-oil-8bab9z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 3999
+  }
+ ],
+ "noon-oil-95308v": [
+  {
+   "date": "2026-12-27",
+   "lowest": 12800,
+   "store": "noon"
+  }
+ ],
+ "noon-oil-c71f9z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 4150
   }
  ],
  "noon-tab-14281v": [
@@ -35213,109 +35347,6 @@
   {
    "date": "2026-12-15",
    "lowest": 17549
-  }
- ],
- "noon-oil-8bab9z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 3999
-  }
- ],
- "noon-oil-c71f9z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 4150
-  }
- ],
- "noon-oil-22568v": [
-  {
-   "date": "2026-12-27",
-   "lowest": 9250
-  }
- ],
- "noon-oil-56844v": [
-  {
-   "date": "2026-12-27",
-   "lowest": 9799
-  }
- ],
- "noon-oil-30011a": [
-  {
-   "date": "2026-12-27",
-   "lowest": 10873,
-   "store": "noon"
-  }
- ],
- "noon-oil-95308v": [
-  {
-   "date": "2026-12-27",
-   "lowest": 12800,
-   "store": "noon"
-  }
- ],
- "noon-bed-02a2dz": [
-  {
-   "date": "2026-12-27",
-   "lowest": 450,
-   "store": "noon"
-  }
- ],
- "noon-elec-18f9dz": [
-  {
-   "date": "2026-12-27",
-   "lowest": 450,
-   "store": "noon"
-  }
- ],
- "noon-elec-f56b9z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 555,
-   "store": "noon"
-  }
- ],
- "noon-elec-63628z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 599,
-   "store": "noon"
-  }
- ],
- "noon-elec-9da3fz": [
-  {
-   "date": "2026-12-27",
-   "lowest": 799,
-   "store": "noon"
-  }
- ],
- "noon-elec-db1b1z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 850
-  }
- ],
- "noon-elec-56888a": [
-  {
-   "date": "2026-12-27",
-   "lowest": 999
-  }
- ],
- "noon-elec-b0978z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 1399
-  }
- ],
- "noon-elec-f0c1fz": [
-  {
-   "date": "2026-12-27",
-   "lowest": 1725
-  }
- ],
- "noon-elec-62101a": [
-  {
-   "date": "2026-12-27",
-   "lowest": 1999
   }
  ]
 }
