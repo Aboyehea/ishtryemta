@@ -58180,16 +58180,16 @@
    "drop": false,
    "id": "watch-GE810FC2OJYOFNAFAMZ",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/62/1745431/1.jpg?8108",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "ساعة رجالية من ألياف الكربون بتصميم عصري متين، خفيفة — جوميا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/jae4MKE",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 999,
-     "price": 510,
+     "price": 550,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/generic-mens-carbon-watch-with-a-modern-armored-design-featherweight-sporty-shock-resistant-134547126.html"
@@ -58198,8 +58198,8 @@
    "spec": "ساعة • جوميا",
    "stores_priced": 1,
    "stores_tracked": 1,
-   "verdict": null,
-   "verdict_reason": ""
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 510 لـ 550 — استنى نزول"
   },
   {
    "category": "phones",
@@ -58207,16 +58207,16 @@
    "drop": false,
    "id": "xiaomi-redmi-a7-pro-4g-4gb-128gb-mist-blue",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/14/7881531/1.jpg?0640",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "شاومي ريدمي A7 برو (4G) — 4/128 — أزرق ضبابي Mist Blue",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/Mxf0Nbo",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 11395.2,
-     "price": 9496,
+     "price": 9685.92,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-a7-pro-dual-sim-4g-4gb-128gb-mist-blue-135188741.html?seller_product=1"
@@ -58225,7 +58225,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-a7-pro-dual-sim-mist-blue-4gb-ram-128gb-4g-middle-east-version/N70371743V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
+     "old_price": null,
      "price": 9299,
      "stale": false,
      "store": "noon",
@@ -58236,7 +58237,7 @@
    "stores_priced": 2,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص بـ197 جنيه وباقي قطعتين بس، والسعرين متقاربين فمفيش مؤشر نزول قريب."
+   "verdict_reason": "نون أرخص سعر حالي 9,299 جنيه وباقي قطعة واحدة بس."
   },
   {
    "category": "phones",
@@ -58244,16 +58245,16 @@
    "drop": false,
    "id": "oppo-reno-16f-5g-8gb-256gb-twilight-violet",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/29/9007693/1.jpg?5623",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "أوبو رينو 16f (5G) — 8/256 — بنفسجي Twilight Violet",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/5unIJeh",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 34782,
-     "price": 28985,
+     "price": 29564.7,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/reno-16f-dual-sim-5g-8gb-256gb-twilight-violet-oppo-mpg3970092.html"
@@ -58262,9 +58263,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-twilight-violet-8gb-ram-256gb-middle-east-version/N70405059V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
-     "old_price": 32000,
-     "price": 29299,
+     "last_checked": "2026-12-28",
+     "old_price": null,
+     "price": 29500,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/reno-16f-ai-phone-dual-sim-5g-twilight-violet-8gb-ram-256gb-middle-east-version/N70405059V/p/"
@@ -58274,7 +58275,7 @@
    "stores_priced": 2,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 28,985 جنيه، أرخص بـ314 جنيه عن نون وباقي قطعة واحدة على نون."
+   "verdict_reason": "نون أرخص سعر حالي 29,500 جنيه وباقي 5 قطع بس."
   },
   {
    "category": "phones",
@@ -58282,14 +58283,14 @@
    "drop": false,
    "id": "samsung-galaxy-a27-5g-6gb-128gb-blue",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/91/142531/1.jpg?5959",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "سامسونج جالاكسي A27 (5G) — 6/128 — أزرق Blue",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/LT2MC0r",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 19358.4,
      "price": 16300,
      "stale": false,
@@ -58300,7 +58301,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a27-dual-sim-5g-blue-6gb-ram-128gb-middle-east-version/N70379500V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
+     "old_price": null,
      "price": 17100,
      "stale": false,
      "store": "noon",
@@ -58316,19 +58318,19 @@
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "samsung-galaxy-a08-4g-4gb-64gb-dark-blue",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/23/1014531/1.jpg?0628",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "سامسونج جالاكسي A08 (4G) — 4/64 — أزرق غامق Dark Blue",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/YViX7U3",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 11395.2,
-     "price": 9496,
+     "price": 9685.92,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/samsung-galaxy-a08-dual-sim-4g-4gb-64gb-dark-blue-135410132.html?seller_product=1"
@@ -58337,7 +58339,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a08-dual-sim-dark-blue-4gb-ram-64gb-4g-middle-east-version/N70438829V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 10799,
      "price": 9320,
      "stale": false,
@@ -58349,24 +58351,24 @@
    "stores_priced": 2,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "نزل من 9,440 لـ 9,320 — وفّرت 120 جنيه، ونون أرخص بـ176 جنيه عن جوميا وباقي 5 قطع بس."
+   "verdict_reason": "نون أرخص سعر حالي 9,320 جنيه وباقي 3 قطع بس."
   },
   {
    "category": "phones",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "oppo-a6-4g-8gb-256gb-sapphire-blue",
    "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/72/3421531/1.jpg?8103",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "أوبو A6 (4G) — 8/256 — أزرق ياقوتي Sapphire Blue",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/9hBPCfF",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
-     "old_price": 21238.8,
-     "price": 17699,
+     "last_checked": "2026-12-28",
+     "old_price": 17999,
+     "price": 17550,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/a6-dual-sim-4g-8gb-256gb-sapphire-blue-oppo-mpg3968949.html"
@@ -58375,8 +58377,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/a6-dual-sim-sapphire-blue-8gb-ram-256gb-4g-middle-east-version/N70289979V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
-     "price": 18099,
+     "last_checked": "2026-12-28",
+     "old_price": 18999,
+     "price": 17450,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/a6-dual-sim-sapphire-blue-8gb-ram-256gb-4g-middle-east-version/N70289979V/p/"
@@ -58386,7 +58389,7 @@
    "stores_priced": 2,
    "stores_tracked": 1,
    "verdict": "buy",
-   "verdict_reason": "جوميا أرخص سعر حالي 17,699 جنيه، أرخص بـ400 جنيه عن نون وباقي قطعتين على نون."
+   "verdict_reason": "نزل من 17,699 لـ 17,450 — وفّرت 249 جنيه"
   },
   {
    "category": "phones",
