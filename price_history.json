@@ -29461,6 +29461,10 @@
   {
    "date": "2026-12-25",
    "lowest": 14050
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 14050
   }
  ],
  "samsung-galaxy-a07s-4g-4gb-64gb-black": [
@@ -30282,6 +30286,10 @@
  "samsung-galaxy-a57-5g-12gb-256gb-awesome-icyblue": [
   {
    "date": "2026-12-23",
+   "lowest": 34200
+  },
+  {
+   "date": "2026-12-28",
    "lowest": 34200
   }
  ],
@@ -32124,6 +32132,10 @@
   },
   {
    "date": "2026-12-25",
+   "lowest": 498
+  },
+  {
+   "date": "2026-12-28",
    "lowest": 498
   }
  ],
@@ -36929,6 +36941,10 @@
   {
    "date": "2026-12-23",
    "lowest": 12770
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 12770
   }
  ],
  "xiaomi-poco-c95-pro-4g-8gb-256gb-blue": [
@@ -36955,6 +36971,10 @@
   {
    "date": "2026-12-23",
    "lowest": 15939
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 15874.2
   }
  ],
  "xiaomi-redmi-17-4g-6gb-256gb-oak-green": [
@@ -37201,6 +37221,10 @@
   {
    "date": "2026-12-23",
    "lowest": 899
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 849
   }
  ],
  "xiaomi-redmi-buds-8-active-black": [
