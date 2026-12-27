@@ -51172,7 +51172,7 @@
    "drop": false,
    "id": "justfashionnow-281389644",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-03/05/0fa86b9db5d50e1fa7010e6cbc62d176.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان كاجوال Women Floral Sleeveless Summer Printing Dress V — جست فاشون ناو",
    "retailers": [
     {
@@ -51180,8 +51180,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1784,
      "price_usd": 32.99,
      "stale": false,
@@ -51201,7 +51202,7 @@
    "drop": false,
    "id": "justfashionnow-284467044",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/09/19a1b495f43e41b7146f59449683637c.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان Women Plain Long Sleeve Spring/Fall Split Joint Dress — جست فاشون ناو",
    "retailers": [
     {
@@ -51209,8 +51210,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 2001,
      "price_usd": 36.99,
      "stale": false,
@@ -51230,7 +51232,7 @@
    "drop": false,
    "id": "justfashionnow-280902420",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-01/22/194260f0dca4e2c79d9ff511439ce831.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان كاجوال Women Floral Short Sleeve Summer Printing Dress (موديل 902420) — جست فاشون ناو",
    "retailers": [
     {
@@ -51238,8 +51240,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1947,
      "price_usd": 35.99,
      "stale": false,
@@ -51259,7 +51262,7 @@
    "drop": false,
    "id": "stylewe-288356908",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-05/28/45a83878d9cdcd9caeb2bac9ade62f2f.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "كلاتش Urban Clutch Bag — ستايلوي",
    "retailers": [
     {
@@ -51267,8 +51270,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1569,
      "price_usd": 29.0,
      "stale": false,
@@ -51300,7 +51304,7 @@
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1352,
      "price_usd": 25.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/snakeskin-summer-vacation-high-heel-braided-hot-list-espadrille-sandals-slip-on-polyurethane-sandals-for-women-14673213?sku=SACK06461B2A"
     }
@@ -51329,7 +51333,7 @@
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 1893,
      "price_usd": 35.0,
-     "stale": false,
+     "stale": true,
      "store": "noracora",
      "url": "https://noracora.com/products/women-color-block-spring-elegant-lace-height-increasing-block-heel-best-sell-rubber-sandals-boots-boots-14607725?sku=BOC660FF0E5A"
     }
