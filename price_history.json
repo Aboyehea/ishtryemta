@@ -20200,6 +20200,54 @@
    "store": "noon"
   }
  ],
+ "noon-boots-00ed9z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1120
+  }
+ ],
+ "noon-boots-029faz": [
+  {
+   "date": "2026-12-27",
+   "lowest": 2399
+  }
+ ],
+ "noon-boots-06fcbz": [
+  {
+   "date": "2026-12-27",
+   "lowest": 899
+  }
+ ],
+ "noon-boots-10ebez": [
+  {
+   "date": "2026-12-27",
+   "lowest": 765
+  }
+ ],
+ "noon-boots-1b233z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 607
+  }
+ ],
+ "noon-boots-67292z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 2080
+  }
+ ],
+ "noon-boots-68495z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1440
+  }
+ ],
+ "noon-boots-d8d1ez": [
+  {
+   "date": "2026-12-27",
+   "lowest": 899
+  }
+ ],
  "noon-elec-01946a": [
   {
    "date": "2026-12-25",
@@ -20293,6 +20341,24 @@
    "store": "noon"
   }
  ],
+ "noon-kids-4a5f7z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 430
+  }
+ ],
+ "noon-kids-541a8z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 337
+  }
+ ],
+ "noon-kids-82a20z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 179.1
+  }
+ ],
  "noon-kids-e171bz": [
   {
    "date": "2026-12-22",
@@ -20303,6 +20369,12 @@
    "date": "2026-12-25",
    "lowest": 849,
    "store": "noon"
+  }
+ ],
+ "noon-kids-f8a30z": [
+  {
+   "date": "2026-12-27",
+   "lowest": 373
   }
  ],
  "noon-men-0376ez": [
@@ -35496,42 +35568,6 @@
   {
    "date": "2026-12-15",
    "lowest": 17549
-  }
- ],
- "noon-boots-1b233z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 607
-  }
- ],
- "noon-boots-10ebez": [
-  {
-   "date": "2026-12-27",
-   "lowest": 765
-  }
- ],
- "noon-boots-d8d1ez": [
-  {
-   "date": "2026-12-27",
-   "lowest": 899
-  }
- ],
- "noon-boots-06fcbz": [
-  {
-   "date": "2026-12-27",
-   "lowest": 899
-  }
- ],
- "noon-boots-00ed9z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 1120
-  }
- ],
- "noon-boots-68495z": [
-  {
-   "date": "2026-12-27",
-   "lowest": 1440
   }
  ]
 }
