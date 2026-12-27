@@ -54524,7 +54524,7 @@
    "drop": false,
    "id": "noracora-282370649",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/21/a660774396b33c73b5dd03dde5e82421.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "طقم Women Floral Two-Piece Set Party Long Sleeve Casual — نوراكورا",
    "retailers": [
     {
@@ -54532,8 +54532,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 2218,
      "price_usd": 41.0,
      "stale": false,
@@ -54553,7 +54554,7 @@
    "drop": false,
    "id": "justfashionnow-288836651",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/06/efbca1793577a779f0b0bacc9fe25b0d.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان Women Floral Sleeveless V Neck Dress Party Casual Maxi — جست فاشون ناو",
    "retailers": [
     {
@@ -54561,8 +54562,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 2109,
      "price_usd": 38.99,
      "stale": false,
@@ -54582,7 +54584,7 @@
    "drop": false,
    "id": "noracora-288959797",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/14/d213a3903bbf26f3e40c2f694d993900.png",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "فستان Women Floral Spring/Fall Dress Henley Collar Three — نوراكورا",
    "retailers": [
     {
@@ -54590,8 +54592,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 2110,
      "price_usd": 39.0,
      "stale": false,
@@ -54618,12 +54621,12 @@
      "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Furban-clutch-bag-17105030%3Fsku%3DCL5C2C3428F2",
      "currency": "USD",
      "fx_rate": 54.090705,
-     "in_stock": true,
+     "in_stock": false,
      "last_checked": "2026-12-25",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
      "price": 2272,
      "price_usd": 42.0,
-     "stale": false,
+     "stale": true,
      "store": "stylewe",
      "url": "https://www.stylewe.com/products/urban-clutch-bag-17105030?sku=CL5C2C3428F2"
     }
@@ -54632,7 +54635,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 2,272 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "shoes",
@@ -54640,7 +54643,7 @@
    "drop": false,
    "id": "noracora-282601514",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/26/6300f34952d5ad22729ef4af096ddff3.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "صندل Vintage Color Block Breathable Slip On Block Heel Slide — نوراكورا",
    "retailers": [
     {
@@ -54648,8 +54651,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1893,
      "price_usd": 35.0,
      "stale": false,
@@ -54669,7 +54673,7 @@
    "drop": false,
    "id": "noracora-282764636",
    "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/10/3c55a3b5dd1964964fe4619a4198f0fb.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "صندل Casual Plain Slip On Flat Heel Slide Sandals — نوراكورا",
    "retailers": [
     {
@@ -54677,8 +54681,9 @@
      "currency": "USD",
      "fx_rate": 54.090705,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
+     "old_price": null,
      "price": 1244,
      "price_usd": 23.0,
      "stale": false,
