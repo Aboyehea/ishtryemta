@@ -20213,6 +20213,11 @@
    "date": "2026-12-22",
    "lowest": 11823.65,
    "store": "noon"
+  },
+  {
+   "date": "2026-12-27",
+   "lowest": 11400,
+   "store": "noon"
   }
  ],
  "noon-tab-14281v": [
@@ -35228,6 +35233,27 @@
   {
    "date": "2026-12-27",
    "lowest": 9799
+  }
+ ],
+ "noon-oil-30011a": [
+  {
+   "date": "2026-12-27",
+   "lowest": 10873,
+   "store": "noon"
+  }
+ ],
+ "noon-oil-95308v": [
+  {
+   "date": "2026-12-27",
+   "lowest": 12800,
+   "store": "noon"
+  }
+ ],
+ "noon-bed-02a2dz": [
+  {
+   "date": "2026-12-27",
+   "lowest": 450,
+   "store": "noon"
   }
  ]
 }
