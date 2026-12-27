@@ -21444,6 +21444,13 @@
   }
  ],
  "noracora-215107816": [],
+ "noracora-233389751": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1406,
+   "store": "noracora"
+  }
+ ],
  "noracora-242542158": [
   {
    "date": "2026-12-27",
@@ -21562,6 +21569,13 @@
   }
  ],
  "noracora-265962681": [],
+ "noracora-266236523": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1569,
+   "store": "noracora"
+  }
+ ],
  "noracora-267591818": [
   {
    "date": "2026-12-21",
@@ -21707,6 +21721,11 @@
  "noracora-275140934": [
   {
    "date": "2026-12-25",
+   "lowest": 1569,
+   "store": "noracora"
+  },
+  {
+   "date": "2026-12-27",
    "lowest": 1569,
    "store": "noracora"
   }
@@ -22872,6 +22891,13 @@
   {
    "date": "2026-12-27",
    "lowest": 1623
+  }
+ ],
+ "noracora-287313074": [
+  {
+   "date": "2026-12-27",
+   "lowest": 1460,
+   "store": "noracora"
   }
  ],
  "noracora-287357078": [
