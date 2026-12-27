@@ -128,7 +128,7 @@
   "currency": "EGP",
   "notes": "المصدر الوحيد للأسعار. لا أسعار مخترعة: كل سعر من صفحة متجر أو زحف موثّق بتاريخ فحص. stale=true يعني آخر سعر مسجل قديم وليس سعرًا حيًا.",
   "site": "https://ishtryemta.com/",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "version": 2
  },
  "products": [
@@ -44254,17 +44254,17 @@
    "drop": false,
    "id": "noon-men-8b511z",
    "image": "https://f.nooncdn.com/p/pzsku/ZFBFCA698A82CE878B511Z/45/_/1796317794/98de04fc-7664-462d-815c-2977cd98e252.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "جاكيت رجالي جوخ بأزرار أمامية من وايت رابيت. — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/ZFBFCA698A82CE878B511Z/p/?o=a4f0d9983f1b1dbc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
-     "in_stock": true,
-     "last_checked": "2026-12-25",
+     "in_stock": false,
+     "last_checked": "2026-12-27",
      "old_price": 1525,
      "price": 1220,
-     "stale": false,
+     "stale": true,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/ZFBFCA698A82CE878B511Z/p/?o=a4f0d9983f1b1dbc"
     }
@@ -44273,7 +44273,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": null,
-   "verdict_reason": ""
+   "verdict_reason": "المنتج نفد من نون حاليًا، وآخر سعر ظهر 1,220 جنيه. هنحدّث الحكم لما يرجع متوفر."
   },
   {
    "category": "fashion-men",
@@ -44281,14 +44281,14 @@
    "drop": false,
    "id": "noon-men-70424z",
    "image": "https://f.nooncdn.com/p/pzsku/Z40517AAD679C60370424Z/45/_/1797678628/742ac7ce-c46a-4d89-a94a-724b9512add4.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "جاكيت وتربروف رجالي بني — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/zipper-closure-hooded-neck-puffer-jacket-chocolate-brown/Z40517AAD679C60370424Z/p/?o=z40517aad679c60370424z-3&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "old_price": 2500,
      "price": 1590,
      "stale": false,
@@ -44308,14 +44308,14 @@
    "drop": false,
    "id": "noon-men-4e472z",
    "image": "https://f.nooncdn.com/p/pzsku/ZCBF788970C1E4C64E472Z/45/_/1697356991/d5a17dc1-bb74-486a-991e-4c9c6d8d4826.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "جاكيت بوبمبر رجالي اسود — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/quilted-full-black-front-zipper-closure-bomber-jacket/ZCBF788970C1E4C64E472Z/p/?o=zcbf788970c1e4c64e472z-4&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "old_price": 3500,
      "price": 1699,
      "stale": false,
@@ -44335,14 +44335,14 @@
    "drop": false,
    "id": "noon-men-ccd17z",
    "image": "https://f.nooncdn.com/p/pzsku/ZE0A3E742864E976CCD17Z/45/_/1797081103/f3414a55-ca14-4f2b-abf4-e6b6dfa8c5da.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "جاكيت رجالى بوكس فيت جلد ياقه بولو سوسته طويله قصات على الصدر 2جيب كباسين فوق السوسته مبطن — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/2/ZE0A3E742864E976CCD17Z/p/?o=dcf34ed3c1db656f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "old_price": 2500,
      "price": 2000,
      "stale": false,
@@ -44362,14 +44362,14 @@
    "drop": true,
    "id": "noon-men-b956dz",
    "image": "https://f.nooncdn.com/p/pzsku/ZBFA1C34F29E64FEB956DZ/45/_/1797353483/a1c3408a39754ea49a197d9f2b4a31c1_1.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "جاكيت رجالي بياقة قميص — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/shirt-collar-men-s-jacket/ZBFA1C34F29E64FEB956DZ/p/?o=e03578a5a0fee5bc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "old_price": 3249,
      "price": 1999,
      "stale": false,
@@ -44389,14 +44389,14 @@
    "drop": false,
    "id": "noon-men-896f4z",
    "image": "https://f.nooncdn.com/p/pzsku/ZD84974677C4B79A896F4Z/45/1759918794/be05f597-e85d-42ff-b7d0-40002208edc7.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-27",
    "name": "جاكيت نايك ريبيل ميلر للرجال — نون",
    "retailers": [
     {
      "affiliate_url": "https://www.noon.com/egypt-ar/men-s-nike-repel-miler-jacket/ZD84974677C4B79A896F4Z/p/?o=a9015296f43fe78b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-27",
      "old_price": 6999,
      "price": 3713,
      "stale": false,
@@ -59237,6 +59237,196 @@
    "stores_tracked": 1,
    "verdict": "wait",
    "verdict_reason": "سعر نون المرجعي 1,098 جنيه، وجوميا أغلى منه بـ301 جنيه وباقي قطعة واحدة في المتجرين — متشتريش دلوقتي واستنى سعر جوميا ينزل."
+  },
+  {
+   "category": "perfumes",
+   "compare": true,
+   "drop": false,
+   "id": "afnan-9pm-edp-100ml-men",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/17/9347431/1.jpg?0005",
+   "last_checked": "2026-12-27",
+   "name": "عطر أفنان 9PM أو دي بارفان للرجال — 100 مل",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/AnxpGe7",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-27",
+     "old_price": 3900,
+     "price": 2150,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/afnan-parfum-drican-best-9-pm-eau-de-parfum-for-men-original-100-ml-134743971.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-en/9pm-100ml-eau-de-parfum-for-men/Z5379BFCE836B7A188D67Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-27",
+     "old_price": null,
+     "price": 2799.5,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/9pm-100ml-eau-de-parfum-for-men/Z5379BFCE836B7A188D67Z/p/"
+    }
+   ],
+   "spec": "عطر رجالي أو دي بارفان 100 مل من أفنان، هدية رأس سنة",
+   "stores_priced": 2,
+   "stores_tracked": 1,
+   "verdict": "buy",
+   "verdict_reason": "جوميا أرخص بـ649.50 جنيه من سعر نون المرجعي على نفس العطر 100 مل، والسعر نازل من 3,900 لـ2,150 — هدية رأس سنة، اشتري دلوقتي."
+  },
+  {
+   "category": "audio",
+   "compare": true,
+   "drop": false,
+   "id": "apple-airpods-4-anc-white",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/85/9486393/1.jpg?2847",
+   "last_checked": "2026-12-27",
+   "name": "سماعات آبل AirPods 4 — عزل ضوضاء ANC — أبيض",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/LIx5wOf",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-27",
+     "old_price": 10700,
+     "price": 9444,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/airpods-4-anc-wireless-earbuds-bluetooth-headphones-active-noise-cancellation-adaptive-audio-transparency-mode-personalized-spatial-audio-usb-c-charging-case-wireless-charging-h2-chip-apple-mpg3969485.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-en/airpods-4-anc-wireless-earbuds-bluetooth-headphones-with-active-noise-cancellation-adaptive-audio-transparency-mode-personalized-spatial-audio-usb-c-charging-case-wireless-charging-h2-chip-white/N70108365V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-27",
+     "old_price": 10500,
+     "price": 7824.9,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/airpods-4-anc-wireless-earbuds-bluetooth-headphones-with-active-noise-cancellation-adaptive-audio-transparency-mode-personalized-spatial-audio-usb-c-charging-case-wireless-charging-h2-chip-white/N70108365V/p/"
+    }
+   ],
+   "spec": "سماعات لاسلكية بعزل ضوضاء نشط ANC وصوت تكيفي، علبة شحن USB-C لاسلكية، شريحة H2، لون أبيض",
+   "stores_priced": 2,
+   "stores_tracked": 1,
+   "verdict": "wait",
+   "verdict_reason": "سعر نون المرجعي 7,824.90 جنيه، وجوميا أغلى منه بـ1,619.10 جنيه — متشتريش دلوقتي واستنى سعر جوميا ينزل."
+  },
+  {
+   "category": "audio",
+   "compare": true,
+   "drop": false,
+   "id": "jbl-charge-5-blue",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/54/7150331/1.jpg?0007",
+   "last_checked": "2026-12-27",
+   "name": "سماعة JBL Charge 5 بلوتوث — أزرق",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/gZ2zIq0",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-27",
+     "old_price": 10350,
+     "price": 8999,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/jbl-charge-5-bluetooth-speaker-blue-133051745.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-en/charge-5-portable-speaker-built-in-powerbank-powerful-pro-sound-dual-bass-20h-battery-ip67-waterproof-blue/N49060611A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-27",
+     "old_price": null,
+     "price": 7300,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/charge-5-portable-speaker-built-in-powerbank-powerful-pro-sound-dual-bass-20h-battery-ip67-waterproof-blue/N49060611A/p/"
+    }
+   ],
+   "spec": "سماعة بلوتوث محمولة بباور بانك مدمج، بطارية حتى 20 ساعة، مقاومة ماء IP67، لون أزرق",
+   "stores_priced": 2,
+   "stores_tracked": 1,
+   "verdict": "wait",
+   "verdict_reason": "سعر نون المرجعي 7,300 جنيه، وجوميا أغلى منه بـ1,699 جنيه على نفس السماعة الزرقا — متشتريش دلوقتي واستنى."
+  },
+  {
+   "category": "kitchen",
+   "compare": true,
+   "drop": false,
+   "id": "delonghi-dedica-ec685m-silver",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/72/1392531/1.jpg?0004",
+   "last_checked": "2026-12-27",
+   "name": "ماكينة إسبريسو ديلونجي Dedica EC685.M — 1300 وات — فضي",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/n5GU4Db",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-27",
+     "old_price": 17000,
+     "price": 9150,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/delonghi-dedica-style-pump-espresso-coffee-machine-1300-watt-ec685.m-silver-135293127.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-en/espresso-coffee-machine-1100-ml-1300-w-ec685-m-silver/N70159610V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-27",
+     "old_price": null,
+     "price": 8699.95,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/espresso-coffee-machine-1100-ml-1300-w-ec685-m-silver/N70159610V/p/"
+    }
+   ],
+   "spec": "ماكينة قهوة إسبريسو بمضخة، 1300 وات، خزان 1.1 لتر، موديل EC685.M، لون فضي",
+   "stores_priced": 2,
+   "stores_tracked": 1,
+   "verdict": "wait",
+   "verdict_reason": "سعر نون المرجعي 8,699.95 جنيه، وجوميا أغلى منه بـ450.05 جنيه وباقي قطعة واحدة — متشتريش دلوقتي واستنى سعر جوميا ينزل."
+  },
+  {
+   "category": "audio",
+   "compare": true,
+   "drop": false,
+   "id": "sony-wh-1000xm5-black",
+   "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/15/2021231/1.jpg?4420",
+   "last_checked": "2026-12-27",
+   "name": "سماعات سوني WH-1000XM5 لاسلكية — عزل ضوضاء — أسود",
+   "retailers": [
+    {
+     "affiliate_url": "https://jmia.io/KkyZzy9",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-27",
+     "old_price": 23463,
+     "price": 18448.97,
+     "stale": false,
+     "store": "jumia",
+     "url": "https://www.jumia.com.eg/ar/sony-wireless-headphone-wh-1000xm5-black-132120251.html"
+    },
+    {
+     "affiliate_url": "https://www.noon.com/egypt-en/wh-1000xm5-wireless-noise-cancelling-headphones-black/N53330542A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+     "deep_link_todo": false,
+     "in_stock": true,
+     "last_checked": "2026-12-27",
+     "old_price": 19999,
+     "price": 18302,
+     "stale": false,
+     "store": "noon",
+     "url": "https://www.noon.com/egypt-en/wh-1000xm5-wireless-noise-cancelling-headphones-black/N53330542A/p/"
+    }
+   ],
+   "spec": "سماعات رأس لاسلكية بعزل ضوضاء، لون أسود، موديل WH-1000XM5",
+   "stores_priced": 2,
+   "stores_tracked": 1,
+   "verdict": "wait",
+   "verdict_reason": "سعر نون المرجعي 18,302 جنيه وجوميا 18,448.97، فرق صغير وباقي قطعة واحدة في المتجرين والسعر عالي — متشتريش دلوقتي واستنى نزول أوضح."
   }
  ]
 }
