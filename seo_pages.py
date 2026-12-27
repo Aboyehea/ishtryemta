@@ -466,7 +466,7 @@ def shell(title, desc, canonical, jsonld_list, body, ctx):
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
 <meta name="theme-color" content="#0a2540" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <meta name="description" content="{e(desc)}" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <link rel="canonical" href="{e(canonical)}" />
@@ -697,7 +697,7 @@ def family_page(f, pl, ctx):
     body.append('<ul class="also">' + "".join(f"<li>{x}</li>" for x in links) + "</ul>")
 
     ld_product = {"@context": "https://schema.org", "@type": "Product",
-                  "name": f["short"],
+                  "name": B.ld_name(f["short"]),
                   "sku": B.sku_of(f["slug"]),
                   "url": B.SITE + f"price/{f['slug']}.html",
                   "offers": {"@type": "AggregateOffer", "priceCurrency": "EGP",
@@ -1022,11 +1022,16 @@ def compare_page(c, pl, ctx):
 
     ld_items = []
     for pos, (q, nm, lo, fam) in enumerate([(a, na, low_a, fa), (b, nb, low_b, fb)], 1):
-        item = {"@type": "Product", "name": nm,
+        # The compare page shows one current price per side (its cheapest),
+        # so the AggregateOffer carries that single shown price as both
+        # low and high (Search Console flagged the missing "highPrice"
+        # 2026-12-27; no unshown store price is claimed here).
+        item = {"@type": "Product", "name": B.ld_name(nm),
                 "url": B.SITE + (f"price/{fam['slug']}.html" if fam else f"products/{q['id']}.html"),
                 "sku": B.sku_of(fam["slug"] if fam else q["id"]),
                 "offers": {"@type": "AggregateOffer", "priceCurrency": "EGP",
-                           "lowPrice": int(round(lo)), "offerCount": 1,
+                           "lowPrice": int(round(lo)),
+                           "highPrice": int(round(lo)), "offerCount": 1,
                            "availability": "https://schema.org/InStock"}}
         brand = B.product_brand(q.get("name") or nm, q.get("id") or "")
         if brand:
