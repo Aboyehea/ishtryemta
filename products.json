@@ -9163,18 +9163,17 @@
       "drop": false,
       "id": "hp-victus-core-i7-13700h-8gb-512gb",
       "image": "https://f.nooncdn.com/p/pzsku/Z82B5B98D9AB5066D44E2Z/45/_/1786980289/5ea62b18-81f9-40a7-8da6-0f6579e523bf.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "إتش بي لابتوب جيمنج فيكتوس — Core i7-13700H • 8GB • 512GB SSD",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/victus-gaming-laptop-with-15-6-inch-full-hd-intel-core-i7-13700h-8-gigabyte-512-gigabyte-ssd-nvidia-geforce-rtx-3050-with-logitech-mk270-wireless-combo-keyboard-and-mouse-mica-silver/N70408477V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": false,
-          "last_checked": "2026-12-23",
+          "last_checked": "2026-12-28",
           "price": 65199,
           "stale": false,
           "store": "noon",
-          "unavailable": true,
           "url": "https://www.noon.com/egypt-en/victus-gaming-laptop-with-15-6-inch-full-hd-intel-core-i7-13700h-8-gigabyte-512-gigabyte-ssd-nvidia-geforce-rtx-3050-with-logitech-mk270-wireless-combo-keyboard-and-mouse-mica-silver/N70408477V/p/"
         }
       ],
@@ -9190,14 +9189,14 @@
       "drop": false,
       "id": "hp-probook-460-g11-core-ultra-7-155u-16gb-512gb",
       "image": "https://f.nooncdn.com/p/pzsku/ZB7F1A77C152ED221509BZ/45/_/1780306298/dabe1a58-ba8f-43b8-b3ea-d2ea99770440.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "إتش بي لابتوب برو بوك 460 G11 — Core Ultra 7-155U • 16GB • 512GB SSD",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/probook-460-g11-upgraded-version-laptop-with-16-inch-full-hd-1920x1080-display-intel-core-ultra-7-155u-processor-16gb-ddr5-ram-512gb-ssd-windows-11-pro-integrated-graphics-english-arabic-silver/N70195549V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 77999,
           "stale": false,
@@ -9208,7 +9207,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/upgraded-version-probook-460-g11-laptop-with-16-inch-display-intel-core-ultra-7-155u-processor-16gb-ddr5-ram-512gb-ssd-dos-without-windows-bag-english-arabic-silver-english-arabic-silver/N70167133V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 88999,
           "stale": false,
@@ -9220,7 +9219,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 77,999 جنيه"
+      "verdict_reason": "نون أرخص سعر حالي 77,999 جنيه وباقي 5 قطع بس"
     },
     {
       "category": "laptops",
@@ -9228,7 +9227,7 @@
       "drop": false,
       "id": "hp-probook-460-g11-core-ultra-5-125u-16gb-1tb",
       "image": "https://f.nooncdn.com/p/pzsku/ZA3C9AAD70BDCCB985E6DZ/45/_/1780306840/8ac0ecb5-ee84-47a9-bf1c-4664cc502058.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "إتش بي لابتوب برو بوك 460 G11 — Core Ultra 5-125U • 16GB • 1TB SSD",
       "old_price": null,
       "retailers": [
@@ -9236,7 +9235,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/2024-newest-probook-460-g11-upgraded-version-laptop-with-16-inch-ips-display-intel-core-ultra-5-125u-processor-16gb-ram-1tb-ssd-integrated-graphics-windows-11-english-pike-silver/N70122103V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 88999,
           "stale": false,
@@ -9248,24 +9247,24 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "wait",
-      "verdict_reason": "نون أرخص سعر حالي 88,999 جنيه — السعر طلع، استنى نزول"
+      "verdict_reason": "نون أرخص سعر حالي 88,999 جنيه — السعر طلع، استنى نزول وباقي 5 قطع بس"
     },
     {
       "category": "laptops",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "lenovo-ideapad-slim3-15irh10-core-i5-13420h-8gb-512gb",
       "image": "https://f.nooncdn.com/p/pzsku/Z12334699F360D0E4299DZ/45/_/1794834401/0eb2b9cf-6bd6-4ab2-99f8-b149cb680ffd.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "لينوفو لابتوب أيدياباد سليم 3 15IRH10 — Core i5-13420H • 8GB • 512GB SSD",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/lenovo-ideapad-slim3-15irh10-laptop-core-i5-13420h-8gb-ram-512gb-ssd-15-3-fhd-luna-grey-english-arabic-grey/N72921793V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
-          "old_price": 36999,
-          "price": 33385.92,
+          "last_checked": "2026-12-28",
+          "old_price": null,
+          "price": 34034,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/lenovo-ideapad-slim3-15irh10-laptop-core-i5-13420h-8gb-ram-512gb-ssd-15-3-fhd-luna-grey-english-arabic-grey/N72921793V/p/"
@@ -9274,8 +9273,8 @@
       "spec": "شاشة 15.3 بوصة • 8GB رام • 512GB تخزين",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "buy",
-      "verdict_reason": "نزل من 34,034 لـ 33,385.92 — وفّرت 648.08 جنيه"
+      "verdict": "wait",
+      "verdict_reason": "نون أرخص سعر حالي 34,034 جنيه وباقي قطعة واحدة بس — السعر طلع، استنى نزول"
     },
     {
       "category": "laptops",
@@ -9283,14 +9282,14 @@
       "drop": false,
       "id": "lenovo-ideapad-slim-3-15irh8-core-i5-13420h-8gb-512gb",
       "image": "https://f.nooncdn.com/p/pzsku/Z20B55F8FFE222629E6F6Z/45/_/1780913973/83ce3c6b-1594-4cb5-8223-12da64504d8b.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "لينوفو لابتوب أيدياباد سليم 3 15IRH8 — Core i5-13420H • 8GB • 512GB SSD",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/ideapad-slim-3-15irh8-upgraded-version-laptop-with-15-6-inch-fhd-ips-display-core-i5-13420h-processor-8gb-ram-512gb-ssd-intel-uhd-graphics-windows-11-english-arabic-arctic-grey-english-arabic-arctic-grey/N70152479V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 39999,
           "stale": false,
@@ -9302,22 +9301,22 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "أقل سعر متاح على نون 39,999 جنيه."
+      "verdict_reason": "أقل سعر متاح على نون 39,999 جنيه وباقي قطعة واحدة بس"
     },
     {
       "category": "laptops",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "lenovo-ideapad-slim-3-15iph11-core-ultra-5-322-16gb",
       "image": "https://f.nooncdn.com/p/pzsku/ZF80296354301FBD7785BZ/45/_/1782482812/6a173fdd-43b1-4bb4-a515-b2eec588238c.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "لينوفو لابتوب أيدياباد سليم 3 15IPH11 — Core Ultra 5-322 • 16GB",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/ideapad-slim-3-15iph11-laptop-intel-core-ultra-5-322-16gb-ram-512gb-intel-graphics-15-3-wuxga-dos-grey-2-years-warranty-83ur003yed-english-arabic-luna-grey/N70381038V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 43233,
           "stale": false,
@@ -9329,7 +9328,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نزل من 43,248.54 لـ 43,233 — وفّرت 15.54 جنيه"
+      "verdict_reason": "نزل من 43,248.54 لـ 43,233 — وفّرت 15.54 جنيه وباقي 3 قطع بس"
     },
     {
       "category": "laptops",
