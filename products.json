@@ -14247,19 +14247,19 @@
     {
       "category": "audio",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "wireless-over-ear-headphone-black",
       "image": "https://f.nooncdn.com/p/v1609075680/N42683500A_1.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-28",
       "name": "سماعة رأس لاسلكية فوق الأذن — أسود",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/wireless-over-ear-headphone-black/N42683500A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-28",
           "old_price": null,
-          "price": 406.6,
+          "price": 420,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/wireless-over-ear-headphone-black/N42683500A/p/"
@@ -14268,8 +14268,8 @@
       "spec": "سماعة رأس لاسلكية • فوق الأذن • أسود",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "buy",
-      "verdict_reason": "نزل من 406.65 لـ 406.6 جنيه — وفّرت 0.05 جنيه"
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 349 لـ 420 — استنى نزول"
     },
     {
       "category": "audio",
@@ -14277,14 +14277,14 @@
       "drop": false,
       "id": "sd-1010-wireless-headphones-with-over-ear-deep",
       "image": "https://f.nooncdn.com/p/pzsku/Z84E66E81CFB95B1CA720Z/45/_/1789896388/5620fed6-0594-4977-8385-2c129c1722cc.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-28",
       "name": "سماعات SD-1010 لاسلكية فوق الأذن — أسود",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/sd-1010-wireless-headphones-with-over-ear-deep-bass-hi-fi-stereo-sound-built-in-microphone-tf-card-slot-rechargeable-5-1-bluetooth-headset-for-music-calls-gaming-pc-laptop-smartphone-tablet-travel-daily-use-black/Z84E66E81CFB95B1CA720Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-28",
           "old_price": 650,
           "price": 475,
           "stale": false,
@@ -14304,14 +14304,14 @@
       "drop": false,
       "id": "k20i-by-anker-semi-in-ear-earbuds-bluetooth",
       "image": "https://f.nooncdn.com/p/pzsku/Z335AA4B3E301E2649736Z/45/_/1780466881/607148f0-3225-4bc0-b38a-ad15ba1c4fd0.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-28",
       "name": "سماعات أنكر K20i بلوتوث لاسلكية — أبيض",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/k20i-by-anker-semi-in-ear-earbuds-bluetooth-wireless-36h-playtime-fast-charge-clear-sound-comfortable-fit-enc-2-mic-clear-calls-custom-eq-ipx5-bluetooth-5-3-app-control-white/N70166641V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 824.95,
           "stale": false,
@@ -14331,16 +14331,16 @@
       "drop": false,
       "id": "wh-ch520-wireless-bluetooth-on-ear-with-mic-for",
       "image": "https://f.nooncdn.com/p/pzsku/Z2C18F8A51C3BE2A4B9E0Z/45/_/1780466637/d0d1f6e9-a6c1-40c2-9c13-365a76dc8e56.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-28",
       "name": "سماعات سوني WH-CH520 بلوتوث على الأذن — بيج",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/wh-ch520-wireless-bluetooth-on-ear-with-mic-for-phone-call-beige/N53391623A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
-          "in_stock": false,
-          "last_checked": "2026-12-26",
-          "old_price": 2999,
-          "price": 2499,
+          "in_stock": true,
+          "last_checked": "2026-12-28",
+          "old_price": null,
+          "price": 3799,
           "stale": false,
           "store": "noon",
           "unavailable": true,
@@ -14351,7 +14351,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "wait",
-      "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+      "verdict_reason": "السعر طلع من 2,175.61 لـ 3,799 — استنى نزول"
     },
     {
       "category": "audio",
@@ -14359,14 +14359,14 @@
       "drop": false,
       "id": "q11i-wireless-over-ear-bluetooth-headphones-by",
       "image": "https://f.nooncdn.com/p/pzsku/Z6B230165CBF189FCC91AZ/45/_/1780466893/4675f6fd-0211-4a30-9d93-9d8218ed5543.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-28",
       "name": "سماعات أنكر Q11i بلوتوث فوق الأذن — أبيض",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/q11i-wireless-over-ear-bluetooth-headphones-by-anker-deep-bass-60h-playtime-hi-res-audio-detachable-ear-cushions-multipoint-connection-white-white/N70139122V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 1936.05,
           "stale": false,
@@ -14386,16 +14386,16 @@
       "drop": false,
       "id": "q11i-wireless-over-ear-bluetooth-headphones-by-2",
       "image": "https://f.nooncdn.com/p/pzsku/ZF4C471EBAEC571F13777Z/45/_/1780466818/c2d8f7f8-dc05-4b74-a072-5d7eee2fc9ea.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-28",
       "name": "سماعات أنكر Q11i بلوتوث فوق الأذن — رمادي",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/q11i-wireless-over-ear-bluetooth-headphones-by-anker-deep-bass-60h-playtime-hi-res-audio-detachable-ear-cushions-multipoint-connection-grey-1/N70139123V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 2200,
-          "price": 2090,
+          "last_checked": "2026-12-28",
+          "old_price": null,
+          "price": 2020.75,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/q11i-wireless-over-ear-bluetooth-headphones-by-anker-deep-bass-60h-playtime-hi-res-audio-detachable-ear-cushions-multipoint-connection-grey-1/N70139123V/p/"
@@ -14405,7 +14405,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 2,090 جنيه وباقي 4 قطع بس"
+      "verdict_reason": "نون أرخص سعر حالي 2,020.75 جنيه"
     },
     {
       "category": "audio",
