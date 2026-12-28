@@ -5294,15 +5294,15 @@
       "drop": true,
       "id": "cerave-blemish-control-cleanser-236ml",
       "image": "https://f.nooncdn.com/p/pzsku/ZA44533D42E2B2D62C1EEZ/45/_/1778231322/5cd615be-b7da-4ff6-b4f5-8020368d3aff.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "غسول سيرافي بليميش كونترول للبشرة المعرضة للحبوب — 236 مل",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/RAvMwoJ",
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 829,
-          "price": 656,
+          "price": 712,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/cerave-blemish-control-cleanser-face-wash-for-acne-blemish-prone-skin-with-3-essential-ceramides-salicylic-acid-niacinamide-236ml-133949071.html"
@@ -5311,7 +5311,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/blemish-control-cleanser-for-acne-skin-and-blemish-prone-skin-236ml/N53417489A/p/?o=ada0a09cd7aadc6e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 700,
           "price": 492.53,
           "stale": false,
@@ -5331,13 +5331,13 @@
       "drop": false,
       "id": "cerave-facial-moisturizing-lotion-pm-52ml",
       "image": "https://f.nooncdn.com/p/pzsku/ZFB31B9735D6EC12958F7Z/45/_/1787126521/514b1763-d1b3-4942-b0f8-92fd7bee6424.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "لوشن سيرافي PM الليلي المرطب للوجه — 52 مل",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/191Komy",
-          "in_stock": false,
-          "last_checked": "2026-12-23",
+          "in_stock": true,
+          "last_checked": "2026-12-28",
           "old_price": 799,
           "price": 590,
           "stale": false,
@@ -5349,7 +5349,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/pm-facial-moisturizing-lotion-night-cream-with-hyaluronic-acid-and-niacinamide-52ml/N51065452A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "price": 569.89,
           "stale": false,
           "store": "noon",
@@ -5360,21 +5360,21 @@
       "stores_priced": 2,
       "stores_tracked": 2,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 569.89 جنيه، وجوميا غير متوفر حاليًا"
+      "verdict_reason": "نون أرخص سعر متتبّع حاليًا 569.89 جنيه"
     },
     {
       "category": "beauty",
       "compare": true,
-      "drop": true,
+      "drop": false,
       "id": "cerave-hydrating-cleanser-236ml",
       "image": "https://f.nooncdn.com/p/pnsku/N51065045A/45/_/1776342617/cf818379-6734-4523-ae64-19f8fe1c450e.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "غسول سيرافي المرطب للبشرة العادية إلى الجافة — 236 مل",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/R0n7bBW",
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 780,
           "price": 618,
           "stale": false,
@@ -5385,9 +5385,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/~cerave/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-236ml/N51065045A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
-          "old_price": 620,
-          "price": 555.74,
+          "last_checked": "2026-12-28",
+          "price": 598.87,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/~cerave/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-236ml/N51065045A/p/"
@@ -5396,8 +5395,8 @@
       "spec": "غسول مرطب • سيراميدات + حمض الهيالورونيك • للبشرة العادية إلى الجافة • 236 مل",
       "stores_priced": 2,
       "stores_tracked": 2,
-      "verdict": "buy",
-      "verdict_reason": "نزل من 613.35 لـ 555.74 — وفّرت 57.61 جنيه"
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 555.74 لـ 598.87 — استنى نزول"
     },
     {
       "category": "beauty",
@@ -5405,14 +5404,13 @@
       "drop": true,
       "id": "cerave-hydrating-cleanser-473ml",
       "image": "https://f.nooncdn.com/p/pnsku/N47570895A/45/_/1776342624/216f3071-01b8-4276-ac25-b6c7d0a4b7f3.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "غسول سيرافي المرطب للبشرة العادية إلى الجافة — 473 مل",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/KzmyG3D",
           "in_stock": true,
-          "last_checked": "2026-12-25",
-          "old_price": null,
+          "last_checked": "2026-12-28",
           "price": 994,
           "stale": false,
           "store": "jumia",
@@ -5422,7 +5420,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hydrating-cleanser-for-normal-to-dry-skin-with-hyaluronic-acid-clear-473ml/N47570895A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 960,
           "price": 716.76,
           "stale": false,
@@ -5439,16 +5437,16 @@
     {
       "category": "beauty",
       "compare": true,
-      "drop": true,
+      "drop": false,
       "id": "cerave-moisturizing-cream-340g",
       "image": "https://cfn-catalog-prod.tradeling.com/up/6203eb1023da84001b32626e/b8d4088b79b41f332ebe98773c929917.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "كريم سيرافي المرطب للبشرة الجافة — 340 جم",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/2LQIwZC",
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 1211,
           "price": 897,
           "stale": false,
@@ -5459,9 +5457,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/product/N51090534A/p/?o=df31fb8dccdb3e8c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
-          "old_price": 850,
-          "price": 717.27,
+          "last_checked": "2026-12-28",
+          "price": 840.75,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/product/N51090534A/p/?o=df31fb8dccdb3e8c"
@@ -5470,8 +5467,8 @@
       "spec": "كريم مرطب • للبشرة الجافة وشديدة الجفاف • 340 جم",
       "stores_priced": 2,
       "stores_tracked": 2,
-      "verdict": "buy",
-      "verdict_reason": "نزل من 840.75 لـ 717.27 — وفّرت 123.48 جنيه"
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 717.27 لـ 840.75 — استنى نزول"
     },
     {
       "category": "beauty",
@@ -5479,14 +5476,14 @@
       "drop": true,
       "id": "cerave-moisturizing-lotion-473ml",
       "image": "https://f.nooncdn.com/p/pnsku/N23157381A/45/_/1776157890/4e35827a-33a7-4240-a810-2cb638835a2e.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "لوشن سيرافي المرطب للبشرة العادية إلى الجافة — 473 مل",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/Nos1Ij9",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 1999,
           "price": 1210,
           "stale": false,
@@ -5497,7 +5494,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/moisturising-lotion-473ml/N51083231A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 1030,
           "price": 764.07,
           "stale": false,
