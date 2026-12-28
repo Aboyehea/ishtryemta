@@ -662,7 +662,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/samsung-galaxy-a17.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -704,7 +704,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/realme-c85-pro.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -716,19 +716,19 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/xiaomi-redmi-note-15.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ishtryemta.com/price/infinix-note-60.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ishtryemta.com/price/honor-x8d.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7771,6 +7771,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/offers/noon-car.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
@@ -7779,12 +7785,6 @@
   <url>
     <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
     <lastmod>2026-12-27</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/offers/noon-car.html</loc>
-    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
