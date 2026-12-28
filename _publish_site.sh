@@ -60,6 +60,28 @@ REDIR
 echo "dist assembled: $(find dist -type f | wc -l) files"
 
 # Security files must reach dist explicitly (hidden dirs can be skipped by generic copies).
+
+# Security: every target="_blank" link in the published HTML must carry noopener.
+python3 - <<'NOOPENER'
+import glob, re
+tag_re = re.compile(r'<a\b[^>]*\btarget="_blank"[^>]*>', re.I)
+rel_re = re.compile(r'\brel="([^"]*)"', re.I)
+def fix(m):
+    tag = m.group(0)
+    if 'noopener' in tag.lower():
+        return tag
+    rm = rel_re.search(tag)
+    if rm:
+        return tag[:rm.start(1)] + (rm.group(1) + ' noopener noreferrer').strip() + tag[rm.end(1):]
+    return tag.replace('target="_blank"', 'target="_blank" rel="noopener noreferrer"', 1)
+for path in glob.glob('dist/**/*.html', recursive=True):
+    with open(path, encoding='utf-8', errors='ignore') as f:
+        html = f.read()
+    fixed = tag_re.sub(fix, html)
+    if fixed != html:
+        with open(path, 'w', encoding='utf-8') as f:
+            f.write(fixed)
+NOOPENER
 cp _headers dist/_headers
 mkdir -p dist/.well-known
 cp .well-known/security.txt dist/.well-known/security.txt
