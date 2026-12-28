@@ -14573,19 +14573,19 @@
     {
       "category": "watches",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "340-mah-fit-o18-smart-watch-2-01-hd-touch-screen-2",
       "image": "https://f.nooncdn.com/p/pzsku/ZCD7382F1B72981CD6094Z/45/_/1790166627/53628300-968e-4d85-90d2-83be52cf1f66.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-28",
       "name": "ساعة ذكية Fit O18 بشاشة 2.01 بوصة — بيج",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/340-mah-fit-o18-smart-watch-2-01-hd-touch-screen-with-bluetooth-calling-ip68-waterproof-15-day-battery-beige/N70439768V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-28",
           "old_price": 899,
-          "price": 699,
+          "price": 599,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/340-mah-fit-o18-smart-watch-2-01-hd-touch-screen-with-bluetooth-calling-ip68-waterproof-15-day-battery-beige/N70439768V/p/"
@@ -14594,36 +14594,35 @@
       "spec": "ساعة ذكية • شاشة لمس 2.01 بوصة • مكالمات بلوتوث • IP68 • بطارية 15 يوم • بيج",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "السعر طلع من 499 لـ 699 — استنى نزول"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 699 لـ 599 — وفّرت 100 جنيه"
     },
     {
       "category": "watches",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "watch-6n-1-83-hd-screen-and-ai-generated-faces",
       "image": "https://f.nooncdn.com/p/pzsku/Z544FDE99716B1AAD0A48Z/45/_/1778748159/aa467f16-a52d-48b7-8582-7dae574bb176.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-28",
       "name": "ساعة ذكية Watch 6N بشاشة 1.83 بوصة — أسود",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/watch-6n-1-83-hd-screen-and-ai-generated-faces-anti-scratch-panda-glass-heartrate-monitor-and-spo2-up-to-7-days-usage-time-black/N70214978V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
-          "in_stock": false,
-          "last_checked": "2026-12-26",
-          "old_price": null,
-          "price": 1145.2,
+          "in_stock": true,
+          "last_checked": "2026-12-28",
+          "old_price": 999,
+          "price": 799,
           "stale": false,
           "store": "noon",
-          "unavailable": true,
           "url": "https://www.noon.com/egypt-en/watch-6n-1-83-hd-screen-and-ai-generated-faces-anti-scratch-panda-glass-heartrate-monitor-and-spo2-up-to-7-days-usage-time-black/N70214978V/p/"
         }
       ],
       "spec": "ساعة ذكية • شاشة 1.83 بوصة • قياس نبض وأكسجين • حتى 7 أيام • أسود",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 1,145.2 لـ 799 — وفّرت 346.2 جنيه وباقي قطعة واحدة بس"
     },
     {
       "category": "watches",
@@ -14631,14 +14630,14 @@
       "drop": false,
       "id": "playfit-sw90-premium-smartwatch-with-bluetooth",
       "image": "https://f.nooncdn.com/p/pzsku/Z613FF6F9DB9972EAEBF0Z/45/_/1775468511/105d1915-8f24-41c8-ad9a-cc9620b1ebfa.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-28",
       "name": "ساعة ذكية PlayFit SW90 بريميوم — أسود",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/playfit-sw90-premium-smartwatch-with-bluetooth-calling-health-tracking-long-battery-life-black/Z613FF6F9DB9972EAEBF0Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 1099,
           "stale": false,
@@ -14658,14 +14657,14 @@
       "drop": false,
       "id": "smartwatch-strenght-2-1-43-amoled-screen-with",
       "image": "https://f.nooncdn.com/p/pzsku/Z3C4BD7C5244256394122Z/45/_/1784118107/25cabe47-7a77-4dca-8e15-b8fc768c1a82.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-28",
       "name": "ساعة ذكية Strenght 2 بشاشة أموليد 1.43 بوصة — أسود",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/smartwatch-strenght-2-1-43-amoled-screen-with-bluetooth-calling-health-tracking-long-battery-life-black/Z3C4BD7C5244256394122Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 999,
           "stale": false,
@@ -14682,19 +14681,19 @@
     {
       "category": "watches",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "band-10-smartwatch-compatible-with-ios-android",
       "image": "https://f.nooncdn.com/p/pzsku/ZC5C5FA696A7204EF95ECZ/45/_/1785747680/121d7187-7777-4b86-b548-6690c78dfc1b.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-28",
       "name": "ساعة ذكية هواوي باند 10 — وردي",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/band-10-smartwatch-compatible-with-ios-android-emotional-wellbeing-assistant-fast-charging-and-robust-battery-life-comfortable-wearing-pro-level-sleep-analysis-pink/N70151075V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": null,
-          "price": 1749,
+          "last_checked": "2026-12-28",
+          "old_price": 1799,
+          "price": 1688.05,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/band-10-smartwatch-compatible-with-ios-android-emotional-wellbeing-assistant-fast-charging-and-robust-battery-life-comfortable-wearing-pro-level-sleep-analysis-pink/N70151075V/p/"
@@ -14703,8 +14702,8 @@
       "spec": "ساعة ذكية • شحن سريع • بطارية قوية • تحليل نوم • وردي",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "السعر طلع من 1,299 لـ 1,749 — استنى نزول"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 1,749 لـ 1,688.05 — وفّرت 60.95 جنيه"
     },
     {
       "category": "watches",
@@ -14712,14 +14711,14 @@
       "drop": false,
       "id": "band-10-smartwatch-compatible-with-ios-android-2",
       "image": "https://f.nooncdn.com/p/pzsku/ZBB29B18737D3ACAD760EZ/45/_/1785747313/6fd6ccbb-2bdf-48dd-8cd9-110c80232704.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-28",
       "name": "ساعة ذكية هواوي باند 10 — أسود",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/band-10-smartwatch-compatible-with-ios-android-emotional-wellbeing-assistant-fast-charging-and-robust-battery-life-comfortable-wearing-pro-level-sleep-analysis-black/N70151076V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 2049,
           "stale": false,
