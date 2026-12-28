@@ -4489,6 +4489,11 @@
   {
    "date": "2026-12-19",
    "lowest": 3989
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 4700,
+   "store": "noon"
   }
  ],
  "black-decker-airfryer-saf80w-b5-8l": [
@@ -5045,6 +5050,11 @@
  "braun-blender-jb-1023": [
   {
    "date": "2026-12-21",
+   "lowest": 3499,
+   "store": "jumia"
+  },
+  {
+   "date": "2026-12-28",
    "lowest": 3499,
    "store": "jumia"
   }
@@ -29703,6 +29713,11 @@
    "date": "2026-12-21",
    "lowest": 28999,
    "store": "jumia"
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 28999,
+   "store": "jumia"
   }
  ],
  "samsung-galaxy-a07-4g-8gb-256gb-green": [
@@ -31156,6 +31171,11 @@
   {
    "date": "2026-12-25",
    "lowest": 36282
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 36282,
+   "store": "noon"
   }
  ],
  "silence-force-desk-fan-16-inches-3-speeds-100-m-75-w-vg4110e": [
@@ -38291,6 +38311,11 @@
   {
    "date": "2026-12-18",
    "lowest": 19787
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 19787,
+   "store": "jumia"
   }
  ],
  "zanussi-cool-max-4-burner-gas-cooker-with-full": [
