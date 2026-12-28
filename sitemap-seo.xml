@@ -1717,12 +1717,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/dermaelle-gentle-exfoliating-and-vs-garnier-micellar-water-400ml.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/compare/dermaelle-hyalu-balance-hydra-gel-cream-vs-maybelline-fit-me-120-classic-ivory.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -1742,6 +1736,12 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/favelin-miracle-revive-co-wash-300ml-vs-favelin-miracle-revive-hijab-shampoo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/favelin-miracle-revive-co-wash-300ml-vs-garnier-micellar-water-400ml.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -5803,6 +5803,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/compare/lattafa-asad-bourbon-edp-100ml-vs-lattafa-badee-al-oud-honor-glory-edp.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/compare/lattafa-asad-edp-100ml-vs-lattafa-fakhar-edp-100ml.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -5810,12 +5816,6 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/lattafa-asad-edp-100ml-vs-mayar-natural-intense-edp-100-ml.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/lattafa-badee-al-oud-honor-glory-edp-vs-lattafa-fakhar-edp-100ml.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -7627,13 +7627,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-watches.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-perfumes.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-perfumes.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-watches.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -7717,13 +7717,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-sports.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-audio.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-audio.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-sports.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -7741,14 +7741,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-car.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-car.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
