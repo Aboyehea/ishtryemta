@@ -12787,15 +12787,15 @@
           "affiliate_todo": "mint jmia.io short link",
           "affiliate_url": null,
           "deep_link_todo": true,
+          "in_stock": false,
           "last_checked": "2026-12-19",
           "old_price": 4985,
           "price": 3848,
           "read_at": "2026-12-19T20:00:00+02:00",
           "stale": true,
           "store": "jumia",
-          "url": "https://www.jumia.com.eg/ar/ariston-electric-water-heater-35-literswhite-rubis-pro-35-slim-v-eg-134172000.html",
           "unavailable": true,
-          "in_stock": false
+          "url": "https://www.jumia.com.eg/ar/ariston-electric-water-heater-35-literswhite-rubis-pro-35-slim-v-eg-134172000.html"
         }
       ],
       "spec": "سخان كهرباء • 35 لتر • أبيض",
@@ -12891,8 +12891,8 @@
           "read_at": "2026-12-19T20:00:00+02:00",
           "stale": true,
           "store": "jumia",
-          "url": "https://www.jumia.com.eg/ar/ariston-electric-water-heater-55l-white-rubis-pro-55-v-eg-133731456.html",
-          "unavailable": true
+          "unavailable": true,
+          "url": "https://www.jumia.com.eg/ar/ariston-electric-water-heater-55l-white-rubis-pro-55-v-eg-133731456.html"
         }
       ],
       "spec": "سخان كهرباء • 55 لتر • أبيض",
@@ -12931,19 +12931,19 @@
     {
       "category": "heaters",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "ariston-water-heater-10-liter-natural-gas-speed",
       "image": "https://f.nooncdn.com/p/pzsku/ZDFAA285B099C0CE5A4AEZ/45/_/1779791352/089c131d-7817-41da-99e3-e87b6651e914.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-28",
       "name": "سخان أريستون غاز طبيعي 10 لتر سبيد إيفو 10 NG — أبيض",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-speed-evo-10-ng-speed-evo-10-ng-white/N70217514V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-28",
           "old_price": null,
-          "price": 5890,
+          "price": 5899,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-speed-evo-10-ng-speed-evo-10-ng-white/N70217514V/p/"
@@ -12953,24 +12953,24 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نزل من 5,899 لـ 5,890 — وفّرت 9 جنيه وباقي 3 قطع بس"
+      "verdict_reason": "نون أرخص سعر حالي 5,899 جنيه وبيخلص بسرعة"
     },
     {
       "category": "heaters",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "ariston-water-heater-10-liter-natural-gas-with",
       "image": "https://f.nooncdn.com/p/pzsku/Z6D63F0B866CB0BE71443Z/45/_/1779791407/10035618-81c7-4c72-9c20-7c77e9fed7b8.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-28",
       "name": "سخان أريستون غاز طبيعي 10 لتر سبيد إيفو 10 L NG مع أدابتور — أبيض",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-with-adaptor-speed-evo-10-l-ng-adpt-white/N70249482V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-28",
           "old_price": null,
-          "price": 5863.15,
+          "price": 5864.9,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-with-adaptor-speed-evo-10-l-ng-adpt-white/N70249482V/p/"
@@ -12980,7 +12980,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نزل من 5,899.9 لـ 5,863.15 — وفّرت 36.75 جنيه"
+      "verdict_reason": "نون أرخص سعر حالي 5,864.90 جنيه وبيخلص بسرعة"
     },
     {
       "category": "heaters",
@@ -13014,16 +13014,16 @@
       "drop": false,
       "id": "horizontal-water-heater-rubis-pro-50-h-white",
       "image": "https://f.nooncdn.com/p/pzsku/Z01A8F2F63DF04A133FCEZ/45/_/1779790911/7114905d-9e91-48a6-8056-df102341d042.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-28",
       "name": "سخان أريستون روبيس برو 50 H أفقي — أبيض/فضي",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/horizontal-water-heater-rubis-pro-50-h-white-silver/N70251728V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-28",
           "old_price": null,
-          "price": 7496.2,
+          "price": 7499,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/horizontal-water-heater-rubis-pro-50-h-white-silver/N70251728V/p/"
@@ -13033,7 +13033,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 7,496.20 جنيه وباقي قطعة واحدة بس"
+      "verdict_reason": "نون أرخص سعر حالي 7,499 جنيه وباقي 5 قطع بس"
     },
     {
       "category": "kitchen",
@@ -13041,14 +13041,14 @@
       "drop": true,
       "id": "digital-7-in-1-multifunction-air-fryer-1500w-8-6l",
       "image": "https://f.nooncdn.com/p/pzsku/Z747C6B5EC82321F87CDBZ/45/_/1779705057/ea16d283-56a9-4b04-86cc-9d2a0d5771e6.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-28",
       "name": "قلاية بلاك أند ديكر الهوائية 7 في 1 1500 وات 5.5 لتر AF5539-B5 — أسود",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/digital-7-in-1-multifunction-air-fryer-1500w-8-6l-1-4kg-capacity-with-rapid-hot-air-circulation-for-frying-grilling-broiling-roasting-and-baking-5-5-l-1500-w-af5539-b5-black/N70068614V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-28",
           "old_price": 5980,
           "price": 4399.95,
           "stale": false,
@@ -13068,14 +13068,14 @@
       "drop": true,
       "id": "black-and-decker-1700w-air-fryer-8l-capacity",
       "image": "https://f.nooncdn.com/p/pzsku/Z822D769087615A70F207Z/45/_/1779704988/115969d3-54b3-474b-a8e2-8ca1d2146786.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-28",
       "name": "قلاية بلاك أند ديكر الهوائية 1700 وات 8 لتر SAF80-B5 — أسود",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/black-decker-1700w-air-fryer-8l-capacity-digital-touch-control-7-preset-functions-adjustable-temp-timer-rapid-air-convection-shake-alert-removable-crisper-plate-saf80-b5-8-l-1700-w-saf80-b5-black/N70131919V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-28",
           "old_price": 7499,
           "price": 5299,
           "stale": false,
