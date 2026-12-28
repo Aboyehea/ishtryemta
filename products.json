@@ -1517,7 +1517,7 @@
    "drop": false,
    "id": "pampers-baby-dry-size-1-60",
    "image": "https://cdn.vatrin.app/alghzoly1/bambarz-mqas-1-0-1685283952175.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "حفاضات بامبرز بيبي دراي مقاس 1 حديثي الولادة 2-5 كجم",
    "retailers": [
     {
@@ -1536,7 +1536,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/baby-dry-diapers-size-1-new-born-2-5-kg-60-diapers/N20676311A/p/?o=b907a8629ecd8a7b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": null,
      "price": 549.95,
      "stale": false,
@@ -1553,10 +1553,10 @@
   {
    "category": "baby",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "johnsons-baby-shampoo-500ml",
    "image": "https://shop.samirwilliam.com/wp-content/uploads/2026/07/61yX0K75YVL-2048x2048.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "شامبو جونسون للأطفال",
    "old_price": 186,
    "retailers": [
@@ -1564,9 +1564,9 @@
      "affiliate_url": "https://jmia.io/6FRhx5T",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 270,
-     "price": 184.99,
+     "price": 185,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/johnsons-shampoo-500ml-46125726.html"
@@ -1575,9 +1575,9 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/baby-hair-shampoo-for-new-born-500-ml/N50750640A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": null,
-     "price": 166.95,
+     "price": 164.4,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-ar/baby-hair-shampoo-for-new-born-500-ml/N50750640A/p/"
@@ -1587,7 +1587,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 166.95 جنيه"
+   "verdict_reason": "نزل من 166.95 لـ 164.40 — وفّرت 2.55 جنيه"
   },
   {
    "category": "baby",
@@ -1595,14 +1595,14 @@
    "drop": false,
    "id": "pampers-complete-clean-wipes-64",
    "image": "https://magazine.ackermans.co.za/cdn/shop/files/PR27140BI61412_166582_PAMPERS_WET_WIPES_FRESH_64_NO_COLOUR_ONE_SIZE_SZ4_e4d6b401-631a-435b-a0a4-4eccd3d9c7a8.webp?v=1729362555&width=1100",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "مناديل بامبرز كومبليت كلين المبللة للأطفال بدون كحول",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/jIFp6MT",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 300,
      "price": 133,
      "stale": false,
@@ -1613,7 +1613,7 @@
      "affiliate_url": "https://www.noon.com/egypt-ar/baby-wet-wipes-complete-clean-64-wipes/N11583794A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": null,
      "price": 147,
      "stale": false,
@@ -1633,7 +1633,7 @@
    "drop": false,
    "id": "hp-15-fd2003ne",
    "image": "https://inkgulf.com/wp-content/uploads/2026/11/HP-AI-15-fd2003ne-Clamshell-Sebastian-25C1-Intel-Core-Ultra-5-225U-16GB-RAM-512GB-SSD-15.6-Display-C5LS5EA-Core-Ultra-5-225U-16GB-RAM-512GB-SSD.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "لابتوب إتش بي 15-fd2003ne",
    "old_price": null,
    "retailers": [
@@ -1641,7 +1641,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hp-ai-15-fd2003ne-laptop-intel-core-ultra-5-225u-16gb-ram-512gb-ssd-15-6-fhd-natural-silver-english-silver/N70433963V/p/?o=bfeb9c82b73197eb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": null,
      "price": 44444,
      "stale": false,
@@ -1652,7 +1652,7 @@
      "affiliate_url": "https://jmia.io/sHjQy4H",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": null,
      "price": 44144,
      "stale": false,
@@ -1672,7 +1672,7 @@
    "drop": false,
    "id": "lenovo-ideapad-slim-3-15irh10-i7",
    "image": "https://interlink-static1.tsbohemia.cz/lenovo-ideapad-slim-3-15irh10-luna-grey-83k100dlck-big_ies93697573.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "لابتوب لينوفو أيدياباد سليم 3 15IRH10",
    "old_price": 39999,
    "retailers": [
@@ -1680,7 +1680,7 @@
      "affiliate_url": "https://jmia.io/vl3KYAK",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 40777,
      "price": 40144,
      "stale": false,
@@ -1691,7 +1691,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/ideapad-slim-3-15irh10-laptop-with-15-3-inch-wuxga-1920x1200-ips-display-core-i7-13620h-processor-8gb-ram-ddr5-512gb-ssd-intel-uhd-graphics-dos-without-windows-english-arabic-luna-grey/N70284918V/p/?o=f9e05b27c01c0cbf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 39999,
      "price": 37490,
      "stale": false,
@@ -1708,10 +1708,10 @@
   {
    "category": "laptops",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "hp-victus-15-fa2013dx",
    "image": "https://www.laptopstore.lk/public/dbimages/product/1689940456_pdt_2.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "لابتوب إتش بي فيكتوس 15-fa2013dx للألعاب",
    "old_price": 53599,
    "retailers": [
@@ -1720,7 +1720,7 @@
      "broken": false,
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 53599,
      "price": 48799,
      "stale": false,
@@ -1731,9 +1731,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hp-victus-15-fa2013dx-laptop-with-15-6-inch-fhd-intel-core-i5-13420h-8-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3050-english-win11-mica-silver-english-mica-silver/N70250131V/p/?o=b05070aa7baa6ecb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": null,
-     "price": 48537.35,
+     "price": 48592,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/hp-victus-15-fa2013dx-laptop-with-15-6-inch-fhd-intel-core-i5-13420h-8-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3050-english-win11-mica-silver-english-mica-silver/N70250131V/p/?o=b05070aa7baa6ecb"
@@ -1743,7 +1743,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نزل من 48,799 لـ 48,537.35 جنيه — وفّرت 261.65 جنيه"
+   "verdict_reason": "نون أرخص سعر حالي 48,592 جنيه"
   },
   {
    "category": "audio",
