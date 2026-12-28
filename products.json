@@ -128,7 +128,7 @@
   "currency": "EGP",
   "notes": "المصدر الوحيد للأسعار. لا أسعار مخترعة: كل سعر من صفحة متجر أو زحف موثّق بتاريخ فحص. stale=true يعني آخر سعر مسجل قديم وليس سعرًا حيًا.",
   "site": "https://ishtryemta.com/",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "version": 2
  },
  "products": [
@@ -2435,13 +2435,13 @@
    "drop": false,
    "id": "honor-x5c-plus",
    "image": "https://www.reichhalter.it/media/c0/76/0a/1758936793/16b3c1fa-7a65-4686-aee5-7c1b55f46966.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "هونر X5c بلس — 4 جيجا رام + 128 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/W9GJCWx",
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 9500,
      "price": 9260,
      "stale": false,
@@ -2452,7 +2452,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x5c-plus-4g-dual-sim-4gb-ram-128gb-midnight-black-middle-east-version/N70221570V/p/?o=c3d0fcf39087500a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 10499,
      "price": 9300,
      "stale": false,
@@ -2472,16 +2472,16 @@
    "drop": false,
    "id": "honor-x7d",
    "image": "https://mc-static.fast.eu/pics/30/30030481/30030481?993644534",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "هونر X7d — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/vNUmxEw",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
-     "old_price": 16666,
-     "price": 16388,
+     "last_checked": "2026-12-28",
+     "old_price": 17999,
+     "price": 17135,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/x7d-dual-sim-4g-8gb-256gb-desert-gold-honor-mpg3970101.html"
@@ -2490,12 +2490,12 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-velvet-black-middle-east-version/N70211444V/p/?o=e3abe6b13b3a34ae&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
-     "old_price": null,
+     "last_checked": "2026-12-28",
      "price": 15199,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-velvet-black-middle-east-version/N70211444V/p/?o=e3abe6b13b3a34ae"
+     "url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-velvet-black-middle-east-version/N70211444V/p/?o=e3abe6b13b3a34ae",
+     "old_price": null
     }
    ],
    "spec": "شاشة 6.77 بوصة 120Hz • بطارية 6500 • كاميرا 108MP • مقاومة IP65",
@@ -2510,7 +2510,7 @@
    "drop": false,
    "id": "infinix-hot-60-pro",
    "image": "https://f.nooncdn.com/p/pzsku/ZE288AA7BACCFE6A34667Z/45/_/1779709339/6241683d-8ee6-43d2-ac73-d127b8cc8311.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "إنفينكس هوت 60 برو — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
@@ -2529,7 +2529,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hot-60-pro-dual-sim-titanium-silver-8-8gb-ram-256gb-4g-middle-east-version/N70204531V/p/?o=a69712d8757dde3c&shareId=d5e6a3e2-ec4f-4494-96c9-c885664af662&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 19799,
      "price": 14299,
      "stale": false,
@@ -2546,16 +2546,16 @@
   {
    "category": "phones",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "infinix-hot-60i",
    "image": "https://f.nooncdn.com/p/pzsku/Z70E5D58C717BF47C7B94Z/45/_/1779705967/fbaae614-c487-4e90-a658-1e2c43e4d50e.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "إنفينكس هوت 60i — 6 جيجا رام + 128 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/j9zLJjJ",
      "in_stock": false,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 13220,
      "price": 9999,
      "stale": true,
@@ -2566,19 +2566,19 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hot-60i-dual-sim-sleek-black-6-6gb-ram-128gb-4g-middle-east-version/N70204489V/p/?o=c1323c26d47edd5f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
-     "old_price": 14999,
-     "price": 13999,
+     "last_checked": "2026-12-28",
+     "price": 11316,
      "stale": false,
      "store": "noon",
-     "url": "https://www.noon.com/egypt-en/hot-60i-dual-sim-sleek-black-6-6gb-ram-128gb-4g-middle-east-version/N70204489V/p/?o=c1323c26d47edd5f"
+     "url": "https://www.noon.com/egypt-en/hot-60i-dual-sim-sleek-black-6-6gb-ram-128gb-4g-middle-east-version/N70204489V/p/?o=c1323c26d47edd5f",
+     "old_price": null
     }
    ],
    "spec": "شاشة IPS 6.7 بوصة 120Hz • بطارية 5160 • كاميرا 50MP • شحن 45W",
    "stores_priced": 2,
    "stores_tracked": 2,
-   "verdict": "wait",
-   "verdict_reason": "السعر طلع من 9,999 لـ 13,999 جنيه وباقي قطعة واحدة بس على نون — استنى نزول"
+   "verdict": "buy",
+   "verdict_reason": "نزل من 13,999 لـ 11,316 — وفّرت 2,683 جنيه"
   },
   {
    "category": "phones",
@@ -2586,14 +2586,14 @@
    "drop": false,
    "id": "infinix-hot-70",
    "image": "https://f.nooncdn.com/p/pzsku/Z28782675BDD88BD1AAE6Z/45/_/1783937284/fe56f39d-67f1-4f03-a457-78aaf8b9cc00.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "إنفينكس هوت 70 — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/aJHqePQ",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 16120,
      "price": 14050,
      "stale": false,
@@ -2604,7 +2604,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/hot-70-dual-sim-dive-blue-8gb-ram-256gb-middle-east-version/N70389539V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 17999,
      "price": 13499,
      "stale": false,
@@ -2624,14 +2624,14 @@
    "drop": true,
    "id": "infinix-note-50s",
    "image": "https://files.easystore.om/media/Titanium_Grey_1-1781180544536.webp",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "إنفينكس نوت 50s (5G) — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/AGWk14A",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 24192,
      "price": 20425,
      "stale": false,
@@ -2642,8 +2642,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/note-50-s-dual-sim-titanium-grey-8gb-ram-256gb-5g-middle-east-version/N70166624V/p/?o=ffeaed2b0512a9dd&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
-     "old_price": null,
+     "last_checked": "2026-12-28",
      "price": 20444,
      "read_at": "2026-12-19T19:19:00+02:00",
      "stale": false,
