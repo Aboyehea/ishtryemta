@@ -7065,6 +7065,7 @@
       "image": "https://f.nooncdn.com/p/pzsku/ZEFCCF2CA7E03A500BC47Z/45/_/1772091265/bf057696-f7d0-4b75-9362-2a9dad781f74.jpg",
       "last_checked": "2026-12-28",
       "name": "سامسونج جالاكسي A56 (5G) — 8 جيجا رام + 256 جيجا — رمادي فاتح",
+      "old_price": null,
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a56-5g-dual-sim-awesome-light-gray-8gb-ram-256gb-middle-east-version/N70158928V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -7082,8 +7083,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "wait",
-      "verdict_reason": "السعر طلع من 24,999 لـ 28,050 — استنى نزول",
-      "old_price": null
+      "verdict_reason": "السعر طلع من 24,999 لـ 28,050 — استنى نزول"
     },
     {
       "category": "phones",
@@ -7093,6 +7093,7 @@
       "image": "https://f.nooncdn.com/p/pzsku/Z8FB1207C853365196AE1Z/45/_/1785071903/4dfc090f-1a07-42e6-b2d1-61c7aeb25079.jpg",
       "last_checked": "2026-12-28",
       "name": "ريدمي A7 (4G) — 3 جيجا رام + 64 جيجا — أسود",
+      "old_price": 9500,
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/redmi-a7-dual-sim-black-3gb-ram-64gb-4g-middle-east-version/N70399962V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
@@ -7110,8 +7111,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر متتبّع حاليًا 7,840 جنيه",
-      "old_price": 9500
+      "verdict_reason": "نون أرخص سعر متتبّع حاليًا 7,840 جنيه"
     },
     {
       "category": "phones",
@@ -59509,6 +59509,82 @@
       "stores_tracked": 1,
       "verdict": "buy",
       "verdict_reason": "نزل من 18,302 لـ 18,199 — وفّرت 103 جنيه"
+    },
+    {
+      "category": "audio",
+      "compare": true,
+      "drop": false,
+      "id": "apple-airpods-pro-3-white",
+      "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/12/4779331/1.jpg?1314",
+      "last_checked": "2026-12-28",
+      "name": "سماعات آبل AirPods Pro 3 — عزل ضوضاء — أبيض",
+      "retailers": [
+        {
+          "affiliate_url": "https://jmia.io/McTkQUo",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-28",
+          "old_price": null,
+          "price": 18999,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/apple-airpods-pro-3-133977421.html"
+        },
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/airpods-pro-3-wireless-earbuds-bluetooth-headphones-active-noise-cancellation-hearing-test-hearing-aid-hearing-protection-features-heart-rate-sensing-during-workouts-live-translation-high-fidelity-sound-h2-chip-usb-c-charging-white/N70212301V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-28",
+          "old_price": null,
+          "price": 12294.15,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/airpods-pro-3-wireless-earbuds-bluetooth-headphones-active-noise-cancellation-hearing-test-hearing-aid-hearing-protection-features-heart-rate-sensing-during-workouts-live-translation-high-fidelity-sound-h2-chip-usb-c-charging-white/N70212301V/p/"
+        }
+      ],
+      "spec": "سماعات لاسلكية بعزل ضوضاء نشط، شريحة H2، علبة شحن USB-C، لون أبيض",
+      "stores_priced": 2,
+      "stores_tracked": 1,
+      "verdict": "wait",
+      "verdict_reason": "سعر نون المرجعي 12,294.15 جنيه، وجوميا أغلى منه بـ6,704.85 جنيه على نفس النسخة — متشتريش دلوقتي خالص واستنى سعر جوميا ينزل."
+    },
+    {
+      "category": "watches",
+      "compare": true,
+      "drop": false,
+      "id": "oraimo-watch-5-osw-805-black",
+      "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/67/4783521/1.jpg?7975",
+      "last_checked": "2026-12-28",
+      "name": "ساعة أورايمو Watch 5 الذكية — مكالمات بلوتوث — أسود",
+      "retailers": [
+        {
+          "affiliate_url": "https://jmia.io/DxGwJhz",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-28",
+          "old_price": 2000,
+          "price": 1395,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/oraimo-watch-5-bluetooth-call-smart-watch-with-2.01-hd-display-125387476.html"
+        },
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/watch-5-bluetooth-call-smart-watch-2-01inch-hd-display-fitness-watch-300-mah-scratch-resistant-anti-explosion-tempered-glass-screen-with-100-sports-modes-blood-oxygen-heart-rate-monitor-waterproof-light-chrome-black/N70106538V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-28",
+          "old_price": null,
+          "price": 1499,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/watch-5-bluetooth-call-smart-watch-2-01inch-hd-display-fitness-watch-300-mah-scratch-resistant-anti-explosion-tempered-glass-screen-with-100-sports-modes-blood-oxygen-heart-rate-monitor-waterproof-light-chrome-black/N70106538V/p/"
+        }
+      ],
+      "spec": "ساعة ذكية بشاشة 2.01 بوصة HD ومكالمات بلوتوث، موديل OSW-805، لون أسود، هدية رأس سنة",
+      "stores_priced": 2,
+      "stores_tracked": 1,
+      "verdict": "buy",
+      "verdict_reason": "جوميا أرخص بـ104 جنيه من سعر نون المرجعي على نفس الساعة، والسعر نازل من 2,000 لـ1,395 وباقي قطعتين — هدية رأس سنة، اشتري دلوقتي."
     }
   ]
 }
