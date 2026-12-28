@@ -2491,11 +2491,11 @@
           "custom_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-28",
+          "old_price": null,
           "price": 15199,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-velvet-black-middle-east-version/N70211444V/p/?o=e3abe6b13b3a34ae",
-          "old_price": null
+          "url": "https://www.noon.com/egypt-en/x7d-dual-sim-8gb-ram-256gb-4g-velvet-black-middle-east-version/N70211444V/p/?o=e3abe6b13b3a34ae"
         }
       ],
       "spec": "شاشة 6.77 بوصة 120Hz • بطارية 6500 • كاميرا 108MP • مقاومة IP65",
@@ -2567,11 +2567,11 @@
           "custom_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-28",
+          "old_price": null,
           "price": 11316,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/hot-60i-dual-sim-sleek-black-6-6gb-ram-128gb-4g-middle-east-version/N70204489V/p/?o=c1323c26d47edd5f",
-          "old_price": null
+          "url": "https://www.noon.com/egypt-en/hot-60i-dual-sim-sleek-black-6-6gb-ram-128gb-4g-middle-east-version/N70204489V/p/?o=c1323c26d47edd5f"
         }
       ],
       "spec": "شاشة IPS 6.7 بوصة 120Hz • بطارية 5160 • كاميرا 50MP • شحن 45W",
@@ -3284,7 +3284,7 @@
       "drop": true,
       "id": "ariston-heater-speed-evo-10ng-gas",
       "image": "https://f.nooncdn.com/p/pzsku/Z6D63F0B866CB0BE71443Z/45/_/1779791407/10035618-81c7-4c72-9c20-7c77e9fed7b8.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "سخان أريستون سبيد إيفو 10 NG — 10 لتر غاز",
       "old_price": 10000,
       "retailers": [
@@ -3302,9 +3302,9 @@
           "affiliate_url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-with-adaptor-speed-evo-10-l-ng-adpt-white/N70249482V/p/?o=ae49bd8e43f24bfe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": null,
-          "price": 5886.75,
+          "price": 5864.85,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/ariston-water-heater-10-liter-natural-gas-with-adaptor-speed-evo-10-l-ng-adpt-white/N70249482V/p/?o=ae49bd8e43f24bfe"
@@ -3314,7 +3314,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نزل من 5,899.85 لـ 5,886.75 — وفّرت 13.1 جنيه"
+      "verdict_reason": "نزل من 5,886.75 لـ 5,864.85 — وفّرت 21.9 جنيه"
     },
     {
       "category": "heaters",
@@ -3322,14 +3322,14 @@
       "drop": false,
       "id": "fresh-heater-gas-10l-500021925",
       "image": "https://tv-it.com/storage/shada/water-heaters/water-heater-fresh-gas-10-liters-1.webp",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "سخان فريش غاز — 10 لتر موديل 500021925",
       "old_price": 6999,
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/mHJ0J6l",
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 6999,
           "price": 6399,
           "stale": false,
@@ -3349,13 +3349,13 @@
       "drop": false,
       "id": "fresh-heater-relax-50",
       "image": "https://dwecxxryy5p59.cloudfront.net/catalogs/b/c/7/2/bc72025b60bb772f5a6fe9570cc18eac6858be22_fresh_electric_water_heater_relax_50_liters.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "سخان فريش Relax — 50 لتر كهرباء",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/CSkiQzh",
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 3299,
           "stale": false,
@@ -3375,7 +3375,7 @@
       "drop": false,
       "id": "fresh-heater-relax-80",
       "image": "https://f.nooncdn.com/p/pzsku/Z643E75232F3585FDE846Z/45/_/1778747933/2f9480d7-e9eb-4833-a4c2-cb2798f758a8.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "سخان فريش Relax — 80 لتر كهرباء",
       "old_price": 4210.92,
       "retailers": [
@@ -3383,7 +3383,7 @@
           "affiliate_url": "https://jmia.io/Ec5VKWK",
           "deep_link_todo": false,
           "in_stock": false,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 4292.87,
           "price": 3799,
           "stale": true,
@@ -3394,7 +3394,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/electric-water-heater-relax-80-liter-500008903-white/N46494506A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 3879,
           "stale": false,
@@ -3406,7 +3406,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 3,879 جنيه"
+      "verdict_reason": "نون أرخص سعر حالي 3,879 جنيه وباقي 4 قطع بس"
     },
     {
       "category": "heaters",
@@ -3414,14 +3414,14 @@
       "drop": false,
       "id": "zanussi-heater-zye05031wn-50",
       "image": "https://f.nooncdn.com/p/pzsku/ZA073032F83C77EA6D520Z/45/_/1790783197/aacc82fd-83d0-4d76-9d54-6cb4980a33e7.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "سخان زانوسي ZYE05031WN تيرمو بلس — 50 لتر كهرباء",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/viwgdDy",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 4319,
           "price": 3949,
           "stale": false,
@@ -3432,7 +3432,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/zanussi-electric-water-heater-50-liter-digital-termo-plus-white-zye05031wn/ZA073032F83C77EA6D520Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 5089,
           "stale": false,
@@ -3452,7 +3452,7 @@
       "drop": false,
       "id": "haier-43-h43s80gfx",
       "image": "https://wholesaleelectronics.com.bd/wp-content/uploads/2026/11/Haier-43-Inch-QLED-FHD-Google-TV-H43S80GFX-05.png",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "هاير 43 بوصة H43S80GFX — QLED FHD جوجل TV",
       "retailers": [
         {
@@ -3468,9 +3468,9 @@
           "affiliate_url": "https://www.noon.com/egypt-en/43-inch-full-hd-smart-google-tv-with-wide-color-gamut-hdr10-chromecast-bluetooth-5-1-built-in-satellite-receiver-h43s80gfx-black/N70379490V/p/?o=dceed6879e2f2dae&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": null,
-          "price": 13099,
+          "price": 13499,
           "read_at": "2026-12-19T19:54:00+02:00",
           "stale": false,
           "store": "noon",
@@ -3481,7 +3481,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 13,099 جنيه"
+      "verdict_reason": "نون أرخص سعر حالي 13,499 جنيه وباقي 4 قطع بس"
     },
     {
       "category": "screens",

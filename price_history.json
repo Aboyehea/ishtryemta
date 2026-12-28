@@ -3379,6 +3379,11 @@
     {
       "date": "2026-12-25",
       "lowest": 5886.75
+    },
+    {
+      "date": "2026-12-28",
+      "lowest": 5864.85,
+      "store": "noon"
     }
   ],
   "ariston-water-heater-10-liter-natural-gas-speed": [
@@ -9493,11 +9498,21 @@
       "date": "2026-12-21",
       "lowest": 6399,
       "store": "jumia"
+    },
+    {
+      "date": "2026-12-28",
+      "lowest": 6399,
+      "store": "jumia"
     }
   ],
   "fresh-heater-relax-50": [
     {
       "date": "2026-12-21",
+      "lowest": 3299,
+      "store": "jumia"
+    },
+    {
+      "date": "2026-12-28",
       "lowest": 3299,
       "store": "jumia"
     }
@@ -9546,6 +9561,11 @@
     {
       "date": "2026-12-18",
       "lowest": 3879
+    },
+    {
+      "date": "2026-12-28",
+      "lowest": 3879,
+      "store": "noon"
     }
   ],
   "fresh-mechanical-microwave-25-liter-solo-silver": [
@@ -10724,6 +10744,11 @@
     {
       "date": "2026-12-23",
       "lowest": 13099
+    },
+    {
+      "date": "2026-12-28",
+      "lowest": 13499,
+      "store": "noon"
     }
   ],
   "haier-43inch-h43k75ffx-fhd": [
@@ -38400,6 +38425,11 @@
     {
       "date": "2026-12-23",
       "lowest": 3949
+    },
+    {
+      "date": "2026-12-28",
+      "lowest": 3949,
+      "store": "jumia"
     }
   ],
   "zanussi-washer-8": [
