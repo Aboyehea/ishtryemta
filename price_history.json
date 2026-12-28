@@ -9419,6 +9419,11 @@
   {
    "date": "2026-12-18",
    "lowest": 23344
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 23344,
+   "store": "noon"
   }
  ],
  "fresh-heater-gas-10l-500021925": [
@@ -11005,6 +11010,11 @@
   {
    "date": "2026-12-18",
    "lowest": 13990
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 13990,
+   "store": "noon"
   }
  ],
  "half-finger-gym-gloves": [
@@ -24263,6 +24273,11 @@
    "date": "2026-12-21",
    "lowest": 4699,
    "store": "noon"
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 4533.28,
+   "store": "noon"
   }
  ],
  "olympic-heater-turbo": [
@@ -25807,6 +25822,11 @@
   {
    "date": "2026-12-19",
    "lowest": 8427
+  },
+  {
+   "date": "2026-12-28",
+   "lowest": 8427,
+   "store": "jumia"
   }
  ],
  "philips-airfryer-xl-1700w-50-60hz-6-2l-1-2kgs-see": [
@@ -34191,6 +34211,11 @@
   },
   {
    "date": "2026-12-23",
+   "lowest": 8665,
+   "store": "jumia"
+  },
+  {
+   "date": "2026-12-28",
    "lowest": 8665,
    "store": "jumia"
   }
