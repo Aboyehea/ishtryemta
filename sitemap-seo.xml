@@ -5629,13 +5629,19 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/dell-vostro-15-ryzen-7-3700u-8gb-512gb-vs-dell-vostro-3515-ryzen-7-3700u-8gb-512gb.html</loc>
+    <loc>https://ishtryemta.com/compare/dell-pro-15-pv15250-i5-vs-dell-latitude-3450-core-i5-1335u-8gb.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/dell-vostro-3530-core-i3-1305u-8gb-512gb-vs-dell-latitude-3450-core-i5-1335u-8gb.html</loc>
+    <loc>https://ishtryemta.com/compare/dell-pro-15-pv15250-i5-vs-dell-vostro-3530-core-i3-1305u-8gb-512gb.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/dell-vostro-15-ryzen-7-3700u-8gb-512gb-vs-dell-vostro-3515-ryzen-7-3700u-8gb-512gb.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -6493,12 +6499,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/samsung-65-u8000h-vs-lg-65inch-65nu830b-4k.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/compare/samsung-65-u8000h-vs-samsung-65inch-ua65u8000huxeg-4k.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -6506,6 +6506,12 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/samsung-65-u8000h-vs-samsung-noon-tv-80994v.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/samsung-65inch-ua65u8000huxeg-4k-vs-lg-65inch-65nu830b-4k.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -7717,13 +7723,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-audio.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-sports.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-sports.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-audio.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -7747,13 +7753,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
