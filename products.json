@@ -12547,19 +12547,19 @@
     {
       "category": "kitchen",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "bosch-gas-cooker-5-burners-90-cm-stainless-steel",
       "image": "https://f.nooncdn.com/p/pzsku/Z10BFE3D356539C584728Z/45/_/1779704354/bd40a620-0b6b-4afc-adda-bdca6d065d27.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "بوتاجاز بوش غاز 5 شعلة 90 سم ستانلس ستيل HGV1F8Y52S",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/bosch-gas-cooker-5-burners-90-cm-stainless-steel-hgv1f8y52s-hgv1f8y52s-stainless-steel/N70293356V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": null,
-          "price": 17360,
+          "price": 17369,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/bosch-gas-cooker-5-burners-90-cm-stainless-steel-hgv1f8y52s-hgv1f8y52s-stainless-steel/N70293356V/p/"
@@ -12569,7 +12569,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نزل من 17,499 لـ 17,360 — وفّرت 139 جنيه"
+      "verdict_reason": "نون أرخص سعر حالي 17,369 جنيه وباقي قطعة واحدة بس"
     },
     {
       "category": "kitchen",
@@ -12577,14 +12577,14 @@
       "drop": false,
       "id": "zanussi-5-burner-gas-cooker-full-safety-features",
       "image": "https://f.nooncdn.com/p/pzsku/Z297B07C32D4A6936268BZ/45/_/1785270863/e27227aa-960f-4c05-b4ca-d84302a2ddd8.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "بوتاجاز زانوسي كول ماكس غاز 5 شعلة ZCG94396XB — فضي",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/zanussi-5-burner-gas-cooker-full-safety-features-cool-max-automatic-ignition-zcg94396xb-silver/Z297B07C32D4A6936268BZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 22000,
           "price": 18499,
           "stale": false,
@@ -12601,19 +12601,19 @@
     {
       "category": "kitchen",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "series-6-gas-range-cooker-stainless-steel",
       "image": "https://f.nooncdn.com/p/pzsku/ZB835FD199856013DB002Z/45/_/1779705011/b1645121-b27f-4459-9ae1-4cca7adb805a.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "بوتاجاز بوش سيريس 6 غاز ستانلس ستيل HGP3I8W50S",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/series-6-gas-range-cooker-stainless-steel-hgp3i8w50s-stainless-steel-black/N70178497V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
-          "old_price": null,
-          "price": 21999,
+          "last_checked": "2026-12-28",
+          "old_price": 25999,
+          "price": 22999,
           "read_at": "2026-12-20T02:14:00+02:00",
           "stale": false,
           "store": "noon",
@@ -12624,7 +12624,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نزل من 23,599 لـ 21,999 — وفّرت 1,600 جنيه وباقي قطعة واحدة بس"
+      "verdict_reason": "أقل سعر متاح على نون 22,999 جنيه وباقي قطعتين بس"
     },
     {
       "category": "kitchen",
@@ -12632,16 +12632,16 @@
       "drop": false,
       "id": "series-8-gas-range-cooker-hjy5g7v61s-black",
       "image": "https://f.nooncdn.com/p/pzsku/ZA9317312064B6378FE2FZ/45/_/1779715019/47e89b8b-d0e5-4d59-bbd5-358349185fca.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "بوتاجاز بوش سيريس 8 غاز HJY5G7V61S — أسود",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/series-8-gas-range-cooker-hjy5g7v61s-black/N70178498V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
-          "old_price": 40000,
-          "price": 32900,
+          "last_checked": "2026-12-28",
+          "old_price": 39999,
+          "price": 33200,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/series-8-gas-range-cooker-hjy5g7v61s-black/N70178498V/p/"
@@ -12651,7 +12651,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 32,900 جنيه"
+      "verdict_reason": "نون أرخص سعر حالي 33,200 جنيه وباقي قطعة واحدة بس"
     },
     {
       "category": "heaters",
@@ -12659,16 +12659,16 @@
       "drop": false,
       "id": "electric-water-heater-relax-30-liter-ewh-relax",
       "image": "https://f.nooncdn.com/p/pzsku/Z7B103C7416D7C3E1953AZ/45/_/1778748219/9684e325-5163-4b04-b4a6-9b3bc00d7619.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "سخان فريش ريلاكس كهرباء 30 لتر — أبيض",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/electric-water-heater-relax-30-liter-ewh-relax-30l-white/N46494496A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 3299,
-          "price": 3005.4,
+          "price": 3032.6,
           "read_at": "2026-12-23T15:10:07+02:00",
           "stale": false,
           "store": "noon",
@@ -12679,9 +12679,9 @@
           "affiliate_url": "https://jmia.io/FvgoK2p",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
-          "old_price": null,
-          "price": 3850,
+          "last_checked": "2026-12-28",
+          "old_price": 3850,
+          "price": 3099,
           "read_at": "2026-12-23T15:10:07+02:00",
           "stale": false,
           "store": "jumia",
@@ -12692,7 +12692,7 @@
       "stores_priced": 2,
       "stores_tracked": 2,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 3,005.40 جنيه"
+      "verdict_reason": "نون أرخص سعر حالي 3,032.60 جنيه"
     },
     {
       "category": "heaters",
@@ -12700,25 +12700,26 @@
       "drop": false,
       "id": "electric-water-heater-relax-40-liter-white",
       "image": "https://f.nooncdn.com/p/pzsku/Z20278FED21C2DCE1E25DZ/45/1753521036/3c3310e7-05ba-4454-a411-34a000b32a17.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "سخان فريش ريلاكس كهرباء 40 لتر — أبيض",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/electric-water-heater-relax-40-liter-white/Z20278FED21C2DCE1E25DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": false,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "price": 3150,
           "read_at": "2026-12-23T15:10:07+02:00",
           "stale": true,
           "store": "noon",
+          "unavailable": true,
           "url": "https://www.noon.com/egypt-en/electric-water-heater-relax-40-liter-white/Z20278FED21C2DCE1E25DZ/p/"
         },
         {
           "affiliate_todo": "mint jmia.io short link",
           "affiliate_url": "https://jmia.io/vPrZA9B",
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 3664,
           "price": 3053,
           "read_at": "2026-12-23T15:10:07+02:00",
