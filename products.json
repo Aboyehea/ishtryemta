@@ -135,10 +135,10 @@
   {
    "category": "phones",
    "compare": false,
-   "drop": true,
+   "drop": false,
    "id": "redmi-note-15",
    "image": "https://www.tgfone.com/img_master/product/medium/20260115170512_1.jpg?v=2026-01-15%2017:05:13",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "ريدمي نوت 15 (4G) — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
@@ -147,7 +147,7 @@
      "in_stock": false,
      "last_checked": "2026-12-25",
      "price": 19000,
-     "stale": false,
+     "stale": true,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/redmi-note-15-dual-sim-4g-8gb-256gb-glacier-blue-xiaomi-mpg3968142.html"
     },
@@ -164,7 +164,8 @@
      "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-blue-8gb-ram-256gb-4g-middle-east-version/N70286269V/p/?o=e0df4dab78107cfe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
+     "old_price": null,
      "price": 17999,
      "stale": false,
      "store": "noon",
@@ -180,10 +181,10 @@
   {
    "category": "phones",
    "compare": true,
-   "drop": true,
+   "drop": false,
    "id": "galaxy-a17",
    "image": "https://f.nooncdn.com/p/pzsku/ZDCCD849DD0EE53D33027Z/45/_/1774535657/e99b181e-6424-412c-9119-7a835125c506.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "سامسونج جالاكسي A17 (4G) — 8 جيجا رام + 256 جيجا",
    "old_price": 18888,
    "retailers": [
@@ -200,7 +201,7 @@
      "affiliate_url": "https://jmia.io/8qjyMLC",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 19999,
      "price": 17935,
      "stale": false,
@@ -211,9 +212,9 @@
      "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-gray-8gb-ram-256gb-middle-east-version/N70214274V/p/?o=dc70b4c5afeb136c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 18888,
-     "price": 16699,
+     "price": 17490,
      "stale": false,
      "store": "noon",
      "url": "https://www.noon.com/egypt-en/galaxy-a17-dual-sim-4g-gray-8gb-ram-256gb-middle-east-version/N70214274V/p/?o=dc70b4c5afeb136c"
@@ -222,8 +223,8 @@
    "spec": "نسخة LTE • شاشة Super AMOLED",
    "stores_priced": 2,
    "stores_tracked": 2,
-   "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 16,699 جنيه — السعر نازل، اشتري دلوقتي"
+   "verdict": "wait",
+   "verdict_reason": "السعر طلع من 16,699 لـ 17,490 — استنى نزول"
   },
   {
    "category": "phones",
@@ -231,7 +232,7 @@
    "drop": false,
    "id": "infinix-note-60",
    "image": "https://i00.eu/img/546/1600x1600/cfhxgeic/821056.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "إنفينكس نوت 60 (5G) — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
@@ -246,7 +247,7 @@
      "affiliate_url": "https://jmia.io/rqXbuYA",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": 24090,
      "price": 20639,
      "stale": false,
@@ -266,15 +267,15 @@
    "drop": false,
    "id": "realme-c85-pro",
    "image": "https://f.nooncdn.com/p/pzsku/ZC74C24C6576B689F03CCZ/45/_/1779345616/b7f162ef-8e79-4b0b-9e1e-baead8212206.jpg?width=800",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "ريلمي C85 برو — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/36RtXmQ",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
-     "old_price": 26099,
+     "last_checked": "2026-12-28",
+     "old_price": 19424,
      "price": 18499,
      "stale": false,
      "store": "jumia",
@@ -293,7 +294,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/c85-pro-dual-sim-peacock-green-8gb-ram-256gb-4g-middle-east-version/N70270742V/p/?o=fe1244a5601ce9cb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": null,
      "price": 16900,
      "stale": false,
@@ -305,7 +306,7 @@
    "stores_priced": 2,
    "stores_tracked": 2,
    "verdict": "buy",
-   "verdict_reason": "نون أرخص سعر حالي 16,900 جنيه وباقي 3 قطع بس"
+   "verdict_reason": "نون أرخص سعر حالي 16,900 جنيه وباقي قطعتين بس"
   },
   {
    "category": "phones",
@@ -313,16 +314,16 @@
    "drop": false,
    "id": "honor-x8d",
    "image": "https://img.cartimex.com/v2/upload/HONOR-X8D-512-BK%20gr.jpg",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-28",
    "name": "هونر X8d — 8 جيجا رام + 256 جيجا",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/rOUJBnr",
      "deep_link_todo": false,
      "in_stock": false,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "price": 13737,
-     "stale": true,
+     "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/honor-x8d-6.77-8gb-ram256gb-rom-android-16-4g-velvet-grey-134157407.html"
     },
@@ -330,7 +331,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/x8d-dual-sim-4g-velvet-grey-8gb-ram-256gb-middle-east-version/N70276629V/p/?o=e0a7f856414fd16d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "custom_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-25",
+     "last_checked": "2026-12-28",
      "old_price": null,
      "price": 19142,
      "stale": false,
@@ -342,7 +343,7 @@
    "stores_priced": 1,
    "stores_tracked": 1,
    "verdict": "wait",
-   "verdict_reason": "فرق كبير بين آخر سعر على جوميا (13,737) وسعر نون الحالي (19,142) — راجع جوميا قبل ما تشتري"
+   "verdict_reason": "نون أرخص سعر حالي 19,142 جنيه وباقي قطعتين، وجوميا غير متوفر حاليًا — متشتريش دلوقتي واستنى نزول"
   },
   {
    "category": "phones",
@@ -59525,19 +59526,19 @@
   {
    "category": "audio",
    "compare": true,
-   "drop": false,
+   "drop": true,
    "id": "sony-wh-1000xm5-black",
    "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/15/2021231/1.jpg?4420",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "name": "سماعات سوني WH-1000XM5 لاسلكية — عزل ضوضاء — أسود",
    "retailers": [
     {
      "affiliate_url": "https://jmia.io/KkyZzy9",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-27",
+     "last_checked": "2026-12-28",
      "old_price": 23463,
-     "price": 18448.97,
+     "price": 18199,
      "stale": false,
      "store": "jumia",
      "url": "https://www.jumia.com.eg/ar/sony-wireless-headphone-wh-1000xm5-black-132120251.html"
@@ -59546,7 +59547,7 @@
      "affiliate_url": "https://www.noon.com/egypt-en/wh-1000xm5-wireless-noise-cancelling-headphones-black/N53330542A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
      "deep_link_todo": false,
      "in_stock": true,
-     "last_checked": "2026-12-27",
+     "last_checked": "2026-12-28",
      "old_price": 19999,
      "price": 18302,
      "stale": false,
@@ -59557,8 +59558,8 @@
    "spec": "سماعات رأس لاسلكية بعزل ضوضاء، لون أسود، موديل WH-1000XM5",
    "stores_priced": 2,
    "stores_tracked": 1,
-   "verdict": "wait",
-   "verdict_reason": "سعر نون المرجعي 18,302 جنيه وجوميا 18,448.97، فرق صغير وباقي قطعة واحدة في المتجرين والسعر عالي — متشتريش دلوقتي واستنى نزول أوضح."
+   "verdict": "buy",
+   "verdict_reason": "نزل من 18,302 لـ 18,199 — وفّرت 103 جنيه"
   }
  ]
 }
