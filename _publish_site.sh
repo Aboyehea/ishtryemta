@@ -58,3 +58,8 @@ cat > dist/_redirects <<'REDIR'
 REDIR
 
 echo "dist assembled: $(find dist -type f | wc -l) files"
+
+# Security files must reach dist explicitly (hidden dirs can be skipped by generic copies).
+cp _headers dist/_headers
+mkdir -p dist/.well-known
+cp .well-known/security.txt dist/.well-known/security.txt
