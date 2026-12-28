@@ -26709,6 +26709,11 @@
     {
       "date": "2026-12-23",
       "lowest": 50600
+    },
+    {
+      "date": "2026-12-28",
+      "lowest": 48999,
+      "store": "noon"
     }
   ],
   "playstation-5-slim-console-international-version-2": [
@@ -26861,6 +26866,11 @@
       "date": "2026-12-26",
       "lowest": 50489.01,
       "store": "noon"
+    },
+    {
+      "date": "2026-12-28",
+      "lowest": 50987.4,
+      "store": "noon"
     }
   ],
   "playstation-5-uae-version-console-disc-version": [
@@ -27002,6 +27012,11 @@
     {
       "date": "2026-12-26",
       "lowest": 16950.85,
+      "store": "noon"
+    },
+    {
+      "date": "2026-12-28",
+      "lowest": 16938.2,
       "store": "noon"
     }
   ],
