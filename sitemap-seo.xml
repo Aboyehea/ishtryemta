@@ -668,13 +668,13 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/realme-c100-4g-6gb-128gb-white.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ishtryemta.com/price/realme-c85-4g-8gb-256gb-black.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7591,13 +7591,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-beauty.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-laptops.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-laptops.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-beauty.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -7627,13 +7627,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-home.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-home.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -7675,13 +7675,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-big.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-baby.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-baby.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-big.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -7729,12 +7729,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
@@ -7743,6 +7737,12 @@
   <url>
     <loc>https://ishtryemta.com/offers/noon-car.html</loc>
     <lastmod>2026-12-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
