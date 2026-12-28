@@ -36641,6 +36641,11 @@
     {
       "date": "2026-12-20",
       "lowest": 10299
+    },
+    {
+      "date": "2026-12-28",
+      "lowest": 10199,
+      "store": "noon"
     }
   ],
   "vertical-electric-water-heater-with-titanshield": [
