@@ -12220,17 +12220,17 @@
     {
       "category": "big",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "ai-eco-master-1-5-hp-inverter-cool-only-split-ac",
       "image": "https://f.nooncdn.com/p/pzsku/Z96E3D8E6D0B3EF0FE3BBZ/45/_/1778592381/110cbb9a-b20f-4082-8bd6-cd13eafb6e18.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "تكييف AI إيكو ماستر 1.5 حصان انفرتر بارد فقط M1SEFT-12CRDN8F — أبيض",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/ai-eco-master-1-5-hp-inverter-cool-only-split-ac-m1seft-12crdn8f-m1seft-12crdn8f-white/N70213986V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 23399,
           "stale": false,
@@ -12242,22 +12242,22 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نزل من 24,330 لـ 23,399 جنيه على نون — أرخص سعر حالي"
+      "verdict_reason": "نون أرخص سعر حالي 23,399 جنيه"
     },
     {
       "category": "big",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "haier-split-air-conditioner-1-5-hp-cooling-and",
       "image": "https://f.nooncdn.com/p/pzsku/ZF849B34A95406C01D6FDZ/45/_/1779093935/da1ef9c7-c87b-4a88-aebe-e5511ca86deb.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "تكييف هاير سبليت 1.5 حصان بارد/ساخن انفرتر HSU-12KHQIF — أسود",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/haier-split-air-conditioner-1-5-hp-cooling-and-heating-inverter-motor-hsu-12khqif-black/N70212067V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 27998.96,
           "price": 26500,
           "stale": false,
@@ -12269,22 +12269,22 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 26,500 جنيه وباقي قطعة واحدة — السعر نازل، اشتري دلوقتي"
+      "verdict_reason": "نون أرخص سعر حالي 26,500 جنيه وباقي قطعة واحدة بس"
     },
     {
       "category": "big",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "air-conditioner-mission-pro-cooling-only-1-5-msct",
       "image": "https://f.nooncdn.com/p/pzsku/ZEB9279EC4B5912A86244Z/45/_/1778592113/29a7310e-d5be-44d6-9080-6fc618ad5b5e.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "تكييف ميشن برو 1.5 حصان بارد فقط MSCT-12CR-N — أبيض",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/air-conditioner-mission-pro-cooling-only-1-5-msct-12cr-n-white/N70081053V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 22199,
           "price": 20855,
           "stale": false,
@@ -12296,7 +12296,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نزل من 21,990 لـ 20,855 جنيه على نون — أرخص سعر حالي"
+      "verdict_reason": "نون أرخص سعر حالي 20,855 جنيه"
     },
     {
       "category": "big",
@@ -12304,14 +12304,14 @@
       "drop": false,
       "id": "cooling-only-split-mission-air-conditioner-2-25",
       "image": "https://f.nooncdn.com/p/pzsku/Z8B30BE0770040944BF1CZ/45/_/1778592352/24bbe216-3223-40c7-a785-5559eaa5a04f.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "تكييف ميشن سبليت 2.25 حصان بارد فقط MSC1T-18CR — أبيض",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/cooling-only-split-mission-air-conditioner-2-25-hp-msc1t-18cr-white/N70047004V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 31499,
           "stale": false,
@@ -12331,18 +12331,19 @@
       "drop": false,
       "id": "global-freestanding-gas-cooker-4-burners-55x55-cm",
       "image": "https://f.nooncdn.com/p/pzsku/ZD5D77955BD3F019582E5Z/45/1762931550/29de8428-932b-4ed4-ba61-725b1b299b87.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "بوتاجاز جلوبال غاز 4 شعلة 55×55 سم — أسود كامل بمقابض ذهبية",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/global-freestanding-gas-cooker-4-burners-55x55-cm-full-black-with-gold-knobs/ZD5D77955BD3F019582E5Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": false,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 5500,
           "price": 4500,
           "stale": true,
           "store": "noon",
+          "unavailable": true,
           "url": "https://www.noon.com/egypt-en/global-freestanding-gas-cooker-4-burners-55x55-cm-full-black-with-gold-knobs/ZD5D77955BD3F019582E5Z/p/"
         }
       ],
@@ -12358,18 +12359,19 @@
       "drop": false,
       "id": "global-55x55-cm-freestanding-gas-cooker-with-4",
       "image": "https://f.nooncdn.com/p/pzsku/ZF80BD80F8266040B5308Z/45/1756880905/af839d25-bd32-44b6-a60d-e21441e4f5b1.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "بوتاجاز جلوبال غاز 4 شعلة 55×55 سم — أسود",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/global-55x55-cm-freestanding-gas-cooker-with-4-burners-black/ZF80BD80F8266040B5308Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": false,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 5500,
           "price": 4500,
           "stale": true,
           "store": "noon",
+          "unavailable": true,
           "url": "https://www.noon.com/egypt-en/global-55x55-cm-freestanding-gas-cooker-with-4-burners-black/ZF80BD80F8266040B5308Z/p/"
         }
       ],
