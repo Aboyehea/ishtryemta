@@ -6159,7 +6159,7 @@
       "drop": false,
       "id": "tefal-iron-fv5751e2-2700w",
       "image": "https://f.nooncdn.com/p/pzsku/ZB8CEFD620FDED299A2C8Z/45/_/1779705405/f83985f9-af8c-421c-abe6-3d56fd5bcbf8.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "مكواة بخار تيفال Easygliss Plus FV5751E2 — 2700 وات",
       "retailers": [
         {
@@ -6168,7 +6168,7 @@
           "last_checked": "2026-12-19",
           "old_price": 3100,
           "price": 2740,
-          "stale": false,
+          "stale": true,
           "store": "jumia",
           "unavailable": true,
           "url": "https://www.jumia.com.eg/tefal-fv5751e0-easygliss-plus-steam-iron-2700-watt-and-continuous-steam-output-up-to-45-gminute-with-steam-boost-up-to-220-gminute-blue-1-year-warranty.-135073877.html"
@@ -6177,8 +6177,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/easygliss-plus-steam-iron-270-ml-2700-w-fv5751e2-blue-white/N70051385V/p/?o=a2b627783107e80a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
-          "old_price": null,
+          "last_checked": "2026-12-28",
           "price": 2599,
           "stale": false,
           "store": "noon",
@@ -6197,7 +6196,7 @@
       "drop": true,
       "id": "tefal-vacuum-tw3751eg",
       "image": "https://f.nooncdn.com/p/pzsku/Z342E8CCD3EE38EE6F450Z/45/_/1795741373/1b06d974-bd21-437f-952f-14ae47e46d47.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "مكنسة تيفال Compact Power TW3751EG — 750 وات 1.5 لتر",
       "old_price": 6999,
       "retailers": [
@@ -6205,9 +6204,9 @@
           "affiliate_url": "https://www.noon.com/egypt-en/compact-power-vacuum-cleaner-bagless-1-5l-capacity-2000-w-tw3751eg-black-blue/N70014588V/p/?o=dcdbc38133f6c95e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
-          "old_price": null,
-          "price": 4900,
+          "last_checked": "2026-12-28",
+          "old_price": 5299,
+          "price": 4980,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/compact-power-vacuum-cleaner-bagless-1-5l-capacity-2000-w-tw3751eg-black-blue/N70014588V/p/?o=dcdbc38133f6c95e"
@@ -6217,7 +6216,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نزل من 4,980 لـ 4,900 — وفّرت 80 جنيه"
+      "verdict_reason": "نون أرخص سعر متتبّع حاليًا 4,980 جنيه"
     },
     {
       "category": "home",
@@ -6225,13 +6224,13 @@
       "drop": false,
       "id": "toshiba-vacuum-vc-dr200acme-21l",
       "image": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/eg/eg-new-assets/vc/200ac/dr200acme1.png/jcr:content/renditions/dr200acme1.webp",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "مكنسة توشيبا VC-DR200ACME(B) — 21 لتر 2000 وات",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/lOv2XyW",
-          "in_stock": true,
-          "last_checked": "2026-12-25",
+          "in_stock": false,
+          "last_checked": "2026-12-28",
           "old_price": 8335,
           "price": 6449,
           "stale": false,
@@ -6251,14 +6250,14 @@
       "drop": false,
       "id": "fine-baby-size-4-58",
       "image": "https://f.nooncdn.com/p/pnsku/N53363118A/45/_/1695628416/3cd8ec1f-a3e8-4d2c-8688-6c2670d7c94b.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "حفاضات فاين بيبي دبل لوك مقاس 4 كبير 7-14 كجم — 58 حفاضة",
       "old_price": 521,
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/M5POEWj",
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 600,
           "price": 465,
           "stale": false,
@@ -6269,7 +6268,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/58-piece-diapers-large-size-4-7-14-kg/N53363118A/p/?o=d671781c49b7d8cc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 521,
           "price": 367,
           "stale": false,
@@ -6286,18 +6285,18 @@
     {
       "category": "baby",
       "compare": true,
-      "drop": false,
+      "drop": true,
       "id": "johnsons-baby-oil-200ml",
       "image": "https://f.nooncdn.com/p/pnsku/N20438948A/45/_/1767607791/06aa7969-4402-4372-b179-1e3033b391eb.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "زيت جونسون للأطفال 200 مل",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/lV7i5jW",
-          "in_stock": false,
-          "last_checked": "2026-12-25",
+          "in_stock": true,
+          "last_checked": "2026-12-28",
           "old_price": 220,
-          "price": 138.95,
+          "price": 138.5,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/johnson-baby-oil-200ml-135184302.html"
@@ -6306,9 +6305,9 @@
           "affiliate_url": "https://www.noon.com/egypt-en/baby-oil-200ml/N20438948A/p/?o=c008071c79ba234d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 124.54,
-          "price": 113.95,
+          "price": 112.6,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/baby-oil-200ml/N20438948A/p/?o=c008071c79ba234d"
@@ -6317,22 +6316,22 @@
       "spec": "زيت جونسون للأطفال • 200 مل • ترطيب لطيف لبشرة الطفل • مختبر من أطباء الجلد",
       "stores_priced": 2,
       "stores_tracked": 2,
-      "verdict": "wait",
-      "verdict_reason": "السعر طلع من 95 لـ 113.95 — استنى نزول"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 113.95 لـ 112.6 — وفّرت 1.35 جنيه"
     },
     {
       "category": "baby",
       "compare": true,
-      "drop": false,
+      "drop": true,
       "id": "pampers-baby-dry-size-4-58",
       "image": "https://talabat.dhmedia.io/image/talabat-nv/SSC_PIM_2/98195.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "حفاضات بامبرز بيبي دراي مقاس 4 كبير 9-18 كجم — 58 حفاضة",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/SEzy9b9",
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 800,
           "price": 630.6,
           "stale": false,
@@ -6343,9 +6342,8 @@
           "affiliate_url": "https://www.noon.com/egypt-en/58-piece-baby-dry-diapers-size-4-maxi-9-18-kg/N46218997A/p/?o=bc297b02c426c9ec&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
-          "old_price": null,
-          "price": 520,
+          "last_checked": "2026-12-28",
+          "price": 480.25,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/58-piece-baby-dry-diapers-size-4-maxi-9-18-kg/N46218997A/p/?o=bc297b02c426c9ec"
@@ -6354,8 +6352,8 @@
       "spec": "حفاضات بيبي دراي • مقاس 4 كبير 9-18 كجم • 58 حفاضة",
       "stores_priced": 2,
       "stores_tracked": 2,
-      "verdict": "wait",
-      "verdict_reason": "السعر طلع من 495 لـ 520 — استنى نزول"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 520 لـ 480.25 — وفّرت 39.75 جنيه"
     },
     {
       "category": "baby",
