@@ -1750,7 +1750,7 @@ function cmpRowsHtml(p, excludeStore){
   const info = fresh.filter(x => x.infoOnly && !x.amazon).sort((a, b) => a.price - b.price);
   const trackedHtml = tracked.map((r, i) => {
     const storeHtml = (r.buy && r.pays !== false)
-      ? '<a href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">' + esc(r.store) + '</a>'
+      ? '<a href="' + esc(r.buy) + '" target="_blank" rel="noopener noreferrer nofollow sponsored">' + esc(r.store) + '</a>'
       : esc(r.store);
     const lowBadge = (shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "";
     const shipTag = r.shipIncl ? ' <span class="tag-ship">شامل الشحن لمصر</span>' : "";
@@ -1766,7 +1766,7 @@ function cmpRowsHtml(p, excludeStore){
      price, never in lowest/badge/verdict. Shown even when its stored price
      is stale, because no price is displayed at all. */
   const amzHtml = (ex === "أمازون") ? "" : p.prices.filter(x => x.amazon && x.buy && !x.unavailable).map(r =>
-    '<div class="price-row amz-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn amz" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">شوف السعر على أمازون</a></span></div>'
+    '<div class="price-row amz-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn amz" href="' + esc(r.buy) + '" target="_blank" rel="noopener noreferrer nofollow sponsored">شوف السعر على أمازون</a></span></div>'
   ).join("");
   return trackedHtml + infoHtml + amzHtml;
 }
@@ -2162,7 +2162,7 @@ function buildCard(p, alerts){
     const lowTxt = isFinite(low) ? fmt(low) : (headline ? fmt(headline.price) : "—");
     const headlineStore = lowRow ? lowRow.store
       : (headline ? headline.store + (headline.inStock === false ? " · غير متوفر" : (headline.stale ? " · آخر ظهور" : "")) : "");
-    const buyBtn = (lowRow && lowRow.buy) ? '<a class="buy-btn big" href="' + esc(lowRow.buy) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a>' : "";
+    const buyBtn = (lowRow && lowRow.buy) ? '<a class="buy-btn big" href="' + esc(lowRow.buy) + '" target="_blank" rel="noopener noreferrer nofollow sponsored">اشتري</a>' : "";
     const badge = p.verdict === "buy"
       ? '<span class="verdict-badge buy">✓ اشتري دلوقتي</span>'
       : (p.verdict === "wait" ? '<span class="verdict-badge wait">استنى</span>' : '');
@@ -2172,7 +2172,7 @@ function buildCard(p, alerts){
       /* A store that pays us nothing in Egypt never takes a click: its name is
          plain text and only the price stays. */
       const storeHtml = (r.buy && r.pays !== false)
-        ? '<a href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">' + esc(r.store) + '</a>'
+        ? '<a href="' + esc(r.buy) + '" target="_blank" rel="noopener noreferrer nofollow sponsored">' + esc(r.store) + '</a>'
         : esc(r.store);
       const lowBadge = (shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "";
       const shipTag = r.shipIncl ? ' <span class="tag-ship">شامل الشحن لمصر</span>' : "";
@@ -2183,7 +2183,7 @@ function buildCard(p, alerts){
       '<div class="price-row"><span class="store">' + esc(r.store) + ((shownLow !== null && r.price === shownLow) ? '<span class="badge-lowest">أقل سعر معروض</span>' : "") + '</span><span class="val">' + fmt(r.price) + ' <small>جنيه</small></span></div>'
     ).join("") + p.prices.filter(x => x.amazon && x.buy && !x.unavailable).map(r =>
       /* Amazon policy 2026-12-17: tracked button, no price, no badge. */
-      '<div class="price-row amz-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn amz" href="' + esc(r.buy) + '" target="_blank" rel="noopener nofollow sponsored">شوف السعر على أمازون</a></span></div>'
+      '<div class="price-row amz-row"><span class="store">' + esc(r.store) + (r.inStock === false ? ' <span class="tag-stale">(غير متوفر)</span>' : "") + '</span><span class="val"><a class="buy-btn amz" href="' + esc(r.buy) + '" target="_blank" rel="noopener noreferrer nofollow sponsored">شوف السعر على أمازون</a></span></div>'
     ).join("");
     const saveLine = sortedRows.length > 1
       ? '<div class="save-line">وفّر ' + fmt(sortedRows[sortedRows.length - 1].price - sortedRows[0].price) + ' جنيه عن أغلى سعر (' + esc(sortedRows[sortedRows.length - 1].store) + ')</div>'
@@ -2330,7 +2330,7 @@ function showSuggestions(q, failed){
     const lowRow = trackedRows.length ? trackedRows[0] : null;
     const catLabel = (CATS.find(c => c.id === p.cat) || {label:""}).label;
     const imgHtml = p.image ? '<a href="products/' + esc(p.id) + '.html"><img class="card-img" src="' + esc(p.image) + '" alt="" loading="lazy" /></a>' : "";
-    const buyBtn = (lowRow && lowRow.buy) ? '<a class="buy-btn big" href="' + esc(lowRow.buy) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a>' : "";
+    const buyBtn = (lowRow && lowRow.buy) ? '<a class="buy-btn big" href="' + esc(lowRow.buy) + '" target="_blank" rel="noopener noreferrer nofollow sponsored">اشتري</a>' : "";
     const badge = p.verdict === "buy"
       ? '<span class="verdict-badge buy">✓ اشتري دلوقتي</span>'
       : (p.verdict === "wait" ? '<span class="verdict-badge wait">استنى</span>' : '');
@@ -2406,7 +2406,7 @@ function updateLive(localCount, strongCount){
             cmpBlock +
             (x.store === "noon"
               ? '<div class="card-actions"><span class="store">سعر نون للمقارنة بس</span></div>'
-              : '<div class="card-actions"><a class="buy-btn big" href="' + esc(x.buyUrl) + '" target="_blank" rel="noopener nofollow sponsored">اشتري</a></div>');
+              : '<div class="card-actions"><a class="buy-btn big" href="' + esc(x.buyUrl) + '" target="_blank" rel="noopener noreferrer nofollow sponsored">اشتري</a></div>');
           liveGrid.appendChild(card);
         });
       })
@@ -3332,7 +3332,7 @@ __TABLE__
 __AFF__
 
 <h2>من فين تجيب الزيارات والنقرات</h2>
-<p class="muted">في Google Analytics: Reports &gt; Engagement &gt; Events، دوّر على <code>ref_visit</code> و<code>ref_outbound</code>، واعمل breakdown على الـ parameter <code>ref</code> (لازم تسجّله Custom dimension الأول من Admin &gt; Custom definitions). صفحة <a href="https://analytics.google.com/" target="_blank" rel="noopener">Google Analytics</a>.</p>
+<p class="muted">في Google Analytics: Reports &gt; Engagement &gt; Events، دوّر على <code>ref_visit</code> و<code>ref_outbound</code>، واعمل breakdown على الـ parameter <code>ref</code> (لازم تسجّله Custom dimension الأول من Admin &gt; Custom definitions). صفحة <a href="https://analytics.google.com/" target="_blank" rel="noopener noreferrer">Google Analytics</a>.</p>
 </div>
 </div>
 <script>
@@ -4366,7 +4366,7 @@ def main():
                     price_rows.append(
                         f'<div class="price-row amz-row"><span class="store">{html.escape(label)}{oos}</span>'
                         f'<span class="val"><a class="buy-btn amz" href="{html.escape(aff, quote=True)}" '
-                        f'target="_blank" rel="noopener nofollow sponsored">شوف السعر على أمازون</a></span></div>')
+                        f'target="_blank" rel="noopener noreferrer nofollow sponsored">شوف السعر على أمازون</a></span></div>')
                 continue
             if not is_tracked(r):
                 # USER DECISION 2026-12-17: an untracked price is shown as a
@@ -4394,7 +4394,7 @@ def main():
                     f'<span class="val">{fmt_price(r["price"])} <small>جنيه</small>{cond_badge}{plain_badge}</span></div>')
                 continue
             row_buy = buy_url(r)
-            store_html = (f'<a href="{html.escape(row_buy, quote=True)}" target="_blank" rel="noopener nofollow sponsored">{html.escape(label)}</a>'
+            store_html = (f'<a href="{html.escape(row_buy, quote=True)}" target="_blank" rel="noopener noreferrer nofollow sponsored">{html.escape(label)}</a>'
                           if (row_buy and r.get("store") not in NO_PAY_EGYPT) else html.escape(label))
             ship = ' <span class="tag-ship">شامل الشحن لمصر</span>' if r.get("free_shipping_egypt") else ""
             is_badge = (shown_low is not None and not r.get("stale") and not r.get("unavailable")
@@ -4403,7 +4403,7 @@ def main():
             buy = buy_url(r)
             is_tracked_low = (low is not None and not r.get("stale") and not r.get("unavailable")
                               and r.get("in_stock", True) and r["price"] == low)
-            buy_btn = (f'<a class="buy-btn" href="{html.escape(buy, quote=True)}" target="_blank" rel="noopener nofollow sponsored">اشتري</a>'
+            buy_btn = (f'<a class="buy-btn" href="{html.escape(buy, quote=True)}" target="_blank" rel="noopener noreferrer nofollow sponsored">اشتري</a>'
                        if is_tracked_low and buy else "")
             warn = ""
             if r.get("note"):
