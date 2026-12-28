@@ -6241,8 +6241,8 @@
       "spec": "2000 وات • سعة 21 لتر • شفط 21,000 باسكال • فلتر HEPA • كابل 6 م • أسود/أزرق مائي",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "buy",
-      "verdict_reason": "جوميا أرخص سعر حالي 6,449 جنيه (اتفحص 25 ديسمبر 2026)"
+      "verdict": "wait",
+      "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
     },
     {
       "category": "baby",
@@ -8454,7 +8454,7 @@
       "drop": false,
       "id": "infinix-smart-20-4g-4gb-128gb-blue",
       "image": "https://f.nooncdn.com/p/pzsku/Z5F2EE41687E9FF4855BEZ/45/_/1779716214/87e1e684-ff79-4637-826b-37abccf6c5f5.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "إنفينكس سمارت 20 (4G) — 4 جيجا رام + 128 جيجا — أزرق",
       "old_price": 11399,
       "retailers": [
@@ -8462,9 +8462,9 @@
           "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-cloudline-blue-4gb-ram-128gb-middle-east-version/N70357051V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 11399,
-          "price": 9062.8,
+          "price": 9299,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/smart-20-dual-sim-cloudline-blue-4gb-ram-128gb-middle-east-version/N70357051V/p/"
@@ -8473,16 +8473,16 @@
       "spec": "شريحتين • 4G • أزرق",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 9,062.8 جنيه وباقي قطعة واحدة بس"
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 9,062.8 لـ 9,299 جنيه — استنى نزول"
     },
     {
       "category": "phones",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "infinix-hot-70-4g-8gb-128gb-black",
       "image": "https://f.nooncdn.com/p/pzsku/Z03510167E6411DA2FD3DZ/45/_/1783938901/0006dc3b-3030-428d-9a63-d7f8c70712aa.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "إنفينكس هوت 70 (4G) — 8 جيجا رام + 128 جيجا — أسود",
       "old_price": 14199,
       "retailers": [
@@ -8490,9 +8490,9 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-night-pulse-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70379182V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 14199,
-          "price": 9599,
+          "price": 9799,
           "read_at": "2026-12-19T23:19:00+02:00",
           "stale": false,
           "store": "noon",
@@ -8503,7 +8503,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نزل من 9,799 لـ 9,599 جنيه — وفّرت 200 جنيه"
+      "verdict_reason": "نون أرخص سعر حالي 9,799 جنيه"
     },
     {
       "category": "phones",
@@ -8511,7 +8511,7 @@
       "drop": false,
       "id": "infinix-hot-70-4g-8gb-128gb-silver",
       "image": "https://f.nooncdn.com/p/pzsku/Z7C828DB9D2D2D38CFF37Z/45/_/1783938899/f92d5d5f-881e-4a14-9667-98608e45fec6.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "إنفينكس هوت 70 (4G) — 8 جيجا رام + 128 جيجا — فضي",
       "old_price": 14199,
       "retailers": [
@@ -8519,7 +8519,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-silver-dancer-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70379184V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 14199,
           "price": 10334.95,
           "stale": false,
@@ -8539,7 +8539,7 @@
       "drop": false,
       "id": "infinix-hot-60i-4g-12gb-128gb-green",
       "image": "https://f.nooncdn.com/p/pzsku/ZB8095051054BAB6198FCZ/45/_/1779704272/27d6104f-a740-48e5-a27f-c75ff36e1921.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "إنفينكس هوت 60i (4G) — 12 جيجا رام + 128 جيجا — أخضر",
       "old_price": 13999,
       "retailers": [
@@ -8547,7 +8547,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hot-60i-dual-sim-meadow-green-6-6gb-ram-128gb-4g-middle-east-version/N70204493V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 13999,
           "price": 10399,
           "stale": false,
@@ -8567,14 +8567,15 @@
       "drop": true,
       "id": "infinix-hot-70-4g-12gb-128gb-silver",
       "image": "https://f.nooncdn.com/p/pzsku/Z014F31159C66859D0CDFZ/45/_/1783938901/93178e64-e12c-43fa-8f4c-fae1733342ba.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "إنفينكس هوت 70 (4G) — 12 جيجا رام + 128 جيجا — فضي",
+      "old_price": 16699,
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/hot-70-ai-dual-sim-silver-dancer-12gb-6-6-ram-128gb-4g-lte-middle-east-version/N70380850V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 16699,
           "price": 11887.95,
           "stale": false,
@@ -8594,14 +8595,15 @@
       "drop": false,
       "id": "infinix-note-edge-5g-16gb-256gb-black",
       "image": "https://f.nooncdn.com/p/pzsku/ZE0AD0EBF05EE85813978Z/45/_/1779706540/2f049319-215a-4197-9260-365809f19baa.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "إنفينكس نوت إيدج (5G) — 16 جيجا رام + 256 جيجا — أسود",
+      "old_price": null,
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/note-edge-ai-dual-sim-shadow-black-16gb-8-8-ram-256gb-5g-middle-east-version/N70278015V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 16665.95,
           "read_at": "2026-12-19T23:25:00+02:00",
@@ -8614,7 +8616,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 16,665.95 جنيه وباقي قطعتين بس"
+      "verdict_reason": "نون أرخص سعر حالي 16,665.95 جنيه وباقي 3 قطع بس"
     },
     {
       "category": "phones",
