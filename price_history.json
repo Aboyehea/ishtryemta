@@ -819,6 +819,11 @@
     {
       "date": "2026-12-26",
       "lowest": 1170
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 1164,
+      "store": "noon"
     }
   ],
   "20000-mah-zolo-power-bank-20-000mah-22-5w-max-portable-charg": [
@@ -869,6 +874,11 @@
     {
       "date": "2026-12-26",
       "lowest": 1473.63
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 1698.95,
+      "store": "noon"
     }
   ],
   "20000-mah-zolo-power-bank-20-000mah-30w-max-fast-portable-ch": [
