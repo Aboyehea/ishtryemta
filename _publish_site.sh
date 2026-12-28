@@ -85,3 +85,34 @@ NOOPENER
 cp _headers dist/_headers
 mkdir -p dist/.well-known
 cp .well-known/security.txt dist/.well-known/security.txt
+# Security: every target="_blank" link in the published HTML/JS must carry
+# rel="noopener noreferrer". Existing rel tokens (nofollow, sponsored, ...)
+# are preserved, and a link that already has noopener but lacks noreferrer
+# is still fixed (the old step skipped those, so they stayed violating).
+python3 - <<'NOOPENER'
+import glob, re
+tag_re = re.compile(r"""<a\b[^>]*\btarget\s*=\s*(?:\"_blank\"|'_blank'|_blank(?=[\s>]))[^>]*>""", re.I)
+rel_re = re.compile(r"""\brel\s*=\s*(?:\"([^\"]*)\"|'([^']*)'|([^\s>]+))""", re.I)
+def fix(m):
+    tag = m.group(0)
+    rm = rel_re.search(tag)
+    if rm:
+        gi = next(i for i in (1, 2, 3) if rm.group(i) is not None)
+        tokens = rm.group(gi).split()
+        lower = [t.lower() for t in tokens]
+        for need in ('noopener', 'noreferrer'):
+            if need not in lower:
+                tokens.append(need)
+        return tag[:rm.start(gi)] + ' '.join(tokens) + tag[rm.end(gi):]
+    return re.sub(r"""(\btarget\s*=\s*(?:\"_blank\"|'_blank'|_blank))""", r'\1 rel="noopener noreferrer"', tag, count=1, flags=re.I)
+for pattern in ('dist/**/*.html', 'dist/**/*.js'):
+    for path in glob.glob(pattern, recursive=True):
+        with open(path, encoding='utf-8', errors='ignore') as f:
+            html = f.read()
+        fixed = tag_re.sub(fix, html)
+        if fixed != html:
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write(fixed)
+
+NOOPENER
+
