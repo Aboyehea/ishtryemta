@@ -66,7 +66,7 @@
     function whatsapp() {
       // النسخ فشل أيضًا — افتح واتساب بالنص الجاهز.
       fireGa4("whatsapp", productId);
-      window.open("https://wa.me/?text=" + encodeURIComponent(full), "_blank", "noopener");
+      window.open("https://wa.me/?text=" + encodeURIComponent(full), "_blank", "noopener,noreferrer");
     }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(full).then(done, function () {
