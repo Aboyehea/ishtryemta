@@ -5511,16 +5511,16 @@
     {
       "category": "beauty",
       "compare": true,
-      "drop": true,
+      "drop": false,
       "id": "garnier-micellar-water-400ml",
       "image": "https://f.nooncdn.com/p/pnsku/N11294362A/45/_/1770374400/38889d8e-0cc8-49a3-8c2f-f0fee4e0d8f1.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "ماء ميسيلار غارنييه سكين أكتيف — 400 مل",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/HoIwDmr",
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 320,
           "stale": false,
@@ -5531,9 +5531,9 @@
           "affiliate_url": "https://www.noon.com/egypt-en/micellar-water-face-cleanser-and-daily-makeup-remover-clear/N11294362A/p/?o=a400fb5154b457ed&shareId=53c6455c-0b5e-4c0e-a949-53690c7be5a9&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 343,
-          "price": 246,
+          "price": 300,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/micellar-water-face-cleanser-and-daily-makeup-remover-clear/N11294362A/p/?o=a400fb5154b457ed&shareId=53c6455c-0b5e-4c0e-a949-53690c7be5a9"
@@ -5542,8 +5542,8 @@
       "spec": "مزيل مكياج ومنظف • للبشرة الحساسة • 400 مل",
       "stores_priced": 2,
       "stores_tracked": 2,
-      "verdict": "buy",
-      "verdict_reason": "نزل من 291 لـ 246 جنيه — وفّرت 45 جنيه"
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 246 لـ 300 — استنى نزول"
     },
     {
       "category": "beauty",
@@ -5551,13 +5551,13 @@
       "drop": true,
       "id": "la-roche-posay-cicaplast-baume-b5-plus-40ml",
       "image": "https://drogariaspacheco.vteximg.com.br/arquivos/ids/1318136-1000-1000/La-Roche-Posay-Cicaplast-Baume-Multirreparador-B5-Plus-40-ml857521_0011_Layer-1.png?v=638568436805300000",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "بلسم لاروش بوزيه سيكابلاست بوم B5+ المرمم والمهدئ — 40 مل",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/ESAJrbV",
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 940,
           "price": 870,
           "stale": false,
@@ -5568,7 +5568,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/cicaplast-baume-b5-ultra-repairing-multi-purpose-moisturizer-soothing-and-reapairing-balm-for-dry-damanged-irritiated-and-sensitive-skin-for-whole-family-including-babies/Z14F066B82CEDBAA0BB96Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 900,
           "price": 633.41,
           "stale": false,
@@ -5585,18 +5585,18 @@
     {
       "category": "beauty",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "loreal-hyaluron-expert-serum-30ml",
       "image": "https://f.nooncdn.com/p/pnsku/N42485536A/45/_/1697703626/db1ca0de-b968-4210-9c1a-df27f686782e.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "سيروم لوريال هيالورون إكسبيرت 1.5% هيالورونيك أسيد — 30 مل",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/qSyg7yO",
           "in_stock": true,
-          "last_checked": "2026-12-25",
-          "old_price": null,
-          "price": 699,
+          "last_checked": "2026-12-28",
+          "old_price": 999,
+          "price": 649,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/hyaluron-expert-1.5-hyaluronic-acid-face-serum-30ml-loreal-paris-mpg847261.html"
@@ -5605,7 +5605,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/hyaluron-expert-replumping-face-serum-1-5-hyaluronic-acid-serum-clear-30ml/N42485536A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": false,
-          "last_checked": "2026-12-23",
+          "last_checked": "2026-12-28",
           "price": 750,
           "stale": false,
           "store": "noon",
@@ -5616,8 +5616,8 @@
       "spec": "سيروم مرطب وممتلئ للبشرة • 1.5% هيالورونيك أسيد • 30 مل",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "السعر طلع من 649 لـ 699 — استنى نزول"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 699 لـ 649 جنيه — وفّرت 50 جنيه"
     },
     {
       "category": "beauty",
@@ -5625,13 +5625,13 @@
       "drop": true,
       "id": "maybelline-fit-me-120-classic-ivory",
       "image": "https://f.nooncdn.com/p/pnsku/N11073358A/45/_/1744015795/e0323b69-d9a4-40b1-abd9-c3002cb5adc8.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "كريم أساس مايبلين فيت مي مات + بورلس — درجة 120 كلاسيك آيفوري",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/WMNz6oE",
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 555,
           "price": 449,
           "stale": false,
@@ -5642,7 +5642,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/maybelline-new-york-fit-me-matte-poreless-120-classic-ivory/N11073358A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 472,
           "price": 350,
           "stale": false,
@@ -5662,15 +5662,15 @@
       "drop": false,
       "id": "lattafa-asad-bourbon-edp-100ml",
       "image": "https://f.nooncdn.com/p/pzsku/Z85C3ED71E45B36E2C028Z/45/1767808064/6e986f0d-64ba-4925-937c-6a0b29a08dfd.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "عطر لطافة أسد بوربون أو دو بارفان — 100 مل",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/hLkHKiN",
-          "in_stock": false,
-          "last_checked": "2026-12-25",
+          "in_stock": true,
+          "last_checked": "2026-12-28",
           "old_price": 1400,
-          "price": 1258,
+          "price": 1350,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/lattafa-asad-bourbon-eau-de-perfume-100ml-133902232.html"
@@ -5679,7 +5679,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/asad-bourbon-eau-de-parfum-unisex-100ml/Z85C3ED71E45B36E2C028Z/p/?nav_ctx=eyJucCI6dHJ1ZX0.5wTMu7Sb0awi3zjKOnxxoA&o=dbb6dedc40fc00af&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": false,
-          "last_checked": "2026-12-23",
+          "last_checked": "2026-12-28",
           "old_price": 1600,
           "price": 1286.01,
           "stale": false,
@@ -5691,8 +5691,8 @@
       "spec": "أو دو بارفان • يونيسكس • 100 مل",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
+      "verdict": "buy",
+      "verdict_reason": "جوميا أرخص سعر حالي 1,350 جنيه"
     },
     {
       "category": "perfumes",
@@ -5700,14 +5700,14 @@
       "drop": false,
       "id": "lattafa-asad-edp-100ml",
       "image": "https://f.nooncdn.com/p/pzsku/Z396B1A4159D4F98F1B92Z/45/1761189548/17647f9c-7a8d-45a0-908e-80e055d79716.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "عطر لطافة أسد أو دو بارفان — 100 مل",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/Cxopd8P",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 1650,
           "price": 1200,
           "stale": false,
@@ -5718,7 +5718,7 @@
           "affiliate_url": "https://www.noon.com:443/egypt-en/asad-for-men-by-lattafa-eau-de-parfum-100ml/Z396B1A4159D4F98F1B92Z/p/?o=z396b1a4159d4f98f1b92z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": null,
           "price": 1299,
           "stale": false,
