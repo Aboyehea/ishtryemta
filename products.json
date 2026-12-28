@@ -8288,15 +8288,14 @@
       "drop": true,
       "id": "realme-16-5g-8gb-256gb-black",
       "image": "https://f.nooncdn.com/p/pzsku/Z35BAA02D9CC27664584FZ/45/_/1781502890/05c65f05-e926-4dd1-96a7-dc9aedc3ceb0.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "ريلمي 16 (5G) — 8 جيجا رام + 256 جيجا — أسود",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/16-dual-sim-8gb-256gb-air-black-5g-middle-east-version/N70377921V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
-          "old_price": null,
+          "last_checked": "2026-12-28",
           "price": 22000,
           "stale": false,
           "store": "noon",
@@ -8315,7 +8314,7 @@
       "drop": true,
       "id": "infinix-smart-20-4g-8gb-64gb-black",
       "image": "https://f.nooncdn.com/p/pzsku/ZEBAB13929B9663C33F8CZ/45/_/1779717530/b4234347-1cba-407b-b3b4-219393676196.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "إنفينكس سمارت 20 (4G) — 8 جيجا رام + 64 جيجا — أسود",
       "old_price": 10199,
       "retailers": [
@@ -8323,7 +8322,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-shadow-black-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70357054V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 10199,
           "price": 7850,
           "stale": false,
@@ -8340,10 +8339,10 @@
     {
       "category": "phones",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "infinix-smart-20-4g-8gb-64gb-titanium",
       "image": "https://f.nooncdn.com/p/pzsku/ZB383F318BE4E0A9BF5D8Z/45/_/1779705310/af563366-8a55-45bb-91f4-b53d00c1b1df.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "إنفينكس سمارت 20 (4G) — 8 جيجا رام + 64 جيجا — تيتانيوم",
       "old_price": 9999,
       "retailers": [
@@ -8351,9 +8350,9 @@
           "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-polaris-titanium-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70357049V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 10199,
-          "price": 7880,
+          "price": 7800,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/smart-20-dual-sim-polaris-titanium-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70357049V/p/"
@@ -8363,7 +8362,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 7,880 جنيه"
+      "verdict_reason": "نزل من 7,880 لـ 7,800 — وفّرت 80 جنيه"
     },
     {
       "category": "phones",
@@ -8371,7 +8370,7 @@
       "drop": false,
       "id": "infinix-smart-20-4g-8gb-64gb-blue",
       "image": "https://f.nooncdn.com/p/pzsku/ZAEDB786F25279AE47D63Z/45/_/1787130875/27203162-413c-4384-848a-294abe027830.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "إنفينكس سمارت 20 (4G) — 8 جيجا رام + 64 جيجا — أزرق",
       "old_price": 10199,
       "retailers": [
@@ -8379,7 +8378,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-cloudline-blue-8gb-4-4-ram-64gb-4g-lte-middle-east-version/N70371796V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 9899,
           "price": 7800,
           "stale": false,
@@ -8399,7 +8398,7 @@
       "drop": false,
       "id": "infinix-smart-20-4g-8gb-128gb-black",
       "image": "https://f.nooncdn.com/p/pzsku/Z729E7520951414CB94ABZ/45/_/1779722039/69451d2e-cfc0-4bc2-a7c6-267b8f460702.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "إنفينكس سمارت 20 (4G) — 8 جيجا رام + 128 جيجا — أسود",
       "old_price": 11399,
       "retailers": [
@@ -8407,9 +8406,9 @@
           "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-shadow-black-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70357053V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 11399,
-          "price": 9000,
+          "price": 9011.9,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/smart-20-dual-sim-shadow-black-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70357053V/p/"
@@ -8419,7 +8418,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 9,000 جنيه"
+      "verdict_reason": "نون أرخص سعر حالي 9,011.9 جنيه"
     },
     {
       "category": "phones",
@@ -8427,7 +8426,7 @@
       "drop": false,
       "id": "infinix-smart-20-4g-8gb-128gb-orange",
       "image": "https://f.nooncdn.com/p/pzsku/Z871F094775FDF226CC6FZ/45/_/1779714357/f21afcb5-0893-4ff9-aa63-98de5cdc73d3.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "إنفينكس سمارت 20 (4G) — 8 جيجا رام + 128 جيجا — برتقالي",
       "old_price": 11399,
       "retailers": [
@@ -8435,7 +8434,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/smart-20-dual-sim-sunlike-orange-8gb-4-4-ram-128gb-4g-lte-middle-east-version/N70357052V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 11399,
           "price": 8709.28,
           "stale": false,
