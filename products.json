@@ -7300,14 +7300,14 @@
       "drop": false,
       "id": "redmi-note-17-4g-6gb-256gb-teal",
       "image": "https://f.nooncdn.com/p/pzsku/Z63BCF48887199C9F8369Z/45/_/1792411672/a6317c06-c891-4271-896e-889cd0a6eb57.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "ريدمي نوت 17 (4G) — 6 جيجا رام + 256 جيجا — تركوازي",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-17-dual-sim-4g-sky-teal-6gb-ram-256gb-with-free-buds-8-active-color-of-gift-may-vary-middle-east-version/N72469322V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-28",
           "old_price": 17799,
           "price": 16499,
           "stale": false,
@@ -7327,15 +7327,14 @@
       "drop": false,
       "id": "redmi-note-15-4g-8gb-256gb-black",
       "image": "https://f.nooncdn.com/p/pzsku/ZD0BD8E01B3814DE1BED0Z/45/_/1780466938/1a401454-b59a-4446-87da-796f5769dcf3.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "ريدمي نوت 15 (4G) — 8 جيجا رام + 256 جيجا — أسود",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-black-8gb-ram-256gb-4g-middle-east-version/N70286265V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
-          "old_price": null,
+          "last_checked": "2026-12-28",
           "price": 18500,
           "stale": false,
           "store": "noon",
@@ -7354,15 +7353,14 @@
       "drop": false,
       "id": "redmi-note-15-5g-8gb-256gb-black",
       "image": "https://f.nooncdn.com/p/pzsku/Z748F56AF5F5121471B62Z/45/_/1780466854/0c5040f9-9b93-43d5-a247-9a979d2cb9a5.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "ريدمي نوت 15 (5G) — 8 جيجا رام + 256 جيجا — أسود",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-15-dual-sim-black-8gb-ram-256gb-5g-middle-east-version/N70286266V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
-          "old_price": null,
+          "last_checked": "2026-12-28",
           "price": 19800,
           "stale": false,
           "store": "noon",
@@ -7381,16 +7379,15 @@
       "drop": false,
       "id": "iphone-17-5g-256gb-black-nano-esim",
       "image": "https://f.nooncdn.com/p/pzsku/Z83FF2D6F9F3D5BED88F5Z/45/_/1779094525/b43ec6b0-711c-4fb9-9dd4-abd58b2c0cf5.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "آيفون 17 (5G) — 256 جيجا — أسود",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-black-5g-with-facetime-international-version/N70211553V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
-          "old_price": null,
-          "price": 72632.4,
+          "last_checked": "2026-12-28",
+          "price": 72632.55,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-black-5g-with-facetime-international-version/N70211553V/p/"
@@ -7400,7 +7397,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 72,632.4 جنيه"
+      "verdict_reason": "نون أرخص سعر حالي 72,632.55 جنيه"
     },
     {
       "category": "phones",
@@ -7408,16 +7405,15 @@
       "drop": true,
       "id": "iphone-17-5g-256gb-green-nano-esim",
       "image": "https://f.nooncdn.com/p/pzsku/ZD98BDEDEFEB3FFF9FD33Z/45/_/1779094073/567196b5-090b-477c-88d7-032e28081452.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "آيفون 17 (5G) — 256 جيجا — أخضر مريمي",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-sage-5g-with-facetime-international-version/N70211552V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
-          "old_price": null,
-          "price": 71035.45,
+          "last_checked": "2026-12-28",
+          "price": 71063.55,
           "read_at": "2026-12-23T10:45:00+02:00",
           "stale": false,
           "store": "noon",
@@ -7428,7 +7424,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نزل من 71,066.6 لـ 71,035.45 — وفّرت 31.15 جنيه"
+      "verdict_reason": "نون أرخص سعر متتبّع حاليًا 71,063.55 جنيه"
     },
     {
       "category": "phones",
@@ -7436,16 +7432,15 @@
       "drop": false,
       "id": "iphone-17-5g-256gb-white-nano-esim",
       "image": "https://f.nooncdn.com/p/pzsku/ZA5DDC7198E0E85218265Z/45/_/1779094487/5c2e9914-4952-44e0-8a9f-ecff3ccd2be3.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-28",
       "name": "آيفون 17 (5G) — 256 جيجا — أبيض",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/iphone-17-256gb-nano-sim-esim-white-5g-with-facetime-international-version/N70211556V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-25",
-          "old_price": null,
-          "price": 71000,
+          "last_checked": "2026-12-28",
+          "price": 71063.6,
           "read_at": "2026-12-23T10:45:00+02:00",
           "stale": false,
           "store": "noon",
@@ -7456,7 +7451,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 71,000 جنيه"
+      "verdict_reason": "نون أرخص سعر حالي 71,063.6 جنيه"
     },
     {
       "category": "phones",
