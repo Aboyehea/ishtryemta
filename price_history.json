@@ -10724,6 +10724,11 @@
     {
       "date": "2026-12-19",
       "lowest": 12999
+    },
+    {
+      "date": "2026-12-28",
+      "lowest": 14998.95,
+      "store": "noon"
     }
   ],
   "grouhy-43inch-gld43sa-fhd": [
@@ -32623,6 +32628,11 @@
     {
       "date": "2026-12-26",
       "lowest": 797.75
+    },
+    {
+      "date": "2026-12-28",
+      "lowest": 817.1,
+      "store": "noon"
     }
   ],
   "soundcore-r50i-nc-by-anker-noise-cancelling": [
