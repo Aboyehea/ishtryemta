@@ -25496,17 +25496,17 @@
     {
       "category": "phones",
       "compare": true,
-      "drop": false,
+      "drop": true,
       "id": "honor-t10-4g-4gb-64gb-silver",
       "image": "https://f.nooncdn.com/p/pzsku/Z62D31F251D552E1F99E5Z/45/_/1787218230/4f451272-ecc9-4e5a-acd2-7e35552e5f3f.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "هونر T10 مترجم ذكاء اصطناعي (4G) — 4 جيجا رام + 64 جيجا — فضي",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/X6kYjee",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 8190,
           "price": 7299,
           "stale": false,
@@ -25517,9 +25517,9 @@
           "affiliate_url": "https://www.noon.com/egypt-en/choice-t10-4g-dual-sim-silver-4gb-ram-64gb-middle-east-version/N70407683V/p/?o=dc239241066b6e8e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 9199,
-          "price": 7192.25,
+          "price": 7166.9,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/choice-t10-4g-dual-sim-silver-4gb-ram-64gb-middle-east-version/N70407683V/p/?o=dc239241066b6e8e"
@@ -25529,7 +25529,7 @@
       "stores_priced": 2,
       "stores_tracked": 2,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 7,192.25 جنيه"
+      "verdict_reason": "نزل من 7,192.25 لـ 7,166.9 — وفّرت 25.35 جنيه"
     },
     {
       "category": "phones",
@@ -25537,14 +25537,14 @@
       "drop": true,
       "id": "infinix-smart-10-4g-4gb-128gb-twilight-gold",
       "image": "https://f.nooncdn.com/p/pzsku/ZE49E795CBE36EE6D3082Z/45/_/1779704965/92b6254e-c31c-4626-98a2-013c4b1655cb.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "إنفينيكس سمارت 10 (4G) — 4 جيجا رام + 128 جيجا — ذهبي توايلايت",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/5T0ePHx",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 10890,
           "price": 9250,
           "stale": false,
@@ -25555,7 +25555,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/smart-10-dual-sim-4-4gb-128gb-twilight-gold-middle-east-version/N70182483V/p/?o=f15fe2d24970756d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 8950,
           "stale": false,
@@ -25575,16 +25575,16 @@
       "drop": false,
       "id": "xiaomi-redmi-note-17-5g-8gb-256gb-sky-teal",
       "image": "https://f.nooncdn.com/p/pzsku/Z8FD61DD88529F021776AZ/45/_/1795355517/eb3b1481-dab5-478e-84fb-f469120f8a4d.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "شاومي ريدمي نوت 17 (5G) — 8 جيجا رام + 256 جيجا — تركوازي سماوي",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/vNRL8wI",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 21364.8,
-          "price": 17804,
+          "price": 18160.08,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/redmi-note-17-dual-sim-5g-8gb-256gb-sky-teal-xiaomi-mpg3976391.html"
@@ -25592,7 +25592,7 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-note-dual-sim-sky-teal-8gb-ram-256gb-5g-middle-east-version/N72965092V/p/?o=db10fd6b5e80674b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 17751.05,
           "stale": false,
@@ -25609,19 +25609,19 @@
     {
       "category": "phones",
       "compare": true,
-      "drop": true,
+      "drop": false,
       "id": "samsung-galaxy-s26-ultra-5g-12gb-256gb-white",
       "image": "https://f.nooncdn.com/p/pzsku/Z2DB6D765CC67E45826DCZ/45/_/1772091357/fd05e0b8-13cd-4bbd-ad0b-c4040eebc857.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "سامسونج جالاكسي S26 ألترا (5G) — 12 جيجا رام + 256 جيجا — أبيض",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/Lzj12K3",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 84378,
-          "price": 70315,
+          "price": 71721.3,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/galaxy-s26-ultra-dual-sim-5g-12gb-256gb-white-samsung-mpg3967933.html"
@@ -25629,7 +25629,7 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/galaxy-s26-ultra-dual-sim-white-12gb-ram-256gb-5g-middle-east-version/N70283857V/p/?o=cee26c731e93ac3e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 74000,
           "stale": false,
@@ -25641,7 +25641,7 @@
       "stores_priced": 2,
       "stores_tracked": 2,
       "verdict": "buy",
-      "verdict_reason": "نزل من 73,999 لـ 70,315 جنيه على جوميا — وفّرت 3,684 جنيه"
+      "verdict_reason": "جوميا أرخص سعر حالي 71,721.3 جنيه"
     },
     {
       "category": "phones",
@@ -25649,16 +25649,16 @@
       "drop": false,
       "id": "samsung-galaxy-a07s-4g-4gb-64gb-black",
       "image": "https://f.nooncdn.com/p/pzsku/Z1D654194D9800B048620Z/45/_/1791883499/8cb14e20-8b79-47be-9896-ea820738a434.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "سامسونج جالاكسي A07s (4G) — 4 جيجا رام + 64 جيجا — أسود",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/aiv0Qjo",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 10642.8,
-          "price": 8869,
+          "last_checked": "2026-12-29",
+          "old_price": 11111,
+          "price": 8820,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/galaxy-a07s-dual-sim-4g-4gb-64gb-black-samsung-mpg3974654.html"
@@ -25666,7 +25666,7 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a07s-dual-sim-black-4gb-ram-64gb-4g-middle-east-version/N72162753V/p/?o=bbb9d40b30ec263c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 10749,
           "price": 8599,
           "stale": false,
@@ -25686,16 +25686,16 @@
       "drop": false,
       "id": "samsung-galaxy-a07s-4g-4gb-64gb-green",
       "image": "https://f.nooncdn.com/p/pzsku/Z19A3DEBEE9EBC6252685Z/45/_/1791212829/20bff6d7-68eb-42ee-9c0b-51bf5e3e3b44.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "سامسونج جالاكسي A07s (4G) — 4 جيجا رام + 64 جيجا — أخضر",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/Z5uwcEp",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 10642.8,
-          "price": 8869,
+          "last_checked": "2026-12-29",
+          "old_price": 10000,
+          "price": 8900,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/galaxy-a07s-dual-sim-4g-4gb-64gb-green-samsung-mpg3974698.html"
@@ -25703,7 +25703,7 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a07s-dual-sim-green-4gb-ram-64gb-4g-middle-east-version/N71466756V/p/?o=c2352f4efec9ffcb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 10749,
           "price": 9700,
           "stale": false,
@@ -25715,7 +25715,7 @@
       "stores_priced": 2,
       "stores_tracked": 2,
       "verdict": "buy",
-      "verdict_reason": "جوميا أرخص سعر حالي 8,869 جنيه"
+      "verdict_reason": "جوميا أرخص سعر حالي 8,900 جنيه"
     },
     {
       "category": "phones",
