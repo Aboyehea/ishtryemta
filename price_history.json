@@ -120,6 +120,11 @@
     {
       "date": "2026-12-19",
       "lowest": 998.95
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 1000.2,
+      "store": "noon"
     }
   ],
   "10000-mah-joyroom-jr-pbf17-pd-22-5w-fast-charging-10000mah-h": [
@@ -25921,6 +25926,11 @@
     {
       "date": "2026-12-26",
       "lowest": 12398.95,
+      "store": "noon"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 12390,
       "store": "noon"
     }
   ],
