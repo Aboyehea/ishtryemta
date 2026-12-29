@@ -27161,7 +27161,7 @@
       "drop": false,
       "id": "fashion-abova-mens-winter-puffer-jacket-with-flap-pockets-frontback-pr-135487165",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/56/1784531/1.jpg?6623",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "جاكيت بامب رجالي أبوفا مطبوع، أسود",
       "retailers": [
         {
@@ -27169,7 +27169,7 @@
           "affiliate_url": "https://jmia.io/5ksumEX",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 749,
           "read_at": "2026-12-19T20:13:44+02:00",
@@ -27190,7 +27190,7 @@
       "drop": false,
       "id": "fashion-alnasser-men-fleece-hoodie-kangaroo-pocket-135309719",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/91/7903531/1.jpg?4573",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "هودي رجالي النصر فليس، رمادي",
       "retailers": [
         {
@@ -27198,7 +27198,7 @@
           "affiliate_url": "https://jmia.io/eKbcMqI",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 995,
           "read_at": "2026-12-19T20:13:44+02:00",
@@ -27219,7 +27219,7 @@
       "drop": false,
       "id": "fashion-alnasser-men-full-zip-hoodie-135309684",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/48/6903531/1.jpg?4570",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "هودي رجالي النصر بسوستة، زيتي غامق",
       "retailers": [
         {
@@ -27227,7 +27227,7 @@
           "affiliate_url": "https://jmia.io/sIG7gm8",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 945,
           "read_at": "2026-12-19T20:13:44+02:00",
@@ -27248,7 +27248,7 @@
       "drop": false,
       "id": "fashion-alnasser-men-printed-hoodie-kangaroo-pocket-135308957",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/75/9803531/1.jpg?4510",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "هودي رجالي النصر مطبوع، كحلي",
       "retailers": [
         {
@@ -27256,7 +27256,7 @@
           "affiliate_url": "https://jmia.io/6bLqD7W",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 945,
           "read_at": "2026-12-19T20:13:44+02:00",
@@ -27277,7 +27277,7 @@
       "drop": false,
       "id": "fashion-alnasser-marine-graphic-pullover-hoodie-135276702",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/20/7672531/1.jpg?6342",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "هودي رجالي النصر بطبعة بحرية، أصفر",
       "retailers": [
         {
@@ -27285,28 +27285,28 @@
           "affiliate_url": "https://jmia.io/yUyDq1g",
           "deep_link_todo": false,
           "in_stock": false,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 895,
           "read_at": "2026-12-19T20:13:44+02:00",
-          "stale": false,
+          "stale": true,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/alnasser-marine-graphic-pullover-hoodie-135276702.html"
         }
       ],
       "spec": "هودي بدون سوستة، موديل 1002215483",
-      "stores_priced": 1,
-      "stores_tracked": 1,
+      "stores_priced": 0,
+      "stores_tracked": 0,
       "verdict": null,
-      "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 895 جنيه (اتفحص 26 ديسمبر 2026). هنحدّث الحكم لما يرجع متوفر."
+      "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 895 جنيه (اتفحص 29 ديسمبر 2026). هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "fashion-men",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "fashion-activ-loose-fit-cotton-slip-on-printed-hoodie-light-brown-135262757",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/75/7262531/1.jpg?7983",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "هودي رجالي أكتيف قطن مطبوع، بني فاتح",
       "retailers": [
         {
@@ -27314,9 +27314,9 @@
           "affiliate_url": "https://jmia.io/6aknYrP",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
-          "price": 749,
+          "price": 799,
           "read_at": "2026-12-19T20:13:44+02:00",
           "stale": false,
           "store": "jumia",
@@ -27326,8 +27326,8 @@
       "spec": "قصة واسعة، موديل SSHFW26-16775",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "buy",
-      "verdict_reason": "نزل من 799 لـ 749 — وفّرت 50 جنيه"
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 749 لـ 799 — استنى نزول"
     },
     {
       "category": "fashion-men",
