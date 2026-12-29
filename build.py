@@ -4193,10 +4193,12 @@ def main():
                 break
             if new is None:
                 i = 2
-                while _compose(short, f"نسخة {i}", BRAND_SUFFIX) in taken:
+                while (_compose(short, f"نسخة {i}", BRAND_SUFFIX) in taken
+                       or _compose(short, f"نسخة {i}", BRAND_SUFFIX) in seo_titles.values()):
                     i += 1
                 new = _compose(short, f"نسخة {i}", BRAND_SUFFIX)
             seo_titles[p["id"]] = new
+            taken.add(new)
     if len(set(seo_titles.values())) != len(seo_titles):
         raise SystemExit("FATAL: product titles still collide after the de-dup pass")
 
