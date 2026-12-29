@@ -3454,6 +3454,10 @@
       "date": "2026-12-22",
       "lowest": 4651,
       "store": "noon"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 4651
     }
   ],
   "ariston-heater-speed-evo-10ng-gas": [
@@ -7979,6 +7983,10 @@
     {
       "date": "2026-12-19",
       "lowest": 899
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 999
     }
   ],
   "el-shabah-stand-fan-18-inch-7-5-w-fst-542-multicolor": [
@@ -21572,6 +21580,10 @@
     {
       "date": "2026-12-26",
       "lowest": 340.79
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 340.69
     }
   ],
   "mz-01-smart-dash-cam-for-safe-driving": [
@@ -31515,6 +31527,10 @@
       "date": "2026-12-24",
       "lowest": 45500,
       "store": "noon"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 45500
     }
   ],
   "samsung-galaxy-s26-plus-5g-12gb-256gb-sky-blue": [
@@ -38556,6 +38572,10 @@
       "date": "2026-12-26",
       "lowest": 16199,
       "store": "jumia"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 16400
     }
   ],
   "xiaomi-redmi-note-17-4g-8gb-256gb-celestial-purple": [
@@ -38696,6 +38716,10 @@
     {
       "date": "2026-12-26",
       "lowest": 26000
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 26699
     }
   ],
   "xiaomi-redmi-note-17-pro-max-5g-12gb-256gb-black": [

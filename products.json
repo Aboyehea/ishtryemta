@@ -23703,23 +23703,23 @@
     {
       "category": "car",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "multi-port-usb-car-charger-pd-qc30",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S74167d1af66a4dc39f359569105089e2X.jpg_220x220q75.jpg_.avif",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "شاحن سيارة متعدد المنافذ PD QC3.0 (6 منافذ بشاشة فولت)",
       "retailers": [
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009123287178.html&subid=multi-port-usb-car-charger-pd-qc30",
           "currency": "EGP",
-          "delivery": "05-12 يناير",
+          "delivery": "18 يناير - 19 فبراير",
           "free_shipping_egypt": true,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 681.59,
-          "price": 340.79,
+          "last_checked": "2026-12-29",
+          "old_price": 681.39,
+          "price": 340.69,
           "shipping": {
-            "checked": "2026-12-26",
+            "checked": "2026-12-29",
             "cost": 0,
             "free": true,
             "source": "aliexpress product page",
@@ -23733,8 +23733,8 @@
       "spec": "شاحن سيارة 6 منافذ • PD و QC3.0 • شاشة عرض فولت",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "علي إكسبريس أرخص سعر حالي 340.79 جنيه"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 340.79 لـ 340.69 — وفّرت 0.1 جنيه"
     },
     {
       "category": "phones",
@@ -23742,13 +23742,13 @@
       "drop": false,
       "id": "samsung-galaxy-s26-fe-5g-8gb-512gb-graphite",
       "image": "https://f.nooncdn.com/p/pzsku/ZD79F42A727E2B860A9E1Z/45/_/1787644587/c458a4d0-3516-469d-a529-39645be9997c.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "سامسونج جالاكسي S26 FE (5G) — 8 جيجا رام + 512 جيجا — جرافيت",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/HKbNZA6",
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 51700,
           "price": 48350,
           "stale": false,
@@ -23759,7 +23759,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/galaxy-s26-fe-ai-dual-sim-5g-graphite-8gb-ram-512gb-middle-east-version/N70408645V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 56499,
           "price": 45500,
           "stale": false,
@@ -23779,13 +23779,13 @@
       "drop": false,
       "id": "xiaomi-redmi-note-17-pro-5g-8gb-256gb-black",
       "image": "https://f.nooncdn.com/p/pzsku/ZF6EBC09AF6C428EC004AZ/45/_/1793294170/fc9c1399-120b-4df9-b5c2-2e1bf80dfcea.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "شاومي ريدمي نوت 17 برو (5G) — 8 جيجا رام + 256 جيجا — أسود + هدية سماعة وسوار",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/2ruwJJZ",
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 29370,
           "price": 26699,
           "stale": false,
@@ -23796,9 +23796,9 @@
           "affiliate_url": "https://www.noon.com/egypt-en/redmi-note-17-pro-dual-sim-5g-black-8gb-ram-256gb-with-free-buds-8-and-band-11-active-color-of-gifts-may-vary-middle-east-version/N72908373V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 27999,
-          "price": 26000,
+          "last_checked": "2026-12-29",
+          "old_price": null,
+          "price": 26780,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/redmi-note-17-pro-dual-sim-5g-black-8gb-ram-256gb-with-free-buds-8-and-band-11-active-color-of-gifts-may-vary-middle-east-version/N72908373V/p/?o=be09eac86ee0806d"
@@ -23808,7 +23808,7 @@
       "stores_priced": 2,
       "stores_tracked": 2,
       "verdict": "wait",
-      "verdict_reason": "نون أرخص سعر حالي 26,000 جنيه"
+      "verdict_reason": "السعر طلع من 26,000 لـ 26,699 — استنى نزول"
     },
     {
       "category": "phones",
@@ -23816,16 +23816,16 @@
       "drop": false,
       "id": "xiaomi-redmi-note-17-4g-8gb-256gb-black",
       "image": "https://f.nooncdn.com/p/pzsku/ZE98842C4D4B8EB1AC496Z/45/_/1792584483/a6859f65-c38f-4569-8d26-3ae4899dadb2.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "شاومي ريدمي نوت 17 (4G) — 8 جيجا رام + 256 جيجا — أسود",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/yNfmZcs",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 19580,
-          "price": 16199,
+          "price": 16750,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/xiaomi-redmi-note-17-dual-sim-4g-8gb-256gb-black-135351388.html"
@@ -23834,7 +23834,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-note-dual-sim-black-8gb-ram-256gb-4g-middle-east-version/N72642772V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 16400,
           "stale": false,
@@ -23846,7 +23846,7 @@
       "stores_priced": 2,
       "stores_tracked": 2,
       "verdict": "wait",
-      "verdict_reason": "جوميا أرخص سعر حالي 16,199 جنيه"
+      "verdict_reason": "السعر طلع من 16,199 لـ 16,400 — استنى نزول"
     },
     {
       "category": "heaters",
@@ -23854,13 +23854,13 @@
       "drop": true,
       "id": "ariston-heater-rubis-pro-80",
       "image": "https://f.nooncdn.com/p/pzsku/ZAAC2E0D23C21F7F57E56Z/45/_/1779791437/a13725d1-7141-4301-a37b-c2b6ef1f3128.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "سخان أريستون RUBIS PRO 80 V EG — 80 لتر كهرباء — أبيض",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/LfEKWki",
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 10000,
           "price": 4699,
           "stale": false,
@@ -23871,7 +23871,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/ariston-electric-water-heater-80-liters-rubis-pro-80-v-eg-rubis-pro-80-v-eg-white/N70152387V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 4651,
           "stale": false,
@@ -23888,19 +23888,19 @@
     {
       "category": "power-banks",
       "compare": true,
-      "drop": true,
+      "drop": false,
       "id": "earldom-power-bank-et-pd71-10000mah-120w-grey",
       "image": "https://f.nooncdn.com/p/pzsku/ZBA7969821E6E62984EE8Z/45/_/1790860327/c780df93-746e-4f1d-a4f7-db8cf7d0cb14.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "باور بانك إيرلدوم ET-PD71 — 10000 مللي أمبير — شحن سريع 120 وات — رمادي",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/XwEEYvk",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 1250,
-          "price": 899,
+          "price": 999,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/earldom-power-bank-10000mah-120w-super-charge-with-built-in-cables-et-pd71-grey-135233345.html"
@@ -23909,7 +23909,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/earldom-et-pd71-power-bank-10000mah-120w-fast-charging-built-in-cables-grey/ZBA7969821E6E62984EE8Z/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 1450,
           "price": 1115,
           "stale": false,
@@ -23920,8 +23920,8 @@
       "spec": "سعة 10000 مللي أمبير • شحن سريع 120 وات • كابلات مدمجة USB-C و8-Pin • شاشة LED رقمية • بروتوكولات PD 3.0 وQC 4+",
       "stores_priced": 2,
       "stores_tracked": 2,
-      "verdict": "buy",
-      "verdict_reason": "جوميا أرخص سعر حالي 899 جنيه — السعر نازل، اشتري دلوقتي"
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 899 لـ 999 — استنى نزول"
     },
     {
       "category": "phones",
