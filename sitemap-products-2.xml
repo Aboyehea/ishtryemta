@@ -1,12 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ishtryemta.com/products/diala-eau-de-perfume-alrehab-50ml.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/products/diala-eau-de-perfume-50ml.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
@@ -2149,26 +2143,32 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/products/fashion-defacto-high-waist-wide-leg-culotte-jeans-135340302.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/products/fashion-lc-waikiki-baggy-fit-womens-jeans-135273330.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/products/fashion-clue-ribbed-crew-neck-long-sleeve-knit-top-135286905.html</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ishtryemta.com/products/fashion-generic-womens-ribbed-knit-mock-neck-top-with-lace-sleeves-bla-135543772.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ishtryemta.com/products/fashion-nileton-ribbed-cotton-knit-mock-neck-top-long-sleeve-t-shirt-w-135554246.html</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/products/fashion-generic-womens-striped-knit-blouse-in-light-blue-and-off-white-135591651.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2378,6 +2378,12 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/products/fashion-generic-premium-faux-leather-handbag-crossbody-multi-pocket-de-134240838.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/products/fashion-generic-elegant-womens-handbag-with-extra-shoulder-strap-large-134268992.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
