@@ -30214,11 +30214,11 @@
           "custom_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-29",
+          "old_price": 9500,
           "price": 7840,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/redmi-a7-dual-sim-black-3gb-ram-64gb-4g-middle-east-version/N70399962V/p/?o=c2cc3eea3ebcf4bf",
-          "old_price": 9500
+          "url": "https://www.noon.com/egypt-en/redmi-a7-dual-sim-black-3gb-ram-64gb-4g-middle-east-version/N70399962V/p/?o=c2cc3eea3ebcf4bf"
         }
       ],
       "spec": "شاشة 6.8 بوصة • 3 جيجا رام + 64 جيجا تخزين • شريحتين 4G",
@@ -30624,7 +30624,7 @@
       "drop": false,
       "id": "stylewe-275406683",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-04/09/ee268003764bd807207c6726698c424d.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ميدي Vacation Floral Brooch Loose Plain Midi Dress — ستايلوي",
       "retailers": [
         {
@@ -30632,7 +30632,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 3732,
           "price_usd": 69.0,
@@ -30653,7 +30653,7 @@
       "drop": false,
       "id": "stylewe-290659750",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/24/88c23babf7b628d67e5cddc51d1e324c.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ماكسي Elegant Baroque Print Lapel Collar Long Sleeve Maxi Dress — ستايلوي",
       "retailers": [
         {
@@ -30661,7 +30661,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 3732,
           "price_usd": 69.0,
@@ -30682,7 +30682,7 @@
       "drop": false,
       "id": "stylewe-275894028",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-06/01/6920e14897a7d6934670bc2077bec700.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "بلوزة Urban Shirt Collar Floral Loose Blouse — ستايلوي",
       "retailers": [
         {
@@ -30690,7 +30690,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "old_price": 3516,
           "price": 2989,
@@ -30712,7 +30712,7 @@
       "drop": false,
       "id": "stylewe-290152470",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/15/f5cf6dfe8f856011d9e84702f6573d2b.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ميدي Casual Color Block V-Neck Loose Long Sleeve Knit Midi Sweater Dress — ستايلوي",
       "retailers": [
         {
@@ -30720,7 +30720,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 3732,
           "price_usd": 69.0,
@@ -30738,7 +30738,7 @@
     {
       "category": "fashion-women",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "stylewe-286903526",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-02/25/fcb6e030c178f2e6dc1fd4f6b4d58cb4.jpg",
       "last_checked": "2026-12-26",
@@ -30748,22 +30748,22 @@
           "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Felegant-floral-bell-sleeve-printing-crew-neck-maxi-dress-17024335%3Fsku%3DDR2PD5D41D6F",
           "currency": "USD",
           "fx_rate": 54.090705,
-          "in_stock": true,
+          "in_stock": false,
           "last_checked": "2026-12-26",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "old_price": 3732,
           "price": 3172,
           "price_usd": 58.65,
-          "stale": false,
+          "stale": true,
           "store": "stylewe",
           "url": "https://www.stylewe.com/products/elegant-floral-bell-sleeve-printing-crew-neck-maxi-dress-17024335?sku=DR2PD5D41D6F"
         }
       ],
       "spec": "فستان ماكسي • رقبة دائرية • مشجر • مطبوع",
-      "stores_priced": 1,
-      "stores_tracked": 1,
-      "verdict": "buy",
-      "verdict_reason": "نزل من 3,732 لـ 3,172 جنيه — وفّرت 560 جنيه، بس بص على الشحن قبل ما تقرر."
+      "stores_priced": 0,
+      "stores_tracked": 0,
+      "verdict": null,
+      "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 3,172 جنيه (اتفحص 26 ديسمبر 2026). هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "fashion-women",
@@ -30771,7 +30771,7 @@
       "drop": false,
       "id": "stylewe-291015433",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/11/15e14280cc75acdb2cf9169f853e430a.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ماكسي Urban Floral Printing Turtleneck Maxi Dress — ستايلوي",
       "retailers": [
         {
@@ -30779,7 +30779,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 3732,
           "price_usd": 69,
