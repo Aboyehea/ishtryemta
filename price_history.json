@@ -12065,6 +12065,10 @@
       "date": "2026-12-24",
       "lowest": 29090,
       "store": "jumia"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 29555
     }
   ],
   "honor-600-5g-8gb-256gb-orange": [
@@ -12131,6 +12135,10 @@
       "date": "2026-12-24",
       "lowest": 19998,
       "store": "jumia"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 20397.96
     }
   ],
   "honor-600-lite-5g-8gb-256gb-velvet-black": [
@@ -30619,6 +30627,10 @@
     {
       "date": "2026-12-19",
       "lowest": 12900
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 12900
     }
   ],
   "samsung-galaxy-a17-4g-4gb-128gb-gray": [
@@ -31710,6 +31722,10 @@
       "date": "2026-12-22",
       "lowest": 79999,
       "store": "jumia"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 79999
     }
   ],
   "samsung-tv-43": [
@@ -37110,6 +37126,10 @@
     {
       "date": "2026-12-26",
       "lowest": 17031
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 17027
     }
   ],
   "vivo-y31d-4g-8gb-256gb-gold": [
@@ -38331,6 +38351,10 @@
     {
       "date": "2026-12-19",
       "lowest": 14388
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 14850
     }
   ],
   "xiaomi-redmi-17-5g-6gb-256gb-deep-blue": [

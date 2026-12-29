@@ -24594,15 +24594,15 @@
       "drop": false,
       "id": "xiaomi-redmi-17-5g-6gb-256gb-black",
       "image": "https://f.nooncdn.com/p/pzsku/Z5492CE8F6E5DABFD0D9DZ/45/_/1789654807/82b0cebb-201a-44f0-b81c-26f8a521bae6.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "شاومي ريدمي 17 (5G) — 6 جيجا رام + 256 جيجا — أسود",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/nEtIgGC",
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 16500,
-          "price": 14388,
+          "price": 14850,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/ar/xiaomi-redmi-17-dual-sim-5g-6gb-256gb-black-135175152.html"
@@ -24611,9 +24611,9 @@
           "affiliate_url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-black-middle-east-version/N70437687V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 17199,
-          "price": 15250,
+          "price": 15199,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/redmi-17-5g-dual-sim-6gb-ram-256gb-black-middle-east-version/N70437687V/p/?o=ac9190e4b6f14cec"
@@ -24623,7 +24623,7 @@
       "stores_priced": 2,
       "stores_tracked": 2,
       "verdict": "buy",
-      "verdict_reason": "جوميا أرخص سعر حالي 14,388 جنيه"
+      "verdict_reason": "جوميا أرخص سعر حالي 14,850 جنيه"
     },
     {
       "category": "phones",
@@ -24631,14 +24631,14 @@
       "drop": false,
       "id": "samsung-galaxy-a08-4g-6gb-128gb-silver",
       "image": "https://f.nooncdn.com/p/pzsku/Z0E736D96A4CFBB0FE7E4Z/45/_/1790029312/2aeafe0c-d078-4912-ad6c-a487d91a6675.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "سامسونج جالاكسي A08 (4G) — 6 جيجا رام + 128 جيجا — فضي",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/A9iwsPY",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 14000,
           "price": 12939,
           "stale": false,
@@ -24649,7 +24649,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a08-dual-sim-silver-6gb-ram-128gb-4g-middle-east-version/N70438870V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 15199,
           "price": 12900,
           "stale": false,
@@ -24666,10 +24666,10 @@
     {
       "category": "phones",
       "compare": true,
-      "drop": false,
+      "drop": true,
       "id": "vivo-y31d-4g-8gb-128gb-gold",
       "image": "https://f.nooncdn.com/p/pzsku/ZF273D0FF06AC6FE9B175Z/45/_/1779094878/9a9f7f58-3ab0-4029-843c-1942ef38b4f9.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فيفو Y31D (4G) — 8 جيجا رام + 128 جيجا — ذهبي",
       "retailers": [
         {
@@ -24686,19 +24686,19 @@
           "affiliate_url": "https://www.noon.com/egypt-en/vivo-y31d-dual-sim-gold-8gb-ram-128gb-4g-middle-east-version/N70305111V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
-          "price": 17031,
+          "price": 17027,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/vivo-y31d-dual-sim-gold-8gb-ram-128gb-4g-middle-east-version/N70305111V/p/?o=e93f57a37bc3f2cd"
         }
       ],
       "spec": "شاشة 6.75 بوصة IPS LCD 120Hz • معالج Snapdragon 6s 4G Gen 2 • كاميرا 50 ميجابكسل • بطارية 7200 مللي أمبير شحن 44 وات • مقاومة IP68 • أندرويد 16",
-      "stores_priced": 2,
-      "stores_tracked": 2,
-      "verdict": "wait",
-      "verdict_reason": "السعر طلع من 16,270 لـ 17,031 جنيه — استنى نزول"
+      "stores_priced": 1,
+      "stores_tracked": 1,
+      "verdict": "buy",
+      "verdict_reason": "نزل من 17,031 لـ 17,027 — وفّرت 4 جنيه"
     },
     {
       "category": "phones",
@@ -24706,13 +24706,13 @@
       "drop": false,
       "id": "samsung-galaxy-s26-ultra-5g-12gb-512gb-black",
       "image": "https://f.nooncdn.com/p/pzsku/ZD166A817EDDECB885C42Z/45/_/1772091278/8157e188-dd86-4579-bd80-df59ed638825.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "سامسونج جالاكسي S26 ألترا (5G) — 12 جيجا رام + 512 جيجا — أسود",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/gByoW4X",
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 90740,
           "price": 81825,
           "stale": false,
@@ -24723,7 +24723,7 @@
           "affiliate_url": "https://www.noon.com/egypt-en/galaxy-s26-ultra-dual-sim-black-12gb-ram-512gb-5g-middle-east-version/N70283859V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 84999,
           "price": 79999,
           "stale": false,
@@ -24743,15 +24743,15 @@
       "drop": false,
       "id": "honor-600-lite-5g-8gb-128gb-desert-gold",
       "image": "https://f.nooncdn.com/p/pzsku/Z91E8E14738B9B3301E3AZ/45/_/1780572625/709d19bd-0497-402b-b6b5-6d9c11ac3398.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "هونر 600 لايت (5G) — 8 جيجا رام + 128 جيجا — ذهبي صحراوي",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/nemcTqM",
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 23997.6,
-          "price": 19998,
+          "price": 20397.96,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/ar/600-lite-dual-sim-5g-8gb-128gb-desert-gold-honor-mpg3974937.html"
@@ -24760,9 +24760,9 @@
           "affiliate_url": "https://www.noon.com/egypt-en/600-lite-dual-sim-5g-desert-gold-8gb-ram-128gb-middle-east-version/N70314490V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
-          "price": 21600,
+          "price": 22248,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/600-lite-dual-sim-5g-desert-gold-8gb-ram-128gb-middle-east-version/N70314490V/p/?o=b61752d71dee4b0c"
@@ -24772,7 +24772,7 @@
       "stores_priced": 2,
       "stores_tracked": 2,
       "verdict": "buy",
-      "verdict_reason": "نزل من 20,155 لـ 19,998 جنيه على جوميا — وفّرت 157 جنيه"
+      "verdict_reason": "جوميا أرخص سعر متتبّع حاليًا 20,397.96 جنيه"
     },
     {
       "category": "phones",
@@ -24780,16 +24780,16 @@
       "drop": false,
       "id": "honor-600-5g-8gb-256gb-golden-white",
       "image": "https://f.nooncdn.com/p/pzsku/Z639B99F19D5079029B9AZ/45/_/1780572530/b4616452-0e16-43b8-a5ac-c6c0fbd657c6.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "هونر 600 (5G) — 8 جيجا رام + 256 جيجا — أبيض ذهبي",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/zDDCRVL",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 34908,
-          "price": 29090,
+          "price": 29671.8,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/ar/600-dual-sim-5g-8gb-256gb-golden-white-honor-mpg3968701.html"
@@ -24798,9 +24798,9 @@
           "affiliate_url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-golden-white-middle-east-version/N70350059V/p/?o=b5c16478dc80f73e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": true,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
-          "price": 29999,
+          "price": 29555,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-golden-white-middle-east-version/N70350059V/p/?o=b5c16478dc80f73e"
@@ -24810,7 +24810,7 @@
       "stores_priced": 2,
       "stores_tracked": 2,
       "verdict": "buy",
-      "verdict_reason": "جوميا أرخص سعر حالي 29,090 جنيه"
+      "verdict_reason": "نون أرخص سعر حالي 29,555 جنيه"
     },
     {
       "category": "phones",
