@@ -21992,11 +21992,11 @@
           "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-29",
+          "old_price": 23000,
           "price": 20999,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-en/idea-tab-luna-grey-11-inch-8gb-256gb-5g-with-tab-pen-and-folio-case-middle-east-version/N70271231V/p/",
-          "old_price": 23000
+          "url": "https://www.noon.com/egypt-en/idea-tab-luna-grey-11-inch-8gb-256gb-5g-with-tab-pen-and-folio-case-middle-east-version/N70271231V/p/"
         }
       ],
       "spec": "مع قلم • مع غطاء • 5G",
@@ -23101,16 +23101,16 @@
           "note_egypt": "AliExpress delivers to Egypt with paid shipping EGP 142.36 (checked live 2026-12-29); not free shipping",
           "old_price": 920.88,
           "price": 574.4,
-          "stale": false,
-          "store": "aliexpress",
-          "url": "https://www.aliexpress.com/item/1005012727198344.html",
           "shipping": {
             "checked": "2026-12-29",
             "cost": 142.36,
             "free": false,
             "source": "aliexpress page",
             "to": "EG"
-          }
+          },
+          "stale": false,
+          "store": "aliexpress",
+          "url": "https://www.aliexpress.com/item/1005012727198344.html"
         }
       ],
       "spec": "صوت 360 درجة • تصميم كروي • قماش شبكي • بلوتوث لاسلكي • USB",
@@ -23266,24 +23266,24 @@
     {
       "category": "phones",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "ae-magsafe-charger",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0e978a218e0f4a79b037ef87cabcff88i.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "شاحن لاسلكي مغناطيسي صغير MagSafe لآيفون وآيربودز",
       "retailers": [
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010373956403.html&subid=ae-magsafe-charger",
           "currency": "EGP",
-          "delivery": "05-15 يناير",
+          "delivery": "19 فبراير",
           "free_shipping_egypt": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 395.11,
-          "price": 244.98,
+          "last_checked": "2026-12-29",
+          "old_price": 394.99,
+          "price": 244.9,
           "shipping": {
-            "checked": "2026-12-26",
-            "cost": 178.22,
+            "checked": "2026-12-29",
+            "cost": 178.17,
             "free": false,
             "source": "aliexpress product page",
             "to": "EG"
@@ -23296,8 +23296,8 @@
       "spec": "شحن لاسلكي مغناطيسي 15 واط • آيفون 12–17 برو ماكس وآيربودز • شهادة RoHS, CE",
       "stores_priced": 0,
       "stores_tracked": 0,
-      "verdict": "wait",
-      "verdict_reason": "علي إكسبريس أرخص سعر حالي 244.98 جنيه"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 244.98 لـ 244.9 — وفّرت 0.08 جنيه"
     },
     {
       "category": "kitchen",
@@ -23305,7 +23305,7 @@
       "drop": false,
       "id": "ae-mini-chopper",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S343cd173b03447bfb42f070118842737b.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "مفرمة كهربائية صغيرة قابلة لإعادة الشحن للثوم واللحوم",
       "retailers": [
         {
@@ -23314,7 +23314,8 @@
           "delivery": "20 ديسمبر - 2 يناير",
           "free_shipping_egypt": true,
           "in_stock": false,
-          "last_checked": "2026-12-14",
+          "last_checked": "2026-12-29",
+          "note_egypt": "AliExpress cannot ship this item to Egypt (checked 2026-12-29); row kept, page withdrawn",
           "price": 733.78,
           "shipping": {
             "checked": "2026-12-20",
@@ -23325,6 +23326,7 @@
           },
           "stale": true,
           "store": "aliexpress",
+          "unavailable": true,
           "url": "https://www.aliexpress.com/item/1005010285499484.html"
         }
       ],
@@ -23337,26 +23339,26 @@
     {
       "category": "kitchen",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "ae-kitchen-scale",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5b539cf65aac432a9d5a8b03980a5211a.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "ميزان مطبخ رقمي 10/5 كجم شاشة LED",
       "retailers": [
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007499830997.html&subid=ae-kitchen-scale",
           "currency": "EGP",
-          "delivery": "19 ديسمبر - 2 يناير",
+          "delivery": "18 يناير - 19 فبراير",
           "free_shipping_egypt": true,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 1679.27,
-          "price": 839.63,
+          "last_checked": "2026-12-29",
+          "old_price": 1678.78,
+          "price": 839.39,
           "shipping": {
-            "checked": "2026-12-20",
+            "checked": "2026-12-29",
             "cost": 0,
             "free": true,
-            "source": "aliexpress cart",
+            "source": "aliexpress product page",
             "to": "EG"
           },
           "stale": false,
@@ -23367,8 +23369,8 @@
       "spec": "سعة 10/5 كجم • دقة 1 جرام • شاشة LED • سطح ستانلس ستيل • يعمل بالبطارية",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "علي إكسبريس أرخص سعر حالي 839.63 جنيه"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 839.63 لـ 839.39 — وفّرت 0.24 جنيه"
     },
     {
       "category": "home",
@@ -23376,7 +23378,7 @@
       "drop": false,
       "id": "ae-led-strip-5m",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S88641965c03f4ec0b95b1f3d71a942caq.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "شريط إضاءة LED ملون 5 متر خلفية تلفزيون USB",
       "retailers": [
         {
@@ -23384,46 +23386,11 @@
           "currency": "EGP",
           "delivery": "5-13 يناير",
           "free_shipping_egypt": true,
-          "in_stock": true,
-          "last_checked": "2026-12-26",
+          "in_stock": false,
+          "last_checked": "2026-12-29",
+          "note_egypt": "AliExpress page unavailable in Egypt location / 404 (checked 2026-12-29); row kept, page withdrawn",
           "old_price": 668.44,
           "price": 334.22,
-          "shipping": {
-            "checked": "2026-12-20",
-            "cost": 0,
-            "free": true,
-            "source": "aliexpress cart",
-            "to": "EG"
-          },
-          "stale": false,
-          "store": "aliexpress",
-          "url": "https://www.aliexpress.com/item/1005009116445500.html"
-        }
-      ],
-      "spec": "شريط 5050 RGB • طول 5 متر • 5 فولت • USB • خلفية تلفزيون",
-      "stores_priced": 1,
-      "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "علي إكسبريس أرخص سعر حالي 334.22 جنيه"
-    },
-    {
-      "category": "home",
-      "compare": false,
-      "drop": false,
-      "id": "ae-mini-humidifier",
-      "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0624639b1ba2426db38ffc53feb254c5k.png",
-      "last_checked": "2026-12-26",
-      "name": "جهاز ترطيب هواء صغير 250 مل USB إضاءة RGB",
-      "retailers": [
-        {
-          "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005008248103251.html&subid=ae-mini-humidifier",
-          "currency": "EGP",
-          "delivery": "17-22 ديسمبر",
-          "free_shipping_egypt": true,
-          "in_stock": false,
-          "last_checked": "2026-12-14",
-          "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-26); row kept, page withdrawn",
-          "price": 249.17,
           "shipping": {
             "checked": "2026-12-20",
             "cost": 0,
@@ -23434,10 +23401,10 @@
           "stale": true,
           "store": "aliexpress",
           "unavailable": true,
-          "url": "https://www.aliexpress.com/item/1005008248103251.html"
+          "url": "https://www.aliexpress.com/item/1005009116445500.html"
         }
       ],
-      "spec": "سعة 250 مل • ترطيب 30 مل/ساعة • ضوضاء أقل من 36dB • USB-C • إضاءة RGB ليلية",
+      "spec": "شريط 5050 RGB • طول 5 متر • 5 فولت • USB • خلفية تلفزيون",
       "stores_priced": 0,
       "stores_tracked": 0,
       "verdict": "wait",
@@ -23447,25 +23414,61 @@
       "category": "home",
       "compare": false,
       "drop": false,
+      "id": "ae-mini-humidifier",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0624639b1ba2426db38ffc53feb254c5k.png",
+      "last_checked": "2026-12-29",
+      "name": "جهاز ترطيب هواء صغير 250 مل USB إضاءة RGB",
+      "retailers": [
+        {
+          "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005008248103251.html&subid=ae-mini-humidifier",
+          "currency": "EGP",
+          "delivery": "18 يناير - 19 فبراير",
+          "free_shipping_egypt": true,
+          "in_stock": true,
+          "last_checked": "2026-12-29",
+          "old_price": 831.04,
+          "price": 415.52,
+          "shipping": {
+            "checked": "2026-12-29",
+            "cost": 0,
+            "free": true,
+            "source": "aliexpress product page",
+            "to": "EG"
+          },
+          "stale": false,
+          "store": "aliexpress",
+          "url": "https://www.aliexpress.com/item/1005008248103251.html"
+        }
+      ],
+      "spec": "سعة 250 مل • ترطيب 30 مل/ساعة • ضوضاء أقل من 36dB • USB-C • إضاءة RGB ليلية",
+      "stores_priced": 1,
+      "stores_tracked": 1,
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 249.17 لـ 415.52 — استنى نزول"
+    },
+    {
+      "category": "home",
+      "compare": false,
+      "drop": true,
       "id": "ae-led-night-light",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2cf19d1409fc447194a0eb2a9184092bW.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "مصباح ليل LED بمستشعر حركة",
       "retailers": [
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007038328076.html&subid=ae-led-night-light",
           "currency": "EGP",
-          "delivery": "4-12 يناير",
+          "delivery": "18 يناير - 19 فبراير",
           "free_shipping_egypt": true,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 785.06,
-          "price": 392.53,
+          "last_checked": "2026-12-29",
+          "old_price": 752.31,
+          "price": 376.16,
           "shipping": {
-            "checked": "2026-12-20",
+            "checked": "2026-12-29",
             "cost": 0,
             "free": true,
-            "source": "aliexpress cart",
+            "source": "aliexpress product page",
             "to": "EG"
           },
           "stale": false,
@@ -23476,8 +23479,8 @@
       "spec": "مستشعر حركة ذكي • LED • فيشة EU • 90-260 فولت • إضاءة ليلية",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "علي إكسبريس أرخص سعر حالي 392.53 جنيه"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 392.53 لـ 376.16 — وفّرت 16.37 جنيه"
     },
     {
       "category": "car",
