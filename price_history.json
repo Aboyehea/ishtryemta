@@ -2242,6 +2242,11 @@
     {
       "date": "2026-12-26",
       "lowest": 359.28
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 359.18,
+      "store": "aliexpress"
     }
   ],
   "ae-smartwatch-series10-2026": [
@@ -12928,6 +12933,11 @@
     {
       "date": "2026-12-26",
       "lowest": 15200
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 15299,
+      "store": "jumia"
     }
   ],
   "honor-x8d": [
