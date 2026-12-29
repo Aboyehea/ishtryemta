@@ -32216,7 +32216,7 @@
       "drop": false,
       "id": "stylewe-290509193",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-10/15/2ea264a742895bd9dad74a4d864ae050.png",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-29",
       "name": "فستان ميدي Elegant Color Block Split Joint Stand Collar Maxi Dress — ستايلوي",
       "retailers": [
         {
@@ -32224,7 +32224,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": false,
-          "last_checked": "2026-12-24",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 3732,
           "price_usd": 69.0,
@@ -32242,10 +32242,10 @@
     {
       "category": "fashion-women",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "stylewe-291438417",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/08/e0372c76170d91ac64355bd931899376.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ماكسي Elegant Plain Gathered Crew Neck Maxi Dress — ستايلوي",
       "retailers": [
         {
@@ -32253,10 +32253,11 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-          "price": 3732,
-          "price_usd": 69.0,
+          "old_price": 3732,
+          "price": 2986,
+          "price_usd": 55.2,
           "stale": false,
           "store": "stylewe",
           "url": "https://www.stylewe.com/products/elegant-plain-gathered-crew-neck-maxi-dress-17284123?sku=DRC8BE299B6B"
@@ -32265,8 +32266,8 @@
       "spec": "فستان ماكسي • رقبة دائرية • سادة • ماكسي",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": null,
-      "verdict_reason": ""
+      "verdict": "buy",
+      "verdict_reason": "نزل من 3,732 لـ 2,986 جنيه — وفّرت 746 جنيه، بس بص على الشحن قبل ما تقرر."
     },
     {
       "category": "fashion-women",
@@ -32274,7 +32275,7 @@
       "drop": false,
       "id": "stylewe-291015510",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/10/85c08d73ced2dca086e26b92dd780dbb.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ماكسي Elegant Plain Folds Maxi Dress — ستايلوي",
       "retailers": [
         {
@@ -32282,7 +32283,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 3732,
           "price_usd": 69.0,
@@ -32303,7 +32304,7 @@
       "drop": false,
       "id": "stylewe-291438107",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/08/66ee27601d87c900a20ec33e592a521a.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ميدي Micro-Elasticity Elegant Plain Slit Stand Collar Maxi Dress — ستايلوي",
       "retailers": [
         {
@@ -32311,7 +32312,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "old_price": 3732,
           "price": 2986,
@@ -32333,7 +32334,7 @@
       "drop": false,
       "id": "stylewe-282227455",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-05/20/492a912ec3e87513e7dfb751b36b4525.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "بلوزة Cotton And Linen Casual Plain Raglan Sleeves Shirt — ستايلوي",
       "retailers": [
         {
@@ -32341,7 +32342,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 3516,
           "price_usd": 65.0,
@@ -32362,7 +32363,7 @@
       "drop": false,
       "id": "stylewe-291120037",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/18/81d25052ae503eaad510ff772f9964f9.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ماكسي Micro-Elasticity Elegant Geometric Tassel Crew Neck Maxi Dress — ستايلوي",
       "retailers": [
         {
@@ -32370,7 +32371,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 3732,
           "price_usd": 69.0,
@@ -44151,7 +44152,7 @@
     {
       "category": "fashion-men",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "noon-men-fbbb8z",
       "image": "https://f.nooncdn.com/p/pzsku/Z2EE57A113EEBF27FBBB8Z/45/1758795820/7a3d3b82-f286-4a1b-a5a3-f767f6360b3a.jpg?width=800",
       "last_checked": "2026-12-22",
