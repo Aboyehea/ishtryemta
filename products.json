@@ -29778,10 +29778,10 @@
     {
       "category": "bags",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "fashion-generic-elegant-adjustable-gold-belt-for-women-134533881",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/18/8335431/1.jpg?1473",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "حزام حريمي قابل للتعديل، ذهبي",
       "retailers": [
         {
@@ -29789,10 +29789,10 @@
           "affiliate_url": "https://jmia.io/hhIhtLO",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 399,
-          "price": 325,
-          "read_at": "2026-12-24T06:25:29+02:00",
+          "price": 276.25,
+          "read_at": "2026-12-29T09:29:10+02:00",
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/generic-elegant-adjustable-gold-belt-for-women-134533881.html"
@@ -29801,8 +29801,8 @@
       "spec": "إكسسوار ملابس قابل للضبط",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": null,
-      "verdict_reason": "جوميا أرخص سعر حالي 325 جنيه"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 325 لـ 276.25 — وفّرت 48.75 جنيه"
     },
     {
       "category": "bags",
@@ -29810,7 +29810,7 @@
       "drop": false,
       "id": "fashion-khan-youssef-belt-natural-leather-handmade-134560030",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/03/0065431/1.jpg?0494",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "حزام رجالي خان يوسف، أحمر غامق",
       "retailers": [
         {
@@ -29818,10 +29818,10 @@
           "affiliate_url": "https://jmia.io/LidhAOm",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 550,
           "price": 415,
-          "read_at": "2026-12-24T06:25:29+02:00",
+          "read_at": "2026-12-29T09:29:10+02:00",
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/khan-youssef-belt-natural-leather-handmade-134560030.html"
@@ -29868,17 +29868,17 @@
       "drop": false,
       "id": "fashion-bs-collection-boom-big-bag-soft-quilted-canvas-shoulder-bag-fo-zf9492325d768cbf144f5z",
       "image": "https://f.nooncdn.com/p/pzsku/ZF9492325D768CBF144F5Z/45/1767808180/a89c954c-f8d9-4bdc-a796-c7a2159c66ec.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "شنطة كتف حريمي بي إس كوليكشن بوم، أسود",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/bs-collection-boom-big-bag-soft-quilted-canvas-shoulder-bag-for-women-black/ZF9492325D768CBF144F5Z/p/?o=zf9492325d768cbf144f5z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 650,
           "price": 449,
-          "read_at": "2026-12-24T06:37:05+02:00",
+          "read_at": "2026-12-29T09:29:10+02:00",
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/bs-collection-boom-big-bag-soft-quilted-canvas-shoulder-bag-for-women-black/ZF9492325D768CBF144F5Z/p/?o=zf9492325d768cbf144f5z-1"
@@ -29896,17 +29896,17 @@
       "drop": false,
       "id": "fashion-women-s-tote-bag-practical-and-comfortable-design-white-z82920779c4a5f25e345dz",
       "image": "https://f.nooncdn.com/p/pzsku/Z82920779C4A5F25E345DZ/45/_/1774811368/ffce1a1f-14b9-432a-a254-5342e5ffd98c.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "شنطة توت حريمي بي إس كوليكشن، أبيض",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/women-s-tote-bag-practical-and-comfortable-design-white/Z82920779C4A5F25E345DZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 1100,
           "price": 599,
-          "read_at": "2026-12-24T06:37:05+02:00",
+          "read_at": "2026-12-29T09:29:10+02:00",
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/women-s-tote-bag-practical-and-comfortable-design-white/Z82920779C4A5F25E345DZ/p/"
