@@ -3149,6 +3149,10 @@
       "date": "2026-12-24",
       "lowest": 54000,
       "store": "noon"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 54000
     }
   ],
   "apple-iphone-15-pro-5g-128gb-white-titanium-refurbished": [
@@ -3159,6 +3163,10 @@
     {
       "date": "2026-12-19",
       "lowest": 61685
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 61685
     }
   ],
   "apple-iphone-15-pro-max-5g-256gb-black-titanium-refurbished": [
@@ -3168,6 +3176,10 @@
     },
     {
       "date": "2026-12-19",
+      "lowest": 62998
+    },
+    {
+      "date": "2026-12-29",
       "lowest": 62998
     }
   ],
@@ -3189,17 +3201,29 @@
       "date": "2026-12-26",
       "lowest": 60676.75,
       "store": "noon"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 60678.25
     }
   ],
   "apple-iphone-16-pro-5g-128gb-black-titanium-refurbished": [
     {
       "date": "2026-12-19",
       "lowest": 67564
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 67564
     }
   ],
   "apple-iphone-16-pro-max-5g-256gb-desert-titanium-refurbished": [
     {
       "date": "2026-12-19",
+      "lowest": 79811
+    },
+    {
+      "date": "2026-12-29",
       "lowest": 79811
     }
   ],
