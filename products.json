@@ -23049,21 +23049,21 @@
     {
       "category": "watches",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "ae-smartwatch-series10-2026",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S666cbd99298e4fba8e63e56cb17fa8a3I.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "ساعة ذكية سلسلة 10 موديل 2026 GPS وموسيقى وNFC",
       "retailers": [
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005012238682780.html&subid=ae-smartwatch-series10-2026",
           "currency": "EGP",
-          "delivery": "02-12 يناير",
+          "delivery": "19 فبراير",
           "free_shipping_egypt": true,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 2737.75,
-          "price": 1259.36,
+          "last_checked": "2026-12-29",
+          "old_price": 2736.95,
+          "price": 1259.0,
           "shipping": {
             "checked": "2026-12-24",
             "cost": 0,
@@ -23079,57 +23079,64 @@
       "spec": "شاشة 1.83 بوصة • GPS • بلوتوث 5.0 • بطارية 300-450mAh • مقاومة مياه IP68",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "السعر طلع من 991.62 لـ 1,259.36 — استنى نزول"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 1,259.36 لـ 1,259 — وفّرت 0.36 جنيه"
     },
     {
       "category": "audio",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "ae-bt-speaker-ball",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S924125dd30fe402da12e00f127e12f1fG.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "مكبر صوت بلوتوث كروي صوت جهير 360 درجة",
       "retailers": [
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005012727198344.html&subid=ae-bt-speaker-ball",
           "currency": "EGP",
-          "delivery": "6 فبراير",
+          "delivery": "01 مارس",
           "free_shipping_egypt": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-20); row kept, page withdrawn",
-          "old_price": 921.15,
-          "price": 574.57,
+          "last_checked": "2026-12-29",
+          "note_egypt": "AliExpress delivers to Egypt with paid shipping EGP 142.36 (checked live 2026-12-29); not free shipping",
+          "old_price": 920.88,
+          "price": 574.4,
           "stale": false,
           "store": "aliexpress",
-          "url": "https://www.aliexpress.com/item/1005012727198344.html"
+          "url": "https://www.aliexpress.com/item/1005012727198344.html",
+          "shipping": {
+            "checked": "2026-12-29",
+            "cost": 142.36,
+            "free": false,
+            "source": "aliexpress page",
+            "to": "EG"
+          }
         }
       ],
       "spec": "صوت 360 درجة • تصميم كروي • قماش شبكي • بلوتوث لاسلكي • USB",
       "stores_priced": 0,
       "stores_tracked": 0,
-      "verdict": "wait",
-      "verdict_reason": "علي إكسبريس أرخص سعر حالي 574.57 جنيه"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 574.57 لـ 574.4 — وفّرت 0.17 جنيه"
     },
     {
       "category": "gaming",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "ae-logitech-g102",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S158b0a1baa724ac38151a8d7216694c0x.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "ماوس ألعاب لوجيتك G102 سلكي إضاءة قابلة للتخصيص",
       "retailers": [
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006678070473.html&subid=ae-logitech-g102",
           "currency": "EGP",
-          "delivery": "02-09 يناير",
+          "delivery": "18 يناير - 19 فبراير",
           "free_shipping_egypt": true,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 2815.62,
-          "price": 1407.81,
+          "last_checked": "2026-12-29",
+          "old_price": 1892.05,
+          "price": 946.03,
           "shipping": {
             "checked": "2026-12-24",
             "cost": 0,
@@ -23145,27 +23152,27 @@
       "spec": "تسارع 30G • سرعة 300 IPS • لليدين الاتنين • ماوس سلكي بإضاءة قابلة للتخصيص",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "السعر طلع من 1,140.17 لـ 1,407.81 — استنى نزول"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 1,407.81 لـ 946.03 — وفّرت 461.78 جنيه"
     },
     {
       "category": "gaming",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "ae-ajazz-nk61",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S469bc0d89a2a4555bcdfb41a43c7140a1.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "لوحة مفاتيح ألعاب ميكانيكية AJAZZ NK61 مفاتيح قابلة للتبديل RGB",
       "retailers": [
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009916209766.html&subid=ae-ajazz-nk61",
           "currency": "EGP",
-          "delivery": "01-09 يناير",
+          "delivery": "18 يناير - 19 فبراير",
           "free_shipping_egypt": true,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 4357.11,
-          "price": 2178.55,
+          "last_checked": "2026-12-29",
+          "old_price": 4181.67,
+          "price": 2090.84,
           "shipping": {
             "checked": "2026-12-24",
             "cost": 0,
@@ -23181,27 +23188,27 @@
       "spec": "مفاتيح قابلة للتبديل Hot-swappable • إضاءة RGB • 61 زر • كيبورد ميكانيكي سلكي",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "السعر طلع من 1,824.34 لـ 2,178.55 — استنى نزول"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 2,178.55 لـ 2,090.84 — وفّرت 87.71 جنيه"
     },
     {
       "category": "phones",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "ae-iphone-case-silicone",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sff356c9ca1fe4fe58bb37d92f8be74ccm.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "غطاء هاتف سيليكون سائل لآيفون 17/16 برو ماكس مقاوم للصدمات",
       "retailers": [
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005013438448221.html&subid=ae-iphone-case-silicone",
           "currency": "EGP",
-          "delivery": "16-21 ديسمبر",
+          "delivery": "20 يناير - 19 فبراير",
           "free_shipping_egypt": true,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 670.75,
-          "price": 308.53,
+          "last_checked": "2026-12-29",
+          "old_price": 670.55,
+          "price": 308.44,
           "shipping": {
             "checked": "2026-12-20",
             "cost": 0,
@@ -23217,27 +23224,27 @@
       "spec": "سيليكون سائل • مقاوم للصدمات • ضد بصمات الأصابع • قابل للغسل • آيفون 17/16 برو ماكس",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "علي إكسبريس أرخص سعر حالي 308.53 جنيه"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 308.53 لـ 308.44 — وفّرت 0.09 جنيه"
     },
     {
       "category": "phones",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "ae-usbc-cable-240w",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S662a1b9fb4184ebdbc153459dbc275cdY.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "كابل شحن 240 واط نايلون USB-C بشاشة LED",
       "retailers": [
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005013270362263.html&subid=ae-usbc-cable-240w",
           "currency": "EGP",
-          "delivery": "16-21 ديسمبر",
+          "delivery": "18 يناير - 19 فبراير",
           "free_shipping_egypt": true,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 538.31,
-          "price": 269.16,
+          "last_checked": "2026-12-29",
+          "old_price": 538.15,
+          "price": 269.08,
           "shipping": {
             "checked": "2026-12-20",
             "cost": 0,
@@ -23253,8 +23260,8 @@
       "spec": "شحن سريع 240 واط • نايلون • تيار 5 أمبير • شاشة LED رقمية • أطوال 1 / 1.5 / 2 متر",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "علي إكسبريس أرخص سعر حالي 269.16 جنيه"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 269.16 لـ 269.08 — وفّرت 0.08 جنيه"
     },
     {
       "category": "phones",
