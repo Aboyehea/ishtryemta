@@ -32922,7 +32922,7 @@
       "drop": false,
       "id": "stylewe-290283622",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/16/63b2ae0c3f6e954e06aac8635c7f8e6e.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ميدي Elegant Gradient Pattern Printing V Neck Midi Dress — ستايلوي",
       "retailers": [
         {
@@ -32930,7 +32930,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 3732,
           "price_usd": 69.0,
@@ -32951,7 +32951,7 @@
       "drop": false,
       "id": "stylewe-286107555",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-04/10/3862e88fe2003dd52df9429ecd60bfef.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "جيبة Elegant Printing Floral Midi Skirt — ستايلوي",
       "retailers": [
         {
@@ -32959,7 +32959,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 2650,
           "price_usd": 49.0,
@@ -32993,7 +32993,7 @@
           "old_price": 2650,
           "price": 2120,
           "price_usd": 39.2,
-          "stale": false,
+          "stale": true,
           "store": "stylewe",
           "url": "https://www.stylewe.com/products/urban-striped-printing-mock-neck-midi-dress-17284035?sku=DRCA86633D50"
         }
@@ -33001,8 +33001,8 @@
       "spec": "فستان ميدي • رقبة عالية • مطبوع • مخطط",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "buy",
-      "verdict_reason": "نزل من 2,650 لـ 2,120 جنيه — وفّرت 530 جنيه، بس بص على الشحن قبل ما تقرر."
+      "verdict": null,
+      "verdict_reason": ""
     },
     {
       "category": "shoes",
@@ -33010,7 +33010,7 @@
       "drop": false,
       "id": "stylewe-272864690",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-01/11/83c9c07761fd81ad9084c6f0eeba84bc.jpg",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "name": "حذاء بكعب Women Minimalist Chunky Heel Shallow Pumps Classic Dress Shoes — ستايلوي",
       "retailers": [
         {
@@ -33018,7 +33018,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": false,
-          "last_checked": "2026-12-21",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 2650,
           "price_usd": 49.0,
@@ -33039,7 +33039,7 @@
       "drop": false,
       "id": "stylewe-288221080",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-05/15/500353960e75827040bc94d345c4d668.jpg",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "name": "حذاء بكعب Elegant Plain Shoes — ستايلوي",
       "retailers": [
         {
@@ -33047,7 +33047,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": false,
-          "last_checked": "2026-12-21",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 2110,
           "price_usd": 39.0,
@@ -33068,7 +33068,7 @@
       "drop": false,
       "id": "stylewe-276393216",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-03-21/2219f6bffa1346e5881a6d0828210625-1710986916963.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "حذاء فلات Fashionable Denim Plaid Fringe Bowknot Flat  Shallow Shoes — ستايلوي",
       "retailers": [
         {
@@ -33076,7 +33076,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "old_price": null,
           "price": 2110,
