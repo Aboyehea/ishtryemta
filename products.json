@@ -30321,8 +30321,8 @@
       "spec": "بليزر بقصة مستقيمة • طبعات هندسية • ياقة لابيل",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "buy",
-      "verdict_reason": "نزل من 5,355 لـ 4,284 جنيه — وفّرت 1,071 جنيه، بس بص على الشحن قبل ما تقرر."
+      "verdict": null,
+      "verdict_reason": ""
     },
     {
       "category": "fashion-women",
@@ -32035,10 +32035,10 @@
     {
       "category": "fashion-women",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "stylewe-291438692",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/21/565688931d176bbf90a1f8194166033d.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ماكسي Elegant Plain Tassel Cold Shoulder Maxi Dress — ستايلوي",
       "retailers": [
         {
@@ -32046,10 +32046,11 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
-          "price": 3732,
-          "price_usd": 69.0,
+          "old_price": 3732,
+          "price": 2986,
+          "price_usd": 55.2,
           "stale": false,
           "store": "stylewe",
           "url": "https://www.stylewe.com/products/elegant-plain-tassel-cold-shoulder-maxi-dress-17284175?sku=DRBL50F50C9D"
@@ -32058,8 +32059,8 @@
       "spec": "فستان ماكسي • سادة • ماكسي",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": null,
-      "verdict_reason": ""
+      "verdict": "buy",
+      "verdict_reason": "نزل من 3,732 لـ 2,986 جنيه — وفّرت 746 جنيه، بس بص على الشحن قبل ما تقرر."
     },
     {
       "category": "fashion-women",
@@ -32067,7 +32068,7 @@
       "drop": false,
       "id": "stylewe-286180325",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-01/03/ea3e56942d3e8e68b0204ac4ca3a5dcc.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ماكسي Urban Ombre Printing Crew Neck Midi Dress — ستايلوي",
       "retailers": [
         {
@@ -32075,7 +32076,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "old_price": 2650,
           "price": 2253,
@@ -32097,7 +32098,7 @@
       "drop": false,
       "id": "stylewe-287802306",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-06/17/81906c92b352c336e20e982ab44ada28.jpg",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "name": "فستان ماكسي Casual Leopard Colorblock Tailored Maxi Dress — ستايلوي",
       "retailers": [
         {
@@ -32105,7 +32106,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": false,
-          "last_checked": "2026-12-21",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 2650,
           "price_usd": 49.0,
@@ -32126,7 +32127,7 @@
       "drop": false,
       "id": "stylewe-290509003",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/18/69cd35ed4e9eeddb0bf26d7245e420de.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ماكسي Elegant Plain Split Joint V Neck Maxi Dress — ستايلوي",
       "retailers": [
         {
@@ -32134,7 +32135,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 3732,
           "price_usd": 69.0,
@@ -32155,7 +32156,7 @@
       "drop": false,
       "id": "stylewe-291233778",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/25/5f47683b05af82025ead356d6b2575a5.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ميدي Elegant Colorblock Printing Stand Collar Midi Dress — ستايلوي",
       "retailers": [
         {
@@ -32163,7 +32164,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "old_price": 3732,
           "price": 2986,
@@ -32185,7 +32186,7 @@
       "drop": false,
       "id": "stylewe-291326760",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/01/2b65d0a4b2ca3028000ba5daca5a5a47.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ميدي Elegant Geometric Bell Sleeve Printing Crew Neck Midi Dress Belt — ستايلوي",
       "retailers": [
         {
@@ -32193,7 +32194,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "old_price": 3732,
           "price": 2986,
