@@ -14910,6 +14910,10 @@
     {
       "date": "2026-12-26",
       "lowest": 7799
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 7799
     }
   ],
   "infinix-smart-20-4g-8gb-128gb-black": [
@@ -25472,6 +25476,10 @@
     {
       "date": "2026-12-19",
       "lowest": 35999
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 35666
     }
   ],
   "oppo-reno-15-5g-12gb-256gb-white": [
@@ -38417,6 +38425,10 @@
     {
       "date": "2026-12-26",
       "lowest": 14850
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 14850
     }
   ],
   "xiaomi-redmi-a7-4g-3gb-64gb-black": [
@@ -38492,6 +38504,10 @@
       "date": "2026-12-24",
       "lowest": 9450,
       "store": "jumia"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 9450
     }
   ],
   "xiaomi-redmi-buds-6-active": [
@@ -38661,6 +38677,10 @@
       "date": "2026-12-24",
       "lowest": 25903,
       "store": "jumia"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 26421.06
     }
   ],
   "xiaomi-redmi-note-15-pro-plus-5g-12gb-512gb-glacier-blue": [
@@ -38756,6 +38776,10 @@
       "date": "2026-12-24",
       "lowest": 16750,
       "store": "jumia"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 16597.15
     }
   ],
   "xiaomi-redmi-note-17-5g-8gb-256gb-celestial-purple": [
