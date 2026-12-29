@@ -27509,7 +27509,7 @@
       "drop": false,
       "id": "fashion-defacto-baggy-fit-regular-waist-wide-leg-five-pocket-jeans-135305729",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/92/7503531/1.jpg?2550",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "بنطلون جينز باجي رجالي ديفاكتو، أزرق فاتح",
       "retailers": [
         {
@@ -27517,7 +27517,7 @@
           "affiliate_url": "https://jmia.io/Z0Jmf0g",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 3006,
           "price": 1369,
           "read_at": "2026-12-24T04:42:20+02:00",
@@ -27538,7 +27538,7 @@
       "drop": false,
       "id": "fashion-lc-waikiki-779-regular-fit-mens-jeans-134834478",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/87/4438431/1.jpg?1694",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "بنطلون جينز رجالي إل سي وايكيكي 779، أسود",
       "retailers": [
         {
@@ -27546,7 +27546,7 @@
           "affiliate_url": "https://jmia.io/BACHwfV",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 1319,
           "read_at": "2026-12-24T04:42:20+02:00",
@@ -27567,7 +27567,7 @@
       "drop": false,
       "id": "fashion-lc-waikiki-slim-fit-twill-mens-cargo-trousers-135083495",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/59/4380531/1.jpg?2504",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "بنطلون كارجو رجالي إل سي وايكيكي، بيج",
       "retailers": [
         {
@@ -27575,9 +27575,9 @@
           "affiliate_url": "https://jmia.io/W467ukS",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 1299,
-          "price": 849,
+          "price": 909.3,
           "read_at": "2026-12-24T04:42:20+02:00",
           "stale": false,
           "store": "jumia",
@@ -27587,8 +27587,8 @@
       "spec": "قصة ضيقة، قماش تويل، موديل S3AD84Z8-S55",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": null,
-      "verdict_reason": "جوميا أرخص سعر حالي 849 جنيه"
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 849 لـ 909.3 — استنى نزول"
     },
     {
       "category": "fashion-men",
@@ -27596,7 +27596,7 @@
       "drop": false,
       "id": "fashion-lc-waikiki-700-straight-mens-jeans-134838211",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/11/2838431/1.jpg?8926",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "بنطلون جينز رجالي إل سي وايكيكي 700 مستقيم",
       "retailers": [
         {
@@ -27604,7 +27604,7 @@
           "affiliate_url": "https://jmia.io/n1uvYpf",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 1319,
           "read_at": "2026-12-24T04:42:20+02:00",
@@ -27622,22 +27622,22 @@
     {
       "category": "fashion-men",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "fashion-generic-mens-winter-plaid-flannel-overshirt-brown-135507334",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/43/3705531/1.jpg?2618",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "قميص جاكيت رجالي فلانيل كاروهات، بني",
       "retailers": [
         {
           "affiliate_todo": "mint jmia.io short link",
           "affiliate_url": "https://jmia.io/GvaKqKf",
           "deep_link_todo": false,
-          "in_stock": false,
-          "last_checked": "2026-12-24",
+          "in_stock": true,
+          "last_checked": "2026-12-29",
           "old_price": 990,
-          "price": 455,
+          "price": 408,
           "read_at": "2026-12-19T20:13:44+02:00",
-          "stale": true,
+          "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/generic-mens-winter-plaid-flannel-overshirt-brown-135507334.html"
         }
@@ -27645,8 +27645,8 @@
       "spec": "قميص شتوي خارجي",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": null,
-      "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 455 جنيه. هنحدّث الحكم لما يرجع متوفر."
+      "verdict": "buy",
+      "verdict_reason": "نزل من 455 لـ 408 — وفّرت 47 جنيه"
     },
     {
       "category": "fashion-men",
@@ -27654,28 +27654,28 @@
       "drop": false,
       "id": "fashion-lc-waikiki-crew-neck-plaid-mens-knitwear-sweater-135529793",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/39/7925531/1.jpg?7307",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "بلوفر تريكو رجالي إل سي وايكيكي كاروهات",
       "retailers": [
         {
           "affiliate_todo": "mint jmia.io short link",
           "affiliate_url": "https://jmia.io/oaAgWCk",
           "deep_link_todo": false,
-          "in_stock": true,
-          "last_checked": "2026-12-26",
+          "in_stock": false,
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 1319,
           "read_at": "2026-12-19T20:13:44+02:00",
-          "stale": false,
+          "stale": true,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/lc-waikiki-crew-neck-plaid-mens-knitwear-sweater-135529793.html"
         }
       ],
       "spec": "ياقة دائرية، رمادي فحمي ميلانج، موديل W6E368Z8-L8N",
-      "stores_priced": 1,
-      "stores_tracked": 1,
+      "stores_priced": 0,
+      "stores_tracked": 0,
       "verdict": null,
-      "verdict_reason": "جوميا أرخص سعر حالي 1,319 جنيه"
+      "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 1,319 جنيه (اتفحص 29 ديسمبر 2026). هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "fashion-men",
