@@ -30447,7 +30447,7 @@
       "drop": false,
       "id": "noracora-280285572",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-12/16/743c7be6577b00df6681f663b9cba5bb.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "طقم نسائي قطعتين توب وبنطلون بطبعات مجردة — نوراكورا",
       "retailers": [
         {
@@ -30455,7 +30455,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 2542,
           "price_usd": 47.0,
@@ -30476,7 +30476,7 @@
       "drop": false,
       "id": "noracora-284704633",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-08/27/426a70c9767cbbbb90b829e5fb6470c9.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "بلوفر نسائي بطبعات زهور وأكمام طويلة — نوراكورا",
       "retailers": [
         {
@@ -30484,7 +30484,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1839,
           "price_usd": 34.0,
@@ -30505,7 +30505,7 @@
       "drop": false,
       "id": "stylewe-279699234",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/prod/images/2024-11-27/ffbfa53f904145478f24457cf7d5926c.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ميدي Elegant Loose Stand Collar Long Sleeve Floral Midi Dress — ستايلوي",
       "retailers": [
         {
@@ -30513,7 +30513,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "old_price": 2921,
           "price": 2483,
@@ -30542,13 +30542,13 @@
           "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Furban-3d-printing-shirt-collar-maxi-dress-17127651%3Fsku%3DSH6G7E6FC5CC",
           "currency": "USD",
           "fx_rate": 54.090705,
-          "in_stock": true,
+          "in_stock": false,
           "last_checked": "2026-12-26",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "old_price": 3732,
           "price": 3172,
           "price_usd": 58.65,
-          "stale": false,
+          "stale": true,
           "store": "stylewe",
           "url": "https://www.stylewe.com/products/urban-3d-printing-shirt-collar-maxi-dress-17127651?sku=SH6G7E6FC5CC"
         }
@@ -30556,8 +30556,8 @@
       "spec": "فستان ماكسي • أكمام نصف • مطبوع • بجيب",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "buy",
-      "verdict_reason": "نزل من 3,732 لـ 3,172 جنيه — وفّرت 560 جنيه، بس بص على الشحن قبل ما تقرر."
+      "verdict": null,
+      "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 3,172 جنيه (اتفحص 26 ديسمبر 2026). هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "fashion-women",
@@ -30565,7 +30565,7 @@
       "drop": false,
       "id": "stylewe-291437996",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/09/b4511364123dd2e22a58886b853f518c.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ميدي Elegant Floral Printing Shirt Collar Midi Dress — ستايلوي",
       "retailers": [
         {
@@ -30573,7 +30573,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "old_price": 3732,
           "price": 2986,
@@ -30602,12 +30602,12 @@
           "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Fcotton-and-linen-casual-color-block-webbing-crew-neck-maxi-dress-17114240%3Fsku%3DDR5S789B99D3",
           "currency": "USD",
           "fx_rate": 54.090705,
-          "in_stock": true,
+          "in_stock": false,
           "last_checked": "2026-12-26",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 3732,
           "price_usd": 69.0,
-          "stale": false,
+          "stale": true,
           "store": "stylewe",
           "url": "https://www.stylewe.com/products/cotton-and-linen-casual-color-block-webbing-crew-neck-maxi-dress-17114240?sku=DR5S789B99D3"
         }
@@ -30616,7 +30616,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": null,
-      "verdict_reason": ""
+      "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 3,732 جنيه (اتفحص 26 ديسمبر 2026). هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "fashion-women",
