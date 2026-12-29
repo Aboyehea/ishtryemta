@@ -11811,6 +11811,10 @@
       "date": "2026-12-26",
       "lowest": 7850,
       "store": "noon"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 7899
     }
   ],
   "hisense-55inch-55a6n-4k": [
@@ -15727,6 +15731,10 @@
       "date": "2026-12-24",
       "lowest": 5900,
       "store": "noon"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 5900
     }
   ],
   "jac-oil-heater-ngh-3211b-11": [],
@@ -31114,6 +31122,10 @@
       "date": "2026-12-22",
       "lowest": 25999,
       "store": "noon"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 25999
     }
   ],
   "samsung-galaxy-a37-5g-8gb-256gb-awesome-gray-green": [
@@ -31557,6 +31569,10 @@
     {
       "date": "2026-12-19",
       "lowest": 63000
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 63999
     }
   ],
   "samsung-galaxy-s26-ultra-5g-12gb-256gb-black": [
@@ -31588,6 +31604,10 @@
       "date": "2026-12-24",
       "lowest": 70838,
       "store": "jumia"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 71500
     }
   ],
   "samsung-galaxy-s26-ultra-5g-12gb-256gb-white": [
@@ -38200,6 +38220,10 @@
       "date": "2026-12-24",
       "lowest": 12840,
       "store": "jumia"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 12699
     }
   ],
   "xiaomi-redmi-17-5g-4gb-256gb-deep-blue": [
