@@ -8786,7 +8786,12 @@
       "lowest": 690
     }
   ],
-  "fashion-clue-ribbed-crew-neck-long-sleeve-knit-top-135286905": [],
+  "fashion-clue-ribbed-crew-neck-long-sleeve-knit-top-135286905": [
+    {
+      "date": "2026-12-29",
+      "lowest": 1040
+    }
+  ],
   "fashion-decathlon-womens-walking-shoes-pw-160-slip-on-black-50744232": [],
   "fashion-defacto-baggy-fit-regular-waist-wide-leg-five-pocket-jeans-135305729": [
     {
@@ -8794,7 +8799,12 @@
       "lowest": 1369
     }
   ],
-  "fashion-defacto-high-waist-wide-leg-culotte-jeans-135340302": [],
+  "fashion-defacto-high-waist-wide-leg-culotte-jeans-135340302": [
+    {
+      "date": "2026-12-29",
+      "lowest": 1299
+    }
+  ],
   "fashion-defacto-loose-fit-hooded-modal-cardigan-134216767": [],
   "fashion-defacto-oversize-fit-crew-neck-knitwear-pullover-135484153": [
     {
@@ -8935,6 +8945,10 @@
     {
       "date": "2026-12-26",
       "lowest": 425
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 425
     }
   ],
   "fashion-generic-womens-ribbed-knit-pullover-with-front-zipper-and-brow-135507877": [
@@ -9008,6 +9022,10 @@
   "fashion-lc-waikiki-baggy-fit-womens-jeans-135273330": [
     {
       "date": "2026-12-26",
+      "lowest": 1299
+    },
+    {
+      "date": "2026-12-29",
       "lowest": 1299
     }
   ],
@@ -9178,6 +9196,10 @@
   "fashion-nileton-ribbed-cotton-knit-mock-neck-top-long-sleeve-t-shirt-w-135554246": [
     {
       "date": "2026-12-24",
+      "lowest": 345
+    },
+    {
+      "date": "2026-12-29",
       "lowest": 345
     }
   ],
