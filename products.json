@@ -26989,20 +26989,21 @@
       "drop": false,
       "id": "fashion-lc-waikiki-regular-fit-hooded-mens-puffer-coat-135530764",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/46/7035531/1.jpg?7444",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "جاكيت بامب رجالي إل سي وايكيكي بكابيشو، بني غامق",
       "retailers": [
         {
           "affiliate_todo": "mint jmia.io short link",
           "affiliate_url": "https://jmia.io/mpdoaNU",
           "deep_link_todo": false,
-          "in_stock": true,
+          "in_stock": false,
           "last_checked": "2026-12-26",
           "old_price": null,
           "price": 2039,
           "read_at": "2026-12-19T20:13:44+02:00",
-          "stale": false,
+          "stale": true,
           "store": "jumia",
+          "unavailable": true,
           "url": "https://www.jumia.com.eg/lc-waikiki-regular-fit-hooded-mens-puffer-coat-135530764.html"
         }
       ],
@@ -27010,7 +27011,7 @@
       "stores_priced": 0,
       "stores_tracked": 0,
       "verdict": null,
-      "verdict_reason": "جوميا أرخص سعر حالي 2,039 جنيه"
+      "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 2,039 جنيه (اتفحص 29 ديسمبر 2026). هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "fashion-men",
@@ -27018,14 +27019,14 @@
       "drop": false,
       "id": "fashion-defacto-water-repellent-regular-fit-hooded-zip-up-puffer-jacke-135305759",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/95/7503531/1.jpg?9718",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "جاكيت بامب رجالي ديفاكتو طارد للمياه",
       "retailers": [
         {
           "affiliate_todo": "mint jmia.io short link",
           "affiliate_url": "https://jmia.io/Q6KhlCd",
           "in_stock": false,
-          "last_checked": "2026-12-24",
+          "last_checked": "2026-12-29",
           "old_price": 4739,
           "price": 2159,
           "read_at": "2026-12-19T20:13:44+02:00",
@@ -27035,10 +27036,10 @@
         }
       ],
       "spec": "كابيشو وسوستة أمامية وجيوب",
-      "stores_priced": 1,
-      "stores_tracked": 1,
+      "stores_priced": 0,
+      "stores_tracked": 0,
       "verdict": null,
-      "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 2,159 جنيه (اتفحص 24 ديسمبر 2026). هنحدّث الحكم لما يرجع متوفر."
+      "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 2,159 جنيه (اتفحص 29 ديسمبر 2026). هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "fashion-men",
@@ -27046,27 +27047,28 @@
       "drop": false,
       "id": "fashion-lc-waikiki-reversible-hooded-mens-puffer-coat-135477984",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/48/9774531/1.jpg?2848",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "جاكيت بامب رجالي إل سي وايكيكي بوجهين، أسود",
       "retailers": [
         {
           "affiliate_todo": "mint jmia.io short link",
           "affiliate_url": "https://jmia.io/j8toOgQ",
-          "in_stock": true,
+          "in_stock": false,
           "last_checked": "2026-12-26",
           "old_price": 5399,
           "price": 4589,
           "read_at": "2026-12-19T20:13:44+02:00",
-          "stale": false,
+          "stale": true,
           "store": "jumia",
+          "unavailable": true,
           "url": "https://www.jumia.com.eg/ar/lc-waikiki-reversible-hooded-mens-puffer-coat-135477984.html"
         }
       ],
       "spec": "كابيشو، جاكيت شتوي مبطن",
-      "stores_priced": 1,
-      "stores_tracked": 1,
+      "stores_priced": 0,
+      "stores_tracked": 0,
       "verdict": null,
-      "verdict_reason": "سعر جوميا هو السعر المتتبّع اللي عندنا حاليًا. لسه مفيش سجل كفاية نحكم منه على السعر."
+      "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 4,589 جنيه (اتفحص 29 ديسمبر 2026). هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "fashion-men",
@@ -27074,14 +27076,14 @@
       "drop": false,
       "id": "fashion-lc-waikiki-standard-fit-hooded-mens-puffer-coat-135091762",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/26/7190531/1.jpg?0183",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "جاكيت بامب رجالي إل سي وايكيكي بكابيشو، كحلي",
       "retailers": [
         {
           "affiliate_todo": "mint jmia.io short link",
           "affiliate_url": "https://jmia.io/jL32dZe",
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 4549,
           "price": 3869,
           "read_at": "2026-12-19T20:13:44+02:00",
@@ -27102,16 +27104,16 @@
       "drop": false,
       "id": "fashion-lc-waikiki-standard-fit-mens-puffer-coat-135470688",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/88/6074531/1.jpg?1616",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "جاكيت بامب رجالي إل سي وايكيكي، رمادي",
       "retailers": [
         {
           "affiliate_todo": "mint jmia.io short link",
           "affiliate_url": "https://jmia.io/GAYX8YO",
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 5949,
-          "price": 4879,
+          "price": 4759.2,
           "read_at": "2026-12-19T20:13:44+02:00",
           "stale": false,
           "store": "jumia",
@@ -27130,7 +27132,7 @@
       "drop": false,
       "id": "fashion-defacto-regular-fit-puffer-jacket-135049529",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/92/5940531/1.jpg?3842",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "جاكيت بامب رجالي ديفاكتو، كحلي",
       "retailers": [
         {
@@ -27138,7 +27140,7 @@
           "affiliate_url": null,
           "deep_link_todo": true,
           "in_stock": false,
-          "last_checked": "2026-12-19",
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 2549,
           "read_at": "2026-12-19T20:13:44+02:00",
@@ -27151,7 +27153,7 @@
       "stores_priced": 0,
       "stores_tracked": 0,
       "verdict": null,
-      "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 2,549 جنيه. هنحدّث الحكم لما يرجع متوفر."
+      "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 2,549 جنيه (اتفحص 29 ديسمبر 2026). هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "fashion-men",
