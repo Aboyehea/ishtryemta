@@ -27335,7 +27335,7 @@
       "drop": false,
       "id": "fashion-alnasser-graphic-crew-neck-sweatshirt-135277295",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/59/2772531/1.jpg?6387",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "سويت شيرت رجالي النصر مطبوع، أسود",
       "retailers": [
         {
@@ -27343,7 +27343,7 @@
           "affiliate_url": "https://jmia.io/Kxinc72",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 845,
           "read_at": "2026-12-19T20:13:44+02:00",
@@ -27364,7 +27364,7 @@
       "drop": true,
       "id": "fashion-clover-mens-winter-fleece-lined-plush-cotton-melton-hoodie-135482964",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/46/9284531/1.jpg?3228",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "هودي رجالي كلوفر ميلتون شتوي",
       "retailers": [
         {
@@ -27372,7 +27372,7 @@
           "affiliate_url": "https://jmia.io/ye2qz95",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 1150,
           "price": 690,
           "read_at": "2026-12-19T20:13:44+02:00",
@@ -27393,7 +27393,7 @@
       "drop": false,
       "id": "fashion-generic-mens-conquer-hoodie-burgundy-135570228",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/82/2075531/1.jpg?8324",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "هودي رجالي كونكر، نبيتي",
       "retailers": [
         {
@@ -27401,7 +27401,7 @@
           "affiliate_url": "https://jmia.io/QNUSCWM",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 875,
           "price": 699,
           "read_at": "2026-12-19T20:13:44+02:00",
@@ -27422,7 +27422,7 @@
       "drop": false,
       "id": "fashion-defacto-man-denim-trousers-black-134565032",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/23/0565431/1.jpg?4643",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "بنطلون جينز رجالي ديفاكتو، أسود",
       "retailers": [
         {
@@ -27430,7 +27430,7 @@
           "affiliate_url": null,
           "deep_link_todo": true,
           "in_stock": false,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 1299,
           "price": 676,
           "read_at": "2026-12-19T20:13:44+02:00",
@@ -27440,18 +27440,18 @@
         }
       ],
       "spec": "دينم، موديل F1872AX.NM40",
-      "stores_priced": 1,
-      "stores_tracked": 1,
+      "stores_priced": 0,
+      "stores_tracked": 0,
       "verdict": null,
-      "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 676 جنيه. هنحدّث الحكم لما يرجع متوفر."
+      "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 676 جنيه (اتفحص 29 ديسمبر 2026). هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "fashion-men",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "fashion-lc-waikiki-regular-fit-mens-jogger-trousers-135244357",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/75/3442531/1.jpg?1375",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "بنطلون جوجر رجالي إل سي وايكيكي، رمادي غامق",
       "retailers": [
         {
@@ -27459,9 +27459,9 @@
           "affiliate_url": "https://jmia.io/Y8qMbZe",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": null,
-          "price": 1559,
+          "last_checked": "2026-12-29",
+          "old_price": 1559,
+          "price": 1325.15,
           "read_at": "2026-12-24T04:42:20+02:00",
           "stale": false,
           "store": "jumia",
@@ -27472,15 +27472,15 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "جوميا أرخص سعر حالي 1,559 جنيه"
+      "verdict_reason": "نزل من 1,559 لـ 1,325.15 — وفّرت 233.85 جنيه"
     },
     {
       "category": "fashion-men",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "fashion-lc-waikiki-780-jogger-mens-jeans-133745879",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/97/8547331/1.jpg?1664",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "بنطلون جينز جوجر رجالي إل سي وايكيكي 780",
       "retailers": [
         {
@@ -27488,9 +27488,9 @@
           "affiliate_url": "https://jmia.io/wjtEmL7",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": null,
-          "price": 1099,
+          "last_checked": "2026-12-29",
+          "old_price": 1099,
+          "price": 769.3,
           "read_at": "2026-12-24T04:42:20+02:00",
           "stale": false,
           "store": "jumia",
@@ -27500,8 +27500,8 @@
       "spec": "دينم رمادي فحمي، موديل 780 Jogger",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": null,
-      "verdict_reason": "جوميا أرخص سعر حالي 1,099 جنيه"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 1,099 لـ 769.3 — وفّرت 329.7 جنيه"
     },
     {
       "category": "fashion-men",
