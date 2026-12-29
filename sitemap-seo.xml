@@ -559,12 +559,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/price/honor-play20a-4g-4gb-64gb-light-blue.html</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/price/honor-play-20a-4g-4gb-128gb-black.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
@@ -572,6 +566,12 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/infinix-smart-20-4g-4gb-128gb-black.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/price/honor-play20a-4g-4gb-64gb-light-blue.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -758,7 +758,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/oppo-reno-15f-5g-12gb-256gb-twilight-blue.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5857,6 +5857,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/compare/honor-play20a-4g-4gb-64gb-light-blue-vs-infinix-smart-20-4g-4gb-128gb-black.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/compare/honor-t10-4g-4gb-64gb-silver-vs-tecno-spark-go-3-4g-4gb-128gb-ink-black.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -6139,7 +6145,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/xiaomi-redmi-a7-4g-3gb-64gb-black-vs-honor-play20a-4g-4gb-64gb-light-blue.html</loc>
+    <loc>https://ishtryemta.com/compare/xiaomi-redmi-a7-4g-3gb-64gb-black-vs-honor-play-20a-4g-4gb-128gb-black.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -7585,14 +7591,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-watches.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-perfumes.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-perfumes.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-watches.html</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -7699,13 +7705,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
