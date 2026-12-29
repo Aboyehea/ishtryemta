@@ -494,7 +494,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/price/idea-tab-luna-grey-11-inch-8gb-256gb-5g-with-tab-pen.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6187,12 +6187,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/10000-mah-anker-zolo-power-bank-10-vs-10000-mah-joyroom-jr-pbf17-pd-22-5w.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/compare/10000-mah-anker-zolo-power-bank-10-vs-joyroom-jr-w050-magnetic-power-bank.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -6206,6 +6200,12 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/10000-mah-jr-pbf20-25w-digital-fast-vs-10000-mah-anker-zolo-power-bank-10.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/10000-mah-jr-pbf20-25w-digital-fast-vs-10000-mah-joyroom-jr-pbf17-pd-22-5w.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -7610,7 +7610,7 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/offers/noon-laptops.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -7681,13 +7681,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
