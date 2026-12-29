@@ -25723,16 +25723,16 @@
       "drop": true,
       "id": "samsung-galaxy-a07s-4g-4gb-64gb-light-violet",
       "image": "https://f.nooncdn.com/p/pzsku/Z6CED385D8EBF6116854DZ/45/_/1791212832/05b940ca-96e6-4d94-a446-8b1c3ce51395.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "سامسونج جالاكسي A07s (4G) — 4 جيجا رام + 64 جيجا — بنفسجي فاتح",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/SfVizBD",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 10642.8,
-          "price": 8869,
+          "last_checked": "2026-12-29",
+          "old_price": 11111,
+          "price": 8930,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/galaxy-a07s-dual-sim-4g-4gb-64gb-light-violet-samsung-mpg3980321.html"
@@ -25740,7 +25740,7 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/galaxy-a07s-dual-sim-light-violet-4gb-ram-64gb-4g-middle-east-version/N71466755V/p/?o=aa0139537def8f8a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 10749,
           "price": 8599,
           "stale": false,
@@ -25760,14 +25760,14 @@
       "drop": false,
       "id": "honor-x9e-pro-5g-8gb-256gb-deep-purple",
       "image": "https://f.nooncdn.com/p/pzsku/Z180EF99C32C29608A7B0Z/45/_/1791304046/b12733dc-5ab0-4b38-9313-552d4f3827b6.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "هونر X9e برو (5G) — 8 جيجا رام + 256 جيجا — بنفسجي غامق",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/9bA9kn0",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 30000,
           "price": 26399,
           "stale": false,
@@ -25777,9 +25777,9 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8-gb-ram-256gb-deep-purple-middle-east-version/N70861360V/p/?o=c63c1f3f8b1fb3b0&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
-          "price": 26202.05,
+          "price": 26329.75,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8-gb-ram-256gb-deep-purple-middle-east-version/N70861360V/p/?o=c63c1f3f8b1fb3b0"
@@ -25789,7 +25789,7 @@
       "stores_priced": 2,
       "stores_tracked": 2,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 26,202.05 جنيه"
+      "verdict_reason": "نون أرخص سعر حالي 26,329.75 جنيه"
     },
     {
       "category": "phones",
@@ -25797,14 +25797,14 @@
       "drop": true,
       "id": "honor-x9e-pro-5g-8gb-256gb-reddish-brown",
       "image": "https://f.nooncdn.com/p/pzsku/ZA91C65502AFD29BA418FZ/45/_/1791305136/a900699c-2279-4ce8-84af-0b9a3c47c4ad.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "هونر X9e برو (5G) — 8 جيجا رام + 256 جيجا — بني محمر",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/N2n35XI",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 30000,
           "price": 26399,
           "stale": false,
@@ -25814,7 +25814,7 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/x9e-pro-dual-sim-5g-8-gb-ram-256gb-reddish-brown-middle-east-version/N70861362V/p/?o=d3a721d51177dcbb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 26554.5,
           "stale": false,
@@ -25831,17 +25831,17 @@
     {
       "category": "phones",
       "compare": true,
-      "drop": false,
+      "drop": true,
       "id": "oppo-a6-4g-6gb-128gb-sapphire-blue",
       "image": "https://f.nooncdn.com/p/pzsku/Z688112374C34976A6607Z/45/_/1780306132/89a3dae1-615f-463a-8595-8b577118dd57.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "أوبو A6 (4G) — 6 جيجا رام + 128 جيجا — أزرق ياقوتي",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/3nMj8yL",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 16700,
           "price": 16699,
           "stale": false,
@@ -25851,9 +25851,9 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/a6-dual-sim-6gb-ram-128gb-sapphire-blue-4g-middle-east-version/N70289971V/p/?o=d57e9ebe1c28b86a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": null,
-          "price": 15999,
+          "last_checked": "2026-12-29",
+          "old_price": 17000,
+          "price": 15940,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/a6-dual-sim-6gb-ram-128gb-sapphire-blue-4g-middle-east-version/N70289971V/p/?o=d57e9ebe1c28b86a"
@@ -25862,25 +25862,25 @@
       "spec": "شاشة 6.75 بوصة IPS LCD 120Hz • معالج Snapdragon 685 • كاميرا 50+2 ميجابكسل • بطارية 7000 مللي أمبير شحن 45 وات • مقاومة IP69 • أندرويد 15",
       "stores_priced": 2,
       "stores_tracked": 2,
-      "verdict": "wait",
-      "verdict_reason": "السعر طلع من 14,999 لـ 15,999 جنيه — استنى نزول"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 15,999 لـ 15,940 — وفّرت 59 جنيه"
     },
     {
       "category": "phones",
       "compare": true,
-      "drop": false,
+      "drop": true,
       "id": "honor-600-5g-8gb-256gb-black",
       "image": "https://f.nooncdn.com/p/pzsku/Z665506761C9B29FABD0FZ/45/_/1780572632/e75a4e20-4aed-4792-934e-79d95a582258.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "هونر 600 (5G) — 8 جيجا رام + 256 جيجا — أسود",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/8dzrGER",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 34908,
-          "price": 29090,
+          "last_checked": "2026-12-29",
+          "old_price": 35000,
+          "price": 29333,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/600-dual-sim-5g-8gb-256gb-black-honor-mpg3968090.html"
@@ -25888,9 +25888,9 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-black-middle-east-version/N70350080V/p/?o=a54aaf12ed05d36a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 31499,
-          "price": 29682.25,
+          "price": 28770,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-8gb-ram-256gb-black-middle-east-version/N70350080V/p/?o=a54aaf12ed05d36a"
@@ -25900,7 +25900,7 @@
       "stores_priced": 2,
       "stores_tracked": 2,
       "verdict": "buy",
-      "verdict_reason": "جوميا أرخص سعر حالي 29,090 جنيه"
+      "verdict_reason": "نزل من 29,090 لـ 28,770 — وفّرت 320 جنيه"
     },
     {
       "category": "phones",
@@ -25908,16 +25908,16 @@
       "drop": false,
       "id": "honor-600-5g-12gb-256gb-black",
       "image": "https://f.nooncdn.com/p/pzsku/ZA5B9385B4CBA1261FA17Z/45/_/1780572382/5f40f9e3-bf5f-4d39-934d-c65b8d9ddc67.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "هونر 600 (5G) — 12 جيجا رام + 256 جيجا — أسود",
       "retailers": [
         {
           "affiliate_url": "https://jmia.io/p5V0VGt",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 41742,
-          "price": 34785,
+          "price": 35480.7,
           "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/600-dual-sim-5g-12gb-256gb-black-honor-mpg3967389.html"
@@ -25925,9 +25925,9 @@
         {
           "affiliate_url": "https://www.noon.com/egypt-en/600-5g-dual-sim-12gb-ram-256gb-black-middle-east-version/N70350070V/p/?o=bab31cbf9f33fffe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": null,
-          "price": 34200,
+          "last_checked": "2026-12-29",
+          "old_price": 38000,
+          "price": 34999,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/600-5g-dual-sim-12gb-ram-256gb-black-middle-east-version/N70350070V/p/?o=bab31cbf9f33fffe"
@@ -25937,7 +25937,7 @@
       "stores_priced": 2,
       "stores_tracked": 2,
       "verdict": "buy",
-      "verdict_reason": "نون أرخص سعر حالي 34,200 جنيه"
+      "verdict_reason": "نون أرخص سعر حالي 34,999 جنيه"
     },
     {
       "category": "phones",
