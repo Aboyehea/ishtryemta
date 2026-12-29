@@ -23488,7 +23488,7 @@
       "drop": false,
       "id": "ae-car-phone-holder",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa9320613a51542e89207599b918269a25.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "حامل هاتف مغناطيسي للسيارة لآيفون وسامسونج وريدمي",
       "retailers": [
         {
@@ -23497,8 +23497,8 @@
           "delivery": "30 ديسمبر - 4 يناير",
           "free_shipping_egypt": true,
           "in_stock": false,
-          "last_checked": "2026-12-19",
-          "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-26); row kept, page withdrawn",
+          "last_checked": "2026-12-29",
+          "note_egypt": "AliExpress cannot ship this item to Egypt (checked 2026-12-29); row kept, page withdrawn",
           "price": 60.32,
           "shipping": {
             "checked": "2026-12-20",
@@ -23525,7 +23525,7 @@
       "drop": false,
       "id": "ae-mlg-trimmer",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7e4e30d22a144f64bc9b8582b2dc5a1aO.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "ماكينة حلاقة كهربائية MLG لتشذيب الجسم بشفرة T",
       "retailers": [
         {
@@ -23534,8 +23534,8 @@
           "delivery": "19 ديسمبر - 2 يناير",
           "free_shipping_egypt": true,
           "in_stock": false,
-          "last_checked": "2026-12-14",
-          "note_egypt": "AliExpress does not deliver this item to Egypt (checked 2026-12-26); row kept, page withdrawn",
+          "last_checked": "2026-12-29",
+          "note_egypt": "AliExpress cannot ship this item to Egypt (checked 2026-12-29); row kept, page withdrawn",
           "price": 545.65,
           "shipping": {
             "checked": "2026-12-20",
@@ -23559,26 +23559,26 @@
     {
       "category": "home",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "ae-tuya-bulb",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0a8da41dba9141d7a38e6a2451752aacM.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "لمبة ذكية Tuya WiFi E27 RGB تحكم بالصوت",
       "retailers": [
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005012011293002.html&subid=ae-tuya-bulb",
           "currency": "EGP",
-          "delivery": "5-12 يناير",
+          "delivery": "18 يناير - 19 فبراير",
           "free_shipping_egypt": true,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 990.21,
-          "price": 495.1,
+          "last_checked": "2026-12-29",
+          "old_price": 989.92,
+          "price": 494.96,
           "shipping": {
-            "checked": "2026-12-20",
+            "checked": "2026-12-29",
             "cost": 0,
             "free": true,
-            "source": "aliexpress cart",
+            "source": "aliexpress product page",
             "to": "EG"
           },
           "stale": false,
@@ -23589,29 +23589,29 @@
       "spec": "لمبة E27 RGB ذكية • 10/15/20 واط • WiFi Tuya • قابلة للتعتيم • تحكم صوتي",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "علي إكسبريس أرخص سعر حالي 495.10 جنيه"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 495.1 لـ 494.96 — وفّرت 0.14 جنيه"
     },
     {
       "category": "home",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "ae-tnce-plug",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se3640818b54d48b3aafe046a50d2580fw.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "مقبس ذكي TNCE Tuya WiFi مراقبة طاقة تحكم صوتي",
       "retailers": [
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007129507289.html&subid=ae-tnce-plug",
           "currency": "EGP",
-          "delivery": "05-12 يناير",
+          "delivery": "18 يناير - 19 فبراير",
           "free_shipping_egypt": true,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 1112.52,
-          "price": 556.26,
+          "last_checked": "2026-12-29",
+          "old_price": 1112.2,
+          "price": 556.1,
           "shipping": {
-            "checked": "2026-12-26",
+            "checked": "2026-12-29",
             "cost": 0,
             "free": true,
             "source": "aliexpress product page",
@@ -23625,8 +23625,8 @@
       "spec": "مقبس ذكي WiFi/Zigbee • 16/20 أمبير • مراقبة طاقة • مؤقت • تحكم صوتي أليكسا/جوجل",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "علي إكسبريس أرخص سعر حالي 556.26 جنيه"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 556.26 لـ 556.1 — وفّرت 0.16 جنيه"
     },
     {
       "category": "phones",
@@ -23634,20 +23634,20 @@
       "drop": false,
       "id": "ugreen-65w-gan-charger",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfec388d02a0b49d9bc6fb6637e8e9cbdW.png_220x220.png_.avif",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "شاحن UGREEN 65W GaN (3 منافذ EU)",
       "retailers": [
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007604710891.html&subid=ugreen-65w-gan-charger",
           "currency": "EGP",
-          "delivery": "05-15 يناير",
+          "delivery": "19 فبراير",
           "free_shipping_egypt": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 2598.47,
           "price": 2078.66,
           "shipping": {
-            "checked": "2026-12-26",
+            "checked": "2026-12-29",
             "cost": 183.57,
             "free": false,
             "source": "aliexpress product page",
@@ -23659,31 +23659,31 @@
         }
       ],
       "spec": "شاحن 65 واط GaN • 3 منافذ • قابس EU • شحن سريع",
-      "stores_priced": 1,
-      "stores_tracked": 1,
+      "stores_priced": 0,
+      "stores_tracked": 0,
       "verdict": "wait",
       "verdict_reason": "السعر طلع من 1,790.92 لـ 2,078.66 — استنى نزول"
     },
     {
       "category": "phones",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "samsung-z-flip7-shockproof-case",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb1a0845751d74d2284cc13bbcbb0e5f6Z.jpg_220x220q75.jpg_.avif",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "جراب سامسونج جالاكسي Z Flip 7 ضد الصدمات (وردي)",
       "retailers": [
         {
           "affiliate_url": "https://rzekl.com/g/1e8d11449480d3943a2b16525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009642438607.html&subid=samsung-z-flip7-shockproof-case",
           "currency": "EGP",
-          "delivery": "05-13 يناير",
+          "delivery": "20 يناير - 19 فبراير",
           "free_shipping_egypt": true,
           "in_stock": true,
-          "last_checked": "2026-12-26",
-          "old_price": 940.26,
-          "price": 451.29,
+          "last_checked": "2026-12-29",
+          "old_price": 939.98,
+          "price": 451.15,
           "shipping": {
-            "checked": "2026-12-26",
+            "checked": "2026-12-29",
             "cost": 0,
             "free": true,
             "source": "aliexpress product page",
@@ -23697,8 +23697,8 @@
       "spec": "جراب ضد الصدمات • سامسونج جالاكسي Z Flip 7 • وردي",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "علي إكسبريس أرخص سعر حالي 451.29 جنيه"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 451.29 لـ 451.15 — وفّرت 0.14 جنيه"
     },
     {
       "category": "car",
