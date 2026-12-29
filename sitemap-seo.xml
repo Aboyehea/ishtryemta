@@ -1981,6 +1981,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/compare/fashion-alnasser-graphic-crew-neck-vs-fashion-activ-loose-fit-cotton-slip-on.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/compare/fashion-alnasser-men-full-zip-hoodie-vs-fashion-alnasser-men-fleece-hoodie.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -2017,12 +2023,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/fashion-lc-waikiki-crew-neck-plaid-mens-vs-fashion-lc-waikiki-779-regular-fit-mens.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/compare/fashion-lc-waikiki-regular-fit-mens-vs-fashion-defacto-baggy-fit-regular-waist.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -2035,7 +2035,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/fashion-lc-waikiki-slim-fit-twill-mens-vs-fashion-alnasser-graphic-crew-neck.html</loc>
+    <loc>https://ishtryemta.com/compare/fashion-lc-waikiki-slim-fit-twill-mens-vs-fashion-alnasser-men-full-zip-hoodie.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2065,13 +2065,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/noon-men-5e43ez-vs-noon-men-857c5z.html</loc>
+    <loc>https://ishtryemta.com/compare/noon-men-5e43ez-vs-fashion-generic-mens-winter-plaid.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/noon-men-5e43ez-vs-noon-men-acdaez.html</loc>
+    <loc>https://ishtryemta.com/compare/noon-men-5e43ez-vs-noon-men-857c5z.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2090,6 +2090,12 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/noon-men-9abd6z-vs-noon-men-857c5z.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/compare/noon-men-acdaez-vs-fashion-generic-mens-winter-plaid.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -7597,13 +7603,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-screens.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-screens.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -7693,25 +7699,25 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-tools.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://ishtryemta.com/offers/noon-car.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/offers/noon-tools.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
