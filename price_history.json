@@ -8754,8 +8754,18 @@
       "lowest": 449
     }
   ],
-  "fashion-carina-high-rise-denim-pants-135254708": [],
-  "fashion-carina-wide-leg-cargo-pants-135308706": [],
+  "fashion-carina-high-rise-denim-pants-135254708": [
+    {
+      "date": "2026-12-29",
+      "lowest": 1440
+    }
+  ],
+  "fashion-carina-wide-leg-cargo-pants-135308706": [
+    {
+      "date": "2026-12-29",
+      "lowest": 2070
+    }
+  ],
   "fashion-chance-casual-shoulder-handbag-crossbody-bag-cafe-135277018": [
     {
       "date": "2026-12-26",
@@ -8967,6 +8977,10 @@
     {
       "date": "2026-12-26",
       "lowest": 650
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 650
     }
   ],
   "fashion-lc-waikiki-700-straight-mens-jeans-134838211": [
@@ -9101,6 +9115,10 @@
   "fashion-lc-waikiki-wideleg-womens-jeans-133848241": [
     {
       "date": "2026-12-26",
+      "lowest": 619
+    },
+    {
+      "date": "2026-12-29",
       "lowest": 619
     }
   ],
