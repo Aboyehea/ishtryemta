@@ -3236,6 +3236,11 @@
       "date": "2026-12-22",
       "lowest": 115000,
       "store": "noon"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 115000,
+      "store": "noon"
     }
   ],
   "areon-dry-smile-new-car-air-freshener": [
@@ -5346,6 +5351,11 @@
     {
       "date": "2026-12-19",
       "lowest": 237.5
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 356,
+      "store": "noon"
     }
   ],
   "car-upholstery-cleaning-machine-24l-1200w-wet-dry-vacuum-cle": [
@@ -13889,6 +13899,11 @@
     {
       "date": "2026-12-26",
       "lowest": 18218.4
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 18218.4,
+      "store": "noon"
     }
   ],
   "huawei-nova-16s-5g-12gb-256gb-starry-black": [
@@ -31671,6 +31686,11 @@
       "date": "2026-12-22",
       "lowest": 46280,
       "store": "jumia"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 47205.6,
+      "store": "jumia"
     }
   ],
   "samsung-galaxy-s26-fe-5g-8gb-512gb-graphite": [
@@ -38791,6 +38811,11 @@
     {
       "date": "2026-12-19",
       "lowest": 30600
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 30600,
+      "store": "noon"
     }
   ],
   "xiaomi-redmi-note-17-4g-8gb-256gb-black": [
@@ -39015,6 +39040,11 @@
     {
       "date": "2026-12-24",
       "lowest": 33500,
+      "store": "noon"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 34505,
       "store": "noon"
     }
   ],
