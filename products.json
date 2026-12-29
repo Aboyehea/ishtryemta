@@ -30267,10 +30267,10 @@
     {
       "category": "fashion-women",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "stylewe-291326488",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/02/1298dea3f45913473ab2a57372d9299c.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ماكسي مخطط برقبة دائرية — ستايلوي",
       "retailers": [
         {
@@ -30278,7 +30278,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "old_price": 4814,
           "price": 3851,
@@ -30297,7 +30297,7 @@
     {
       "category": "fashion-women",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "stylewe-291326340",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/02/62559744637190cf740ea43582ff002c.png",
       "last_checked": "2026-12-26",
@@ -30313,7 +30313,7 @@
           "old_price": 5355,
           "price": 4284,
           "price_usd": 79.2,
-          "stale": false,
+          "stale": true,
           "store": "stylewe",
           "url": "https://www.stylewe.com/products/urban-printing-geometric-lapel-collar-blazer-17276412?sku=BLC28528520F"
         }
@@ -30327,10 +30327,10 @@
     {
       "category": "fashion-women",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "stylewe-291326924",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/02/f1bb1df6cc92b04b040d05558c74904b.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ميدي سادة بياقة واقفة — ستايلوي",
       "retailers": [
         {
@@ -30338,7 +30338,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "old_price": 3732,
           "price": 2986,
@@ -30360,7 +30360,7 @@
       "drop": false,
       "id": "justfashionnow-291565806",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/21/e2ec6b91e784f65fa991edf51103a5b8.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "سويت شيرت شتوي نسائي بطبعات قطط وأكمام طويلة — جست فاشون ناو",
       "retailers": [
         {
@@ -30368,7 +30368,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1893,
           "price_usd": 34.99,
@@ -30389,7 +30389,7 @@
       "drop": false,
       "id": "justfashionnow-291565174",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/20/18534cfa8b4268fc38ef2b735bac6e65.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "سويت شيرت نسائي سادة برقبة دائرية — جست فاشون ناو",
       "retailers": [
         {
@@ -30397,7 +30397,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1839,
           "price_usd": 33.99,
@@ -30418,7 +30418,7 @@
       "drop": false,
       "id": "noracora-290280469",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-09/29/75beabd712fd3cdd0a895bf8e18f2db8.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "تيشيرت نسائي بحبكة وافل وأكمام قصيرة — نوراكورا",
       "retailers": [
         {
@@ -30426,7 +30426,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1406,
           "price_usd": 26.0,

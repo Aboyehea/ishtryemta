@@ -18373,12 +18373,22 @@
     {
       "date": "2026-12-21",
       "lowest": 1839
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 1839,
+      "store": "justfashionnow"
     }
   ],
   "justfashionnow-291565806": [
     {
       "date": "2026-12-21",
       "lowest": 1893
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 1893,
+      "store": "justfashionnow"
     }
   ],
   "k1-kaleid-flux-enhanced-wired-controller-for-xbox": [
@@ -25061,6 +25071,11 @@
     {
       "date": "2026-12-24",
       "lowest": 1406
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 1406,
+      "store": "noracora"
     }
   ],
   "noracora-290392322": [
@@ -34936,6 +34951,11 @@
       "date": "2026-12-26",
       "lowest": 3851,
       "store": "stylewe"
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 3851,
+      "store": "stylewe"
     }
   ],
   "stylewe-291326588": [
@@ -34970,6 +34990,11 @@
     },
     {
       "date": "2026-12-26",
+      "lowest": 2986,
+      "store": "stylewe"
+    },
+    {
+      "date": "2026-12-29",
       "lowest": 2986,
       "store": "stylewe"
     }
