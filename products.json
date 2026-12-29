@@ -31154,7 +31154,7 @@
       "drop": false,
       "id": "stylewe-287261040",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-03/17/c52c3a096493b7093297fc5ea6b42d75.jpg",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "بلوزة Cotton And Linen Casual Plain Buttoned Crew Neck  Blouse — ستايلوي",
       "retailers": [
         {
@@ -31162,7 +31162,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 2110,
           "price_usd": 39.0,
@@ -31183,19 +31183,19 @@
       "drop": false,
       "id": "stylewe-291540447",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-12/18/9106f59fa0698d3e01a9db558d5336cd.png",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-29",
       "name": "فستان ميدي Elegant Solid Faux Leather Cross Over Trim Long Sleeve Midi Dress — ستايلوي",
       "retailers": [
         {
           "affiliate_url": "https://codeaven.com/g/r9ybpohdxo80d3943a2b806f4427c0/?f_id=21470&ulp=https%3A%2F%2Fwww.stylewe.com%2Fproducts%2Felegant-plain-split-joint-stand-collar-midi-dress-17251159%3Fsku%3DDRB51366EAE0",
           "currency": "USD",
           "fx_rate": 54.090705,
-          "in_stock": false,
-          "last_checked": "2026-12-21",
+          "in_stock": true,
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 3732,
           "price_usd": 69.0,
-          "stale": true,
+          "stale": false,
           "store": "stylewe",
           "url": "https://www.stylewe.com/products/elegant-plain-split-joint-stand-collar-midi-dress-17251159?sku=DRB51366EAE0"
         }
@@ -31204,7 +31204,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": null,
-      "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 3,732 جنيه. هنحدّث الحكم لما يرجع متوفر."
+      "verdict_reason": ""
     },
     {
       "category": "fashion-women",
@@ -31230,8 +31230,8 @@
         }
       ],
       "spec": "فستان ماكسي • سادة • قطن • ماكسي",
-      "stores_priced": 1,
-      "stores_tracked": 1,
+      "stores_priced": 0,
+      "stores_tracked": 0,
       "verdict": null,
       "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 3,732 جنيه. هنحدّث الحكم لما يرجع متوفر."
     },
@@ -31241,7 +31241,7 @@
       "drop": false,
       "id": "stylewe-287953068",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/23/4d12f3bf5074247c5d26b5da1979563c.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "بلوزة Cotton And Linen Urban Plain V Neck Blouse — ستايلوي",
       "retailers": [
         {
@@ -31249,7 +31249,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 2110,
           "price_usd": 39.0,
@@ -31289,8 +31289,8 @@
         }
       ],
       "spec": "فستان ماكسي • مخطط • ماكسي",
-      "stores_priced": 1,
-      "stores_tracked": 1,
+      "stores_priced": 0,
+      "stores_tracked": 0,
       "verdict": null,
       "verdict_reason": "المنتج نفد من ستايلوي حاليًا، وآخر سعر ظهر 2,271 جنيه. هنحدّث الحكم لما يرجع متوفر."
     },
@@ -31300,7 +31300,7 @@
       "drop": false,
       "id": "stylewe-291438272",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/21/bec5e7fda6585bcb9a307ff06694cffa.png",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "فستان ميدي Medium Elasticity Elegant Floral Printing Crew Neck Midi Dress — ستايلوي",
       "retailers": [
         {
@@ -31308,7 +31308,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "old_price": 2650,
           "price": 2120,
