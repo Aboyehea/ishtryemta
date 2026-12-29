@@ -8718,6 +8718,10 @@
     {
       "date": "2026-12-19",
       "lowest": 3499
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 3499
     }
   ],
   "fashion-black-oversize-relaxed-fit-basic-crew-neck-thick-inner-fleece-za2d4d7a008e7828bfc74z": [
@@ -8778,7 +8782,12 @@
   ],
   "fashion-defacto-high-waist-wide-leg-culotte-jeans-135340302": [],
   "fashion-defacto-loose-fit-hooded-modal-cardigan-134216767": [],
-  "fashion-defacto-oversize-fit-crew-neck-knitwear-pullover-135484153": [],
+  "fashion-defacto-oversize-fit-crew-neck-knitwear-pullover-135484153": [
+    {
+      "date": "2026-12-29",
+      "lowest": 1299
+    }
+  ],
   "fashion-defacto-regular-fit-puffer-jacket-135049529": [],
   "fashion-defacto-relaxed-fit-striped-with-shirt-detail-knit-pullover-135488553": [],
   "fashion-defeet-womens-plush-wearable-blanket-hoodie-long-sherpa-fleece-135580795": [
@@ -8980,6 +8989,10 @@
     {
       "date": "2026-12-26",
       "lowest": 1449
+    },
+    {
+      "date": "2026-12-29",
+      "lowest": 1359.2
     }
   ],
   "fashion-lc-waikiki-crew-neck-plaid-mens-knitwear-sweater-135529793": [
@@ -9022,6 +9035,10 @@
   "fashion-lc-waikiki-relaxed-fit-plaid-wool-blend-mens-shirt-134512972": [
     {
       "date": "2026-12-26",
+      "lowest": 1079
+    },
+    {
+      "date": "2026-12-29",
       "lowest": 1079
     }
   ],
@@ -9195,6 +9212,10 @@
   "fashion-waterproof-winter-puffer-jacket-with-removable-hood-ze86d06052546ed8638fez": [
     {
       "date": "2026-12-19",
+      "lowest": 979
+    },
+    {
+      "date": "2026-12-29",
       "lowest": 979
     }
   ],

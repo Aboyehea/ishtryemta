@@ -27683,7 +27683,7 @@
       "drop": false,
       "id": "fashion-lc-waikiki-relaxed-fit-plaid-wool-blend-mens-shirt-134512972",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/27/9215431/1.jpg?8730",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "قميص صوف مخلوط رجالي إل سي وايكيكي كارو، أسود",
       "retailers": [
         {
@@ -27691,7 +27691,7 @@
           "affiliate_url": "https://jmia.io/IheuExh",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 1079,
           "read_at": "2026-12-19T20:13:44+02:00",
@@ -27712,18 +27712,19 @@
       "drop": false,
       "id": "fashion-defacto-oversize-fit-crew-neck-knitwear-pullover-135484153",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/35/1484531/1.jpg?3377",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "بلوفر تريكو رجالي ديفاكتو أوفر سايز",
       "retailers": [
         {
           "affiliate_todo": "mint jmia.io short link",
           "affiliate_url": "https://jmia.io/NyHa4v6",
           "deep_link_todo": false,
-          "in_stock": false,
-          "last_checked": "2026-12-19",
+          "in_stock": true,
+          "last_checked": "2026-12-29",
+          "old_price": null,
           "price": 1299,
           "read_at": "2026-12-19T20:13:44+02:00",
-          "stale": true,
+          "stale": false,
           "store": "jumia",
           "url": "https://www.jumia.com.eg/ar/defacto-oversize-fit-crew-neck-knitwear-pullover-135484153.html"
         }
@@ -27731,16 +27732,16 @@
       "spec": "ياقة دائرية، قصة واسعة",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": null,
-      "verdict_reason": "المنتج نفد من جوميا حاليًا، وآخر سعر ظهر 1,299 جنيه. هنحدّث الحكم لما يرجع متوفر."
+      "verdict": "buy",
+      "verdict_reason": "جوميا أرخص سعر حالي 1,299 جنيه"
     },
     {
       "category": "fashion-men",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "fashion-lc-waikiki-crew-neck-mens-knitwear-sweater-135472837",
       "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/73/8274531/1.jpg?1850",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "بلوفر تريكو رجالي إل سي وايكيكي، نبيتي غامق",
       "retailers": [
         {
@@ -27748,9 +27749,9 @@
           "affiliate_url": "https://jmia.io/jIFp67e",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 1699,
-          "price": 1449,
+          "price": 1359.2,
           "read_at": "2026-12-19T20:13:44+02:00",
           "stale": false,
           "store": "jumia",
@@ -27761,7 +27762,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "جوميا أرخص سعر حالي 1,449 جنيه"
+      "verdict_reason": "نزل من 1,449 لـ 1,359.2 — وفّرت 89.8 جنيه"
     },
     {
       "category": "fashion-men",
@@ -27796,14 +27797,14 @@
       "drop": false,
       "id": "fashion-waterproof-winter-puffer-jacket-with-removable-hood-ze86d06052546ed8638fez",
       "image": "https://f.nooncdn.com/p/pzsku/ZE86D06052546ED8638FEZ/45/_/1781502356/0614a4e8-8483-4704-bd22-688a934daa64.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "جاكيت بامب شتوي بكابيشو قابل للفك",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/waterproof-winter-puffer-jacket-with-removable-hood/ZE86D06052546ED8638FEZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": 1200,
           "price": 979,
           "read_at": "2026-12-19T20:13:46+02:00",
@@ -27824,14 +27825,14 @@
       "drop": false,
       "id": "fashion-black-man-regular-fit-lined-puffer-jacket-casual-zf517cd453a36ef42381az",
       "image": "https://f.nooncdn.com/p/pzsku/ZF517CD453A36EF42381AZ/45/_/1789226887/7c85e1ec-748c-4cb9-af4d-ce849d1d12a8.jpg?width=800",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-29",
       "name": "جاكيت بامب رجالي ديفاكتو مبطن، أسود",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-en/black-man-regular-fit-lined-puffer-jacket-casual/ZF517CD453A36EF42381AZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-26",
+          "last_checked": "2026-12-29",
           "old_price": null,
           "price": 3499,
           "read_at": "2026-12-19T20:13:46+02:00",
