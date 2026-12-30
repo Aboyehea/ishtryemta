@@ -28172,8 +28172,8 @@
       "retailers": [
         {
           "affiliate_todo": "mint jmia.io short link",
-          "affiliate_url": null,
-          "deep_link_todo": true,
+          "affiliate_url": "https://jmia.io/2NpkZE3",
+          "deep_link_todo": false,
           "in_stock": true,
           "last_checked": "2026-12-29",
           "old_price": 1299,
