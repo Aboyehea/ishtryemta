@@ -1454,7 +1454,7 @@ __CSS__
   <div class="wrap">
     <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
     __AMAZON_NOTE__
-    <p><a href="../about.html">من نحن</a> · <a href="../contact.html">اتصل بنا</a> · <a href="../privacy.html">سياسة الخصوصية</a> · <a href="../terms.html">الشروط والأحكام</a></p>
+    <p><a href="../guides/">أدلة الشراء</a> · <a href="../editorial-policy.html">السياسة التحريرية</a> · <a href="../about.html">من نحن</a> · <a href="../contact.html">اتصل بنا</a> · <a href="../privacy.html">سياسة الخصوصية</a> · <a href="../terms.html">الشروط والأحكام</a></p>
   </div>
 </footer>
 __HEADER_JS__
@@ -2986,7 +2986,7 @@ __CSS__
     </nav>
     <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
     __AMAZON_NOTE__
-    <p><a href="about.html">من نحن</a> · <a href="contact.html">اتصل بنا</a> · <a href="privacy.html">سياسة الخصوصية</a> · <a href="terms.html">الشروط والأحكام</a></p>
+    <p><a href="guides/">أدلة الشراء</a> · <a href="editorial-policy.html">السياسة التحريرية</a> · <a href="about.html">من نحن</a> · <a href="contact.html">اتصل بنا</a> · <a href="privacy.html">سياسة الخصوصية</a> · <a href="terms.html">الشروط والأحكام</a></p>
   </div>
 </footer>
 <style>.catnav a{display:inline-block;margin:0 0 6px 10px;font-weight:700}</style>
@@ -3172,7 +3172,7 @@ __CSS__
   <div class="wrap">
     <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
     __AMAZON_NOTE__
-    <p><a href="../about.html">من نحن</a> · <a href="../contact.html">اتصل بنا</a> · <a href="../privacy.html">سياسة الخصوصية</a> · <a href="../terms.html">الشروط والأحكام</a></p>
+    <p><a href="../guides/">أدلة الشراء</a> · <a href="../editorial-policy.html">السياسة التحريرية</a> · <a href="../about.html">من نحن</a> · <a href="../contact.html">اتصل بنا</a> · <a href="../privacy.html">سياسة الخصوصية</a> · <a href="../terms.html">الشروط والأحكام</a></p>
   </div>
 </footer>
 <script>
@@ -4776,7 +4776,7 @@ def main():
     for cat_url, lm in cat_pages:
         sitemap_urls.append((cat_url, lm, "daily", "0.9"))
     # Trust pages: real pages with real content, so they belong in the index.
-    for trust in ("about.html", "contact.html"):
+    for trust in ("about.html", "contact.html", "editorial-policy.html", "guides/", "guides/choose-phone.html", "guides/compare-appliance-prices.html", "guides/water-heater-guide.html", "guides/washing-machine-guide.html", "guides/buy-now-or-wait.html"):
         sitemap_urls.append((SITE + trust, updated, "monthly", "0.5"))
     # The sitemap lists what we want indexed, not everything the database
     # holds: the noindexed pages are left out (2026-12-20).
@@ -4801,8 +4801,8 @@ def main():
                     for loc, lm, cf, pr in rows)
                 + '</urlset>\n')
 
-    core_rows = sitemap_urls[:3 + len(cat_pages)]
-    product_rows = sitemap_urls[3 + len(cat_pages):]
+    core_rows = sitemap_urls[:10 + len(cat_pages)]
+    product_rows = sitemap_urls[10 + len(cat_pages):]
     CHUNKS = 4
     size = max(1, -(-len(product_rows) // CHUNKS))
     chunks = [product_rows[i:i + size] for i in range(0, len(product_rows), size)] or [[]]
