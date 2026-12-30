@@ -46,7 +46,7 @@ ROOT_FILES = [
     "googlee50685d5da6845b1.html",
     "products.json",
     "Ishtryemta_App_v10.apk",
-    "privacy.html",
+    "privacy.html", "about.html", "contact.html", "editorial-policy.html",
     "terms.html",
     "404.html",
     "partners.html",
@@ -61,7 +61,7 @@ ROOT_FILES += sorted(
 )
 ROOT_FILES = sorted(set(ROOT_FILES))
 # Folders copied whole.
-DIRS = ["products", "category", "admin"]
+DIRS = ["products", "category", "admin", "guides"]
 # Anything with these names must never end up in dist/.
 FORBIDDEN = {
     "build.py",
