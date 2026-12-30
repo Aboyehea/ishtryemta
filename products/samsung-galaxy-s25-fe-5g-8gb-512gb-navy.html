@@ -318,6 +318,7 @@ footer p{margin:0}
 .ask{font-family:"Cairo",sans-serif;font-size:1.35rem;line-height:1.35;margin:22px 0 6px}
 .answer{margin:0 0 4px;max-width:640px;font-size:1.02rem}
 .prod-page h1,.prod-page .crumb,.prod-page .ask{overflow-wrap:anywhere;word-break:break-word}
+.ref-prices{max-width:640px;margin:18px 0}.ref-note{color:var(--muted);font-size:.9rem}.ref-lowest{font-weight:700}
 </style>
 </head>
 <body>
@@ -351,6 +352,53 @@ footer p{margin:0}
   <div class="prices" style="max-width:640px"><div class="price-row"><span class="store"><a href="https://jmia.io/7yuoYK4" target="_blank" rel="noopener noreferrer nofollow sponsored">جوميا</a></span><span class="val">46,250 <small>جنيه</small></span></div><div class="price-row"><span class="store">نون</span><span class="val">45,560 <small>جنيه</small><span class="badge-lowest">أقل سعر معروض</span></span></div><div class="price-row amz-row"><span class="store">أمازون</span><span class="val"><a class="buy-btn amz" href="https://www.amazon.eg/s?k=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC+%D8%AC%D8%A7%D9%84%D8%A7%D9%83%D8%B3%D9%8A+S25+FE+%285G%29+%E2%80%94+8+%D8%AC%D9%8A%D8%AC%D8%A7+%D8%B1%D8%A7%D9%85+%2B+512+%D8%AC%D9%8A%D8%AC%D8%A7+%E2%80%94+%D9%83%D8%AD%D9%84%D9%8A&amp;tag=ishtryemta-21" target="_blank" rel="noopener noreferrer nofollow sponsored">شوف السعر على أمازون</a></span></div></div>
   <h2 class="ask">سعر سامسونج جالاكسي S25 FE في مصر</h2><p class="answer">سامسونج جالاكسي S25 FE: شاشة 6.7 بوصة Dynamic AMOLED 2X 120Hz • معالج Exynos 2400 • كاميرا 50+8+12 ميجابكسل تقريب بصري 3x • بطارية 4900 مللي أمبير • مقاومة IP68 • أندرويد 16، وده من الموبايلات. أرخص سعر ليه النهارده 45,560 جنيه على نون، وآخر تحديث للسعر يوم 29 ديسمبر 2026. أغلى متجر بيبيعه بـ46,250 جنيه، يعني فرق 690 جنيه عن أرخص واحد. الخلاصة: استنى — السعر طلع من 43,118 لـ 45,560 جنيه — استنى نزول. <a href="../category/phones.html">شوف باقي الموبايلات وأسعارها.</a></p>
   <div class="verdict wait"><b>استنى شوية</b><span class="why">السعر طلع من 43,118 لـ 45,560 جنيه — استنى نزول</span></div>
+  <section class="ref-prices" id="refPrices" hidden>
+    <h2>أسعار مرجعية من متاجر مصرية</h2>
+    <p class="ref-note">للعلم فقط ومن غير روابط شراء — الشراء من أزرار المتاجر المتتبعة فوق. الصياغة الصح: أقل سعر بين المصادر اللي اتفحصت، مش ضمان أقل سعر في مصر.</p>
+    <div id="refRows"></div>
+    <p class="ref-lowest" id="refLowest"></p>
+  </section>
+  <script>
+  (function(){
+    var pid = "samsung-galaxy-s25-fe-5g-8gb-512gb-navy";
+    var box = document.getElementById("refPrices");
+    var rows = document.getElementById("refRows");
+    var low = document.getElementById("refLowest");
+    function fmt(n){ return Number(n).toLocaleString("ar-EG"); }
+    function when(iso){
+      try { return new Date(iso).toLocaleString("ar-EG",{timeZone:"Africa/Cairo",dateStyle:"medium",timeStyle:"short"}); }
+      catch(e){ return iso; }
+    }
+    fetch("https://ishtryemta-live.ishtryemta.workers.dev/ref-prices?id=" + encodeURIComponent(pid))
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(d){
+        if (!d || !d.sources) return;
+        d.sources.forEach(function(s){
+          var row = document.createElement("div"); row.className = "price-row";
+          var name = document.createElement("span"); name.className = "store";
+          name.textContent = s.label + " — للعلم فقط";
+          var val = document.createElement("span"); val.className = "val";
+          if (s.status === "checked" && s.price) {
+            var stock = s.stock === "in" ? "متوفر" : (s.stock === "out" ? "غير متوفر" : "التوفر مش مؤكد");
+            val.textContent = fmt(s.price) + " جنيه · " + stock + " · اتفحص " + when(s.checked_at);
+          } else if (s.status === "not_found") {
+            val.textContent = "مش موجود عند المصدر · اتفحص " + when(s.checked_at);
+          } else {
+            val.textContent = "ما اتفحصتش — " + (s.reason || "المصدر ما ردش");
+          }
+          row.appendChild(name); row.appendChild(val); rows.appendChild(row);
+        });
+        if (d.lowest) {
+          low.textContent = d.phrase + ": " + fmt(d.lowest.price) + " جنيه عند " + d.lowest.label +
+            " (اتفحص " + when(d.lowest.checked_at) + "). السعر النهائي هو سعر المتجر وقت الشراء.";
+        } else {
+          low.textContent = "مفيش مصدر مرجعي مؤكد التوفر والسعر النقدي في الفحص ده.";
+        }
+        box.hidden = false;
+      })
+      .catch(function(){ /* reference section stays hidden on failure */ });
+  })();
+  </script>
   <p class="checked">اتفحص يوم 29 ديسمبر 2026 • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>
   
   <section class="vs"><h2>قارن قبل ما تدفع</h2><div class="vs-grid"><div class="vs-card"><span class="vs-tag">اللي في الصفحة دي</span><b>سامسونج جالاكسي S25 FE</b><span class="vs-price">من 45,560 جنيه</span><span class="verdict-badge wait">استنى</span></div><div class="vs-mid">ضد</div><a class="vs-card" href="samsung-galaxy-s26-fe-5g-8gb-512gb-graphite.html"><span class="vs-tag">البديل الأقرب</span><b>سامسونج جالاكسي S26 FE</b><span class="vs-price">من 45,500 جنيه</span><span class="verdict-badge buy">✓ اشتري</span></a></div><p class="vs-note">البديل أرخص بـ60 جنيه — افتحه وشوف مقارنة المتاجر بتاعته.</p></section>
@@ -365,7 +413,7 @@ footer p{margin:0}
 <footer>
   <div class="wrap">
     <p><b>اشتري إمتى</b> — دليل أسعار مستقل. روابط تسوق: قد نربح عمولة بدون زيادة عليك.</p>
-    <p>أسعار أمازون بتظهر على أمازون نفسها، ومش على الموقع ده.</p>
+    <p>سعر أمازون المرجعي بيظهر في قسم الأسعار المرجعية لما يتفحص، والسعر النهائي على أمازون وقت الشراء.</p>
     <p><a href="../about.html">من نحن</a> · <a href="../contact.html">اتصل بنا</a> · <a href="../privacy.html">سياسة الخصوصية</a> · <a href="../terms.html">الشروط والأحكام</a></p>
   </div>
 </footer>
