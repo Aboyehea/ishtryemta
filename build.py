@@ -4776,7 +4776,7 @@ def main():
     for cat_url, lm in cat_pages:
         sitemap_urls.append((cat_url, lm, "daily", "0.9"))
     # Trust pages: real pages with real content, so they belong in the index.
-    for trust in ("about.html", "contact.html", "editorial-policy.html", "guides/", "guides/choose-phone.html", "guides/compare-appliance-prices.html", "guides/water-heater-guide.html", "guides/washing-machine-guide.html", "guides/buy-now-or-wait.html"):
+    for trust in ("about.html", "contact.html", "editorial-policy.html", "guides/", "guides/choose-phone.html", "guides/compare-appliance-prices.html", "guides/water-heater-guide.html", "guides/washing-machine-guide.html", "guides/buy-now-or-wait.html"):  # editorial guides + trust pages go in the core sitemap
         sitemap_urls.append((SITE + trust, updated, "monthly", "0.5"))
     # The sitemap lists what we want indexed, not everything the database
     # holds: the noindexed pages are left out (2026-12-20).
