@@ -2786,6 +2786,250 @@ function withD1Store(env) {
   });
 }
 
+// ===== Reference prices (owner order 2026-12-30) =====
+// GET /ref-prices?id=<catalog product id>
+// Reference-only comparison against Egyptian stores (Raya, Elaraby,
+// ElGhazawy, Salem, Amazon.eg, Noon). Prices are information only: this
+// endpoint returns NO store URLs and the page renders no buy buttons for
+// these sources, so no commission can leak. Salem is reference-only too.
+// Strict rules: catalog id only (never a free URL or free search), fixed
+// store allowlist, exact model token with full boundaries, installment
+// figures never win, unknown stock never wins, blocked/failed sources are
+// reported as «ما اتفحصتش» with the reason — no block bypassing, honest
+// bot UA. Wording is «أقل سعر بين المصادر اللي اتفحصت», never a promise
+// of the lowest price in Egypt. Amazon price display was explicitly
+// approved by the owner on 2026-12-30 after a plain warning about
+// Amazon's written prohibition; it still only appears if Amazon answers
+// our honest server request, otherwise it shows as not checked.
+const REF_BOT_UA = 'IshtryemtaBot/1.0 (+https://ishtryemta.com/)';
+const REF_CACHE_TTL = 1800; // 30 minutes, checked_at always shown
+const REF_STORES = [
+  { id: 'raya', label: 'راية', hosts: ['www.rayashop.com', 'rayashop.com'],
+    search: (m) => 'https://www.rayashop.com/en/search/' + encodeURIComponent(m) + '?search=' + encodeURIComponent(m),
+    linkOk: (u) => /^\/en\/[a-z0-9-]{20,}$/i.test(u.pathname), maxPages: 3 },
+  { id: 'elaraby', label: 'العربي', hosts: ['www.elarabygroup.com', 'elarabygroup.com'],
+    search: (m) => 'https://www.elarabygroup.com/ar/catalogsearch/result/?q=' + encodeURIComponent(m),
+    linkOk: (u) => /\.html$/i.test(u.pathname), maxPages: 1 },
+  { id: 'ghazawy', label: 'الغزاوي', hosts: ['elghazawy.com', 'www.elghazawy.com'],
+    search: (m) => 'https://elghazawy.com/ar/search?search=' + encodeURIComponent(m),
+    linkOk: (u) => /^\/ar\/product\//i.test(u.pathname), maxPages: 1 },
+  { id: 'salem', label: 'سالم اليكتريك', hosts: ['salem-store.com', 'www.salem-store.com'],
+    search: (m) => 'https://salem-store.com/products?q=' + encodeURIComponent(m),
+    linkOk: (m2) => /^\/product\//i.test(m2.pathname), maxPages: 1 },
+  { id: 'amazon', label: 'أمازون مصر', hosts: ['www.amazon.eg', 'amazon.eg'],
+    search: (m) => 'https://www.amazon.eg/s?k=' + encodeURIComponent(m),
+    linkOk: (u) => /\/dp\//i.test(u.pathname), maxPages: 1 },
+  { id: 'noon', label: 'نون', hosts: ['www.noon.com', 'noon.com'],
+    search: (m) => 'https://www.noon.com/egypt-en/search/?q=' + encodeURIComponent(m),
+    linkOk: (u) => /\/p\//i.test(u.pathname), maxPages: 1 },
+];
+const REF_ALL_HOSTS = new Set(REF_STORES.flatMap((s) => s.hosts));
+
+function refEscapeRe(s) { return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+function refModelRe(model) {
+  return new RegExp('(?<![A-Za-z0-9])' + refEscapeRe(model) + '(?![A-Za-z0-9])', 'i');
+}
+function refExtractModel(name) {
+  const toks = String(name || '').match(/[A-Za-z0-9][A-Za-z0-9-]{4,}/g) || [];
+  const cands = toks.filter((t) => /[A-Za-z]/.test(t) && /\d/.test(t));
+  if (!cands.length) return null;
+  cands.sort((a, b) => b.length - a.length);
+  return cands[0].toUpperCase();
+}
+async function refFetch(url, allowedHosts, ms = 9000, maxBytes = 1500000) {
+  let u;
+  try { u = new URL(url); } catch (e) { return { ok: false, status: 0, reason: 'رابط غير صالح' }; }
+  if (u.protocol !== 'https:' || !allowedHosts.includes(u.hostname)) {
+    return { ok: false, status: 0, reason: 'مصدر غير مسموح' };
+  }
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), ms);
+  try {
+    const r = await fetch(u.toString(), {
+      headers: { 'User-Agent': REF_BOT_UA, 'Accept-Language': 'ar-EG,ar;q=0.9,en;q=0.8' },
+      redirect: 'follow', signal: ctrl.signal,
+    });
+    clearTimeout(timer);
+    const finalHost = new URL(r.url).hostname;
+    if (!allowedHosts.includes(finalHost)) return { ok: false, status: r.status, reason: 'تحويل لمصدر غير مسموح' };
+    if (!r.ok) return { ok: false, status: r.status, reason: 'المصدر رد ' + r.status + ' — محجوب على طلبات السيرفر' };
+    const len = Number(r.headers.get('content-length') || 0);
+    if (len > maxBytes * 2) return { ok: false, status: r.status, reason: 'صفحة أكبر من الحد المسموح' };
+    const text = (await r.text()).slice(0, maxBytes);
+    return { ok: true, status: r.status, text, finalUrl: r.url };
+  } catch (e) {
+    clearTimeout(timer);
+    return { ok: false, status: 0, reason: 'المصدر ما ردش في الوقت المسموح' };
+  }
+}
+function refStripHtml(html) {
+  return String(html || '')
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/gi, ' ').replace(/&amp;/gi, '&')
+    .replace(/\s+/g, ' ').trim();
+}
+function refCandidates(html, baseUrl, store, model) {
+  const re = refModelRe(model);
+  const out = [];
+  const seen = new Set();
+  const linkRe = /href="([^"]+)"/gi;
+  let m;
+  while ((m = linkRe.exec(html)) !== null && out.length < store.maxPages) {
+    let u;
+    try { u = new URL(m[1].replace(/&amp;/g, '&'), baseUrl); } catch (e) { continue; }
+    if (!store.hosts.includes(u.hostname) || !store.linkOk(u)) continue;
+    const hay = decodeURIComponent(u.pathname + u.search);
+    if (!re.test(hay)) continue;
+    const key = u.origin + u.pathname;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(u.toString());
+  }
+  return out;
+}
+const REF_INSTALLMENT_RE = /قسط|تقسيط|شهري|مقدم|installment|monthly|per month|\/month/i;
+const REF_OUT_RE = /غير متوفر|نفدت الكمية|نفد|غير متاح|out of stock|sold out|unavailable/i;
+const REF_IN_RE = /متوفر|الكمية المتاحة|in stock|low stock|add to cart|أضف لسلة|أضف إلى السلة|اضف الى السلة/i;
+function refParseOffer(html, model, refPrice) {
+  const text = refStripHtml(html);
+  const modelRe = new RegExp(refModelRe(model).source, 'gi');
+  const modelIdx = [];
+  let mm;
+  while ((mm = modelRe.exec(text)) !== null && modelIdx.length < 20) modelIdx.push(mm.index);
+  if (!modelIdx.length) return { status: 'not_found', reason: 'الموديل مش موجود في صفحة المصدر' };
+  const priceRe = /([\d][\d,]{2,}(?:\.\d+)?)\s*(EGP|جنيه|ج\.م)/gi;
+  let pm;
+  while ((pm = priceRe.exec(text)) !== null) {
+    const price = Number(pm[1].replace(/,/g, ''));
+    if (!price || price < 100) continue;
+    // The cash price sits next to the product title (a model occurrence).
+    const near = modelIdx.some((i) => pm.index > i && pm.index - i < 700);
+    if (!near) continue;
+    const ctx = text.slice(Math.max(0, pm.index - 140), pm.index + 160);
+    if (REF_INSTALLMENT_RE.test(ctx)) {
+      return { status: 'excluded', reason: 'السعر الظاهر تقسيط — ما بيكسبش' };
+    }
+    if (refPrice && (price < refPrice * 0.35 || price > refPrice * 3)) {
+      return { status: 'excluded', reason: 'سعر غير منطقي مقارنة بسعر الكتالوج — ما اتحسبش' };
+    }
+    const win = text.slice(Math.max(0, pm.index - 900), pm.index + 900);
+    const qty = win.match(/الكمية المتاحة[:\s]*(\d+)/);
+    let stock = 'unknown';
+    if (qty) stock = Number(qty[1]) > 0 ? 'in' : 'out';
+    else if (REF_OUT_RE.test(win)) stock = 'out';
+    else if (REF_IN_RE.test(win)) stock = 'in';
+    return { status: 'checked', price, currency: 'EGP', stock };
+  }
+  return { status: 'not_checked', reason: 'ما لقيناش سعر نقدي ظاهر جنب الموديل' };
+}
+async function refCheckStore(store, model, refPrice) {
+  const base = { store: store.id, label: store.label, checked_at: new Date().toISOString() };
+  const search = await refFetch(store.search(model), store.hosts);
+  if (!search.ok) return { ...base, status: 'not_checked', reason: search.reason };
+  const links = refCandidates(search.text, search.finalUrl, store, model);
+  if (!links.length) return { ...base, status: 'not_found', reason: 'الموديل مش موجود عند المصدر' };
+  let best = null;
+  let last = null;
+  for (const link of links) {
+    const page = await refFetch(link, store.hosts);
+    if (!page.ok) { last = { ...base, status: 'not_checked', reason: page.reason }; continue; }
+    const offer = refParseOffer(page.text, model, refPrice);
+    last = { ...base, ...offer };
+    if (offer.status === 'checked' && offer.stock === 'in') {
+      if (!best || offer.price < best.price) best = last;
+    } else if (offer.status === 'checked' && !best) {
+      best = last;
+    }
+  }
+  return best || last || { ...base, status: 'not_checked', reason: 'ما اتفحصتش' };
+}
+async function refCatalogIndex(env) {
+  const KEY = 'ref:catalog:v1';
+  if (env.PUSH_SUBS) {
+    try {
+      const cached = await env.PUSH_SUBS.get(KEY, 'json');
+      if (cached && Date.now() - cached.at < 6 * 3600 * 1000) return cached.items;
+    } catch (e) { /* fall through to rebuild */ }
+  }
+  const r = await refFetch('https://ishtryemta.com/products.json', ['ishtryemta.com'], 15000, 4000000);
+  if (!r.ok) return null;
+  let data;
+  try { data = JSON.parse(r.text); } catch (e) { return null; }
+  const items = {};
+  for (const p of data.products || []) {
+    const prices = (p.retailers || []).map((x) => Number(x.price)).filter((x) => x > 0);
+    items[p.id] = {
+      name: p.name,
+      model: refExtractModel(p.name),
+      ref: prices.length ? Math.min(...prices) : null,
+    };
+  }
+  if (env.PUSH_SUBS) {
+    try { await env.PUSH_SUBS.put(KEY, JSON.stringify({ at: Date.now(), items })); } catch (e) { /* cache only */ }
+  }
+  return items;
+}
+async function handleRefPrices(request, env, ctx, u) {
+  const origin = request.headers.get('Origin') || '';
+  const referer = request.headers.get('Referer') || '';
+  const fromSite = /^https:\/\/(www\.)?ishtryemta\.com$/i.test(origin)
+    || /^https:\/\/(www\.)?ishtryemta\.com\//i.test(referer);
+  if (!fromSite) return json({ error: 'forbidden' }, 403);
+  if (!env.PUSH_SUBS) return json({ error: 'PUSH_SUBS KV not bound' }, 500);
+  const id = (u.searchParams.get('id') || '').slice(0, 120);
+  if (!/^[a-z0-9][a-z0-9-]*$/i.test(id)) return json({ error: 'bad id' }, 400);
+  // Per-IP rate limit: this endpoint fans out to six stores.
+  const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
+  const hour = new Date().toISOString().slice(0, 13);
+  const rlKey = 'ref:rl:' + hour + ':' + ip;
+  let rl = 0;
+  try { rl = Number(await env.PUSH_SUBS.get(rlKey)) || 0; } catch (e) { /* ignore */ }
+  if (rl >= 30) return json({ error: 'rate limited' }, 429);
+  ctx.waitUntil(env.PUSH_SUBS.put(rlKey, String(rl + 1), { expirationTtl: 3700 }).catch(() => {}));
+  const cacheKey = 'ref:prices:v1:' + id;
+  try {
+    const cached = await env.PUSH_SUBS.get(cacheKey, 'json');
+    if (cached && Date.now() - cached.at < REF_CACHE_TTL * 1000) {
+      return json({ ...cached.payload, cached: true });
+    }
+  } catch (e) { /* fall through */ }
+  const catalog = await refCatalogIndex(env);
+  if (!catalog) return json({ error: 'catalog unavailable' }, 503);
+  const product = catalog[id];
+  if (!product) return json({ error: 'unknown product' }, 404);
+  const checkedAt = new Date().toISOString();
+  if (!product.model) {
+    return json({
+      id, name: product.name, model: null, checked_at: checkedAt,
+      phrase: 'أقل سعر بين المصادر اللي اتفحصت', lowest: null,
+      sources: REF_STORES.map((s) => ({
+        store: s.id, label: s.label, status: 'not_checked', checked_at: checkedAt,
+        reason: 'المنتج مالوش موديل صريح في الكتالوج — المطابقة الصارمة مش ممكنة',
+      })),
+    });
+  }
+  const sources = await Promise.all(
+    REF_STORES.map((s) => refCheckStore(s, product.model, product.ref)
+      .catch(() => ({ store: s.id, label: s.label, status: 'not_checked', checked_at: checkedAt, reason: 'خطأ أثناء الفحص' })))
+  );
+  const winners = sources.filter((s) => s.status === 'checked' && s.stock === 'in' && s.price > 0);
+  winners.sort((a, b) => a.price - b.price);
+  const payload = {
+    id, name: product.name, model: product.model, checked_at: checkedAt,
+    phrase: 'أقل سعر بين المصادر اللي اتفحصت',
+    lowest: winners.length
+      ? { store: winners[0].store, label: winners[0].label, price: winners[0].price, currency: 'EGP', checked_at: winners[0].checked_at }
+      : null,
+    sources,
+  };
+  ctx.waitUntil(env.PUSH_SUBS.put(cacheKey, JSON.stringify({ at: Date.now(), payload }),
+    { expirationTtl: REF_CACHE_TTL + 600 }).catch(() => {}));
+  return json(payload);
+}
+// ===== End reference prices =====
+
 export default {
   /* Cron: keep the warm cache moving. Noon answers this worker with 520, so
      most ticks record a failure and back off; the day it answers, the batch
@@ -2814,6 +3058,10 @@ export default {
     env = withD1Store(env);
     const u = new URL(request.url);
     if (request.method === 'OPTIONS') return new Response(null, { headers: CORS });
+
+    if (u.pathname === '/ref-prices' && request.method === 'GET') {
+      return handleRefPrices(request, env, ctx, u);
+    }
 
     // ---- partner portal routes (see handlePartner) ----
     if (u.pathname.startsWith('/partner/')) {
