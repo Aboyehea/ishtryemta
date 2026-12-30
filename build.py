@@ -803,7 +803,7 @@ SHOW_AMAZON = True
 AMAZON_PRICE_TEXT = "شوف السعر على أمازون"
 # Disclosure line (owner order 2026-12-19): make clear that an Amazon price,
 # when the shopper wants one, is on Amazon itself and never on this site.
-AMAZON_NOTE = ('<p>أسعار أمازون بتظهر على أمازون نفسها، ومش على الموقع ده.</p>'
+AMAZON_NOTE = ('<p>سعر أمازون المرجعي بيظهر في قسم الأسعار المرجعية لما يتفحص، والسعر النهائي على أمازون وقت الشراء.</p>'
                if SHOW_AMAZON else "")
 
 # Jumia's jforce programme hands out one generic shortlink per account, not a
@@ -3076,6 +3076,7 @@ __CSS__
 .ask{font-family:"Cairo",sans-serif;font-size:1.35rem;line-height:1.35;margin:22px 0 6px}
 .answer{margin:0 0 4px;max-width:640px;font-size:1.02rem}
 .prod-page h1,.prod-page .crumb,.prod-page .ask{overflow-wrap:anywhere;word-break:break-word}
+.ref-prices{max-width:640px;margin:18px 0}.ref-note{color:var(--muted);font-size:.9rem}.ref-lowest{font-weight:700}
 </style>
 </head>
 <body>
@@ -3109,6 +3110,53 @@ __CSS__
   <div class="prices" style="max-width:640px">__PRICE_ROWS__</div>
   __ANSWER__
   __VERDICT__
+  <section class="ref-prices" id="refPrices" hidden>
+    <h2>أسعار مرجعية من متاجر مصرية</h2>
+    <p class="ref-note">للعلم فقط ومن غير روابط شراء — الشراء من أزرار المتاجر المتتبعة فوق. الصياغة الصح: أقل سعر بين المصادر اللي اتفحصت، مش ضمان أقل سعر في مصر.</p>
+    <div id="refRows"></div>
+    <p class="ref-lowest" id="refLowest"></p>
+  </section>
+  <script>
+  (function(){
+    var pid = "__PID__";
+    var box = document.getElementById("refPrices");
+    var rows = document.getElementById("refRows");
+    var low = document.getElementById("refLowest");
+    function fmt(n){ return Number(n).toLocaleString("ar-EG"); }
+    function when(iso){
+      try { return new Date(iso).toLocaleString("ar-EG",{timeZone:"Africa/Cairo",dateStyle:"medium",timeStyle:"short"}); }
+      catch(e){ return iso; }
+    }
+    fetch("https://ishtryemta-live.ishtryemta.workers.dev/ref-prices?id=" + encodeURIComponent(pid))
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(d){
+        if (!d || !d.sources) return;
+        d.sources.forEach(function(s){
+          var row = document.createElement("div"); row.className = "price-row";
+          var name = document.createElement("span"); name.className = "store";
+          name.textContent = s.label + " — للعلم فقط";
+          var val = document.createElement("span"); val.className = "val";
+          if (s.status === "checked" && s.price) {
+            var stock = s.stock === "in" ? "متوفر" : (s.stock === "out" ? "غير متوفر" : "التوفر مش مؤكد");
+            val.textContent = fmt(s.price) + " جنيه · " + stock + " · اتفحص " + when(s.checked_at);
+          } else if (s.status === "not_found") {
+            val.textContent = "مش موجود عند المصدر · اتفحص " + when(s.checked_at);
+          } else {
+            val.textContent = "ما اتفحصتش — " + (s.reason || "المصدر ما ردش");
+          }
+          row.appendChild(name); row.appendChild(val); rows.appendChild(row);
+        });
+        if (d.lowest) {
+          low.textContent = d.phrase + ": " + fmt(d.lowest.price) + " جنيه عند " + d.lowest.label +
+            " (اتفحص " + when(d.lowest.checked_at) + "). السعر النهائي هو سعر المتجر وقت الشراء.";
+        } else {
+          low.textContent = "مفيش مصدر مرجعي مؤكد التوفر والسعر النقدي في الفحص ده.";
+        }
+        box.hidden = false;
+      })
+      .catch(function(){ /* reference section stays hidden on failure */ });
+  })();
+  </script>
   <p class="checked">__CHECKED_AR__ • الأسعار بتتغير بسرعة — السعر النهائي هو سعر المتجر وقت الشراء</p>
   __AD_TOP__
   __VS__
