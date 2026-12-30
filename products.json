@@ -128,7 +128,7 @@
     "currency": "EGP",
     "notes": "المصدر الوحيد للأسعار. لا أسعار مخترعة: كل سعر من صفحة متجر أو زحف موثّق بتاريخ فحص. stale=true يعني آخر سعر مسجل قديم وليس سعرًا حيًا.",
     "site": "https://ishtryemta.com/",
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "version": 2
   },
   "products": [
@@ -59730,6 +59730,120 @@
       "stores_tracked": 1,
       "verdict": "wait",
       "verdict_reason": "سعر نون المرجعي 10,498.95 جنيه، وجوميا أغلى منه بـ4,500.05 جنيه على نفس السماعة واللون وباقي قطعة واحدة في جوميا — متشتريش دلوقتي خالص واستنى سعر جوميا ينزل."
+    },
+    {
+      "category": "perfumes",
+      "compare": true,
+      "drop": false,
+      "id": "lattafa-khamrah-qahwa-edp-100ml",
+      "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/17/1446431/1.jpg?5868",
+      "last_checked": "2026-12-30",
+      "name": "عطر لطافة خمرة قهوة أو دو بارفان للجنسين — 100 مل",
+      "retailers": [
+        {
+          "affiliate_url": "https://jmia.io/Hcteg42",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-30",
+          "old_price": 2200,
+          "price": 1405,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lattafa-khamrah-qahwa-perfume-100ml-edp-134446171.html"
+        },
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/khamrah-qahwa-eau-de-parfum-for-unisex-100ml/Z24FE174BA755DA08066CZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-30",
+          "old_price": 2500,
+          "price": 1472,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/khamrah-qahwa-eau-de-parfum-for-unisex-100ml/Z24FE174BA755DA08066CZ/p/"
+        }
+      ],
+      "spec": "عطر EDP للجنسين 100 مل، قهوة وفانيليا وقرفة وهيل، هدية رأس سنة وشتا",
+      "stores_priced": 2,
+      "stores_tracked": 1,
+      "verdict": "buy",
+      "verdict_reason": "جوميا 1,405 جنيه أرخص من سعر نون المرجعي 1,472 جنيه بـ67 جنيه على نفس العطر 100 مل، نازل من 2,200 وباقي قطعة واحدة في جوميا — اشتري دلوقتي قبل ما تخلص."
+    },
+    {
+      "category": "beauty",
+      "compare": true,
+      "drop": false,
+      "id": "cosrx-advanced-snail-96-mucin-essence-100ml",
+      "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/76/9461531/1.jpg?8309",
+      "last_checked": "2026-12-30",
+      "name": "إيسنس كوزركس Advanced Snail 96 Mucin Power — 100 مل",
+      "retailers": [
+        {
+          "affiliate_url": "https://jmia.io/XWvrMBL",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-30",
+          "old_price": null,
+          "price": 499,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/cosrx-advanced-snail-96-mucin-power-essence-100ml-135164967.html"
+        },
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/advanced-snail-96-mucin-power-essence-100ml/N53414847A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-30",
+          "old_price": 1300,
+          "price": 990,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/advanced-snail-96-mucin-power-essence-100ml/N53414847A/p/"
+        }
+      ],
+      "spec": "إيسنس وجه كوري بمخاط الحلزون 96%، حجم 100 مل، ترطيب وإصلاح للبشرة في الشتا",
+      "stores_priced": 2,
+      "stores_tracked": 1,
+      "verdict": "buy",
+      "verdict_reason": "جوميا 499 جنيه، وسعر نون المرجعي 990 جنيه — فرق 491 جنيه على نفس الإيسنس 100 مل، يعني جوميا بنص السعر تقريبًا وباقي 7 قطع — اشتري دلوقتي."
+    },
+    {
+      "category": "beauty",
+      "compare": true,
+      "drop": false,
+      "id": "bioderma-sensibio-h2o-micellar-water-500ml",
+      "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/31/9241531/1.jpg?8660",
+      "last_checked": "2026-12-30",
+      "name": "ماء ميسيلار بيوديرما Sensibio H2O لإزالة المكياج — 500 مل",
+      "retailers": [
+        {
+          "affiliate_url": "https://jmia.io/25Ug1Rm",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-30",
+          "old_price": 2500,
+          "price": 1215,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/bioderma-sensibio-h2o-micellar-water-make-up-remover-500-ml-135142913.html"
+        },
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/bioderma-sensibio-h2o-makeup-removing-micelle-solution-500ml-white/N45702519A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-30",
+          "old_price": null,
+          "price": 1199,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/bioderma-sensibio-h2o-makeup-removing-micelle-solution-500ml-white/N45702519A/p/"
+        }
+      ],
+      "spec": "ماء ميسيلار للبشرة الحساسة، إزالة مكياج وتنظيف للوجه والعين، حجم 500 مل",
+      "stores_priced": 2,
+      "stores_tracked": 1,
+      "verdict": "wait",
+      "verdict_reason": "سعر نون المرجعي 1,199 جنيه، وجوميا 1,215 جنيه أغلى منه بـ16 جنيه على نفس الحجم 500 مل رغم خصم جوميا المعلن (1,215 بدل 2,500) — فرق صغير، استنى أو اشتري لو محتاجه النهاردة."
     }
   ]
 }
