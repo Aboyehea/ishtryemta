@@ -35945,7 +35945,7 @@
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 2109,
           "price_usd": 38.99,
-          "stale": false,
+          "stale": true,
           "store": "justfashionnow",
           "url": "https://www.justfashionnow.com/products/plain-casual-buckle-sweetheart-neckline-dress-15881860?sku=DR7BE67BC0A7"
         }
@@ -35954,7 +35954,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": null,
-      "verdict_reason": ""
+      "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
     },
     {
       "category": "fashion-women",
@@ -35962,7 +35962,7 @@
       "drop": false,
       "id": "justfashionnow-289080990",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/22/b9a03314824e815c153f9ff29ff4cec3.png",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "فستان كاجوال Women Striped Long Sleeve V Neck Dress Daily Casual Maxi Shift Dress H-Line Summer Dress — جست فاشون ناو",
       "retailers": [
         {
@@ -35970,7 +35970,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 2109,
           "price_usd": 38.99,
@@ -35991,7 +35991,7 @@
       "drop": false,
       "id": "justfashionnow-291147546",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-11/21/e1dc70c625f875054d59b1874b878e1b.png",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "فستان كاجوال Women Floral Half Sleeve Crew Neck Printing Dress Daily Casual Maxi H-Line Summer Dress — جست فاشون ناو",
       "retailers": [
         {
@@ -35999,7 +35999,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1947,
           "price_usd": 35.99,
@@ -36049,7 +36049,7 @@
       "drop": false,
       "id": "justfashionnow-287437617",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-03/31/017ad42176d05a520c4799a4756ed86e.png",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "فستان كاجوال Women Floral Short Sleeve Crew Neck Printing Dress Daily Casual Maxi Shift Dress H-Line Summer Dress — جست فاشون ناو",
       "retailers": [
         {
@@ -36057,7 +36057,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 2109,
           "price_usd": 38.99,
