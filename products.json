@@ -128,7 +128,7 @@
     "currency": "EGP",
     "notes": "المصدر الوحيد للأسعار. لا أسعار مخترعة: كل سعر من صفحة متجر أو زحف موثّق بتاريخ فحص. stale=true يعني آخر سعر مسجل قديم وليس سعرًا حيًا.",
     "site": "https://ishtryemta.com/",
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "version": 2
   },
   "products": [
@@ -59844,6 +59844,158 @@
       "stores_tracked": 1,
       "verdict": "wait",
       "verdict_reason": "سعر نون المرجعي 1,199 جنيه، وجوميا 1,215 جنيه أغلى منه بـ16 جنيه على نفس الحجم 500 مل رغم خصم جوميا المعلن (1,215 بدل 2,500) — فرق صغير، استنى أو اشتري لو محتاجه النهاردة."
+    },
+    {
+      "category": "perfumes",
+      "compare": true,
+      "drop": false,
+      "id": "armaf-odyssey-mandarin-sky-edp-100ml",
+      "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/48/3250531/1.jpg?4726",
+      "last_checked": "2026-12-31",
+      "name": "عطر أرماف أوديسي ماندارين سكاي أو دو بارفان للرجال — 100 مل",
+      "retailers": [
+        {
+          "affiliate_url": "https://jmia.io/Gytw6kZ",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-31",
+          "old_price": 3825,
+          "price": 2015,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/armaf-odyssey-mandarin-sky-edp-for-men-100-ml-135052384.html"
+        },
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/odyssey-mandarin-sky-edp-100ml/ZBFDDDD8F54DEF449E61FZ/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-31",
+          "old_price": 1758.21,
+          "price": 1656,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/odyssey-mandarin-sky-edp-100ml/ZBFDDDD8F54DEF449E61FZ/p/"
+        }
+      ],
+      "spec": "عطر رجالي أو دو بارفان، حجم 100 مل، موديل/باركود 6294015149371",
+      "stores_priced": 2,
+      "stores_tracked": 1,
+      "verdict": "wait",
+      "verdict_reason": "سعر نون المرجعي 1,656 جنيه، وجوميا 2,015 جنيه أغلى منه بـ359 جنيه على نفس العبوة 100 مل وباقي قطعة واحدة في جوميا — استنى، ما تدفعش الزيادة دي."
+    },
+    {
+      "category": "beauty",
+      "compare": true,
+      "drop": false,
+      "id": "la-roche-posay-effaclar-duo-plus-m-40ml",
+      "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/61/7979331/1.jpg?2969",
+      "last_checked": "2026-12-31",
+      "name": "كريم لاروش بوزيه إيفاكلار دوو+M لتصحيح عيوب البشرة الدهنية — 40 مل",
+      "retailers": [
+        {
+          "affiliate_url": "https://jmia.io/qJofiKE",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-31",
+          "old_price": 1300,
+          "price": 1058,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/la-roche-posay-effaclar-duo-m-triple-corrective-care-40-ml-133979716.html"
+        },
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/effaclar-duo-m-acne-treatment-cream-for-oily-sensitive-and-acne-prone-skin-corrects-blackheads-blemishes-and-post-acne-marks-skincare-spot-treatment-40ml/N17307402A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-31",
+          "old_price": 920,
+          "price": 869.86,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/effaclar-duo-m-acne-treatment-cream-for-oily-sensitive-and-acne-prone-skin-corrects-blackheads-blemishes-and-post-acne-marks-skincare-spot-treatment-40ml/N17307402A/p/"
+        }
+      ],
+      "spec": "عناية مصححة ثلاثية للبشرة الدهنية المعرضة للحبوب، نسخة Duo+M، حجم 40 مل",
+      "stores_priced": 2,
+      "stores_tracked": 1,
+      "verdict": "wait",
+      "verdict_reason": "سعر نون المرجعي 869.86 جنيه، وجوميا 1,058 جنيه أغلى منه بحوالي 188 جنيه على نفس النسخة Duo+M وحجم 40 مل — استنى لحد ما جوميا تنزل."
+    },
+    {
+      "category": "audio",
+      "compare": true,
+      "drop": false,
+      "id": "jbl-charge-6-black",
+      "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/92/1455331/1.jpg?8105",
+      "last_checked": "2026-12-31",
+      "name": "سماعة JBL Charge 6 بلوتوث محمولة ضد الماء — أسود",
+      "retailers": [
+        {
+          "affiliate_url": "https://jmia.io/mQPR3T8",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-31",
+          "old_price": 9934,
+          "price": 8637.5,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/jbl-jbl-charge-6-black-133554129.html"
+        },
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/charge-6-portable-waterproof-and-drop-proof-bluetooth-speaker-with-built-in-power-bank-multi-speaker-connection-via-auracast-up-to-28-hours-playtime-fast-charging-and-powerful-sound-black/N70158697V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-31",
+          "old_price": null,
+          "price": 8599.95,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/charge-6-portable-waterproof-and-drop-proof-bluetooth-speaker-with-built-in-power-bank-multi-speaker-connection-via-auracast-up-to-28-hours-playtime-fast-charging-and-powerful-sound-black/N70158697V/p/"
+        }
+      ],
+      "spec": "سماعة بلوتوث محمولة ضد الماء والصدمات، باور بانك مدمج، تشغيل حتى 28 ساعة، شحن سريع، لون أسود",
+      "stores_priced": 2,
+      "stores_tracked": 1,
+      "verdict": "wait",
+      "verdict_reason": "سعر نون المرجعي 8,599.95 جنيه، وجوميا 8,637.50 جنيه أغلى منه بـ37.55 جنيه بس على نفس السماعة السوداء وباقي قطعتين في جوميا وقطعة في نون — فرق صغير وسعر عالي، استنى أو اشتري لو محتاجها لليلة رأس السنة."
+    },
+    {
+      "category": "perfumes",
+      "compare": true,
+      "drop": false,
+      "id": "lattafa-badee-al-oud-amethyst-edp-100ml",
+      "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/03/8223031/1.jpg?8446",
+      "last_checked": "2026-12-31",
+      "name": "عطر لطافة بديع العود أميثيست أو دو بارفان — 100 مل",
+      "retailers": [
+        {
+          "affiliate_url": "https://jmia.io/Z2dSuBW",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-31",
+          "old_price": null,
+          "price": 1420,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/lattafa-badee-al-oud-amethyst-eau-de-parfum-100ml-130322830.html"
+        },
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/bade-e-aloud-amethyst-edp-100ml/N50426379A/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2026-12-31",
+          "old_price": 1900,
+          "price": 1375,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/bade-e-aloud-amethyst-edp-100ml/N50426379A/p/"
+        }
+      ],
+      "spec": "عطر أو دو بارفان، حجم 100 مل، إصدار Amethyst",
+      "stores_priced": 2,
+      "stores_tracked": 1,
+      "verdict": "wait",
+      "verdict_reason": "سعر نون المرجعي 1,375 جنيه، وجوميا 1,420 جنيه أغلى منه بـ45 جنيه على نفس العبوة 100 مل وباقي قطعة واحدة في جوميا — فرق صغير، استنى أو اشتري لو محتاجه النهاردة."
     }
   ]
 }
