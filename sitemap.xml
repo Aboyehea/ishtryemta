@@ -2,7 +2,7 @@
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
     <loc>https://ishtryemta.com/sitemap-core.xml</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://ishtryemta.com/sitemap-products-1.xml</loc>
@@ -14,7 +14,7 @@
   </sitemap>
   <sitemap>
     <loc>https://ishtryemta.com/sitemap-products-3.xml</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://ishtryemta.com/sitemap-products-4.xml</loc>
@@ -22,6 +22,6 @@
   </sitemap>
   <sitemap>
     <loc>https://ishtryemta.com/sitemap-seo.xml</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </sitemap>
 </sitemapindex>
