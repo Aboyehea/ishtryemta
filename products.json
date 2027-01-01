@@ -39389,7 +39389,7 @@
       "drop": false,
       "id": "noracora-287299801",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-03/19/b63f1d4da86564aed109d88d7f4f5a74.jpg",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "فستان Women Striped Spring/Fall Printing Dress Shawl Collar Long Sleeve Shirt Dress A-Line Dress — نوراكورا",
       "retailers": [
         {
@@ -39397,7 +39397,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1623,
           "price_usd": 30.0,
@@ -39418,19 +39418,19 @@
       "drop": false,
       "id": "noracora-262233584",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/prod/images/9c08a97f9be711b45d0bfa6e8f7e7026.jpg",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "فستان ماكسي Women's Shift Dress Short Maxi Dress half Sleeve Floral Print Summer Fall V Neck Casual dress 2022 — نوراكورا",
       "retailers": [
         {
           "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fcasual-floral-v-neck-short-sleeve-woven-dress-13715995%3Fsku%3DDR59A0556626",
           "currency": "USD",
           "fx_rate": 54.090705,
-          "in_stock": true,
-          "last_checked": "2026-12-27",
+          "in_stock": false,
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1947,
           "price_usd": 36.0,
-          "stale": false,
+          "stale": true,
           "store": "noracora",
           "url": "https://noracora.com/products/casual-floral-v-neck-short-sleeve-woven-dress-13715995?sku=DR59A0556626"
         }
@@ -39439,7 +39439,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": null,
-      "verdict_reason": ""
+      "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,947 جنيه. هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "fashion-women",
@@ -39447,7 +39447,7 @@
       "drop": false,
       "id": "noracora-276810003",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-07/23/750cc5326528e140425aae2818f6896d.jpg",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "فستان ميدي Women Geometric V Neck Long Sleeve Comfy Casual Buckle Maxi Dress — نوراكورا",
       "retailers": [
         {
@@ -39455,7 +39455,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 2380,
           "price_usd": 44.0,
@@ -39476,19 +39476,19 @@
       "drop": false,
       "id": "noracora-263709966",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-07/19/0c066788c8b8d18af8f6ffc5584fa525.jpg",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "صندل Black Rhinestone Hollow Peep Toe Chunky Heel Dress Sandals — نوراكورا",
       "retailers": [
         {
           "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fplain-summer-elegant-zipper-daily-faux-suede-high-elastic-hot-drilling-dress-shoes-peep-toe-sandals-for-women-14911758%3Fsku%3DPE2E12C63D92",
           "currency": "USD",
           "fx_rate": 54.090705,
-          "in_stock": true,
-          "last_checked": "2026-12-27",
+          "in_stock": false,
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1623,
           "price_usd": 30.0,
-          "stale": false,
+          "stale": true,
           "store": "noracora",
           "url": "https://noracora.com/products/plain-summer-elegant-zipper-daily-faux-suede-high-elastic-hot-drilling-dress-shoes-peep-toe-sandals-for-women-14911758?sku=PE2E12C63D92"
         }
@@ -39497,7 +39497,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": null,
-      "verdict_reason": ""
+      "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,623 جنيه. هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "shoes",
@@ -39505,7 +39505,7 @@
       "drop": false,
       "id": "noracora-264255026",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/prod/images/2023-05-20/d98d222db7c33106d2047c2248296603.jpg",
-      "last_checked": "2026-12-21",
+      "last_checked": "2027-01-01",
       "name": "سنيكرز Floral Embroidery Breathable Sheer Mesh Sneakers — نوراكورا",
       "retailers": [
         {
@@ -39513,7 +39513,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": false,
-          "last_checked": "2026-12-21",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1623,
           "price_usd": 30.0,
@@ -39534,7 +39534,7 @@
       "drop": false,
       "id": "noracora-267591818",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-07/13/70d44bd27c6dea4ef92d6fb0e70acfb3.jpg",
-      "last_checked": "2026-12-21",
+      "last_checked": "2027-01-01",
       "name": "سنيكرز Breathable Floral Embroidery Slip-on Muffin Sneakers — نوراكورا",
       "retailers": [
         {
@@ -39542,7 +39542,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": false,
-          "last_checked": "2026-12-21",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1623,
           "price_usd": 30.0,
