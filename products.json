@@ -38693,7 +38693,7 @@
       "drop": false,
       "id": "noracora-289115226",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/23/12762ef8b311657f9dae2ae7f80e8838.jpg",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "بلوزة Crew Neck Long Sleeve Floral Printing Lightweight Micro-Elasticity Loose Blouse For Women — نوراكورا",
       "retailers": [
         {
@@ -38701,7 +38701,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1731,
           "price_usd": 32.0,
@@ -38722,7 +38722,7 @@
       "drop": false,
       "id": "noracora-270452363",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-01/10/63119aaf94c75d9598218e6195d89f7d.jpg",
-      "last_checked": "2026-12-21",
+      "last_checked": "2027-01-01",
       "name": "قميص Women Casual Plain Loose Blouse Notched Long Sleeve Buttoned Regular Spring/Fall Shirt — نوراكورا",
       "retailers": [
         {
@@ -38730,7 +38730,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": false,
-          "last_checked": "2026-12-21",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1460,
           "price_usd": 27.0,
@@ -38751,19 +38751,19 @@
       "drop": false,
       "id": "noracora-279308573",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/prod/images/2023-06-02/be12a9277744d8dcc02678a947092f81.jpg",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "فستان ماكسي Loose Shirt Collar Casual Cotton Dress — نوراكورا",
       "retailers": [
         {
           "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-casual-plain-summer-natural-no-elasticity-standard-long-sleeve-cotton-no-dresses-15468909%3Fsku%3DDR36DEB81430",
           "currency": "USD",
           "fx_rate": 54.090705,
-          "in_stock": true,
-          "last_checked": "2026-12-27",
+          "in_stock": false,
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 2001,
           "price_usd": 37.0,
-          "stale": false,
+          "stale": true,
           "store": "noracora",
           "url": "https://noracora.com/products/women-casual-plain-summer-natural-no-elasticity-standard-long-sleeve-cotton-no-dresses-15468909?sku=DR36DEB81430"
         }
@@ -38772,7 +38772,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": null,
-      "verdict_reason": ""
+      "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 2,001 جنيه. هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "fashion-women",
@@ -38780,7 +38780,7 @@
       "drop": false,
       "id": "noracora-286127563",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-12/29/a479afe722f44a62d816d6f844ee9b63.jpg",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "قميص Stand Collar Long Sleeve Plain Split Joint Regular Micro-Elasticity Loose Tunic Shirt For Women — نوراكورا",
       "retailers": [
         {
@@ -38788,7 +38788,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1569,
           "price_usd": 29.0,
@@ -38809,7 +38809,7 @@
       "drop": false,
       "id": "noracora-284990813",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-10/15/f8cfcd666ff9a9eca56605b36392d8f4.jpg",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "بلوزة Crew Neck Puff Sleeve Long Sleeve Plain Gathered Regular Micro-Elasticity Loose Tunic Shirt For Women — نوراكورا",
       "retailers": [
         {
@@ -38817,7 +38817,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1785,
           "price_usd": 33.0,
@@ -38838,7 +38838,7 @@
       "drop": false,
       "id": "noracora-286222223",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-01/07/6698b38a2b4e35f7dd66ef1301160eba.jpg",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "بلوزة V Neck Long Sleeve Plain Jacquard Regular Micro-Elasticity Loose Tunic Shirt For Women — نوراكورا",
       "retailers": [
         {
@@ -38846,7 +38846,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1298,
           "price_usd": 24.0,
