@@ -37996,7 +37996,7 @@
       "drop": false,
       "id": "noracora-287281877",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-06/05/8e27afef064b877f0c97eb7d42ac918e.png",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "بلوزة V Neck Long Sleeve Floral Printing Regular Micro-Elasticity Loose Graphic Tee Blouse For Women — نوراكورا",
       "retailers": [
         {
@@ -38004,7 +38004,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1569,
           "price_usd": 29.0,
@@ -38025,7 +38025,7 @@
       "drop": false,
       "id": "noracora-272482958",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-12/11/a20c5c56d6e3e8aade07e33ffdb5f3d0.png",
-      "last_checked": "2026-12-21",
+      "last_checked": "2027-01-01",
       "name": "بلوزة Women's Blouse Crew Neck Long Sleeve Plain Party Glitter Loose Shirt — نوراكورا",
       "retailers": [
         {
@@ -38033,7 +38033,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": false,
-          "last_checked": "2026-12-21",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1569,
           "price_usd": 29.0,
@@ -38054,19 +38054,19 @@
       "drop": false,
       "id": "noracora-264984825",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2023-03/01/fee35910b9ca76650509f2c32e95a75d.png",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "فستان ميدي Women's Cotton Linen V-Neck Loose Comfortable Dress — نوراكورا",
       "retailers": [
         {
           "affiliate_url": "https://qwpeg.com/g/of8pqgktr280d3943a2bc8dbeb8f0d/?f_id=24535&ulp=https%3A%2F%2Fnoracora.com%2Fproducts%2Fwomen-plain-summer-linen-v-neck-natural-no-elasticity-daily-loose-cotton-dresses-15419692%3Fsku%3DDR3116FBF849",
           "currency": "USD",
           "fx_rate": 54.090705,
-          "in_stock": true,
-          "last_checked": "2026-12-27",
+          "in_stock": false,
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1515,
           "price_usd": 28.0,
-          "stale": false,
+          "stale": true,
           "store": "noracora",
           "url": "https://noracora.com/products/women-plain-summer-linen-v-neck-natural-no-elasticity-daily-loose-cotton-dresses-15419692?sku=DR3116FBF849"
         }
@@ -38075,7 +38075,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": null,
-      "verdict_reason": ""
+      "verdict_reason": "المنتج نفد من نوراكورا حاليًا، وآخر سعر ظهر 1,515 جنيه. هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "fashion-women",
@@ -38083,7 +38083,7 @@
       "drop": false,
       "id": "noracora-275007463",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-04/11/a92319475973ce539de7f905560332a9.jpg",
-      "last_checked": "2026-12-21",
+      "last_checked": "2027-01-01",
       "name": "بلوزة Women Blouse Casual Striped Long Sleeve Notched Regular Loose Shirt — نوراكورا",
       "retailers": [
         {
@@ -38091,7 +38091,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": false,
-          "last_checked": "2026-12-21",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1515,
           "price_usd": 28.0,
@@ -38112,7 +38112,7 @@
       "drop": false,
       "id": "noracora-286530697",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-01/28/583e935abff7399f3716e252f200be56.jpg",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "قميص Shawl Collar Long Sleeve Polka Dots Split Joint Regular Micro-Elasticity Loose Tunic Shirt For Women — نوراكورا",
       "retailers": [
         {
@@ -38120,7 +38120,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1839,
           "price_usd": 34.0,
@@ -38141,7 +38141,7 @@
       "drop": true,
       "id": "noracora-281720185",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-12/04/5d9227baf1c7a1449448a5866e78cfb6.png",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "بلوزة Elegant Long Sleeve Floral Print Loose Comfy Blouse For Women — نوراكورا",
       "retailers": [
         {
@@ -38149,7 +38149,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "old_price": 2001,
           "price": 1569,
