@@ -4174,31 +4174,31 @@
     {
       "category": "audio",
       "compare": true,
-      "drop": true,
+      "drop": false,
       "id": "jbl-flip-7",
       "image": "https://audioteceg.com/cdn/shop/files/Mid_Product_Pictures_01_25d64278-dc50-4ba4-8cfc-f135b291334a.png?v=1772662656&width=1200",
-      "last_checked": "2026-12-28",
+      "last_checked": "2027-01-01",
       "name": "جي بي إل فليب 7 — سماعة بلوتوث محمولة (أسود)",
       "old_price": 6099,
       "retailers": [
         {
-          "affiliate_url": "https://jmia.io/FhqrY8j",
+          "affiliate_url": "https://jmia.io/XkcPkm9",
           "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-28",
-          "old_price": 6990,
-          "price": 6299,
+          "last_checked": "2027-01-01",
+          "old_price": null,
+          "price": 8175,
           "stale": false,
           "store": "jumia",
-          "url": "https://www.jumia.com.eg/jbl-flip-7-portable-wireless-speaker-black-133977043.html"
+          "url": "https://www.jumia.com.eg/jbl-flip-7-134361191.html"
         },
         {
           "affiliate_url": "https://www.noon.com/egypt-en/flip-7-pro-sound-with-ai-sound-boost-up-to-16-hours-of-playtime-multi-speaker-connection-via-auracast-and-waterproof-dustproof-drop-proof-design-for-all-adventures-black/N70158704V/p/?utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
-          "custom_link_todo": false,
+          "deep_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-28",
+          "last_checked": "2027-01-01",
           "old_price": 6099,
-          "price": 5004.4,
+          "price": 5483.9,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-en/flip-7-pro-sound-with-ai-sound-boost-up-to-16-hours-of-playtime-multi-speaker-connection-via-auracast-and-waterproof-dustproof-drop-proof-design-for-all-adventures-black/N70158704V/p/"
@@ -4206,9 +4206,9 @@
       ],
       "spec": "صوت JBL Pro مع AI Sound Boost • بطارية 16 ساعة • مقاومة IP68 • بلوتوث 5.4 • Auracast",
       "stores_priced": 2,
-      "stores_tracked": 2,
-      "verdict": "buy",
-      "verdict_reason": "نزل من 5,922.2 لـ 5,004.4 — وفّرت 917.8 جنيه"
+      "stores_tracked": 1,
+      "verdict": "wait",
+      "verdict_reason": "سعر نون المرجعي 5,483.90 جنيه، وجوميا 8,175 جنيه أغلى منه بـ2,691.10 جنيه على نفس اللون الأسود وباقي قطعة واحدة في كل متجر — استنى، سعر جوميا مبالغ فيه النهاردة."
     },
     {
       "category": "audio",
@@ -59996,44 +59996,6 @@
       "stores_tracked": 1,
       "verdict": "wait",
       "verdict_reason": "سعر نون المرجعي 1,375 جنيه، وجوميا 1,420 جنيه أغلى منه بـ45 جنيه على نفس العبوة 100 مل وباقي قطعة واحدة في جوميا — فرق صغير، استنى أو اشتري لو محتاجه النهاردة."
-    },
-    {
-      "category": "audio",
-      "compare": true,
-      "drop": false,
-      "id": "jbl-flip-7-black",
-      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/19/1163431/1.jpg?7960",
-      "last_checked": "2027-01-01",
-      "name": "سماعة JBL Flip 7 المحمولة — أسود",
-      "retailers": [
-        {
-          "affiliate_url": "https://jmia.io/XkcPkm9",
-          "deep_link_todo": false,
-          "in_stock": true,
-          "last_checked": "2027-01-01",
-          "old_price": null,
-          "price": 8175,
-          "stale": false,
-          "store": "jumia",
-          "url": "https://www.jumia.com.eg/jbl-flip-7-134361191.html"
-        },
-        {
-          "affiliate_url": "https://www.noon.com/egypt-en/flip-7-pro-sound-with-ai-sound-boost-up-to-16-hours-of-playtime-multi-speaker-connection-via-auracast-and-waterproof-dustproof-drop-proof-design-for-all-adventures-black/N70158704V/p/",
-          "deep_link_todo": false,
-          "in_stock": true,
-          "last_checked": "2027-01-01",
-          "old_price": 6099,
-          "price": 5483.9,
-          "stale": false,
-          "store": "noon",
-          "url": "https://www.noon.com/egypt-en/flip-7-pro-sound-with-ai-sound-boost-up-to-16-hours-of-playtime-multi-speaker-connection-via-auracast-and-waterproof-dustproof-drop-proof-design-for-all-adventures-black/N70158704V/p/"
-        }
-      ],
-      "spec": "سماعة بلوتوث محمولة، لون أسود، تشغيل لحد 16 ساعة، مقاومة مية وتراب وصدمات، Auracast",
-      "stores_priced": 2,
-      "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "سعر نون المرجعي 5,483.90 جنيه، وجوميا 8,175 جنيه أغلى منه بـ2,691.10 جنيه على نفس اللون الأسود وباقي قطعة واحدة في كل متجر — استنى، سعر جوميا مبالغ فيه النهاردة."
     },
     {
       "category": "watches",
