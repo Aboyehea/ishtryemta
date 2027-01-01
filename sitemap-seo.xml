@@ -4027,12 +4027,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/noracora-289099198-vs-noracora-264984825.html</loc>
-    <lastmod>2027-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/compare/noracora-289106548-vs-justfashionnow-280694804.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -7603,13 +7597,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-big.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-baby.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-baby.html</loc>
+    <loc>https://ishtryemta.com/offers/noon-big.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -7651,25 +7645,25 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/offers/noon-room-heaters.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-tools.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://ishtryemta.com/offers/noon-fashion-men.html</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://ishtryemta.com/offers/noon-car.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/offers/noon-tools.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
