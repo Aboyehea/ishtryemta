@@ -36979,7 +36979,7 @@
       "drop": false,
       "id": "justfashionnow-281388195",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2024-06/27/96f60057b60ffd411bcfb2ba31d53dec.jpg",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "شنطة Large Capacity Color Block Crocodile Embossed Tote Bag Commuting Crossbody Bag — جست فاشون ناو",
       "retailers": [
         {
@@ -36987,7 +36987,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 2271,
           "price_usd": 41.99,
@@ -37037,7 +37037,7 @@
       "drop": false,
       "id": "noracora-285980360",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-12/16/d902f1111f778a5ebb542123462391e1.png",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-01",
       "name": "بلوزة Womens 3/4 Sleeve Tops Cotton Linen Shirts V Neck Lace Casual Loose Fit Blouses Boho Fashion — نوراكورا",
       "retailers": [
         {
@@ -37045,7 +37045,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-01",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1677,
           "price_usd": 31.0,
@@ -37108,7 +37108,7 @@
           "old_price": 2110,
           "price": 1569,
           "price_usd": 29.0,
-          "stale": false,
+          "stale": true,
           "store": "noracora",
           "url": "https://noracora.com/products/shirt-collar-long-sleeve-floral-buttoned-regular-loose-tunic-shirt-for-women-16503076?sku=SH9CB0A29181"
         }
@@ -37116,8 +37116,8 @@
       "spec": "قميص • أكمام طويلة • بياقة • مشجر",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "buy",
-      "verdict_reason": "نزل من 2,110 لـ 1,569 جنيه — وفّرت 541 جنيه، بس بص على الشحن قبل ما تقرر."
+      "verdict": null,
+      "verdict_reason": "السعر الحالي من نوراكورا مش مؤكد دلوقتي، وآخر سعر ظهر 1,569 جنيه. هنحدّث الحكم لما نتأكد حيًا."
     },
     {
       "category": "fashion-women",
