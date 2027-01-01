@@ -128,7 +128,7 @@
     "currency": "EGP",
     "notes": "المصدر الوحيد للأسعار. لا أسعار مخترعة: كل سعر من صفحة متجر أو زحف موثّق بتاريخ فحص. stale=true يعني آخر سعر مسجل قديم وليس سعرًا حيًا.",
     "site": "https://ishtryemta.com/",
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "version": 2
   },
   "products": [
@@ -59996,6 +59996,158 @@
       "stores_tracked": 1,
       "verdict": "wait",
       "verdict_reason": "سعر نون المرجعي 1,375 جنيه، وجوميا 1,420 جنيه أغلى منه بـ45 جنيه على نفس العبوة 100 مل وباقي قطعة واحدة في جوميا — فرق صغير، استنى أو اشتري لو محتاجه النهاردة."
+    },
+    {
+      "category": "audio",
+      "compare": true,
+      "drop": false,
+      "id": "jbl-flip-7-black",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/19/1163431/1.jpg?7960",
+      "last_checked": "2027-01-01",
+      "name": "سماعة JBL Flip 7 المحمولة — أسود",
+      "retailers": [
+        {
+          "affiliate_url": "https://jmia.io/XkcPkm9",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2027-01-01",
+          "old_price": null,
+          "price": 8175,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/jbl-flip-7-134361191.html"
+        },
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/flip-7-pro-sound-with-ai-sound-boost-up-to-16-hours-of-playtime-multi-speaker-connection-via-auracast-and-waterproof-dustproof-drop-proof-design-for-all-adventures-black/N70158704V/p/",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2027-01-01",
+          "old_price": 6099,
+          "price": 5483.9,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/flip-7-pro-sound-with-ai-sound-boost-up-to-16-hours-of-playtime-multi-speaker-connection-via-auracast-and-waterproof-dustproof-drop-proof-design-for-all-adventures-black/N70158704V/p/"
+        }
+      ],
+      "spec": "سماعة بلوتوث محمولة، لون أسود، تشغيل لحد 16 ساعة، مقاومة مية وتراب وصدمات، Auracast",
+      "stores_priced": 2,
+      "stores_tracked": 1,
+      "verdict": "wait",
+      "verdict_reason": "سعر نون المرجعي 5,483.90 جنيه، وجوميا 8,175 جنيه أغلى منه بـ2,691.10 جنيه على نفس اللون الأسود وباقي قطعة واحدة في كل متجر — استنى، سعر جوميا مبالغ فيه النهاردة."
+    },
+    {
+      "category": "watches",
+      "compare": true,
+      "drop": false,
+      "id": "samsung-galaxy-fit3-pink-gold",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/31/7949331/1.jpg?7964",
+      "last_checked": "2027-01-01",
+      "name": "ساعة سامسونج جالاكسي فيت 3 — بينك جولد",
+      "retailers": [
+        {
+          "affiliate_url": "https://jmia.io/sJQOGU0",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2027-01-01",
+          "old_price": 3600,
+          "price": 3590,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/samsung-galaxyfit-3-pink-gold-133949713.html"
+        },
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/fit-3-smartwatch-amoled-display-accelerometer-barometer-gyro-sensor-optical-heart-rate-sensor-light-sensor-pink-rose-gold/N70040526V/p/",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2027-01-01",
+          "old_price": null,
+          "price": 3308.75,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/fit-3-smartwatch-amoled-display-accelerometer-barometer-gyro-sensor-optical-heart-rate-sensor-light-sensor-pink-rose-gold/N70040526V/p/"
+        }
+      ],
+      "spec": "سوار لياقة بشاشة AMOLED، قياس نبض القلب، حساسات حركة وضغط وإضاءة، لون بينك جولد",
+      "stores_priced": 2,
+      "stores_tracked": 1,
+      "verdict": "wait",
+      "verdict_reason": "سعر نون المرجعي 3,308.75 جنيه، وجوميا 3,590 جنيه أغلى منه بـ281.25 جنيه على نفس نسخة البينك جولد وباقي قطعتين في جوميا — استنى لو مش مستعجل."
+    },
+    {
+      "category": "perfumes",
+      "compare": true,
+      "drop": false,
+      "id": "afnan-supremacy-silver-edp-100ml",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/75/0507531/1.jpg?7968",
+      "last_checked": "2027-01-01",
+      "name": "عطر أفنان سوبريماسي سيلفر أو دو بارفان للرجال — 100 مل",
+      "retailers": [
+        {
+          "affiliate_url": "https://jmia.io/4RmN3Ze",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2027-01-01",
+          "old_price": null,
+          "price": 6552,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/afnan-supremacy-silver-eau-de-parfum-for-men-100ml-135705057.html"
+        },
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/afnan-supremacy-silver-eau-de-parfum-for-men-100-ml-100ml/N11202965A/p/",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2027-01-01",
+          "old_price": null,
+          "price": 1820,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/afnan-supremacy-silver-eau-de-parfum-for-men-100-ml-100ml/N11202965A/p/"
+        }
+      ],
+      "spec": "عطر أو دو بارفان للرجال، حجم 100 مل، إصدار Supremacy Silver",
+      "stores_priced": 2,
+      "stores_tracked": 1,
+      "verdict": "wait",
+      "verdict_reason": "سعر نون المرجعي 1,820 جنيه، وجوميا 6,552 جنيه أغلى منه بـ4,732 جنيه على نفس العبوة 100 مل — استنى تمامًا، فرق السعر مش طبيعي النهاردة."
+    },
+    {
+      "category": "beauty",
+      "compare": true,
+      "drop": false,
+      "id": "cerave-moisturizing-cream-454g",
+      "image": "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/13/702725/1.jpg?7884",
+      "last_checked": "2027-01-01",
+      "name": "كريم سيرافي المرطب — 454 جم",
+      "retailers": [
+        {
+          "affiliate_url": "https://jmia.io/uB0eywa",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2027-01-01",
+          "old_price": null,
+          "price": 1259,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/cerave-moisturizing-cream-454g-25270731.html"
+        },
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/moisturizing-cream-for-dry-very-dry-skin-with-hyaluronic-acid-454grams/N51090539A/p/",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2027-01-01",
+          "old_price": null,
+          "price": 1018.5,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/moisturizing-cream-for-dry-very-dry-skin-with-hyaluronic-acid-454grams/N51090539A/p/"
+        }
+      ],
+      "spec": "كريم مرطب للبشرة الجافة والجافة جدًا بحمض الهيالورونيك، حجم 454 جم",
+      "stores_priced": 2,
+      "stores_tracked": 1,
+      "verdict": "wait",
+      "verdict_reason": "سعر نون المرجعي 1,018.50 جنيه، وجوميا 1,259 جنيه أغلى منه بـ240.50 جنيه على نفس الحجم 454 جم وباقي قطعة واحدة في جوميا — استنى لو عندك بديل يكفيك كام يوم."
     }
   ]
 }
