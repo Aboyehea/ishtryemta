@@ -128,7 +128,7 @@
     "currency": "EGP",
     "notes": "المصدر الوحيد للأسعار. لا أسعار مخترعة: كل سعر من صفحة متجر أو زحف موثّق بتاريخ فحص. stale=true يعني آخر سعر مسجل قديم وليس سعرًا حيًا.",
     "site": "https://ishtryemta.com/",
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "version": 2
   },
   "products": [
@@ -60110,6 +60110,82 @@
       "stores_tracked": 1,
       "verdict": "wait",
       "verdict_reason": "سعر نون المرجعي 1,018.50 جنيه، وجوميا 1,259 جنيه أغلى منه بـ240.50 جنيه على نفس الحجم 454 جم وباقي قطعة واحدة في جوميا — استنى لو عندك بديل يكفيك كام يوم."
+    },
+    {
+      "category": "phones",
+      "compare": true,
+      "drop": false,
+      "id": "honor-x6e-4g-4gb-128gb-sunrise-gold",
+      "image": "https://f.nooncdn.com/p/pzsku/ZC4968FC9E5D3BB8D7FAFZ/45/_/1785301772/470ed099-5e18-4904-a75f-42b6570354a0.jpg?width=800",
+      "last_checked": "2027-01-02",
+      "name": "هونر X6e (4G) — 4 جيجا رام + 128 جيجا — ذهبي شروق الشمس",
+      "retailers": [
+        {
+          "affiliate_url": "https://jmia.io/AmIMz6O",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2027-01-02",
+          "old_price": 20000,
+          "price": 10290,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/honor-x6e-4gb-ram-128gb-sunrise-gold-135293433.html"
+        },
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/x6e-dual-sim-4g-4gb-ram-128gb-sunrise-gold-middle-east-version/N70400008V/p/",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2027-01-02",
+          "old_price": 11499,
+          "price": 10230,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/x6e-dual-sim-4g-4gb-ram-128gb-sunrise-gold-middle-east-version/N70400008V/p/"
+        }
+      ],
+      "spec": "شاشة 6.61 بوصة، بطارية 7500 مللي أمبير، كاميرا رئيسية 50 ميجابكسل، شحن 45 وات، 4 جيجا رام + 128 جيجا تخزين",
+      "stores_priced": 2,
+      "stores_tracked": 1,
+      "verdict": "buy",
+      "verdict_reason": "نون المرجعي 10,230 جنيه وجوميا 10,290 جنيه، الفرق 60 جنيه بس على نفس النسخة واللون وباقي 3 قطع في جوميا، وبطارية 7500 وشحن 45 وات في الفئة دي — اشتري دلوقتي لو البطارية أولويتك."
+    },
+    {
+      "category": "phones",
+      "compare": true,
+      "drop": false,
+      "id": "oppo-a7c-4g-4gb-128gb-feather-white",
+      "image": "https://f.nooncdn.com/p/pzsku/ZFC0540312D721EC624F2Z/45/_/1798557506/d02c0502-c3a1-4b1a-afb7-5b9f0f8e926f.jpg?width=800",
+      "last_checked": "2027-01-02",
+      "name": "أوبو A7c (4G) — 4 جيجا رام + 128 جيجا — أبيض ريشي",
+      "retailers": [
+        {
+          "affiliate_url": "https://jmia.io/An6LvCw",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2027-01-02",
+          "old_price": 18999,
+          "price": 12999,
+          "stale": false,
+          "store": "jumia",
+          "url": "https://www.jumia.com.eg/oppo-a7c-dual-sim-4g-4gb-128gb-feather-white-135674397.html"
+        },
+        {
+          "affiliate_url": "https://www.noon.com/egypt-en/a7c-dual-sim-4gb-ram-128gb-feather-white-4g-middle-east-version/N74942519V/p/",
+          "deep_link_todo": false,
+          "in_stock": true,
+          "last_checked": "2027-01-02",
+          "old_price": null,
+          "price": 13050,
+          "stale": false,
+          "store": "noon",
+          "url": "https://www.noon.com/egypt-en/a7c-dual-sim-4gb-ram-128gb-feather-white-4g-middle-east-version/N74942519V/p/"
+        }
+      ],
+      "spec": "شاشة 6.75 بوصة HD+ بمعدل 120 هرتز، بطارية 7000 مللي أمبير، كاميرا خلفية 13 ميجابكسل وأمامية 5 ميجابكسل، شحن سلكي 15 وات مع شحن عكسي، مقاومة IP64، معالج UNISOC T7250، 4 جيجا رام + 128 جيجا تخزين",
+      "stores_priced": 2,
+      "stores_tracked": 1,
+      "verdict": "buy",
+      "verdict_reason": "جوميا 12,999 جنيه أرخص من نون المرجعي 13,050 جنيه على نفس النسخة واللون، وبطارية 7000 وشاشة 120 هرتز — اشتري لو البطارية أهم عندك من الكاميرا، لأن الكاميرا 13 ميجابكسل بس والشحن 15 وات."
     }
   ]
 }
