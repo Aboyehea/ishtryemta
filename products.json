@@ -43906,7 +43906,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "wait",
-      "verdict_reason": "السعر طلع من 431 لـ 452 — استنى نزول"
+      "verdict_reason": "المنتج غير متوفر حاليًا عند البائعين المتتبَّعين — استنى لحد ما يتوفر بسعر حي مؤكد"
     },
     {
       "category": "fashion-men",
@@ -46145,7 +46145,7 @@
       "drop": false,
       "id": "justfashionnow-284620491",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/17/9d0521825678068012c2cef8ba231e1a.png",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "تيشيرت Women Floral Long Sleeve Tee T-shirt Crew Neck Casual — جست فاشون ناو",
       "retailers": [
         {
@@ -46153,7 +46153,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1406,
           "price_usd": 25.99,
@@ -46174,7 +46174,7 @@
       "drop": false,
       "id": "noracora-281517034",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-03/10/f270f17623d24bc158a4b7c246801d07.png",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "بلوزة V Neck Long Sleeve Floral Printing Regular Loose Blouse — نوراكورا",
       "retailers": [
         {
@@ -46182,7 +46182,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1677,
           "price_usd": 31.0,
@@ -46203,7 +46203,7 @@
       "drop": false,
       "id": "justfashionnow-285929520",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-12/12/2471b2fb3176a1b159a41d52ea79dec3.png",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "فستان كاجوال Women Abstract Long Sleeve Spring/Fall Printing — جست فاشون ناو",
       "retailers": [
         {
@@ -46211,7 +46211,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 1947,
           "price_usd": 35.99,
@@ -46232,7 +46232,7 @@
       "drop": false,
       "id": "justfashionnow-287945257",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/24/94641db1a5c4b5b36a3496417b47d751.png",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "تيشيرت Women Floral Long Sleeve Tee T-shirt Crew Neck Casual — جست فاشون ناو",
       "retailers": [
         {
@@ -46240,7 +46240,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "old_price": null,
           "price": 1244,
@@ -46262,7 +46262,7 @@
       "drop": false,
       "id": "justfashionnow-287800323",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-04/17/03c6a787d65e6325704bde2120b76a1c.png",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "فستان كاجوال Women Abstract Short Sleeve Crew Neck Printing — جست فاشون ناو",
       "retailers": [
         {
@@ -46270,7 +46270,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "old_price": null,
           "price": 1730,
@@ -46292,7 +46292,7 @@
       "drop": false,
       "id": "noracora-286039718",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-12/19/5ad788834aec138980b9b1aefc459afc.jpg",
-      "last_checked": "2026-12-21",
+      "last_checked": "2027-01-02",
       "name": "قميص Shawl Collar Long Sleeve Plain Split Joint Regular — نوراكورا",
       "retailers": [
         {
@@ -46300,7 +46300,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": false,
-          "last_checked": "2026-12-21",
+          "last_checked": "2027-01-02",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "price": 2110,
           "price_usd": 39.0,
