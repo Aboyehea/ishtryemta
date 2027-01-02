@@ -1369,13 +1369,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/noon-kids-09b95z-vs-noon-kids-c9393z.html</loc>
+    <loc>https://ishtryemta.com/compare/noon-kids-09b26z-vs-noon-kids-e171bz.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/noon-kids-12f12z-vs-noon-kids-82c34z.html</loc>
+    <loc>https://ishtryemta.com/compare/noon-kids-09b95z-vs-noon-kids-c9393z.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1405,13 +1405,19 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ishtryemta.com/compare/noon-kids-476fcz-vs-noon-kids-82c34z.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ishtryemta.com/compare/noon-kids-541a8z-vs-noon-kids-f8a30z.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/compare/noon-kids-76661z-vs-noon-kids-12f12z.html</loc>
+    <loc>https://ishtryemta.com/compare/noon-kids-76661z-vs-diaper-pants-size-5-12-18-kg-70-diapers.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1442,12 +1448,6 @@
   </url>
   <url>
     <loc>https://ishtryemta.com/compare/noon-kids-b1074z-vs-noon-kids-476fcz.html</loc>
-    <lastmod>2027-01-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://ishtryemta.com/compare/noon-kids-c9393z-vs-noon-kids-e171bz.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -7465,14 +7465,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-fashion-men.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-laptops.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-laptops.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://ishtryemta.com/offers/jumia-fashion-men.html</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -7507,13 +7507,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-screens.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/jumia-screens.html</loc>
+    <loc>https://ishtryemta.com/offers/jumia-heaters.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -7555,12 +7555,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ishtryemta.com/offers/noon-baby.html</loc>
-    <lastmod>2027-01-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ishtryemta.com/offers/noon-big.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
@@ -7569,6 +7563,12 @@
   <url>
     <loc>https://ishtryemta.com/offers/noon-watches.html</loc>
     <lastmod>2027-01-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ishtryemta.com/offers/noon-baby.html</loc>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
