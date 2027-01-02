@@ -42811,7 +42811,7 @@
     {
       "category": "shoes",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "noracora-289286972",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2026-07/31/69d033bfcee888c63c7cf921c41485b5.png",
       "last_checked": "2027-01-02",
