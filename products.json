@@ -43833,14 +43833,14 @@
       "drop": false,
       "id": "noon-men-acdaez",
       "image": "https://f.nooncdn.com/p/pzsku/ZF0615573452625CACDAEZ/45/_/1797277973/f081f3a4eca54067b27869fda1d2a756_1.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "سويت شيرت رجالي مطبوع بنصف سحاب — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/men-half-zip-printed-sweatshirt/ZF0615573452625CACDAEZ/p/?o=b8daa47b9917cbaa&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "old_price": 460,
           "price": 400,
           "stale": false,
@@ -43860,14 +43860,14 @@
       "drop": false,
       "id": "noon-men-5e43ez",
       "image": "https://f.nooncdn.com/p/pzsku/ZFAB2C6FA1112B085E43EZ/45/_/1678788988/3fdff68a-f9f1-449b-9458-a4040d9c0a8c.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "سويت شيرت بيج سايز رجالي مقلم — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/ZFAB2C6FA1112B085E43EZ/p/?o=zfab2c6fa1112b085e43ez-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "old_price": 545,
           "price": 417,
           "stale": false,
@@ -43887,17 +43887,17 @@
       "drop": false,
       "id": "noon-men-9abd6z",
       "image": "https://f.nooncdn.com/p/pzsku/Z1EFAFBC507DB2B89ABD6Z/45/_/1663410082/4b990df9-21f6-484c-8d0d-a9c9f7d87a4e.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "هودي رجالي ساده مزود بجيوب وسوستة — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/Z1EFAFBC507DB2B89ABD6Z/p/?o=z1efafbc507db2b89abd6z-4&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
-          "in_stock": true,
-          "last_checked": "2026-12-27",
+          "in_stock": false,
+          "last_checked": "2027-01-02",
           "old_price": null,
           "price": 452,
-          "stale": false,
+          "stale": true,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/Z1EFAFBC507DB2B89ABD6Z/p/?o=z1efafbc507db2b89abd6z-4"
         }
@@ -43914,16 +43914,16 @@
       "drop": false,
       "id": "noon-men-857c5z",
       "image": "https://f.nooncdn.com/p/pzsku/Z829D3669C902ED3857C5Z/45/_/1663844717/d0ccd184-8e50-46bf-9ec9-d4a5cba34251.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "هودي رجالي سادة ومزود بسوستة وجيوب أمامية — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/mens-plain-hoodie-with-front-pockets-and-through-zipper/Z829D3669C902ED3857C5Z/p/?o=z829d3669c902ed3857c5z-3&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
-          "old_price": 478,
-          "price": 433,
+          "last_checked": "2027-01-02",
+          "old_price": 521,
+          "price": 476,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/mens-plain-hoodie-with-front-pockets-and-through-zipper/Z829D3669C902ED3857C5Z/p/?o=z829d3669c902ed3857c5z-3"
@@ -43932,8 +43932,8 @@
       "spec": "بسوستة",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": null,
-      "verdict_reason": ""
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 433 لـ 476 — استنى نزول"
     },
     {
       "category": "fashion-men",
@@ -43941,14 +43941,14 @@
       "drop": false,
       "id": "noon-men-e2843z",
       "image": "https://f.nooncdn.com/p/pzsku/Z9FBACB25E309DC2E2843Z/45/_/1791183490/717c0c01-1ca3-492e-9bae-1ed803957d25.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "هودي رجالي ميلتون شتوي مقفول من الأمام ومزود بغطاء للراس — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/men-s-winter-milton-hoodie-pullover-style-with-a-hood/Z9FBACB25E309DC2E2843Z/p/?o=cc547a155e1079bf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "old_price": 1200,
           "price": 519,
           "stale": false,
@@ -43968,14 +43968,14 @@
       "drop": false,
       "id": "noon-men-efd2fz",
       "image": "https://f.nooncdn.com/p/pzsku/Z513E1427F199FCAEFD2FZ/45/_/1792995438/1b6c6a6f-6ad8-45e5-8129-ffa3b5caf10a.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "هودي رجالي سادة شتوي مزود بغطاء للرأس — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/men-s-plain-winter-hoodie-with-a-hood/Z513E1427F199FCAEFD2FZ/p/?o=effdd385be146f3b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "old_price": null,
           "price": 519,
           "stale": false,
