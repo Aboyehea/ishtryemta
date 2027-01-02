@@ -44802,14 +44802,14 @@
       "drop": false,
       "id": "noon-kids-82579z",
       "image": "https://f.nooncdn.com/p/pzsku/ZCD24471DAAA165482579Z/45/_/1795897189/de88981e-f05f-47d6-9dda-aec000098ac8.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "هاف بوت بناتى بفرو ناعم — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/girls-half-boots-with-soft-fur/ZCD24471DAAA165482579Z/p/?o=f75e7faefd84efbc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "old_price": 620,
           "price": 502.2,
           "stale": false,
@@ -44829,17 +44829,17 @@
       "drop": false,
       "id": "noon-kids-12f12z",
       "image": "https://f.nooncdn.com/p/pzsku/Z5E9473AF7B202B112F12Z/45/_/1737894039/a48e27aa-8122-4052-970f-03f2fea0a9f9.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "ترنج شتوي أولادي مكون من قطعتين — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/boys-wintertraining-suit/Z5E9473AF7B202B112F12Z/p/?o=z5e9473af7b202b112f12z-1&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
-          "in_stock": true,
-          "last_checked": "2026-12-27",
+          "in_stock": false,
+          "last_checked": "2027-01-02",
           "old_price": 1160,
           "price": 546,
-          "stale": false,
+          "stale": true,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/boys-wintertraining-suit/Z5E9473AF7B202B112F12Z/p/?o=z5e9473af7b202b112f12z-1"
         }
@@ -44848,7 +44848,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": null,
-      "verdict_reason": ""
+      "verdict_reason": "المنتج نفد من نون حاليًا، وآخر سعر ظهر 546 جنيه (اتفحص 2 يناير 2027). هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "baby",
@@ -44856,14 +44856,14 @@
       "drop": false,
       "id": "noon-kids-76661z",
       "image": "https://f.nooncdn.com/p/dd853989340951dc91dbca5db11e33af|pzsku/ZCD3C6B19B8CB9EC76661Z/45/1769619220/ffd3d9ab-629a-425f-8e53-243c897ff370.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "بيجاما اطفال شتوي — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/girls-winter-pajama-and-thermal-set/ZCD3C6B19B8CB9EC76661Z/p/?o=bb6b6edd7dfaf71f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "price": 550,
           "stale": false,
           "store": "noon",
@@ -44882,14 +44882,14 @@
       "drop": false,
       "id": "noon-kids-82c34z",
       "image": "https://f.nooncdn.com/p/pzsku/Z520CDE20975CB6082C34Z/45/_/1788535864/22498301-97b1-40fc-ada5-998d495443e6.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "سويت شيرت اولادي مطبوع قصة عادية — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/green-boy-boy-warm-crew-neck-effect-print-sweatshirt-casual/Z520CDE20975CB6082C34Z/p/?o=d5fd6d17b01798eb&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "old_price": 999,
           "price": 599,
           "stale": false,
@@ -44906,19 +44906,19 @@
     {
       "category": "baby",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "noon-kids-e171bz",
       "image": "https://f.nooncdn.com/p/pzsku/ZC333932EC1E418BE171BZ/45/_/1792951609/1d080ef5-a4ed-48dc-98a1-14dd2583e7fb.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "هاف بوت بناتي بطبقة فرو دافئة — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/girls-half-boots-with-a-warm-fur-lining/ZC333932EC1E418BE171BZ/p/?o=b9252adaae2eb4ee&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
-          "old_price": null,
-          "price": 849,
+          "last_checked": "2027-01-02",
+          "old_price": 849,
+          "price": 687.69,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/girls-half-boots-with-a-warm-fur-lining/ZC333932EC1E418BE171BZ/p/?o=b9252adaae2eb4ee"
@@ -44927,8 +44927,8 @@
       "spec": "قطعة شتوي",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "السعر طلع من 687.69 لـ 849 جنيه على نون — استنى نزول"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 849 لـ 687.69 — وفّرت 161.31 جنيه"
     },
     {
       "category": "baby",
@@ -44936,14 +44936,14 @@
       "drop": false,
       "id": "noon-kids-467b2z",
       "image": "https://f.nooncdn.com/p/pzsku/ZD9C460E3EDD4B95467B2Z/45/_/1793446611/fdbe91e4-c71e-45c9-8df5-743d6bb26359.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "طقم ملابس شتوي أولادي 3 قطع متعدد الألوان – فيست مبطن بغطاء رأس وسحاب وتيشيرت أبيض وبنطلون رياضي – ملابس أطفال صبي مناسب — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/boys-winter-clothing-set-3-pieces-multi-color-hooded-padded-vest-with-zipper-plain-white-long-sleeve-t-shirt-and-matching-jogger-pants-cute-bear-design-outfit-for-boys-ages-3/ZD9C460E3EDD4B95467B2Z/p/?o=cbd31f9f0a9518ec&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "old_price": 980,
           "price": 706.5,
           "stale": false,
