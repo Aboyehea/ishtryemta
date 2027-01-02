@@ -23179,12 +23179,22 @@
       "date": "2026-12-27",
       "lowest": 11400,
       "store": "noon"
+    },
+    {
+      "date": "2027-01-02",
+      "lowest": 10949,
+      "store": "noon"
     }
   ],
   "noon-oil-22568v": [
     {
       "date": "2026-12-27",
       "lowest": 9250
+    },
+    {
+      "date": "2027-01-02",
+      "lowest": 9200,
+      "store": "noon"
     }
   ],
   "noon-oil-30011a": [
@@ -23210,6 +23220,11 @@
     {
       "date": "2026-12-27",
       "lowest": 12800,
+      "store": "noon"
+    },
+    {
+      "date": "2027-01-02",
+      "lowest": 11500,
       "store": "noon"
     }
   ],

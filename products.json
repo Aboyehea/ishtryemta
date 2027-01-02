@@ -43040,16 +43040,16 @@
       "drop": false,
       "id": "noon-oil-21223v",
       "image": "https://f.nooncdn.com/p/pzsku/ZB7BED5FA0D54407F7151Z/45/_/1796753737/dd393612-05bd-4586-9468-afc7d94f033f.jpg",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "دفاية زيت ، 7 ريش 1500 W TRRS0715 — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/oil-heater-7-fins-1500-w-trrs0715-white/N70021223V/p/?o=cc5bd27ff0c4601b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": false,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "price": 8690.85,
-          "stale": false,
+          "stale": true,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/oil-heater-7-fins-1500-w-trrs0715-white/N70021223V/p/?o=cc5bd27ff0c4601b"
         }
@@ -43058,23 +43058,23 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": null,
-      "verdict_reason": ""
+      "verdict_reason": "المنتج نفد من نون حاليًا، وآخر سعر ظهر 8,690.85 جنيه. هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "room-heaters",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "noon-oil-22568v",
       "image": "https://f.nooncdn.com/p/pzsku/ZB7BED5FA0D54407F7151Z/45/_/1796753737/dd393612-05bd-4586-9468-afc7d94f033f.jpg",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "دفاية غرفة راديا اس 9 ريشة غطاء 60 م 3 سرعات مملوءة بالزيت — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/radia-s-room-heater-9-fin-cover-60-m-3-speeds-oil-filled-radiator-2000-w-trrs0920-white/N70022568V/p/?o=e5aa578a718f37bf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
-          "price": 9250,
+          "last_checked": "2027-01-02",
+          "price": 9200,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/radia-s-room-heater-9-fin-cover-60-m-3-speeds-oil-filled-radiator-2000-w-trrs0920-white/N70022568V/p/?o=e5aa578a718f37bf"
@@ -43083,8 +43083,8 @@
       "spec": "9 ريشة • مستويات حرارة",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": null,
-      "verdict_reason": ""
+      "verdict": "buy",
+      "verdict_reason": "نزل من 9,250 لـ 9,200 جنيه على نون — وفّرت 50 جنيه وباقي قطعة واحدة بس"
     },
     {
       "category": "room-heaters",
@@ -43092,14 +43092,14 @@
       "drop": false,
       "id": "noon-oil-56844v",
       "image": "https://f.nooncdn.com/p/pzsku/Z6ACED5EB452B223DD9EBZ/45/_/1779153485/3b27fb67-4061-4822-bbee-93012b20b58f.jpg",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "دفاية زيت 7 ريشة — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/oil-heater-7-fins-1500-w-trrs0715-white/N70056844V/p/?o=f0b0fa99f608db6c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "price": 9799,
           "stale": false,
           "store": "noon",
@@ -43118,14 +43118,14 @@
       "drop": false,
       "id": "noon-oil-30011a",
       "image": "https://f.nooncdn.com/p/v1680525630/N35330011A_1.jpg?width=800",
-      "last_checked": "2026-12-25",
+      "last_checked": "2027-01-02",
       "name": "دفاية زيت 13 ريشة 2 14 متر مروحة 2500 W MAV 2513 T بيج — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/oil-heater-13-fins-14-meter-fan-2500-w-mav-2513-t-beige/N35330011A/p/?o=d93ffead04d69fea&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "price": 10873,
           "stale": false,
           "store": "noon",
@@ -43141,18 +43141,18 @@
     {
       "category": "room-heaters",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "noon-oil-95308v",
       "image": "https://f.nooncdn.com/p/pzsku/Z4B6E1A260B37657706E2Z/45/_/1796673873/5a7a99dc-3927-4c57-952f-fa8c82ae9750.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2027-01-02",
       "name": "مدفأة زيتية مملوءة بالزيت بقوة 2500 وات و13 ريشة — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/2500w-13-fins-oil-filled-radiator-heater-2500-w-or013fd-b5-black-gold/N70095308V/p/?o=c070ff24c53395af&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
-          "price": 12800,
+          "last_checked": "2027-01-02",
+          "price": 11500,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/2500w-13-fins-oil-filled-radiator-heater-2500-w-or013fd-b5-black-gold/N70095308V/p/?o=c070ff24c53395af"
@@ -43161,8 +43161,8 @@
       "spec": "2500 وات • 13 ريشة",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": null,
-      "verdict_reason": ""
+      "verdict": "buy",
+      "verdict_reason": "نزل من 12,800 لـ 11,500 جنيه على نون — وفّرت 1,300 جنيه وباقي 5 قطع بس"
     },
     {
       "category": "room-heaters",
@@ -43170,15 +43170,15 @@
       "drop": true,
       "id": "noon-oil-21226v",
       "image": "https://f.nooncdn.com/p/pzsku/Z38D6C07FE2351935CE84Z/45/_/1778769629/05eb3b69-d80b-4d49-a38c-27e0b6ea0875.jpg",
-      "last_checked": "2026-12-25",
+      "last_checked": "2027-01-02",
       "name": "دفاية زيت 12 ريشة 2500 W TRRS1225 — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/oil-heater-12-fins-2500-w-trrs1225-white/N70021226V/p/?o=d9fe7f2d017c318a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
-          "price": 11400,
+          "last_checked": "2027-01-02",
+          "price": 10949,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/oil-heater-12-fins-2500-w-trrs1225-white/N70021226V/p/?o=d9fe7f2d017c318a"
@@ -43188,7 +43188,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نزل من 11,899 لـ 11,400 جنيه على نون — وفّرت 499 جنيه"
+      "verdict_reason": "نزل من 11,400 لـ 10,949 جنيه على نون — وفّرت 451 جنيه وباقي 3 قطع بس"
     },
     {
       "category": "room-heaters",
