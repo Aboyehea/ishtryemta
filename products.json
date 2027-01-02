@@ -44316,14 +44316,14 @@
       "drop": false,
       "id": "noon-men-ccd17z",
       "image": "https://f.nooncdn.com/p/pzsku/ZE0A3E742864E976CCD17Z/45/_/1797081103/f3414a55-ca14-4f2b-abf4-e6b6dfa8c5da.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "جاكيت رجالى بوكس فيت جلد ياقه بولو سوسته طويله قصات على الصدر 2جيب كباسين فوق السوسته مبطن — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/2/ZE0A3E742864E976CCD17Z/p/?o=dcf34ed3c1db656f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "old_price": 2500,
           "price": 2000,
           "stale": false,
@@ -44340,19 +44340,19 @@
     {
       "category": "fashion-men",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "noon-men-b956dz",
       "image": "https://f.nooncdn.com/p/pzsku/ZBFA1C34F29E64FEB956DZ/45/_/1797353483/a1c3408a39754ea49a197d9f2b4a31c1_1.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "جاكيت رجالي بياقة قميص — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/shirt-collar-men-s-jacket/ZBFA1C34F29E64FEB956DZ/p/?o=e03578a5a0fee5bc&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
-          "old_price": 3249,
-          "price": 1999,
+          "last_checked": "2027-01-02",
+          "old_price": null,
+          "price": 3249,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/shirt-collar-men-s-jacket/ZBFA1C34F29E64FEB956DZ/p/?o=e03578a5a0fee5bc"
@@ -44361,8 +44361,8 @@
       "spec": "قطعة شتوي",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "buy",
-      "verdict_reason": "نزل من 3,249 لـ 1,999 جنيه على نون — وفّرت 1,250 جنيه"
+      "verdict": "wait",
+      "verdict_reason": "طلع من 1,999 لـ 3,249 جنيه على نون — استنى يمكن ينزل تاني"
     },
     {
       "category": "fashion-men",
@@ -44370,14 +44370,14 @@
       "drop": false,
       "id": "noon-men-896f4z",
       "image": "https://f.nooncdn.com/p/pzsku/ZD84974677C4B79A896F4Z/45/1759918794/be05f597-e85d-42ff-b7d0-40002208edc7.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "جاكيت نايك ريبيل ميلر للرجال — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/men-s-nike-repel-miler-jacket/ZD84974677C4B79A896F4Z/p/?o=a9015296f43fe78b&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "old_price": 6999,
           "price": 3713,
           "stale": false,
@@ -44394,19 +44394,19 @@
     {
       "category": "shoes",
       "compare": false,
-      "drop": true,
+      "drop": false,
       "id": "noon-boots-1b233z",
       "image": "https://f.nooncdn.com/p/pzsku/ZF3B45C115102E8F1B233Z/45/1758552098/2b795ba7-3cbf-4ab0-9216-a7496aa80f8e.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "هاف بوت رجالي مميز مصنوع من شمواه أنيق ونعل رابر مقاوم للإنزلاق — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/men-s-half-boots-premium-suede-elegant-non-slip-rubber-sole/ZF3B45C115102E8F1B233Z/p/?o=f2b1b1656262392d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "old_price": 1200,
-          "price": 607,
+          "price": 750,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/men-s-half-boots-premium-suede-elegant-non-slip-rubber-sole/ZF3B45C115102E8F1B233Z/p/?o=f2b1b1656262392d"
@@ -44415,8 +44415,8 @@
       "spec": "شمواه • نعل رابر",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "buy",
-      "verdict_reason": "نزل من 750 لـ 607 — وفّرت 143 جنيه"
+      "verdict": "wait",
+      "verdict_reason": "طلع من 607 لـ 750 جنيه على نون — استنى يمكن ينزل تاني"
     },
     {
       "category": "shoes",
@@ -44424,17 +44424,17 @@
       "drop": false,
       "id": "noon-boots-10ebez",
       "image": "https://f.nooncdn.com/p/pzsku/ZC9579746F0D0E5210EBEZ/45/1766782896/42c27f7b-b8d8-43c7-b241-b5afc857d218.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "هاف بوت رجالي انيق مميز مصنوع من الشمواه ونعل رابر مقاوم للإنزلاق — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/stylish-and-distinctive-men-s-half-boots-made-of-suede-with-a-slip-resistant-rubber-sole/ZC9579746F0D0E5210EBEZ/p/?o=bd53724076c670af&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
-          "in_stock": true,
-          "last_checked": "2026-12-27",
+          "in_stock": false,
+          "last_checked": "2027-01-02",
           "old_price": 1600,
           "price": 765,
-          "stale": false,
+          "stale": true,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/stylish-and-distinctive-men-s-half-boots-made-of-suede-with-a-slip-resistant-rubber-sole/ZC9579746F0D0E5210EBEZ/p/?o=bd53724076c670af"
         }
@@ -44443,7 +44443,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": null,
-      "verdict_reason": ""
+      "verdict_reason": "المنتج نفد من نون حاليًا، وآخر سعر ظهر 765 جنيه. هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "shoes",
@@ -44451,14 +44451,14 @@
       "drop": false,
       "id": "noon-boots-d8d1ez",
       "image": "https://f.nooncdn.com/p/pzsku/ZAE5F0BA1D1B73A4D8D1EZ/45/_/1771420655/37b966cf-2e0a-4879-8a7f-b36e29ff383e.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "هاف بوت رجالي تشيلسي أسود جلد مع جوانب مطاطية — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/men-s-black-leather-chelsea-boots-with-elastic-sides/ZAE5F0BA1D1B73A4D8D1EZ/p/?o=e92d6c8d8645887e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "old_price": null,
           "price": 899,
           "stale": false,
