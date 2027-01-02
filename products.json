@@ -45287,25 +45287,26 @@
       "drop": false,
       "id": "noon-tab-14286v",
       "image": "https://f.nooncdn.com/p/pzsku/Z1498A0ABEF8F35E119ACZ/45/_/1772091192/24574d24-f747-448e-9008-76253b28c36d.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "تابلت سامسونج جالاكسي تاب A11 4G رمادي 4GB RAM 64GB - نسخة الشرق الأوسط — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/galaxy-tab-a11-4g-gray-4gb-ram-64gb-middle-east-version/N70214286V/p/?o=a311de56b43c37cf&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
-          "in_stock": false,
-          "last_checked": "2026-12-27",
+          "in_stock": true,
+          "last_checked": "2027-01-02",
           "price": 9125,
-          "stale": true,
+          "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-ar/galaxy-tab-a11-4g-gray-4gb-ram-64gb-middle-east-version/N70214286V/p/?o=a311de56b43c37cf"
+          "url": "https://www.noon.com/egypt-ar/galaxy-tab-a11-4g-gray-4gb-ram-64gb-middle-east-version/N70214286V/p/?o=a311de56b43c37cf",
+          "old_price": null
         }
       ],
       "spec": "4 جيجا رام • 64 جيجا تخزين • 4G",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": null,
-      "verdict_reason": "المنتج نفد من نون حاليًا، وآخر سعر ظهر 9,125 جنيه. هنحدّث الحكم لما يرجع متوفر."
+      "verdict": "buy",
+      "verdict_reason": "نون أرخص سعر حالي 9,125 جنيه"
     },
     {
       "category": "laptops",
@@ -45313,14 +45314,14 @@
       "drop": false,
       "id": "noon-tab-14281v",
       "image": "https://f.nooncdn.com/p/pzsku/ZDA8701836B71454FCBB5Z/45/_/1772091027/3a33f070-aebb-414f-b70b-1de8a33e85a7.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "تابلت سامسونج جالاكسي تاب A11 4G فضي 4GB RAM 64GB - نسخة الشرق الأوسط — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/galaxy-tab-a11-4g-silver-4gb-ram-64gb-middle-east-version/N70214281V/p/?o=e516e03a91a9067a&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "old_price": null,
           "price": 9266.3,
           "stale": false,
@@ -45337,19 +45338,19 @@
     {
       "category": "laptops",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "noon-tab-43995v",
       "image": "https://f.nooncdn.com/p/pzsku/Z249D0E38CA553E44935EZ/45/_/1772091400/338b8b8e-8dbc-4515-8a3d-d4ee15bb7159.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "تابلت سامسونج جالاكسي تاب A11 بلس واي فاي رمادي 6 جيجابايت رام 128 جيجابايت - نسخة الشرق الأوسط — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/galaxy-tab-a11-plus-wifi-gray-6gb-ram-128gb-middle-east-version/N70243995V/p/?o=f4529c8dcf0fd32e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "old_price": null,
-          "price": 17499.95,
+          "price": 16500,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/galaxy-tab-a11-plus-wifi-gray-6gb-ram-128gb-middle-east-version/N70243995V/p/?o=f4529c8dcf0fd32e"
@@ -45358,8 +45359,8 @@
       "spec": "6 جيجا رام • 128 جيجا تخزين • واي فاي",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "wait",
-      "verdict_reason": "السعر طلع من 14,900 لـ 17,499.95 جنيه على نون — استنى نزول"
+      "verdict": "buy",
+      "verdict_reason": "نزل من 17,499.95 لـ 16,500 — وفّرت 999.95 جنيه"
     },
     {
       "category": "laptops",
@@ -45367,14 +45368,14 @@
       "drop": true,
       "id": "noon-tab-80719v",
       "image": "https://f.nooncdn.com/p/pzsku/Z4648DB869010E69D47BAZ/45/_/1772091189/9a53a981-5e78-44f0-9f70-6fe09cec9a95.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "تابلت سامسونج جالاكسي تاب A11+ 5G رمادي 6 جيجابايت رام 128 جيجابايت - النسخة الدولية — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/galaxy-tab-a11-5g-gray-6gb-ram-128gb-international-version/N70280719V/p/?o=e4685a11af21d75f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "old_price": null,
           "price": 16500,
           "stale": false,
@@ -45394,14 +45395,14 @@
       "drop": false,
       "id": "noon-tab-64759v",
       "image": "https://f.nooncdn.com/p/pzsku/ZC38658836FCD7C0AE01DZ/45/_/1772091172/31109606-24c0-42dd-bf10-ad6f8d4bfedd.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "تابلت سامسونج جالاكسي تاب S10 FE بلس رمادي 8 جيجابايت رام 128 جيجابايت واي فاي - نسخة الشرق الأوسط — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/galaxy-tab-s10-fe-plus-gray-8gb-ram-128gb-wifi-middle-east-version/N70164759V/p/?o=d83c59e7d8f921fe&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "old_price": null,
           "price": 38245.36,
           "stale": false,
@@ -45421,14 +45422,14 @@
       "drop": false,
       "id": "noon-tv-31022v",
       "image": "https://f.nooncdn.com/p/pzsku/Z1DDE62A82E4B12F9F4CDZ/45/_/1788152622/34fafbea-f499-4ca4-bb06-c4bdb14e2f23.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "شاشة سامسونج 50 بوصة Crystal UHD 4K سمارت — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/samsung-50-inch-crystal-uhd-u8000h-4k-smart-tv-2026-international-version-with-samsung-vision-ai-companion-crystal-processor-4k-hdr10-motion-xcelerator-tizen-os-50u8000h-black/N70431022V/p/?o=bf5a1c9adc65e7da&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "old_price": null,
           "price": 19300,
           "stale": false,
