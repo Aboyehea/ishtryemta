@@ -45295,11 +45295,11 @@
           "custom_link_todo": false,
           "in_stock": true,
           "last_checked": "2027-01-02",
+          "old_price": null,
           "price": 9125,
           "stale": false,
           "store": "noon",
-          "url": "https://www.noon.com/egypt-ar/galaxy-tab-a11-4g-gray-4gb-ram-64gb-middle-east-version/N70214286V/p/?o=a311de56b43c37cf",
-          "old_price": null
+          "url": "https://www.noon.com/egypt-ar/galaxy-tab-a11-4g-gray-4gb-ram-64gb-middle-east-version/N70214286V/p/?o=a311de56b43c37cf"
         }
       ],
       "spec": "4 جيجا رام • 64 جيجا تخزين • 4G",
@@ -45449,16 +45449,16 @@
       "drop": false,
       "id": "noon-tv-80994v",
       "image": "https://f.nooncdn.com/p/pzsku/ZAB186CB91507CC220B9CZ/45/_/1782393436/97b0dfd9-494e-42fe-8e8f-5fe8eb066a0d.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "شاشة سامسونج 65 بوصة Crystal UHD 4K سمارت — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/samsung-65-inch-u8000h-crystal-uhd-4k-smart-tv-hdr-10-motion-xcelerator-dynamic-sound-pack-gaming-hub-endless-free-content-ua65u8000h-2026-international-version-ua65u8000h-black/N70380994V/p/?o=c84783d3ee789e8d&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
-          "old_price": 40799,
-          "price": 28999,
+          "last_checked": "2027-01-02",
+          "old_price": null,
+          "price": 36999,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/samsung-65-inch-u8000h-crystal-uhd-4k-smart-tv-hdr-10-motion-xcelerator-dynamic-sound-pack-gaming-hub-endless-free-content-ua65u8000h-2026-international-version-ua65u8000h-black/N70380994V/p/?o=c84783d3ee789e8d"
@@ -45467,25 +45467,25 @@
       "spec": "65 بوصة • Crystal UHD • 4K • Smart • HDR10+",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": null,
-      "verdict_reason": ""
+      "verdict": "wait",
+      "verdict_reason": "السعر طلع من 28,999 لـ 36,999 جنيه على نون — استنى نزول"
     },
     {
       "category": "screens",
       "compare": false,
-      "drop": false,
+      "drop": true,
       "id": "noon-tv-31023v",
       "image": "https://f.nooncdn.com/p/pzsku/Z548C66B5BC5DE72F84C7Z/45/_/1788152624/8d758176-f25b-4089-b0ea-89360876e40a.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "شاشة سامسونج 43 بوصة Crystal UHD 4K سمارت — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/samsung-43-inch-crystal-uhd-u8000h-4k-smart-tv-2026-international-version-with-samsung-vision-ai-companion-crystal-processor-4k-hdr10-motion-xcelerator-tizen-os-43u8000h-black/N70431023V/p/?o=a62f98fddcdc469c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "old_price": 24024,
-          "price": 18679,
+          "price": 18449,
           "stale": false,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/samsung-43-inch-crystal-uhd-u8000h-4k-smart-tv-2026-international-version-with-samsung-vision-ai-companion-crystal-processor-4k-hdr10-motion-xcelerator-tizen-os-43u8000h-black/N70431023V/p/?o=a62f98fddcdc469c"
@@ -45495,7 +45495,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": "buy",
-      "verdict_reason": "نزل من 18,779 لـ 18,679 جنيه على نون — وفّرت 100 جنيه"
+      "verdict_reason": "نزل من 18,679 لـ 18,449 جنيه على نون — وفّرت 230 جنيه"
     },
     {
       "category": "screens",
@@ -45503,17 +45503,17 @@
       "drop": false,
       "id": "noon-tv-80984v",
       "image": "https://f.nooncdn.com/p/pzsku/ZD1F3E9D3FBA534F6E91CZ/45/_/1782393432/30f6b616-f9d0-4277-a417-494ce069317f.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "شاشة سامسونج 65 بوصة Mini LED 4K سمارت — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/samsung-65-inch-m70h-mini-led-4k-smart-tv-hdr-10-motion-xcelerator-dynamic-sound-pack-gaming-hub-pure-spectrum-color-ua65m70ha-2026-international-version-ua65m70ha-black/N70380984V/p/?o=a7ed82814ee6ae7f&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
-          "in_stock": true,
-          "last_checked": "2026-12-27",
+          "in_stock": false,
+          "last_checked": "2027-01-02",
           "old_price": null,
           "price": 32895,
-          "stale": false,
+          "stale": true,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/samsung-65-inch-m70h-mini-led-4k-smart-tv-hdr-10-motion-xcelerator-dynamic-sound-pack-gaming-hub-pure-spectrum-color-ua65m70ha-2026-international-version-ua65m70ha-black/N70380984V/p/?o=a7ed82814ee6ae7f"
         }
@@ -45522,7 +45522,7 @@
       "stores_priced": 1,
       "stores_tracked": 1,
       "verdict": null,
-      "verdict_reason": ""
+      "verdict_reason": "المنتج نفد من نون حاليًا، وآخر سعر ظهر 32,895 جنيه. هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "screens",
@@ -45530,17 +45530,17 @@
       "drop": false,
       "id": "noon-tv-81000v",
       "image": "https://f.nooncdn.com/p/pzsku/Z2F4ECE5742072E1FA316Z/45/_/1782393432/3d8d18bf-aa1f-460e-95bc-3d1ccec0536f.jpg?width=800",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "شاشة سامسونج 55 بوصة The Frame 4K سمارت — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/samsung-55-inch-the-frame-tv-ls03he-4k-qled-glare-free-hdr-10-motion-xcelerator-144hz-art-mode-modern-frame-design-with-built-in-solution-smart-tv-qa55ls03he-2026-international-version-qa55ls03he-black/N70381000V/p/?o=bc1b2eb7cbd44d2c&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
-          "in_stock": true,
-          "last_checked": "2026-12-27",
+          "in_stock": false,
+          "last_checked": "2027-01-02",
           "old_price": 47999,
           "price": 34999,
-          "stale": false,
+          "stale": true,
           "store": "noon",
           "url": "https://www.noon.com/egypt-ar/samsung-55-inch-the-frame-tv-ls03he-4k-qled-glare-free-hdr-10-motion-xcelerator-144hz-art-mode-modern-frame-design-with-built-in-solution-smart-tv-qa55ls03he-2026-international-version-qa55ls03he-black/N70381000V/p/?o=bc1b2eb7cbd44d2c"
         }
@@ -45548,8 +45548,8 @@
       "spec": "55 بوصة • The Frame • 4K • HDR10+",
       "stores_priced": 1,
       "stores_tracked": 1,
-      "verdict": "buy",
-      "verdict_reason": "نزل من 35,999 لـ 34,999 جنيه على نون — وفّرت 1,000 جنيه"
+      "verdict": null,
+      "verdict_reason": "المنتج نفد من نون حاليًا، وآخر سعر ظهر 34,999 جنيه. هنحدّث الحكم لما يرجع متوفر."
     },
     {
       "category": "screens",
@@ -45557,14 +45557,14 @@
       "drop": false,
       "id": "noon-tv-80985v",
       "image": "https://f.nooncdn.com/p/pzsku/ZED47DC456BFA555F4A33Z/45/_/1782393433/c99a071e-d820-40e5-a124-21db6e00c9db.jpg?width=800",
-      "last_checked": "2026-12-21",
+      "last_checked": "2027-01-02",
       "name": "شاشة سامسونج 55 بوصة Mini LED 4K سمارت — نون",
       "retailers": [
         {
           "affiliate_url": "https://www.noon.com/egypt-ar/samsung-55-inch-m70h-mini-led-4k-smart-tv-hdr-10-motion-xcelerator-dynamic-sound-pack-gaming-hub-pure-spectrum-color-ua55m70ha-2026-international-version-ua55m70ha-black/N70380985V/p/?o=ae2d9e7062b0ad2e&utm_campaign=CMP2ce0b63a6a1anoon&utm_medium=AFF5ba6fa48ec76&adjust_deeplink_js=1&utm_source=C1000264L",
           "custom_link_todo": false,
           "in_stock": false,
-          "last_checked": "2026-12-21",
+          "last_checked": "2027-01-02",
           "price": 24845,
           "stale": true,
           "store": "noon",
@@ -45583,7 +45583,7 @@
       "drop": false,
       "id": "justfashionnow-284603849",
       "image": "https://img.chicv.com/image_cache/resize/450x600/image/catalog/product/2025-09/17/4c77486d3db547e644398617da2a53dc.png",
-      "last_checked": "2026-12-27",
+      "last_checked": "2027-01-02",
       "name": "فستان كاجوال Women Floral Long Sleeve Spring/Fall Dress Crew — جست فاشون ناو",
       "retailers": [
         {
@@ -45591,7 +45591,7 @@
           "currency": "USD",
           "fx_rate": 54.090705,
           "in_stock": true,
-          "last_checked": "2026-12-27",
+          "last_checked": "2027-01-02",
           "note": "الشحن +٣٠$ تقريباً (٢٥–٣٥ يوم)",
           "old_price": null,
           "price": 1622,
